@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Dataset and generated files
+data/documents/
+data/processed/
+data/chunks/
+data/indexes/
+data/faiss/
+
+# Logs and temporary files
+*.log
+*.tmp
