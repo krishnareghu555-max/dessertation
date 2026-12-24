@@ -1,0 +1,44 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-62
+- Claim ID: 260000162
+- Date of loss: 2026-08-02
+- Date reported: 2026-08-03
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Contact address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+- Contact phone: SYN-Phone+884 65 000065
+- Contact IBAN: VLT00 0000 0000 0000 0000 66
+Damaged items
+- Main Distribution Board (Consumer Unit) (House / Overvoltage): REPLACEMENT  Estimated cost: €1000
+- Elevator Control Cabinet Feed Cables (House / Overvoltage): REPAIR  Estimated cost: €6500
+- Primary Service Entrance Conduit Junction Box (House / Overvoltage): REPLACEMENT  Estimated cost: €5000
+- Main Earth Grounding Bar Assembly (House / Overvoltage): REPAIR  Estimated cost: €6000
+- Fixed Steel Window Frame Earthing Strips (House / Overvoltage): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Claimant Information
+I am SYN-Given-10 SYN-Family-62, the policyholder for the residential property located at 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country. My contact telephone number is SYN-Phone+884 65 000065, and my designated banking details for claim settlement are IBAN VLT00 0000 0000 0000 0000 66. Regarding the policy identification, I do not currently know my policy number and cannot locate my physical policy documents to provide it at this time.
+Incident Summary
+The loss event occurred on Sunday, 2026-08-02, during the late afternoon hours while the property was occupied. At the time of the incident, a severe summer thunderstorm developed, characterized by intense lightning activity and heavy rainfall. A lightning strike occurred in close proximity to the building, inducing a catastrophic overvoltage surge that traveled through the utility grid directly into the building’s fixed electrical installation. The specific cause of this loss is confirmed as: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards. I formally reported this incident to your office on 2026-08-03 under Claim ID 260000162.
+Description of Damage
+The overvoltage surge caused immediate and severe structural damage to the building’s fixed electrical assemblies and grounding infrastructure. The following components were destroyed or heavily damaged in their specific locations:
+The Main Distribution Board (Consumer Unit) located in the ground-floor utility cupboard was surge-damaged and destroyed, with internal copper busbars completely fused and the outer casing exhibiting extensive charring.
+The Elevator Control Cabinet Feed Cables running vertically through the basement elevator shaft were short-circuited and heavily damaged, with the outer lead sheathing pierced by backflash arcs.
+The Primary Service Entrance Conduit Junction Box installed at the exterior north wall penetration point was burnt and destroyed, with terminal blocks vaporized by high-current dissipation.
+The Main Earth Grounding Bar Assembly mounted inside the distribution board enclosure in the utility cupboard was eroded and heavily damaged, showing severe pitting corrosion.
+The Fixed Steel Window Frame Earthing Strips attached to the ground-floor window frames were burnt and moderately damaged, displaying localized burn marks and melted connectors.
+As a result, the elevator is inoperable due to the destruction of the frequency inverter, contactors, and control boards.
+Mitigation Actions
+Upon discovering the damage, I took immediate mitigating action by arranging a professional assessment of the damage. A certified Master Electrician has inspected the site and confirmed the lightning-induced overvoltage signatures. I have preserved all damaged items and provided photographic documentation to support this claim.
+Declarations
+I hereby confirm the following statements regarding this claim:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

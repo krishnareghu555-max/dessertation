@@ -1,0 +1,17 @@
+Invoice No. F260000636
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Material €211.12, Labor €52.10, Disposal €36.78  ... €300.00
+  - Apple MacBook Pro 14-inch M2 Laptop (Electronic devices): Replacement item value  ... €2,401.90
+  - Solid oak 6-seater dining table (Household contents): Material €1,183.41, Labor €340.07, Disposal €174.52  ... €1,698.00
+  - Grey cotton-linen blend duvet cover set (Household contents): Material €526.49, Labor €169.28, Disposal €89.93  ... €785.70
+
+Subtotal: €8,458.24
+VAT 20%: €1,691.65
+Total: €10,149.89

@@ -1,0 +1,17 @@
+Invoice No. F260002269
+Supplier: SYN-Contractor-61095
+Address: 156 SYN-Street-61095, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 061094
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Tufted linen armchair (Household contents): Material €1,538.27, Labor €233.77, Disposal €96.82  ... €1,868.86
+  - Solid oak dining table (Household contents): Material €1,076.60, Labor €245.05, Disposal €71.85  ... €1,393.50
+  - Woven wool hallway runner (Household contents): Material €612.81, Labor €110.95, Disposal €76.24  ... €800.00
+  - Ceramic floor vase (Household contents): Replacement item value  ... €7,517.18
+  - Cotton throw pillow set (Household contents): Material €139.11, Labor €30.69, Disposal €30.20  ... €200.00
+
+Subtotal: €11,779.54
+VAT 20%: €2,355.91
+Total: €14,135.45

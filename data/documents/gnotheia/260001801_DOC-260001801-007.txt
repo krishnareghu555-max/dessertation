@@ -1,0 +1,17 @@
+Invoice No. F260001801
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Solid oak rectangular dining table with turned legs (Household contents): Material €2,102.39, Labor €630.10, Disposal €153.34  ... €2,885.83
+  - Navy blue velvet upholstered armchair (Household contents): Replacement item value  ... €1,939.71
+  - Hand-woven wool area rug with geometric border (Household contents): Material €205.55, Labor €90.17, Disposal €54.28  ... €350.00
+  - Set of three glazed ceramic decorative vases (Household contents): Replacement item value  ... €13,200.40
+  - Light pine wooden bookcase with two doors (Household contents): Material €978.65, Labor €343.13, Disposal €86.68  ... €1,408.46
+
+Subtotal: €19,784.40
+VAT 20%: €3,956.88
+Total: €23,741.28

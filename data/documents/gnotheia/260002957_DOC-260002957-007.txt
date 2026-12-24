@@ -1,0 +1,16 @@
+Invoice No. F260002957
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Solid oak double wardrobe (Household contents): Replacement item value  ... €2,378.14
+  - Wool blend area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic decorative vases (Household contents): Replacement item value  ... €4,908.17
+  - Leather recliner armchair (Household contents): Replacement item value  ... €1,892.29
+
+Subtotal: €9,528.60
+VAT 20%: €1,905.72
+Total: €11,434.32

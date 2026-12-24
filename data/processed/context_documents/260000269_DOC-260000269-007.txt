@@ -1,0 +1,15 @@
+Invoice No. F260000269
+Supplier: SYN-Contractor-61095
+Address: 156 SYN-Street-61095, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 061094
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Interior plasterboard ceiling panels above chimney stack (House): Material €388.66, Labor €906.62, Disposal €204.72  ... €1,500.00
+  - Painted drywall wall surfaces adjacent to chimney breast (House): Material €2,940.22, Labor €4,950.21, Disposal €2,109.57  ... €10,000.00
+  - Solid timber floorboards in adjacent utility room (House): Material €2,870.64, Labor €3,384.07, Disposal €1,745.29  ... €8,000.00
+
+Subtotal: €19,500.00
+VAT 20%: €3,900.00
+Total: €23,400.00

@@ -1,0 +1,17 @@
+Invoice No. F260001706
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Kitchen interior plasterboard wall panel behind sink cabinet (Flat): Material €595.87, Labor €788.93, Disposal €115.20  ... €1,500.00
+  - Keratin-bonded laminate flooring section beneath wet wall area (Flat): Material €1,657.08, Labor €3,454.66, Disposal €888.26  ... €6,000.00
+  - Wooden MDF skirting board run along kitchen back wall (Flat): Material €1,809.47, Labor €3,438.36, Disposal €402.45  ... €5,650.28
+  - Bathroom ceiling plasterboard section adjacent to shared partition wall (Flat): Material €715.01, Labor €1,852.05, Disposal €597.63  ... €3,164.69
+  - Hallway drywall patch near electrical junction box cover (Flat): Material €380.84, Labor €885.31, Disposal €115.55  ... €1,381.70
+
+Subtotal: €17,696.67
+VAT 20%: €3,539.33
+Total: €21,236.00

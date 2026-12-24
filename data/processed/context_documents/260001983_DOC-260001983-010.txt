@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-WEA-2026-0706-001
+REPORT DATE: 2026-07-06
+EVENT DATE: 2026-07-06
+LOCATION OF INTEREST: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document provides a technical assessment of atmospheric conditions recorded on 2026-07-06 within the vicinity of the specified location. Data has been compiled from the nearest operational ground-based meteorological observatory and corroborated via regional radar reflectivity analysis. The primary objective is to document the intensity, duration, and physical characteristics of the severe convective event that transpired during the afternoon hours.
+2. MONITORING STATION DATA
+Primary Data Source: SYN-STN-06 (SYN-City-06 Regional Observatory)
+Station Coordinates: 47.52° N, 18.98° E
+Elevation: 142 meters above sea level
+Distance from Location of Interest: 1.2 km
+3. METEOROLOGICAL OBSERVATIONS
+Between 13:30 and 15:15 local time, a highly organized supercell thunderstorm developed and passed directly over the monitoring sector. The following parameters were recorded at peak intensity (approximately 14:10):
+- Precipitation Rate: 48.5 mm/hour (total accumulated rainfall: 38.2 mm during the event window).
+- Wind Velocity: Sustained winds of 52 km/h with peak gusts reaching 94 km/h from the southwest quadrant.
+- Hail Characteristics: Significant hail fall was recorded. Maximum hailstone diameter measured at the station was 55 mm. The hail event lasted for a continuous period of 16 minutes. Radar reflectivity values exceeded 65 dBZ, indicating dense precipitation cores and large hydrometeors.
+- Atmospheric Pressure: A rapid pressure drop of 3.4 hPa was recorded in the 15 minutes preceding the onset of severe weather.
+4. SEVERITY CLASSIFICATION
+Based on the recorded parameters, this event is classified as a Class 4 Severe Convective Storm under the NHMI Standardized Severity Scale. The hail index (H) was calculated at 4.2, indicating a high probability of physical impact damage to exposed structures and surfaces. The combination of large-diameter hail and high-velocity wind gusts confirms a high-energy atmospheric discharge event.
+5. HYDROLOGICAL ASSESSMENT
+Surface runoff was observed due to the high precipitation intensity exceeding local soil infiltration rates. However, no fluvial flooding, riverine overflow, or groundwater inundation was recorded in the immediate area. The hydrological impact was limited to localized surface saturation and temporary drainage channel loading.
+6. TECHNICAL CONCLUSION
+The meteorological data confirms that the location experienced a severe, localized thunderstorm characterized by intense rainfall and large-diameter hail accumulation. The physical parameters recorded are consistent with events capable of causing structural and surface-level impact damage. This report serves as an independent technical record of the atmospheric conditions.
+AUTHORIZED SIGNATORY:
+Dr. Jan Novák
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

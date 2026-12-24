@@ -1,0 +1,18 @@
+Invoice No. F260002239
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Samsung Neo QLED QN90B 65-inch Smart TV (Electronic devices): Replacement item value  ... €3,498.04
+  - Apple MacBook Pro 16-inch M2 Max laptop (Electronic devices): Material €1,616.38, Labor €128.21, Disposal €283.44  ... €2,028.03
+  - Sony PlayStation 5 Digital Edition gaming console (Electronic devices): Replacement item value  ... €678.89
+  - LG OLED CX 55-inch Television (Electronic devices): Replacement item value  ... €1,693.04
+  - Netgear Nighthawk RAX50 Wi-Fi Router (Electronic devices): Replacement item value  ... €543.91
+  - Household contents (Household contents): Material €1,001.42, Labor €288.66, Disposal €215.96  ... €1,506.04
+
+Subtotal: €9,947.95
+VAT 20%: €1,989.59
+Total: €11,937.54

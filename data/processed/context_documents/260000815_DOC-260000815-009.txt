@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-15
+- Policy ID: PZ-PBI-000000016
+- Claim ID: 260000815
+- Date of loss: 2026-08-30
+- Date reported: 2026-09-01
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to House
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+- Contact phone: SYN-Phone+884 18 000018
+- Contact IBAN: VLT00 0000 0000 0000 0000 19
+Damaged items
+- Main l Consumer Unit Enclosure (House / Overvoltage): REPLACEMENT  Estimated cost: €900
+- Fixed Copper Cable Run (Kitchen Circuit) (House / Overvoltage): REPAIR  Estimated cost: €19500
+- Residual Current Device (RCD) Breaker Module (House / Overvoltage): REPLACEMENT  Estimated cost: €7000
+- Surface-Mounted Double Socket Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €130
+- Built-In Floor Heating Control Thermostat (House / Overvoltage): REPLACEMENT  Estimated cost: €10000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+As the owner of the property at 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country, I am reporting damage following a loss on August 30, 2026. During a severe summer thunderstorm, lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously. This overvoltage critically damaged the building's fixed electrical infrastructure. The main consumer unit and RCD breaker in the hallway were destroyed by arcing. In the kitchen, a fixed copper cable run melted. A double socket in the living room was burnt, and the floor heating thermostat in the bathroom was fried. I confirm immediate mitigating action by disconnecting the affected equipment and arranging a professional assessment.

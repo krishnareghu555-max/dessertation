@@ -1,0 +1,16 @@
+Invoice No. F260001563
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Beige linen-upholstered wingback armchair (Household contents): Material €1,390.71, Labor €303.74, Disposal €154.64  ... €1,849.09
+  - Solid oak freestanding bookcase (Household contents): Material €627.06, Labor €155.54, Disposal €119.20  ... €901.80
+  - Woven jute hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Teak rectangular coffee table (Household contents): Material €308.04, Labor €128.55, Disposal €30.25  ... €466.84
+
+Subtotal: €3,567.73
+VAT 20%: €713.55
+Total: €4,281.28

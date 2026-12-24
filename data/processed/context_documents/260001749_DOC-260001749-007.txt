@@ -1,0 +1,17 @@
+Invoice No. F260001749
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Suspended Ceiling Cavity Mineral Wool Insulation Batt (Flat): Replacement item value  ... €6,000.00
+  - Gypsum Plasterboard Ceiling Lining Sheet (Flat): Material €1,593.86, Labor €3,015.83, Disposal €1,390.31  ... €6,000.00
+  - External Wall Cavity Rockwool Insulation Slab (Flat): Replacement item value  ... €6,000.00
+  - Expansion Joint Cover Plate Assembly (Flat): Material €1,776.66, Labor €2,485.52, Disposal €737.82  ... €5,000.00
+  - Timber Roof Joist End Bearing Block (Flat): Material €1,222.99, Labor €3,010.57, Disposal €766.44  ... €5,000.00
+
+Subtotal: €28,000.00
+VAT 20%: €5,600.00
+Total: €33,600.00

@@ -1,0 +1,64 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF ATMOSPHERIC PHYSICS AND SEVERE WEATHER MONITORING
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0719-LT-SYN01
+DATE OF ISSUANCE: 2026-07-19
+TIME OF ISSUANCE: 18:30 SYN Standard Time
+SUBJECT: Analysis of Severe Convective Storm and Lightning Activity – July 19, 2026
+1. EXECUTIVE SUMMARY
+This report provides a technical assessment of the meteorological and hydrological conditions observed on July 19, 2026, within the jurisdiction of the National Hydrometeorological Institute (NHMI). The analysis focuses on a severe localized thunderstorm event characterized by intense precipitation, high-velocity wind gusts, and significant electrical discharge activity. The data presented herein is derived from the NHMI’s national network of automated weather stations, lightning mapping systems, and Doppler radar surveillance. This document serves as the official record of atmospheric conditions relevant to the specified location and timeframe.
+2. LOCATION AND STATION IDENTIFICATION
+The subject of this meteorological analysis is the area surrounding the coordinates corresponding to the residential zone identified as:
+Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Primary Monitoring Station:
+Station ID: SYN-MET-04-53 (Synthetic Grid Sector 04)
+Station Type: Automated Synoptic Station with Lightning Detection Array
+Elevation: 215 meters above sea level
+Secondary Reference Stations:
+Station ID: SYN-MET-05-12 (Upstream Radar Site)
+Station ID: SYN-MET-03-88 (Regional Pressure Reference)
+3. METEOROLOGICAL OBSERVATIONS AND DATA LOG
+Between 14:00 and 18:00 on July 19, 2026, the region experienced the rapid development of a severe convective system. The following parameters were recorded by the primary monitoring station (SYN-MET-04-53) and corroborated by regional radar data.
+A. Atmospheric Pressure Trends
+Prior to the onset of the storm, a distinct drop in barometric pressure was recorded. At 15:30, pressure stood at 1012 hPa. By 16:00, pressure had fallen rapidly to 1004 hPa, indicating the approach of a low-pressure core associated with the convective cell. A pressure trough was maintained throughout the peak activity period.
+B. Precipitation Intensity
+Heavy rainfall commenced at approximately 16:15. The precipitation was classified as convective in nature, with high intensity and short duration.
+- Peak Intensity: 55 mm/hour recorded between 16:30 and 16:45.
+- Accumulation: Total precipitation accumulation for the hour reached 42 mm.
+- Type: Stratiform and shower rain, transitioning to torrential downpour during the peak phase.
+C. Wind Velocity and Direction
+The storm was accompanied by strong gusty winds typical of mature cumulonimbus outflows.
+- Sustained Wind Speed: 35 km/h (South-West quadrant).
+- Peak Gusts: Maximum recorded gusts reached 92 km/h at 16:40.
+- Directional Shear: Significant wind shear was detected at the lower levels of the atmosphere, contributing to the instability of the storm cell.
+4. LIGHTNING ACTIVITY AND ELECTRICAL HAZARD ASSESSMENT
+The most critical component of this event was the electrical activity associated with the thunderstorm. The NHMI Lightning Mapping Network (LMN) recorded a high density of discharges in the immediate vicinity of the reporting location.
+A. Discharge Statistics
+- Total Strikes (Radius 5km): 145 strikes detected between 16:00 and 17:30.
+- Peak Activity Window: 16:30 – 16:50.
+- Strike Density: Approximately 120 strikes per square kilometer during the peak window.
+B. Strike Classification
+Analysis of the waveform data indicates a high prevalence of Cloud-to-Ground (CG) discharges.
+- Positive Polarity (CG+): 15% of total strikes. These are particularly high-energy events capable of inducing significant electromagnetic fields over large distances.
+- Negative Polarity (CG-): 85% of total strikes.
+C. Proximity Analysis
+At 16:45, a cluster of high-intensity strikes was recorded within a radius of 800 meters from the primary monitoring station (SYN-MET-04-53). The proximity of these discharges generated a rapid rise in the local electric field intensity.
+5. TECHNICAL ANALYSIS OF ENVIRONMENTAL IMPACT
+Based on the recorded meteorological data, the atmospheric conditions created a high-risk environment for electrical infrastructure and sensitive electronic equipment.
+The combination of frequent close-range lightning strikes and the resulting electromagnetic pulse (EMP) effects suggests the presence of significant transient overvoltages in the local power distribution network. When a lightning strike occurs in close proximity to overhead power lines or grounding systems, it induces a voltage surge that can travel through the electrical grid.
+The recorded parameters—specifically the high density of Cloud-to-Ground strikes and the peak gusts of 92 km/h—are consistent with the physical mechanisms required to generate destructive overvoltage events in residential electrical systems. The rapid fluctuation in atmospheric pressure and the intensity of the electrical field support the conclusion that the environment was conducive to the failure of sensitive electronic components due to external surge induction.
+6. EVENT CLASSIFICATION AND SEVERITY RATING
+In accordance with the NHMI Severe Weather Classification Protocol, this event is categorized as follows:
+- Event Type: Severe Thunderstorm with High Electrical Hazard.
+- Severity Rating: Category 3 (High Risk).
+- Primary Hazard: Lightning Induced Surge / Overvoltage.
+- Secondary Hazards: High-velocity wind gusts, heavy precipitation.
+7. CONCLUSION
+The National Hydrometeorological Institute confirms that on July 19, 2026, at approximately 16:45, a severe thunderstorm with intense lightning activity occurred in the vicinity of 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country. The meteorological data, including precipitation rates, wind speeds, and lightning strike density, validates the presence of extreme atmospheric conditions capable of inducing significant electrical surges within local infrastructure.
+This report concludes the technical assessment of the weather event. Further analysis regarding specific infrastructure failures or property damage falls outside the scope of this meteorological mandate.
+AUTHORIZED SIGNATURE:
+Dr. E. Kováč
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Atmospheric Physics
+END OF REPORT

@@ -1,0 +1,18 @@
+Invoice No. F260000494
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Brown leather recliner chair (Household contents): Material €1,212.01, Labor €408.17, Disposal €188.01  ... €1,808.19
+  - White cotton duvet cover set (Household contents): Replacement item value  ... €733.03
+  - Solid oak dining table (Household contents): Material €1,061.00, Labor €324.73, Disposal €167.85  ... €1,553.58
+  - Patterned wool area rug (Household contents): Material €245.58, Labor €69.05, Disposal €35.37  ... €350.00
+  - Set of six ceramic dinner plates (Household contents): Material €104.38, Labor €34.33, Disposal €11.29  ... €150.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €670.52, Labor €882.83, Disposal €249.11  ... €1,802.46
+
+Subtotal: €6,397.26
+VAT 20%: €1,279.45
+Total: €7,676.71

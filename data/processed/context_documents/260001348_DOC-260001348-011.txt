@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001348
+Assessor: SYN-Inspector-52848
+Address: 900 SYN-Street-52848, SYN-City-08, KRP-32 01, SYN-Country
+Property Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Phone: SYN-Phone+884 47 052847
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED TV (Electronic devices): Replacement item value  --> €3,103.60
+  * Dell XPS 15 9520 Laptop (Electronic devices): Replacement item value  --> €2,170.43
+  * Sony PlayStation 5 Console (Electronic devices): Repair: materials €555.92, labor €159.76, disposal €26.84  --> €742.52
+  * Front-load washing hine (Household contents): Replacement item value  --> €1,939.38
+  * Double-door refrigerator (Household contents): Repair: materials €925.23, labor €376.26, disposal €48.83  --> €1,350.32
+
+Assessed total: €9,306.25
+VAT 20%: €1,861.25
+Total assessed: €11,167.50

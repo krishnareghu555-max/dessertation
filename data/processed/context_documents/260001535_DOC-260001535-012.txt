@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001535
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Main Electrical Distribution Board Assembly (House): Replacement item value  --> €1,485.00
+  * Hallway Wall Cavity Copper Wiring Run (House): Replacement item value  --> €704.00
+  * Load-Bearing Partition Wall Plaster Finish (House): Repair: materials €3,545.62, labor €5,131.72, disposal €1,222.66  --> €9,900.00
+  * Kitchen Wall Socket Outlet Box Assembly (House): Repair: materials €26.42, labor €45.22, disposal €13.36  --> €85.00
+  * Internal Timber Door Frame Structure (House): Repair: materials €507.00, labor €751.35, disposal €46.65  --> €1,305.00
+
+Assessed total: €13,479.00
+VAT 20%: €2,695.80
+Total assessed: €16,174.80

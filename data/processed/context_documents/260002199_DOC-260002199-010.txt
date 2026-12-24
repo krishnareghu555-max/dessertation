@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002199
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Bathroom floor screed substrate (Flat): Repair: materials €1,944.88, labor €4,667.07, disposal €888.05  --> €7,500.00
+  * Master bedroom ceiling plasterboard panel (Flat): Repair: materials €408.96, labor €743.10, disposal €182.94  --> €1,335.00
+  * Fixed copper drain pipe joint (Flat): Replacement item value  --> €264.00
+  * Timber skirting board run (Flat): Repair: materials €57.34, labor €75.43, disposal €17.23  --> €150.00
+  * Internal door frame jamb (Flat): Repair: materials €189.17, labor €395.78, disposal €165.05  --> €750.00
+
+Assessed total: €9,999.00
+VAT 20%: €1,999.80
+Total assessed: €11,998.80

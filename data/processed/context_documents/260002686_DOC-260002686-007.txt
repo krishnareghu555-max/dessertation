@@ -1,0 +1,15 @@
+Invoice No. F260002686
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Water-Saturated Gypsum Board Ceilings (Flat): Material €1,222.79, Labor €3,357.80, Disposal €1,419.41  ... €6,000.00
+  - Blistered Interior Drywall Paint Finish (Flat): Material €1,044.78, Labor €2,011.90, Disposal €943.32  ... €4,000.00
+  - Warped Engineered Wooden Flooring (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €15,000.00
+VAT 20%: €3,000.00
+Total: €18,000.00

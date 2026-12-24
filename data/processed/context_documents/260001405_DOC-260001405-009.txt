@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001405
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Samsung QN90A Neo QLED 65-inch Smart Television (Electronic devices): Replacement item value  --> €2,817.96
+  * Dell Inspiron 3891 Desktop Computer Tower (Electronic devices): Replacement item value  --> €2,336.00
+  * TP-Link Archer AX73 Dual-Band Gigabit Wireless Router (Electronic devices): Replacement item value  --> €516.50
+  * Sony PlayStation 5 Standard Edition Disc Drive Model (Electronic devices): Replacement item value  --> €631.27
+  * Apple Watch Series 8 GPS + Cellular Aluminum Case (Electronic devices): Replacement item value  --> €3,329.14
+  * Front-loading automatic washing hine with stainless steel drum (Household contents): Repair: materials €1,262.00, labor €197.19, disposal €180.89  --> €1,640.08
+  * Three-seater grey linen upholstered sofa (Household contents): Repair: materials €677.06, labor €234.46, disposal €116.44  --> €1,027.96
+
+Assessed total: €12,298.91
+VAT 20%: €2,459.78
+Total assessed: €14,758.69

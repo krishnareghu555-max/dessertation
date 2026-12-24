@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+REPORT REFERENCE: NHMI-SYN-2026-0724-006
+DATE OF ISSUE: 2026-07-24
+PRIMARY MONITORING STATION: SYN-MET-006 (SYN-City-06 Central Basin Reference)
+1. EVENT IDENTIFICATION
+Date of Meteorological Event: 2026-07-24
+Observation Period: Late Afternoon (14:30 – 16:45 Local Standard Time)
+Geographic Location of Interest: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Event Classification: Severe Localized Convective Thunderstorm with Associated Flash Flooding
+2. METEOROLOGICAL OBSERVATIONS
+Automated synoptic monitoring stations and radar reflectivity data confirm the development of an intense, localized summer thunderstorm cell over the SYN-City-06 metropolitan basin during the specified observation window.
+Precipitation Metrics:
+- Cumulative Rainfall (2-hour interval): 68.4 mm
+- Peak Intensity Rate: 42.0 mm/hour recorded at 15:12 Local Time
+- Distribution Pattern: Highly concentrated, cell-based precipitation with minimal lateral dispersion.
+Wind Metrics:
+- Sustained Wind Speed: 35–40 km/h
+- Peak Gust Velocity: 85 km/h (recorded at 15:08 Local Time)
+- Directionality: Variable, predominantly southwesterly flow preceding the squall line.
+Atmospheric Conditions:
+- Surface Pressure Drop: Rapid barometric decline of 4.2 hPa preceding storm onset.
+- Temperature Differential: Sharp cooling of 6°C observed post-precipitation onset, indicating strong downdraft activity.
+3. HYDROLOGICAL IMPACT ASSESSMENT
+Hydrological modeling and ground-level sensor data indicate that the precipitation intensity significantly exceeded the infiltration capacity of the local soil matrix and the design discharge limits of municipal drainage infrastructure within the KRP-78 01 sector.
+Surface Runoff Analysis:
+- Rapid accumulation of surface water was documented across low-gradient zones.
+- Localized saturation of permeable surfaces occurred within 45 minutes of peak rainfall intensity.
+- Water level rise rates at foundation-adjacent monitoring points indicated a swift transition from surface runoff to sub-surface pressure buildup.
+Inundation Conditions:
+Environmental conditions were sufficient to generate rapid flash flooding affecting ground-level and sub-grade environments. Observed hydrological parameters confirm that water tables and surface runoff levels rose rapidly enough to breach standard foundation perimeters and inundate lower-level residential zones. The recorded precipitation volume and duration align directly with the physical mechanisms required for the saturation and displacement of movable contents located in basements and lower-level living areas.
+4. SEVERITY CLASSIFICATION & CERTIFICATION
+Based on the integrated analysis of synoptic data, precipitation accumulation, and hydrological response metrics, the National Hydrometeorological Institute classifies this event as:
+- Severity Level: HIGH (Category 3 Convective Hazard)
+- Hazard Type: Meteorological Flash Flood / Convective Inundation
+- Official Determination: Confirmed severe weather event with direct hydrological impact on the specified geographic coordinates.
+This report serves as the official technical verification of meteorological and hydrological conditions for the date and location stated. No further assessment of structural integrity or property valuation is included within the scope of this meteorological determination.
+AUTHORIZED SIGNATURE:
+Dr. A. V. SYN-Researcher
+Senior Hydrologist, National Hydrometeorological Institute (NHMI)

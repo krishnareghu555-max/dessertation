@@ -1,0 +1,17 @@
+Invoice No. F260001595
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Basement North Retaining Wall (House): Material €2,175.20, Labor €6,423.99, Disposal €1,400.81  ... €10,000.00
+  - Ground Floor Concrete Slab (House): Material €2,752.82, Labor €6,960.81, Disposal €2,286.37  ... €12,000.00
+  - Exterior Foundation Drainage Network (House): Replacement item value  ... €8,000.00
+  - Internal Basement Wall Rendering (House): Material €3,547.27, Labor €5,505.27, Disposal €947.46  ... €10,000.00
+  - Basement Fixed Window Frames (House): Material €664.29, Labor €1,009.82, Disposal €325.89  ... €2,000.00
+
+Subtotal: €42,000.00
+VAT 20%: €8,400.00
+Total: €50,400.00

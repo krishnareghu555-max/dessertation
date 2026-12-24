@@ -1,0 +1,18 @@
+Invoice No. F260002994
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - LG OLED65C2 65-inch OLED Television (Electronic devices): Replacement item value  ... €3,248.84
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  ... €699.48
+  - Apple MacBook Pro 14-inch (M3 Chip) (Electronic devices): Replacement item value  ... €2,285.57
+  - Samsung Galaxy Watch 5 (Electronic devices): Replacement item value  ... €4,635.11
+  - Sonos Arc Smart Soundbar (Electronic devices): Replacement item value  ... €594.90
+  - TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  ... €565.00
+
+Subtotal: €12,028.90
+VAT 20%: €2,405.78
+Total: €14,434.68

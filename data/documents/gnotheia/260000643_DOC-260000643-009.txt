@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0716-SYN06
+DATE OF ISSUE: 2026-07-16
+REPORTING AUTHORITY: National Hydrometeorological Institute, Division of Convective Analysis
+SUBJECT: Technical Assessment of Meteorological Conditions and Precipitation Dynamics
+1. EVENT IDENTIFICATION AND GEOLOCATION
+Primary Observation Site: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Reporting Station: SYN-06-PRIM (SYN-City-06 Central Observatory)
+Auxiliary Micro-Sensor: SYN-06-LOC-46 (Proximity Node)
+Event Classification: Severe Localized Convective Precipitation Event
+Observation Window: 2026-07-16, 14:30–17:45 Local Standard Time
+2. METEOROLOGICAL SUMMARY
+On the specified date, the region experienced intense convective activity consistent with severe summer thunderstorm climatology. Synoptic analysis confirms a rapidly destabilizing atmospheric column characterized by elevated convective available potential energy (CAPE) values exceeding 2,400 J/kg. A stationary frontal boundary interacting with localized thermal uplift triggered the development of mature cumulonimbus formations directly over the observation sector.
+3. PRECIPITATION AND WIND DYNAMICS
+Quantitative precipitation data recorded by the primary station and auxiliary micro-sensor indicate extreme rainfall intensity. Total accumulated precipitation over the 90-minute peak period reached 48.6 millimeters. Peak rainfall intensity was measured at 22.4 mm/hour between 15:15 and 15:45, significantly exceeding the standard urban drainage design threshold for the designated zone.
+Concurrent wind measurements recorded sustained velocities of 45 km/h with peak gusts reaching 88 km/h from the south-westerly quadrant. These wind vectors exerted significant hydrodynamic pressure on vertical architectural surfaces, contributing to the lateral displacement of precipitation against exterior wall junctions. Barometric pressure exhibited a rapid decline from 1004 hPa to 996 hPa immediately preceding the onset of peak precipitation.
+4. HYDROLOGICAL ORIGIN ANALYSIS
+Hydrological monitoring confirms the exclusive atmospheric origin of the water intrusion. Piezometric sensors within the local subsurface grid recorded stable groundwater levels, with no detectable rise in the water table or hydrostatic pressure anomalies. Surface saturation was driven entirely by direct meteorological input. No evidence of subsurface saturation, aquifer upwelling, or groundwater-driven inundation was detected. The infiltration mechanism is attributed to the failure of surface drainage capacity under extreme convective loading, resulting in localized surface water accumulation at architectural junctions.
+5. SEVERITY CLASSIFICATION
+Based on the NHMI Convective Severity Index, this event is classified as Level 4 (Severe). Parameters indicate a high-probability scenario for surface water ingress at vulnerable building envelopes due to the combination of extreme precipitation intensity and wind-driven rain dynamics.
+6. CONCLUSION
+The recorded meteorological and hydrological data substantiate the occurrence of a severe atmospheric precipitation event. The hydrological profile confirms that water accumulation was caused by direct rainfall and wind-driven dynamics, with no contribution from rising groundwater or subsurface hydrostatic pressure.
+Authorized Signature:
+Dr. A. V. SYN
+Senior Meteorologist, Convective Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-City-06, SYN-Country

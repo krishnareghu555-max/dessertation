@@ -1,0 +1,14 @@
+Invoice No. F260000594
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - furnishings and textiles (Household contents): Material €1,307.61, Labor €403.84, Disposal €149.53  ... €1,860.98
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €678.83, Labor €891.99, Disposal €382.02  ... €1,952.84
+
+Subtotal: €3,813.82
+VAT 20%: €762.76
+Total: €4,576.58

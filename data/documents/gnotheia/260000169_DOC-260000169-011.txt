@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000169
+Assessor: SYN-Inspector-66688
+Address: 754 SYN-Street-66688, SYN-City-08, KRP-12 01, SYN-Country
+Property Address: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+Phone: SYN-Phone+884 87 066687
+Calculation Date: 2026-02-18
+
+Damage assessment:
+  * Engineered Softwood Roof Truss Framework (Outbuilding): Replacement item value  --> €7,760.00
+  * Interlocking Fiberglass Asphalt Roof Shingles (Outbuilding): Replacement item value  --> €7,440.00
+  * Load-Bearing Red Brick Masonry Walls (Outbuilding): Repair: materials €832.24, labor €1,621.88, disposal €307.61  --> €2,761.73
+  * Reinforced Concrete Foundation Slab (Outbuilding): Repair: materials €333.52, labor €653.77, disposal €174.13  --> €1,161.42
+  * Galvanized Steel Roller-Shutter Door Mechanism (Outbuilding): Repair: materials €211.35, labor €297.56, disposal €79.09  --> €588.00
+
+Assessed total: €19,711.15
+VAT 20%: €3,942.23
+Total assessed: €23,653.38

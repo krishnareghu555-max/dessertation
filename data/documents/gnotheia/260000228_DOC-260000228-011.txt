@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000228
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Bathroom Porcelain Tile Flooring Assembly (Flat): Repair: materials €1,264.92, labor €2,273.70, disposal €961.38  --> €4,500.00
+  * Gypsum Plasterboard Interior Wall Lining (Flat): Replacement item value  --> €5,460.00
+  * Painted Pine Skirting Board Molding (Flat): Repair: materials €56.99, labor €91.00, disposal €38.01  --> €186.00
+  * Solid Timber Internal Door Frame (Flat): Repair: materials €234.83, labor €390.61, disposal €124.56  --> €750.00
+  * Waterproof Laminate Subfloor Panels (Flat): Repair: materials €360.69, labor €747.00, disposal €292.31  --> €1,400.00
+
+Assessed total: €12,296.00
+VAT 20%: €2,459.20
+Total assessed: €14,755.20

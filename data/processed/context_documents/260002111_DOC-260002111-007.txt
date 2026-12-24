@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-11
+- Policy ID: PZ-PHI-000000012
+- Claim ID: 260002111
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-05
+- Risk: Glass Damage
+- Cause of loss: Elevator mirror glass broken in apartment building
+- Loss summary: Damage to Household contents
+- Damage description: Elevator mirror glass broken in apartment building
+- Contact address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+- Contact phone: SYN-Phone+884 14 000014
+- Contact IBAN: VLT00 0000 0000 0000 0000 15
+Damaged items
+- Solid oak hallway console table (Household contents / Glass Damage): REPAIR  Estimated cost: €800
+- Navy blue velvet upholstered armchair (Household contents / Glass Damage): REPAIR  Estimated cost: €2000
+- Large ceramic floor vase (Household contents / Glass Damage): REPLACEMENT  Estimated cost: €13000
+- Hand-woven wool area rug (Household contents / Glass Damage): REPAIR  Estimated cost: €400
+Incident details
+- Property occupied: True
+- Mitigation: Covered the opening to keep weather out
+Claimant narrative
+Claimant Narrative:
+I am reporting damage to my household contents at 14 SYN-Street-14. On the afternoon of Monday, August 3, 2026, the elevator mirror glass broke in our building, sending shards into my hallway. My solid oak console table was gouged, the navy armchair slashed, the ceramic vase shattered, and the wool rug punctured. I immediately covered the opening to prevent weather entry.
+Declarations:
+- The damaged household contents are owned by me for private residential use.
+- There have been no material increases in risk or change of property use.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved damaged items.

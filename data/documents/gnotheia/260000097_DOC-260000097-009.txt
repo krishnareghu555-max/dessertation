@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC DATA REPORT
+REFERENCE: NHMI-2026-0722-SYN10-EV01
+REPORT DATE: 2026-07-22
+SUBJECT: Atmospheric Conditions and Severe Weather Event Analysis
+LOCATION OF INTEREST: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+MONITORING STATION ID: SYN-MET-10-01 (Primary Regional Observatory)
+EXECUTIVE SUMMARY:
+On 2026-07-22, the NHMI monitoring network recorded the development and passage of a severe convective thunderstorm complex over the KRP-96 administrative zone. This report details the quantitative meteorological parameters, electrical activity metrics, and atmospheric instability indices measured during the event window between 15:00 and 18:30 local time. The data confirms a high-intensity electrical hazard event consistent with severe summer convective patterns.
+METEOROLOGICAL OBSERVATIONS AND MEASUREMENTS:
+Radar and surface station data from SYN-MET-10-01 indicate a rapid intensification of the storm cell at approximately 15:45. The following peak parameters were recorded within a 5-kilometer radius of the designated coordinates:
+- Maximum Sustained Wind Speed: 68 km/h
+- Peak Gust Velocity: 94 km/h (recorded at 16:12)
+- Total Precipitation Accumulation: 48.5 mm over 90 minutes
+- Atmospheric Pressure: Dropped from 1012 hPa to 1004 hPa within 60 minutes
+- Ambient Temperature: Decreased from 29°C to 23°C during cell passage
+- Relative Humidity: Peaked at 96%
+ELECTRICAL ACTIVITY AND LIGHTNING METRICS:
+The primary hazard characteristic of this event was extreme electrical discharge. The NHMI lightning detection array registered the following:
+- Cloud-to-Ground (CG) Flashes: 1,450 events within a 15-kilometer radius
+- Intra-Cloud (IC) Discharges: 3,200 events
+- Strike Density: 12 direct ground strikes recorded within 500 meters of the target grid sector
+- Electromagnetic Field Intensity: Exceeded 500 kV/m threshold at multiple monitoring points, indicating high potential for induced transient overvoltages in low-voltage distribution networks.
+SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT:
+Based on the recorded parameters, the event is classified under the NHMI Standard as a Category III Severe Convective Storm with Level IV Electrical Hazard. The combination of high strike density, rapid pressure drop, and elevated electromagnetic field intensity creates conditions where induced surges in electrical infrastructure are meteorologically probable. The atmospheric instability index (CAPE) reached 2,400 J/kg prior to cell dissipation, supporting the observed violent convective behavior.
+CONCLUSION:
+The meteorological data confirms that on 2026-07-22, the location at 100 SYN-Street-100 was subjected to a severe thunderstorm event characterized by intense lightning activity and high electromagnetic stress. These conditions are consistent with the physical mechanisms required to generate significant overvoltage transients in local power distribution systems.
+AUTHORIZED BY:
+Dr. SYN-Principal-Meteorologist
+Chief of Operations, National Hydrometeorological Institute (NHMI)
+OFFICIAL SEAL: NHMI-AUTH-2026-0722

@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-83
+- Policy ID: PZ-PBI-000000084
+- Claim ID: 260001283
+- Date of loss: 2026-07-29
+- Date reported: 2026-07-31
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Contact address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+- Contact phone: SYN-Phone+884 86 000086
+- Contact IBAN: VLT00 0000 0000 0000 0000 87
+Damaged items
+- Main Electrical Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Elevator Frequency Inverter Drive (House / Overvoltage): REPLACEMENT  Estimated cost: €4500
+- Elevator Motor Contactor Assembly (House / Overvoltage): REPAIR  Estimated cost: €7000
+- Vertical Power Feeder Cabling Run (House / Overvoltage): REPAIR  Estimated cost: €4500
+- Hallway Emergency Lighting Control Panel (House / Overvoltage): REPLACEMENT  Estimated cost: €900
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-5 SYN-Family-83, and I am submitting this claim under policy number PZ-PBI-000000084 regarding loss reference 260001283. The incident occurred on July 29, 2026, at my residential property located at 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country. On that Wednesday afternoon, while the house was fully occupied, a severe summer thunderstorm brought intense cloud-to-ground lightning strikes directly to our vicinity. This atmospheric event triggered a massive electrical surge that resulted in lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards.
+The surge immediately impacted several fixed building components and hardwired installations. In the basement utility closet, the main electrical distribution board suffered immediate thermal failure, leaving busbars fused and relays heavily charred. Inside the technical equipment room next to the elevator shaft, the frequency inverter drive was completely destroyed with ruptured capacitors and burnt circuitry. The elevator motor contactor assembly in the machine room was similarly ruined, with its copper contacts welded solid from the intense arc flash. Furthermore, vertical power feeder cabling running through the stairwell wall conduit melted and carbonized, and the hallway emergency lighting control panel mounted on the upper corridor ceiling was short-circuited and burnt out beyond repair.
+A certified building electrician performed post-incident diagnostics and confirmed distinct lightning-induced overvoltage signatures across the infrastructure. We respectfully dispute the utility company’s claim of a general grid malfunction, as well as any suggestion that this damage stemmed from faulty internal wiring, neglected maintenance, or intentional human interference. To prevent further harm, we took immediate mitigating action by disconnecting all affected equipment from the power supply.
+I hereby declare that this building and its premises are owned by me and are used strictly for residential purposes as specified in the policy. There have been no material increases in risk, no changes in property use, and no periods of long-term unoccupancy. I fully allow inspection and have preserved the damaged items along with providing clear photo documentation prior to any permanent repairs. Please direct any inquiries to my phone number SYN-Phone+884 86 000086, and process any settlements using my IBAN VLT00 0000 0000 0000 0000 87. This claim covers only the building infrastructure damaged by this specific overvoltage event.

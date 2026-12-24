@@ -1,0 +1,15 @@
+Invoice No. F260001876
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Soft furnishings and textiles (Household contents): Replacement item value  ... €1,827.90
+  - Decorative home accessories (Household contents): Material €1,230.41, Labor €440.02, Disposal €259.70  ... €1,930.13
+  - Kitchenware and crockery (Household contents): Replacement item value  ... €1,934.49
+
+Subtotal: €5,692.52
+VAT 20%: €1,138.50
+Total: €6,831.02

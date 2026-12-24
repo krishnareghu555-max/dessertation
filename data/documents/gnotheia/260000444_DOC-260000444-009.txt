@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-44
+- Policy ID: PZ-PBI-000000045
+- Claim ID: 260000444
+- Date of loss: 2026-07-30
+- Date reported: 2026-08-01
+- Risk: Fire
+- Cause of loss: House fire where fire safety regulation violations were found, resulting in reduced payout
+- Loss summary: Damage to House
+- Damage description: House fire where fire safety regulation violations were found
+- Contact address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+- Contact phone: SYN-Phone+884 47 000047
+- Contact IBAN: VLT00 0000 0000 0000 0000 48
+Damaged items
+- Primary Structural Timber Frame (House / Fire): REPLACEMENT  Estimated cost: €8000
+- Exterior Load-Bearing Brickwork (House / Fire): REPAIR  Estimated cost: €5500
+- Roof Decking Sheathing (House / Fire): REPLACEMENT  Estimated cost: €15000
+- Fixed Internal Partition Walls (House / Fire): REPLACEMENT  Estimated cost: €8000
+- Embedded Building Electrical Conduits (House / Fire): REPLACEMENT  Estimated cost: €8000
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+Claimant Details:
+I am SYN-Given-18 SYN-Family-44, the policyholder for the residential property located at 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country. I am submitting claim 260000444 under policy number PZ-PBI-000000045 regarding a loss event that occurred on Thursday, July 30, 2026.
+Incident Overview:
+At the time of the incident, the property was fully occupied and maintained in a reasonable state of repair. During the late afternoon, under hot and dry summer conditions with low humidity, a severe fire broke out at the residence. The fire originated from a short-circuit within the building’s fixed electrical wiring system, which rapidly ignited surrounding materials and spread throughout the structure.
+Damage Description:
+The fire caused extensive structural damage, rendering the property uninhabitable and requiring full reconstruction. The primary structural timber frame, including the main vertical and horizontal load-bearing wooden beams on the ground and first floors, was burned and completely destroyed by extreme heat. The exterior load-bearing brickwork suffered severe thermal shock and extensive cracking, compromising the stability of the external facade. Additionally, the wooden roof decking sheathing forming the base layer of the roof was entirely consumed by flames spreading from the attic space. Inside the living areas, the fixed internal partition walls were engulfed in smoke and flame, becoming structurally unsound. The embedded building electrical conduits running through the cavity walls also melted and deformed under the high temperatures.
+Mitigation Actions:
+Upon discovering the fire, immediate action was taken to extinguish the flames and secure the area. We made the site safe and took steps to secure the property against further damage.
+Contact Information:
+For correspondence regarding this claim, please contact me at SYN-Phone+884 47 000047 or use the bank account VLT00 0000 0000 0000 0000 48.
+Declarations:
+I confirm the following statements regarding this claim: The building and premises are owned by me as the policyholder. The insured location is used primarily for its intended residential purpose as specified in the policy. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection of the property and have preserved the damaged items and provided photographic documentation prior to any permanent repairs.

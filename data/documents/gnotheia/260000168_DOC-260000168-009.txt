@@ -1,0 +1,38 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-68
+- Claim ID: 260000168
+- Date of loss: 2026-08-23
+- Date reported: 2026-08-24
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+- Contact phone: SYN-Phone+884 71 000071
+- Contact IBAN: VLT00 0000 0000 0000 0000 72
+Damaged items
+- Main Electrical Distribution Board Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- Primary Copper Service Entrance Cable (House / Overvoltage): REPAIR  Estimated cost: €7500
+- Fixed Internal Wiring Conduit System (Kitchen Circuit) (House / Overvoltage): REPLACEMENT  Estimated cost: €800
+- Hardwired Wall Outlet Receptacle Units (Set of 5) (House / Overvoltage): REPLACEMENT  Estimated cost: €90
+- Ground Fault Protection Relay Module (House / Overvoltage): REPLACEMENT  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Claimant Information
+My name is SYN-Given-16 SYN-Family-68, and I am the policyholder submitting this claim regarding the residential property located at 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country. I can be reached via telephone at SYN-Phone+884 71 000071. For any reimbursement or settlement processing, please utilize the bank account associated with the IBAN VLT00 0000 0000 0000 0000 72. Please note that I am currently unable to locate my physical policy documents and therefore do not have the specific policy number available to provide at this moment; however, I confirm that I hold valid coverage for this dwelling.
+Incident Description
+On the afternoon of Sunday, August 23, 2026, our home was occupied when a severe summer thunderstorm struck the area. This weather event resulted in a direct lightning strike that induced a massive overvoltage surge into the property’s electrical infrastructure. The primary cause of the loss was this lightning overvoltage, which immediately damaged the main electrical entrance panel and distribution board. The surge propagated through the structure, causing significant building damage to fixed electrical components.
+In the hallway utility closet, the main electrical distribution board assembly was destroyed; the central enclosure containing control relays and busbars was completely fused and charred black from the high-voltage spike. Simultaneously, the ground fault protection relay module housed within that same enclosure was short-circuited and deeply scorched. The surge also heavily damaged the primary copper service entrance cable running through the exterior foundation wall, melting the rubber sheathing and oxidizing the internal conductors.
+Inside the kitchen, the surge compromised the fixed internal wiring conduit system in the ceiling void, warping the PVC casing and fracturing the enclosed wires. Additionally, a set of five hardwired wall outlet units mounted along the kitchen perimeter walls were destroyed, with their internal terminals burnt flat and ceramic insulators shattered.
+Mitigation and Current Status
+I reported this loss on August 24, 2026. Immediately following the incident, I took mitigating action by arranging for a professional assessment of the damage by a licensed electrician. I have preserved all damaged items and the scene in their current state to allow for full inspection. I confirm that I have attached the required land registry extract proving my sole ownership of the property.
+Declarations
+I hereby confirm the following statements regarding this claim:
+- The building is owned by me, the policyholder.
+- The insured location is used primarily for its intended residential purpose.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy of the dwelling.
+- Immediate mitigating action was taken to prevent further damage following the incident.
+- I allow inspection of the property and have preserved the damaged items and provided photo documentation prior to any permanent repairs.

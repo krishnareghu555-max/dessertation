@@ -1,0 +1,16 @@
+Invoice No. F260002963
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - External brick chimney stack assembly (House): Replacement item value  ... €8,000.00
+  - Clay slate roofing panels (House): Material €360.78, Labor €959.64, Disposal €179.58  ... €1,500.00
+  - Internal load-bearing partition wall plaster finish (House): Material €2,434.21, Labor €6,941.80, Disposal €623.99  ... €10,000.00
+  - Timber-framed sash window unit (House): Replacement item value  ... €2,000.00
+
+Subtotal: €21,500.00
+VAT 20%: €4,300.00
+Total: €25,800.00

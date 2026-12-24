@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001333
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-03-23
+
+Damage assessment:
+  * Aluminum seamless gutter run (North Facade) (House): Replacement item value  --> €9,500.00
+  * PVC soffit paneling assembly (House): Repair: materials €1,700.39, labor €3,861.99, disposal €1,937.62  --> €7,500.00
+  * Timber fascia board strip (House): Repair: materials €1,640.56, labor €4,816.57, disposal €1,042.87  --> €7,500.00
+  * External copper downpipe assembly (House): Repair: materials €2,186.58, labor €3,454.72, disposal €1,478.70  --> €7,120.00
+  * Clay roof tiling (Eaves row) (House): Repair: materials €5,049.49, labor €9,434.65, disposal €1,793.03  --> €16,277.17
+
+Assessed total: €47,897.17
+VAT 20%: €9,579.43
+Total assessed: €57,476.60

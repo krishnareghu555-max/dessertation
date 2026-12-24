@@ -1,0 +1,17 @@
+Invoice No. F260001755
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Hand-tufted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid walnut dining table (Household contents): Replacement item value  ... €2,770.49
+  - Embroidered cotton duvet set (Household contents): Replacement item value  ... €456.57
+  - Polished brass wall sconce fixture (Household contents): Replacement item value  ... €925.65
+  - Ceramic blue-and-white tea set (Household contents): Replacement item value  ... €652.76
+
+Subtotal: €5,155.47
+VAT 20%: €1,031.09
+Total: €6,186.56

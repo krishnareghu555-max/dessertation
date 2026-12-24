@@ -1,0 +1,17 @@
+Invoice No. F260002473
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-07-08
+Due Date: 2026-07-22
+
+Items:
+  - EPDM Rubber Roof Membrane Section (Flat): Material €1,728.86, Labor €2,849.03, Disposal €422.11  ... €5,000.00
+  - Rigid Mineral Wool Roof Insulation Panels (Flat): Replacement item value  ... €1,500.00
+  - Moisture-Resistant Gypsum Plasterboard Ceiling (Flat): Material €2,016.12, Labor €2,933.58, Disposal €1,050.30  ... €6,000.00
+  - Painted Drywall Interior Wall Finish (Flat): Material €2,057.28, Labor €3,406.91, Disposal €535.81  ... €6,000.00
+  - Timber Composite Skirting Board (Flat): Material €65.48, Labor €110.81, Disposal €23.71  ... €200.00
+
+Subtotal: €18,700.00
+VAT 20%: €3,740.00
+Total: €22,440.00

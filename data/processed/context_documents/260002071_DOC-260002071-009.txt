@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002071
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Reinforced Masonry Load-Bearing Partition Wall (House): Repair: materials €2,821.88, labor €4,661.72, disposal €2,016.40  --> €9,500.00
+  * UPVC Double-Glazed Casement Window Unit (House): Replacement item value  --> €1,900.00
+  * Internal Timber Door Frame Assembly (House): Repair: materials €492.20, labor €735.36, disposal €77.44  --> €1,305.00
+  * Gypsum Plasterboard Ceiling Section (House): Repair: materials €2,999.49, labor €4,471.72, disposal €2,528.79  --> €10,000.00
+
+Assessed total: €22,705.00
+VAT 20%: €4,541.00
+Total assessed: €27,246.00

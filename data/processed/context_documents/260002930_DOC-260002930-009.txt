@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0726-SYN03-8842
+Date of Issuance: 2026-07-26
+Reporting Authority: National Hydrometeorological Institute, Central Operations Division
+1. OBSERVATION PARAMETERS
+Location of Impact: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Subject Unit: Residential Flat structure and associated external stairwell envelope
+Primary Observation Station: SYN-CITY-03-AUTO-01 (Station ID: 2789)
+Secondary Verification: Mobile Radar Unit MR-04
+Event Period: 2026-07-26, 14:15 to 16:45 Local Time
+2. METEOROLOGICAL ANALYSIS
+During the late afternoon of 2026-07-26, the SYN-City-03 municipal area experienced a severe, highly localized convective storm system. Telemetry data from the national weather network confirmed the rapid vertical development of mature cumulonimbus clouds. The event was characterized by extreme precipitation intensity and strong, directional gusty winds. Radar reflectivity data indicated a core intensity of 55 dBZ directly over the KRP-27 01 sector during the peak phase of the storm.
+Recorded Measurements at Station 2789:
+- Total Accumulated Precipitation: 44.2 mm
+- Peak Hourly Intensity: 31.5 mm/hour (recorded at 15:12)
+- Maximum Sustained Wind Speed: 54 km/h
+- Maximum Wind Gust: 82 km/h (Northwest quadrant, recorded at 15:08)
+- Barometric Pressure Drop: 5.1 hPa within a 45-minute interval
+- Ambient Temperature: 25°C pre-storm, dropping to 17°C post-event
+3. HYDROLOGICAL ASSESSMENT
+Hydrological monitoring data for the KRP-27 01 district confirms that the precipitation event was exclusively of atmospheric convective origin. Groundwater level sensors installed in the municipal aquifer monitoring network recorded no anomalous rise in the water table during the event period. Surface runoff remained localized to impervious urban surfaces, with no fluvial flooding, pluvial inundation, or waterlogging detected in the immediate vicinity of the subject property.
+The measured wind speed and precipitation intensity exceeded standard design thresholds for typical residential building envelopes. The combination of high-intensity rainfall and directional wind gusts created conditions consistent with wind-driven rain penetration. Analysis of local drainage infrastructure confirms that the volume of precipitation exceeded standard catchment capacity, contributing to elevated hydrostatic load on external building interfaces. The hydrological regime confirms that the ingress mechanism is attributable solely to direct atmospheric precipitation impact, effectively excluding damage caused by subsurface hydrostatic pressure, groundwater rise, or floodwater inundation.
+4. IMPACT CORRELATION AND CLASSIFICATION
+The recorded meteorological parameters directly impacted the exterior envelope of the Flat located at the specified address. The temporal alignment of the peak precipitation and wind gusts correlates directly with the onset of water ingress observed at the subject Flat. The intensity of the storm was sufficient to compromise standard sealing mechanisms at the external stairwell interface, facilitating water ingress into the Flat's interior space.
+Event Severity Classification: SEVERE (Level 3)
+Risk Category: Atmospheric Precipitation / Wind-Driven Rain
+Excluded Risk Factors: Groundwater, Flood, Surface Waterlogging
+This report serves as the official technical assessment of the meteorological and hydrological conditions prevailing at the time of the reported event.
+Authorized Signature:
+Dr. L. Kováč
+Senior Meteorologist, NHMI Central Operations
+National Hydrometeorological Institute

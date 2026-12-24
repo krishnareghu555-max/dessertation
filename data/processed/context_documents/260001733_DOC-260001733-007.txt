@@ -1,0 +1,17 @@
+Invoice No. F260001733
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Hand-woven wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Brass three-arm wall sconce fixture (Household contents): Replacement item value  ... €1,932.11
+  - Ceramic stoneware dinner service set (Household contents): Replacement item value  ... €548.03
+  - Upholstered linen guest armchair (Household contents): Replacement item value  ... €1,915.90
+
+Subtotal: €7,672.75
+VAT 20%: €1,534.55
+Total: €9,207.30

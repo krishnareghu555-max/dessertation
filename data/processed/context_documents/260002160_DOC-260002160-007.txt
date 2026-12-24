@@ -1,0 +1,38 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-8 SYN-Family-60
+- Policy ID: PZ-PBI-000000061
+- Claim ID: 260002160
+- Date of loss: 2026-08-20
+- Date reported: 2026-08-21
+- Risk: Overvoltage
+- Cause of loss: Network router and backup power supply destroyed by power surge after warranty
+- Loss summary: Damage to House
+- Damage description: Network router and backup power supply destroyed by power surge after warranty
+- Contact address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+- Contact phone: SYN-Phone+884 63 000063
+- Contact IBAN: VLT00 0000 0000 0000 0000 64
+Damaged items
+- Main electrical distribution board assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Fixed copper lighting wiring circuit (House / Overvoltage): REPAIR  Estimated cost: €900
+- Built-in double socket outlet unit (House / Overvoltage): REPLACEMENT  Estimated cost: €90
+- Residual current device module (House / Overvoltage): REPLACEMENT  Estimated cost: €8000
+- External service cable glanding point (House / Overvoltage): REPAIR  Estimated cost: €7000
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Claimant Details
+I am SYN-Given-8 SYN-Family-60, the policyholder for policy number PZ-PBI-000000061. I am submitting this notification for claim ID 260002160 regarding damage to my residential property located at 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country. My contact number for this claim is SYN-Phone+884 63 000063, and my banking details for settlement are IBAN VLT00 0000 0000 0000 0000 64.
+Incident Overview
+On the evening of Thursday, August 20, 2026, while the property was occupied as my primary residence, a severe summer thunderstorm struck the region with frequent lightning strikes and heavy rain. A high-voltage power surge entered the building’s electrical system through the external service connection, triggering a catastrophic overvoltage event. This surge bypassed standard protections and caused immediate, extensive damage to the fixed electrical infrastructure of the house.
+Damage Description
+The overvoltage first impacted the external service cable glanding point on the exterior wall, where I observed significant burn marks and compromised sealing integrity. Internally, the main electrical distribution board assembly located in the utility cupboard suffered total failure; multiple circuit breakers fused shut and the internal busbars show clear signs of arcing and melting. Integrated directly into that panel, the residual current device module also short-circuited and was destroyed by the excess energy. The surge then traveled through the fixed copper lighting wiring circuit in the living area, burning the insulated cabling running through the ceiling voids near the junction box. Additionally, a built-in double socket outlet unit mounted on the kitchen wall experienced severe thermal shock, resulting in a melted plastic casing and charred contact points that render it completely unsafe for use.
+Mitigation and Professional Assessment
+Immediately upon discovering the damage, I took mitigating action by isolating the affected circuits to prevent further hazard. I subsequently arranged for a professional assessment, and a certified building electrician confirmed the overvoltage origin by inspecting the distribution board and wiring. I have preserved all damaged components and provided photographic documentation to support this claim.
+Declarations
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

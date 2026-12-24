@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-29-SYN09-HAIL
+Date of Issue: 2026-08-29
+Reporting Period: 12:00–18:00 CET, 2026-08-29
+Location of Interest: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+This technical bulletin provides an authoritative meteorological assessment of the convective weather system impacting the specified coordinates on the date of issue. The analysis is derived from ground-based synoptic stations, radar reflectivity data, and localized micro-meteorological sensors operated under NHMI jurisdiction. The purpose is to establish the physical parameters of the atmospheric event for technical record-keeping.
+PRIMARY REFERENCE STATION:
+Station Name: SYN-09-AUTO (SYN-City-09 Central Synoptic Node)
+Station ID: 290109-SYN
+Elevation: 245 m a.s.l.
+Data Integrity: Verified via automated quality control protocols (QC-Level 3).
+Supplementary Data: Mobile mesonet unit (ID: MESO-29-04); X-band Doppler radar (Site: RAD-SYN-NORTH).
+METEOROLOGICAL CONDITIONS & MEASUREMENTS:
+On 2026-08-29, a highly unstable airmass characterized by elevated Convective Available Potential Energy (CAPE > 3,200 J/kg) and strong vertical wind shear generated a severe multicell thunderstorm complex over the KRP-29 region.
+- Precipitation: Intense convective rainfall peaked at 42.8 mm/hour between 14:35 and 14:45 CET. Cumulative precipitation for the event duration (13:00–17:00 CET) totaled 87.4 mm.
+- Hail Activity: Radar reflectivity factors (Z) exceeded 65 dBZ, indicating large hydrometeors. Ground verification at Station SYN-09-AUTO recorded maximum hailstone diameter of 42 mm (±2 mm tolerance). Hail density was estimated at 180 stones/m² during peak intensity.
+- Wind Regime: Embedded downbursts and gust fronts produced sustained wind speeds of 28 m/s (100.8 km/h), with instantaneous peak gusts reaching 36.5 m/s (131.4 km/h) at 14:42 CET. Gust direction was predominantly north-northwesterly.
+- Atmospheric Pressure: A rapid pressure drop of 4.2 hPa was recorded within a 5-minute window at 14:40 CET, followed by a sharp rebound, indicative of intense downdraft dynamics.
+SEVERITY CLASSIFICATION:
+According to World Meteorological Organization (WMO) severe convective storm criteria and national hazard scales, this event is classified as:
+- Storm Category: Severe Thunderstorm (Level 4)
+- Hail Severity: Extreme (Diameter > 40 mm)
+- Wind Severity: Strong Gales / Downburst
+- Hydrological Status: Flash flood potential noted; no sustained inundation or groundwater rise detected.
+EVENT DYNAMICS & SPATIAL CORRELATION:
+The storm cell propagated southeastward at approximately 35 km/h. The core of the precipitation and hailfall directly overlaid the coordinates of 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country between 14:30 and 14:50 CET. The combination of large-diameter hailstones and high-velocity downdraft winds created a localized impact zone capable of causing structural compromise to exposed exterior building components, including roofing materials, glazing units, and exterior cladding systems. The meteorological profile confirms a dry microburst and hailshaft mechanism rather than prolonged saturation or hydrostatic loading. Monitoring confirms no fluvial flooding, pluvial inundation exceeding 150 mm depth, or subsurface groundwater rise at the reference station or surrounding hydrological points.
+CONCLUSION:
+The National Hydrometeorological Institute certifies that on 2026-08-29, a severe convective thunderstorm characterized by extreme hailfall and damaging wind gusts impacted the specified location. The recorded atmospheric parameters align with the physical mechanisms required to produce the observed structural impacts on exterior building envelopes. This report serves as the official technical meteorological record for the event.
+Authorized Signature:
+Dr. SYN-Meteorologist-04
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Seal: [OFFICIAL METEOROLOGICAL CERTIFICATION]

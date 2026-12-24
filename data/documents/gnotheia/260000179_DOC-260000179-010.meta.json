@@ -1,0 +1,10 @@
+{
+  "document_id": "DOC-260000179-010",
+  "claim_id": "260000179",
+  "polycontext_id": "2187",
+  "policy_id": "PZ-PBI-000000080",
+  "product": "PBI",
+  "doc_type": "context_document",
+  "document_type": "deposit_invoice",
+  "source_dataset": "GNOTHEIA_V2"
+}

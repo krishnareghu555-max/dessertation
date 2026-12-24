@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000142
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Clay Pantile Roof Section (Rear Slope) (House): Replacement item value  --> €19,500.00
+  * Aluminum Fascia Gutter Run (East Elevation) (House): Repair: materials €2,965.84, labor €3,693.02, disposal €841.14  --> €7,500.00
+  * Softwood Ceiling Joist Assembly (Master Bedroom Loft) (House): Repair: materials €2,196.23, labor €4,710.64, disposal €2,593.13  --> €9,500.00
+  * Painted Timber Fascia Board (East Elevation) (House): Repair: materials €2,411.01, labor €3,731.27, disposal €1,357.72  --> €7,500.00
+  * Bitumen Felt Underlayment (Loft Penetration Zone) (House): Repair: materials €2,638.35, labor €4,042.87, disposal €838.78  --> €7,520.00
+
+Assessed total: €51,520.00
+VAT 20%: €10,304.00
+Total assessed: €61,824.00

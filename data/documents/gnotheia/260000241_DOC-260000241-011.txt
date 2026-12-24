@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000241
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Apple MacBook Pro 14-inch (M2 Pro) (Electronic devices): Repair: materials €1,322.94, labor €368.69, disposal €74.13  --> €1,765.76
+  * Apple Watch Series 8 GPS + Cellular (Electronic devices): Replacement item value  --> €3,551.20
+  * Hand-woven wool area rug (Household contents): Repair: materials €265.01, labor €79.69, disposal €43.80  --> €388.50
+  * Solid oak sideboard cabinet (Household contents): Repair: materials €925.16, labor €376.02, disposal €271.43  --> €1,572.61
+
+Assessed total: €8,742.87
+VAT 20%: €1,748.57
+Total assessed: €10,491.44

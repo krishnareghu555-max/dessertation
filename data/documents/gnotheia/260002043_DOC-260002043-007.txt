@@ -1,0 +1,18 @@
+Invoice No. F260002043
+Supplier: SYN-Contractor-57088
+Address: 145 SYN-Street-57088, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 87 057087
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Hardwood door frame assembly (House): Replacement item value  ... €1,500.00
+  - Heavy-gauge steel door hinge set (House): Replacement item value  ... €1,500.00
+  - Wooden threshold strip (House): Replacement item value  ... €8,000.00
+  - Interior strike plate mounting block (House): Replacement item value  ... €8,000.00
+  - Exterior door handle rose assembly (House): Replacement item value  ... €1,500.00
+  - Security deadbolt latch housing (House): Replacement item value  ... €8,000.00
+
+Subtotal: €28,500.00
+VAT 20%: €5,700.00
+Total: €34,200.00

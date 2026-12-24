@@ -1,0 +1,17 @@
+Invoice No. F260000589
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Thick woven wool area rug (Household contents): Material €240.11, Labor €92.81, Disposal €17.08  ... €350.00
+  - Cotton quilted duvet cover set (Household contents): Replacement item value  ... €778.84
+  - Solid pine wooden bookshelf (Household contents): Material €854.28, Labor €224.79, Disposal €69.80  ... €1,148.87
+  - Fabric storage ottoman (Household contents): Replacement item value  ... €500.00
+  - Cardboard archival document box (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €2,927.71
+VAT 20%: €585.54
+Total: €3,513.25

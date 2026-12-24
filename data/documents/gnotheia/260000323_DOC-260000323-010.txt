@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000323
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Reinforced concrete basement retaining wall section (north-west elevation) (House): Repair: materials €2,713.21, labor €5,151.74, disposal €1,635.05  --> €9,500.00
+  * Plasterboard interior partition wall lining (ground floor central corridor) (House): Replacement item value  --> €11,500.00
+  * Softwood tongue-and-groove subfloor boarding (main living area) (House): Repair: materials €1,901.25, labor €3,768.99, disposal €1,449.76  --> €7,120.00
+  * Timber internal door frame assembly with architrave (master bedroom) (House): Repair: materials €382.08, labor €910.12, disposal €57.80  --> €1,350.00
+  * External sand-lime brick masonry base course with cement render (south elevation) (House): Repair: materials €1,286.17, labor €1,957.08, disposal €441.58  --> €3,684.83
+
+Assessed total: €33,154.83
+VAT 20%: €6,630.97
+Total assessed: €39,785.80

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001026
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Fibre cement external wall cladding panels (House): Repair: materials €446.70, labor €728.28, disposal €225.02  --> €1,400.00
+  * Clay roof tiles (House): Repair: materials €5,744.25, labor €11,371.09, disposal €2,384.66  --> €19,500.00
+  * uPVC double-glazed window unit (House): Replacement item value  --> €1,940.00
+  * Aluminium rainwater gutter section (House): Repair: materials €1,841.03, labor €4,126.06, disposal €1,532.91  --> €7,500.00
+  * Cast iron downpipe assembly (House): Repair: materials €2,389.20, labor €3,252.73, disposal €1,473.88  --> €7,115.81
+
+Assessed total: €37,455.81
+VAT 20%: €7,491.16
+Total assessed: €44,946.97

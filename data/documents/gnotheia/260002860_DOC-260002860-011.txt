@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002860
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Terracotta chimney pot vent cap (House): Replacement item value  --> €7,500.00
+  * Cast iron soffit vent cowl (House): Repair: materials €1,929.76, labor €4,593.59, disposal €1,076.65  --> €7,600.00
+  * Clay ridge tile segment (House): Repair: materials €2,065.24, labor €4,686.77, disposal €747.99  --> €7,500.00
+  * Aluminum downspout elbow connector (House): Repair: materials €2,726.39, labor €4,152.46, disposal €881.15  --> €7,760.00
+  * Copper base flashing strip (House): Replacement item value  --> €7,120.00
+
+Assessed total: €37,480.00
+VAT 20%: €7,496.00
+Total assessed: €44,976.00

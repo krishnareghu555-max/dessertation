@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002400
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Household contents – entrance corridor furnishings (Household contents): Repair: materials €1,178.80, labor €418.15, disposal €129.56  --> €1,726.51
+  * Household contents – hallway personal effects (Household contents): Repair: materials €1,155.72, labor €369.65, disposal €58.86  --> €1,584.23
+  * Household contents – kitchen linens and utensils (Household contents): Repair: materials €253.95, labor €66.22, disposal €36.83  --> €357.00
+  * Waterleakage expenses – leak localization services (Waterleakage expenses): Service: materials €653.32, labor €852.55, disposal €266.87  --> €1,772.74
+
+Assessed total: €5,440.48
+VAT 20%: €1,088.10
+Total assessed: €6,528.58

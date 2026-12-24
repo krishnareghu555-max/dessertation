@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002871
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Reinforced concrete rear load-bearing wall (House): Repair: materials €2,599.64, labor €5,963.04, disposal €1,037.32  --> €9,600.00
+  * Timber ground-floor joist assembly (House): Replacement item value  --> €11,500.00
+  * Internal plaster partition wall (House): Repair: materials €2,089.06, labor €5,390.41, disposal €2,020.53  --> €9,500.00
+  * External brick masonry cladding (House): Repair: materials €1,554.08, labor €3,651.36, disposal €1,754.56  --> €6,960.00
+  * Foundation retaining beam (House): Replacement item value  --> €7,500.00
+
+Assessed total: €45,060.00
+VAT 20%: €9,012.00
+Total assessed: €54,072.00

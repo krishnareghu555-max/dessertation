@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001936
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Solid Teak Wood Dining Table (Household contents): Repair: materials €2,280.96, labor €731.65, disposal €39.95  --> €3,052.56
+  * Woven Rattan Lounge Chairs (Household contents): Repair: materials €537.14, labor €163.69, disposal €76.09  --> €776.92
+  * Heavy-Duty Polypropylene Area Rug (Household contents): Replacement item value  --> €343.00
+  * Quick-Dry Foam Seat Cushions (Household contents): Repair: materials €168.58, labor €60.43, disposal €18.49  --> €247.50
+  * Powder-Coated Aluminum Garden Bench (Household contents): Repair: materials €143.31, labor €38.66, disposal €14.03  --> €196.00
+
+Assessed total: €4,615.98
+VAT 20%: €923.20
+Total assessed: €5,539.18

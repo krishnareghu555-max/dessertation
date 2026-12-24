@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001036
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Internal Drywall Partition Panel (House): Replacement item value  --> €1,320.00
+  * Painted Masonry Wall Surface (House): Repair: materials €2,752.26, labor €4,826.77, disposal €1,920.97  --> €9,500.00
+  * Parquet Floor Board Strip (House): Replacement item value  --> €11,500.00
+  * Gypsum Ceiling Tile Segment (House): Repair: materials €2,394.33, labor €5,230.42, disposal €1,875.25  --> €9,500.00
+  * External Cement Render Patch (House): Repair: materials €2,700.79, labor €4,349.53, disposal €449.68  --> €7,500.00
+  * Expansion Joint Silicone Seal (House): Replacement item value  --> €7,500.00
+
+Assessed total: €46,820.00
+VAT 20%: €9,364.00
+Total assessed: €56,184.00

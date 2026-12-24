@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001503
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Ruptured PVC waste pipe gooseneck assembly (Flat): Replacement item value  --> €250.00
+  * Ceramic-tiled bathroom floor surface (Flat): Repair: materials €2,695.35, labor €4,340.94, disposal €463.71  --> €7,500.00
+  * Drywall partition wall adjacent to toilet (Flat): Repair: materials €1,510.12, labor €3,393.46, disposal €596.42  --> €5,500.00
+  * Vinyl composite kitchen flooring (Flat): Repair: materials €2,889.79, labor €4,595.29, disposal €931.01  --> €8,416.09
+  * Plasterboard ceiling section above bathroom (Flat): Repair: materials €1,367.97, labor €3,150.26, disposal €981.77  --> €5,500.00
+
+Assessed total: €27,166.09
+VAT 20%: €5,433.22
+Total assessed: €32,599.31

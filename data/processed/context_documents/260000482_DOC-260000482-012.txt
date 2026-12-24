@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000482
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Wall-mounted ceramic tiling (Flat): Replacement item value  --> €5,760.00
+  * Rigid PVC waste pipe assembly (Flat): Replacement item value  --> €288.00
+  * Built-in mirrored vanity cabinet (Flat): Replacement item value  --> €4,300.00
+  * Gypsum plaster ceiling paneling (Flat): Repair: materials €1,376.96, labor €3,637.46, disposal €325.58  --> €5,340.00
+  * Solid timber internal door frame (Flat): Repair: materials €220.00, labor €347.40, disposal €182.60  --> €750.00
+
+Assessed total: €16,438.00
+VAT 20%: €3,287.60
+Total assessed: €19,725.60

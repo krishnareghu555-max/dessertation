@@ -1,0 +1,17 @@
+Invoice No. F260002406
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Dense glass-fiber mineral wool insulation batts (House): Material €1,083.91, Labor €1,974.58, Disposal €441.51  ... €3,500.00
+  - Polypropylene vapor control foil underlayment (House): Material €2,871.43, Labor €4,032.75, Disposal €1,095.82  ... €8,000.00
+  - Bituminous waterproof roofing felt sheets (House): Material €2,963.04, Labor €4,494.72, Disposal €542.24  ... €8,000.00
+  - Softwood spruce roof truss bracing members (House): Material €1,792.86, Labor €4,045.08, Disposal €602.61  ... €6,440.55
+  - Ridge vent rubber sealing gaskets (House): Replacement item value  ... €8,000.00
+
+Subtotal: €33,940.55
+VAT 20%: €6,788.11
+Total: €40,728.66

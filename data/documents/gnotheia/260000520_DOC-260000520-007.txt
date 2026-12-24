@@ -1,0 +1,16 @@
+Invoice No. F260000520
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Main Consumer Unit Distribution Board (House): Replacement item value  ... €1,500.00
+  - Fixed Ring-Final Circuit Wiring (Kitchen) (House): Material €174.60, Labor €544.55, Disposal €80.85  ... €800.00
+  - Built-in Double Wall Outlet Units (House): Replacement item value  ... €120.00
+  - Internal Earthing Conductor Assembly (House): Replacement item value  ... €8,000.00
+
+Subtotal: €10,420.00
+VAT 20%: €2,084.00
+Total: €12,504.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002949
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Double-Glazed Front Entrance Door Assembly (House): Replacement item value  --> €1,350.00
+  * Large Fixed Aluminum Window Unit (House): Repair: materials €478.47, labor €1,239.60, disposal €241.93  --> €1,960.00
+  * Load-Bearing Internal Partition Wall (House): Repair: materials €2,899.04, labor €5,609.57, disposal €991.39  --> €9,500.00
+  * External Rendered Brick Facade Section (House): Repair: materials €2,694.13, labor €5,874.81, disposal €931.06  --> €9,500.00
+  * Suspended Plasterboard Ceiling Grid System (House): Repair: materials €1,524.41, labor €2,818.41, disposal €687.74  --> €5,030.56
+
+Assessed total: €27,340.56
+VAT 20%: €5,468.11
+Total assessed: €32,808.67

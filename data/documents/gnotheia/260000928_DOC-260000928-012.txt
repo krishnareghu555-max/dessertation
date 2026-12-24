@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000928
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  --> €3,413.78
+  * Sony PlayStation 5 Slim Console (Electronic devices): Replacement item value  --> €599.81
+  * Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Repair: materials €1,913.15, labor €586.84, disposal €140.13  --> €2,640.12
+  * Bose Lifestyle 650 SoundSystem (Electronic devices): Replacement item value  --> €2,006.76
+  * Apple iPad Air M2 11-inch (Electronic devices): Replacement item value  --> €1,296.77
+
+Assessed total: €9,957.24
+VAT 20%: €1,991.45
+Total assessed: €11,948.69

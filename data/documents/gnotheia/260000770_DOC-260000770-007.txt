@@ -1,0 +1,17 @@
+Invoice No. F260000770
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - High-backed velvet armchair (Household contents): Material €1,429.67, Labor €258.89, Disposal €258.64  ... €1,947.20
+  - Wool blend patterned area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak rectangular coffee table (Household contents): Material €827.04, Labor €258.01, Disposal €91.13  ... €1,176.18
+  - Large woven cotton laundry hamper (Household contents): Material €147.12, Labor €30.96, Disposal €21.92  ... €200.00
+  - Cardboard archive file box (Household contents): Material €110.32, Labor €23.30, Disposal €16.38  ... €150.00
+
+Subtotal: €3,823.38
+VAT 20%: €764.68
+Total: €4,588.06

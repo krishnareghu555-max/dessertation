@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002685
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Primary Electrical Distribution Board (House): Replacement item value  --> €1,395.00
+  * Integrated Garage Door Motor Control Unit (House): Repair: materials €488.02, labor €657.56, disposal €249.42  --> €1,395.00
+  * Fixed Residential Wiring Circuit (Ground Floor) (House): Repair: materials €204.82, labor €529.71, disposal €41.47  --> €776.00
+  * Secondary Sub-Panel Junction Box (House): Repair: materials €358.66, labor €873.67, disposal €57.67  --> €1,290.00
+  * Exterior Fixed Lighting Feed Line (House): Repair: materials €747.00, labor €1,532.24, disposal €546.77  --> €2,826.01
+
+Assessed total: €7,682.01
+VAT 20%: €1,536.40
+Total assessed: €9,218.41

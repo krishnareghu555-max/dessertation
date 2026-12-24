@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0806-76SYN
+DATE OF ISSUE: 2026-08-06
+CLASSIFICATION: PUBLIC TECHNICAL RECORD – ATMOSPHERIC EVENT DATA
+1. EVENT IDENTIFICATION AND GEOGRAPHIC PARAMETERS
+This report provides a technical assessment of the meteorological and hydrological conditions recorded on 2026-08-06 at the designated coordinates corresponding to the address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country. The assessment is based on data collected from the NHMI regional monitoring network, automated surface observing systems (ASOS), and Doppler radar arrays operational within the SYN-Country jurisdiction. The temporal window of analysis spans from 13:00 to 19:00 local time, capturing the onset, peak intensity, and dissipation phases of the convective system.
+2. MONITORING STATION DATA AND INSTRUMENTATION
+Primary atmospheric data were retrieved from NHMI Station ID: SYN06-MET-04, located approximately 3.2 kilometers from the subject coordinates. Secondary validation was performed using mobile meteorological units deployed in the immediate vicinity. The following measurements were recorded during the critical event window (14:30–17:45):
+- Ambient Temperature: Peak of 34.8°C recorded at 14:45; rapid decline to 26.1°C by 17:30.
+- Relative Humidity: Increased from 48% at event onset to 94% during peak precipitation.
+- Atmospheric Pressure: Barometric pressure dropped from 1014 hPa to 996 hPa, indicating significant low-pressure development.
+- Wind Velocity: Sustained winds of 28 km/h with gusts reaching 76 km/h. Wind direction shifted rapidly from southerly to northwesterly, characteristic of cold-frontal outflow.
+- Precipitation Accumulation: Total rainfall measured at 52.4 mm within a 65-minute interval.
+- Peak Intensity: Maximum instantaneous rainfall rate recorded at 68 mm/hour.
+3. THERMODYNAMIC AND DYNAMIC ANALYSIS
+Atmospheric profiling conducted via radiosonde launch and satellite-derived soundings indicates a highly unstable thermodynamic environment. Convective Available Potential Energy (CAPE) values peaked at 2,150 J/kg, providing substantial buoyant energy for vertical cloud development. The Lifted Index (LI) reached -6.5, confirming strong conditional instability. A pronounced inversion layer was noted at approximately 1,800 meters altitude, contributing to the concentration of moisture and precipitation efficiency within the lower troposphere.
+Wind shear analysis revealed vertical wind shear values exceeding 35 knots between the surface and 6 kilometers altitude. These dynamic conditions supported the organization of localized mesoscale convective structures. The rapid pressure drop and temperature differential observed are consistent with the passage of a severe localized thunderstorm complex exhibiting downburst characteristics.
+4. PRECIPITATION METRICS AND HYDROLOGICAL LOADING
+Doppler radar reflectivity data from the NHMI regional array recorded peak values exceeding 58 dBZ within a 4-kilometer radius of the subject coordinates. This reflectivity threshold corresponds to very heavy rainfall intensity and high liquid water content within the precipitation shaft. The event was characterized by a high-intensity, short-duration rainfall profile typical of warm-season convective storms in the KRP-28 region.
+Hydrological modeling based on the recorded precipitation intensity indicates that the rainfall rate significantly exceeded standard surface infiltration and drainage capacity thresholds for the area. The rapid accumulation of atmospheric water resulted in substantial surface loading. The meteorological conditions created an environment where immediate water ingress into exposed or vulnerable surface areas was physically probable due to the volume and velocity of the falling precipitation.
+5. SEVERITY CLASSIFICATION AND OFFICIAL DETERMINATION
+Based on the integrated analysis of thermodynamic instability, radar reflectivity, wind field characteristics, and precipitation intensity, the NHMI classifies this event under the following official designation:
+- Event Type: Severe Localized Convective Thunderstorm (SLCT)
+- Severity Level: Category 3 (High Intensity)
+- Primary Meteorological Hazard: Extreme Precipitation Rate / Atmospheric Water Loading
+The atmospheric conditions recorded on 2026-08-06 confirm the presence of a severe weather event characterized by intense, high-volume precipitation and dynamic instability. The meteorological data substantiate that atmospheric precipitation was the dominant environmental factor impacting the specified coordinates during the reported timeframe.
+6. CONCLUSION
+The National Hydrometeorological Institute certifies that on 2026-08-06, between 14:30 and 17:45, the geographic location corresponding to 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country was subjected to a Category 3 Severe Localized Convective Thunderstorm. The event produced precipitation rates and atmospheric loading conditions that exceed standard climatological norms for the region. These meteorological parameters are consistent with the physical mechanisms required for significant atmospheric water impact at ground level.
+AUTHORIZED SIGNATURE:
+Dr. M. V. Kovač
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country Regional Division
+OFFICIAL SEAL APPLIED

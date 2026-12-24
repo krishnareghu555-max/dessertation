@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-12
+- Policy ID: PZ-PBI-000000013
+- Claim ID: 260000412
+- Date of loss: 2026-08-11
+- Date reported: 2026-08-14
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through the washing machine waste pipe
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through the washing machine waste pipe
+- Contact address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+- Contact phone: SYN-Phone+884 15 000015
+- Contact IBAN: VLT00 0000 0000 0000 0000 16
+Damaged items
+- Vinyl Composite Tile Flooring Section (House / Backflow waste): REPLACEMENT  Estimated cost: €7000
+- Painted MDF Skirting Board Run (House / Backflow waste): REPAIR  Estimated cost: €300
+- Internal PVC Soil Pipe Connection Joint (House / Backflow waste): REPAIR  Estimated cost: €300
+- Plaster Wall Finishing Surface (House / Backflow waste): REPAIR  Estimated cost: €9000
+- Timber Sub-Floor Joist Segment (House / Backflow waste): REPAIR  Estimated cost: €13500
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning
+Claimant narrative
+I am SYN-Given-12 SYN-Family-12, policyholder under policy number PZ-PBI-000000013. I am submitting claim 260000412 regarding structural damage to my property located at 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country. The loss occurred on Tuesday, 11 August 2026, in the afternoon. At the time of the incident, the weather was hot and sunny with high atmospheric pressure, consistent with the summer season. The event was caused by sewage backed up through the washing machine waste pipe, which forced raw sewage into the utility room. While the initial appearance suggested a simple appliance failure, a certified plumbing engineer later inspected the site and confirmed the definitive root cause was external sewer backflow entering through that specific discharge line, ruling out internal hose rupture as the primary origin.
+The resulting damage is confined entirely to the utility room and involves fixed building components. Approximately four square meters of the vinyl composite tile flooring became saturated with sewage water, causing severe swelling, delamination, and permanent discoloration that requires full replacement. The continuous run of painted MDF skirting boards along the lower perimeter of the walls absorbed the fluids, leading to warping, softening, and unsanitary staining. The plaster wall finishing surface on the lower half of the interior walls sustained heavy contamination and moisture penetration from the overflow. Additionally, the internal PVC soil pipe connection joint suffered localized stress cracking and seal degradation due to the reverse pressure of the backflow. Directly beneath the overflow zone, the timber sub-floor joist segment exhibits clear signs of localized moisture saturation that requires assessment to ensure ongoing structural integrity.
+Upon discovery, I immediately stopped using the affected drains, contained the backed-up water, and began cleaning to mitigate further spread. I formally reported the loss on 14 August 2026. I confirm that I own the building and premises at this address, which is used exclusively for its intended residential purpose. There have been no material increases in risk, no changes in property use, and no periods of long-term unoccupancy. Immediate mitigating action was taken as described, and I fully allow inspection of the property. All damaged items have been preserved, and comprehensive photo documentation is available prior to any permanent repairs. My contact number is SYN-Phone+884 15 000015, and claims payments should be directed to IBAN VLT00 0000 0000 0000 0000 16.

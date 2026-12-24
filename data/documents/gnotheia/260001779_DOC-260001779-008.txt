@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-79
+- Policy ID: PZ-PHI-000000080
+- Claim ID: 260001779
+- Date of loss: 2026-08-02
+- Date reported: 2026-08-03
+- Risk: Vandalism
+- Cause of loss: Malicious damage to the building fabric
+- Loss summary: Damage to Household contents
+- Damage description: Malicious damage to the building fabric
+- Contact address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+- Contact phone: SYN-Phone+884 82 000082
+- Contact IBAN: VLT00 0000 0000 0000 0000 83
+Damaged items
+- Mid-century upholstered armchair (Household contents / Vandalism): REPAIR  Estimated cost: €1600
+- Solid wood dining table (Household contents / Vandalism): REPAIR  Estimated cost: €1176
+- Wool-woven hallway runner (Household contents / Vandalism): REPAIR  Estimated cost: €1400
+- Glass-door storage cabinet (Household contents / Vandalism): REPLACEMENT  Estimated cost: €70
+- Cotton-linen bedding set (Household contents / Vandalism): REPLACEMENT  Estimated cost: €550
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Cleaned up the damaged area where possible; Secured the damaged surfaces against weather
+Claimant narrative
+On the evening of August 2, 2026, while I was home at 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country, unauthorized individuals forced entry through a basement window and inflicted malicious damage to my household contents. They slashed my mid-century armchair and smashed a glass cabinet in the living room, spray-painted my dining table, cut and stained the hallway runner, and ruined my bedroom bedding. I immediately cleaned the affected areas and secured the premises against weather. I confirm these items are owned by me for private residential use, there has been no material increase in risk, and I authorize your inspection of the preserved damaged contents.

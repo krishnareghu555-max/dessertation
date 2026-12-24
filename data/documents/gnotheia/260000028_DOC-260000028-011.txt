@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000028
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Solid Oak Dining Table (Household contents): Replacement item value  --> €3,102.08
+  * Hand-Woven Wool Area Rug (Household contents): Replacement item value  --> €388.50
+  * Silver-Plated Serving Tray (Household contents): Replacement item value  --> €144.00
+  * Leather Upholstered Lounge Chair (Household contents): Replacement item value  --> €686.04
+
+Assessed total: €4,320.62
+VAT 20%: €864.12
+Total assessed: €5,184.74

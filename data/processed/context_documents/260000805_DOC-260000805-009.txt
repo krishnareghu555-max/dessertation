@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0727-SYN08
+REPORT DATE: 2026-07-27
+EVENT DATE: 2026-07-27
+MONITORING STATION ID: SYN-MS-08-KRP52
+GEOGRAPHIC COORDINATES: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+EXECUTIVE SUMMARY:
+On 27 July 2026, during the late afternoon period, a severe localized convective system developed over the SYN-City-08 administrative zone. The atmospheric instability generated extreme precipitation rates and rapid surface runoff, resulting in a flash flood event. This document provides the official technical assessment of meteorological parameters and hydrological conditions recorded by the NHMI monitoring network. All data presented herein are derived from calibrated automated stations and validated by field hydrologists.
+METEOROLOGICAL OBSERVATIONS:
+The synoptic environment was characterized by elevated thermal energy and high atmospheric moisture content. Ambient air temperatures stabilized near 29°C with relative humidity exceeding 85% prior to convective onset. The primary precipitation event occurred between 15:30 and 17:15 local time. Rainfall intensity rapidly escalated, surpassing standard urban drainage thresholds. Peak precipitation rates were recorded at 54 millimeters per hour, with a localized maximum of 58 mm/h observed at the primary gauge. Total accumulated precipitation over the three-hour window reached 74 millimeters. Concurrently, convective wind gusts peaked at 76 kilometers per hour, contributing to surface turbulence and rapid moisture redistribution. Barometric pressure exhibited a sharp decline, reaching a minimum of 1008 hPa during the core of the storm cell.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The extreme rainfall intensity induced immediate soil saturation and overwhelmed local drainage infrastructure. Runoff velocity increased significantly, generating substantial hydrostatic pressure against perimeter boundaries and subsurface structures. Field surveys confirmed rapid water table elevation and critical saturation levels in the immediate vicinity of the reporting coordinates. The hydrological response time was classified as "flash," indicating a direct correlation between precipitation onset and surface accumulation. The resulting hydrostatic load exerted measurable stress on retaining structures and foundation interfaces.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event has been classified according to the NHMI National Hazard Scale:
+- Precipitation Intensity: Category IV (Extreme)
+- Flash Flood Risk Index: High
+- Hydrostatic Stress Potential: Elevated
+- Drainage System Overload: Confirmed
+TECHNICAL CONCLUSION:
+The data confirms a high-magnitude convective weather event characterized by torrential rainfall and rapid hydrological response. The observed precipitation rates and resulting hydrostatic conditions are consistent with the physical mechanisms required to generate significant surface flooding and structural stress on perimeter boundaries. This report serves as the authoritative technical record of atmospheric and hydrological conditions for the specified date and location.
+END OF REPORT

@@ -1,0 +1,18 @@
+Invoice No. F260002222
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - High-pile cotton bath mat (Household contents): Material €56.51, Labor €18.71, Disposal €3.53  ... €78.75
+  - Natural wicker laundry storage basket (Household contents): Replacement item value  ... €200.00
+  - Solid oak vanity bench (Household contents): Material €811.49, Labor €297.74, Disposal €70.53  ... €1,179.76
+  - Heavy velvet blackout drapes (Household contents): Material €287.91, Labor €76.82, Disposal €39.40  ... €404.13
+  - Ceramic decorative pedestal vase (Household contents): Material €1,119.39, Labor €190.61, Disposal €73.08  ... €1,383.08
+  - Embroidered linen hand towel set (Household contents): Material €66.86, Labor €22.26, Disposal €10.88  ... €100.00
+
+Subtotal: €3,345.72
+VAT 20%: €669.14
+Total: €4,014.86

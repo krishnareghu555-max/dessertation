@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002191
+Assessor: SYN-Inspector-6323
+Address: 329 SYN-Street-6323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 22 006322
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * High-density oak-effect laminate flooring panels in central hallway (House): Repair: materials €503.64, labor €809.36, disposal €87.00  --> €1,400.00
+  * Matte walnut-finish engineered wood flooring boards in master bedroom (House): Repair: materials €1,713.20, labor €4,470.55, disposal €1,316.25  --> €7,500.00
+  * Textured grey vinyl composite flooring sheets in ground-floor landing (House): Repair: materials €4,086.99, labor €6,957.67, disposal €715.34  --> €11,760.00
+  * Light-colored ceramic mosaic tiling grout and substrate in en-suite bathroom (House): Repair: materials €1,404.45, labor €2,215.11, disposal €900.39  --> €4,519.95
+
+Assessed total: €25,179.95
+VAT 20%: €5,035.99
+Total assessed: €30,215.94

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001973
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * Kitchen Countertop Wall Outlet Assembly (House): Repair: materials €33.08, labor €69.10, disposal €7.82  --> €110.00
+  * Master Bedroom Ceiling Junction Box (House): Repair: materials €2,285.37, labor €5,728.73, disposal €1,706.19  --> €9,720.29
+  * Hallway Intermediate Switch Wiring Loop (House): Repair: materials €184.46, labor €392.02, disposal €143.52  --> €720.00
+  * Bathroom Shaver Socket Unit (House): Replacement item value  --> €94.00
+
+Assessed total: €12,129.29
+VAT 20%: €2,425.86
+Total assessed: €14,555.15

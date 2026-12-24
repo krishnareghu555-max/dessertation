@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-24-CONV-042
+MONITORING STATION ID: SYN-WS-10-36-PRIMARY
+DATE OF ISSUE: 2026-08-24
+SUBJECT: Severe Convective Storm Event with High-Energy Lightning Discharge Activity
+1. EVENT OVERVIEW AND CLASSIFICATION
+This report documents the meteorological and hydrological parameters associated with a severe convective storm system affecting the monitored sector of SYN-City-10. Based on real-time telemetry from the NHMI automated observation network, the event is classified as a High-Intensity Summer Thunderstorm (Category C-4). The primary risk factors identified were extreme localized precipitation rates, high-velocity wind gusts, and a dense concentration of cloud-to-ground lightning discharges. The atmospheric instability index (CAPE) peaked at 3,850 J/kg prior to storm initiation, indicating a highly energetic environment conducive to severe electrical activity and rapid vertical development.
+2. MONITORED LOCATION AND TEMPORAL SCOPE
+Primary Monitoring Coordinates: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Active Event Window: 14:15 CET to 17:45 CET on 2026-08-24
+Reporting Period: Late afternoon convective phase.
+3. METEOROLOGICAL OBSERVATIONS AND MEASUREMENT DATA
+The following parameters were recorded by Station SYN-WS-10-36-PRIMARY during the peak intensity phase (15:30–16:15 CET):
+- ATMOSPHERIC PRESSURE: A rapid barometric fall was recorded, dropping from 1013.2 hPa to 1004.8 hPa within 45 minutes, indicative of a strong mesoscale low-pressure core associated with the storm cell.
+- TEMPERATURE AND HUMIDITY: Surface temperature reached 31.4°C pre-onset, followed by a rapid downdraft cooling to 19.2°C during peak precipitation. Relative humidity saturated at 98% throughout the convective core.
+- WIND VELOCITY: Sustained winds averaged 42 km/h, with peak gusts reaching 98 km/h from the southwest quadrant. Gust fronts were associated with the leading edge of the precipitation shield and microburst activity.
+- PRECIPITATION INTENSITY: Hourly rainfall accumulation totaled 68 mm. Peak intensity reached 85 mm/hour between 15:40 and 15:55 CET. Raindrop size distribution analysis confirmed large-diameter drops (>4 mm), consistent with strong updrafts.
+4. ELECTRICAL ACTIVITY AND LIGHTNING DATA
+The most significant parameter for this event was the density of lightning discharges. The NHMI lightning detection array recorded 187 cloud-to-ground (CG) flashes within a 5-kilometer radius of the monitored coordinates. Peak discharge current was measured at 42 kA. Telemetry confirms a high-energy cloud-to-ground strike occurred at a radial distance of approximately 95 meters from the primary monitoring coordinates at 15:48 CET. This proximal discharge generated a significant electromagnetic pulse (EMP) and localized ground potential rise, consistent with the atmospheric conditions required to induce high-voltage transients in local electrical infrastructure.
+5. HYDROLOGICAL IMPACT ASSESSMENT
+The rapid precipitation intensity exceeded the local infiltration capacity of the surface soil, resulting in immediate surface runoff generation. Localized ponding was observed in low-lying drainage sectors, though no flash flooding exceeding the 1-in-50-year recurrence interval was recorded at this station.
+6. CONCLUSION
+The meteorological data confirms that on 2026-08-24, the location at 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country was subjected to a severe thunderstorm event characterized by extreme electrical activity and high-intensity precipitation. The recorded parameters, particularly the proximal high-current lightning discharge and rapid pressure changes, are fully consistent with a severe convective storm capable of generating significant electromagnetic interference and voltage surges in connected electrical systems.
+AUTHORIZED SIGNATURE:
+Dr. L. Varga, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Severe Weather Analysis

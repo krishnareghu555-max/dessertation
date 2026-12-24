@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-20
+- Policy ID: PZ-PHI-000000021
+- Claim ID: 260000620
+- Date of loss: 2026-07-28
+- Date reported: 2026-07-29
+- Risk: Direct lightning strike
+- Cause of loss: Fire from a lightning strike spread from roof to the entire upper floor
+- Loss summary: Damage to Household contents
+- Damage description: Fire from a lightning strike spread from roof to the entire upper floor
+- Contact address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+- Contact phone: SYN-Phone+884 23 000023
+- Contact IBAN: VLT00 0000 0000 0000 0000 24
+Damaged items
+- Solid oak rectangular dining table (Household contents / Direct lightning strike): REPAIR  Estimated cost: €2700
+- Heavyweight cotton quilt set (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €400
+- Upholstered wingback reading chair (Household contents / Direct lightning strike): REPAIR  Estimated cost: €650
+- Hardcover personal library collection (Household contents / Direct lightning strike): REPAIR  Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+On July 28, 2026, a severe summer thunderstorm resulted in a direct lightning strike at my home, 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country. This strike caused a fire that spread from the roof to the entire upper floor, damaging my household contents. I immediately secured the property and disconnected affected equipment to limit further loss.
+Declarations:
+- The damaged household contents are owned by the policyholder or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved the damaged items for assessment.

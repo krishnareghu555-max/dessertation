@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI/REP/2026/08/17/07-KRP
+Date of Issue: 2026-08-17
+Reporting Period: 2026-08-17, 13:45–17:30 Local Standard Time
+Subject: Severe Thunderstorm and Lightning Activity Assessment
+Location: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+MONITORING STATION DATA:
+Primary Reference Station: NHMI-SYN-07-KRP (Surface Synoptic & Lightning Mapping Array)
+Station Coordinates: 47.89°N, 18.92°E (Located 2.4 km Northeast of reporting address)
+Data Integrity: Verified and validated by regional calibration protocol.
+METEOROLOGICAL PARAMETERS:
+Atmospheric Pressure: Rapid barometric depression recorded, falling from 1012 hPa to 998 hPa during the onset of convective development at 14:10.
+Wind Velocity: Sustained surface winds averaged 18 m/s. Peak gusts reached 34 m/s (Beaufort Scale 9) at 15:12, associated with downburst activity from mature cumulonimbus cells.
+Precipitation: Cumulative rainfall totaled 42 mm within a 90-minute interval. Maximum intensity peaked at 28 mm/hour between 14:50 and 15:20.
+Lightning Activity: High-density discharge activity detected. The automated lightning mapping system logged 147 distinct cloud-to-ground (CG) strikes within a 5-kilometer radius of the reporting coordinates. Peak strike density reached 12.4 CG strikes per square kilometer per hour between 14:55 and 15:40.
+Electrostatic Field: Vertical electric field intensity exceeded -85 kV/m, indicating severe charge separation and high potential for direct lightning attachment and induced electromagnetic transients.
+SEVERITY CLASSIFICATION:
+CLASS III SEVERE THUNDERSTORM (Lightning Dominant / Wind Gust Hazard)
+Convective Available Potential Energy (CAPE): > 2800 J/kg
+TECHNICAL METEOROLOGICAL SUMMARY:
+Synoptic analysis confirms the presence of a highly unstable airmass interacting with a localized mesoscale convergence boundary. The recorded atmospheric parameters, specifically the extreme vertical electric field gradients, rapid pressure drops, and high-frequency cloud-to-ground discharge rates, are fully consistent with a severe lightning storm event. The meteorological conditions at the specified time and location were conducive to the generation of powerful electromagnetic pulses and transient voltage surges in fixed electrical infrastructure and grounded systems.
+This report certifies the occurrence of a severe thunderstorm with significant lightning activity at the referenced location on the stated date.
+Dr. L. Kováč
+Senior Meteorologist, Regional Convective Analysis Division
+National Hydrometeorological Institute (NHMI)

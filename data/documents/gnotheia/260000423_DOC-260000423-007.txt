@@ -1,0 +1,17 @@
+Invoice No. F260000423
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Structural Spruce Floor Joist Array (Southern Perimeter) (House): Material €3,179.39, Labor €6,280.59, Disposal €2,540.02  ... €12,000.00
+  - 18mm Grade A Plywood Subfloor Panels (House): Material €484.80, Labor €744.08, Disposal €271.12  ... €1,500.00
+  - Heavy-Duty Polyethylene Vapor Barrier Membrane (House): Replacement item value  ... €8,000.00
+  - Interior Load-Bearing Partition Wall Studwork Base Plates (House): Material €2,901.43, Labor €5,710.37, Disposal €1,388.20  ... €10,000.00
+  - Foundation Perimeter Weep Hole Gratings (House): Material €2,262.50, Labor €4,646.86, Disposal €1,090.64  ... €8,000.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

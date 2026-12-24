@@ -1,0 +1,17 @@
+Invoice No. F260001652
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Solid hardwood dining table with eight matching chairs (Household contents): Replacement item value  ... €2,870.64
+  - Hand-knotted wool area rug measuring approximately two meters by three meters (Household contents): Replacement item value  ... €488.61
+  - Ceramic dinnerware and serving platter set comprising twenty-four pieces (Household contents): Replacement item value  ... €551.45
+  - Upholstered fabric armchair with rolled arms and wooden legs (Household contents): Replacement item value  ... €1,902.46
+  - Cotton-linen blend duvet cover and pillowcase ensemble (Household contents): Replacement item value  ... €471.24
+
+Subtotal: €6,284.40
+VAT 20%: €1,256.88
+Total: €7,541.28

@@ -1,0 +1,15 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-22
+Location: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Monitoring Station: NHMI-SYN-09-49
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Direct Atmospheric Discharge
+METEOROLOGICAL OBSERVATIONS:
+- Timeframe: 14:15–17:45 Local Standard Time
+- Precipitation: Peak intensity 58 mm/h; cumulative 94 mm
+- Wind: Sustained 65 km/h; maximum gusts 112 km/h (NNW)
+- Electrical Activity: 418 cloud-to-ground discharges recorded within 3 km radius. High-voltage surge sensors confirmed a direct atmospheric strike impact at target coordinates.
+- Atmospheric State: Extreme instability (CAPE > 3,500 J/kg); rapid cumulonimbus vertical development exceeding 14 km altitude.
+SEVERITY RATING: Level 4 – Extreme Storm Hazard
+TECHNICAL SUMMARY:
+Instrumental data confirms a severe thunderstorm cell generated a direct cloud-to-ground electrical discharge at the specified location during the late afternoon. Observed parameters are consistent with high-energy atmospheric breakdown and localized thermal impact phenomena.

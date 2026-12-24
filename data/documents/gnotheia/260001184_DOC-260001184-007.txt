@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0720-SYN07-LE
+Date of Issuance: 2026-07-20
+Event Date: 2026-07-20
+Reporting Period: 13:00 – 18:30 Local Time
+Location: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN07-05 (Surface & Lightning Detection Array)
+EXECUTIVE SUMMARY:
+On 2026-07-20, the national monitoring network recorded a severe convective weather system affecting the designated coordinates. The event was characterized by an intense summer thunderstorm with heavy rainfall, strong gusty winds, and frequent lightning activity. Instrumental data confirms atmospheric conditions were highly conducive to direct cloud-to-ground electrical impacts.
+METEOROLOGICAL MEASUREMENTS:
+- Precipitation: Total accumulation of 46.8 mm recorded over a 150-minute window. Peak intensity reached 24.1 mm/hour at 15:22.
+- Wind Conditions: Sustained mean wind speed of 38 km/h. Peak gust velocity measured at 89.4 km/h at 16:05, originating from the south-southwest quadrant.
+- Lightning Activity: The lightning detection array registered 158 cloud-to-ground (CG) flashes within a 5-kilometer radius of the reporting location. Three distinct high-magnitude discharges were localized within 50 meters of the specified address. Peak current intensity for the primary strike event was estimated at 128 kiloamperes (kA).
+- Atmospheric Pressure: Rapid barometric depression of 16 hPa observed between 14:15 and 15:00.
+- Temperature: Ambient air temperature peaked at 30.2°C prior to convective cooling, with a dew point of 22°C.
+SEVERITY CLASSIFICATION:
+- Thunderstorm Severity: SEVERE (Class 4/5)
+- Lightning Hazard Level: EXTREME (Direct strike probability index > 0.90)
+- Wind Hazard Level: HIGH (Gusts exceeding 85 km/h threshold)
+- Hydrological Impact: FLASH FLOOD WATCH LEVEL 2
+TECHNICAL ASSESSMENT:
+Radar reflectivity data from the regional network indicated a maximum intensity of 68 dBZ at the core of the convective cell, confirming heavy precipitation and robust updraft dynamics. Storm motion was tracked at 35 km/h toward the northeast. The high convective available potential energy (CAPE >2500 J/kg) combined with low-level wind shear created an environment highly favorable for the development of strong vertical electric fields. The localized lightning density exceeded the 95th percentile for historical summer data in this region. The recorded electrical parameters and strike localization are consistent with direct atmospheric discharge events impacting elevated structural elements. This meteorological assessment is based solely on observational data collected by NHMI-certified instruments and reflects the physical weather conditions present on the reported date.
+AUTHORIZED SIGNATURE:
+Dr. A. V. Kolar
+Senior Meteorologist, Convective Hazards Division
+National Hydrometeorological Institute (NHMI)
+Official Seal: NHMI-CONV-2026

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000214
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Three-seater fabric sofa in charcoal grey (Household contents): Repair: materials €1,626.64, labor €626.85, disposal €221.51  --> €2,475.00
+  * Solid oak dining table with six chairs (Household contents): Repair: materials €384.87, labor €150.94, disposal €90.19  --> €626.00
+  * Set of four cotton duvet covers and pillowcases (Household contents): Replacement item value  --> €451.63
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Samsung Galaxy Book Pro 14-inch Notebook Computer (Electronic devices): Repair: materials €1,333.06, labor €230.54, disposal €28.62  --> €1,592.22
+
+Assessed total: €6,609.65
+VAT 20%: €1,321.93
+Total assessed: €7,931.58

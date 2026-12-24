@@ -1,0 +1,14 @@
+Damage Calculation No. KS260002745
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,365.94, labor €261.90, disposal €192.58  --> €1,820.42
+  * Nespresso Vertuo Next Coffee Machine (Electronic devices): Repair: materials €549.51, labor €186.04, disposal €0.00  --> €735.55
+
+Assessed total: €2,555.97
+VAT 20%: €511.19
+Total assessed: €3,067.16

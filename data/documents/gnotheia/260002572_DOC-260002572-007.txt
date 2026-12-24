@@ -1,0 +1,17 @@
+Invoice No. F260002572
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Solid oak four-poster double bed frame (Household contents): Replacement item value  ... €2,478.88
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of hand-blown crystal stemware (Household contents): Replacement item value  ... €1,894.20
+  - Genuine leather reclining armchair (Household contents): Replacement item value  ... €1,955.46
+  - Polished stainless steel flatware set (Household contents): Replacement item value  ... €552.67
+
+Subtotal: €7,231.21
+VAT 20%: €1,446.24
+Total: €8,677.45

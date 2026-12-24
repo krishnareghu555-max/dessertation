@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001108
+Assessor: SYN-Inspector-87993
+Address: 81 SYN-Street-87993, SYN-City-03, KRP-47 01, SYN-Country
+Property Address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 92 087992
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Engineered oak floor planks (kitchen) (Flat): Replacement item value  --> €7,500.00
+  * Ceramic wall tiling and cement mortar bed (main bathroom) (Flat): Repair: materials €1,292.96, labor €3,461.07, disposal €745.97  --> €5,500.00
+  * Cast iron soil stack internal branch fitting (Flat): Repair: materials €1,393.87, labor €2,294.79, disposal €811.34  --> €4,500.00
+  * Moisture-resistant plasterboard ceiling panels (hallway corridor) (Flat): Repair: materials €505.10, labor €744.60, disposal €145.30  --> €1,395.00
+  * Solid pine internal door set (bathroom entrance) (Flat): Repair: materials €180.42, labor €428.92, disposal €118.66  --> €728.00
+
+Assessed total: €19,623.00
+VAT 20%: €3,924.60
+Total assessed: €23,547.60

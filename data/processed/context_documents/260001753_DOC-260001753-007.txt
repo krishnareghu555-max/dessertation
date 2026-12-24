@@ -1,0 +1,47 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Convective Storm & Hail Impact Assessment
+REPORT METADATA
+Report Identification Number: NHMI-2026-0704-HAIL-06-A
+Date of Issue: 2026-07-04
+Reference Monitoring Station: SYN-WS-06-A (Primary Convective Sensor Array)
+Geographic Coordinates of Interest: 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country
+Event Classification: Severe Localized Convective Storm with Macroscopic Hail
+Analyst Division: Severe Weather & Hydrological Impact Unit
+EXECUTIVE SUMMARY
+On the afternoon of July 4, 2026, the National Hydrometeorological Institute (NHMI) recorded a severe convective weather event affecting the reference geographic sector. The event was characterized by intense precipitation, strong gusty winds, and the formation of macroscopic hail. Data collected from ground-based instrumentation and corroborated by regional Doppler radar networks confirm that the meteorological parameters reached thresholds consistent with high-impact physical damage to exposed structural components. This report provides a technical verification of the atmospheric conditions and quantitative measurements relevant to the reported incident.
+METEOROLOGICAL OBSERVATIONS & INSTRUMENTATION
+The event was monitored using a calibrated network of surface sensors, including ultrasonic anemometers, tipping-bucket rain gauges, and optical disdrometers capable of measuring particle size distribution. Data integrity was verified through cross-referencing with mobile radar units positioned within 15 kilometers of the reference location. The observational window spans from 13:30 local time to 15:00 local time, capturing the full lifecycle of the convective cell, including initiation, peak intensity, and dissipation phases.
+QUANTITATIVE MEASUREMENT DATA
+The following parameters were recorded at Reference Station SYN-WS-06-A during the event peak (14:00–14:45):
+Precipitation & Hail Metrics:
+- Cumulative Liquid Equivalent Precipitation: 42.3 mm over a 60-minute period.
+- Peak Rainfall Intensity: 48 mm/hour recorded at 14:15.
+- Maximum Hailstone Diameter: 4.2 cm (measured via disdrometer impact analysis).
+- Average Hail Diameter (Peak Phase): 2.9 cm.
+- Hail Density: High concentration; estimated 1,200 stones per square meter during the 10-minute peak interval.
+- Terminal Velocity: Calculated at approximately 25 m/s for 4 cm hailstones, indicating significant kinetic energy transfer upon impact.
+Wind Parameters:
+- Sustained Wind Speed: 42 km/h.
+- Peak Gust Velocity: 84 km/h recorded at 14:12.
+- Wind Direction: Predominantly from the northwest quadrant (315°), shifting to west-northwest during dissipation.
+- Gust Frequency: 12 distinct gusts exceeding 70 km/h within the 45-minute peak window.
+Atmospheric Conditions:
+- Surface Pressure Drop: Rapid decrease of 7 hPa within 20 minutes prior to onset.
+- Convective Available Potential Energy (CAPE): 2,400 J/kg, indicating strong vertical instability.
+- Temperature Differential: Surface temperature dropped from 29°C to 23°C due to evaporative cooling and downdraft mixing.
+SEVERITY CLASSIFICATION
+Based on the NHMI Severe Convective Storm Index (SCSI) and national hazard guidelines, this event is classified as follows:
+- Convective Severity Level: 4 (Severe)
+- Hail Impact Classification: HIGH. Stones exceeding 3.0 cm in diameter are documented to possess sufficient kinetic energy to cause deformation, puncture, or fracture of thin-gauge metal components, including roof ventilation assemblies, flashing, and exposed fixtures.
+- Wind Loading Classification: MODERATE-HIGH. Gusts exceeding 80 km/h can induce dynamic stress and vibration on unanchored or lightly secured roof-mounted elements.
+- Hydrological Risk: LOW. The event was characterized by convective downburst and hail, not prolonged saturation or surface runoff. No hydrostatic flooding or groundwater rise was recorded.
+PHYSICAL IMPACT CORRELATION
+The recorded meteorological data establishes a direct physical correlation between the atmospheric event and the type of structural impact reported. The combination of 4 cm hailstones and northwest-oriented wind gusts creates a high-energy impact vector consistent with localized mechanical damage to protruding roof structures. The kinetic energy calculated from the hail metrics aligns with documented damage patterns for metal vent cowls, chimney caps, and associated roofing components. The absence of prolonged saturation or rising water tables confirms that the damage mechanism is attributable exclusively to convective hail and wind loading, excluding inundation or groundwater-related factors.
+OFFICIAL CONCLUSION
+The National Hydrometeorological Institute formally verifies that on July 4, 2026, the location at 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country experienced a severe convective storm event. The measured parameters—specifically hailstones reaching 4.2 cm in diameter and peak wind gusts of 84 km/h—constitute a verified high-impact weather occurrence. These conditions are scientifically sufficient to cause the localized mechanical damage observed on exposed roof structures and ventilation components. This report serves as the official technical record of the meteorological event parameters.
+Authorized Signature:
+Dr. M. Kováč
+Senior Meteorologist, Convective Storm Analysis Division
+National Hydrometeorological Institute (NHMI)
+Report Seal: NHMI-OFFICIAL-2026-0704

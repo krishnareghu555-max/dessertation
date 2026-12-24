@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL OBSERVATION REPORT
+REPORT REFERENCE: NHMI-SYN-2026-0823-A
+STATION IDENTIFIER: NHMI-SYN-08-23A
+OBSERVATION LOCATION: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+REPORT DATE: 2026-08-23
+EVENT PERIOD: 13:15 – 16:45 LOCAL STANDARD TIME
+SYNOPSIS:
+On 23 August 2026, the synoptic environment over the KRP-92 administrative sector was characterized by intense late-summer convective instability. A rapidly developing mesoscale convective system (MCS) traversed the region, producing severe localized thunderstorm activity consistent with high-level moisture advection and low-level thermal forcing. The atmospheric profile exhibited elevated convective available potential energy (CAPE), facilitating the formation of deep, vertically developed cumulonimbus clouds.
+METEOROLOGICAL MEASUREMENTS:
+Automated weather station NHMI-SYN-08-23A recorded the following parameters during the peak event window:
+- Precipitation Accumulation: 84.3 millimeters total over a 210-minute period.
+- Peak Rainfall Intensity: 58.7 millimeters per hour, sustained for 45 minutes between 14:30 and 15:15.
+- Wind Speed: Sustained winds of 42 km/h from the southwest, with peak gusts reaching 96 km/h at 14:42.
+- Barometric Pressure: Rapid fall from 1008 hPa to 996 hPa, indicating strong convective updraft dynamics.
+- Ambient Temperature: Decline from 26.4°C to 19.8°C following frontal passage.
+- Visibility: Reduced to 600 meters during peak precipitation due to dense hydrometeor concentration.
+SEVERITY CLASSIFICATION:
+Based on the National Convective Severity Index (NCSI), the event is classified as Level 4 (Severe Convective Storm). Doppler radar reflectivity data confirmed a core intensity exceeding 55 dBZ, indicative of torrential rainfall rates capable of overwhelming standard urban drainage infrastructure. The storm's microphysical structure included high concentrations of large-diameter hydrometeors, significantly increasing the kinetic energy of impinging precipitation against exterior surfaces.
+ATMOSPHERIC IMPACT ASSESSMENT:
+The combination of extreme rainfall intensity, wind-driven precipitation vectors, and rapid barometric pressure fluctuations created conditions highly conducive to rapid moisture ingress through standard residential building envelopes. The observed meteorological parameters align with mechanisms resulting in the saturation of interior environments and the subsequent deterioration of moisture-sensitive household contents. The volumetric discharge rate of the convective cell exceeded typical localized absorption capacities, directly correlating with environmental conditions affecting movable property within the specified coordinates. No secondary hydrological anomalies, such as groundwater uplift or fluvial inundation, were detected in the immediate vicinity of the observation point.
+CERTIFICATION:
+This report constitutes an official technical record of atmospheric conditions as measured by NHMI certified instrumentation. Data has been validated against regional synoptic networks and remains subject to standard meteorological quality assurance protocols.
+DR. ELARA VOSK
+SENIOR METEOROLOGIST
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-COUNTRY

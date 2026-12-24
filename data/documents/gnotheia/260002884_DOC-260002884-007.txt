@@ -1,0 +1,18 @@
+Invoice No. F260002884
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Porcelain stoneware bathroom floor tiling (Flat): Material €2,757.46, Labor €4,339.30, Disposal €903.24  ... €8,000.00
+  - Wall-mounted ceramic washbasin unit (Flat): Replacement item value  ... €6,000.00
+  - Internal PVC main soil stack section (Flat): Material €1,188.57, Labor €3,480.48, Disposal €330.95  ... €5,000.00
+  - Vinyl composite kitchen splashback paneling (Flat): Material €4,903.43, Labor €7,555.37, Disposal €984.56  ... €13,443.36
+  - Engineered oak laminate hallway flooring (Flat): Material €1,230.98, Labor €2,717.49, Disposal €1,051.53  ... €5,000.00
+  - Enamel-coated cast iron bathtub surround (Flat): Material €292.03, Labor €674.97, Disposal €233.00  ... €1,200.00
+
+Subtotal: €38,643.36
+VAT 20%: €7,728.67
+Total: €46,372.03

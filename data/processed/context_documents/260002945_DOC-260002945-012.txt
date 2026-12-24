@@ -1,0 +1,17 @@
+Site Inspection Report
+Inspector: SYN-Inspector-45035
+Inspection Date: 2026-08-18
+Location:
+48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Property Status: Residential unit occupied. Lived-in condition confirmed. Furniture arranged normally. No signs of abandonment or vacancy.
+Cause of Loss: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards. Electrical surge propagated through building infrastructure into unit wiring.
+Weather Context: Late afternoon intense summer thunderstorm. Heavy rainfall. Frequent cloud-to-ground lightning strikes recorded in vicinity.
+Damage Assessment:
+Living Room: Samsung QN90B 65-inch Neo QLED Smart TV located in entertainment center. Mainboard and T-Con board completely surge-damaged. Screen remains blank despite power input. No response to remote or buttons. Condition: destroyed.
+Home Office: Apple MacBook Pro 16-inch M2 Max found charging at time of loss. Logic board fried internally. Chassis warm to touch. Visible burn marks near USB-C port. Device fails to POST. Condition: heavily damaged. HP LaserJet Pro MFP M428fdw Multifunction Printer located on work desk. Control panel glass shattered. Main controller board surge-damaged beyond repair. Condition: heavily damaged.
+Bedroom: Sony PlayStation 5 Digital Edition CFI-2000 plugged into wall outlet in gaming area. Power supply unit short-circuited upon impact. Unit emits burning plastic odor. Refuses to power on. Internal components charred. Condition: destroyed.
+Hallway: TP-Link Archer AX73 AC3000 Wi-Fi Router mounted in utility closet. Internal network processor destroyed by voltage spike. Ethernet and WAN ports visibly charred and fused shut. Plastic casing melted around ports. Condition: moderately damaged.
+General Contents: Household contents show overvoltage-damaged state. Moderate damage observed across electrical components and sensitive circuitry.
+Missing Items: Stolen or removed items absent. Empty spaces noted where items previously stood. No forced entry observed.
+Mitigation: Affected equipment disconnected from power. Professional assessment arranged.
+Photos: Reference attached. Document physical condition only.

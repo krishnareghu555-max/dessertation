@@ -1,0 +1,18 @@
+Invoice No. F260000559
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Solid oak bathroom vanity unit (Household contents): Material €1,212.16, Labor €493.25, Disposal €98.47  ... €1,803.88
+  - Thick woven cotton bath mat (Household contents): Replacement item value  ... €75.33
+  - Upholstered reading armchair (Household contents): Material €1,199.77, Labor €302.60, Disposal €285.52  ... €1,787.89
+  - Hardwood bedroom chest of drawers (Household contents): Material €1,105.47, Labor €394.29, Disposal €197.21  ... €1,696.97
+  - Ceramic decorative storage jars (Household contents): Material €231.20, Labor €37.44, Disposal €16.58  ... €285.22
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €181.08, Labor €343.99, Disposal €152.51  ... €677.58
+
+Subtotal: €6,326.87
+VAT 20%: €1,265.37
+Total: €7,592.24

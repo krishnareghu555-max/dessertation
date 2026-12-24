@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001283
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * Elevator Frequency Inverter Drive (House): Replacement item value  --> €6,880.00
+  * Elevator Motor Contactor Assembly (House): Repair: materials €2,070.82, labor €4,602.43, disposal €766.75  --> €7,440.00
+  * Vertical Power Feeder Cabling Run (House): Repair: materials €2,722.61, labor €3,824.79, disposal €952.60  --> €7,500.00
+  * Hallway Emergency Lighting Control Panel (House): Replacement item value  --> €1,400.00
+
+Assessed total: €24,705.00
+VAT 20%: €4,941.00
+Total assessed: €29,646.00

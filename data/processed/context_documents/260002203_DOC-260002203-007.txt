@@ -1,0 +1,17 @@
+Invoice No. F260002203
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Three-cushion linen sofa positioned near window (Household contents): Material €157.16, Labor €59.68, Disposal €33.16  ... €250.00
+  - Hand-knotted wool area rug covering floor space (Household contents): Replacement item value  ... €350.00
+  - Solid oak coffee table with turned legs (Household contents): Material €1,316.09, Labor €236.40, Disposal €97.72  ... €1,650.21
+  - Heavy cotton blackout curtains hanging on rod (Household contents): Material €239.80, Labor €84.08, Disposal €26.12  ... €350.00
+  - Collection of hardcover books stored on low shelf (Household contents): Replacement item value  ... €142.68
+
+Subtotal: €2,742.89
+VAT 20%: €548.58
+Total: €3,291.47

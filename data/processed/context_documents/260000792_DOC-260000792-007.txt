@@ -1,0 +1,17 @@
+Invoice No. F260000792
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Beige fabric sectional sofa (Household contents): Replacement item value  ... €3,763.64
+  - Solid oak dining table (Household contents): Material €1,955.09, Labor €360.16, Disposal €321.45  ... €2,636.70
+  - Woven cotton bedspread set (Household contents): Replacement item value  ... €596.46
+  - Ceramic kitchen dish set (Household contents): Replacement item value  ... €566.19
+  - Hardwood bookshelf unit (Household contents): Material €893.18, Labor €256.44, Disposal €63.68  ... €1,213.30
+
+Subtotal: €8,776.29
+VAT 20%: €1,755.26
+Total: €10,531.55

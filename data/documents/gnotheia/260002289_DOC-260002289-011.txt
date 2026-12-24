@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002289
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Rear strip foundation concrete beam (House): Repair: materials €2,064.54, labor €3,364.25, disposal €2,071.21  --> €7,500.00
+  * Vitrified clay soil stack pipe (House): Replacement item value  --> €356.00
+  * Reinforced concrete septic storage tank (House): Repair: materials €1,562.67, labor €4,500.11, disposal €1,537.22  --> €7,600.00
+  * External rendered masonry plinth (House): Repair: materials €1,947.42, labor €4,517.83, disposal €1,034.75  --> €7,500.00
+  * Internal cavity insulation board layer (House): Repair: materials €637.46, labor €1,706.15, disposal €741.44  --> €3,085.05
+
+Assessed total: €26,041.05
+VAT 20%: €5,208.21
+Total assessed: €31,249.26

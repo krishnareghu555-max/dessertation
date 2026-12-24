@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000147
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Plastered partition wall surface in hallway (Flat): Repair: materials €1,138.29, labor €3,145.64, disposal €816.07  --> €5,100.00
+  * Mineral fiber suspended ceiling panels in living room (Flat): Replacement item value  --> €1,350.00
+  * Engineered oak parquet flooring in master bedroom (Flat): Repair: materials €1,658.58, labor €2,587.77, disposal €553.65  --> €4,800.00
+  * Painted drywall surface in kitchen (Flat): Repair: materials €4,232.86, labor €8,261.19, disposal €2,005.95  --> €14,500.00
+  * Timber skirting board assembly in corridor (Flat): Repair: materials €53.02, labor €128.50, disposal €10.48  --> €192.00
+
+Assessed total: €25,942.00
+VAT 20%: €5,188.40
+Total assessed: €31,130.40

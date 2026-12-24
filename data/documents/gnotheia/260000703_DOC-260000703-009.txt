@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Report Reference: NHMI-MET-2026-0809-SYN06
+Issue Date: 2026-08-09
+SUBJECT: Verification of Severe Convective Weather Event
+LOCATION: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+EVENT DATE/TIME: 2026-08-09, 14:00 – 18:00 Local Time
+1. EXECUTIVE METEOROLOGICAL SUMMARY
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe localized convective storm system affecting the SYN-City-06 administrative zone on the afternoon of 9 August 2026. Atmospheric sounding data and real-time monitoring networks recorded extreme thermodynamic instability, characterized by a Convective Available Potential Energy (CAPE) value exceeding 4,200 J/kg. This high-energy environment, combined with strong low-level wind shear, facilitated the rapid development of a mature supercell thunderstorm structure directly over the specified coordinates.
+2. SURFACE OBSERVATIONS AND MEASUREMENT DATA
+Primary verification data was collected from the nearest certified surface observation station (Station ID: SYN-REF-006), located within a 1.5-kilometer radius of the reported location. Between 15:30 and 16:15, the station recorded the following peak meteorological parameters:
+- Maximum Sustained Wind Speed: 72 km/h
+- Peak Wind Gust: 108 km/h (Direction: North-Northwest)
+- Total Precipitation Accumulation (1-hour): 58.3 mm
+- Maximum Rainfall Intensity: 52 mm/hour
+- Minimum Barometric Pressure: 991.8 hPa (indicating a rapid pressure drop of 9.2 hPa in 40 minutes)
+- Ambient Air Temperature: 29.1 °C
+3. HAIL AND RADAR ANALYSIS
+Dual-polarization Doppler radar imagery (NHMI Radar Node SYN-RAD-04) detected a high-reflectivity core (Z > 75 dBZ) associated with the storm cell. Ground-based hail detection sensors and optical verification confirmed the presence of large hailstones. The maximum recorded hailstone diameter at the reference station was 49 millimeters, consistent with the golf-ball size classification. The hail core remained stationary over the target sector for approximately 22 minutes, indicating a slow-moving, high-intensity convective cell.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded wind gusts exceeding 90 km/h, intense precipitation rates, and hail diameter greater than 40 mm, this event is officially classified as a Level 3 Severe Thunderstorm under the NHMI Convective Storm Severity Scale. The meteorological data conclusively verifies the presence of violent atmospheric conditions and large hail at the specified location and time. These parameters correspond to a severe convective event capable of producing significant impact damage. No hydrological flooding or groundwater rise was recorded; the event was strictly convective in origin.
+AUTHORIZED BY:
+Dr. A. V. Synovik, Chief Meteorologist
+Regional Operations Center, NHMI
+Contact: SYN-Phone+884 101 5500

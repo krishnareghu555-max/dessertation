@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000787
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2025-12-31
+
+Damage assessment:
+  * Three-seater upholstered sofa (Household contents): Repair: materials €2,590.34, labor €678.04, disposal €318.28  --> €3,586.66
+  * Hardwood floor-standing bookcase (Household contents): Repair: materials €815.00, labor €342.82, disposal €298.46  --> €1,456.28
+  * Woven wool area rug (Household contents): Replacement item value  --> €381.50
+
+Assessed total: €5,424.44
+VAT 20%: €1,084.89
+Total assessed: €6,509.33

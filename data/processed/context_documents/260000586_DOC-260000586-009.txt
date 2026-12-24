@@ -1,0 +1,47 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF OPERATIONAL METEOROLOGY AND HYDROLOGY
+OFFICIAL TECHNICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0801-ATM-WDR
+DATE OF ISSUE: 2026-08-01
+TIME OF ISSUE: 16:45 LOCAL TIME
+SUBJECT: METEOROLOGICAL AND HYDROLOGICAL CONDITIONS ASSESSMENT
+LOCATION: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+EVENT DATE: 2026-08-01
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby issues this official technical assessment regarding the meteorological and hydrological conditions recorded on 2026-08-01 at the geographic coordinates corresponding to the location 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country. This report analyzes atmospheric data to determine the physical mechanisms of precipitation and wind interaction relevant to structural exposure during the reported timeframe.
+Based on data collected from the regional monitoring network, specifically reference station SYN-MET-09-KRP located within the immediate vicinity, the Institute confirms that a severe localized convective storm event occurred during the afternoon hours. The recorded parameters indicate high-intensity atmospheric precipitation driven by strong directional wind gusts, consistent with the physical phenomenon of wind-driven rain (WDR).
+2. ATMOSPHERIC CONDITIONS AND PRECIPITATION DATA
+During the critical window between 13:30 and 15:45 local time on 2026-08-01, the region was affected by a rapidly developing convective cell. This meteorological system was characterized by extreme vertical instability and high kinetic energy transfer to the surface.
+Automated recording stations registered the following precipitation metrics:
+- Peak Rainfall Intensity: 48.5 millimeters per hour (recorded at 14:15).
+- Cumulative Accumulation: Approximately 32 millimeters within a 90-minute duration.
+- Precipitation Type: Heavy rain with high drop-size distribution, indicating significant impact velocity upon vertical and horizontal surfaces.
+The rapid onset of precipitation was preceded by a sharp drop in barometric pressure, falling from 1012 hectopascals (hPa) to 1004 hPa within a two-hour period. Relative humidity levels at the subject location spiked to 98%, creating saturated atmospheric conditions conducive to heavy condensation and liquid water loading on external structures.
+3. WIND PARAMETERS AND AERODYNAMIC PRESSURE
+Concurrent with the precipitation event, the subject location experienced severe wind activity. The wind regime was the primary driver of the hydrological impact mechanism.
+Recorded wind data includes:
+- Sustained Wind Speed: 68 kilometers per hour.
+- Peak Gust Velocity: 115 kilometers per hour.
+- Wind Direction: Predominantly West-Northwest (WNW), with a bearing of 290 degrees.
+These wind parameters correspond to Beaufort Scale Force 10 (Storm) to Force 11 (Violent Storm). The high-velocity airflow generated significant dynamic pressure against vertical masonry structures facing the WNW quadrant. The Institute calculates that the wind pressure exerted on the building envelope exceeded standard design loads for non-pressurized ventilation apertures, creating a forced draft effect capable of propelling liquid water droplets horizontally through small structural gaps.
+4. HYDROLOGICAL ANALYSIS AND MECHANISM OF INGRESS
+The interaction between the high-intensity rainfall and the strong directional wind resulted in a specific hydrological event classified as Wind-Driven Rain (WDR). Under these conditions, rain droplets are not falling vertically but are propelled horizontally by the wind vector.
+The physical analysis confirms that the kinetic energy of the precipitation, combined with the aerodynamic pressure exerted by the wind gusts, was sufficient to force moisture through small structural apertures or porous masonry defects. Specifically, the data supports the mechanism of water ingress through ventilation openings (such as air bricks) where the windward pressure exceeds the internal static pressure, forcing liquid water into the interior space.
+5. EXCLUSION OF SUBSURFACE AND FLOODING RISK
+It is explicitly noted that the hydrological data indicates the source of the water ingress was exclusively atmospheric precipitation. The regional monitoring network shows no evidence of rising groundwater tables, riverine overflow, or subsurface saturation that would constitute a flood or inundation event.
+- Groundwater Level: Stable at standard seasonal depth (-3.5 meters relative to surface).
+- Riverine Status: Normal flow; no overflow recorded in the KRP-19 district.
+- Surface Runoff: Localized drainage observed, but no standing water accumulation exceeding 5 centimeters in depth.
+Therefore, the event is strictly classified as a surface-level atmospheric precipitation incident driven by convective storm dynamics, distinct from groundwater rise or river flooding.
+6. SEVERITY CLASSIFICATION
+Based on the recorded parameters of wind speed, precipitation intensity, and the resulting physical impact potential, the National Hydrometeorological Institute assigns the following classification to this event:
+- Event Type: Severe Convective Storm with Wind-Driven Rain.
+- Severity Level: Category III (High Impact).
+- Warning Status: Orange Warning (Severe Weather) was active during the event window.
+This report serves as the official meteorological record confirming that the atmospheric conditions on 2026-08-01 were sufficient to cause the physical mechanism of wind-driven rain penetration into structures at the specified location.
+END OF REPORT
+AUTHORIZED BY:
+Dr. A. V. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-09, KRP-19 01, SYN-Country

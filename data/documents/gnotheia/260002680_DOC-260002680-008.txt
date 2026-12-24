@@ -1,0 +1,17 @@
+Invoice No. F260002680
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - North-Facing Gypsum Board Wall Partition (Flat): Replacement item value  ... €6,000.00
+  - Fixed Low-Voltage Electrical Cable Run (Flat): Replacement item value  ... €5,000.00
+  - Plastered Ceiling Surface Layer (Flat): Material €1,815.49, Labor €3,649.33, Disposal €535.18  ... €6,000.00
+  - Internal Wooden Window Frame Assembly (Flat): Material €464.84, Labor €603.22, Disposal €131.94  ... €1,200.00
+  - Interior Wall Emulsion Paint Finish (Flat): Material €476.56, Labor €969.61, Disposal €284.76  ... €1,730.93
+
+Subtotal: €19,930.93
+VAT 20%: €3,986.19
+Total: €23,917.12

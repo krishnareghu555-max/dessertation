@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001269
+Assessor: SYN-Inspector-66688
+Address: 754 SYN-Street-66688, SYN-City-08, KRP-12 01, SYN-Country
+Property Address: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+Phone: SYN-Phone+884 87 066687
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Exterior Wooden Base Panel (Flat): Repair: materials €322.94, labor €735.60, disposal €231.46  --> €1,290.00
+  * Subfloor Plywood Sheet (Flat): Replacement item value  --> €4,450.00
+  * Interior Drywall Partition (Flat): Repair: materials €1,422.49, labor €2,267.69, disposal €809.82  --> €4,500.00
+  * Laminate Flooring Strips (Flat): Repair: materials €1,600.99, labor €2,543.78, disposal €355.23  --> €4,500.00
+
+Assessed total: €14,740.00
+VAT 20%: €2,948.00
+Total assessed: €17,688.00

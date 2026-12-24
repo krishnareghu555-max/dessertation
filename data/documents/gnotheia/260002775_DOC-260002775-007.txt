@@ -1,0 +1,17 @@
+Invoice No. F260002775
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Kitchen interior drywall partition separating cooking area from hallway (House): Material €7,653.17, Labor €10,554.02, Disposal €1,792.81  ... €20,000.00
+  - Double-glazed aluminum-framed patio window adjacent to storage location (House): Replacement item value  ... €2,000.00
+  - Laminate flooring overlay installed directly on subfloor in kitchen zone (House): Material €2,439.67, Labor €6,579.19, Disposal €768.84  ... €9,787.70
+  - Exterior wooden entry door leading from kitchen corridor (House): Material €447.60, Labor €857.71, Disposal €194.69  ... €1,500.00
+  - Suspended acoustic ceiling tile grid in adjacent utility room (House): Material €695.57, Labor €1,719.33, Disposal €719.88  ... €3,134.78
+
+Subtotal: €36,422.48
+VAT 20%: €7,284.50
+Total: €43,706.98

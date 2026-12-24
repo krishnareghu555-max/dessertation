@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001028
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Stack of heavy cotton kitchen towels (Household contents): Replacement item value  --> €235.71
+  * Large wooden chop block (Household contents): Repair: materials €1,470.24, labor €201.25, disposal €305.20  --> €1,976.69
+  * Glazed ceramic fruit bowl (Household contents): Replacement item value  --> €90.00
+
+Assessed total: €2,302.40
+VAT 20%: €460.48
+Total assessed: €2,762.88

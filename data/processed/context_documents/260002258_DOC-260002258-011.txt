@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002258
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Exterior Load-Bearing Brick Wall (House): Replacement item value  --> €9,700.00
+  * Timber Roof Truss Framework (House): Repair: materials €5,779.07, labor €10,861.16, disposal €2,859.77  --> €19,500.00
+  * Internal Plasterboard Partition Wall (House): Replacement item value  --> €9,500.00
+  * Fixed Double-Glazed Window Unit (House): Replacement item value  --> €1,820.00
+  * Reinforced Concrete Floor Slab (House): Repair: materials €4,096.18, labor €6,261.19, disposal €442.63  --> €10,800.00
+  * External Rendered Block Work Wall (Outbuilding): Repair: materials €1,028.82, labor €2,068.41, disposal €802.77  --> €3,900.00
+  * Corrugated l Roof Cladding (Outbuilding): Replacement item value  --> €7,500.00
+
+Assessed total: €62,720.00
+VAT 20%: €12,544.00
+Total assessed: €75,264.00

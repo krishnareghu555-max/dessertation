@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001492
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Dark Grey Upholstered Armchair (Household contents): Repair: materials €1,428.87, labor €330.32, disposal €406.89  --> €2,166.08
+  * Solid Walnut Dining Table (Household contents): Repair: materials €1,346.56, labor €312.11, disposal €369.61  --> €2,028.28
+  * Wool Area Rug (Household contents): Replacement item value  --> €308.00
+  * Wooden Storage Chest (Household contents): Repair: materials €1,403.36, labor €705.37, disposal €87.05  --> €2,195.78
+  * Cotton Throw Blanket (Household contents): Replacement item value  --> €304.50
+
+Assessed total: €7,002.64
+VAT 20%: €1,400.53
+Total assessed: €8,403.17

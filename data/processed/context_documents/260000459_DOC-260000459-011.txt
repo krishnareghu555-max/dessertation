@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000459
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * EPDM Synthetic Rubber Roof Membrane (Flat): Repair: materials €1,114.51, labor €2,645.57, disposal €739.92  --> €4,500.00
+  * Rigid Polyisocyanurate Insulation Board (Flat): Replacement item value  --> €1,900.00
+  * Moisture-Resistant Gypsum Ceiling Panels (Flat): Repair: materials €469.99, labor €847.57, disposal €82.44  --> €1,400.00
+  * Plastered Internal Partition Wall (Flat): Repair: materials €1,301.85, labor €2,138.40, disposal €356.77  --> €3,797.02
+  * Expansion Joint Cover Strip (Flat): Repair: materials €1,478.69, labor €2,253.31, disposal €768.00  --> €4,500.00
+
+Assessed total: €16,097.02
+VAT 20%: €3,219.40
+Total assessed: €19,316.42

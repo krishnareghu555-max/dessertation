@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-28
+Event Date: 2026-08-28
+Location: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Monitoring Station: SYN-LN-09-39
+Meteorological Assessment:
+Automated synoptic sensors at Station SYN-LN-09-39 recorded a severe convective thunderstorm event impacting the specified coordinates between 14:30 and 17:15 local time. Peak wind gusts reached 84 km/h. Hourly precipitation intensity peaked at 42 mm. The integrated lightning detection network logged 53 cloud-to-ground strikes within a 3-kilometer radius of the site. Barometric pressure exhibited a rapid drop of 4 hPa, indicative of strong convective updrafts and significant electrical charge separation.
+Severity Classification: Severe Thunderstorm (Level 3). High electrical hazard index confirmed. Atmospheric conditions were consistent with potential external voltage transients affecting local infrastructure. No surface flooding or groundwater rise was recorded at the monitoring point.

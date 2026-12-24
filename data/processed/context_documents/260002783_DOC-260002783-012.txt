@@ -1,0 +1,18 @@
+Invoice No. F260002783
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Heavy oak dining table with six matching chairs (Household contents): Material €1,957.56, Labor €601.51, Disposal €184.26  ... €2,743.33
+  - Woven wool area rug measuring two-by-three meters (Household contents): Replacement item value  ... €488.47
+  - Solid pine bookshelf unit (Household contents): Replacement item value  ... €1,475.91
+  - Cotton duvet set with floral pattern (Household contents): Material €341.21, Labor €64.28, Disposal €89.11  ... €494.60
+  - Ceramic decorative vases collection (Household contents): Replacement item value  ... €11,598.28
+  - Debris removal expenses (Debris removal expenses): Service: Material €107.75, Labor €160.56, Disposal €77.94  ... €346.25
+
+Subtotal: €17,146.84
+VAT 20%: €3,429.37
+Total: €20,576.21

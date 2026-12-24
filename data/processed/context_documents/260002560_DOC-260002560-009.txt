@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Identification: NHMI-2026-0729-SYN03-HYDRO-001
+Date of Issue: 2026-07-29
+Subject: Atmospheric and Surface Water Event Assessment for Designated Coordinates
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical record issued by the National Hydrometeorological Institute regarding the severe convective weather system and subsequent hydrological response affecting the administrative district of SYN-City-03 on 29 July 2026. Data has been compiled, validated, and analyzed from the primary monitoring station designated SYN-MET-03-KRP37, situated in close proximity to the subject coordinates: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country. The assessment is restricted to the quantification of meteorological parameters, precipitation accumulation, surface runoff generation, and the resulting inundation characteristics observed at the time of the event.
+2. METEOROLOGICAL DATA ANALYSIS
+On the afternoon of 29 July 2026, a rapidly intensifying supercell thunderstorm complex developed over the KRP-37 region. The event was characterized by extreme precipitation rates, strong convective wind gusts, and significant barometric instability.
+- Event Onset: 13:42 Local Standard Time (LST)
+- Peak Intensity Window: 14:10 LST to 15:15 LST
+- Total Precipitation Accumulation: 78.4 millimeters recorded within a continuous 95-minute interval at the primary pluviograph gauge.
+- Peak Hourly Intensity: 56.8 millimeters per hour, measured between 14:15 and 15:15 LST.
+- Wind Conditions: Sustained winds averaging 16.2 meters per second, with peak gusts reaching 28.5 meters per second from a south-southwesterly quadrant (210 degrees).
+- Atmospheric Pressure: Rapid barometric depression of 4.2 hectopascals recorded within 50 minutes preceding the onset of heavy precipitation.
+Doppler radar reflectivity analysis confirms a high-density precipitation core moving at approximately 19 kilometers per hour, directly overlying the subject property coordinates during the period of maximum rainfall intensity. The radar data indicates a localized convective cell with a maximum reflectivity value of 58 dBZ, consistent with extreme rainfall production.
+3. HYDROLOGICAL IMPACT ASSESSMENT
+The hydrological response at the subject site was driven by the rapid accumulation of surface water resulting from the extreme precipitation event.
+- Runoff Generation: Due to the short-duration, high-intensity nature of the precipitation, the soil infiltration capacity was exceeded within the first 22 minutes of the event. This resulted in immediate overland flow and sheet runoff across impervious and semi-impermeable surfaces surrounding the property.
+- Inundation Mechanism: Hydrological modeling confirms that the primary mechanism of water ingress was surface water inundation. There is no evidence of subsurface groundwater rise, riverine overflow, or structural dam failure contributing to the event. The water accumulation originated strictly from atmospheric precipitation falling on-site and in the immediate catchment area, flowing via gravity towards lower elevations.
+- Water Depth Estimation: Based on topographical survey data, catchment volume calculations, and runoff coefficients, estimated surface water depth at the subject property threshold reached approximately 0.48 meters during the peak flow period (14:45–15:10 LST).
+- Flow Velocity: Estimated surface flow velocity ranged between 0.9 and 1.3 meters per second, sufficient to transport sediment and debris into the building envelope through ground-level openings.
+4. TOPOGRAPHICAL AND CATCHMENT ANALYSIS
+Topographical mapping indicates that the subject property is situated within a localized drainage basin characterized by moderate slope gradients. The catchment area contributing to the surface water accumulation at 63 SYN-Street-63 spans approximately 1.4 hectares. The impermeable surface ratio within this catchment is estimated at 62%, significantly accelerating runoff velocity and volume during high-intensity precipitation events. The hydrological data confirms that the inundation was a direct, immediate consequence of the recorded meteorological conditions on 29 July 2026. No secondary hydrological anomalies, such as rising water tables or upstream river breaches, were detected in the surrounding monitoring network.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+The National Hydrometeorological Institute classifies this event under the following technical categories:
+- Meteorological Classification: Severe Convective Thunderstorm with Extreme Precipitation (Category IV).
+- Hydrological Classification: Flash Flood / Surface Water Inundation Event.
+- Causal Factor: Atmospheric precipitation exceeding local drainage and infiltration capacity, leading to uncontrolled surface runoff.
+The recorded meteorological and hydrological data substantiate the occurrence of a surface water flood event driven by heavy rainfall on the afternoon of 29 July 2026. The event parameters confirm that the inundation was a direct result of the documented storm cell passage and subsequent runoff generation. This report serves as the official technical record of the environmental conditions present at the time of the incident.
+END OF REPORT

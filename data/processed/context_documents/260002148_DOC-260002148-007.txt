@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0709-SYN5301-WIND-RAIN
+REPORT DATE: 2026-07-09
+SUBJECT: Technical Assessment of Convective Storm Activity and Associated Environmental Parameters
+LOCATION OF INTEREST: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+PRIMARY OBSERVING STATION: SYN-STN-5301 (Elevation: 245 m ASL; Grid Reference: 53-N-01)
+1.0 SYNOPSIS AND ATMOSPHERIC CONDITIONS
+On the date specified, the region experienced a localized but intense convective weather system characterized by rapid vertical development, strong downdrafts, and significant thermodynamic instability. Synoptic analysis indicates a cold front interaction with a pre-existing warm, moist air mass, creating a steep lapse rate conducive to severe thunderstorm formation. The atmospheric boundary layer exhibited high convective available potential energy (CAPE), measured at approximately 2,800 J/kg, driving vigorous updrafts followed by destructive microburst-scale downdrafts.
+2.0 METEOROLOGICAL MEASUREMENTS
+Data recorded at primary station SYN-STN-5301 and corroborated by secondary automated sensors within a 5-kilometer radius of the subject coordinates provide the following technical parameters for the event window (13:00 to 17:30 local time):
+2.1 Wind Velocity and Gust Analysis
+- Sustained Mean Wind Speed: 58 km/h (16.1 m/s)
+- Peak Gust Velocity: 132 km/h (36.7 m/s)
+- Gust Duration (>100 km/h): 22 minutes
+- Wind Direction: Primary flow from 240° (Southwest), shifting abruptly to 310° (Northwest) during peak intensity.
+- Vertical Wind Shear: Significant variation in wind speed and direction across the lowest 1,500 meters of the atmosphere.
+The recorded peak gusts demonstrate high-velocity turbulent airflow capable of generating substantial aerodynamic uplift forces on horizontal structural surfaces.
+2.2 Precipitation Intensity and Accumulation
+- Maximum 1-Hour Accumulation: 48.5 mm
+- Total Event Accumulation: 76.2 mm
+- Peak Intensity Rate: 62 mm/hour (recorded at 15:45)
+The precipitation profile indicates a short-duration, high-intensity convective rainfall event. The rapid delivery of moisture exceeded the infiltration capacity of the local soil matrix, leading to immediate surface runoff generation.
+2.3 Barometric Pressure and Temperature
+- Minimum Pressure: 998.4 hPa
+- Pressure Drop Rate: 6.2 hPa per hour during storm onset.
+- Ambient Temperature: Dropped from 28°C to 19°C within 40 minutes due to evaporative cooling associated with the downdrafts.
+3.0 HYDROLOGICAL ASSESSMENT
+Hydrological modeling based on the observed precipitation intensity and antecedent soil moisture conditions (Index: 82%) indicates a high risk of localized surface inundation and rapid drainage system overload. The runoff coefficient for the immediate urban environment was estimated at 0.65. The combination of intense rainfall and wind-driven rain vectors suggests that water penetration into building envelopes would likely occur through compromised or stressed roofing components, driven by both hydrostatic pressure and wind uplift mechanisms.
+4.0 SEVERITY CLASSIFICATION AND STRUCTURAL CORRELATION
+Based on the National Hydrometeorological Institute Convective Severity Index (CSI), this event is classified as LEVEL 4 (SEVERE).
+- Wind Load Threshold: The peak gust velocity of 132 km/h exceeds the standard design threshold for basic residential roofing materials (typically 110–120 km/h), indicating a high probability of mechanical displacement of unsecured or aging roofing elements.
+- Convective Impact: The presence of microburst characteristics and rapid pressure fluctuations creates conditions favorable for structural fatigue and immediate physical displacement of lightweight building components.
+- Hydrological Stress: The precipitation intensity rate of 62 mm/hour is sufficient to overwhelm standard residential drainage gradients, facilitating water ingress through any existing breaches in the building envelope.
+5.0 OFFICIAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-07-09, the geographic coordinates corresponding to 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country were subjected to a severe convective thunderstorm. The event was characterized by extreme wind gusts exceeding 130 km/h, high-intensity precipitation exceeding 75 mm, and rapid barometric pressure fluctuations. These meteorological and hydrological parameters are technically consistent with the generation of significant wind uplift forces and water penetration events affecting residential structures. The recorded environmental conditions represent a distinct, measurable weather hazard capable of causing structural displacement and water ingress.
+END OF REPORT
+AUTHORIZED SIGNATORY: DR. ELARA VOSS, SENIOR METEOROLOGIST
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-COUNTRY

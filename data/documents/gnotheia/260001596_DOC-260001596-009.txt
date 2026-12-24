@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-08-11-SYN09-KRP
+DATE OF ISSUE: 2026-08-11
+REPORTING PERIOD: 2026-08-11 13:00 – 19:00 LOCAL TIME
+SUBJECT: SEVERE CONVECTIVE STORM AND FLASH-FLOOD ASSESSMENT
+AFFECTED COORDINATES: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) formally confirms the occurrence of a high-intensity, localized convective storm event on 2026-08-11. Synoptic analysis indicates that thermodynamic instability and strong moisture advection from the southwestern quadrant created conditions favorable for rapid precipitation development and flash-flood generation within the SYN-City-09 drainage basin.
+METEOROLOGICAL OBSERVATIONS:
+Surface monitoring station SYN-MET-09-KRP recorded a rapid barometric pressure decline from 1014 hPa to 996 hPa between 14:00 and 15:30, indicative of a deep mesoscale convective system. Maximum sustained winds were measured at 62 km/h, with peak gusts reaching 88 km/h. Radar reflectivity data from the NHMI Doppler array confirmed precipitation cores exceeding 55 dBZ directly over the reported coordinates. Thermodynamic profiling revealed a Convective Available Potential Energy (CAPE) index of 2,850 J/kg and a lifted index of -12, confirming extreme atmospheric instability conducive to severe summer storms.
+PRECIPITATION ANALYSIS:
+Automated pluviograph SYN-RG-09-01, located within 500 meters of the subject site, recorded a cumulative precipitation total of 124 mm over a 140-minute duration. Peak intensity reached 52 mm/hour between 15:10 and 15:40. This intensity exceeds the regional 1-in-100-year design threshold for urban stormwater infrastructure. The temporal distribution of rainfall indicates a short-duration, high-magnitude pulse characteristic of severe convective activity.
+HYDROLOGICAL IMPACT AND FLOOD CLASSIFICATION:
+Hydrological modeling confirms that the precipitation rate significantly exceeded the saturated hydraulic conductivity of the local soil matrix (measured at 14 mm/hour) and the maximum conveyance capacity of the municipal combined sewer network. This discrepancy generated immediate surface runoff, classified under the NHMI Flood Severity Scale as Level 4 (Extreme). Hydraulic gradient reversal within the sanitary drainage system caused pressurized backflow, resulting in the discharge of untreated wastewater onto the surface. The inundation mechanism is strictly attributed to external meteorological forcing and subsequent hydrological failure, with no evidence of subsurface groundwater rise, desiccation, or internal mechanical failure contributing to the event.
+CONCLUSION:
+The documented parameters confirm a direct causal link between the severe convective storm and the resulting flash-flood conditions. The event represents a natural hazard exceeding standard engineering design parameters, resulting in contaminated surface water inundation and significant material impact at the reported location.
+[END OF REPORT]

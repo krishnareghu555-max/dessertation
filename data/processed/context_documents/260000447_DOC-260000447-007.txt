@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-47
+- Policy ID: PZ-PBI-000000048
+- Claim ID: 260000447
+- Date of loss: 2026-07-10
+- Date reported: 2026-07-11
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up from public sewer during violent storm with extreme precipitation
+- Loss summary: Damage to House
+- Damage description: Sewage backed up from public sewer during violent storm with extreme precipitation
+- Contact address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+- Contact phone: SYN-Phone+884 50 000050
+- Contact IBAN: VLT00 0000 0000 0000 0000 51
+Damaged items
+- Kitchen floating laminate flooring (House / Backflow waste): REPLACEMENT  Estimated cost: €17500
+- Bathroom ceramic wall tiling (lower section) (House / Backflow waste): REPAIR  Estimated cost: €10000
+- Ground floor interior plaster walls (House / Backflow waste): REPAIR  Estimated cost: €14500
+- Built-in base kitchen cabinets (House / Backflow waste): REPAIR  Estimated cost: €16500
+- WC Pan and cistern assembly (House / Backflow waste): REPLACEMENT  Estimated cost: €750
+- Perimeter wooden skirting boards (House / Backflow waste): REPAIR  Estimated cost: €350
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning
+Claimant narrative
+Claimant: I, SYN-Given-21 SYN-Family-47 (Policy PZ-PBI-000000048).
+Incident: On July 10, 2026, sewage backed up from the public sewer during a violent summer storm with extreme precipitation at 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country.
+Damage: The house ground floor is damaged. Kitchen laminate flooring is destroyed and base cabinets warped. Bathroom ceramic tiling is stained and the WC pan broken. Hallway plaster walls and living room skirting boards are water-damaged.
+Mitigation: I stopped using affected drains, contained the water, and started cleaning.
+Declarations:
+- I own the building and premises; used for residential purposes.
+- No material risk increase, change of use, or unoccupancy.
+- Immediate mitigating action taken.
+- Inspection allowed; damaged items preserved.

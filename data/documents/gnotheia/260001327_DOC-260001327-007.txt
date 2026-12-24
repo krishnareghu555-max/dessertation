@@ -1,0 +1,17 @@
+Invoice No. F260001327
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Primary underground copper water supply pipe segment (House): Replacement item value  ... €500.00
+  - Brass full-bore isolation  assembly at perimeter (House): Material €2,815.96, Labor €4,364.50, Disposal €819.54  ... €8,000.00
+  - Stainless steel braided flexible hose connector (House): Replacement item value  ... €8,000.00
+  - Reinforced concrete floor slab section beneath pipe trench (House): Material €3,835.50, Labor €6,271.93, Disposal €1,892.57  ... €12,000.00
+  - External cement-rendered brickwork around pipe penetration (House): Material €126.08, Labor €210.97, Disposal €62.95  ... €400.00
+
+Subtotal: €28,900.00
+VAT 20%: €5,780.00
+Total: €34,680.00

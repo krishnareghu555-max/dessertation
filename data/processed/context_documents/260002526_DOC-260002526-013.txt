@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002526
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Victorian-era clay chimney stack (House): Replacement item value  --> €7,280.00
+  * Hand-laid Welsh slate roofing (House): Repair: materials €2,247.37, labor €4,312.56, disposal €940.07  --> €7,500.00
+  * Plasterboard ceiling partition (House): Repair: materials €2,548.97, labor €5,228.83, disposal €1,722.20  --> €9,500.00
+  * Copper guttering run (House): Repair: materials €1,351.99, labor €4,158.39, disposal €1,989.62  --> €7,500.00
+  * Electrical distribution board (House): Replacement item value  --> €1,380.00
+  * Timber fascia and soffit panels (House): Repair: materials €377.86, labor €693.26, disposal €278.88  --> €1,350.00
+
+Assessed total: €34,510.00
+VAT 20%: €6,902.00
+Total assessed: €41,412.00

@@ -1,0 +1,15 @@
+Site Inspection Report
+Inspector: SYN-Inspector-9750
+Date: 2026-07-24
+Location: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Inspection conducted at 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country. Residence of SYN-Given-19 SYN-Family-97. Property occupied at time of loss on 2026-07-22. Late afternoon. Severe summer thunderstorm with intense lightning activity. Heavy rain recorded.
+Cause of Loss: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics. Independent electrician inspected distribution board. Confirmed damage originated from grid-side overvoltage event. No internal wiring faults identified.
+Damage Assessment:
+Living Room: Samsung QN85B 65-inch Neo QLED 4K Smart TV. Television screen went black. Rear chassis exhibits heavy scorch marks around power inlet. Internal inspection reveals completely melted T-Con board and fried capacitors. Damage caused by voltage spike. Item destroyed.
+Home Office: Apple MacBook Pro 16-inch Laptop (M2 Max). Situated on desk. Laptop suffered catastrophic hardware failure upon connection to wall outlet. Power adapter casing cracked. Motherboard shows signs of thermal runaway and short circuits. Item destroyed.
+Guest Bedroom: Sony PlayStation 5 Disc Drive Model CFI-1015B. Placed on media shelf. Console emits burning odor. Optical drive mechanism seized. Diagnostic checks indicate GPU and power supply unit fried by incoming surge. Item heavily damaged.
+Hallway: TP-Link Archer AX73 Wi-Fi 6 Router. Housed in wall cabinet. Router stopped functioning immediately. Ventilation slots show discoloration. Ethernet ports appear charred black due to high-voltage current passing through device. Item destroyed.
+Kitchen: Bose SoundTouch 30 Series III Smart Speaker. Resting on kitchen countertop. Speaker produced distorted noise before shutting down. Internal amplifier module fused shut. Audio drivers physically warped from electrical overload. Item heavily damaged.
+Solar Panel Inverter: External unit inspected. Control boards destroyed. Confirmed as primary surge entry point.
+General Observations: Property structure intact. No water intrusion damage. Electrical panel breakers tripped. Surge protection devices failed. Photos documented for all damaged units and electrical infrastructure. Exterior wiring shows no physical damage. Damage purely electrical. All damaged items disconnected from power. No further risk of fire. Claimant verified device operation status prior to loss.
+Conclusion: Significant damage to electronic devices. Loss event consistent with lightning-induced grid surge.

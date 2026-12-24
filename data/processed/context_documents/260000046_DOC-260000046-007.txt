@@ -1,0 +1,17 @@
+Invoice No. F260000046
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Samsung QN90C Neo QLED 65-Inch Television (Electronic devices): Replacement item value  ... €3,335.08
+  - Apple MacBook Pro 14-inch Laptop (M3 Max) (Electronic devices): Replacement item value  ... €2,441.72
+  - Sony PlayStation 5 Slim Gaming Console (Electronic devices): Material €596.31, Labor €36.58, Disposal €34.40  ... €667.29
+  - Stainless Steel Front-Loading Washing Machine (Household contents): Replacement item value  ... €1,192.64
+  - Full-Frame Digital SLR Camera with Lens Kit (Household contents): Replacement item value  ... €2,474.80
+
+Subtotal: €10,111.53
+VAT 20%: €2,022.31
+Total: €12,133.84

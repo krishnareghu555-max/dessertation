@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Date: 2026-09-02
+Station ID: NHMI-SYN06-26
+Location: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+EVENT CLASSIFICATION: Severe Autumn Gale / Convective Windstorm
+MEASUREMENT DATA:
+- Peak Gust Velocity: 86 km/h (recorded 15:42 local time)
+- Sustained Wind Speed: 72 km/h
+- Precipitation: 14 mm driving rain (2-hour accumulation)
+- Atmospheric Pressure: 991 hPa (rapidly falling)
+TECHNICAL ASSESSMENT:
+Official instrumentation confirms a localized severe windstorm event at the specified coordinates during late afternoon hours. Measured peak gusts exceeded 82 km/h, satisfying criteria for high-velocity wind loading. No surface inundation, flooding, or groundwater rise was detected at the site. Meteorological conditions are consistent with a convective windstorm profile capable of significant structural impact.
+[END REPORT]

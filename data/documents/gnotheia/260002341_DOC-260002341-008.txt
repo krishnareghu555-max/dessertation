@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002341
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Gypsum plasterboard partition wall (Flat): Repair: materials €2,041.25, labor €3,078.58, disposal €380.17  --> €5,500.00
+  * Engineered wood floorboards (Flat): Repair: materials €1,544.53, labor €2,393.01, disposal €562.46  --> €4,500.00
+  * Copper water supply pipe (Flat): Repair: materials €79.33, labor €194.27, disposal €62.40  --> €336.00
+  * Timber-framed access hatch (Flat): Repair: materials €1,745.48, labor €2,164.04, disposal €590.48  --> €4,500.00
+  * l-clad ventilation ductwork (Flat): Repair: materials €513.81, labor €774.63, disposal €91.56  --> €1,380.00
+
+Assessed total: €16,216.00
+VAT 20%: €3,243.20
+Total assessed: €19,459.20

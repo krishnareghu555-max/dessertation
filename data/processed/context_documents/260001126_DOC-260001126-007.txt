@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-15-SYN09-01
+DATE OF ISSUE: 2026-07-15
+CLASSIFICATION: SEVERE CONVECTIVE WEATHER EVENT
+SUBJECT: Atmospheric and Hydrological Conditions Assessment
+LOCATION OF INTEREST:
+29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+OBSERVATION PERIOD:
+2026-07-15, 12:00 to 18:00 Local Time
+PRIMARY REFERENCE STATION:
+Station ID: NHMI-SYN-09-01 (Proximal Sector Monitor)
+Coordinates: Verified relative to location of interest.
+METEOROLOGICAL SUMMARY:
+On the afternoon of 2026-07-15, the SYN-City-09 sector was impacted by a severe, localized summer thunderstorm system. Synoptic analysis indicates a rapid intensification of a mesoscale convective complex driven by high atmospheric instability and a sharp thermal gradient. Radar reflectivity data recorded peak values exceeding 55 dBZ within a 5-kilometer radius of the location of interest between 14:15 and 15:30. Barometric pressure dropped rapidly by approximately 4 hPa during the peak convective phase, consistent with intense downdraft activity.
+WIND MEASUREMENTS:
+Proximal station anemometry confirmed wind speed determination for the event sector. Peak instantaneous wind gusts were recorded at 82 km/h (22.8 m/s) from the southwest quadrant. Sustained wind speeds averaged 45 km/h during the period of maximum convective intensity. These values significantly exceed the regional baseline threshold for structural wind loading on residential exterior envelopes. The directional vector and velocity profile are consistent with aerodynamic uplift forces capable of compromising exterior roofing materials.
+PRECIPITATION AND HYDROLOGY:
+The event produced heavy, highly localized rainfall. Hourly precipitation rates peaked at 45 mm/h. Cumulative rainfall for the duration of the storm reached 68 mm. The intensity and duration of precipitation resulted in rapid surface saturation and significant overland flow generation. Hydrological monitoring of the local aquifer system confirms that the event was driven exclusively by atmospheric precipitation. There was no anomalous rise in the groundwater table, and no subsurface pressure anomalies were detected. The inundation risk was strictly limited to surface runoff and direct precipitation ingress.
+SEVERITY CLASSIFICATION:
+Class IV – Severe Convective Storm (High Wind and Rainfall Impact)
+TECHNICAL NOTES:
+All data points were verified through calibrated instrumentation at the primary reference station. The meteorological parameters recorded—specifically the combination of peak wind gusts exceeding 80 km/h and intense hourly rainfall—are consistent with physical mechanisms capable of causing exterior envelope compromise and subsequent water ingress into interior spaces. This report provides a technical assessment of atmospheric and hydrological conditions only. Structural liability, financial impact, and third-party assessments fall outside the jurisdictional scope of the NHMI.
+AUTHORIZED SIGNATORY:
+Dr. A. V. KRP, Senior Meteorologist
+National Hydrometeorological Institute
+SYN-Country

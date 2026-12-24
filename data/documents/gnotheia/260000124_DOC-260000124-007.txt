@@ -1,0 +1,16 @@
+Invoice No. F260000124
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Set of three absorbent cotton dish towels (Household contents): Material €81.42, Labor €13.16, Disposal €5.42  ... €100.00
+  - Hand-carved beechwood cooking utensil set (Household contents): Material €93.10, Labor €33.26, Disposal €23.64  ... €150.00
+  - Stack of six translucent polypropylene food storage boxes (Household contents): Replacement item value  ... €150.00
+  - Hardcover illustrated culinary guidebook (Household contents): Material €229.38, Labor €51.58, Disposal €15.69  ... €296.65
+
+Subtotal: €696.65
+VAT 20%: €139.33
+Total: €835.98

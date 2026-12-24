@@ -1,0 +1,45 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-40
+- Policy ID: PZ-PHI-000000041
+- Claim ID: 260001340
+- Date of loss: 2026-07-12
+- Date reported: 2026-07-14
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+- Contact phone: SYN-Phone+884 43 000043
+- Contact IBAN: VLT00 0000 0000 0000 0000 44
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2000
+- Denon AVR-X4800H 11.2-Channel AV Receiver (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Microsoft Surface Studio 2 Plus All-in-One PC (Electronic devices / Overvoltage): REPAIR  Estimated cost: €850
+- Apple MacBook Pro 14-inch (M2 Max) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- Sony PlayStation 5 Digital Edition (Electronic devices / Overvoltage): REPAIR  Estimated cost: €384
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+[CLAIMANT INFORMATION]
+Full Name: SYN-Given-14 SYN-Family-40
+Policy ID: PZ-PHI-000000041
+Claim ID: 260001340
+Contact Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Contact Phone: SYN-Phone+884 43 000043
+Contact IBAN: VLT00 0000 0000 0000 0000 44
+[INCIDENT DETAILS]
+Date of Loss: 2026-07-12
+Date Reported: 2026-07-14
+Risk Category: Overvoltage
+Cause of Loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+[NARRATIVE OF LOSS]
+On the afternoon of July 12, 2026, a severe summer thunderstorm with intense lightning activity struck in close proximity to my residence. I was present at the property when a direct lightning impact induced a catastrophic power surge that entered the home through the heat pump’s electrical connection. This event caused immediate and extensive damage to my household electronics. Specifically, lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor, which acted as the primary entry point for the surge that subsequently propagated through my internal wiring. The resulting overvoltage instantly destroyed several connected electronic devices across my home. In the living room, my Samsung QN90B 65-inch Neo QLED Smart TV and the Denon AVR-X4800H AV Receiver situated behind it were completely destroyed by the voltage spike, exhibiting visible burn marks and melted internal components. The Sony PlayStation 5 stored in the living room media cabinet also suffered a blown power supply and immediate shutdown. In my home office, the Microsoft Surface Studio 2 Plus short-circuited and failed to initialize. Additionally, my Apple MacBook Pro 14-inch, which was charging in the master bedroom, was fried and is completely non-functional. I immediately took mitigating action by arranging a professional assessment of the damage, and a licensed electrician confirmed the cause as a lightning-induced overvoltage traveling through the heat pump circuitry. I have preserved all damaged items and provided photo documentation for inspection.
+[DECLARATIONS]
+I confirm the following statements regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., professional assessment arranged, items secured).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

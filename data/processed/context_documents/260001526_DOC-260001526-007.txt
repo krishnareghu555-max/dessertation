@@ -1,0 +1,16 @@
+Invoice No. F260001526
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Cotton hall runner rug (Household contents): Material €265.85, Labor €49.37, Disposal €34.78  ... €350.00
+  - Solid wood console table (Household contents): Material €344.86, Labor €134.63, Disposal €91.37  ... €570.86
+  - Fabric-upholstered accent chair (Household contents): Material €509.15, Labor €123.32, Disposal €156.69  ... €789.16
+  - Ceramic decorative bowl (Household contents): Material €68.73, Labor €12.72, Disposal €18.55  ... €100.00
+
+Subtotal: €1,810.02
+VAT 20%: €362.00
+Total: €2,172.02

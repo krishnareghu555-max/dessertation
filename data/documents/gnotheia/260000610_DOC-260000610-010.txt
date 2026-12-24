@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000610
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * 12mm gypsum plasterboard panel section (House): Repair: materials €496.58, labor €596.44, disposal €361.98  --> €1,455.00
+  * Rockwool mineral insulation batt (House): Replacement item value  --> €3,400.00
+  * Treated softwood stud member (House): Repair: materials €2,229.16, labor €4,613.19, disposal €657.65  --> €7,500.00
+  * Galvanized steel furring channel (House): Repair: materials €2,219.16, labor €3,211.25, disposal €1,369.59  --> €6,800.00
+  * Cementitious damp-proof rendering coat (House): Repair: materials €1,199.36, labor €4,064.04, disposal €1,696.60  --> €6,960.00
+
+Assessed total: €26,115.00
+VAT 20%: €5,223.00
+Total assessed: €31,338.00

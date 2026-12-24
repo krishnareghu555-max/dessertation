@@ -1,0 +1,17 @@
+Invoice No. F260002101
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Terracotta ridge roof tiles (Flat): Material €1,383.59, Labor €2,760.21, Disposal €856.20  ... €5,000.00
+  - Brick chimney breast (Flat): Material €1,637.52, Labor €2,557.74, Disposal €804.74  ... €5,000.00
+  - Timber roof truss members (Flat): Material €1,584.10, Labor €2,670.83, Disposal €237.35  ... €4,492.28
+  - Plasterboard ceiling lining (Flat): Material €2,125.88, Labor €3,182.59, Disposal €691.53  ... €6,000.00
+  - External render finish (Flat): Material €1,425.99, Labor €1,943.83, Disposal €630.18  ... €4,000.00
+
+Subtotal: €24,492.28
+VAT 20%: €4,898.46
+Total: €29,390.74

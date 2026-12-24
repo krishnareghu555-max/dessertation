@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN05-20260727-EVT01
+Issuance Date: 2026-07-27
+Reporting Station: NHMI-SYN05-LTG01
+Observation Zone: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm Complex
+SUMMARY OF ATMOSPHERIC CONDITIONS:
+This official report documents the meteorological parameters and atmospheric phenomena recorded during a severe weather event occurring on 2026-07-27. Between 18:30 and 21:15 local time, the defined observation zone was impacted by a rapidly intensifying multicell thunderstorm system. The event exhibited high thermodynamic instability, significant convective development, and intense electrical discharge activity consistent with severe summer storm profiles.
+METEOROLOGICAL MEASUREMENTS:
+Automated monitoring stations and remote sensing networks operated by the NHMI recorded the following critical parameters during the peak intensity phase of the event:
+- Maximum Wind Gust Velocity: 92.4 km/h (direction 240 degrees)
+- Sustained Wind Speed: 45.0 km/h
+- Total Precipitation Accumulation: 48.2 mm recorded within a 60-minute interval
+- Peak Rainfall Intensity: 12.5 mm/min
+- Barometric Pressure: Rapid decline from 1008.2 hPa to 996.5 hPa over a 45-minute period
+- Ambient Temperature: Dropped from 29.1 degrees Celsius to 21.4 degrees Celsius coinciding with cold pool outflow
+- Relative Humidity: Increased from 62 percent to 94 percent
+LIGHTNING AND ELECTRICAL DISCHARGE ACTIVITY:
+The NHMI Lightning Detection Network (LDN) registered a total of 142 cloud-to-ground (CG) and intra-cloud (IC) strikes within a 5-kilometer radius of the specified coordinates between 18:45 and 20:30. Peak strike density reached 18 events per square kilometer per hour. Direct proximity strikes were detected at a distance of less than 300 meters from the observation zone. The high current density, rapid potential gradient changes, and electromagnetic pulse characteristics associated with this electrical activity are consistent with severe convective storm profiles capable of inducing transient voltage fluctuations in external infrastructure.
+SEVERITY CLASSIFICATION AND ASSESSMENT:
+Based on the recorded wind velocities, precipitation rates, and lightning density, this event has been officially classified under NHMI Protocol 7 as a "Severe Thunderstorm – Level 3." The Convective Available Potential Energy (CAPE) index exceeded 2,800 J/kg prior to storm initiation. The combination of intense precipitation, high-velocity wind gusts, and frequent close-range lightning discharges confirms that hazardous meteorological conditions prevailed throughout the duration of the event.
+OFFICIAL CERTIFICATION:
+The data presented herein reflects verified instrumental readings from NHMI-certified monitoring equipment. These measurements confirm the presence of extreme weather phenomena consistent with the reported timeframe and geographic location.
+AUTHORIZED SIGNATORY:
+Dr. SYN-Meteorologist-01
+Chief of Atmospheric Analysis
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 01 555 0100

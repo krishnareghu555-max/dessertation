@@ -1,0 +1,17 @@
+Invoice No. F260002670
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Wool woven area rug (Household contents): Replacement item value  ... €350.00
+  - Personal leather satchel (Household contents): Replacement item value  ... €1,803.09
+  - Set of silver-plated cutlery (Household contents): Replacement item value  ... €558.94
+  - Decorative ceramic vase (Household contents): Replacement item value  ... €1,196.96
+
+Subtotal: €6,891.76
+VAT 20%: €1,378.35
+Total: €8,270.11

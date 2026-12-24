@@ -1,0 +1,17 @@
+Invoice No. F260001909
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Suspended gypsum board ceiling panel (Flat): Material €418.89, Labor €811.54, Disposal €269.57  ... €1,500.00
+  - Interior painted drywall wall section (Flat): Material €1,639.34, Labor €3,951.16, Disposal €409.50  ... €6,000.00
+  - Wooden composite door frame (Flat): Material €175.81, Labor €485.42, Disposal €138.77  ... €800.00
+  - Ceramic floor tiling section (Flat): Replacement item value  ... €8,000.00
+  - Built-in kitchen cabinet carcass (Flat): Replacement item value  ... €15,000.00
+
+Subtotal: €31,300.00
+VAT 20%: €6,260.00
+Total: €37,560.00

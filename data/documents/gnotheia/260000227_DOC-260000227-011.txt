@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000227
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Repair: materials €588.73, labor €92.13, disposal €59.13  --> €739.99
+  * Apple MacBook Pro 16-inch Laptop (M3) (Electronic devices): Replacement item value  --> €2,611.16
+  * Bose QuietComfort Ultra Headphones (Electronic devices): Repair: materials €236.39, labor €47.65, disposal €9.96  --> €294.00
+  * Hand-woven wool area rug (Household contents): Repair: materials €248.77, labor €107.61, disposal €32.12  --> €388.50
+
+Assessed total: €5,498.45
+VAT 20%: €1,099.69
+Total assessed: €6,598.14

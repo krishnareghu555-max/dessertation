@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-24 SYN-Family-76
+- Policy ID: PZ-PBI-000000077
+- Claim ID: 260002576
+- Date of loss: 2026-07-23
+- Date reported: 2026-07-24
+- Risk: Earthquake
+- Cause of loss: Earthquake caused cracks in load-bearing walls and ceilings across multiple rooms
+- Loss summary: Damage to House
+- Damage description: Earthquake caused cracks in load-bearing walls and ceilings across multiple rooms
+- Contact address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+- Contact phone: SYN-Phone+884 79 000079
+- Contact IBAN: VLT00 0000 0000 0000 0000 80
+Damaged items
+- Load-bearing gypsum board partition wall (House / Earthquake): REPAIR  Estimated cost: €10000
+- Suspension-mounted l ceiling grid (House / Earthquake): REPAIR  Estimated cost: €5500
+- External masonry facade render coating (House / Earthquake): REPAIR  Estimated cost: €8000
+- Hardwood door frame casing assembly (House / Earthquake): REPAIR  Estimated cost: €900
+- Interior reinforced concrete floor screed slab (House / Earthquake): REPAIR  Estimated cost: €11500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+My name is SYN-Given-24 SYN-Family-76, and I am the policyholder for policy number PZ-PBI-000000077. I am submitting claim number 260002576 regarding damage to my residence located at 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country. The loss occurred on Thursday, July 23, 2026, during the late afternoon. At the time of the incident, the property was fully occupied, and the weather conditions were consistent with summer, featuring a clear sky, low humidity, and high ambient temperatures measuring approximately 31 degrees Celsius. A severe seismic event impacted our residential area, and the resulting tremors induced significant structural stress throughout the building envelope. Specifically, the earthquake caused cracks in load-bearing walls and ceilings across multiple rooms, leading to visible fracturing and misalignment of internal building components.
+In the hallway, the load-bearing gypsum board partition wall suffered seismic fracturing, displaying vertical fissures running through the plaster finish and underlying lath. Within the master bedroom, the suspension-mounted ceiling grid was heavily damaged; the suspension wires twisted and the interlocking channels dislocated, causing uneven sagging of the ceiling plane. On the exterior north wall, the masonry facade render coating fractured and spalled, forming a network of spiderweb cracks near the northern elevation window sills. At the kitchen entry, lateral shear forces acting upon the surrounding structure caused the hardwood door frame casing assembly to split and separate at the top corner joint. Additionally, in the utility room, the interior reinforced concrete floor screed slab developed a structural diagonal tension fracture line extending through the cementitious base layer beneath the ceramic tiling.
+Following the event, I took immediate steps to mitigate further loss. I arranged for a licensed structural engineer to professionally assess the damage, and their report confirmed the seismic origin of the fractures. I also carefully moved undamaged belongings away from the affected areas to protect them. I confirm that the policy number recorded in this submission aligns precisely with the case files. For any necessary communications or payments, my contact telephone is SYN-Phone+884 79 000079, and my bank account is VLT00 0000 0000 0000 0000 80 held at SYN-Bank-1.
+Declarations:
+I confirm that the building and business premises are owned by me as the policyholder. I declare that the insured location is used primarily for its intended residential purpose as specified in the policy. I state that there have been no material increases in risk, no change of property use, and no long-term unoccupancy. I confirm that immediate mitigating action was taken to prevent further damage. Finally, I allow inspection and have preserved the damaged items and provided photo documentation prior to any permanent repairs.

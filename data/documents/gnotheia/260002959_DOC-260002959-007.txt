@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-MET-2026-08-03-02-KRP
+Date of Issue: 2026-08-03
+Reporting Station ID: SYN-C02-KRP-01
+Subject: Meteorological and Hydrological Conditions Assessment for Severe Convective Storm Event
+LOCATION OF OBSERVATION:
+62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+EXECUTIVE SUMMARY:
+On 2026-08-03, between 14:00 and 17:30 local time, a severe multicell thunderstorm system impacted the designated observation zone. Atmospheric monitoring confirms conditions consistent with high-intensity convective activity, characterized by frequent cloud-to-ground electrical discharges and rapid precipitation accumulation. This report provides a technical assessment of the meteorological parameters recorded during the event window.
+METEOROLOGICAL MEASUREMENTS:
+Data aggregated from primary synoptic station SYN-C02-KRP-01 and adjacent lightning detection arrays indicate the following peak values during the event period:
+- Atmospheric Pressure: Rapid decline observed, minimum 992.4 hPa at 15:45.
+- Wind Velocity: Sustained winds of 42 km/h; peak gusts recorded at 87.3 km/h from the south-southwest.
+- Precipitation Intensity: 48.2 mm accumulated over a 90-minute period; peak intensity of 18 mm per 10 minutes.
+- Temperature: Pre-storm ambient 29.1°C; post-frontal drop to 21.4°C.
+- Relative Humidity: Elevated to 94% prior to frontal passage.
+- Electrical Activity: Lightning detection network registered 156 cloud-to-ground (CG) strikes within a 5-kilometer radius of the observation coordinates. Peak discharge current measured at 115 kiloamperes. Multiple return strokes recorded on a single channel, indicating high-energy potential.
+ATMOSPHERIC DYNAMICS AND SEVERITY CLASSIFICATION:
+Vertical atmospheric profiling indicates high convective available potential energy (CAPE) exceeding 2,800 J/kg, combined with strong low-level wind shear. These thermodynamic conditions facilitated the rapid development of mature cumulonimbus clouds with extensive electrification layers. The storm is classified under the National Convective Storm Scale as Level 3 (Severe).
+HYDROLOGICAL OBSERVATIONS:
+Soil moisture sensors indicate pre-event saturation levels at 82%. The high precipitation intensity exceeded local infiltration capacity, resulting in localized surface runoff and temporary ponding. No structural riverine flooding was recorded; hydrological impact remained confined to surface drainage systems and localized electrical infrastructure stress due to conductive atmospheric pathways.
+TECHNICAL CONCLUSION:
+The recorded meteorological parameters confirm a high-energy convective event with intense electrical discharge activity. The combination of high-current lightning strikes and rapid atmospheric pressure changes created conditions physically consistent with high-voltage transient surges on local power distribution networks.
+Authorized Signature:
+Dr. A. Novák, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

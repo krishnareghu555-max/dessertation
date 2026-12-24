@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002521
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Plastered masonry wall surface adjacent to boiler unit (House): Repair: materials €2,096.13, labor €5,242.66, disposal €1,661.21  --> €9,000.00
+  * Moisture-resistant gypsum board ceiling partition (House): Repair: materials €2,667.61, labor €5,191.81, disposal €1,640.58  --> €9,500.00
+  * Ceramic tile flooring substrate and grout matrix (House): Repair: materials €2,331.56, labor €4,001.14, disposal €1,167.30  --> €7,500.00
+  * Solid timber skirting board run (House): Repair: materials €89.99, labor €119.01, disposal €41.00  --> €250.00
+  * Mineral wool cavity insulation batts (House): Replacement item value  --> €3,010.00
+
+Assessed total: €29,260.00
+VAT 20%: €5,852.00
+Total assessed: €35,112.00

@@ -1,0 +1,17 @@
+Invoice No. F260000748
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Basement reinforced concrete floor screed (House): Material €3,284.21, Labor €7,719.60, Disposal €996.19  ... €12,000.00
+  - Interior cement-based plaster coating on load-bearing wall (House): Material €2,826.49, Labor €5,429.40, Disposal €1,744.11  ... €10,000.00
+  - Solid timber subfloor joist assembly (House): Replacement item value  ... €8,000.00
+  - Main drainage stack connection pipe (House): Replacement item value  ... €400.00
+  - Fixed ceramic floor tiling installation (House): Material €4,335.98, Labor €6,000.20, Disposal €1,663.82  ... €12,000.00
+
+Subtotal: €42,400.00
+VAT 20%: €8,480.00
+Total: €50,880.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000601
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Grey fabric armchair (Household contents): Repair: materials €1,621.59, labor €344.93, disposal €120.72  --> €2,087.24
+  * Red floral duvet cover (Household contents): Replacement item value  --> €525.84
+  * Oak wood coffee table (Household contents): Repair: materials €1,567.74, labor €347.53, disposal €560.10  --> €2,475.37
+  * Beige linen curtains (Household contents): Repair: materials €212.53, labor €78.78, disposal €37.69  --> €329.00
+  * Wool knitted throw blanket (Household contents): Replacement item value  --> €346.50
+
+Assessed total: €5,763.95
+VAT 20%: €1,152.79
+Total assessed: €6,916.74

@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE ID: NHMI-2026-0812-SYN06-76
+DATE OF ISSUE: 2026-08-12
+REPORTING AUTHORITY: Convective Analysis Division, SYN-City-06 Operations Center
+SUBJECT: TECHNICAL VERIFICATION OF ATMOSPHERIC PRECIPITATION AND WIND PARAMETERS
+1. EXECUTIVE SUMMARY
+This official document provides a technical assessment of the meteorological and hydrological conditions recorded at the reported coordinates on the date of the incident. Based on synoptic data, automated station telemetry, and Doppler radar interpolation, the event is classified as a Severe Convective Precipitation Event with associated high-velocity wind gusts. The recorded atmospheric parameters are consistent with the generation of rapid surface water accumulation and wind-driven precipitation ingress at the specified residential location.
+2. EVENT IDENTIFICATION AND LOCATION
+REPORTED LOCATION: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+EVENT DATE: 2026-08-12
+EVENT CLASSIFICATION: Severe Summer Thunderstorm / Intense Convective Rainfall
+TEMPORAL WINDOW: Late Afternoon (Peak intensity recorded between 15:15 and 15:45)
+3. SYNOPTIC AND THERMODYNAMIC CONTEXT
+On 12 August 2026, the broader region of SYN-City-06 was situated under a highly unstable thermodynamic airmass. Upper-level troughing interacted with strong surface heating, generating elevated Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg across the urban sector. A stationary frontal boundary approximately 20 kilometers west of the reported coordinates acted as a focal line for rapid vertical development of cumulonimbus cloud clusters.
+Atmospheric sounding data indicates a steep lapse rate between 850 hPa and 500 hPa, promoting vigorous updrafts capable of sustaining large hail and intense precipitation cores. The presence of moderate vertical wind shear (15 m/s between surface and 6 km altitude) organized the convective cells into a quasi-linear structure, enhancing the efficiency of precipitation delivery to the localized area of interest.
+4. LOCALIZED OBSERVATIONAL DATA
+Primary meteorological data was sourced from the nearest operational Automated Synoptic Station, ID: SYN-STA-06-A, located within a 1.5-kilometer radius of the reported address. Supplementary data was derived from NEXRAD-equivalent Doppler radar reflectivity scans at the 0.5-degree elevation angle.
+RECORDED METEOROLOGICAL PARAMETERS (PEAK PHASE):
+- Total Accumulated Precipitation: 48.2 mm within a 60-minute duration.
+- Peak Rainfall Intensity: 14.8 mm per minute, recorded at 15:28.
+- Maximum Wind Gust Velocity: 94 km/h, originating from 275° (West-Northwest).
+- Sustained Wind Speed: 46 km/h during the peak gust period.
+- Barometric Pressure: Rapid drop to a local minimum of 997.8 hPa at 15:22.
+- Ambient Temperature: Decreased from 29°C to 21°C concurrent with storm onset.
+- Radar Reflectivity: Core values reached 58 dBZ directly over the reported grid square, indicating extremely heavy precipitation intensity.
+5. HYDROLOGICAL IMPACT ASSESSMENT
+The recorded precipitation intensity significantly exceeded the standard urban drainage design capacity for the locality, which is rated for a maximum of 25 mm/hour for a 10-year return period. Hydrological modeling for the specific coordinates of 76 SYN-Street-76 indicates a high probability of rapid surface saturation and localized ponding within a 10-to-15-minute window following the onset of peak rainfall.
+The combination of intense vertical rainfall and high-velocity westerly wind gusts created conditions conducive to wind-driven rain penetration against vertical building envelopes facing the prevailing wind direction. The rapid pressure gradient and convective turbulence are technically consistent with the generation of water ingress through compromised or saturated envelope interfaces at the reported residential structure.
+6. SEVERITY CLASSIFICATION
+Based on the National Storm Severity Index, the event is classified as LEVEL 4 (SEVERE). The parameters recorded—specifically the 14.8 mm/min rainfall intensity and 94 km/h wind gusts—represent a localized extreme weather anomaly with a statistical recurrence interval exceeding 25 years for this specific micro-location. These atmospheric conditions are sufficient to overwhelm standard surface drainage and drive water ingress into residential structures.
+7. OFFICIAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 12 August 2026, the location at 76 SYN-Street-76 was subjected to a verified severe convective storm event. The recorded meteorological data demonstrates precipitation intensities and wind velocities capable of generating the reported hydrological impacts. This report serves as the official technical verification of the atmospheric conditions present at the time of the incident.
+AUTHORIZED SIGNATURE:
+Dr. M. Novak
+Senior Meteorologist, Convective Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-City-06 Operations Center

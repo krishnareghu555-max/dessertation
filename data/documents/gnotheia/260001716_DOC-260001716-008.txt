@@ -1,0 +1,16 @@
+Invoice No. F260001716
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Southern load-bearing brick wall (House): Material €3,404.53, Labor €5,723.04, Disposal €872.43  ... €10,000.00
+  - Ground-floor UPVC patio door assembly (House): Replacement item value  ... €1,500.00
+  - Asphalt composite roof shingles (House): Material €5,133.91, Labor €7,864.56, Disposal €2,107.68  ... €15,106.15
+  - Steel-reinforced main entry door frame (House): Material €372.51, Labor €866.38, Disposal €261.11  ... €1,500.00
+
+Subtotal: €28,106.15
+VAT 20%: €5,621.23
+Total: €33,727.38

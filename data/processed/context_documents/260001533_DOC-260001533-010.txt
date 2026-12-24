@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001533
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Beige vinyl plank flooring (House): Replacement item value  --> €7,500.00
+  * White painted wooden skirting boards (House): Repair: materials €75.01, labor €133.92, disposal €46.07  --> €255.00
+  * Particleboard subfloor (House): Replacement item value  --> €7,500.00
+  * Emulsion-painted plaster wall finish (House): Repair: materials €2,808.36, labor €6,027.32, disposal €664.32  --> €9,500.00
+  * Flexible plastic waste connector hose (House): Replacement item value  --> €7,360.00
+
+Assessed total: €32,115.00
+VAT 20%: €6,423.00
+Total assessed: €38,538.00

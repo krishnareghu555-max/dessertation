@@ -1,0 +1,17 @@
+Invoice No. F260001989
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Solid oak rectangular dining table with six upholstered chairs (Household contents): Material €2,117.99, Labor €510.92, Disposal €175.45  ... €2,804.36
+  - Hand-woven wool area rug with cream and charcoal geometric pattern (Household contents): Replacement item value  ... €350.00
+  - Set of twelve white ceramic dinner plates with blue floral rim design (Household contents): Replacement item value  ... €197.28
+  - Tall wooden display cabinet containing framed photographs and ceramic vases (Household contents): Material €1,284.33, Labor €450.25, Disposal €80.42  ... €1,815.00
+  - Floor-length cotton linen curtains in neutral beige tone (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €5,516.64
+VAT 20%: €1,103.33
+Total: €6,619.97

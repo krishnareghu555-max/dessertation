@@ -1,0 +1,15 @@
+Damage Calculation No. KS260002917
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * furnishings and textiles (Household contents): Repair: materials €617.60, labor €285.26, disposal €116.34  --> €1,019.20
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €373.30, labor €560.32, disposal €111.44  --> €1,045.06
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €398.74, labor €844.26, disposal €182.94  --> €1,425.94
+
+Assessed total: €3,490.20
+VAT 20%: €698.04
+Total assessed: €4,188.24

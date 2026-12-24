@@ -1,0 +1,17 @@
+Invoice No. F260000487
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Load-bearing drywall partition wall between living room and hallway (Flat): Replacement item value  ... €6,000.00
+  - Suspended gypsum board ceiling assembly over central living area (Flat): Material €1,605.89, Labor €3,314.70, Disposal €1,079.41  ... €6,000.00
+  - Fixed wooden entry door frame leading into living room (Flat): Material €187.17, Labor €447.38, Disposal €165.45  ... €800.00
+  - Built-in floor-to-ceiling storage cabinetry integrated into west wall (Flat): Material €1,825.31, Labor €4,751.22, Disposal €1,423.47  ... €8,000.00
+  - Hardwood parquet flooring beneath primary ignition zone (Flat): Material €1,458.57, Labor €2,789.42, Disposal €752.01  ... €5,000.00
+
+Subtotal: €25,800.00
+VAT 20%: €5,160.00
+Total: €30,960.00

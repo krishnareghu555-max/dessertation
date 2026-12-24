@@ -1,0 +1,16 @@
+Invoice No. F260002400
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Household contents – entrance corridor furnishings (Household contents): Material €1,254.05, Labor €471.71, Disposal €91.62  ... €1,817.38
+  - Household contents – hallway personal effects (Household contents): Material €1,321.08, Labor €404.11, Disposal €95.76  ... €1,820.95
+  - Household contents – kitchen linens and utensils (Household contents): Material €245.32, Labor €54.63, Disposal €50.05  ... €350.00
+  - Waterleakage expenses – leak localization services (Waterleakage expenses): Service: Material €605.29, Labor €776.77, Disposal €186.74  ... €1,568.80
+
+Subtotal: €5,557.13
+VAT 20%: €1,111.43
+Total: €6,668.56

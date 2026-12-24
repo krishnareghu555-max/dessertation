@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000017
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €1,937.15, labor €634.01, disposal €530.92  --> €3,102.08
+  * Wicker patio bistro set (Household contents): Replacement item value  --> €1,899.18
+  * Velvet-upholstered accent chair (Household contents): Repair: materials €549.69, labor €132.55, disposal €33.62  --> €715.86
+  * Hand-blown glass sculpture group (Household contents): Replacement item value  --> €90.00
+  * Embroidered cotton cushion set (Household contents): Repair: materials €170.97, labor €43.61, disposal €27.92  --> €242.50
+
+Assessed total: €6,049.62
+VAT 20%: €1,209.92
+Total assessed: €7,259.54

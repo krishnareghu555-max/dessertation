@@ -1,0 +1,17 @@
+Invoice No. F260000785
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Cast Iron Rainwater Guttering System (North Elevation) (House): Replacement item value  ... €8,000.00
+  - Rendered Brickwork Facade Panels (North Wall) (House): Material €494.45, Labor €872.40, Disposal €133.15  ... €1,500.00
+  - Hardwood Window Frame Surrounds (Living Room) (House): Material €449.26, Labor €1,163.29, Disposal €387.45  ... €2,000.00
+  - Clay Roof Ridge Tiles (Strike Point) (House): Replacement item value  ... €20,000.00
+  - External Timber Fascia Board (First Floor) (House): Material €3,718.72, Labor €5,768.79, Disposal €2,512.49  ... €12,000.00
+
+Subtotal: €43,500.00
+VAT 20%: €8,700.00
+Total: €52,200.00

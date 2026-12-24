@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0811-LT-07
+DATE OF ISSUE: 2026-08-11
+REPORTING AUTHORITY: Central Division of Synoptic Meteorology and Lightning Detection
+1. EVENT IDENTIFICATION AND GEOGRAPHIC PARAMETERS
+This report documents the atmospheric and geophysical conditions recorded on 2026-08-11 in relation to a reported direct atmospheric discharge event. The primary coordinates of interest correspond to the location designated as 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country. Data has been aggregated from the primary regional monitoring node, Station ID: STN-SYN07-ALPHA, and corroborated by the SYN-LN-GRID-07 lightning detection array.
+2. METEOROLOGICAL CONDITIONS AND OBSERVATIONS
+Between 14:30 and 18:00 local time on the date of the event, the region experienced a period of intense convective instability characteristic of severe summer thunderstorms. Synoptic analysis indicates a strong low-pressure trough moving across the sector, resulting in rapid barometric depression and elevated convective available potential energy (CAPE).
+Recorded parameters at Station STN-SYN07-ALPHA during the peak event window (15:45–16:15) include:
+- Atmospheric Pressure: 994.2 hPa, with a rapid fall rate of -3.8 hPa per hour.
+- Wind Velocity: Sustained speeds of 42 km/h with peak gusts reaching 96 km/h from a south-southwesterly quadrant.
+- Precipitation Intensity: Cumulative rainfall of 38.5 mm recorded over a 45-minute interval, with peak intensity exceeding 55 mm/hour.
+- Relative Humidity: 98% at the time of discharge.
+- Visibility: Reduced to less than 500 meters due to heavy hydrometeors.
+3. LIGHTNING DISCHARGE ANALYSIS
+The SYN-LN-GRID-07 high-resolution lightning mapping network detected a significant increase in cloud-to-ground (CG) activity between 15:30 and 16:30 local time. A total of 47 CG strokes were registered within a 5-kilometer radius of the primary coordinates.
+At 15:52 local time, the detection array registered a single, high-amplitude direct lightning strike with the following characteristics:
+- Strike Classification: Direct Cloud-to-Ground (CG)
+- Peak Current Amplitude: 82.4 kiloamperes (kA)
+- Return Stroke Polarity: Negative
+- Geographic Fix: Coordinates align within a 12-meter margin of error with the reported site at 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country.
+- Energy Index: Extreme. The recorded current amplitude exceeds the threshold typically associated with localized thermal ignition and structural flashover.
+4. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated atmospheric data, the event is classified under the NHMI Standardized Hazard Scale as follows:
+- Storm Severity: Class III (Severe Thunderstorm)
+- Lightning Hazard Level: Extreme (Direct Strike Confirmed)
+- Convective Energy Index: High
+The meteorological and geophysical data confirm that a direct, high-energy atmospheric electrical discharge impacted the specified geographic coordinates during the reported timeframe. The environmental conditions, including high humidity, rapid pressure drop, and elevated CAPE, were fully consistent with the generation of a severe thunderstorm capable of producing direct lightning strikes and associated thermal phenomena.
+END OF REPORT
+National Hydrometeorological Institute (NHMI)
+Central Division of Synoptic Meteorology
+SYN-Country

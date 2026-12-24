@@ -1,0 +1,17 @@
+Invoice No. F260002787
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - North-slope brick chimney stack upper section (House): Replacement item value  ... €8,000.00
+  - Natural slate roof tiling (north slope) (House): Replacement item value  ... €20,000.00
+  - Lime-plastered ceiling surface (master bedroom) (House): Material €3,063.22, Labor €5,864.54, Disposal €1,072.24  ... €10,000.00
+  - Cast-iron rainwater gutter (eastern fascia) (House): Material €2,097.62, Labor €4,119.18, Disposal €1,783.20  ... €8,000.00
+  - Timber roof bargeboard (northeast gable) (House): Material €3,572.66, Labor €6,676.23, Disposal €1,078.04  ... €11,326.93
+
+Subtotal: €57,326.93
+VAT 20%: €11,465.39
+Total: €68,792.32

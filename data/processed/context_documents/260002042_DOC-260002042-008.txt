@@ -1,0 +1,16 @@
+Invoice No. F260002042
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Walnut-finish solid wood sideboard (Household contents): Replacement item value  ... €1,748.57
+  - Charcoal-grey woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Oak wood freestanding bookcase (Household contents): Replacement item value  ... €1,385.97
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €112.93, Labor €104.16, Disposal €60.42  ... €277.51
+
+Subtotal: €3,762.05
+VAT 20%: €752.41
+Total: €4,514.46

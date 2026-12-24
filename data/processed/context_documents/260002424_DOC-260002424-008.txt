@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002424
+Assessor: SYN-Inspector-17740
+Address: 757 SYN-Street-17740, SYN-City-10, KRP-76 01, SYN-Country
+Property Address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 39 017739
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Rigid copper water supply pipe (House): Replacement item value  --> €425.00
+  * Engineered timber floorboards (House): Repair: materials €2,533.26, labor €4,046.97, disposal €1,099.77  --> €7,680.00
+  * Timber subfloor panels (House): Repair: materials €296.42, labor €744.50, disposal €399.08  --> €1,440.00
+  * Plasterboard wall lining (House): Repair: materials €906.58, labor €2,265.76, disposal €963.24  --> €4,135.58
+
+Assessed total: €13,680.58
+VAT 20%: €2,736.12
+Total assessed: €16,416.70

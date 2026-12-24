@@ -1,0 +1,16 @@
+Invoice No. F260002180
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Chromed-Vanadium Adjustable Wrench Set (Household contents): Replacement item value  ... €200.00
+  - Leather Key Case with Remote Fobs (Household contents): Replacement item value  ... €1,977.37
+  - Canvas Work Trousers (Household contents): Replacement item value  ... €793.17
+  - Rubber-Grip Gardening Shears (Household contents): Replacement item value  ... €1,870.38
+
+Subtotal: €4,840.92
+VAT 20%: €968.18
+Total: €5,809.10

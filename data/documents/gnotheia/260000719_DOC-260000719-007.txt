@@ -1,0 +1,17 @@
+Invoice No. F260000719
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Solid oak dining chair set (Household contents): Material €467.03, Labor €165.99, Disposal €114.17  ... €747.19
+  - Thick wool area rug (Household contents): Material €244.40, Labor €89.16, Disposal €16.44  ... €350.00
+  - Fabric upholstered armchair (Household contents): Material €657.33, Labor €184.27, Disposal €151.73  ... €993.33
+  - Particle board storage cabinet (Household contents): Replacement item value  ... €1,813.01
+  - Cotton blend curtains (Household contents): Material €238.99, Labor €67.80, Disposal €43.21  ... €350.00
+
+Subtotal: €4,253.53
+VAT 20%: €850.71
+Total: €5,104.24

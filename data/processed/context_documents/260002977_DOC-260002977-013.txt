@@ -1,0 +1,17 @@
+Invoice No. F260002977
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Three-Seater Linen Fabric Sofa (Household contents): Replacement item value  ... €3,949.46
+  - Solid Oak Wooden Dining Table (Household contents): Material €2,020.67, Labor €379.55, Disposal €338.15  ... €2,738.37
+  - Cotton Weave Bedding Set (Household contents): Replacement item value  ... €734.73
+  - Hand-Woven Wool Area Rug (Household contents): Material €271.50, Labor €56.83, Disposal €21.67  ... €350.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €266.44, Labor €603.92, Disposal €133.78  ... €1,004.14
+
+Subtotal: €8,776.70
+VAT 20%: €1,755.34
+Total: €10,532.04

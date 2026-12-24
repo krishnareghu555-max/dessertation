@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000244
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Reinforced concrete foundation wall (Basement Level) (Flat): Repair: materials €1,209.89, labor €3,278.07, disposal €1,012.04  --> €5,500.00
+  * Interior cementitious waterproofing membrane (Lower Perimeter Walls) (Flat): Repair: materials €1,620.10, labor €3,485.17, disposal €394.73  --> €5,500.00
+  * Plaster-finished masonry partition walls (Adjacent to ingress zones) (Flat): Repair: materials €1,291.67, labor €2,843.57, disposal €1,364.76  --> €5,500.00
+  * Engineered timber subfloor panels (Perimeter Zone) (Flat): Repair: materials €472.37, labor €624.47, disposal €223.16  --> €1,320.00
+  * Steel-framed basement window assemblies (Lower Exterior Facade) (Flat): Repair: materials €407.61, labor €663.64, disposal €28.75  --> €1,100.00
+
+Assessed total: €18,920.00
+VAT 20%: €3,784.00
+Total assessed: €22,704.00

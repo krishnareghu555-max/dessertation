@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001464
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Furnishings and Textiles (Household contents): Replacement item value  --> €2,086.10
+  * LG OLED65C2PSA 65-inch OLED Television (Electronic devices): Replacement item value  --> €3,844.89
+  * Apple MacBook Air 13-inch (M2 Chip) (Electronic devices): Repair: materials €1,531.34, labor €453.25, disposal €25.69  --> €2,010.28
+  * Sony PlayStation 5 Disc Edition (Electronic devices): Replacement item value  --> €721.83
+  * Samsung Galaxy Watch 6 Classic 47mm LTE (Electronic devices): Replacement item value  --> €2,553.32
+  * Xiaomi Mi Electric Scooter Pro 2 (Electronic devices): Replacement item value  --> €2,016.52
+
+Assessed total: €13,232.94
+VAT 20%: €2,646.59
+Total assessed: €15,879.53

@@ -1,0 +1,17 @@
+Invoice No. F260000416
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Grey Velvet Accent Chair (Household contents): Material €520.92, Labor €171.25, Disposal €65.32  ... €757.49
+  - Solid Oak Coffee Table (Household contents): Material €968.57, Labor €382.49, Disposal €272.23  ... €1,623.29
+  - Cotton Throw Blanket Set (Household contents): Replacement item value  ... €350.00
+  - Wool Area Rug (Household contents): Material €242.47, Labor €73.06, Disposal €34.47  ... €350.00
+  - Brown Leather Ottoman (Household contents): Material €311.94, Labor €68.14, Disposal €53.36  ... €433.44
+
+Subtotal: €3,514.22
+VAT 20%: €702.84
+Total: €4,217.06

@@ -1,0 +1,17 @@
+Invoice No. F260002235
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Galvanized steel roof ridge vent cowl (House): Replacement item value  ... €20,000.00
+  - Terracotta chimney stack cap (House): Replacement item value  ... €8,000.00
+  - Copper expansion flashing strip (House): Material €2,807.92, Labor €3,549.43, Disposal €1,642.65  ... €8,000.00
+  - Interlocking clay roof tiles (localized cluster) (House): Material €5,430.26, Labor €11,159.79, Disposal €3,409.95  ... €20,000.00
+  - Aluminum soffit ventilation panel (House): Material €611.57, Labor €759.80, Disposal €128.63  ... €1,500.00
+
+Subtotal: €57,500.00
+VAT 20%: €11,500.00
+Total: €69,000.00

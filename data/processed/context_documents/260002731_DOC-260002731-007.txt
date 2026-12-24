@@ -1,0 +1,17 @@
+Invoice No. F260002731
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - North-facing red brick masonry cladding (House): Replacement item value  ... €8,000.00
+  - Asphalt architectural shingles (House): Replacement item value  ... €8,000.00
+  - Double-glazed uPVC casement windows (House): Material €859.10, Labor €984.64, Disposal €156.26  ... €2,000.00
+  - Solid wood composite front entrance door (House): Material €491.03, Labor €789.70, Disposal €219.27  ... €1,500.00
+  - Gypsum board interior partition walls (House): Material €1,002.77, Labor €2,316.77, Disposal €826.98  ... €4,146.52
+
+Subtotal: €23,646.52
+VAT 20%: €4,729.30
+Total: €28,375.82

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000059
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * External aluminum casement window unit (Flat): Replacement item value  --> €1,116.00
+  * Aluminum-framed internal glass partition (Flat): Repair: materials €1,516.17, labor €2,447.12, disposal €536.71  --> €4,500.00
+  * Painted gypsum plasterboard wall paneling (Flat): Repair: materials €1,255.37, labor €3,096.81, disposal €1,147.82  --> €5,500.00
+  * Solid oak hardwood flooring section (Flat): Repair: materials €337.36, labor €575.44, disposal €147.20  --> €1,060.00
+
+Assessed total: €12,176.00
+VAT 20%: €2,435.20
+Total assessed: €14,611.20

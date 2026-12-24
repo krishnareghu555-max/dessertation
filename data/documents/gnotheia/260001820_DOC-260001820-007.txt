@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-20
+- Claim ID: 260001820
+- Date of loss: 2026-07-23
+- Date reported: 2026-07-30
+- Risk: Earthquake
+- Cause of loss: Earthquake caused cracks in flat walls and ceiling
+- Loss summary: Damage to Flat
+- Damage description: Earthquake caused cracks in flat walls and ceiling
+- Contact address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+- Contact phone: SYN-Phone+884 23 000023
+- Contact IBAN: VLT00 0000 0000 0000 0000 24
+Damaged items
+- Load-bearing partition wall separating kitchen and hallway (Flat / Earthquake): REPAIR  Estimated cost: €7000
+- Suspended gypsum board ceiling panel in master bedroom (Flat / Earthquake): REPLACEMENT  Estimated cost: €1000
+- Internal oak door frame leading to bathroom (Flat / Earthquake): REPAIR  Estimated cost: €440
+- Ceramic tile flooring substrate in main living area (Flat / Earthquake): REPAIR  Estimated cost: €3800
+- Exterior window glazing sealant perimeter in south-facing study (Flat / Earthquake): REPAIR  Estimated cost: €900
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+I, SYN-Given-20 SYN-Family-20, am submitting a claim for damage to my residential flat at 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country, following an earthquake on the morning of July 23, 2026. During clear summer weather, the seismic event caused cracks in the flat’s walls and ceiling. Specifically, the load-bearing partition wall between the kitchen and hallway fractured, a gypsum ceiling panel in the master bedroom detached, the bathroom door frame warped, the living room flooring substrate cracked, and the study window sealant was compromised. I immediately arranged a professional assessment and moved undamaged belongings to mitigate further harm. I confirm I own the building, it is used solely for residential purposes, there were no material increases in risk, and I allow inspection of the preserved damage.

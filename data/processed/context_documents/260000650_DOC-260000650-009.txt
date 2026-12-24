@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000650
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Gypsum plaster wall finish (internal party wall) (House): Repair: materials €2,255.97, labor €5,930.86, disposal €1,513.17  --> €9,700.00
+  * Solid oak timber floorboards (House): Repair: materials €2,867.61, labor €3,898.08, disposal €594.31  --> €7,360.00
+  * Suspended gypsum plasterboard ceiling (House): Repair: materials €2,371.04, labor €5,884.96, disposal €1,244.00  --> €9,500.00
+  * Exterior cementitious render coating (House): Repair: materials €2,186.74, labor €4,818.58, disposal €494.68  --> €7,500.00
+  * Hardwood skirting boards (House): Repair: materials €92.38, labor €145.09, disposal €23.53  --> €261.00
+  * Timber stud framing (House): Repair: materials €1,008.05, labor €2,006.98, disposal €830.08  --> €3,845.11
+
+Assessed total: €38,166.11
+VAT 20%: €7,633.22
+Total assessed: €45,799.33

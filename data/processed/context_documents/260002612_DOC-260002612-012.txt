@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002612
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Timber roof rafters (House): Repair: materials €4,084.47, labor €9,876.79, disposal €3,038.74  --> €17,000.00
+  * Chimney brickwork (House): Repair: materials €1,701.77, labor €3,496.79, disposal €2,301.44  --> €7,500.00
+  * Plasterboard ceiling lining (House): Replacement item value  --> €9,500.00
+  * External wall rendering (House): Repair: materials €904.91, labor €1,203.92, disposal €498.16  --> €2,606.99
+
+Assessed total: €36,606.99
+VAT 20%: €7,321.40
+Total assessed: €43,928.39

@@ -1,0 +1,17 @@
+Invoice No. F260002266
+Supplier: SYN-Contractor-28245
+Address: 273 SYN-Street-28245, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 44 028244
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Brick Chimney Stack (Upper Section) (House): Replacement item value  ... €8,000.00
+  - Clay Roof Tiles (Strike Zone) (House): Replacement item value  ... €20,000.00
+  - Timber Roof Rafters (Attic Void) (House): Material €4,285.52, Labor €10,996.74, Disposal €4,717.74  ... €20,000.00
+  - External Wall Plaster (Rear Gable) (House): Material €2,346.97, Labor €5,551.05, Disposal €2,101.98  ... €10,000.00
+  - Copper Valley Flashing (House): Replacement item value  ... €8,000.00
+
+Subtotal: €66,000.00
+VAT 20%: €13,200.00
+Total: €79,200.00

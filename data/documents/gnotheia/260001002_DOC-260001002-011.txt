@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001002
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Galvanized steel valley gutter section (House): Repair: materials €1,884.03, labor €4,103.69, disposal €1,512.28  --> €7,500.00
+  * Gypsum plasterboard ceiling panel (House): Replacement item value  --> €1,440.00
+  * Softwood roof truss beam (House): Repair: materials €4,691.16, labor €7,233.93, disposal €663.44  --> €12,588.53
+  * Internal wall plaster finish (House): Repair: materials €3,001.75, labor €5,910.33, disposal €587.92  --> €9,500.00
+  * Timber skirting board (House): Repair: materials €65.26, labor €145.07, disposal €44.67  --> €255.00
+
+Assessed total: €31,283.53
+VAT 20%: €6,256.71
+Total assessed: €37,540.24

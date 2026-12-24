@@ -1,0 +1,19 @@
+Invoice No. F260002018
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Three-Seater Upholstered Fabric Sofa (Household contents): Material €2,662.08, Labor €470.75, Disposal €614.85  ... €3,747.68
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Wall-Mounted Shelving Unit (Household contents): Material €518.58, Labor €220.05, Disposal €40.00  ... €778.63
+  - Cotton Percale Bedding Ensemble (Household contents): Material €288.41, Labor €61.73, Disposal €56.03  ... €406.17
+  - Linen Kitchen Window Drapes (Household contents): Material €394.77, Labor €66.06, Disposal €25.25  ... €486.08
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €278.64, Labor €577.84, Disposal €130.92  ... €987.40
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €189.06, Labor €560.41, Disposal €276.55  ... €1,026.02
+
+Subtotal: €7,781.98
+VAT 20%: €1,556.40
+Total: €9,338.38

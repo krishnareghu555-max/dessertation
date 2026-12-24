@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-08-27-ATM-45-SYN
+DATE OF ISSUE: 2026-08-27
+DATE OF EVENT: 2026-08-27
+TIME OF EVENT: 14:00 – 17:30 Local Standard Time
+SUBJECT: Atmospheric Precipitation Event Analysis and Hydrological Potential Assessment
+1. GEOGRAPHICAL SCOPE AND STATION DATA
+This report constitutes an official technical assessment of meteorological conditions recorded on the date of August 27, 2026, within the jurisdiction of the National Hydrometeorological Institute. The analysis pertains specifically to the geolocation identified as:
+45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Data acquisition for this assessment was derived from the primary automated synoptic monitoring station located in the immediate vicinity of the subject location:
+Station ID: SYN-WS-05-KRP
+Station Type: Urban Automated Synoptic Station
+Coordinates: [Synthetic Grid Reference]
+Elevation: 245 meters above mean sea level
+2. METEOROLOGICAL EVENT CHARACTERIZATION
+On the afternoon of August 27, 2026, the region of SYN-City-05 was affected by a severe, rapidly developing convective weather system. Atmospheric analysis indicates the presence of a strong thermal low-pressure system interacting with a localized frontal boundary, resulting in significant atmospheric instability.
+The primary meteorological driver for the event was intense convective precipitation. The conditions met the criteria for a Severe Thunderstorm (Category IV) based on the following recorded parameters:
+- Maximum Instantaneous Rainfall Intensity: 78.4 mm/hour
+- Total Precipitation Accumulation (Event Duration): 102.5 mm
+- Peak Wind Gust Speed: 26.5 m/s
+- Minimum Barometric Pressure: 996.2 hPa
+- Surface Temperature at Onset: 31.4 °C
+The event was characterized by a steep lapse rate in the lower troposphere, generating high Convective Available Potential Energy (CAPE). The measured CAPE index reached 2,450 Joules per kilogram, indicating a highly unstable atmosphere capable of sustaining vigorous vertical air currents and heavy precipitation generation.
+3. HYDROLOGICAL POTENTIAL AND RUNOFF ANALYSIS
+The hydrological impact assessment focuses on the interaction between the recorded precipitation intensity and the surface characteristics typical of the urban environment at the specified location.
+The recorded rainfall intensity of nearly 80 mm/hour significantly exceeds the standard infiltration capacity of urbanized surfaces. Under such conditions, the hydrological response is characterized by rapid surface saturation and immediate runoff generation. The sheer volume of water falling within a short timeframe creates a surplus that cannot be absorbed by the ground or drained by standard municipal infrastructure at the same rate of input.
+This high-intensity atmospheric precipitation creates a substantial potential for water accumulation on horizontal architectural features, including external building envelopes, balconies, and communal access structures such as stairwells. When rainfall intensity surpasses the drainage capacity of these specific structures, water levels can rise rapidly, leading to overflow and subsequent penetration into adjacent enclosed spaces.
+The meteorological data confirms that the atmospheric conditions on August 27, 2026, were sufficient to cause significant surface water accumulation and potential hydrostatic pressure against building exteriors. The severity of the storm, combined with the localized nature of the downpour, establishes a clear causal link between the atmospheric event and the potential for water ingress via external structural components.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the quantitative data collected by Station SYN-WS-05-KRP, the National Hydrometeorological Institute classifies this event as follows:
+- Event Type: Severe Convective Thunderstorm
+- Precipitation Severity: Extreme (Exceeding 95th percentile for the region)
+- Risk Level: High Potential for Atmospheric Water Ingress
+The meteorological record unequivocally demonstrates that the location at 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country was subjected to an extreme weather event involving intense atmospheric precipitation. The recorded parameters confirm the physical presence of sufficient water volume in the atmosphere and on the surface to necessitate the movement of water into enclosed environments via gravity and hydrostatic pressure.
+This report serves as the official technical verification of the weather conditions prevailing on the date of the incident.
+AUTHORIZED SIGNATURE:
+Dr. J. Kovacik (Synthetic)
+Senior Lead Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

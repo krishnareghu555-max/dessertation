@@ -1,0 +1,18 @@
+Invoice No. F260000191
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-03-27
+Due Date: 2026-04-10
+
+Items:
+  - Aluminum rain gutter section (north elevation) (House): Material €2,299.23, Labor €4,385.62, Disposal €1,315.15  ... €8,000.00
+  - Timber fascia boards (northeast corner run) (House): Material €2,333.02, Labor €3,956.70, Disposal €1,710.28  ... €8,000.00
+  - Steel gutter support brackets (set of twelve) (House): Replacement item value  ... €8,000.00
+  - Downpipe joint connector (west side) (House): Material €2,538.35, Labor €4,187.14, Disposal €1,274.51  ... €8,000.00
+  - Eaves timber framing (localized area behind north gutter) (House): Material €781.85, Labor €1,661.20, Disposal €538.34  ... €2,981.39
+  - Roof valley flashing (adjacent to affected gutter line) (House): Material €1,658.37, Labor €3,950.82, Disposal €1,023.89  ... €6,633.08
+
+Subtotal: €41,614.47
+VAT 20%: €8,322.89
+Total: €49,937.36

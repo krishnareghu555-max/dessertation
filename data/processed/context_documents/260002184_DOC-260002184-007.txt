@@ -1,0 +1,17 @@
+Invoice No. F260002184
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - 3-seater charcoal linen sofa (Household contents): Material €1,632.66, Labor €728.65, Disposal €540.08  ... €2,901.39
+  - Hand-woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Solid pine double-door wardrobe (Household contents): Material €1,521.28, Labor €313.23, Disposal €301.13  ... €2,135.64
+  - Heavyweight cream cotton drapes (Household contents): Material €309.00, Labor €98.23, Disposal €59.07  ... €466.30
+  - Oak wood dining sideboard (Household contents): Material €1,194.30, Labor €369.44, Disposal €86.10  ... €1,649.84
+
+Subtotal: €7,503.17
+VAT 20%: €1,500.63
+Total: €9,003.80

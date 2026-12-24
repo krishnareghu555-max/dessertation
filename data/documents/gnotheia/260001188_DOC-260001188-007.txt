@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+Department of Atmospheric Dynamics and Local Climatology
+Official Meteorological Event Verification Report
+REPORT REFERENCE: NHMI-2026-0817-SYN01-WIND
+STATION IDENTIFIER: SYN-CITY01-MET-04
+DATE OF ISSUE: 17 August 2026
+SUBJECT: Technical Verification of Severe Convective Storm and Wind Event
+EXECUTIVE SUMMARY
+This document provides an independent technical analysis of the meteorological conditions recorded at the locality of 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country on 17 August 2026. The purpose of this report is to verify atmospheric parameters, including wind velocity, precipitation intensity, barometric pressure gradients, and soil moisture conditions, relevant to the mechanical stress applied to surface structures and vegetation during the afternoon observation window. The National Hydrometeorological Institute confirms that the recorded environmental data corresponds to a severe convective storm event capable of inducing structural damage and vegetative failure.
+SYNOPTIC FORCING AND ATMOSPHERIC STABILITY
+On the morning of 17 August 2026, the regional synoptic pattern was dominated by a deep mid-latitude cyclone centered to the southwest, generating a strong southerly low-level jet stream ahead of an approaching cold frontal boundary. Surface observations indicated temperatures rising to 29.4°C by 11:00 CET, while the dew point remained elevated at 19.8°C. This thermodynamic profile resulted in a high level of convective available potential energy (CAPE), with model-derived values exceeding 1,850 J/kg in the lower troposphere. Such instability creates optimal conditions for the rapid vertical development of cumulonimbus clouds and the subsequent formation of intense downdrafts.
+Vertical wind shear between the 0-kilometer and 6-kilometer altitude levels was measured at 35 knots, providing the necessary rotational support for organized severe thunderstorm cells. The combination of high CAPE and moderate directional shear favored the development of a squall line segment that propagated northeastward across the SYN-City-01 municipal sector during the early afternoon hours.
+LOCAL OBSERVATIONS: WIND AND PRECIPITATION METRICS
+Between 13:45 and 15:30 CET, the automated weather monitoring station SYN-CITY01-MET-04, situated within a 1.2-kilometer radius of the subject property, recorded a rapid deterioration in atmospheric conditions consistent with a severe microburst event.
+Barometric Pressure:
+A sharp pressure fall was detected between 13:50 and 14:10 CET. Surface pressure dropped from 1012 hPa to 998 hPa, representing a gradient of 14 hPa over a 20-minute interval. This rapid pressure change is indicative of intense downdraft dynamics associated with mature thunderstorms.
+Wind Velocity:
+Sustained wind speeds measured at 10 meters above ground level (AGL) peaked at 96 km/h at 14:12 CET. Maximum instantaneous gusts reached 124 km/h. According to the Beaufort wind force scale, these velocities correspond to Force 9 (Strong Gale), characterized by significant structural stress on exposed objects and the potential for widespread damage to mature vegetation. The wind direction shifted abruptly from south-southwest to north-northwest at the onset of the gust front, confirming the passage of a cold pool outflow boundary.
+Precipitation Intensity:
+Concurrent with the wind event, the tipping-bucket rain gauge recorded a total accumulation of 42 mm over a 50-minute period. Peak rainfall intensity reached 28 mm/hour between 14:00 and 14:15 CET. This high-intensity precipitation pulse contributed to rapid surface saturation and increased the aerodynamic loading on vegetative canopies.
+HYDROLOGICAL AND SOIL MECHANICS CONTEXT
+To assess the likelihood of wind-induced tree failure, the Institute reviewed soil moisture data from the SYN-City-01 hydrological monitoring network. Prior to the storm event, volumetric water content in the upper 60 centimeters of the soil profile exceeded 44%. The antecedent saturation, combined with the intense 1-hour rainfall pulse, generated elevated positive pore water pressure within the root zone.
+From a geotechnical perspective, this hydrological state significantly reduces the effective stress and frictional resistance required to maintain root plate stability. When subjected to high wind loads exceeding 90 km/h, saturated soil profiles cannot provide adequate anchorage resistance for mature deciduous trees, making uprooting the primary failure mechanism rather than stem fracture.
+SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded parameters, the National Hydrometeorological Institute classifies this event as a Category 3 Convective Wind Event according to the NHMI Severe Weather Scale.
+Classification Criteria Met:
+- Sustained wind speeds ≥ 85 km/h (Recorded: 96 km/h)
+- Peak gusts ≥ 115 km/h (Recorded: 124 km/h)
+- Localized precipitation intensity ≥ 25 mm/hour (Recorded: 28 mm/hour)
+- Rapid barometric pressure fall ≥ 10 hPa in < 2 hours (Recorded: 14 hPa in 20 minutes)
+The meteorological data confirms that on 17 August 2026, the locality of 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country experienced a severe convective storm with wind speeds and precipitation intensities sufficient to cause structural damage and vegetative uprooting. The recorded atmospheric conditions align directly with the physical mechanisms required for a wind-driven tree fall impacting adjacent structures. This report serves as an independent technical verification of the meteorological parameters.
+Dr. M. Kováčik
+Senior Meteorologist, Division of Storm Analysis
+National Hydrometeorological Institute
+SYN-City-01, SYN-Country

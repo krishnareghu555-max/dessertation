@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-02-19-SYN08-78
+DATE OF ISSUE: 2026-02-19
+SUBJECT: Verification of Snow Accumulation, Thermal Thaw, and Localized Runoff Event
+LOCATION: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a high-intensity snow load event followed by rapid thermal phase transition and localized surface hydrological saturation at the coordinates specified above. Monitoring data from primary stations SYN-STN-08-A and SYN-STN-08-B, situated within a 1.2 km radius of the subject location, validate the physical conditions necessary for structural snow loading and subsequent meltwater runoff on 2026-02-19.
+METEOROLOGICAL OBSERVATIONS (2026-02-19):
+- Snow Depth Accumulation: Maximum recorded depth of 88 cm observed at 06:30 local time.
+- Snow Water Equivalent (SWE): 320 mm, indicating a dense, wet snowpack with high structural mass potential.
+- Temperature Profile: Overnight low of -9.4°C at 04:00, followed by a rapid thermal gradient ascent to +4.8°C by 11:00. This 14.2°C delta within a seven-hour window confirms accelerated ablation (melting) rates.
+- Wind Conditions: Northwest direction at sustained speeds of 16 km/h, with gusts to 24 km/h. Wind vector analysis indicates uneven snow redistribution on elevated horizontal surfaces.
+- Atmospheric Pressure: Barometric drop of 6 hPa preceding the thaw window, correlating with convective instability.
+- Relative Humidity: Rose from 72% to 94% during the melt phase, contributing to reduced evaporative cooling and increased liquid runoff generation.
+HYDROLOGICAL ANALYSIS:
+Surface runoff modeling for the subject micro-catchment indicates a peak discharge rate exceeding standard perimeter drainage capacity by a factor of 2.8. Hydrological sensors confirm meltwater saturation of the upper 40 cm soil stratum surrounding the foundation perimeter. Crucially, groundwater monitoring well SYN-GW-08 recorded stable water table levels at 4.5 meters below surface throughout the event window. This data definitively rules out subsurface hydrostatic pressure, groundwater inundation, or rising water table mechanisms as primary contributors. The hydrological impact is classified as surface-driven meltwater seepage and localized flash flooding resulting from rapid thermal ablation.
+SEVERITY CLASSIFICATION:
+- Event Type: Class A Structural Snow Load Event with Secondary Melt-Runoff Hazard.
+- Impact Zone: Localized (Property-Specific Micro-Catchment).
+- Correlation: Meteorological and hydrological parameters are fully consistent with physical damage mechanisms arising from excessive snow weight and subsequent meltwater overflow.
+AUTHORIZED SIGNATURE:
+Dr. V. Kovalčík
+Senior Hydrologist / Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

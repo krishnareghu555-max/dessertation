@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000202
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Three-seater upholstered fabric sofa (Household contents): Replacement item value  --> €3,335.44
+  * Large woven wool area rug (Household contents): Replacement item value  --> €374.50
+  * Set of four wooden dining chairs (Household contents): Replacement item value  --> €615.03
+  * Cotton quilt bedding set with matching pillowcases (Household contents): Replacement item value  --> €675.07
+  * Collection of ceramic plates and glass storage jars (Household contents): Repair: materials €97.12, labor €35.99, disposal €6.89  --> €140.00
+  * Main entry deadbolt lock cylinder assembly (Household contents): Repair: materials €270.85, labor €64.21, disposal €46.24  --> €381.30
+
+Assessed total: €5,521.34
+VAT 20%: €1,104.27
+Total assessed: €6,625.61

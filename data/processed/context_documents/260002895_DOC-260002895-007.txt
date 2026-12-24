@@ -1,0 +1,18 @@
+Invoice No. F260002895
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - 3-seater grey fabric sofa (Household contents): Material €2,247.87, Labor €973.66, Disposal €407.97  ... €3,629.50
+  - wool hallway runner rug (Household contents): Material €287.51, Labor €42.99, Disposal €19.50  ... €350.00
+  - cotton blackout curtains (Household contents): Material €216.33, Labor €78.31, Disposal €55.36  ... €350.00
+  - solid wood linen storage cabinet (Household contents): Material €1,210.29, Labor €457.75, Disposal €153.71  ... €1,821.75
+  - woven wicker laundry basket with cotton towels (Household contents): Replacement item value  ... €100.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €161.53, Labor €467.70, Disposal €155.99  ... €785.22
+
+Subtotal: €7,036.47
+VAT 20%: €1,407.29
+Total: €8,443.76

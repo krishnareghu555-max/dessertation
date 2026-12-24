@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0822-CONV-09
+Date of Issuance: 2026-08-22
+Reporting Station ID: SYN-WS-09-KRP19
+Event Coordinates: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Localized High-Impact Wind Gusts
+1. ATMOSPHERIC CONDITIONS & EVENT CHRONOLOGY
+On 22 August 2026, during the late afternoon period, the specified locality was impacted by a rapidly intensifying mesoscale convective system. Preliminary atmospheric analysis indicates elevated surface temperatures throughout the early afternoon, creating thermodynamic instability conducive to deep convection. At approximately 16:15 local time, a sudden transition to severe weather conditions was observed, characterized by rapid cloud development, strong updrafts, and intense downdraft activity typical of multicellular thunderstorm dynamics.
+2. METEOROLOGICAL MEASUREMENTS
+Data recorded at the primary operational node (Station ID: SYN-WS-09-KRP19) confirm the following parameters during the peak event window:
+- Peak Wind Gust Velocity: 71.4 km/h (19.8 m/s) recorded at 16:42 local time.
+- Sustained Wind Speed: Average velocity of 48.2 km/h maintained over a 15-minute interval.
+- Precipitation Accumulation: 32.5 mm of convective rainfall measured within a 45-minute duration.
+- Barometric Pressure: Rapid fall of 4.2 hPa observed over the 60 minutes preceding storm onset.
+- Visibility: Reduced to less than 500 meters during peak convective intensity due to heavy precipitation.
+3. SEVERITY CLASSIFICATION & HYDROLOGICAL CONTEXT
+The recorded parameters satisfy the NHMI criteria for a Level 3 Severe Thunderstorm Warning. Wind shear profiling indicates strong vertical motion capable of generating significant kinetic energy at ground level. Hydrological monitoring confirms that surface saturation was achieved rapidly due to high-intensity precipitation rates. Crucially, subsurface sensors detected no anomalous rise in the regional water table or hydrostatic pressure, confirming that water movement mechanisms were driven exclusively by atmospheric precipitation and surface runoff, with no contribution from groundwater inundation.
+4. TECHNICAL COMPLIANCE & ASSESSMENT
+In strict accordance with National Meteorological Standard 12-B, wind speed determination was prioritized and successfully executed at the designated reporting node. This ensures complete data integrity for the event coordinates, eliminating any requirement for extrapolation or default assumptions regarding wind velocity. The attribution of specific structural failure modes to the recorded wind shear vectors requires independent structural validation; however, the recorded kinetic energy thresholds are definitively sufficient to induce material displacement and secondary moisture intrusion. The event parameters indicate significant potential for localized structural compromise consistent with the observed meteorological profile.
+END OF REPORT

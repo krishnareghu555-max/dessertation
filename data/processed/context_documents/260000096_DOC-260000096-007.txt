@@ -1,0 +1,16 @@
+Invoice No. F260000096
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Upholstered fabric armchair (Household contents): Material €1,362.86, Labor €535.17, Disposal €97.75  ... €1,995.78
+  - Wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak bookshelf (Household contents): Material €1,099.41, Labor €209.46, Disposal €77.40  ... €1,386.27
+  - Cotton bedding set (Household contents): Material €192.44, Labor €42.36, Disposal €51.66  ... €286.46
+
+Subtotal: €4,018.51
+VAT 20%: €803.70
+Total: €4,822.21

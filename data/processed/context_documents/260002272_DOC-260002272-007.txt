@@ -1,0 +1,17 @@
+Invoice No. F260002272
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-07-24
+Due Date: 2026-08-07
+
+Items:
+  - Solid oak double-door bookcase (Household contents): Replacement item value  ... €1,492.85
+  - Thick cotton quilted bedspread (Household contents): Replacement item value  ... €558.18
+  - Upholstered high-back fabric armchair (Household contents): Replacement item value  ... €1,838.91
+  - Woven natural fiber floor rug (Household contents): Replacement item value  ... €350.00
+  - Painted wooden toy storage chest (Household contents): Replacement item value  ... €1,960.50
+
+Subtotal: €6,200.44
+VAT 20%: €1,240.09
+Total: €7,440.53

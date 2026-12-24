@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-26-SYN06
+Station ID: NHMI-AUTO-SYN06-08
+Date of Issue: 2026-08-26
+Location Under Observation: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute confirms the occurrence of a severe convective storm system affecting the specified coordinates on 2026-08-26. The event is officially classified as a Severe Summer Thunderstorm with associated gale-force wind gusts and intense localized precipitation.
+2. METEOROLOGICAL MEASUREMENTS
+Automated synoptic station NHMI-AUTO-SYN06-08 recorded the following parameters during the event window (15:30 to 17:45 Local Standard Time):
+- Peak Wind Gust: 94 km/h (sustained mean wind speed: 58 km/h).
+- Wind Direction: Predominantly Northwest with rapid veering during convective cell passage.
+- Precipitation Rate: 18 mm/hour at peak intensity; cumulative 4-hour rainfall: 52 mm.
+- Atmospheric Pressure: Rapid fall of 4.2 hPa within 20 minutes preceding peak wind.
+- Electrical Activity: Multiple cloud-to-ground lightning strikes detected within a 2 km radius.
+The recorded peak wind speed exceeds the 85 km/h threshold required for gale-force classification under national meteorological standards. Data integrity is verified; wind speed determination for the affected location is confirmed and documented.
+3. HYDROLOGICAL ASSESSMENT
+Hydrological monitoring indicates rapid surface water accumulation resulting exclusively from atmospheric precipitation. The event involved direct rainfall impact and storm-driven runoff.
+Groundwater level sensors at monitoring well GW-SYN06-03 registered stable baseline levels with zero variance. There was no observed rise in the groundwater table. Consequently, any water ingress at the observation site is attributed solely to surface precipitation and atmospheric storm dynamics, not subsurface hydrological pressure.
+4. SEVERITY AND IMPACT POTENTIAL
+Based on the measured parameters, the storm is categorized as Severity Level 3 (High Impact Potential). The combination of peak gusts exceeding 90 km/h and intense rainfall creates conditions consistent with structural wind loading, projectile/debris displacement, and forced water ingress through building envelope breaches.
+END OF REPORT
+National Hydrometeorological Institute (NHMI)
+Department of Synoptic Meteorology

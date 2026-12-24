@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001241
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Clay ridge tile assembly (House): Replacement item value  --> €7,500.00
+  * Brickwork gable end (House): Repair: materials €2,431.33, labor €3,915.69, disposal €1,152.98  --> €7,500.00
+  * Double-glazed sash window unit (House): Replacement item value  --> €1,940.00
+  * Plasterboard ceiling panel (House): Repair: materials €300.43, labor €727.28, disposal €372.29  --> €1,400.00
+  * uPVC fascia board section (House): Replacement item value  --> €7,500.00
+
+Assessed total: €25,840.00
+VAT 20%: €5,168.00
+Total assessed: €31,008.00

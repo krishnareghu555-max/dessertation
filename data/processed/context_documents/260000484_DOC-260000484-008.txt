@@ -1,0 +1,40 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-84
+- Policy ID: PZ-PBI-000000085
+- Claim ID: 260000484
+- Date of loss: 2026-08-15
+- Date reported: 2026-08-17
+- Risk: Wild Animals
+- Cause of loss: Rodents chewing wiring caused electrical failure and potential overvoltage
+- Loss summary: Damage to House
+- Damage description: Rodents chewing wiring caused electrical failure and potential overvoltage
+- Contact address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+- Contact phone: SYN-Phone+884 87 000087
+- Contact IBAN: VLT00 0000 0000 0000 0000 88
+Damaged items
+- Main copper electrical wiring run connecting distribution board to upper circuits (House / Wild Animals): REPAIR  Estimated cost: €700
+- Plasterboard wall cladding panel in central hallway (House / Wild Animals): REPAIR  Estimated cost: €825
+- Drywall ceiling sheet in kitchen area above exposed cable channel (House / Wild Animals): REPAIR  Estimated cost: €3600
+- Thermal insulation batts surrounding attic electrical conduit (House / Wild Animals): REPLACEMENT  Estimated cost: €3400
+- Wooden subfloor joist section near attic access hatch (House / Wild Animals): REPAIR  Estimated cost: €4000
+Incident details
+- Property occupied: True
+- Mitigation: Secured the entry point the animal used; Arranged professional removal of the animal
+Claimant narrative
+CLAIMANT DETAILS
+I am SYN-Given-6 SYN-Family-84, the legal owner and policyholder under policy number PZ-PBI-000000085. I am submitting claim number 260000484 regarding structural damage to my residential property located at 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country. My primary contact telephone is SYN-Phone+884 87 000087, and for any settlement processing, my designated IBAN is VLT00 0000 0000 0000 0000 88.
+INCIDENT DESCRIPTION
+On Saturday, August 15, 2026, during the late afternoon, a loss event occurred while my home was fully occupied. The weather conditions were clear with high ambient temperatures characteristic of the mid-August summer season. Rodents entered the attic void and began chewing through the building’s electrical infrastructure. Their activity directly caused the main copper electrical wiring run connecting the distribution board to the upper circuits to fail, triggering a short circuit and a transient overvoltage event within the system.
+DAMAGE OVERVIEW
+The damage is confined strictly to fixed building components and structural finishes. Within the attic void conduit system, the main copper wiring was gnawed and severed, and the surrounding thermal insulation batts were destroyed, torn, and displaced as the rodents accessed the wiring path. Near the attic access hatch, a wooden subfloor joist section shows concentrated surface gnaw marks marking the rodent transit route. The electrical fault generated arcing that scorched and charred the plasterboard wall cladding panel in the central hallway. Additionally, the drywall ceiling sheet in the kitchen area above the exposed cable channel became smoke-discolored and heat-warped. No personal belongings, furniture, or exterior landscaping elements were involved.
+MITIGATION ACTIONS
+I reported the loss on August 17, 2026. Upon discovery, I immediately secured the specific entry point the animals used and arranged for the professional removal of the rodents to prevent further structural or electrical damage.
+DECLARATIONS
+I confirm the following statements regarding this claim:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.
+I further declare that this loss was caused solely by wild animals chewing wiring, distinct from lack of maintenance, intentional acts, or alcohol-related incidents, and that the policy coverage period was valid at the time of loss.

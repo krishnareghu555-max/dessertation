@@ -1,0 +1,16 @@
+Invoice No. F260000434
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Teak wood extendable dining table (Household contents): Material €2,125.96, Labor €547.91, Disposal €169.03  ... €2,842.90
+  - Three-seater grey fabric sofa (Household contents): Replacement item value  ... €3,646.22
+  - Cream-colored wool area rug (Household contents): Material €281.52, Labor €47.91, Disposal €20.57  ... €350.00
+  - Solid oak bookcase unit (Household contents): Material €977.88, Labor €310.95, Disposal €120.21  ... €1,409.04
+
+Subtotal: €8,248.16
+VAT 20%: €1,649.63
+Total: €9,897.79

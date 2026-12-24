@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001909
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Suspended gypsum board ceiling panel (Flat): Repair: materials €384.73, labor €746.20, disposal €249.07  --> €1,380.00
+  * Interior painted drywall wall section (Flat): Repair: materials €1,577.63, labor €3,657.09, disposal €265.28  --> €5,500.00
+  * Wooden composite door frame (Flat): Repair: materials €165.24, labor €452.31, disposal €126.45  --> €744.00
+  * Ceramic floor tiling section (Flat): Replacement item value  --> €7,120.00
+  * Built-in kitchen cabinet carcass (Flat): Replacement item value  --> €14,500.00
+
+Assessed total: €29,244.00
+VAT 20%: €5,848.80
+Total assessed: €35,092.80

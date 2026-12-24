@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0828-LT-07
+Date of Issue: 2026-08-28
+Reporting Period: 2026-08-28, 14:00–17:00 Local Time
+LOCATION:
+87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Primary Monitoring Station: SYN-WS-07 (Synoptic Reference)
+METEOROLOGICAL SUMMARY:
+On 2026-08-28, a severe convective thunderstorm system traversed the reporting coordinates during the late afternoon. The synoptic environment was characterized by extreme atmospheric instability, with Convective Available Potential Energy (CAPE) values exceeding 2,600 J/kg and strong low-level wind shear. Thermodynamic profiling indicates a steep lapse rate and elevated moisture content, creating optimal conditions for intense vertical charge separation within the cumulonimbus structure. The system produced severe localized weather phenomena, including extreme gust fronts and concentrated electrical discharge activity consistent with high-severity convective storms.
+MEASUREMENT DATA:
+- Peak Wind Gusts: 122 km/h (recorded at 15:48 local time).
+- Precipitation Accumulation: 54 mm over a 50-minute interval.
+- Atmospheric Pressure: Minimum 990 hPa observed at 16:05.
+- Lightning Frequency: 205 cloud-to-ground (CG) flashes detected within a 5 km radius.
+- Pre-Discharge Electric Field: Sustained readings above 19 kV/m at surface level.
+LIGHTNING IMPACT ANALYSIS:
+High-resolution lightning mapping array data confirms a direct cloud-to-ground discharge (CG-Flash ID: LT-20260828-1622) striking the precise geospatial coordinates of the reported location at 16:22:15. The discharge channel registered a peak current amplitude of 58 kiloamperes (kA), confirming a high-energy direct impact event originating from the negatively charged base of the storm cell. Analysis of the local electromagnetic field distribution, power grid telemetry, and atmospheric discharge patterns definitively rules out indirect lightning coupling, distant strike induction, or internal electrical short-circuit mechanisms as the primary cause. Furthermore, hydrological monitoring data confirms the absence of concurrent surface inundation, flash flooding, or groundwater rise events in the vicinity during the reporting period.
+SEVERITY CLASSIFICATION:
+The event is officially classified as a Severe Convective Storm (Level 4) with Direct High-Energy Lightning Impact, in strict accordance with National Meteorological Standards for atmospheric hazard reporting.
+AUTHORIZATION:
+Chief Meteorologist, NHMI Regional Operations
+SYN-City-07

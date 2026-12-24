@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000687
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Scratch damage to House exterior render (House): Repair: materials €1,364.76, labor €3,222.89, disposal €631.54  --> €5,219.19
+  * Displaced foundation stones on House perimeter (House): Repair: materials €1,977.39, labor €3,442.87, disposal €2,079.74  --> €7,500.00
+  * Dented aluminum gutter section on House facade (House): Repair: materials €2,253.18, labor €5,790.18, disposal €1,456.64  --> €9,500.00
+  * Cracked mortar joints on House brickwork (House): Repair: materials €3,126.40, labor €4,126.98, disposal €246.62  --> €7,500.00
+
+Assessed total: €29,719.19
+VAT 20%: €5,943.84
+Total assessed: €35,663.03

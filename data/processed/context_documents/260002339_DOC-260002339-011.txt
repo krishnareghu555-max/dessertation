@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002339
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Red clay roof tiles (House): Replacement item value  --> €17,000.00
+  * Softwood roof trusses (House): Repair: materials €5,493.05, labor €7,081.56, disposal €5,025.39  --> €17,600.00
+  * Brick chimney stack (House): Repair: materials €1,757.60, labor €4,214.93, disposal €1,527.47  --> €7,500.00
+  * Plaster ceiling finish (House): Repair: materials €2,637.21, labor €5,074.54, disposal €888.25  --> €8,600.00
+  * Hardwood parquet flooring (House): Repair: materials €2,401.44, labor €4,412.36, disposal €946.20  --> €7,760.00
+
+Assessed total: €58,460.00
+VAT 20%: €11,692.00
+Total assessed: €70,152.00

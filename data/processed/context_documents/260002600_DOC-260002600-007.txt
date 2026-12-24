@@ -1,0 +1,16 @@
+Invoice No. F260002600
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Solid oak dining table (Household contents): Material €2,326.67, Labor €315.29, Disposal €340.81  ... €2,982.77
+  - Woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Brown leather armchair (Household contents): Material €1,514.89, Labor €329.53, Disposal €96.06  ... €1,940.48
+  - Freestanding wooden bookshelf (Household contents): Material €331.14, Labor €89.72, Disposal €35.44  ... €456.30
+
+Subtotal: €5,729.55
+VAT 20%: €1,145.91
+Total: €6,875.46

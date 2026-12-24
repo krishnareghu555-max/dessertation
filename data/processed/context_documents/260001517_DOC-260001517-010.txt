@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001517
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Blue fabric armchair (Household contents): Repair: materials €1,289.02, labor €376.77, disposal €12.77  --> €1,678.56
+  * Oak wooden bookcase (Household contents): Repair: materials €1,087.87, labor €283.30, disposal €16.41  --> €1,387.58
+  * White cotton bed linen set (Household contents): Repair: materials €348.60, labor €101.93, disposal €17.42  --> €467.95
+  * Brown leather travel bag (Household contents): Repair: materials €1,590.11, labor €280.76, disposal €90.88  --> €1,961.75
+
+Assessed total: €5,495.84
+VAT 20%: €1,099.17
+Total assessed: €6,595.01

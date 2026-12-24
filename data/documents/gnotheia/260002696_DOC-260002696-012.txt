@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002696
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Upholstered wingback armchair (Household contents): Repair: materials €1,162.47, labor €356.76, disposal €259.17  --> €1,778.40
+  * Solid oak bookshelf unit (Household contents): Replacement item value  --> €1,266.01
+  * Cotton quilted bedspread (Household contents): Repair: materials €349.08, labor €103.34, disposal €55.57  --> €507.99
+  * Leather travel trunk (Household contents): Repair: materials €393.72, labor €134.00, disposal €51.88  --> €579.60
+  * Ceramic floor vase (Household contents): Replacement item value  --> €6,842.64
+  * Debris removal expenses (Debris removal expenses): Service: materials €89.23, labor €120.88, disposal €58.72  --> €268.83
+
+Assessed total: €11,243.47
+VAT 20%: €2,248.69
+Total assessed: €13,492.16

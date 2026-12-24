@@ -1,0 +1,42 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0804-SYN08-042
+DATE OF ISSUE: 2026-08-04
+LOCATION OF INTEREST: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report provides a technical analysis of the atmospheric and hydrological conditions observed in the vicinity of the specified coordinates on the date of the reported incident. The National Hydrometeorological Institute (NHMI) confirms that the region encompassing SYN-City-08 was subjected to a localized, high-intensity convective storm system during the evening hours of 2026-08-04. The meteorological data collected indicates that the environmental forces present during this period were sufficient to induce structural failure in vertical objects, including vegetation and municipal infrastructure.
+2. ATMOSPHERIC CONDITIONS AND STATION DATA
+Data was aggregated from the nearest automated synoptic weather station (Station ID: SYN-WS-0804-A), located within a 2.5-kilometer radius of the incident site. The measurements recorded between 17:00 and 20:00 local time indicate the following parameters:
+A. Wind Velocity and Shear
+- Sustained Wind Speed: 68 km/h (North-Northwest)
+- Peak Gust Velocity: 118 km/h
+- Wind Shear Profile: Significant vertical wind shear detected (>20 knots between surface and 3,000 feet).
+- Aerodynamic Load: Calculated wind pressure reached approximately 780 Pascals at peak gust intervals.
+B. Precipitation and Hydrology
+- Hourly Rainfall Accumulation: 52.4 mm
+- Maximum Intensity Rate: 1.2 mm per minute
+- Antecedent Soil Moisture: 85% of field capacity prior to the event.
+- Runoff Coefficient: Elevated due to rapid saturation of the surface layer.
+C. Barometric Pressure and Electrical Activity
+- Pressure Trend: Rapid depression from 1012 hPa to 998 hPa within a 45-minute window.
+- Lightning Density: 45 strikes per square kilometer recorded during the peak phase of the storm.
+3. EVENT CLASSIFICATION AND SEVERITY
+Based on the Convective Storm Severity Index (CSSI) utilized by the NHMI, the weather event occurring on 2026-08-04 in the SYN-City-08 sector is classified as:
+- CLASSIFICATION: Severe Thunderstorm (Category 3)
+- SEVERITY RATING: EXTREME
+- DURATION: Approximately 90 minutes of peak intensity.
+4. PHYSICAL IMPACT ANALYSIS
+The recorded meteorological parameters provide a clear scientific basis for the mechanical failure of environmental structures in the affected area.
+A. Wind Load and Structural Failure
+The peak gust velocity of 118 km/h generates a lateral force significantly exceeding the standard safety margins for non-engineered vertical structures, such as mature deciduous trees and standard municipal lighting fixtures. Under these wind loads, the aerodynamic drag acting on the upper canopy of trees increases exponentially, creating a torque force at the root base or structural joints. When combined with the high vertical wind shear, this creates a high probability of limb fracture or total uprooting.
+B. Soil Saturation and Stability
+The antecedent soil moisture level of 85%, combined with the intense precipitation rate of 1.2 mm/min, resulted in immediate pore-water pressure increase within the soil profile. This condition effectively reduces the shear strength of the soil, diminishing the frictional resistance required to anchor deep-rooted vegetation and heavy fixtures. Consequently, objects that are typically stable under normal conditions become susceptible to toppling when subjected to the lateral wind forces recorded on this date.
+C. Correlation to Observed Phenomena
+The specific combination of extreme wind gusts and saturated ground conditions creates a "compound hazard" scenario. This environment is consistent with the mechanical sequence where a primary object (such as a tree branch) fails due to wind load and subsequently impacts a secondary structure (such as a lamp post), transferring kinetic energy sufficient to destabilize the secondary structure.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on the evening of 2026-08-04, the location at 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country, was exposed to extreme meteorological conditions characterized by severe wind gusts and heavy precipitation. The data indicates that the environmental forces present were of a magnitude capable of causing the collapse of trees, poles, and other vertical objects through mechanisms of wind shear, aerodynamic drag, and soil destabilization.
+AUTHORIZED SIGNATURE:
+Dr. A. V. Kolar
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

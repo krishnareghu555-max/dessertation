@@ -1,0 +1,17 @@
+Invoice No. F260000219
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Main Distribution Board Polycarbonate Enclosure (House): Replacement item value  ... €1,500.00
+  - Fixed Copper Cable Sheathing Segment (House): Material €2,459.33, Labor €4,868.96, Disposal €671.71  ... €8,000.00
+  - Wall-Mounted Ceramic Power Outlet Faceplate (House): Replacement item value  ... €120.00
+  - Ceiling-Rose l Junction Box Cover (House): Material €2,316.88, Labor €5,698.00, Disposal €1,985.12  ... €10,000.00
+  - Fixed Heating Control Unit Plastic Casing (House): Replacement item value  ... €8,000.00
+
+Subtotal: €27,620.00
+VAT 20%: €5,524.00
+Total: €33,144.00

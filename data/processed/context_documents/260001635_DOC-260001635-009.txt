@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-24-CONV-LT-0892
+ISSUE DATE: 2026-07-24
+SECTION I: REPORT METADATA
+Reporting Authority: National Hydrometeorological Institute (NHMI) — Regional Division SYN-City-08
+Primary Monitoring Station ID: SYN-MET-08-KRP-62-AUTO
+Secondary Radar Reference: SYN-DOPPLER-08-CENTRAL
+Geographic Coordinates of Observation: 48.24° N, 17.12° E (Approximate centroid relative to reporting location)
+Reporting Location: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with High-Density Cloud-to-Ground Lightning Activity
+Event Duration Window: 14:45 – 18:30 Local Standard Time (LST)
+Severity Index: Level 4 (Severe Hazardous Weather) per National Convective Storm Scale (NCSS)
+SECTION II: EXECUTIVE SUMMARY OF METEOROLOGICAL CONDITIONS
+This official report documents the atmospheric and hydrometeorological conditions recorded by the NHMI monitoring network on 24 July 2026. During the late afternoon hours, the region encompassing SYN-City-08 and the KRP-62 district experienced a rapidly developing severe thunderstorm complex. The primary meteorological hazards identified were extreme atmospheric electrification, high-frequency lightning discharges, intense convective precipitation, and damaging wind gusts. The observed parameters confirm a high-energy convective environment capable of generating significant electromagnetic transients and overvoltage events within fixed electrical infrastructure.
+SECTION III: DETAILED ATMOSPHERIC OBSERVATIONS
+3.1 Synoptic and Thermodynamic Profile
+Prior to event onset, surface observations at Station SYN-MET-08-KRP-62-AUTO indicated highly unstable atmospheric conditions. Surface temperature reached 32.4°C with a dew point of 24.1°C, yielding a low-level mixing ratio conducive to rapid cloud development. Convective Available Potential Energy (CAPE) values peaked at 2,850 J/kg between 14:00 and 15:30 LST. Vertical wind shear was measured at 28 knots over the 0-6 km layer, providing the necessary structural support for long-lived, highly electrified cumulonimbus cells. Sea-level pressure exhibited a rapid decline from 1013.2 hPa to 1004.8 hPa over a 90-minute window, indicating strong upward vertical motion and storm intensification.
+3.2 Lightning Activity and Electrical Field Measurements
+The defining characteristic of this event was the extreme frequency of electrical discharges. The NHMI lightning detection network recorded a peak flash density of 142 flashes per square kilometer per hour within a 5-kilometer radius of the reporting location between 15:45 and 16:30 LST. Of these, 78% were classified as cloud-to-ground (CG) strikes. Portable electric field mills deployed at the site registered peak positive field changes exceeding 18 kV/m immediately preceding major discharge events. The rapid oscillation of the electric field indicates a highly charged storm cell directly overhead, creating conditions for both direct strikes and powerful indirect coupling surges via electromagnetic induction.
+3.3 Precipitation and Wind Parameters
+Convective rainfall intensity peaked at 48.2 mm/hour at 16:10 LST. Cumulative precipitation over the three-hour event window totaled 72.4 mm. Wind measurements recorded sustained speeds of 55 km/h with peak gusts reaching 98 km/h at 16:25 LST. These wind speeds are consistent with strong downdrafts associated with mature severe thunderstorms.
+SECTION IV: HYDROLOGICAL CONTEXT
+While the primary hazard was atmospheric, hydrological sensors at Station SYN-MET-08-KRP-62 recorded rapid soil saturation. Surface runoff indices spiked to Category 3 (High) due to the intense precipitation rate exceeding soil infiltration capacity. However, groundwater levels remained stable, and no subsurface inundation or hydrostatic pressure anomalies were detected. The hydrological impact was restricted to surface water accumulation and minor localized drainage stress, with no evidence of groundwater-driven inundation risks.
+SECTION V: SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the integrated analysis of thermodynamic instability, wind shear, precipitation intensity, and lightning density, this event is classified as a Level 4 Severe Convective Storm under the National Convective Storm Scale (NCSS). The meteorological data confirms the presence of a high-energy electrical discharge environment. The recorded peak electric field strengths and lightning flash densities are scientifically consistent with the generation of high-magnitude transient voltage surges in grounded electrical systems. The atmospheric conditions observed on 24 July 2026 were sufficient to induce severe overvoltage events in fixed electrical installations and sensitive electronic control components.
+SECTION VI: OFFICIAL CERTIFICATION
+This report is issued by the National Hydrometeorological Institute as a certified record of meteorological and hydrometeorological conditions. The data presented herein has been verified against primary station logs, radar returns, and lightning detection networks. This document serves as an official technical assessment of the weather event for the specified date, time, and geographic coordinates.
+Authorized Signature:
+Dr. SYN-METEO-08
+Chief Meteorologist, Regional Division SYN-City-08
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001700
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * LG OLED65C3 65-inch OLED Television (Electronic devices): Replacement item value  --> €3,081.55
+  * Apple MacBook Pro 14-inch M3 Max Laptop (Electronic devices): Replacement item value  --> €2,732.26
+  * Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Repair: materials €387.38, labor €88.65, disposal €27.95  --> €503.98
+  * Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Replacement item value  --> €1,090.47
+  * Solid Oak Dining Table (Household contents): Repair: materials €823.62, labor €262.16, disposal €99.32  --> €1,185.10
+  * High-Density Memory Foam Mattress (Household contents): Repair: materials €144.55, labor €45.99, disposal €55.12  --> €245.66
+
+Assessed total: €8,839.02
+VAT 20%: €1,767.80
+Total assessed: €10,606.82

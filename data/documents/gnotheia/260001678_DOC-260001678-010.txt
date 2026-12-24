@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0720-TH-081
+ISSUANCE DATE: 2026-07-20
+MONITORING STATION ID: SYN-MET-01-884
+REPORTED LOCATION: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+EXECUTIVE SUMMARY
+On the afternoon of 2026-07-20, NHMI automated monitoring networks recorded a severe localized convective storm event impacting the geographic coordinates associated with the reported location. The event was characterized by rapid atmospheric destabilization, intense precipitation rates, strong gust winds, and a high density of cloud-to-ground lightning discharges. This report details the meteorological and hydrological parameters observed during the event window.
+METEOROLOGICAL OBSERVATIONS
+The storm system developed rapidly between 14:15 and 15:30 local time. Primary atmospheric parameters recorded by Station SYN-MET-01-884 and corroborated by regional radar data are as follows:
+- Precipitation Intensity: Peak hourly rainfall rate reached 48.2 mm/hour. Total event accumulation measured 112.5 mm over a 90-minute period.
+- Wind Conditions: Sustained winds of 45 km/h with maximum gusts recorded at 94 km/h. Gust direction was predominantly south-westerly, shifting violently during cell passage.
+- Lightning Activity: The NHMI Lightning Mapping Array detected 1,240 cloud-to-ground (CG) strikes within a 5-kilometer radius of the reporting station. Peak strike density reached 85 strikes per square kilometer per hour.
+- Atmospheric Potential Gradient: Pre-strike ionization sensors recorded a potential gradient exceeding 15 kV/m, indicating extreme electrical charge separation within the convective column.
+- Barometric Pressure: A rapid pressure fall of 6.4 hPa was recorded over a 45-minute interval immediately preceding storm onset, consistent with deep convective instability.
+- Temperature: Ambient temperature dropped from 28.4°C to 19.1°C during the peak precipitation phase.
+HYDROLOGICAL OBSERVATIONS
+Surface runoff levels were classified as significant due to the high intensity of rainfall and rapid soil saturation. Localized ponding was observed in low-lying terrain adjacent to the reporting coordinates. Monitoring confirms that all observed water accumulation was strictly surface-level; no subsurface aquifer rise or groundwater table fluctuation was detected during the event window.
+SEVERITY CLASSIFICATION
+Based on the NHMI Convective Severity Index (CS-I), this event is classified as Level 4 (Severe). This classification is assigned when the following thresholds are concurrently met: lightning density exceeding 50 strikes/km²/hr, peak wind gusts surpassing 80 km/h, and hourly precipitation rates greater than 30 mm.
+TECHNICAL ASSESSMENT
+The recorded atmospheric parameters confirm the presence of extreme electrical potential differentials and rapid electromagnetic transients. The frequency and proximity of cloud-to-ground discharges are meteorologically consistent with conditions capable of inducing transient overvoltage surges in terrestrial electrical distribution infrastructure. These observations are based solely on instrumental weather and hydrological data.
+AUTHORIZATION
+Dr. A. V. Kovač
+Senior Meteorologist, Central Operations Division
+National Hydrometeorological Institute (NHMI)

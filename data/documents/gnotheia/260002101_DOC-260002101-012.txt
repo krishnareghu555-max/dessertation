@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002101
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Terracotta ridge roof tiles (Flat): Repair: materials €1,221.72, labor €2,469.63, disposal €808.65  --> €4,500.00
+  * Brick chimney breast (Flat): Repair: materials €1,467.68, labor €2,256.49, disposal €625.83  --> €4,350.00
+  * Timber roof truss members (Flat): Repair: materials €1,370.17, labor €2,335.40, disposal €247.64  --> €3,953.21
+  * Plasterboard ceiling lining (Flat): Repair: materials €1,874.18, labor €2,917.72, disposal €908.10  --> €5,700.00
+  * External render finish (Flat): Repair: materials €1,263.81, labor €1,794.16, disposal €842.03  --> €3,900.00
+
+Assessed total: €22,403.21
+VAT 20%: €4,480.64
+Total assessed: €26,883.85

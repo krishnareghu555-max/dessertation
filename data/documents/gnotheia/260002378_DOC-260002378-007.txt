@@ -1,0 +1,17 @@
+Invoice No. F260002378
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Solid Oak Dining Chair (Household contents): Material €557.20, Labor €110.33, Disposal €63.21  ... €730.74
+  - Wool Blend Area Rug (Household contents): Replacement item value  ... €350.00
+  - Linen Upholstered Armchair (Household contents): Material €1,340.64, Labor €427.45, Disposal €93.86  ... €1,861.95
+  - Hardcover Book Collection (Household contents): Replacement item value  ... €139.52
+  - Cotton Window Curtains (Household contents): Material €231.71, Labor €99.20, Disposal €19.09  ... €350.00
+
+Subtotal: €3,432.21
+VAT 20%: €686.44
+Total: €4,118.65

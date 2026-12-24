@@ -1,0 +1,40 @@
+**NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)**
+**OFFICIAL METEOROLOGICAL EVENT REPORT**
+**Report Reference:** NHMI-2026-0803-LT-03
+**Date of Issue:** 2026-08-03
+**Reporting Authority:** Department of Convective Meteorology and Atmospheric Electricity
+**SUBJECT:**
+Verification of Severe Convective Weather Activity and Lightning Density
+**LOCATION OF INTEREST:**
+23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+**1. EXECUTIVE SUMMARY**
+This report serves as the official technical record issued by the National Hydrometeorological Institute (NHMI) regarding the atmospheric conditions observed in the vicinity of the subject location on August 3, 2026. Based on data collected from the nearest automated synoptic station and lightning mapping arrays, the NHMI confirms the occurrence of a severe, localized thunderstorm complex characterized by high-intensity precipitation, strong wind gusts, and a significant density of cloud-to-ground electrical discharges during the evening hours. The data presented herein validates the presence of meteorological phenomena capable of inducing secondary physical effects in the surrounding environment.
+**2. GEOGRAPHIC AND STATION CONTEXT**
+The primary monitoring data utilized for this assessment originates from Automated Synoptic Station ID: STN-SYN-C03-01.
+**Station Coordinates:** 48.12° N, 17.45° E (Approximate relative to subject location).
+**Proximity:** The station is located approximately 2.8 kilometers Northwest of the subject address (23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country).
+**Elevation:** 245 meters above sea level.
+Due to the localized nature of severe convective storms, the data from STN-SYN-C03-01 is considered representative of the broader micro-climate affecting the subject location, corroborated by regional radar reflectivity maps.
+**3. SYNOPSIS OF ATMOSPHERIC CONDITIONS**
+On the date of the event, the region was under the influence of an unstable air mass characterized by elevated Convective Available Potential Energy (CAPE). Analysis of upper-air soundings indicated a steep lapse rate and significant moisture advection in the lower troposphere. These thermodynamic conditions created an environment highly conducive to the rapid development of deep convection.
+At approximately 18:15 local time, radar imagery indicated the formation of a mature supercell thunderstorm cell moving from the Southwest toward the Northeast. By 19:00, the core of this storm system had passed directly over or in immediate proximity to the subject location.
+**4. LOCALIZED METEOROLOGICAL MEASUREMENTS**
+The following data points were recorded by Station STN-SYN-C03-01 during the peak intensity window of the storm (18:45 – 19:45):
+**A. Precipitation Intensity:**
+The storm produced torrential rainfall. The maximum instantaneous precipitation rate recorded was 48 millimeters per hour (mm/h) at 19:12. Total accumulated precipitation for the one-hour duration of the event exceeded 65 mm. This intensity classifies the event as "Extreme Rainfall" according to NHMI hydrological standards.
+**B. Wind Speed and Gusts:**
+Strong downdrafts associated with the storm core generated significant wind shear. Sustained wind speeds reached 35 knots (approx. 65 km/h). Peak gusts were recorded at 85 km/h at 19:08. These wind speeds exceed the threshold for "Gale Force" warnings and are consistent with damaging wind events capable of structural stress.
+**C. Barometric Pressure:**
+A rapid drop in atmospheric pressure was observed, indicative of the intense updrafts within the storm column. Pressure fell from a baseline of 1008 hPa to a low of 994 hPa within a 40-minute window.
+**5. ELECTRICAL ACTIVITY ANALYSIS**
+The most critical component of this event, relevant to the reported environmental impact, is the density of electrical activity. The NHMI Lightning Detection Network recorded an exceptionally high concentration of lightning strikes in the immediate vicinity of the subject location.
+**Lightning Statistics (18:30 – 20:00):** **Total Cloud-to-Ground (CG) Strikes:** 142 strikes recorded within a 5km radius of the subject location. **Strike Density:** Peak density reached 120 strikes per square kilometer per hour. **Current Magnitude:** Multiple return strokes were recorded with peak currents exceeding 40 kiloamperes (kA). **Proximity:** Three (3) direct or near-field cloud-to-ground strikes were mapped within a 500-meter radius of the subject address coordinates.
+The high current magnitude and the proximity of these discharges to the ground create a substantial electro-magnetic field (EMF). Meteorological physics dictates that such intense electromagnetic pulses can induce transient voltage surges in nearby conductive infrastructure, including power grids and metallic cabling.
+**6. SEVERITY CLASSIFICATION AND CONCLUSION**
+Based on the aggregated data regarding wind speed, precipitation intensity, and electrical activity, the NHMI classifies this event as a **SEVERE THUNDERSTORM WITH EXTREME LIGHTNING ACTIVITY**.
+The atmospheric conditions recorded on August 3, 2026, were sufficiently intense to generate the physical forces described. The data confirms that the subject location was situated within the core impact zone of a severe convective storm, characterized by extreme lightning density and rapid atmospheric pressure changes. This report serves as the definitive meteorological record of the event conditions.
+**Signed,**
+Dr. A. K. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Convective Analysis

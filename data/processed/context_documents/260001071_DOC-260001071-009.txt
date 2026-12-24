@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001071
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Furnishings positioned against living room exterior wall (Household contents): Repair: materials €1,454.03, labor €331.26, disposal €265.93  --> €2,051.22
+  * Textiles and linens stored in hallway alcove (Household contents): Replacement item value  --> €2,054.27
+  * Clothing and personal garments in master bedroom wardrobe (Household contents): Replacement item value  --> €810.80
+  * Decorative soft furnishings and cushions (Household contents): Repair: materials €140.35, labor €60.29, disposal €14.36  --> €215.00
+  * Books and paper-based personal effects (Household contents): Replacement item value  --> €123.00
+
+Assessed total: €5,254.29
+VAT 20%: €1,050.86
+Total assessed: €6,305.15

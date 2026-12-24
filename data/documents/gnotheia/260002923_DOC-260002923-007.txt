@@ -1,0 +1,16 @@
+Invoice No. F260002923
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Three-seater fabric sofa (Household contents): Material €3,040.13, Labor €559.61, Disposal €203.80  ... €3,803.54
+  - Wool-blend area rug (Household contents): Material €221.57, Labor €68.27, Disposal €60.16  ... €350.00
+  - Solid wood sideboard cabinet (Household contents): Material €1,322.24, Labor €224.04, Disposal €217.70  ... €1,763.98
+  - Cotton blackout curtain panels (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €6,267.52
+VAT 20%: €1,253.50
+Total: €7,521.02

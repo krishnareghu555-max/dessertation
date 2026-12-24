@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002525
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Tempered safety glass panel integrated into elevator car door (Flat): Replacement item value  --> €1,400.00
+  * Aluminum extrusion frame housing elevator door glass (Flat): Replacement item value  --> €744.00
+  * Fixed decorative mirrored wall panel adjacent to elevator door (Flat): Repair: materials €396.19, labor €867.15, disposal €136.66  --> €1,400.00
+  * Painted steel bulk trim surrounding elevator opening (Flat): Repair: materials €379.76, labor €615.13, disposal €190.83  --> €1,185.72
+
+Assessed total: €4,729.72
+VAT 20%: €945.94
+Total assessed: €5,675.66

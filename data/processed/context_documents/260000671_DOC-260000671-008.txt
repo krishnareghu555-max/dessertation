@@ -1,0 +1,17 @@
+Invoice No. F260000671
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Kitchen Ring Circuit Wiring (Flat): Replacement item value  ... €800.00
+  - Main Distribution Board (Flat): Material €397.26, Labor €794.41, Disposal €308.33  ... €1,500.00
+  - Wall-Mounted Socket Outlet (Flat): Replacement item value  ... €80.00
+  - Embedded Electrical Conduit (Flat): Material €1,583.77, Labor €2,555.71, Disposal €860.52  ... €5,000.00
+  - Junction Box Assembly (Flat): Material €1,222.75, Labor €2,977.16, Disposal €800.09  ... €5,000.00
+
+Subtotal: €12,380.00
+VAT 20%: €2,476.00
+Total: €14,856.00

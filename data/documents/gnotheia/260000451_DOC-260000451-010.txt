@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0724-SYN04
+Date of Issuance: 2026-07-24
+Classification: Unrestricted Technical Data
+1. MONITORING PARAMETERS
+Primary Station Identifier: SYN-MET-04-74
+Geographic Coordinates: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Observation Window: 14:15 – 16:45 Local Standard Time (LST)
+2. EVENT CLASSIFICATION
+Phenomenon: Severe Summer Convective Thunderstorm
+Severity Rating: Class IV – Hazardous High-Wind Event
+Hydrological Status: Dry Surface / No Inundation Recorded
+3. INSTRUMENTATION AND DATA LOGGING
+Measurements were acquired using a triple-redundant sensor array comprising a calibrated cup anemometer, ultrasonic wind sensor, and digital barograph. Data logging operated at 1-second intervals with automated quality control filters applied to eliminate transient noise. All sensors underwent mandatory pre-event calibration verification on 2026-07-20, confirming operational accuracy within ±1% tolerance.
+4. MEASUREMENT DATA SUMMARY
+The following meteorological parameters were recorded by calibrated instrumentation at the referenced monitoring station during the active phase of the event:
+- Peak Wind Gust Velocity: 84 km/h (NW quadrant)
+- Maximum Sustained Wind Speed: 58 km/h
+- Pressure Gradient: Rapid barometric fall of 6.1 hPa over 35 minutes
+- Precipitation Intensity: 32 mm accumulated within a 40-minute interval
+- Electrical Activity: 18 confirmed cloud-to-ground lightning discharges within a 5-kilometer radius of the reporting coordinates
+- Ambient Temperature: 24°C (pre-storm) dropping to 19°C post-event
+5. TECHNICAL METEOROLOGICAL ANALYSIS
+The recorded data confirms the occurrence of a localized severe convective system characterized by extreme vertical development and high-velocity downdrafts. The peak gust velocity of 84 km/h significantly exceeds the standard threshold for hazardous wind loading on residential structures. Wind directionality and gust profiles indicate a classic downburst mechanism associated with mature thunderstorms.
+Wind speed parameters were successfully determined via direct anemometric measurement at the specified geographic coordinates, satisfying all technical requirements for verifiable wind-speed determination at the site of the reported incident. The observed meteorological conditions provide definitive physical evidence that structural loading forces consistent with roof cladding and sheeting detachment were present at the time of the reported incident.
+Hydrological monitoring confirms that the event was strictly atmospheric and convective in nature. No rise in the groundwater table, surface water accumulation, or inundation risk was detected in the immediate vicinity. The damage mechanism is isolated to high-velocity wind impact and associated convective precipitation, with no contribution from subsurface water movement or flood dynamics. The absence of hydrological inundation ensures strict compliance with meteorological risk definitions excluding groundwater-related damage.
+6. OFFICIAL CERTIFICATION
+This report certifies that the meteorological conditions recorded on 2026-07-24 at the referenced location meet the technical criteria for a severe wind-driven thunderstorm event. The data confirms that the environmental forces were sufficient to cause the reported structural effects through direct wind loading.
+Authorized Signature:
+Dr. L. V. SYN
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)

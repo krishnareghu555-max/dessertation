@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000514
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * LG OLED65C3 65-inch OLED Smart Television (Electronic devices): Repair: materials €1,152.88, labor €213.81, disposal €191.99  --> €1,558.68
+  * Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices): Replacement item value  --> €270.00
+  * TP-Link Deco X55 AX3000 Whole Home Mesh Wi-Fi System (Main Unit) (Electronic devices): Replacement item value  --> €1,975.76
+  * Apple Watch Series 9 GPS + Cellular 45mm (Electronic devices): Repair: materials €2,027.99, labor €674.91, disposal €0.00  --> €2,702.90
+  * Canon EOS R6 Mark II Mirrorless Digital Camera Body (Electronic devices): Replacement item value  --> €2,494.73
+  * Google Nest Hub Max 10-inch Smart Display (Electronic devices): Replacement item value  --> €596.98
+
+Assessed total: €9,599.05
+VAT 20%: €1,919.81
+Total assessed: €11,518.86

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002377
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,831.20
+  * Sony PlayStation 5 Disc Edition (Electronic devices): Replacement item value  --> €721.83
+  * Apple MacBook Air M2 13-inch (Serial: C02X9KJH) (Electronic devices): Repair: materials €1,690.45, labor €308.28, disposal €20.22  --> €2,018.95
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,494.43, labor €162.45, disposal €97.98  --> €1,754.86
+  * TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices): Replacement item value  --> €538.49
+  * Household contents (Household contents): Repair: materials €615.82, labor €201.35, disposal €112.02  --> €929.19
+
+Assessed total: €7,794.52
+VAT 20%: €1,558.90
+Total assessed: €9,353.42

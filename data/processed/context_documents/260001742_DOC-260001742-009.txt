@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001742
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Household contents - Entrance Hall Floor Coverings (Household contents): Repair: materials €1,197.69, labor €325.33, disposal €260.01  --> €1,783.03
+  * Household contents - Living Area Upholstered Surfaces (Household contents): Repair: materials €1,557.13, labor €271.74, disposal €261.27  --> €2,090.14
+  * Household contents - Corridor Decorative Items (Household contents): Replacement item value  --> €2,028.59
+  * Household contents - Storage Cabinetry (Household contents): Repair: materials €927.19, labor €306.13, disposal €57.12  --> €1,290.44
+
+Assessed total: €7,192.20
+VAT 20%: €1,438.44
+Total assessed: €8,630.64

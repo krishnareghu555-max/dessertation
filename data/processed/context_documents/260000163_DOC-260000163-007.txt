@@ -1,0 +1,13 @@
+Invoice No. F260000163
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Ceiling (Flat): Material €1,463.15, Labor €3,426.08, Disposal €1,110.77  ... €6,000.00
+
+Subtotal: €6,000.00
+VAT 20%: €1,200.00
+Total: €7,200.00

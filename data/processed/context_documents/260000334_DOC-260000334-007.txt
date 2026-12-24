@@ -1,0 +1,16 @@
+Invoice No. F260000334
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €1,961.79, Labor €615.56, Disposal €150.75  ... €2,728.10
+  - Solid pine dining table (Household contents): Material €624.33, Labor €115.86, Disposal €59.81  ... €800.00
+  - Wool blend hallway runner (Household contents): Replacement item value  ... €1,857.87
+  - White cotton bed linen set (Household contents): Material €359.39, Labor €128.19, Disposal €71.37  ... €558.95
+
+Subtotal: €5,944.92
+VAT 20%: €1,188.98
+Total: €7,133.90

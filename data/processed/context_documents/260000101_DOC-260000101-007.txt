@@ -1,0 +1,17 @@
+Invoice No. F260000101
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Solid oak four-poster bed frame (Household contents): Replacement item value  ... €2,499.52
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic decorative vase set (Household contents): Replacement item value  ... €12,067.58
+  - Cotton sateen bedding ensemble (Household contents): Replacement item value  ... €1,902.14
+  - Leather upholstered reading chair (Household contents): Replacement item value  ... €797.74
+
+Subtotal: €17,616.98
+VAT 20%: €3,523.40
+Total: €21,140.38

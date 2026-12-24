@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0722-SYN05
+Date of Issuance: 2026-07-22
+Reporting Authority: National Hydrometeorological Institute, Division of Severe Weather Analysis
+Geographic Coordinates of Interest: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Localized High-Wind Surge and Intense Precipitation
+METEOROLOGICAL OBSERVATIONS AND MEASUREMENTS:
+Primary Reference Station: NHMI-SYN-05-22 (Located 1.2 km from event coordinates)
+Observation Window: 13:30 – 17:00 Local Time
+Synoptic Context:
+A strong mesoscale convective system developed over the central region of SYN-Country during the late afternoon hours of 22 July 2026. The system was characterized by elevated convective available potential energy (CAPE) exceeding 1,800 J/kg and strong vertical wind shear between 0–6 km altitude. These atmospheric conditions supported the rapid intensification of deep convection and the formation of localized downbursts.
+Wind Parameters:
+Sustained surface wind speeds at the reference station reached 68 km/h from the north-northwest quadrant. Peak gust velocities were recorded at 94 km/h between 15:12 and 15:28 local time. Aerodynamic pressure calculations indicate wind loading forces consistent with severe structural stress thresholds. The directional consistency of the wind vector aligns with the trajectory of the convective cell, confirming a direct impact zone over the specified residential coordinates.
+Precipitation and Hydrological Load:
+Total accumulated precipitation measured 44 mm over a three-hour period. Peak rainfall intensity reached 22 mm per hour during the core of the convective burst. The rapid onset and high kinetic energy of the precipitation resulted in significant wind-driven rain dispersion. Hydrological modeling confirms that the combination of high-velocity wind vectors and intense rainfall generated surface runoff and water intrusion potential exceeding standard drainage capacity at ground level.
+Barometric and Thermodynamic Data:
+A rapid barometric pressure fall of 9 hPa was recorded within a two-hour window, indicative of a mature severe thunderstorm phase. Ambient temperature remained stable at 24°C with a dew point of 19°C, supporting high atmospheric moisture saturation.
+SEVERITY ASSESSMENT:
+The meteorological conditions recorded on 22 July 2026 at the specified location meet the NHMI criteria for a "Severe Weather Event." The documented wind speeds exceed the 65 km/h threshold for high-wind warnings. The concurrent precipitation intensity and wind direction created conditions sufficient to drive rain into exposed areas, consistent with the reported environmental impact at the coordinates of interest.
+CERTIFICATION:
+This report certifies the objective meteorological and hydrological conditions present at the time of the event. All data is derived from calibrated NHMI monitoring networks and official synoptic records.
+Authorized Signature:
+Dr. E. V. Novák
+Chief Meteorologist, NHMI Severe Weather Division
+National Hydrometeorological Institute

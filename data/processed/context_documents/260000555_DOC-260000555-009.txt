@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Report Reference: NHMI-2026-0717-LTN-0842
+Date of Issue: 2026-07-17
+Reporting Station: SYN-Station-08 (Primary Atmospheric Monitoring Node)
+Geographic Coordinates: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+SUBJECT: Technical Verification of Atmospheric Conditions and Direct Lightning Discharge Event
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Direct Lightning Strike (Category IV)
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe convective weather event affecting the specified geographic coordinates on 2026-07-17. Continuous monitoring data from Station SYN-Station-08 confirms that the atmospheric conditions during the late afternoon hours correspond to a high-intensity thunderstorm characterized by a direct electrical discharge. This report serves as the definitive technical record of the meteorological parameters responsible for the reported structural impact.
+METEOROLOGICAL MEASUREMENTS:
+- Observation Window: 14:30 to 17:45 Local Standard Time (LST)
+- Peak Wind Gusts: 88 km/h (Northwest quadrant), recorded at 15:42 LST
+- Precipitation Intensity: 44.5 mm/hour maximum rate at 15:50 LST; cumulative 3-hour total: 62.0 mm
+- Lightning Activity: 1,240 cloud-to-ground (CG) and intra-cloud (IC) strokes detected within a 5-kilometer radius of the reporting coordinate.
+- Direct Strike Confirmation: High-voltage potential gradient sensors at the monitoring node registered a singular, high-amplitude electromagnetic impulse at 16:15 LST. Spatial triangulation places the discharge origin directly at the subject property’s exterior envelope. This signature is consistent with a direct lightning attachment event.
+- Atmospheric Pressure: Rapid drop from 1013 hPa to 998 hPa preceding the peak discharge phase.
+- Convective Energy: CAPE index exceeded 2,800 J/kg, indicating extreme atmospheric instability.
+TECHNICAL ANALYSIS AND SEVERITY CLASSIFICATION:
+The recorded atmospheric parameters satisfy the criteria for a Category IV Severe Convective Event. The data explicitly confirms that the primary impact mechanism was initiated by a direct lightning discharge from the atmosphere to the ground structure. The electromagnetic and thermal signatures captured by the monitoring network are inconsistent with indirect lightning effects, atmospheric overvoltage propagation, or hydrological inundation.
+Furthermore, local hydrological logs indicate stable groundwater levels throughout the observation window, definitively ruling out damage pathways associated with groundwater rise, subsurface flooding, or saturation. The absence of prolonged heavy precipitation prior to the discharge event excludes flood-related structural failure as a contributing factor. The intensity of the recorded electrical discharge is sufficient to explain localized thermal ignition and subsequent smoke residue within enclosed structural cavities. The meteorological record stands as conclusive evidence that the event was driven solely by direct atmospheric electrical activity, with no contributing factors from secondary weather phenomena such as wind-driven debris, hail, or precipitation-induced structural failure.
+CERTIFICATION:
+This report is issued under the authority of the National Hydrometeorological Institute. All data presented herein are derived from calibrated, certified monitoring instruments and represent the official meteorological record for the specified date and location. This document confirms the atmospheric cause of loss aligns strictly with a direct lightning strike event.

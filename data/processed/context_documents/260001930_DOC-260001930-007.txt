@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-30
+- Policy ID: PZ-PHI-500000031
+- Claim ID: 260001930
+- Date of loss: 2026-08-05
+- Date reported: 2026-08-08
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+- Contact phone: SYN-Phone+884 33 000033
+- Contact IBAN: VLT00 0000 0000 0000 0000 34
+Damaged items
+- Samsung QN65Q80C 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2100
+- Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €500
+- Apple MacBook Pro 14-inch M3 Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- LG OLED55C2 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Bose QuietComfort Ultra Wireless Headphones (Electronic devices / Overvoltage): REPAIR  Estimated cost: €200
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On August 5, 2026, during a severe summer thunderstorm, a lightning strike near my residence at 33 SYN-Street-33, SYN-City-03, triggered a catastrophic surge. This lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor, and the resulting voltage spike instantly ruined several of my connected electronics. My Samsung TV in the living room, PlayStation 5 in the master bedroom, MacBook Pro in the home office, LG TV in the family lounge, TP-Link router in the hallway, and Bose headphones in the kitchen were all fried or short-circuited. I immediately disconnected the affected equipment and arranged for a licensed engineer to assess the damage. I am reporting this loss under policy PZ-PHI-500000031 as claim 260001930.

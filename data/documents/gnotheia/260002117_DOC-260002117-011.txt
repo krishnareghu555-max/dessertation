@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002117
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Samsung QN55Q80B 55-inch Neo QLED 4K Smart TV (Electronic devices): Replacement item value  --> €1,556.53
+  * Apple MacBook Pro 14-inch M2 Pro laptop (Electronic devices): Repair: materials €1,147.31, labor €318.40, disposal €32.80  --> €1,498.51
+  * Sony PlayStation 5 Slim Disc Edition (Electronic devices): Replacement item value  --> €590.76
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €615.85
+  * Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices): Replacement item value  --> €614.55
+
+Assessed total: €4,876.20
+VAT 20%: €975.24
+Total assessed: €5,851.44

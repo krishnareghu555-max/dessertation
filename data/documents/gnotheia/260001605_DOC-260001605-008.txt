@@ -1,0 +1,42 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Identification: NHMI-2026-0811-LTS-0892
+Date of Issue: 2026-08-11
+Event Date: 2026-08-11
+Reporting Authority: Department of Convective Meteorology & Atmospheric Physics
+SUBJECT: Technical Assessment of Atmospheric Conditions and Electrical Discharge Activity
+1. EXECUTIVE SUMMARY
+This document provides an official meteorological and hydrological assessment of the severe convective event that occurred on 2026-08-11. The analysis focuses exclusively on atmospheric parameters, synoptic drivers, and localized electrical activity recorded at and near the specified coordinates. The data confirms the presence of a severe thunderstorm complex characterized by high thermal instability, intense convective updrafts, and significant cloud-to-ground electrical discharge. The recorded parameters establish the physical meteorological conditions necessary for direct atmospheric impact and associated convective damage mechanisms.
+2. LOCATION AND REFERENCE STATIONS
+Primary Event Coordinates: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Primary Reference Station: SYN-MET-08-KRP (Automated Surface Observing System)
+Secondary Radar Node: SYN-RAD-SOUTH-04 (Dual-Polarization S-Band)
+Lightning Detection Network: SYN-LDN (National Broadband Electric Field Sensor Array)
+3. SYNOPTIC OVERVIEW
+On the date of the event, the regional synoptic pattern was dominated by a strong upper-level trough moving from the southwest, interacting with a stationary frontal boundary. Surface conditions exhibited a pronounced heat dome, with high-pressure ridging to the north facilitating strong southerly moisture advection. This configuration generated extreme Convective Available Potential Energy (CAPE) values across the region. The thermodynamic environment was highly favorable for the rapid development of deep moist convection, resulting in supercellular thunderstorm structures with strong vertical wind shear and sustained updraft velocities exceeding 25 meters per second.
+4. LOCAL STATION OBSERVATIONS (SYN-MET-08-KRP)
+Meteorological data collected at the primary reference station, located within a 2-kilometer radius of the event coordinates, recorded the following parameters during the peak event window (14:30 to 15:45 local time):
+- Air Temperature: Peak surface temperature reached 34.2°C prior to storm onset. Rapid cooling of 6.5°C was recorded within 15 minutes of precipitation initiation due to evaporative cooling and downdraft mixing.
+- Dew Point: 22.1°C, indicating high absolute humidity and saturated boundary layer conditions.
+- Atmospheric Pressure: A sharp pressure trough was observed, with a minimum reading of 1004.2 hPa during the storm's peak intensity, followed by a rapid recovery to 1009.8 hPa within 45 minutes.
+- Wind Speed and Direction: Sustained winds of 42 km/h from the southwest. Peak gusts reached 85 km/h (Beaufort Scale 8-9) at 15:12 local time, coinciding with the mature stage of the convective cell.
+- Precipitation Intensity: Total accumulation of 42.5 mm recorded over a 45-minute period. Peak intensity exceeded 24 mm per hour between 15:00 and 15:20, consistent with heavy convective rainfall rates.
+5. LIGHTNING AND ELECTRICAL ACTIVITY
+Data from the SYN-LDN network and dual-polarization radar confirms significant electrical activity directly over the reported location.
+- Strike Density: The area experienced a peak lightning density of 18.4 strikes per square kilometer per hour between 14:45 and 15:30.
+- Discharge Classification: Approximately 62% of detected events were classified as Cloud-to-Ground (CG) discharges, with the remainder as Intra-Cloud (IC) activity.
+- Proximity and Intensity: A high-amplitude negative CG strike was detected at coordinates 47.82°N, 18.95°E, approximately 350 meters from the reported event location. The peak return stroke current was measured at -32 kiloamperes (kA).
+- Radar Correlation: Reflectivity data from SYN-RAD-SOUTH-04 showed a high-intensity core (>55 dBZ) positioned directly overhead at the time of the reported impact. Differential reflectivity and specific differential phase data indicate large, irregularly shaped hydrometeors, consistent with the turbulent updrafts required to separate electrical charges and produce high-current direct strikes.
+6. SEVERITY CLASSIFICATION
+Based on the NHMI Severe Weather Classification Scale, this event is categorized as Level 4 (Severe). The classification is derived from the following criteria:
+- Wind gusts exceeding 75 km/h.
+- Hourly precipitation rates exceeding 20 mm.
+- Lightning strike density exceeding 10 strikes/km²/h.
+- Detection of high-current (>25 kA) cloud-to-ground discharges within the immediate vicinity.
+7. METEOROLOGICAL CONCLUSION
+The objective data collected from surface stations, radar networks, and lightning detection systems confirms that a severe convective thunderstorm occurred at the specified location on 2026-08-11. The recorded atmospheric conditions, including extreme thermal instability, high wind shear, and intense electrical charge separation, fully support the occurrence of a direct cloud-to-ground lightning discharge. The peak current magnitude and proximity of the detected strike align with the physical mechanisms required for direct impact damage to elevated structures. This report serves as the official meteorological record of the event parameters.
+Authorized Signature:
+Dr. E. Kováč
+Senior Meteorologist
+Department of Convective Meteorology
+National Hydrometeorological Institute (NHMI)

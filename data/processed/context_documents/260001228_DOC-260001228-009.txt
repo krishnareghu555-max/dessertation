@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-22
+Reference Number: NHMI-2026-0822-HAIL-01
+Primary Monitoring Station ID: SYN-OBS-13-01
+Secondary Radar Node: SYN-RAD-KRP-13
+Location of Interest: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Intense Hailfall
+METEOROLOGICAL OBSERVATIONS AND ATMOSPHERIC DYNAMICS:
+Between 14:30 and 17:15 local time on 2026-08-22, the regional monitoring network detected a high-energy convective system traversing the specified coordinates. Atmospheric analysis indicates significant instability, with Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg prior to storm initiation. Doppler radar imagery confirmed strong updraft velocities exceeding 25 m/s, facilitating the formation of large hailstones aloft.
+Recorded surface parameters at the primary monitoring station include:
+- Precipitation: Total accumulation of 46.8 mm within a 140-minute window. Peak rainfall intensity reached 34 mm/hour at 15:52.
+- Wind Velocity: Sustained wind speeds averaged 24 m/s, with peak gusts recorded at 41 m/s from a southwesterly direction.
+- Hail Characteristics: Maximum hailstone diameter measured at 3.3 cm. Hail density was classified as "Severe" (Category III) according to national hydrometeorological standards. Significant hailfall persisted for approximately 52 minutes. Radar reflectivity values peaked at 68 dBZ during the core of the hail shaft.
+- Thermal Conditions: Ambient temperature decreased rapidly from 29°C to 17°C during the event onset, indicating strong downdraft activity.
+IMPACT ASSESSMENT (METEOROLOGICAL PARAMETERS):
+The kinetic energy associated with hailstones of the recorded diameter, falling at terminal velocities exceeding 30 m/s, generates substantial impact force. When combined with wind gusts exceeding 35 m/s, these conditions are sufficient to cause mechanical deformation, fracture, shattering, or displacement of lightweight, unsecured objects. The observed atmospheric parameters align directly with damage patterns typically associated with exposed household contents, including ceramic, glass, and plastic items situated in open-air residential environments. The severity of the convective activity confirms a high-impact surface weather phenomenon capable of compromising movable personal property located outdoors. This assessment is strictly limited to the physical effects of the recorded weather on unsecured objects.
+CONCLUSION:
+The recorded atmospheric data substantiates the occurrence of a severe hail event on the specified date and location. This report serves as a technical verification of meteorological conditions only and does not constitute an assessment of property ownership, liability, coverage eligibility, or structural integrity.
+[END OF REPORT]

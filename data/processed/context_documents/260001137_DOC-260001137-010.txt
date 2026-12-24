@@ -1,0 +1,19 @@
+Invoice No. F260001137
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - Upholstered wingback reading chair (Household contents): Material €451.92, Labor €189.36, Disposal €88.99  ... €730.27
+  - Solid oak nightstand (Household contents): Material €393.69, Labor €102.07, Disposal €59.78  ... €555.54
+  - Woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Hardwood floor runner mat (Household contents): Material €182.80, Labor €40.69, Disposal €26.51  ... €250.00
+  - Decorative ceramic vase (Household contents): Material €892.24, Labor €258.80, Disposal €59.24  ... €1,210.28
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €632.72, Labor €820.52, Disposal €323.20  ... €1,776.44
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €193.37, Labor €512.69, Disposal €106.63  ... €812.69
+
+Subtotal: €5,685.22
+VAT 20%: €1,137.04
+Total: €6,822.26

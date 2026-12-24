@@ -1,0 +1,17 @@
+Invoice No. F260002892
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Oak parquet flooring in ground floor living area (House): Replacement item value  ... €12,000.00
+  - Ceramic tile cladding and grouting in master bathroom (House): Material €2,310.80, Labor €5,132.99, Disposal €556.21  ... €8,000.00
+  - Gypsum board ceiling panels in kitchen (House): Replacement item value  ... €1,500.00
+  - PVC main soil stack pipe in basement utility corridor (House): Replacement item value  ... €400.00
+  - Plaster finish on internal hallway partition walls (House): Material €2,841.43, Labor €6,528.24, Disposal €630.33  ... €10,000.00
+
+Subtotal: €31,900.00
+VAT 20%: €6,380.00
+Total: €38,280.00

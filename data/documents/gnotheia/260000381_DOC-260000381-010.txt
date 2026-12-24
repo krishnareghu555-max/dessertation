@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000381
+Assessor: SYN-Inspector-13947
+Address: 960 SYN-Street-13947, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 46 013946
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Glass-carafe manual pour-over coffee maker (Household contents): Replacement item value  --> €86.00
+  * Solid oak four-legged dining chair (Household contents): Repair: materials €473.20, labor €145.97, disposal €140.52  --> €759.69
+  * Heavyweight cotton duvet cover set (Household contents): Repair: materials €702.18, labor €93.37, disposal €45.25  --> €840.80
+  * Upholstered fabric two-seater loveseat (Household contents): Repair: materials €1,150.97, labor €393.04, disposal €255.94  --> €1,799.95
+
+Assessed total: €3,486.44
+VAT 20%: €697.29
+Total assessed: €4,183.73

@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-01
+Reference ID: NHMI-2026-08-01-SYN01
+OBSERVATION SECTOR:
+Location: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Primary Monitoring Station: NHMI-STN-01 (Regional Convective Node)
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm (Supercell-Type Structure)
+Severity Index: Level 4 (High-Impact)
+SYNOPSIS:
+On 2026-08-01, between 14:45 and 17:10 Local Standard Time, a mature convective system impacted the designated coordinates. The event exhibited classic severe thunderstorm characteristics, including macro-scale hail generation, intense precipitation rates, and transient high-velocity wind gusts driven by strong downdraft dynamics. Doppler radar reflectivity data confirmed a well-defined mesocyclone core moving across the sector during the late afternoon hours.
+METEOROLOGICAL MEASUREMENTS:
+- Hailstone Diameter: Maximum recorded 48 mm (±2 mm tolerance). Consistent with severe hail classification thresholds. Impact density was high across the horizontal plane.
+- Wind Velocity: Peak gust recorded at 105 km/h (Direction: 225° SW). Sustained winds averaged 68 km/h during the peak intensity window. Gust fronts were observed ahead of the precipitation core.
+- Precipitation: Total accumulated rainfall measured at 42.5 mm over a 90-minute duration. Peak intensity reached 28 mm/hour.
+- Barometric Pressure: Minimum pressure recorded at 998.2 hPa. A rapid pressure fall of 4.5 hPa was documented within a 20-minute interval preceding peak convective activity.
+- Electrical Activity: Lightning detection network recorded 142 cloud-to-ground strikes within a 5-kilometer radius of the observation site during the event window.
+- Temperature: Ambient temperature decreased from 28.4°C to 19.1°C due to evaporative cooling and cold pool advection associated with the storm downdraft.
+HYDROLOGICAL ASSESSMENT:
+Surface saturation was achieved rapidly. Runoff measurements confirm that all water accumulation was strictly atmospheric in origin. No groundwater inundation or subsurface flooding was detected. The kinetic energy transfer from the recorded hail diameter and wind gusts was sufficient to cause significant surface material degradation and structural impact on exposed building envelopes.
+STATION CALIBRATION:
+All sensors at NHMI-STN-01 underwent mandatory calibration verification on 2026-07-15. Data integrity checks confirm zero sensor drift during the event period. Measurements are certified as accurate within standard national meteorological tolerances.
+CERTIFICATION:
+This report certifies the occurrence of the described meteorological parameters based on calibrated synoptic station data. The recorded conditions exceed standard severe weather thresholds for the region.
+Authorized Signature:
+Dr. L. Horváth
+Senior Meteorologist, Convective Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

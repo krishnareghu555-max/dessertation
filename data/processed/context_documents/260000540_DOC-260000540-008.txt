@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000540
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Interior load-bearing masonry wall (House): Repair: materials €1,722.02, labor €5,471.51, disposal €1,306.47  --> €8,500.00
+  * Basement reinforced concrete foundation slab (House): Repair: materials €1,761.29, labor €4,679.91, disposal €518.80  --> €6,960.00
+  * Exterior red-brick load-bearing façade panel (House): Repair: materials €326.74, labor €894.85, disposal €178.41  --> €1,400.00
+  * Timber-framed exterior entry door assembly (House): Repair: materials €537.08, labor €698.37, disposal €164.55  --> €1,400.00
+  * Gypsum plaster ceiling cornice (House): Repair: materials €1,131.85, labor €1,611.64, disposal €684.14  --> €3,427.63
+
+Assessed total: €21,687.63
+VAT 20%: €4,337.53
+Total assessed: €26,025.16

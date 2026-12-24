@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002692
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Rear load-bearing masonry wall (House): Repair: materials €2,373.78, labor €6,222.36, disposal €903.86  --> €9,500.00
+  * Ground floor reinforced concrete slab (House): Repair: materials €2,894.07, labor €5,717.27, disposal €2,548.66  --> €11,160.00
+  * Timber-framed casement windows (House): Replacement item value  --> €1,900.00
+  * Internal plasterboard partition walls (House): Repair: materials €2,316.41, labor €4,676.74, disposal €2,206.85  --> €9,200.00
+  * Roof gutter drainage system (House): Repair: materials €3,115.92, labor €5,397.34, disposal €2,964.84  --> €11,478.10
+  * Masonry chimney stack (House): Repair: materials €2,943.44, labor €3,609.44, disposal €1,287.12  --> €7,840.00
+
+Assessed total: €51,078.10
+VAT 20%: €10,215.62
+Total assessed: €61,293.72

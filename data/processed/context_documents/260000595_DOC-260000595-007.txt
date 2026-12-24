@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0802-SYN08-WIND-HAZARD
+DATE OF ISSUE: 2026-08-02
+REPORTING STATION: SYN-STN-08-CENTRAL
+LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+EVENT PERIOD: 2026-08-02, 14:30 – 16:45 Local Time
+METEOROLOGICAL SUMMARY:
+On the date specified, the reporting coordinates were impacted by a rapidly intensifying convective system associated with late-summer atmospheric instability. A localized severe thunderstorm cell developed and passed directly over the site during the mid-afternoon. The event was characterized by intense vertical wind shear, strong convective downdrafts, and a rapid barometric pressure decline. These conditions generated destructive wind gusts and heavy precipitation, consistent with high-impact convective weather phenomena capable of causing significant environmental displacement.
+RECORDING DATA AND MEASUREMENTS:
+Automated synoptic instruments at Station SYN-STN-08-CENTRAL recorded the following peak values during the event window:
+- Sustained Wind Speed: 48 km/h (Northwest quadrant)
+- Peak Gust Velocity: 102 km/h (recorded at 15:12 Local Time)
+- 1-Hour Precipitation Total: 38.5 mm
+- Minimum Barometric Pressure: 1001.2 hPa
+- Visibility Reduction: < 400 meters during peak intensity
+- Lightning Activity: 14 cloud-to-ground strikes within a 5km radius
+SEVERITY CLASSIFICATION:
+CLASS: HIGH SEVERITY
+CATEGORY: SEVERE CONVECTIVE STORM / WIND HAZARD
+IMPACT LEVEL: STRUCTURAL/VEGETATIVE DAMAGE THRESHOLD EXCEEDED
+TECHNICAL ASSESSMENT:
+The recorded peak gust velocity of 102 km/h significantly exceeds the standard safety threshold for outdoor structural stability and mature vegetation. The rapid pressure gradient and convective downdrafts produced instantaneous dynamic wind loads sufficient to cause mechanical failure in tree trunks and branches. Hydrological sensors indicated elevated soil moisture saturation prior to the event, which reduces root anchorage friction and increases susceptibility to windthrow. The combination of extreme gust intensity and saturated ground conditions presents a direct meteorological cause for wind-induced structural displacement and impact events at the reported location.
+CERTIFICATION:
+This report certifies the occurrence of hazardous meteorological conditions at the specified coordinates and time. Data is sourced from calibrated national monitoring networks and is valid for technical assessment of weather-related impacts.
+[END OF REPORT]

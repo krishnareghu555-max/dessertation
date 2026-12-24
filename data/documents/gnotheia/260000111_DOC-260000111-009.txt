@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REGIONAL DIRECTORATE: SYN-CITY-04
+REPORT REFERENCE: NHMI-2026-0710-CONV-LTN-04
+DATE OF ISSUE: 2026-07-10
+REPORT TYPE: Severe Convective Weather & Lightning Activity Assessment
+SUBJECT: Meteorological Conditions at 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has completed a technical analysis of atmospheric conditions recorded on 2026-07-10 in the vicinity of the subject property located at 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country. This report synthesizes data from primary synoptic observation stations, automated mesonetwork sensors, and the national lightning detection grid. The analysis confirms the occurrence of a severe, localized convective thunderstorm characterized by intense electrical activity, high-velocity wind gusts, and heavy precipitation. The recorded meteorological parameters are fully consistent with the generation of high-magnitude transient overvoltage events capable of compromising fixed electrical infrastructure.
+2. TEMPORAL AND SPATIAL PARAMETERS
+The meteorological event in question was active within a defined temporal window between 14:15 and 17:45 local time on 2026-07-10. Peak convective intensity was recorded between 15:30 and 16:15. The subject location falls within the primary influence zone of a rapidly developing supercell thunderstorm complex. Geospatial data confirms that the storm cell’s core passed directly over the coordinate grid corresponding to 14 SYN-Street-14. All measurements referenced herein are derived from calibrated instruments maintained by the NHMI and are subject to standard quality control protocols.
+3. ATMOSPHERIC INSTABILITY AND CONVECTIVE DEVELOPMENT
+Prior to the onset of the event, atmospheric profiling indicated highly unstable conditions conducive to severe convection. Vertical motion analysis revealed Convective Available Potential Energy (CAPE) values exceeding 3,200 J/kg within the lower troposphere. Lifted Index (LI) readings dropped to -9.5, indicating strong buoyancy. Moisture advection from the southern sector resulted in a precipitable water vapor (PWV) content of 48 mm, significantly above the seasonal median for SYN-City-04. Thermodynamic soundings confirmed a steep mid-level lapse rate, facilitating rapid vertical development of cumulonimbus clouds reaching altitudes exceeding 14,000 meters above mean sea level.
+4. LIGHTNING ACTIVITY AND ELECTROMAGNETIC FIELD MEASUREMENTS
+The primary hazard parameter for this event was extreme electrical activity. The NHMI Lightning Detection Network (LNET-SYN-04) recorded a peak cloud-to-ground (CG) strike density of 485 strikes per square kilometer per hour within a 2-kilometer radius of the subject property. During the peak intensity window (15:45–15:55), the system detected 12 direct and near-field CG strikes within a 500-meter perimeter. Peak current amplitudes for recorded strikes ranged from 35 kA to 82 kA, with a mean return stroke current of 44 kA.
+Electromagnetic field sensors (Station ID: SYN-EMF-04-B) registered transient voltage spikes exceeding 15,000 V/m in the immediate vicinity. These measurements indicate a high probability of conductive coupling and induced surges entering residential utility grids and grounding systems. The frequency and magnitude of these electrical discharges are technically sufficient to generate destructive overvoltage transients across low-voltage distribution networks, consistent with the failure mechanisms observed in fixed electrical panels and distribution boards.
+5. WIND AND PRECIPITATION METRICS
+Concurrent with the electrical activity, the storm produced severe wind and precipitation events. Anemometers at Station SYN-MET-04-ALPHA (located 1.2 km from the subject site) recorded sustained wind speeds of 48 km/h, with peak gusts reaching 94 km/h (Beaufort Force 10). Doppler radar data confirmed the presence of a localized downburst and rear-inflow jet associated with the mature storm stage.
+Precipitation intensity peaked at 42 mm per hour, with a total accumulated rainfall of 68 mm over the three-hour event window. High-intensity rainfall rates contributed to rapid surface runoff and localized soil saturation, though the primary damage mechanism remains attributed to the convective electrical and wind parameters.
+6. SEVERITY CLASSIFICATION AND TECHNICAL CORRELATION
+Based on the aggregated data, the NHMI classifies this event as a Level 4 Severe Convective Storm according to the National Meteorological Hazard Scale. The Lightning Hazard Index was rated as CRITICAL. The combination of high-current cloud-to-ground strikes, dense strike frequency, and associated electromagnetic transients provides definitive meteorological evidence supporting the occurrence of a severe lightning-induced overvoltage event at the subject location.
+This report serves as an official technical record of the atmospheric conditions present on 2026-07-10. The data presented herein is strictly limited to meteorological and hydrological observations and does not constitute an assessment of structural liability, policy applicability, or financial valuation.
+CERTIFIED BY:
+Dr. A. V. Novák
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Directorate SYN-City-04
+Office of Technical Verification & Severe Weather Analysis
+END OF REPORT

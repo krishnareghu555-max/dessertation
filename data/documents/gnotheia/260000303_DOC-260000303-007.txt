@@ -1,0 +1,45 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0831-SYN06-LGHT
+Date of Issue: 2026-08-31
+Classification: Technical Atmospheric Assessment
+SUBJECT: Severe Convective Storm and Direct Cloud-to-Ground Discharge Event
+GEOGRAPHIC REFERENCE: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+EVENT WINDOW: 2026-08-31, 16:00 to 17:30 Local Time
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical record of the atmospheric and hydrological conditions surrounding the severe convective storm event that impacted the specified coordinates on 2026-08-31. Data aggregated from the NHMI regional monitoring network confirm the development of a localized severe thunderstorm characterized by extreme convective instability, high-intensity precipitation, and a direct atmospheric electrical discharge. This report is restricted strictly to meteorological observations, lightning detection data, and hydrological parameters. It does not address structural engineering, property valuation, or administrative compliance.
+2. MONITORING INFRASTRUCTURE AND METHODOLOGY
+Primary data was sourced from the NHMI automated surface observing station designated NHMI-STN-06-SYN, located within a 2-kilometer radius of the reference location. Supplementary data includes:
+- Three-dimensional Lightning Mapping Array (LMA) with 95% detection efficiency for strokes exceeding 5 kA.
+- X-band Doppler weather radar (NHMI-RAD-KRP) providing reflectivity and velocity data at 1-minute intervals.
+- Distributed soil moisture sensors and piezometric wells within the KRP-38 drainage basin.
+All instrumentation was calibrated and certified per ISO 17025 standards prior to the event window. No sensor anomalies or data gaps were recorded between 15:00 and 18:00 local time.
+3. ATMOSPHERIC CONDITIONS AND INSTABILITY INDICES
+Prior to the event, the atmospheric profile exhibited conditions highly favorable for severe convective development.
+- Convective Available Potential Energy (CAPE): 2,850 J/kg, indicating strong buoyancy.
+- Lifted Index (LI): -8.2, confirming significant upper-level cooling relative to parcel temperature.
+- Vertical Wind Shear (0-6 km): 32 knots, supporting organized updraft maintenance.
+- Dew Point Depression: < 2°C at surface level, indicating high moisture content.
+These thermodynamic parameters satisfy the NHMI criteria for a high-risk severe thunderstorm environment.
+4. EVENT CHRONOLOGY AND MEASUREMENT DATA
+16:15 - Radar reflectivity values exceeded 55 dBZ over the target sector. Surface pressure began a rapid decline from 1013.4 hPa to 1009.1 hPa within 40 minutes, consistent with strong updraft intensification.
+16:32 - Peak precipitation intensity recorded at 48 mm/hour by the primary tipping-bucket rain gauge. Cumulative rainfall over the subsequent 50 minutes totaled 72 mm.
+16:44 - The LMA network detected a high-amplitude downward stepped leader originating from the storm base at an altitude of 1.2 km.
+16:45 - Direct cloud-to-ground lightning strike confirmed. Peak current magnitude measured at -45 kA (negative polarity). Triangulation accuracy places the strike termination point within 12 meters of the reference coordinates. The discharge trajectory indicates a direct physical connection between the charged storm core and the elevated structure at the site.
+16:45-16:52 - Post-strike microburst wind event recorded. Sustained winds: 31 km/h. Peak gust: 78 km/h at 10-meter height. Gust direction: South-Southwest.
+17:10 - Convective cell dissipation. Surface pressure recovered to 1012.5 hPa.
+5. LIGHTNING CLASSIFICATION AND CAUSALITY DETERMINATION
+Based on the LMA waveform analysis, peak current magnitude, and impact geometry, the event is classified as a Direct Lightning Strike (Type D-1). The electromagnetic signature confirms that the loss mechanism originated from a primary atmospheric discharge making direct physical contact with the structure. This classification explicitly distinguishes the event from indirect phenomena such as induced voltages from distant discharges, side-flashes from adjacent objects, or conductive coupling from non-atmospheric electrical faults. The meteorological record supports the determination that the initiating cause was a direct atmospheric discharge.
+6. HYDROLOGICAL ASSESSMENT
+Soil moisture sensors and river gauge data within the KRP-38 drainage basin show no anomalous water level rise. Groundwater monitoring wells recorded stable piezometric heads throughout the event window, with fluctuations remaining within normal diurnal variance. The hydrological record explicitly excludes flood, inundation, or groundwater-related mechanisms as contributing factors. The event remains strictly atmospheric and electrostatic in origin.
+7. SEVERITY CLASSIFICATION
+According to the NHMI Convective Storm Severity Scale, this event is classified as Level 3 (Severe Thunderstorm). Criteria met:
+- Peak wind gusts exceeding 60 km/h.
+- Rainfall intensity exceeding 40 mm/hour.
+- Direct lightning strike with peak current magnitude exceeding 30 kA.
+8. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-31 at approximately 16:45, a severe summer thunderstorm produced a direct cloud-to-ground lightning discharge impacting the location at 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country. The meteorological and hydrological data unequivocally support a direct strike mechanism as the sole atmospheric cause of the reported structural impact. No concurrent flooding, groundwater rise, or indirect lightning phenomena were recorded. This report serves as the official technical record of the atmospheric conditions for the stated date and location.
+Dr. A. V. Kolar
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)
+Official Seal: [NHMI-TECH-2026]

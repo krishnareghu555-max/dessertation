@@ -1,0 +1,18 @@
+Invoice No. F260002826
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Solid oak butcher block countertop insert (Household contents): Replacement item value  ... €200.00
+  - Heavy-duty cotton kitchen towel set (Household contents): Material €160.14, Labor €46.80, Disposal €24.07  ... €231.01
+  - Braided coir kitchen runner rug (Household contents): Material €285.18, Labor €44.57, Disposal €20.25  ... €350.00
+  - Clear tempered glass storage jars (Household contents): Material €75.50, Labor €12.38, Disposal €12.12  ... €100.00
+  - Linen dining chair seat pads (Household contents): Material €185.87, Labor €86.90, Disposal €15.37  ... €288.14
+  - Pine wooden step stool (Household contents): Material €436.88, Labor €209.27, Disposal €120.08  ... €766.23
+
+Subtotal: €1,935.38
+VAT 20%: €387.08
+Total: €2,322.46

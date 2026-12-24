@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001368
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Rear load-bearing masonry wall (House): Repair: materials €2,848.91, labor €5,313.07, disposal €1,338.02  --> €9,500.00
+  * Ground floor timber-framed window unit (House): Replacement item value  --> €1,840.00
+  * Internal gypsum plaster lining (House): Repair: materials €1,701.22, labor €3,788.00, disposal €2,010.78  --> €7,500.00
+  * Timber roof support beam (House): Repair: materials €2,241.52, labor €3,330.41, disposal €61.95  --> €5,633.88
+
+Assessed total: €24,473.88
+VAT 20%: €4,894.78
+Total assessed: €29,368.66

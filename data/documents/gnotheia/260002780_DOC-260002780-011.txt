@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002780
+Assessor: SYN-Inspector-11490
+Address: 501 SYN-Street-11490, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 89 011489
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Fixed lower kitchen cabinetry unit (House): Repair: materials €4,931.17, labor €10,190.25, disposal €3,278.58  --> €18,400.00
+  * Internal kitchen wall paneling (House): Replacement item value  --> €8,900.00
+  * Ceiling surface above cooking zone (House): Repair: materials €2,785.76, labor €5,571.56, disposal €1,142.68  --> €9,500.00
+  * Fixed ceramic floor tiling (House): Repair: materials €3,643.48, labor €6,274.23, disposal €1,582.29  --> €11,500.00
+  * Upper built-in storage shelves (House): Repair: materials €1,259.82, labor €2,084.32, disposal €539.97  --> €3,884.11
+
+Assessed total: €52,184.11
+VAT 20%: €10,436.82
+Total assessed: €62,620.93

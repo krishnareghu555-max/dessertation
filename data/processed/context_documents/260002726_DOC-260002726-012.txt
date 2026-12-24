@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002726
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * External Chimney Brickwork Stack (House): Replacement item value  --> €6,960.00
+  * Internal Clay Flue Liner (House): Repair: materials €2,344.39, labor €3,841.94, disposal €1,313.67  --> €7,500.00
+  * Roof Covering Slate Tiles (House): Repair: materials €5,968.26, labor €10,258.05, disposal €973.69  --> €17,200.00
+  * Timber Ceiling Joists (House): Repair: materials €2,264.46, labor €5,154.02, disposal €2,081.52  --> €9,500.00
+  * Upper Floor Partition Wall Plaster (House): Repair: materials €718.72, labor €1,176.02, disposal €473.42  --> €2,368.16
+
+Assessed total: €43,528.16
+VAT 20%: €8,705.63
+Total assessed: €52,233.79

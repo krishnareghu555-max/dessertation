@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-82
+- Claim ID: 260002182
+- Date of loss: 2026-07-05
+- Date reported: 2026-07-12
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to House
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+- Contact phone: SYN-Phone+884 85 000085
+- Contact IBAN: VLT00 0000 0000 0000 0000 86
+Damaged items
+- Double wall socket outlet (House / Overvoltage): REPLACEMENT  Estimated cost: €80
+- Main distribution board assembly (House / Overvoltage): REPAIR  Estimated cost: €1400
+- Ring main copper cabling run (House / Overvoltage): REPAIR  Estimated cost: €10400
+- Three-gang switched socket unit (House / Overvoltage): REPLACEMENT  Estimated cost: €100
+- Ceiling rose junction box (House / Overvoltage): REPAIR  Estimated cost: €8500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-4 SYN-Family-82, and I am submitting this claim regarding the loss event at our residence located at 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country, under claim reference 260002182. On the afternoon of Sunday, 5 July 2026, our property was fully occupied when a severe summer thunderstorm developed overhead with frequent cloud-to-ground lightning strikes. The lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously and, critically, penetrated our home’s fixed electrical infrastructure, resulting in significant structural damage to the building’s wiring and distribution systems.
+The surge caused immediate thermal destruction across several rooms. In the master bedroom, the fixed double wall socket outlet was completely destroyed, exhibiting severe internal scorching with the plastic housing melted around the terminals. The main distribution board assembly in the utility room was heavily damaged, showing extensive arc tracking across the busbars and a thermally deformed, charred protective enclosure. In the kitchen, a section of the ring main copper cabling run short-circuited, where the insulation blistered and carbonized along the wall. The three-gang switched socket unit in the hallway was fried, with internal circuit tracks vaporized and the ceramic base cracked from rapid thermal expansion. Additionally, the ceiling rose junction box in the living room was burned, with wire nuts melted onto the conductors and black staining on the surrounding plaster. We immediately arranged a professional assessment of the damage, and an emergency electrician confirmed the surge signature was consistent with an external grid lightning strike.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.
+I can be reached at SYN-Phone+884 85 000085 or via bank transfer to VLT00 0000 0000 0000 0000 86. I await your review of this submission.

@@ -1,0 +1,14 @@
+Damage Calculation No. KS260001139
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,040.94, labor €191.04, disposal €209.03  --> €1,441.01
+  * Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Repair: materials €693.02, labor €66.82, disposal €54.77  --> €814.61
+
+Assessed total: €2,255.62
+VAT 20%: €451.12
+Total assessed: €2,706.74

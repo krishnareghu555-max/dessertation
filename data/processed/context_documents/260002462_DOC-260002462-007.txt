@@ -1,0 +1,16 @@
+Invoice No. F260002462
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Reinforced Concrete Foundation Slab (Rear Perimeter) (House): Material €2,161.40, Labor €4,280.98, Disposal €1,557.62  ... €8,000.00
+  - External Load-Bearing Brick Wall (Rear Façade) (House): Material €2,589.49, Labor €5,330.32, Disposal €2,080.19  ... €10,000.00
+  - Garden Retaining Wall (Adjacent to Property Line) (House): Replacement item value  ... €10,000.00
+  - Internal Load-Bearing Partition Wall (First Floor) (House): Material €2,862.91, Labor €7,088.25, Disposal €2,048.84  ... €12,000.00
+
+Subtotal: €40,000.00
+VAT 20%: €8,000.00
+Total: €48,000.00

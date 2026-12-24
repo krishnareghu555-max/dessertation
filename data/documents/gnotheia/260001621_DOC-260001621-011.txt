@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001621
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * Internal Copper Power Cabling Run (House): Repair: materials €1,860.94, labor €4,564.38, disposal €1,074.68  --> €7,500.00
+  * Interior Plasterboard Wall Surface (House): Repair: materials €2,929.85, labor €5,092.88, disposal €1,477.27  --> €9,500.00
+  * Fixed Wooden Kitchen Cabinet Carcass (House): Repair: materials €6,342.54, labor €9,166.82, disposal €3,890.64  --> €19,400.00
+  * PVC Coated Floor Skirting Board (House): Repair: materials €3,620.05, labor €5,985.28, disposal €1,314.67  --> €10,920.00
+
+Assessed total: €48,805.00
+VAT 20%: €9,761.00
+Total assessed: €58,566.00

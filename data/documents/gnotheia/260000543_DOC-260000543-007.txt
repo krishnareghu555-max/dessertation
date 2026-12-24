@@ -1,0 +1,17 @@
+Invoice No. F260000543
+Supplier: SYN-Contractor-57088
+Address: 145 SYN-Street-57088, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 87 057087
+Issue Date: 2026-03-12
+Due Date: 2026-03-26
+
+Items:
+  - Extruded aluminum rain gutter run (House): Material €2,030.23, Labor €4,306.57, Disposal €1,663.20  ... €8,000.00
+  - Galvanized steel fascia mounting bracket set (House): Replacement item value  ... €8,000.00
+  - Treated softwood fascia board panel (House): Material €466.55, Labor €776.73, Disposal €256.72  ... €1,500.00
+  - Roof edge timber support batten (House): Material €2,275.25, Labor €3,561.26, Disposal €1,183.02  ... €7,019.53
+  - Cast iron external downpipe lower section (House): Material €2,530.23, Labor €4,959.85, Disposal €509.92  ... €8,000.00
+
+Subtotal: €32,519.53
+VAT 20%: €6,503.91
+Total: €39,023.44

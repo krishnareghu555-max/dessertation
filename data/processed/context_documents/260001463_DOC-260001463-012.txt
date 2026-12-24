@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001463
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-02-13
+
+Damage assessment:
+  * Fixed double-glazed polycarbonate skylight unit (House): Replacement item value  --> €7,500.00
+  * Load-bearing softwood roof truss assembly (House): Repair: materials €6,476.87, labor €9,075.66, disposal €2,247.47  --> €17,800.00
+  * High-density rockwool thermal insulation batts (House): Replacement item value  --> €3,220.00
+  * Seamed aluminum external rain gutter section (House): Repair: materials €1,653.39, labor €3,829.05, disposal €1,317.56  --> €6,800.00
+
+Assessed total: €35,320.00
+VAT 20%: €7,064.00
+Total assessed: €42,384.00

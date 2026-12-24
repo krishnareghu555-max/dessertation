@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002240
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Navy Blue Fabric Sofa (Household contents): Repair: materials €2,275.54, labor €803.28, disposal €231.91  --> €3,310.73
+  * Hand-Woven Wool Area Rug (Household contents): Replacement item value  --> €388.50
+  * Solid Oak Sideboard (Household contents): Repair: materials €762.10, labor €304.83, disposal €184.56  --> €1,251.49
+  * Cotton Bedding Set (Household contents): Repair: materials €632.78, labor €76.00, disposal €74.99  --> €783.77
+  * Velvet Accent Chair (Household contents): Repair: materials €193.30, labor €68.61, disposal €10.00  --> €271.91
+
+Assessed total: €6,006.40
+VAT 20%: €1,201.28
+Total assessed: €7,207.68

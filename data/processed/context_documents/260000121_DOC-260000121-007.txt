@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE ID: NHMI-2026-0813-SYN-04
+DATE OF ISSUANCE: 2026-08-13
+STATION IDENTIFIER: SYN-STN-04-KRP-01
+SUBJECT: METEOROLOGICAL DATA VERIFICATION FOR COORDINATE SECTOR SYN-CITY-04
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe convective weather event on August 13, 2026, affecting the geographic sector corresponding to 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country. Based on automated sensor arrays and manual verification logs, the event is classified as a Severe Thunderstorm (Category III) characterized by high-velocity wind gusts, intense convective precipitation, and significant hail formation.
+2. TEMPORAL PARAMETERS
+The primary period of meteorological instability and peak intensity occurred during the late afternoon hours.
+- Event Onset: 14:15 Local Time (LT)
+- Peak Intensity Window: 15:30 – 16:15 LT
+- Event Dissipation: 17:45 LT
+3. MEASUREMENT DATA AND ATMOSPHERIC CONDITIONS
+Data retrieved from the primary monitoring station (SYN-STN-04-KRP-01) and corroborated by secondary remote sensing units indicate the following parameters at the time of the reported incident:
+- Maximum Sustained Wind Speed: 65 km/h
+- Maximum Wind Gust Velocity: 112 km/h (Direction: South-West)
+- Total Precipitation Accumulation: 48.5 mm
+- Peak Rainfall Intensity: 42.0 mm/hour (recorded at 15:45 LT)
+- Maximum Hail Diameter: 48 mm (±2 mm margin of error)
+- Barometric Pressure Drop: 12 hPa decrease over a 60-minute interval
+4. HAIL CHARACTERIZATION
+Radar reflectivity and ground-level impact analysis confirm the presence of large-scale hailstones. The maximum recorded diameter of 48 mm corresponds to the physical dimensions of a standard golf ball. The kinetic energy associated with hail of this magnitude at terminal velocity is consistent with severe impact potential on exposed surfaces and penetrative capability regarding standard residential apertures.
+5. HYDROLOGICAL ASSESSMENT
+The precipitation event was strictly convective in nature, originating from localized cumulonimbus development. Hydrological monitoring confirms no evidence of groundwater table rise, fluvial flooding, or surface runoff stagnation in the immediate vicinity. The moisture ingress mechanism is attributed solely to atmospheric precipitation (rain and hail) during the active thunderstorm phase.
+6. OFFICIAL DETERMINATION
+The NHMI certifies that on August 13, 2026, the specified location experienced a verified severe thunderstorm event. The recorded atmospheric conditions—specifically the 48 mm hail diameter and 112 km/h wind gusts—are meteorologically consistent with the generation of high-energy kinetic impacts and rapid convective water accumulation at the site.
+AUTHORIZED BY:
+Dr. L. V. Karpov
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

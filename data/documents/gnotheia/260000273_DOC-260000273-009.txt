@@ -1,0 +1,48 @@
+OFFICIAL INCIDENT RESPONSE REPORT
+AGENCY: SYN-FIRE-BRIGADE-01
+DEPARTMENT: OPERATIONS AND INVESTIGATION DIVISION
+REPORT REFERENCE: SYN-IR-2026-0720-001
+DATE OF REPORT: 2026-07-21
+INCIDENT DATA:
+DATE OF EVENT: 2026-07-20
+TIME OF CALL: 14:15
+TIME OF ARRIVAL: 14:35
+LOCATION: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+INCIDENT TYPE: EXPLOSION – GAS LEAK IGNITION
+PROPERTY STATUS: OCCUPIED RESIDENCE
+RESPONSE RESOURCES:
+UNIT: ENGINE COMPANY 4
+UNIT: HAZARDOUS MATERIALS UNIT 1
+PERSONNEL: CAPTAIN J. NOVÁK (INCIDENT COMMANDER), SPECIALIST M. KOVÁČ, FIREMAN A. VARGA
+EQUIPMENT: ENGINE APPARATUS, PORTABLE GAS DETECTORS, THERMAL IMAGING CAMERA, POSITIVE PRESSURE VENTILATION FANS
+INITIAL CONDITIONS AND OBSERVATIONS:
+Upon receipt of the emergency call at 14:15, dispatch advised of a reported explosion and smoke emanating from the residence located at 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country. Engine Company 4 and Hazardous Materials Unit 1 were immediately dispatched to the scene.
+Upon arrival at 14:35, responding personnel observed localized haze and smoke dispersion in the immediate vicinity of the property. The Incident Commander established command and initiated a perimeter safety check. A distinct odor of natural gas was detected upon approach. Entry into the structure was conducted with caution. Interior conditions revealed significant blast wave propagation through the living areas. No active fire was present at the time of entry; however, the interior environment contained residual combustible gas pockets and debris.
+OPERATIONAL ACTIONS TAKEN:
+The primary objective was the stabilization of the hazardous environment and the mitigation of further risk to the property and occupants.
+1. GAS SUPPLY ISOLATION: The utility control valve was located and immediately shut off to prevent further leakage of gas into the structure.
+2. HAZARD ASSESSMENT: The Hazardous Materials Unit utilized portable gas detectors to map the concentration of gas within the residence. Readings indicated elevated levels of combustible gas in the kitchen and adjacent living areas.
+3. VENTILATION: Positive pressure ventilation fans were deployed at the primary entry points. The operation was conducted to safely disperse the accumulated gas and smoke from the interior to the exterior atmosphere, reducing the risk of secondary ignition.
+4. SCENE SECUREMENT: Once gas levels were confirmed within safe parameters, the area was declared secure. Personnel proceeded to move undamaged personal property and household contents away from the affected zones to prevent further soot or blast residue contamination.
+ORIGIN AND CAUSE INVESTIGATION:
+A thorough technical investigation of the scene was conducted to determine the mechanism of the explosion.
+The investigation identified the origin of the incident in the kitchen area. Evidence pointed to a domestic kitchen appliance connected to the residential gas line. It was determined that a slow leak developed at the connection point of this appliance. The leaking gas accumulated over a period of time, filling the kitchen and spreading into the adjacent living areas.
+The ignition source was identified as an electrical light switch located in the affected area. It was concluded that the act of switching on the light generated a spark, which ignited the accumulated gas mixture. This ignition triggered a deflagration (explosion) within the enclosed interior space. The resulting blast wave propagated outward through the rooms, causing extensive damage to the contents within the residence.
+The investigation confirmed that the event was strictly the result of a gas leak and subsequent ignition. There was no evidence of a combustion chamber explosion within the appliance itself, nor was there evidence of pressure vessel failure, implosion, or the use of intentional explosive devices. The damage pattern was consistent with a single-point gas ignition event.
+DAMAGE ASSESSMENT (HOUSEHOLD CONTENTS):
+The explosion resulted in severe damage to the insured household contents and personal property located within the blast radius. The following specific items were documented as damaged by the incident:
+1. LIVING ROOM: A three-seater grey fabric sofa was found to be blast-damaged and destroyed. A heavy wool area rug in the same area was charred and destroyed.
+2. DINING AREA: A solid oak dining table was found shattered and heavily damaged due to the force of the blast wave.
+3. BEDROOM: Cotton blackout curtains were found burnt and destroyed.
+4. HALLWAY: A glass-front display cabinet was found shattered and moderately damaged.
+5. STUDY: A leather recliner chair was found singed and lightly damaged.
+All damage was attributed to the blast force and thermal effects of the gas ignition event. The assessment confirms that the destruction was limited to the household contents and personal property described above.
+CONCLUSION:
+The fire brigade response successfully mitigated the immediate hazards associated with the gas leak and explosion. The scene has been stabilized, and the area is safe for further inspection. The incident is classified as an accidental explosion caused by a gas leak from a domestic appliance ignited by an electrical spark.
+REPORT PREPARED BY:
+CAPTAIN J. NOVÁK
+INCIDENT COMMANDER
+SYN-FIRE-BRIGADE-01
+CONTACT INFORMATION FOR RECORDS:
+PHONE: SYN-Phone+884 10 555123
+EMAIL: DISPATCH@SYN-FIRE-BRIGADE-01.LOCAL

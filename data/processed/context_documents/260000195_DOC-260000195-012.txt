@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000195
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Aluminum guttering run (House): Replacement item value  --> €7,500.00
+  * Double-glazed wooden sash window frame (House): Repair: materials €667.37, labor €939.65, disposal €292.98  --> €1,900.00
+  * Sand-cement external wall rendering (House): Repair: materials €2,132.37, labor €5,160.42, disposal €2,207.21  --> €9,500.00
+  * Clay plain roof tile (House): Replacement item value  --> €19,500.00
+  * Copper chimney flashing strip (House): Repair: materials €2,261.91, labor €4,846.07, disposal €572.02  --> €7,680.00
+
+Assessed total: €46,080.00
+VAT 20%: €9,216.00
+Total assessed: €55,296.00

@@ -1,0 +1,17 @@
+Invoice No. F260001387
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid oak freestanding bookcase (Household contents): Material €1,059.31, Labor €299.75, Disposal €81.23  ... €1,440.29
+  - Three-seater upholstered fabric sofa (Household contents): Material €658.19, Labor €217.90, Disposal €173.74  ... €1,049.83
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Leather recliner chair (Household contents): Material €1,534.27, Labor €343.38, Disposal €104.88  ... €1,982.53
+  - Stack of cardboard archival storage boxes (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €4,972.65
+VAT 20%: €994.53
+Total: €5,967.18

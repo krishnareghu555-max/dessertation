@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-02-09
+Reference ID: NHMI-2026-0209-SYN03-STR
+LOCATION AND MONITORING STATION:
+Site of Interest: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Primary Reference Station: SYN-WS-03-Alpha (Automated Synoptic Weather Station)
+Station Elevation: 245 meters Above Sea Level
+METEOROLOGICAL SUMMARY:
+On 09 February 2026, a high-intensity winter cyclone traversed the SYN-City-03 administrative region. The event was characterized by a prolonged period of heavy solid precipitation, sustained sub-freezing thermal conditions, and strong convective wind activity. These synoptic conditions facilitated rapid vertical snow accumulation and significant wind-driven drift formation across the monitored sector.
+MEASUREMENT DATA (Event Window: 03:00 to 09:00 Local Time):
+- Air Temperature: Mean temperature recorded at -5.4 degrees Celsius. Minimum instantaneous temperature reached -7.8 degrees Celsius. Thermal conditions remained consistently below the freezing threshold, ensuring precipitation fell exclusively as snow.
+- Precipitation (Liquid Equivalent): Cumulative 24-hour liquid water equivalent totaled 48.2 millimeters.
+- Snow Accumulation: Measured fresh snow depth at reference station reached 565 millimeters. Estimated mean snow density recorded at 340 kilograms per cubic meter.
+- Wind Parameters: Sustained average wind speed measured at 24 meters per second. Maximum recorded gust reached 41 meters per second (approximately 148 kilometers per hour) from the north-northwest quadrant. Wind directionality remained consistent, promoting asymmetric snow loading on exposed structures.
+- Atmospheric Pressure: Surface pressure minimum of 992 hectopascals recorded at event onset.
+SEVERITY CLASSIFICATION:
+Per the NHMI Hazard Classification Framework, this event is designated as SEVERE (Level 4) Winter Storm. The observed parameters exceeded the ten-year return period threshold for both snow depth accumulation and wind-driven snow load potential in this specific climatic zone.
+TECHNICAL ASSESSMENT:
+The recorded meteorological data indicates an extreme loading scenario. The combination of high-density precipitation, rapid accumulation rates exceeding 15 millimeters per hour, and sustained high-velocity winds generated structural snow loads significantly surpassing standard design parameters for auxiliary outbuildings. The data confirms that environmental forces were the primary driver of the reported structural failure, with no concurrent hydrological inundation or glaze ice events recorded at this station.
+END OF REPORT
+AUTHORIZED SIGNATURE: DR. ELARA VOSK, SENIOR METEOROLOGIST, NHMI

@@ -1,0 +1,17 @@
+Invoice No. F260002594
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Dining Table Set (Household contents): Replacement item value  ... €2,838.82
+  - Vintage Crystal Decanter Collection (Household contents): Replacement item value  ... €8,425.82
+  - Cashmere Throw Blanket Set (Household contents): Replacement item value  ... €350.00
+  - Brass Ornamental Candlestick Pair (Household contents): Replacement item value  ... €299.45
+
+Subtotal: €12,264.09
+VAT 20%: €2,452.82
+Total: €14,716.91

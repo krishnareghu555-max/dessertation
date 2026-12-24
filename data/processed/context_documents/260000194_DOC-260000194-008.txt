@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-SYN-2026-0722-097
+DATE OF ISSUE: 2026-07-22
+MONITORING PERIOD: 22 July 2026, 12:00 – 16:00 Local Time
+EVENT LOCATION: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+PRIMARY STATION ID: SYN-07-PLUV-22 (Rain Gauge / Tipping Bucket)
+SECONDARY STATION ID: SYN-07-MET-04 (Automated Weather Station)
+1. METEOROLOGICAL OBSERVATIONS
+Between 13:15 and 14:45 on 22 July 2026, the monitored sector experienced a severe convective storm event classified as a localized cloudburst (prietrž mračien). Primary station SYN-07-PLUV-22 recorded a peak precipitation intensity of 64.2 millimeters per hour at 13:42. Cumulative precipitation over the 150-minute active window totaled 91.8 millimeters. Atmospheric pressure dropped rapidly by 4.8 hPa prior to onset, indicating strong convective uplift. Secondary station SYN-07-MET-04 logged wind gusts reaching 82 kilometers per hour from the southwest, consistent with severe thunderstorm downburst dynamics. Ambient temperature remained elevated at 26.4°C, sustaining high evaporative demand and storm energy.
+2. HYDROLOGICAL ASSESSMENT
+Hydrological modeling and surface runoff analysis confirm that the event generated rapid, high-volume surface water accumulation. The intense precipitation rate significantly exceeded the infiltration capacity of the local soil profile and the hydraulic design limits of the municipal drainage infrastructure. The calculated runoff coefficient for the immediate vicinity reached 0.88 due to impervious surface coverage and antecedent soil saturation. The instantaneous discharge rate overwhelmed local catch basins, forcing water to bypass containment structures and enter adjacent properties through exterior apertures. The inundation mechanism is confirmed as direct surface water overflow derived exclusively from atmospheric precipitation. Monitoring data explicitly rules out contributions from groundwater table rise, subsurface seepage, or slow-moving riverine flooding. The hydrodynamic profile indicates a flash flood event characterized by sudden onset, high-velocity sheet flow, and rapid inundation of low-lying terrain and ground-level structures.
+3. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the recorded precipitation intensity, runoff velocity, and inundation depth potential, this event is classified as SEVERE (Level 4) on the NHMI Localized Flood Scale. The technical parameters confirm a flash flood/cloudburst event caused by extreme atmospheric precipitation. The hydrological conditions align with the standard definition of flood inundation resulting from surface water accumulation. This report certifies the meteorological and hydrological facts for the specified coordinates on the date of record.
+AUTHORIZED SIGNATORY:
+Dr. J. Kováč, Senior Hydrologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

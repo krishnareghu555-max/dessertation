@@ -1,0 +1,13 @@
+Site Inspection Report
+Inspector: SYN-Inspector-44015
+Inspection Date: 2026-08-06
+Location: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+The subject property is an occupied residential dwelling used primarily for private living. This inspection was conducted to document physical damage to Electronic devices and Household contents. The cause of loss is determined to be a power surge from a nearby strike damaging electronics. At the time of the incident on 2026-07-28, the property was occupied by residents. Environmental conditions at the time included a severe summer thunderstorm with frequent cloud-to-ground lightning strikes and gusty winds, which induced a high-voltage transient into the residence's electrical distribution system.
+Physical assessment of the damaged Electronic devices reveals the following:
+In the living room, a television unit is destroyed. The internal power regulation board and timing control controller are completely surge-fried. Visual inspection confirms catastrophic failure of the main printed circuit board upon connection to the wall outlet during peak storm intensity.
+Positioned in the home office study, a computer workstation is heavily damaged. The central logic board is short-circuited, and the universal serial bus charging ports are visibly melted due to excessive current flow through the power adapter.
+Kept in the dedicated entertainment area, a gaming console is destroyed. The high-definition multimedia interface output port is fused shut, and the internal power supply unit is burnt out from the direct voltage spike.
+Mounted in the hallway closet, a wireless network router is destroyed. Internal circuitry traces are vaporized, and the physical Ethernet connectivity ports are charred black after absorbing the electrical grid transient.
+Resting on the bedroom nightstand, a portable audio speaker is heavily damaged. The internal amplifier module is blown, and the battery compartment is visibly swollen due to a back-feed surge from the immediate bedside power socket.
+Broader Household contents categorized as home entertainment and computing infrastructure are moderately damaged. These items exhibit clear overvoltage damage signatures, including scorched connection points and failed control modules, consistent with the widespread electrical event.
+The damage pattern across all affected Electronic devices and Household contents is uniform, indicating a single, high-magnitude external overvoltage event. The overall financial impact of the observed destruction and damage is significant. No evidence of prior damage or alternative loss mechanisms was found.

@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001001
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Solid oak side table (Household contents): Repair: materials €2,036.90, labor €265.91, disposal €601.10  --> €2,903.91
+  * Decorative ceramic vase (Household contents): Replacement item value  --> €8,834.51
+  * Woven wool area rug (Household contents): Repair: materials €274.97, labor €52.82, disposal €53.71  --> €381.50
+
+Assessed total: €12,119.92
+VAT 20%: €2,423.98
+Total assessed: €14,543.90

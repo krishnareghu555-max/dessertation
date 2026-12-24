@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-3
+- Policy ID: PZ-PBI-000000004
+- Claim ID: 260001403
+- Date of loss: 2026-07-16
+- Date reported: 2026-07-18
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through utility room drains
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through utility room drains
+- Contact address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+- Contact phone: SYN-Phone+884 06 000006
+- Contact IBAN: VLT00 0000 0000 0000 0000 07
+Damaged items
+- Fixed ceramic mosaic floor tiling (House / Backflow waste): REPLACEMENT  Estimated cost: €11000
+- Painted gypsum board wall paneling (House / Backflow waste): REPAIR  Estimated cost: €10500
+- Cast iron soil stack base connection (House / Backflow waste): REPAIR  Estimated cost: €7500
+- Hardwood composite skirting boards (House / Backflow waste): REPAIR  Estimated cost: €250
+- Suspended ceiling plasterboard sheet (House / Backflow waste): REPAIR  Estimated cost: €8500
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area
+Claimant narrative
+On Thursday, July 16, 2026, severe summer thunderstorms caused torrential rainfall, resulting in municipal sewer congestion. Raw sewage backed up through the utility room drains at my residence, 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country. This backflow destroyed the fixed ceramic mosaic floor tiling, heavily damaged the painted gypsum board wall paneling and hardwood composite skirting boards, cracked the cast iron soil stack base connection, and saturated the suspended ceiling plasterboard sheet. I immediately moved undamaged belongings to mitigate further damage.
+Declarations: I confirm I own the building, it is used for its intended residential purpose, there are no material increases in risk or change of use, immediate mitigating action was taken, and I allow inspection while preserving damaged items. Reported July 18 under policy PZ-PBI-000000004.

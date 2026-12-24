@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0710-LT-SYN04
+DATE OF ISSUE: 2026-07-10
+REPORTING OFFICE: SYN-City-04 Regional Meteorological Division
+SUBJECT: Severe Convective Thunderstorm with Intense Electrical Activity
+LOCATION: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+EVENT PERIOD: 14:15 to 15:45 Local Time (2026-07-10)
+METEOROLOGICAL SUMMARY:
+On the afternoon of July 10, 2026, a rapidly intensifying convective system impacted the SYN-City-04 region. Pre-storm atmospheric analysis indicated elevated convective instability, with Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg. Surface conditions were characterized by high moisture content and warm temperatures, creating a favorable environment for severe localized convection. The system developed into a mature thunderstorm cell producing heavy precipitation, strong gusty winds, and high-frequency lightning discharges directly affecting the subject coordinates.
+STATION MEASUREMENT DATA (Station ID: SYN-MET-04-KRP):
+- Temperature (Pre-Storm Peak): 29.6°C
+- Dew Point: 21.4°C
+- Relative Humidity: 72%
+- Peak Wind Gust: 84 km/h (Direction: 245°)
+- Precipitation Accumulation (1-Hour Interval): 38.7 mm
+- Barometric Pressure Drop: 5.8 hPa over 35 minutes
+- Visibility Minimum: 650 meters
+- Lightning Activity: 162 total strikes recorded within a 5-kilometer radius
+- Peak Lightning Current (Nearest Strike): Estimated 38 kiloamperes (kA)
+- Strike Proximity: Multiple discharges recorded within 400 meters of subject coordinates
+SEVERITY CLASSIFICATION:
+- Convective Storm Intensity: Moderate-Severe (Local Scale Level 3)
+- Lightning Activity Index: High (Class 4)
+- Electrical Hazard Potential: Elevated
+TECHNICAL ASSESSMENT OF ELECTRICAL HAZARD:
+The National Lightning Mapping Network (NLMN) data confirms a concentrated cluster of high-current cloud-to-ground and intra-cloud discharges in immediate proximity to the reported location. According to established electromagnetics principles, a lightning discharge of this magnitude (approximately 38 kA) occurring within a 500-meter radius generates a strong transient electromagnetic field. This field is capable of coupling with residential low-voltage wiring, external power lines, and metallic conduits, inducing voltage surges (transients) that frequently exceed standard equipment insulation thresholds (typically > 1,000 volts). The rapid barometric gradient and high CAPE values further confirm the mature, highly energetic nature of the storm cell. These meteorological parameters are scientifically consistent with the generation of severe localized electrical transients capable of compromising sensitive electronic components and control boards, independent of direct structural impact or flooding.
+CONCLUSION:
+The National Hydrometeorological Institute confirms the occurrence of a severe thunderstorm with intense lightning activity at the specified location and time. The recorded atmospheric and electrical parameters indicate a high probability of induced overvoltage events affecting connected electronic systems within the immediate vicinity. This report serves as a technical verification of the meteorological conditions present during the event period.
+AUTHORIZED BY:
+Dr. A. Novak
+Chief Meteorologist
+SYN-City-04 Regional Office
+National Hydrometeorological Institute (NHMI)

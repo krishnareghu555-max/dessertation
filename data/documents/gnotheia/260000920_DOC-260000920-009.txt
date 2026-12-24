@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000920
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Load-bearing brickwork partition wall separating kitchen and hallway (Flat): Repair: materials €1,975.71, labor €2,962.53, disposal €521.76  --> €5,460.00
+  * Ceramic-tiled finished floor surface in main bathroom (Flat): Replacement item value  --> €7,500.00
+  * Timber-framed double-glazed window facing interior courtyard (Flat): Repair: materials €356.68, labor €623.80, disposal €119.52  --> €1,100.00
+  * Suspended gypsum board ceiling panel system in central corridor (Flat): Replacement item value  --> €1,440.00
+  * Solid-core timber security door with steel casing accessing utility cupboard (Flat): Repair: materials €254.79, labor €401.62, disposal €55.59  --> €712.00
+
+Assessed total: €16,212.00
+VAT 20%: €3,242.40
+Total assessed: €19,454.40

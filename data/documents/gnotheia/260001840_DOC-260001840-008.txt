@@ -1,0 +1,38 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-40
+- Policy ID: PZ-PHI-000000041
+- Claim ID: 260001840
+- Date of loss: 2026-07-31
+- Date reported: 2026-08-01
+- Risk: Extended warranty
+- Cause of loss: Dishwasher mechanical breakdown after warranty period
+- Loss summary: Damage to Household contents
+- Damage description: household items mechanical breakdown after warranty period
+- Contact address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+- Contact phone: SYN-Phone+884 43 000043
+- Contact IBAN: VLT00 0000 0000 0000 0000 44
+Damaged items
+- Solid oak rectangular dining table (Household contents / Extended warranty): REPAIR  Estimated cost: €1609
+- Natural fiber braided area rug (Household contents / Extended warranty): REPLACEMENT  Estimated cost: €250
+- Set of four upholstered dining chairs (Household contents / Extended warranty): REPAIR  Estimated cost: €650
+- Heavyweight cotton kitchen curtains (Household contents / Extended warranty): REPAIR  Estimated cost: €350
+- Ceramic stoneware dinner plate collection (Household contents / Extended warranty): REPAIR  Estimated cost: €110
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the failed appliance; Kept the failed appliance available for inspection
+Claimant narrative
+Claimant Name: SYN-Given-14 SYN-Family-40
+Policy ID: PZ-PHI-000000041
+Claim ID: 260001840
+Date of Loss: 2026-07-31
+Date Reported: 2026-08-01
+Contact Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Contact Phone: SYN-Phone+884 43 000043
+Contact IBAN: VLT00 0000 0000 0000 0000 44
+Incident Description:
+On the afternoon of Friday, July 31, 2026, while I was at home, our built-in dishwasher experienced a sudden mechanical breakdown. Specifically, the internal pump failed, causing a continuous discharge of water onto the kitchen floor. Because the failure occurred after the manufacturer’s warranty period had expired, this was not covered under the original appliance warranty. The standing water remained undetected for several hours during that warm summer afternoon. By the time I discovered the overflow, the water had already saturated the adjacent household contents in the kitchen area. I immediately stopped using the failed appliance and kept it available for inspection.
+Damaged Items Description:
+As a result of the prolonged exposure to the overflow water, several household items in the kitchen suffered significant damage. The solid oak rectangular dining table, located in the kitchen-dining area next to the dishwasher, became heavily water-damaged; the tabletop warped significantly and the protective finish delaminated due to the immersion. Directly beneath the table, the natural fiber braided area rug was completely destroyed, having been saturated through multiple layers with permanent discoloration and a musty odor. The set of four upholstered dining chairs arranged around the table also absorbed substantial moisture, leading to early-stage mold growth on the fabric cushions and dark water stains on the wooden legs. Additionally, the heavyweight cotton kitchen curtains hanging near the dishwasher unit sustained light damage, with permanent stains on the lower sections from splashing. Finally, my ceramic stoneware dinner plate collection, stored on open shelving near the unit, cracked and chipped due to thermal stress when the heated discharge water hit the cooler surfaces.
+Declarations:
+I confirm that the damaged household contents listed above are owned by me or permanent household members. I declare that the insured location at 43 SYN-Street-43 is used primarily for private residential purposes. To the best of my knowledge, there have been no material increases in risk, no change in property use, and no periods of long-term unoccupancy relevant to this loss. Immediate mitigating actions were taken upon discovery to prevent further damage, including shutting off the appliance. I allow the insurer to inspect the damaged items and the scene, and I have preserved the damaged goods and provided photo documentation prior to any permanent repairs.

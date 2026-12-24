@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0816-LT-SYN05
+Date of Issue: 2026-08-16
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND DIRECT LIGHTNING IMPACT
+REFERENCE LOCATION: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+MONITORING STATION: SYN-CITY05-CENTRAL (ID: 2345-KRP)
+METEOROLOGICAL SUMMARY:
+On 16 August 2026, a high-intensity severe convective thunderstorm developed over the SYN-City-05 basin. The atmospheric conditions were characterized by significant thermodynamic instability typical of mid-summer convective systems. Between 13:30 and 16:45 local time, the system exhibited rapid vertical development, producing intense electrical discharge, heavy precipitation, and strong gusty winds within a localized radius.
+MEASUREMENT DATA:
+Official sensors at Station 2345-KRP recorded the following parameters during the event window:
+- Peak Wind Gust: 28 m/s (100 km/h) at 14:52.
+- Accumulated Precipitation: 45.2 mm within a 90-minute period.
+- Minimum Atmospheric Pressure: 998.4 hPa.
+- Surface Temperature (Pre-Event): 34.1°C.
+- Lightning Activity: The National Lightning Detection Network (NLDN) registered 1,240 cloud-to-ground (CG) strikes within a 5-kilometer radius of the reference coordinates. Electrical density peaked at 85 strikes per square kilometer per hour.
+EVENT CLASSIFICATION AND SEVERITY:
+The event is classified as a Severe Thunderstorm with Direct Lightning Impact. The severity index is rated at Level 4 (High Intensity). Atmospheric electrical monitoring confirms a direct cloud-to-ground strike intersecting the geographic coordinates of the referenced property at approximately 15:12 local time. The strike vector indicates a downward leader propagation consistent with high-voltage atmospheric discharge, resulting in immediate localized thermal energy transfer to the surface structure.
+HYDROLOGICAL NOTE:
+While precipitation intensity was sufficient to generate rapid surface runoff, primary structural interaction at the reference location is attributed to atmospheric electrical discharge rather than hydrostatic loading or inundation.
+CERTIFICATION:
+This report certifies the presence of severe meteorological conditions conducive to direct lightning impact at the specified coordinates on the stated date. Data is derived from official NHMI sensor networks and is intended for technical verification of environmental conditions only.

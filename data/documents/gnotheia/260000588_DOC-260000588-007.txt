@@ -1,0 +1,17 @@
+Invoice No. F260000588
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Oak-effect laminate flooring (House): Material €2,308.84, Labor €3,955.23, Disposal €1,735.93  ... €8,000.00
+  - Ceramic tile flooring (House): Material €1,965.42, Labor €4,932.92, Disposal €1,101.66  ... €8,000.00
+  - Vinyl sheet flooring (House): Material €2,071.52, Labor €4,925.27, Disposal €1,003.21  ... €8,000.00
+  - Engineered wood flooring (House): Material €2,094.96, Labor €4,414.49, Disposal €1,490.55  ... €8,000.00
+  - Porcelain tile flooring (House): Material €2,438.44, Labor €3,932.64, Disposal €1,628.92  ... €8,000.00
+
+Subtotal: €40,000.00
+VAT 20%: €8,000.00
+Total: €48,000.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000602
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Displaced and fractured terracotta roof tiles (House): Replacement item value  --> €19,500.00
+  * Water-saturated bitumen roofing underlay (House): Repair: materials €2,340.65, labor €4,367.03, disposal €792.32  --> €7,500.00
+  * Swollen gypsum plasterboard ceiling panels (House): Repair: materials €592.29, labor €734.16, disposal €73.55  --> €1,400.00
+  * Moisture-compromised wooden ceiling joists (House): Repair: materials €3,395.52, labor €4,234.13, disposal €1,870.35  --> €9,500.00
+  * Deteriorating interior wall plaster (House): Repair: materials €2,871.65, labor €4,787.02, disposal €1,341.33  --> €9,000.00
+
+Assessed total: €46,900.00
+VAT 20%: €9,380.00
+Total assessed: €56,280.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002928
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Reinforced concrete load-bearing wall segment in central corridor (House): Repair: materials €2,849.24, labor €3,857.06, disposal €1,993.70  --> €8,700.00
+  * Perimeter strip foundation beneath south wing extension (House): Repair: materials €2,053.58, labor €4,251.74, disposal €1,194.68  --> €7,500.00
+  * Timber roof purlin-to-rafter l connector assembly at north gable (House): Repair: materials €5,831.05, labor €11,022.89, disposal €2,646.06  --> €19,500.00
+  * Cement-rendered external brick facade panel over east elevation entrance (House): Repair: materials €417.35, labor €859.95, disposal €122.70  --> €1,400.00
+  * Cast iron drainage stack penetration collar at basement ceiling slab (House): Repair: materials €2,463.45, labor €5,175.14, disposal €1,861.41  --> €9,500.00
+
+Assessed total: €46,600.00
+VAT 20%: €9,320.00
+Total assessed: €55,920.00

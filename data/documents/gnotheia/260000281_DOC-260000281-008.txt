@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000281
+Assessor: SYN-Inspector-13947
+Address: 960 SYN-Street-13947, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 46 013946
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Stainless steel front-loading washing hine (Household contents): Replacement item value  --> €2,097.02
+  * Internal stainless steel wash drum (Household contents): Repair: materials €1,304.52, labor €277.11, disposal €429.71  --> €2,011.34
+  * Drum bearing assembly kit (Household contents): Replacement item value  --> €1,873.77
+  * Drive transmission belt (Household contents): Replacement item value  --> €330.18
+  * Outer plastic tub casing (Household contents): Repair: materials €1,306.96, labor €158.29, disposal €280.59  --> €1,745.84
+
+Assessed total: €8,058.15
+VAT 20%: €1,611.63
+Total assessed: €9,669.78

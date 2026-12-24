@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000064
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * Hardwood casement window frame (front elevation) (Flat): Replacement item value  --> €1,176.00
+  * Double-glazed insulated window unit (Flat): Replacement item value  --> €1,100.00
+  * Granite composite window sill (exterior) (Flat): Replacement item value  --> €1,100.00
+  * Interior wall plaster finish (window reveal) (Flat): Replacement item value  --> €1,100.00
+  * Steel multi-point locking mechanism (Flat): Replacement item value  --> €4,850.00
+
+Assessed total: €9,326.00
+VAT 20%: €1,865.20
+Total assessed: €11,191.20

@@ -1,0 +1,17 @@
+Invoice No. F260000691
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Vertical cast-iron soil stack pipe section (Flat): Material €108.01, Labor €151.49, Disposal €40.50  ... €300.00
+  - Fixed ceramic tile flooring assembly (Flat): Material €1,675.82, Labor €2,600.61, Disposal €723.57  ... €5,000.00
+  - Wall-mounted timber-framed vanity unit carcass (Flat): Replacement item value  ... €6,000.00
+  - Gypsum plasterboard wall cladding panels (Flat): Replacement item value  ... €1,500.00
+  - Stainless steel linear floor drainage channel (Flat): Material €2,829.77, Labor €4,583.09, Disposal €587.14  ... €8,000.00
+
+Subtotal: €20,800.00
+VAT 20%: €4,160.00
+Total: €24,960.00

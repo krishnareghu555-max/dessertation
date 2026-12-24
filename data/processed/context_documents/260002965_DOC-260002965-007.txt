@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-65
+- Claim ID: 260002965
+- Date of loss: 2026-08-24
+- Date reported: 2026-08-26
+- Risk: Vandalism
+- Cause of loss: Malicious damage to the garden and external property features
+- Loss summary: Damage to Household contents
+- Damage description: Malicious damage to the garden and external property features
+- Contact address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+- Contact phone: SYN-Phone+884 68 000068
+- Contact IBAN: VLT00 0000 0000 0000 0000 69
+Damaged items
+- Solid wood six-seat dining table (Household contents / Vandalism): REPAIR  Estimated cost: €2900
+- Three-cushion fabric armchair (Household contents / Vandalism): REPLACEMENT  Estimated cost: €250
+- Hand-woven wool area rug (Household contents / Vandalism): REPAIR  Estimated cost: €350
+- Large ceramic floor vase (Household contents / Vandalism): REPLACEMENT  Estimated cost: €8500
+- Upholstered three-seat sofa (Household contents / Vandalism): REPAIR  Estimated cost: €2000
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: balcony door
+- Mitigation: Cleaned up the damaged area where possible; Secured the damaged surfaces against weather; Reported the vandalism to the police
+Claimant narrative
+Incident Narrative: On the evening of August 24, 2026, during a warm summer night, vandals forced entry through my balcony door, causing malicious damage to my household contents. My solid wood dining table was smashed with blunt force. In the living room, both the fabric armchair and sofa were deliberately slashed. The hallway rug was torn and stained, and a large ceramic vase in the foyer was shattered. I immediately secured the damaged surfaces and reported the incident to the police.
+Declarations: I confirm the damaged household contents are owned by me for private residential use. There have been no material increases in risk, changes in property use, or long-term unoccupancy. Immediate mitigating actions were taken, and I allow inspection of the preserved items.

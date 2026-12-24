@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0726-LT-0095
+Date of Issue: 2026-07-26
+SUBJECT: Meteorological Verification of Convective Activity and Electrical Hazard
+LOCATION: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+REPORTING STATION: SYN-MET-07 (Primary Regional Observatory)
+RISK CATEGORY: Lightning-Induced Overvoltage
+METEOROLOGICAL OBSERVATIONS:
+On 2026-07-26, between 16:15 and 17:00 local time, the regional monitoring network detected a severe localized thunderstorm system traversing the KRP-95 administrative sector. Primary station SYN-MET-07 recorded sustained atmospheric instability consistent with high-energy mesoscale convection. Peak gust winds reached 28 meters per second (approximately 100 kilometers per hour) at 16:28. Hourly precipitation intensity peaked at 42 millimeters, indicating rapid vertical development and strong updraft dynamics typical of mid-summer convective events in SYN-Country. Atmospheric pressure dropped rapidly from 1015 hPa to 1008 hPa during the storm onset, confirming strong convective uplift.
+ELECTRICAL ACTIVITY & SURGE POTENTIAL:
+The regional Lightning Detection Array (LDA-SYN-07) logged a concentrated cluster of cloud-to-ground (CG) discharges within a 1.5-kilometer radius of the subject coordinates. A total of 14 high-amplitude CG strikes were recorded between 16:25 and 16:35. Peak discharge currents exceeded 120 kiloamperes, creating extreme transient electromagnetic fields. These parameters confirm the presence of severe atmospheric electrification capable of inducing high-voltage transients in connected electrical circuits via electromagnetic coupling. The combination of high-current lightning strikes and rapid pressure changes created optimal conditions for transient voltage spikes.
+HYDROLOGICAL ASSESSMENT:
+Surface water accumulation remained within normal drainage capacity. No significant flooding, riverine overflow, or anomalous groundwater rise was recorded at the subject location. The primary hazard mechanism was strictly atmospheric and electrical in nature.
+SEVERITY CLASSIFICATION:
+Based on the recorded wind speeds, precipitation rates, and peak lightning current density, this event is classified as Severity Level 4: Severe Convective Activity with High Electrical Hazard. The meteorological data substantiates the presence of environmental conditions sufficient to generate overvoltage effects in exposed electronic systems.
+CERTIFICATION:
+This report certifies the meteorological and electrical conditions present at the specified location and time. Data integrity has been verified against primary station logs and regional lightning matrices.
+Authorized Meteorological Officer
+National Hydrometeorological Institute (NHMI)
+SYN-City Regional Office

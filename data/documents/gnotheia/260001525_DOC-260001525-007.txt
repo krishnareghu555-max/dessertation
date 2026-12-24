@@ -1,0 +1,17 @@
+Invoice No. F260001525
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Internal load-bearing brick partition wall (Flat): Material €1,886.81, Labor €2,934.46, Disposal €1,178.73  ... €6,000.00
+  - Gypsum plasterboard ceiling assembly (Flat): Material €1,772.63, Labor €2,977.41, Disposal €1,249.96  ... €6,000.00
+  - Fixed ceramic tile flooring (Flat): Replacement item value  ... €5,000.00
+  - Solid wood internal door casing (Flat): Material €183.77, Labor €452.24, Disposal €163.99  ... €800.00
+  - Plastered masonry surface (Flat): Material €1,513.72, Labor €2,320.56, Disposal €381.93  ... €4,216.21
+
+Subtotal: €22,016.21
+VAT 20%: €4,403.24
+Total: €26,419.45

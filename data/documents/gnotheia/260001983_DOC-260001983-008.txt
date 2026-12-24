@@ -1,0 +1,18 @@
+Invoice No. F260001983
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-07-23
+Due Date: 2026-08-06
+
+Items:
+  - Clay plain roof tiles (rear slope) (House): Material €7,630.95, Labor €11,217.76, Disposal €1,151.29  ... €20,000.00
+  - uPVC double-glazed window unit (living room) (House): Replacement item value  ... €2,000.00
+  - Aluminum guttering and fascia system (House): Material €1,687.76, Labor €5,105.39, Disposal €1,206.85  ... €8,000.00
+  - Composite front door panel (House): Material €287.65, Labor €896.15, Disposal €316.20  ... €1,500.00
+  - Rendered brick facade (south wall) (House): Material €1,907.93, Labor €2,862.32, Disposal €440.42  ... €5,210.67
+  - Vertical downpipe sections (House): Material €3,352.15, Labor €3,986.90, Disposal €660.95  ... €8,000.00
+
+Subtotal: €44,710.67
+VAT 20%: €8,942.13
+Total: €53,652.80

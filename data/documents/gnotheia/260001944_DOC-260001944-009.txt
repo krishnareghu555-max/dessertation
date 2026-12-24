@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0724-SYN07
+DATE OF ISSUE: 2026-07-24
+REPORTING AUTHORITY: NHMI Regional Division SYN-City-07
+SUBJECT: SEVERE CONVECTIVE STORM AND WIND-DRIVEN RAIN EVENT
+LOCATION OF RECORD:
+47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+PRIMARY MONITORING STATION:
+Station ID: NHMI-SYN07-KRP25
+Coordinates: 48°12'N, 18°45'E (Synthetic Grid Reference)
+OBSERVATION PERIOD:
+2026-07-24, 13:00 to 17:30 Local Standard Time
+METEOROLOGICAL DATA SUMMARY:
+1. PRECIPITATION: - Event Type: Intense Convective Thunderstorm - Peak Intensity: 48.5 mm/hour recorded at 14:22 - Total Accumulation: 32.4 mm over the observation window - Raindrop Kinetic Energy Index: High (indicative of severe downdraft impact)
+2. WIND CONDITIONS: - Sustained Speed: 21.5 m/s (77.4 km/h) - Maximum Gust: 34.2 m/s (123.1 km/h) recorded at 14:35 - Directional Vector: Predominantly Northwest to Southwest with rapid veering - Horizontal Drift Factor: Significant; wind velocity exceeded terminal fall velocity of raindrops, creating a horizontal precipitation trajectory against vertical building surfaces.
+3. ATMOSPHERIC PARAMETERS: - Sea Level Pressure: 996.8 hPa (rapidly falling) - Ambient Temperature: 25.4°C pre-event; 18.2°C post-event - Relative Humidity: 94% at peak intensity
+HYDROLOGICAL CONTEXT:
+- Groundwater Levels: Stable; no anomalous rise detected in local aquifer monitoring wells.
+- Surface Runoff: Minimal; soil infiltration capacity remained sufficient to prevent surface ponding.
+- Inundation Status: Negative; no flash flooding or waterlogging recorded in the immediate vicinity of the subject property.
+EVENT CLASSIFICATION:
+Category 3 Severe Thunderstorm / High-Impact Wind-Driven Rain Event
+MECHANISM ANALYSIS:
+The recorded meteorological conditions confirm a high-energy convective system characterized by extreme wind gusts and heavy precipitation. The combination of sustained wind speeds exceeding 20 m/s and high-intensity rainfall generated substantial hydrostatic pressure differentials against the building facade. This pressure differential, coupled with the horizontal trajectory of raindrops, is consistent with the physical mechanism required to force atmospheric precipitation through standard ventilation openings (air bricks) and building envelope penetrations.
+The hydrological data explicitly excludes alternative risk mechanisms such as groundwater rise, surface inundation, or prolonged waterlogging. The event was strictly a localized atmospheric precipitation impact driven by convective wind dynamics.
+OFFICIAL CONCLUSION:
+The NHMI certifies that on 2026-07-24, the subject location experienced a severe meteorological event defined by heavy, wind-driven atmospheric precipitation. The recorded parameters are scientifically consistent with direct ingress of precipitation into building structures via ventilation points due to wind-induced pressure.
+AUTHORIZED SIGNATURE:
+Dr. J. Kováčik
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Division SYN-City-07

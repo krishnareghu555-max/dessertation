@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+DOCUMENT REFERENCE: NHMI-2026-0816-SYN09-THUNDERSTORM
+REPORT DATE: 2026-08-16
+EVENT DATE/TIME: 2026-08-16, 18:00 – 21:00 CET
+SUBJECT LOCATION: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-WS-09-ALPHA (Automated Synoptic Station)
+SECONDARY NETWORK: SYN-LDN-GRID-09 (National Lightning Detection Array)
+EXECUTIVE SUMMARY:
+On the evening of August 16, 2026, a severe convective thunderstorm system impacted the municipal district of SYN-City-09. Meteorological observations recorded at the primary monitoring station confirm the development of a high-intensity supercell structure characterized by extreme electrical discharge activity, heavy precipitation, and strong gusty winds. The recorded atmospheric parameters indicate conditions consistent with significant electromagnetic induction and voltage transient generation within localized electrical infrastructure.
+DETAILED METEOROLOGICAL OBSERVATIONS:
+LIGHTNING ACTIVITY:
+The SYN-LDN-GRID-09 network detected a total of 512 cloud-to-ground (CG) lightning strikes within a 5-kilometer radius of the subject coordinates between 18:30 and 20:15 CET. Peak electrical activity occurred at 19:12 CET, with a strike density of 14.8 CG strikes per square kilometer per hour. A direct lightning strike was geolocated at coordinates 49.12N, 17.05E, approximately 280 meters from the subject property. The peak current intensity for this discharge was measured at 192 kiloamperes (kA), exceeding the regional average threshold for severe convective events.
+PRECIPITATION AND ATMOSPHERIC DYNAMICS:
+Cumulative precipitation recorded by the automated gauge at SYN-WS-09-ALPHA totaled 48.3 millimeters over the three-hour event window. Peak rainfall intensity reached 21.5 mm/hour at 19:08 CET. Concurrently, barometric pressure exhibited a rapid fall of 5.1 hPa over a 60-minute period, indicating strong convective updrafts. Sustained wind speeds averaged 19.5 m/s, with maximum gusts reaching 31.2 m/s (Beaufort Scale Force 10) at 19:25 CET.
+SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT:
+Based on the Integrated Convective Storm Index (ICSI) and peak current density metrics, this event is classified as SEVERE (Category 3). The combination of high-amplitude lightning discharges (>180 kA), elevated strike frequency, and rapid atmospheric potential gradient shifts exceeding ±18 kV/m confirms the presence of a highly unstable electrical environment. Such meteorological conditions are scientifically documented to induce substantial electromagnetic interference and power line surges in residential electrical grids within the immediate vicinity of strike points.
+CONCLUSION:
+The National Hydrometeorological Institute certifies that the recorded meteorological parameters for the evening of August 16, 2026, align with a high-intensity thunderstorm event involving direct and near-field lightning discharges. The documented electrical activity provides a verifiable meteorological basis for lightning-induced overvoltage and subsequent electrical infrastructure stress at the subject location.
+AUTHORIZED SIGNATURE:
+Dr. SYN-OPERATOR-09
+Chief Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)

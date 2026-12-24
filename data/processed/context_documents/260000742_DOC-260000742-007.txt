@@ -1,0 +1,16 @@
+Invoice No. F260000742
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Stack of Euro banknotes (face value EUR 5,000) (Household contents): Replacement item value  ... €9,776.32
+  - Pair of gold wedding bands (Household contents): Replacement item value  ... €1,853.51
+  - Original property title deed documents (Household contents): Replacement item value  ... €1,845.57
+  - Collection of silver commemorative coins (Household contents): Replacement item value  ... €1,820.56
+
+Subtotal: €15,295.96
+VAT 20%: €3,059.19
+Total: €18,355.15

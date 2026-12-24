@@ -1,0 +1,17 @@
+Invoice No. F260000892
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Load-bearing interior brick wall (House): Material €2,625.48, Labor €5,735.45, Disposal €1,639.07  ... €10,000.00
+  - Primary timber roof truss system (House): Replacement item value  ... €20,000.00
+  - External cement-rendered masonry facade paneling (House): Replacement item value  ... €10,000.00
+  - Internal gypsum-board corridor partition wall (House): Material €2,240.30, Labor €6,530.56, Disposal €1,229.14  ... €10,000.00
+  - Ceramic kitchen floor tile installation (House): Replacement item value  ... €12,000.00
+
+Subtotal: €62,000.00
+VAT 20%: €12,400.00
+Total: €74,400.00

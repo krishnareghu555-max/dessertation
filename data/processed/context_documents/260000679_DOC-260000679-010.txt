@@ -1,0 +1,17 @@
+SITE INSPECTION REPORT
+INSPECTOR: SYN-Inspector-90799
+INSPECTION DATE: 2026-07-24
+LOCATION: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+REPORT SUMMARY
+This report documents the physical inspection of the residential property located at 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country. The inspection was conducted on 2026-07-24 to assess damage resulting from an incident that occurred on 2026-07-18. At the time of the loss, the property was occupied as a private primary residence. The claimant, SYN-Given-1 SYN-Family-79, reported that a severe summer thunderstorm with frequent lightning discharges struck the area during the late afternoon. The primary mechanism of loss identified is a lightning-induced electrical disturbance that resulted in a power surge compromising multiple connected devices. Specifically, lightning overvoltage destroyed coffee machine internal electronics and affected other household electronics.
+GENERAL OBSERVATIONS
+Upon arrival, the electrical distribution board was inspected. A licensed residential electrician had previously confirmed a lightning-induced overvoltage surge as the sole cause of failure. The main breaker had been tripped, and the supply was isolated by the policyholder immediately after the event. No structural damage to the building envelope or permanent fixtures was observed. The damage is restricted to movable electronic devices and household contents situated within the premises.
+DETAILED DAMAGE ASSESSMENT
+The following items were inspected and found to be damaged by the overvoltage event:
+1. Breville BES870XL Barista Express Espresso Machine (Kitchen): Located on the kitchen countertop. The main printed circuit board and digital display module exhibit extensive charring and melted solder joints. This damage is consistent with a high-voltage transient entering the mains power inlet. The device is non-functional. Condition: Destroyed.
+2. Samsung QN90A 65-inch Neo QLED Smart Television (Living Room): Wall-mounted in the living room. The internal power supply unit failed catastrophically. Visible arcing marks are present on the rear chassis. The screen is completely unresponsive due to a backfeed surge through the electrical outlet. Condition: Destroyed.
+3. ASUS RT-AX88U Pro Gaming Wi-Fi Router (Home Office): Positioned on the home office desk. The Ethernet ports and internal switching chips are melted. This damage resulted from a sudden voltage spike traveling through the broadband connection line. Condition: Heavily damaged.
+4. Dell XPS 15 9520 Laptop Computer (Bedroom): Located in the bedroom study area. The motherboard displays distinct burn marks around the CPU socket and USB controller regions. The surge was transmitted through the AC adapter while the device was charging. Condition: Destroyed.
+5. Panasonic NN-ST651M Countertop Microwave Oven (Kitchen): Installed in the kitchen cabinetry. The touchpad control interface is fused and unresponsive. Internal wiring harness shows signs of thermal degradation from an abrupt overvoltage event affecting the domestic electrical circuit. Condition: Moderately damaged.
+CONCLUSION
+The physical evidence supports the claim that a lightning-induced overvoltage surge damaged the specified electronic devices. The damage patterns, including charring, melting, and arcing, are consistent with high-voltage transients entering the domestic electrical system and broadband lines. No other causes of loss were observed.

@@ -1,0 +1,17 @@
+Invoice No. F260001358
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Solid oak workbench (Household contents): Replacement item value  ... €757.02
+  - Woven jute area rug (Household contents): Material €237.03, Labor €71.26, Disposal €41.71  ... €350.00
+  - Canvas storage tote set (Household contents): Material €136.46, Labor €22.25, Disposal €21.29  ... €180.00
+  - Wooden folding chair (Household contents): Material €546.73, Labor €202.59, Disposal €46.47  ... €795.79
+  - Cotton patchwork quilt (Household contents): Replacement item value  ... €485.81
+
+Subtotal: €2,568.62
+VAT 20%: €513.72
+Total: €3,082.34

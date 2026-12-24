@@ -1,0 +1,17 @@
+Invoice No. F260001871
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - White glazed porcelain bathroom floor tiles (Flat): Material €2,600.85, Labor €4,127.26, Disposal €1,271.89  ... €8,000.00
+  - Beige luxury vinyl plank kitchen flooring (Flat): Material €4,345.40, Labor €7,874.68, Disposal €1,491.64  ... €13,711.72
+  - Off-white emulsion painted hallway wall surface (Flat): Material €941.58, Labor €1,703.95, Disposal €644.24  ... €3,289.77
+  - Internal PVC soil stack pipe section (Flat): Replacement item value  ... €300.00
+  - Chrome-plated brass shower waste trap assembly (Flat): Material €438.44, Labor €678.87, Disposal €82.69  ... €1,200.00
+
+Subtotal: €26,501.49
+VAT 20%: €5,300.30
+Total: €31,801.79

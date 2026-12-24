@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000909
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Large glazed ceramic decorative vase (Household contents): Replacement item value  --> €13,057.57
+  * Tempered glass gas cooktop panel (Household contents): Repair: materials €151.10, labor €44.36, disposal €35.39  --> €230.84
+  * Small glass spice storage jar (Household contents): Repair: materials €72.25, labor €15.36, disposal €11.39  --> €99.00
+  * Decorative glass candle holder (Household contents): Repair: materials €64.55, labor €19.22, disposal €6.23  --> €90.00
+
+Assessed total: €13,477.41
+VAT 20%: €2,695.48
+Total assessed: €16,172.89

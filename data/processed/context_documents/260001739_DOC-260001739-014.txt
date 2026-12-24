@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001739
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Solid oak parquet flooring (House): Repair: materials €1,433.94, labor €4,253.95, disposal €1,812.11  --> €7,500.00
+  * Internal gypsum plasterboard partition walls (House): Replacement item value  --> €9,800.00
+  * Load-bearing brick foundation wall (House): Repair: materials €3,710.28, labor €5,220.48, disposal €769.24  --> €9,700.00
+  * Hardwood exterior door frame (House): Repair: materials €527.09, labor €751.22, disposal €116.69  --> €1,395.00
+  * Timber roof truss framework (Outbuilding): Repair: materials €2,650.75, labor €3,775.21, disposal €1,074.04  --> €7,500.00
+  * Asphalt composite roofing shingles (Outbuilding): Repair: materials €1,108.89, labor €2,337.03, disposal €514.08  --> €3,960.00
+
+Assessed total: €39,855.00
+VAT 20%: €7,971.00
+Total assessed: €47,826.00

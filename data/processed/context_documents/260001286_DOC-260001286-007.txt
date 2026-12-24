@@ -1,0 +1,18 @@
+Invoice No. F260001286
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Internal plasterboard partition wall separating utility room from hallway (House): Replacement item value  ... €10,000.00
+  - Engineered hardwood flooring covering the ground floor corridor (House): Material €3,329.18, Labor €6,930.44, Disposal €1,740.38  ... €12,000.00
+  - Copper cold-water supply riser connecting to the manifold (House): Replacement item value  ... €500.00
+  - Solid core oak interior door protecting the utility access (House): Material €420.68, Labor €789.33, Disposal €289.99  ... €1,500.00
+  - Double-glazed sash window facing the rear courtyard (House): Replacement item value  ... €2,000.00
+  - Suspended mineral fiber ceiling grid above adjacent laundry area (House): Material €2,429.63, Labor €5,200.83, Disposal €2,369.54  ... €10,000.00
+
+Subtotal: €36,000.00
+VAT 20%: €7,200.00
+Total: €43,200.00

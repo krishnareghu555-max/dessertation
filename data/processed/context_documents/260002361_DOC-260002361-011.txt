@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002361
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Ground Floor Ceramic Floor Tiling – Kitchen Zone (House): Repair: materials €3,207.50, labor €7,143.71, disposal €1,288.79  --> €11,640.00
+  * Internal Plasterboard Wall Partitions – Ground Floor Corridor (House): Repair: materials €4,591.26, labor €5,707.73, disposal €501.01  --> €10,800.00
+  * Solid Wood Skirting Boards – Multiple Ground Floor Rooms (House): Repair: materials €1,854.34, labor €4,764.53, disposal €901.13  --> €7,520.00
+  * Sub-Floor Drainage Pipe Network – Lower Utility Section (House): Replacement item value  --> €658.00
+  * Painted Plaster Ceiling Surfaces – Adjacent Ground Floor Spaces (House): Repair: materials €689.21, labor €1,018.77, disposal €522.81  --> €2,230.79
+
+Assessed total: €32,848.79
+VAT 20%: €6,569.76
+Total assessed: €39,418.55

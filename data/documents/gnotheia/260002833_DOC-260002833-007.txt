@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-33
+- Claim ID: 260002833
+- Date of loss: 2026-07-26
+- Date reported: 2026-07-27
+- Risk: Flood
+- Cause of loss: Floodwater entered the outbuilding destroying stored items
+- Loss summary: Damage to Outbuilding
+- Damage description: Floodwater entered the outbuilding destroying stored items
+- Contact address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+- Contact phone: SYN-Phone+884 36 000036
+- Contact IBAN: VLT00 0000 0000 0000 0000 37
+Damaged items
+- Reinforced concrete foundation slab (Outbuilding / Flood): REPAIR  Estimated cost: €4100
+- Timber-frame load-bearing wall panel (Outbuilding / Flood): REPLACEMENT  Estimated cost: €1300
+- Steel-reinforced sectional door assembly (Outbuilding / Flood): REPAIR  Estimated cost: €450
+- Interior plywood subflooring layer (Outbuilding / Flood): REPLACEMENT  Estimated cost: €2700
+- Vinyl-clad exterior siding section (Outbuilding / Flood): REPAIR  Estimated cost: €500
+- Asphalt composition roofing sheet (Outbuilding / Flood): REPAIR  Estimated cost: €3600
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings to a dry place; Started removing the standing water; Started drying out the affected area
+Claimant narrative
+Claimant Information
+I am SYN-Given-7 SYN-Family-33, submitting claim 260002833 from 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country. Please contact me at SYN-Phone+884 36 000036 or via IBAN VLT00 0000 0000 0000 0000 37.
+Incident Description
+On July 26, 2026, intense summer rainfall caused floodwater to enter my outbuilding, destroying stored items and severely compromising the structure. The concrete foundation cracked, timber walls warped, the steel door deformed, the plywood subfloor delaminated, vinyl siding detached, and the asphalt roof lifted. I immediately moved undamaged belongings, began removing standing water, and started drying the affected area.
+Declarations
+I confirm the building and premises are owned by me, used for their intended purpose, with no material increases in risk, change of use, or long-term unoccupancy. Immediate mitigating action was taken to prevent further damage, and I allow inspection while preserving all damaged items and photo documentation before permanent repairs.

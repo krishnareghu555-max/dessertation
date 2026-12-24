@@ -1,0 +1,17 @@
+Invoice No. F260002360
+Supplier: SYN-Contractor-2786
+Address: 788 SYN-Street-2786, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 002785
+Issue Date: 2026-07-24
+Due Date: 2026-08-07
+
+Items:
+  - Front Elevation Double-Glazed Window Unit (House): Replacement item value  ... €2,000.00
+  - Rear Garden Patio Door Fixed Side Panel (House): Material €441.01, Labor €796.19, Disposal €262.80  ... €1,500.00
+  - Kitchen External Casement Window Lower Sash (House): Replacement item value  ... €2,000.00
+  - Living Room Bay Window Central Pane (House): Material €697.02, Labor €968.25, Disposal €334.73  ... €2,000.00
+  - Exterior Aluminum Window Frame Sealant System (House): Material €474.72, Labor €1,069.02, Disposal €456.26  ... €2,000.00
+
+Subtotal: €9,500.00
+VAT 20%: €1,900.00
+Total: €11,400.00

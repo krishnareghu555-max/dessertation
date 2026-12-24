@@ -1,0 +1,11 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Date: 2026-08-28
+Location: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Station ID: SYN-WS-06-01
+Meteorological Summary:
+Late afternoon observations recorded a severe summer thunderstorm cell impacting the site. Peak wind gusts reached 92 km/h with 38 mm of precipitation in 60 minutes. Barometric pressure fell to 993 hPa during intensification.
+Lightning Activity:
+The regional detection network logged 12 high-amplitude cloud-to-ground discharges within 500 meters. One direct strike was geolocated at the structure’s roof ridge with peak current exceeding 115 kA. This confirms a direct atmospheric discharge mechanism.
+Severity Classification:
+Category 3 Severe Thunderstorm with Direct Lightning Impact. Data validates a primary meteorological cause aligned with direct lightning strike criteria.

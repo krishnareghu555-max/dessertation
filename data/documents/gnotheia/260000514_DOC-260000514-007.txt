@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-14
+- Policy ID: PZ-PHI-500000015
+- Claim ID: 260000514
+- Date of loss: 2026-07-28
+- Date reported: 2026-07-29
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+- Contact phone: SYN-Phone+884 17 000017
+- Contact IBAN: VLT00 0000 0000 0000 0000 18
+Damaged items
+- LG OLED65C3 65-inch OLED Smart Television (Electronic devices / Overvoltage): REPAIR  Estimated cost: €900
+- Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €165
+- TP-Link Deco X55 AX3000 Whole Home Mesh Wi-Fi System (Main Unit) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Apple Watch Series 9 GPS + Cellular 45mm (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2100
+- Canon EOS R6 Mark II Mirrorless Digital Camera Body (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2400
+- Google Nest Hub Max 10-inch Smart Display (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-14 SYN-Family-14, and I am formally submitting this claim under policy ID PZ-PHI-500000015, assigned claim reference 260000514, regarding a significant loss event at my residence on July 28, 2026. That evening, during a severe summer thunderstorm characterized by intense cloud-to-ground lightning, a powerful electrical surge penetrated our home’s wiring. The lightning-induced overvoltage entered primarily through the heat pump circuit and cascaded through the electrical system, destroying multiple connected electronic devices throughout the property.
+Upon noticing the power instability and hearing the nearby strikes, I took immediate mitigating action by disconnecting all affected equipment from the mains to prevent further destruction. I subsequently arranged for a professional assessment of the damage. Master Electrician Janos Kovac inspected our distribution board and confirmed visible arcing damage on the incoming neutral bus bars, which is consistent with an external transient voltage surge.
+The surge caused extensive physical damage to my household electronics across several rooms. In the living room entertainment center, my LG OLED television suffered severe burn marks on its internal power supply board and now displays permanent vertical screen artifacts. In the master bedroom, my Sony wireless headphones short-circuited while charging on the nightstand; their control board is completely fried, and they emit a distinct burnt odor. The TP-Link mesh Wi-Fi system mounted in the central hallway also experienced catastrophic failure, with its WAN port and internal switching chip destroyed by the surging current. In the kitchen, my Apple Watch melted on its charging dock, fusing the internal cellular modem and damaging the display. My Canon mirrorless camera in the study was destroyed by the voltage spike entering via its AC adapter, jamming the shutter mechanism and blacking out the viewfinder. Additionally, the Google Nest smart display in the dining room burned out, with its motherboard scorched beyond repair.
+I declare that these damaged household contents are owned by me as the policyholder and are used solely within this insured location. The property is used primarily for private residential purposes, and I confirm there have been no material increases in risk, no changes to the property’s use, and no periods of long-term unoccupancy. I have preserved all damaged items in their current state and fully allow inspection of the premises and the affected equipment. For any correspondence or settlement regarding this claim, please contact me at SYN-Phone+884 17 000017 or utilize the banking details ending in IBAN VLT00 0000 0000 0000 0000 18. This loss falls within the active coverage period of my policy, and I have reported it promptly on July 29, 2026.

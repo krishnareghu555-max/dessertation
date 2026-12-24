@@ -1,0 +1,17 @@
+Invoice No. F260002124
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Heavyweight cotton blackout drapes (Household contents): Material €294.48, Labor €130.91, Disposal €49.22  ... €474.61
+  - Solid oak-style wooden coffee table (Household contents): Material €530.09, Labor €198.23, Disposal €71.68  ... €800.00
+  - Hand-woven wool blend area rug (Household contents): Material €269.89, Labor €60.52, Disposal €19.59  ... €350.00
+  - Upholstered fabric reading armchair (Household contents): Replacement item value  ... €1,843.52
+  - Decorative wicker storage ottoman (Household contents): Material €338.13, Labor €138.27, Disposal €23.60  ... €500.00
+
+Subtotal: €3,968.13
+VAT 20%: €793.63
+Total: €4,761.76

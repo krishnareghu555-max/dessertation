@@ -1,0 +1,13 @@
+Site Inspection Report
+Inspector: SYN-Inspector-22138
+Inspection Date: 2026-07-29
+Location: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+This report details the physical condition of the property and damaged contents following a loss event reported on 2026-07-22. The property is an occupied residential dwelling. Weather data confirms a severe summer thunderstorm with intense lightning activity occurred in the vicinity during the late afternoon of the loss date.
+Assessment of the electrical distribution board and damaged assets indicates probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed. A certified electrician identified clear signs of external overvoltage entering the mains supply.
+Specific damage observations are as follows:
+In the living room, the Samsung QN90B 65-inch Neo QLED Smart TV is destroyed. The screen is completely black with visible burn marks around the HDMI ports. The logic board is fried beyond repair, consistent with a massive power spike through the mains supply.
+In the master bedroom, the Sony WH-1000XM5 Wireless Noise Cancelling Headphones located on the bedside table are heavily damaged. Internal circuitry short-circuited upon connection to the wall adapter, emitting smoke and melting the plastic housing near the charging port.
+In the study, the Apple MacBook Pro 14-inch M2 Laptop is destroyed. Situated connected to a power strip, the motherboard was fried by a sudden voltage spike entering via the USB-C charger. The device is completely dead with no external deformation.
+In the dining room, the solid oak 6-seater dining table is moderately damaged. The surface exhibits deep charring and singed wood grain caused by electrical arcing from a faulty overhead light fixture triggered by the surge.
+In the guest bedroom, the grey cotton-linen blend duvet cover set stored in the closet is lightly damaged. Small sections are melted and scorched due to proximity to an overheating radiator controlled by a tripped electrical thermostat during the event.
+The damage pattern across these items is consistent with a singular electrical surge event affecting connected electronics and adjacent fixtures. No further anomalies were observed during the inspection.

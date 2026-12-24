@@ -1,0 +1,13 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-07-SYN10-007
+Date of Issue: 2026-07-07
+Subject: Atmospheric Conditions Assessment – 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+This document records the official meteorological and hydrological parameters observed on 2026-07-07 in the vicinity of the referenced location. Data was compiled from the nearest certified synoptic monitoring station (ID: SYN-MET-10-04) and corroborated with regional Doppler radar returns. The assessment period covers the afternoon interval between 12:00 and 17:00 local time, corresponding to the timeframe of the reported incident.
+At approximately 14:35, the monitoring network recorded a rapid intensification of convective activity. Barometric pressure declined sharply from 1012 hPa to 998 hPa within a forty-five-minute window. Peak wind gusts were measured at 28.4 meters per second (102.2 km/h) originating from the southwestern quadrant, with sustained wind speeds averaging 16.5 m/s. Vertical wind shear between 0-6 km altitude exceeded 25 knots, further enhancing the organization of the convective cell. Precipitation intensity reached a maximum of 42.5 millimeters per hour, resulting in a cumulative rainfall of 38.0 mm over the two-hour event duration.
+Atmospheric instability metrics, specifically the Convective Available Potential Energy (CAPE), exceeded 2,800 J/kg, indicating a highly unstable vertical profile conducive to severe localized thunderstorms. Hydrostatic pressure modeling indicates the soil moisture deficit was fully eliminated by 13:50, creating saturated conditions that compromised the tensile strength of root systems prior to the peak wind event.
+Based on the recorded parameters, this event is classified under the NHMI Severe Weather Scale as a "Category 3 Convective Wind Event." The measured peak gust velocity and sustained wind load exceed the standard meteorological threshold required to induce windthrow and structural failure in mature deciduous trees. The combination of saturated soil conditions and extreme wind forces establishes a direct physical correlation with the mechanical displacement of large trees and the subsequent impact on exterior structures.
+This report is restricted strictly to the technical assessment of weather and hydrological data. No conclusions regarding structural engineering, liability, or insurance coverage are provided herein.
+Dr. A. Vlk
+Senior Meteorologist
+National Hydrometeorological Institute

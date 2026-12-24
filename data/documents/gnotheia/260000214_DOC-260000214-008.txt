@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-14
+- Policy ID: PZ-PHI-000000015
+- Claim ID: 260000214
+- Date of loss: 2026-07-30
+- Date reported: 2026-08-01
+- Risk: Fire
+- Cause of loss: Overfired heating stove in an outbuilding caused a fire that spread to the main house
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Overfired heating stove in an outbuilding caused a fire that spread to the main house
+- Contact address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+- Contact phone: SYN-Phone+884 17 000017
+- Contact IBAN: VLT00 0000 0000 0000 0000 18
+Damaged items
+- Three-seater fabric sofa in charcoal grey (Household contents / Fire): REPAIR  Estimated cost: €2500
+- Solid oak dining table with six chairs (Household contents / Fire): REPAIR  Estimated cost: €450
+- Set of four cotton duvet covers and pillowcases (Household contents / Fire): REPLACEMENT  Estimated cost: €400
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Fire): REPLACEMENT  Estimated cost: €1600
+- Samsung Galaxy Book Pro 14-inch Notebook Computer (Electronic devices / Fire): REPAIR  Estimated cost: €1000
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Arranged professional assessment of the damage
+Claimant narrative
+Claimant: SYN-Given-14 SYN-Family-14 | Policy: PZ-PHI-000000015 | Claim: 260000214
+Incident Narrative: On 2026-07-30, an overfired heating stove in an outbuilding caused a fire that spread to the main house during hot, dry summer winds.
+Damaged Items: My charcoal sofa and LG TV in the living room, oak dining table, bedroom duvets, and office laptop were damaged by fire and smoke.
+Mitigation: I extinguished the blaze and secured the property immediately.
+Declarations:
+- Damaged contents are owned by me or household members.
+- Insured location is used primarily for private residential purposes.
+- No material risk increase, use change, or long-term vacancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved items/photos before repairs.
+Contact: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country | SYN-Phone+884 17 000017 | VLT00 0000 0000 0000 0000 18

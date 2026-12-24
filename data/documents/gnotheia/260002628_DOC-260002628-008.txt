@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002628
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Southern Exterior Rendered Wall Panel (House): Repair: materials €432.64, labor €800.15, disposal €167.21  --> €1,400.00
+  * North-Slope Roof Slate Cladding (House): Repair: materials €5,388.31, labor €9,630.11, disposal €2,781.58  --> €17,800.00
+  * Rear Wooden Fascia Board (House): Repair: materials €2,039.01, labor €4,185.46, disposal €1,275.53  --> €7,500.00
+  * Attic Ventilation Grille Mesh (House): Replacement item value  --> €2,175.00
+  * East Gable Brickwork Mortar Joints (House): Repair: materials €1,197.08, labor €1,644.81, disposal €239.51  --> €3,081.40
+
+Assessed total: €31,956.40
+VAT 20%: €6,391.28
+Total assessed: €38,347.68

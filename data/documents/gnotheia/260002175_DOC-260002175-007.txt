@@ -1,0 +1,18 @@
+Invoice No. F260002175
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-03-17
+Due Date: 2026-03-31
+
+Items:
+  - Rear elevation exterior masonry wall panel (House): Material €509.34, Labor €796.02, Disposal €194.64  ... €1,500.00
+  - Basement concrete floor slab surface layer (House): Material €3,316.79, Labor €6,537.82, Disposal €2,145.39  ... €12,000.00
+  - Internal load-bearing timber stud wall frame (House): Material €2,080.74, Labor €5,897.14, Disposal €2,022.12  ... €10,000.00
+  - External uPVC rain gutter run section (House): Replacement item value  ... €8,000.00
+  - Basement ceiling plasterboard lining sheet (House): Replacement item value  ... €10,000.00
+  - Roof valley l flashing strip (House): Material €3,307.97, Labor €7,205.44, Disposal €3,018.77  ... €13,532.18
+
+Subtotal: €55,032.18
+VAT 20%: €11,006.44
+Total: €66,038.62

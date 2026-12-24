@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001055
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Double-Glazed Ground-Floor Front Window Assembly (House): Replacement item value  --> €1,900.00
+  * Rendered Exterior Wall Section Adjacent to Entrance (House): Repair: materials €2,838.10, labor €5,177.56, disposal €1,584.34  --> €9,600.00
+  * Timber Garden Gate Latch Mechanism (House): Repair: materials €221.05, labor €693.62, disposal €201.33  --> €1,116.00
+  * Painted Wooden Staircase Handrail (House): Repair: materials €1,180.63, labor €2,448.07, disposal €368.71  --> €3,997.41
+
+Assessed total: €16,613.41
+VAT 20%: €3,322.68
+Total assessed: €19,936.09

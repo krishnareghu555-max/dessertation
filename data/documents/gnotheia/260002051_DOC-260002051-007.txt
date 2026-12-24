@@ -1,0 +1,18 @@
+Invoice No. F260002051
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Three-seater fabric sofa (Household contents): Replacement item value  ... €3,803.54
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood dining chair set (Household contents): Material €560.09, Labor €148.58, Disposal €63.87  ... €772.54
+  - Cotton quilted bedding ensemble (Household contents): Replacement item value  ... €581.15
+  - Hardbound personal document box (Household contents): Material €108.66, Labor €24.07, Disposal €17.27  ... €150.00
+  - Kitchen cotton towel set (Household contents): Replacement item value  ... €228.38
+
+Subtotal: €5,885.61
+VAT 20%: €1,177.12
+Total: €7,062.73

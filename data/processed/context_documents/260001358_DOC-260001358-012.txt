@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001358
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Solid oak workbench (Household contents): Replacement item value  --> €666.18
+  * Woven jute area rug (Household contents): Repair: materials €205.99, labor €51.18, disposal €54.33  --> €311.50
+  * Canvas storage tote set (Household contents): Repair: materials €129.96, labor €24.94, disposal €15.10  --> €170.00
+  * Wooden folding chair (Household contents): Repair: materials €550.17, labor €221.79, disposal €15.87  --> €787.83
+  * Cotton patchwork quilt (Household contents): Replacement item value  --> €471.24
+
+Assessed total: €2,406.75
+VAT 20%: €481.35
+Total assessed: €2,888.10

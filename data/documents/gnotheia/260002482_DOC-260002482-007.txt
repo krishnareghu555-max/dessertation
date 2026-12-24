@@ -1,0 +1,17 @@
+Invoice No. F260002482
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Upholstered three-seater fabric sofa (Household contents): Replacement item value  ... €3,775.80
+  - Woven wool floor covering (Household contents): Material €1,106.77, Labor €498.16, Disposal €327.38  ... €1,932.31
+  - Solid wood storage cabinet (Household contents): Material €1,297.01, Labor €414.73, Disposal €100.08  ... €1,811.82
+  - Cotton window drapes (Household contents): Material €330.42, Labor €114.28, Disposal €20.93  ... €465.63
+  - Wooden writing desk (Household contents): Material €1,003.06, Labor €236.07, Disposal €130.98  ... €1,370.11
+
+Subtotal: €9,355.67
+VAT 20%: €1,871.13
+Total: €11,226.80

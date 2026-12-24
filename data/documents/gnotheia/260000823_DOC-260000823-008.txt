@@ -1,0 +1,37 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-23
+- Claim ID: 260000823
+- Date of loss: 2026-07-28
+- Date reported: 2026-07-31
+- Risk: Overvoltage
+- Cause of loss: Power surge from a nearby strike damaging electronics
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Power surge from a nearby strike damaging electronics
+- Contact address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+- Contact phone: SYN-Phone+884 26 000026
+- Contact IBAN: VLT00 0000 0000 0000 0000 27
+Damaged items
+- LG OLED55C3 55-inch 4K Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- Apple MacBook Pro 14-inch M3 Pro (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1700
+- Sony PlayStation 5 Digital Edition (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €450
+- TP-Link Archer AXE75 Wi-Fi 6E Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €350
+- Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €600
+- home entertainment and computing (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+CLAIMANT INFORMATION
+My name is SYN-Given-23 SYN-Family-23, and I am submitting this notification regarding a significant loss at my residence located at 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country. I can be contacted via telephone at SYN-Phone+884 26 000026. For any necessary disbursements, please utilize the bank account associated with IBAN VLT00 0000 0000 0000 0000 27. Regarding my coverage, I am currently unable to locate my policy documents and therefore do not know my policy number, though my reference claim ID for this event is 260000823.
+INCIDENT OVERVIEW
+On Tuesday, July 28, 2026, during a severe summer thunderstorm, I was present at the property when a sudden electrical event occurred. Around late afternoon, the ambient temperature was approximately 28 degrees Celsius, and frequent cloud-to-ground lightning strikes were visible nearby. A powerful lightning strike hit very close to the residence, inducing a massive power surge directly into the home’s electrical grid. This overvoltage event instantly overwhelmed the connected electronics. I immediately noticed unusual behavior from several devices and promptly disconnected the affected equipment from power to prevent further escalation. I subsequently arranged for a certified master electrician to assess the damage, who confirmed classic overvoltage failure signatures on the internal circuitry.
+DAMAGE DESCRIPTION
+The surge caused extensive destruction to multiple electronic devices and household contents across different rooms. In the living room, my LG OLED55C3 55-inch 4K Smart TV was completely destroyed, with its power board and T-Con controller surge-fried. My Apple MacBook Pro 14-inch M3 Pro in the home office study suffered a short circuit, melting its USB-C ports and damaging the logic board. The Sony PlayStation 5 Digital Edition in the dedicated entertainment area was burnt out, with a fused HDMI port and destroyed power supply. Additionally, the TP-Link Archer AXE75 Wi-Fi 6E Router mounted in the hallway closet was fried, and the Bose SoundLink Revolve+ II speaker resting on my bedroom nightstand was heavily damaged with a blown amplifier. General home entertainment and computing contents throughout the house also sustained moderate overvoltage damage.
+DECLARATIONS
+To confirm the validity of this submission, I declare the following:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

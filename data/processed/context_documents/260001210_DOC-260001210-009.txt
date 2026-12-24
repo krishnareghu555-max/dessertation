@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-10
+- Policy ID: PZ-PHI-000000011
+- Claim ID: 260001210
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-22
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+- Contact phone: SYN-Phone+884 13 000013
+- Contact IBAN: VLT00 0000 0000 0000 0000 14
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2300
+- Sony PlayStation 5 Disc Edition Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €450
+- TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €650
+- Apple MacBook Pro 14-inch M3 Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2200
+- DeLonghi Magnifica Evo ECAM290.85.BB Fully Automatic Coffee Machine (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €700
+- Samsung Galaxy S24 Ultra 5G Smartphone (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-10 SYN-Family-10, and I am submitting this claim regarding damage to my household contents and electronic devices at my residence located at 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. The loss occurred on the afternoon of Friday, August 21, 2026. During that time, a severe summer thunderstorm with heavy rainfall and frequent cloud-to-ground lightning strikes hit our area. A resulting lightning overvoltage surge entered my home's electrical system, which caused immediate and extensive damage to my electronics.
+The surge specifically caused lightning overvoltage destroyed coffee machine internal electronics; the device installed on my kitchen counter has melted wiring and a fried control interface, rendering it non-functional. In the living room, my 55-inch OLED television was destroyed with a burnt control board and scorch marks, while my PlayStation 5 console situated nearby suffered a catastrophic short circuit with melted solder joints. In the home office, my Wi-Fi router positioned on a shelf was destroyed with burnt-out networking chips. Additionally, my laptop found in the bedroom was fried with a destroyed logic board, and my smartphone charging on a nightstand in the hallway alcove was heavily damaged with a swollen battery. I have arranged a professional assessment to mitigate further risks.
+Declarations:
+I declare that the damaged household contents are owned by me or permanent household members. I confirm the insured location is used primarily for private residential purposes. I state there have been no material increases in risk, no change of property use, and no long-term unoccupancy. I confirm immediate mitigating action was taken to prevent further damage. Finally, I allow inspection of the property and have preserved the damaged items and provided photo documentation before any permanent repairs.

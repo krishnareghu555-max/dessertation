@@ -1,0 +1,57 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-96
+- Policy ID: PZ-PBI-000000097
+- Claim ID: 260000896
+- Date of loss: 2026-07-05
+- Date reported: 2026-07-06
+- Risk: Fire
+- Cause of loss: A faulty heating appliance overheated and ignited nearby materials
+- Loss summary: Damage to House
+- Damage description: A faulty heating appliance overheated and ignited nearby materials
+- Contact address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+- Contact phone: SYN-Phone+884 99 000099
+- Contact IBAN: VLT00 0000 0000 0000 0001 00
+Damaged items
+- Gypsum drywall partition panel (House / Fire): REPAIR  Estimated cost: €1100
+- Solid timber flooring plank assembly (House / Fire): REPLACEMENT  Estimated cost: €4500
+- Plasterboard ceiling sheet (House / Fire): REPAIR  Estimated cost: €7000
+- Painted MDF baseboard molding (House / Fire): REPLACEMENT  Estimated cost: €9000
+- Interior wall emulsion coating (House / Fire): REPAIR  Estimated cost: €8000
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+CLAIMANT DETAILS
+- Full Name: SYN-Given-18 SYN-Family-96
+- Policy ID: PZ-PBI-000000097
+- Claim ID: 260000896
+- Contact Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+- Contact Phone: SYN-Phone+884 99 000099
+- Contact IBAN: VLT00 0000 0000 0000 0001 00
+INCIDENT OVERVIEW
+- Date of Loss: 2026-07-05
+- Date Reported: 2026-07-06
+- Risk Category: Fire
+- Cause of Loss: A faulty heating appliance overheated and ignited nearby materials
+- Time and Conditions: The incident occurred in the early afternoon during a hot summer day characterized by high ambient temperatures and low relative humidity.
+- Occupancy Status: The residential property was occupied at the time of the loss.
+- Event Sequence: I was present at the property when the domestic heating unit experienced a mechanical failure. The unit overheated and ignited adjacent combustible building materials. A neighboring resident detected smoke emanation and promptly summoned emergency services. An independent fire investigator subsequently verified the accidental, appliance-related origin through scene examination.
+DESCRIPTION OF DAMAGE
+- All structural and material damage is confined to the living area of the house.
+- Gypsum drywall partition panel: Burned and heavily damaged on the vertical surface directly behind the position of the overheating heater, exhibiting extensive charring and deep blackening from direct flame and radiant heat.
+- Solid timber flooring plank assembly: Heat-damaged and destroyed immediately beneath and surrounding the footprint of the failed heating appliance, displaying severe warping, cracking, and deep surface scorching.
+- Plasterboard ceiling sheet: Smoke-damaged and moderately damaged overhead, heavily saturated with dark soot and particulate residue from upward convection currents.
+- Painted MDF baseboard molding: Burned and destroyed along the lower wall perimeter adjacent to the incident source, with edges showing melting deformation and severe superficial burning.
+- Interior wall emulsion coating: Heat-damaged and heavily damaged on approximately four square meters of wall space encircling the thermal event, visibly discolored, blistered, and compromised.
+MITIGATION ACTIONS TAKEN
+- I extinguished the fire and made the area safe immediately upon discovery.
+- I secured the residential property against further damage and environmental exposure.
+- I arranged a professional assessment of the structural and material damage.
+- I have preserved all damaged items and provided comprehensive photo documentation prior to any permanent repairs.
+DECLARATIONS
+- The residential property is owned by me, the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage, including emergency fire suppression and site securing.
+- I allow inspection and confirm that damaged items have been preserved and documented before permanent repairs begin.

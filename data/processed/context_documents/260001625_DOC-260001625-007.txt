@@ -1,0 +1,17 @@
+Invoice No. F260001625
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Solid oak entrance door frame assembly (Flat): Material €231.43, Labor €464.28, Disposal €104.29  ... €800.00
+  - Moisture-resistant pine bathroom door frame (Flat): Replacement item value  ... €800.00
+  - Hardwood kitchen doorway frame structure (Flat): Material €5,167.66, Labor €7,353.02, Disposal €2,479.32  ... €15,000.00
+  - Master bedroom timber door frame assembly (Flat): Material €239.06, Labor €454.57, Disposal €106.37  ... €800.00
+  - Secondary bedroom wooden door frame structure (Flat): Material €254.31, Labor €446.16, Disposal €99.53  ... €800.00
+
+Subtotal: €18,200.00
+VAT 20%: €3,640.00
+Total: €21,840.00

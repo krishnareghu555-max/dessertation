@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-79
+- Policy ID: PZ-PBI-000000080
+- Claim ID: 260000379
+- Date of loss: 2026-07-20
+- Date reported: 2026-07-21
+- Risk: Fire
+- Cause of loss: Repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment
+- Loss summary: Damage to House
+- Damage description: Repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment
+- Contact address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+- Contact phone: SYN-Phone+884 82 000082
+- Contact IBAN: VLT00 0000 0000 0000 0000 83
+Damaged items
+- Fixed main electrical distribution board (House / Fire): REPLACEMENT  Estimated cost: €1000
+- Timber stud partition wall section (House / Fire): REPAIR  Estimated cost: €11000
+- Suspended plasterboard ceiling assembly (House / Fire): REPAIR  Estimated cost: €7500
+- Embedded copper wiring conduit run (House / Fire): REPLACEMENT  Estimated cost: €750
+- Roof truss timber framework (House / Fire): REPAIR  Estimated cost: €19000
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+My name is SYN-Given-1 SYN-Family-79, and I am submitting this claim regarding the loss that occurred at my property on July 20, 2026. The insured address is 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country. On that day, during a hot summer afternoon with scattered thunderstorms and lightning activity, we experienced repeated power outages. When the power was restored, the resulting restart surges caused catastrophic failure. Specifically, repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment. This electrical failure ignited a fire that quickly spread beyond the initial point of origin.
+The fire originated in the utility room where the fixed main electrical distribution board was located. The wall-mounted enclosure containing the fuses and circuit breakers suffered an arc flash and subsequent flames, leaving the casing warped and the internal components completely burned and destroyed. The intense heat and flames rapidly compromised the surrounding structure. The timber stud partition wall section that separates the utility room from the main corridor became heavily charred, with the wooden studs structurally compromised. Above the affected zone, the suspended plasterboard ceiling assembly spanning the area was heavily heat-damaged; the panels blistered, turned black with soot, and partially collapsed.
+The damage extended vertically through the building. The embedded copper wiring conduit run within the north-facing interior chase was severely affected, with the insulation melting and the conductors fusing together, destroying the conduit entirely. Additionally, the fire’s heat reached the attic space directly above the origin, where the primary roof truss timber framework became charred and its structural integrity was weakened.
+Upon discovering the incident, I took immediate mitigating action. I extinguished the fire, made the area safe, and subsequently secured the property against further damage. The residence was occupied at the time, and no construction work was underway. I confirm that this event was sudden and accidental, unrelated to wear and tear or lack of maintenance.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

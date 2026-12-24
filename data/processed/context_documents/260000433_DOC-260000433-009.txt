@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+DEPARTMENT OF ATMOSPHERIC PHYSICS
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI/2026/0723/LTN-06
+Date of Issue: 2026-07-23
+Reporting Period: 2026-07-23, 14:00 – 18:00 Local Time
+LOCATION OF RECORD:
+36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Primary Monitoring Station: SYN-WS-006-KRP
+1. ATMOSPHERIC CONDITIONS AND THERMODYNAMICS
+On the date of the event, the regional synoptic map indicated a high-pressure ridge interacting with a localized convective cell. Surface temperatures at the monitoring station peaked at 34.5°C, with a dew point of 22°C, resulting in a high Convective Available Potential Energy (CAPE) index exceeding 2,500 J/kg. Vertical wind shear was moderate, supporting the organization of the storm cell. These thermodynamic parameters created a highly unstable atmosphere conducive to severe thunderstorm development during the late afternoon hours.
+2. LIGHTNING ACTIVITY AND DISCHARGE ANALYSIS
+The Institute’s Lightning Location System (LLS) recorded a significant concentration of electrical activity centered on the reporting coordinates between 16:30 and 16:45. Total Discharges: 42 Cloud-to-Ground (CG) strikes within a 2km radius. Peak Current: A primary return stroke was measured at 75 kiloamperes (kA). Impact Classification: Electromagnetic field sensors detected a direct ground impact at the specific property coordinates. The waveform analysis confirms a direct physical connection between the atmospheric discharge channel and the terrestrial surface structure. This classification rules out induced voltage anomalies or secondary effects. The recorded energy release is consistent with significant localized thermal damage potential.
+3. PRECIPITATION, WIND, AND HYDROLOGICAL STATUS Wind Speed: Sustained winds of 18 m/s with gusts reaching 28 m/s (Beaufort Scale 10) were recorded at the time of the lightning event. Precipitation: A rapid burst of rainfall occurred, totaling 14.5mm over a 20-minute period. Hydrological Status: Soil moisture sensors indicate standard saturation levels. There is no evidence of groundwater table elevation, surface flooding, or inundation at the site. The event is strictly characterized by convective storm dynamics rather than hydrological overflow.
+4. SEVERITY CLASSIFICATION
+Based on the recorded data, the event is classified as a Severe Thunderstorm with Direct Lightning Impact. The meteorological data provides definitive confirmation of a direct lightning strike event affecting the specified location.
+Authorized Signature:
+Dr. J. Novák, Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

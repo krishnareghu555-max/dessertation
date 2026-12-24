@@ -1,0 +1,17 @@
+Invoice No. F260001283
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Main Electrical Distribution Board (House): Replacement item value  ... €1,500.00
+  - Elevator Frequency Inverter Drive (House): Replacement item value  ... €8,000.00
+  - Elevator Motor Contactor Assembly (House): Material €1,982.97, Labor €4,820.05, Disposal €1,196.98  ... €8,000.00
+  - Vertical Power Feeder Cabling Run (House): Material €2,681.45, Labor €3,908.48, Disposal €1,410.07  ... €8,000.00
+  - Hallway Emergency Lighting Control Panel (House): Replacement item value  ... €1,500.00
+
+Subtotal: €27,000.00
+VAT 20%: €5,400.00
+Total: €32,400.00

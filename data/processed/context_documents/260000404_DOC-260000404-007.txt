@@ -1,0 +1,16 @@
+Invoice No. F260000404
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Brown leather recliner armchair (Household contents): Replacement item value  ... €1,996.35
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of four ceramic dinner plates (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €5,423.06
+VAT 20%: €1,084.61
+Total: €6,507.67

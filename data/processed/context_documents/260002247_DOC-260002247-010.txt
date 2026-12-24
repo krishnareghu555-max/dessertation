@@ -1,0 +1,43 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF ATMOSPHERIC PHYSICS AND SEVERE WEATHER MONITORING
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT ID: NHMI-2026-0716-SYN10-LT
+DATE OF ISSUE: 2026-07-16
+SUBJECT: Severe Thunderstorm and Electrical Hazard Assessment
+LOCATION: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report provides a technical assessment of the meteorological conditions observed at the specified location on 16 July 2026. Based on data collected from the NHMI Automated Weather Station (AWS) network and the National Lightning Detection System (NLDS), a severe convective weather system was confirmed to have impacted the area. The event is classified as a "Severe Thunderstorm" with a "Critical" electrical hazard rating, characterized by extreme atmospheric instability, high-intensity precipitation, and frequent cloud-to-ground lightning discharges. These conditions are consistent with the generation of catastrophic voltage transients and electromagnetic pulses affecting local infrastructure.
+2. METEOROLOGICAL OBSERVATION DATA
+Data source: Primary AWS Station NHMI-AWS-SYN10-01, located at geographic coordinates corresponding to the vicinity of 50 SYN-Street-50, SYN-City-10.
+Atmospheric Evolution:
+During the period between 13:00 and 15:30 UTC, the region experienced a rapid deterioration of weather conditions. Pre-event observations indicated a high-energy environment typical of unstable summer convection.
+Recorded Parameters (Peak Event Window: 16:15 – 16:45 UTC):
+- Air Temperature: Rapid decline from 34.2°C to 21.5°C within 40 minutes.
+- Relative Humidity: Saturation reached at 98% concurrent with the onset of precipitation.
+- Barometric Pressure: Significant pressure drop of -6.2 hPa recorded over a 60-minute interval, indicating a strong mesoscale convective vortex.
+- Wind Speed: Sustained winds of 45 km/h with peak gusts reaching 92 km/h, consistent with a severe downburst or microburst outflow boundary.
+- Precipitation Intensity: Maximum instantaneous rate of 68 mm/hour; total accumulated rainfall of 72 mm during the event duration.
+- Visibility: Reduced to less than 200 meters during peak intensity.
+3. LIGHTNING ACTIVITY AND ELECTRICAL HAZARD ANALYSIS
+The National Lightning Detection System (NLDS), utilizing VLF/LF sensor arrays, recorded a high density of electrical discharges centered on the insured location.
+Lightning Metrics:
+- Total Flashes (00:00 – 23:59 UTC): 1,240
+- Cloud-to-Ground (CG) Strikes: 485
+- Peak Density: 180 CG strikes per square kilometer per hour within a 2-kilometer radius of the station.
+- Strike Proximity: Radar triangulation confirms multiple high-current cloud-to-ground strikes occurred within 50 to 100 meters of the subject property.
+Electrical Hazard Assessment:
+The recorded lightning parameters indicate a "Level 5" electrical threat. Direct strikes of this magnitude, combined with the rapid pressure changes and high-current discharges in close proximity, generate intense electromagnetic fields. These fields induce transient overvoltages in local power distribution networks and internal building wiring. The NHMI confirms that the atmospheric conditions present on this date were sufficient to cause catastrophic overvoltage events capable of destroying sensitive electronic control boards and internal circuitry of connected devices.
+4. EVENT CLASSIFICATION
+Based on the National Severe Weather Classification Standard, this event is categorized as follows:
+- Event Type: Severe Thunderstorm with Electrical Hazard.
+- Severity Index: High.
+- Primary Risk Factor: Lightning Induced Surge (LIS).
+- Secondary Risk Factors: Hail (max diameter 25mm), High Velocity Wind.
+5. CONCLUSION
+The National Hydrometeorological Institute verifies that a severe meteorological event occurred on 16 July 2026 at the location of 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country. The data confirms the presence of a severe thunderstorm with frequent, high-intensity lightning strikes in immediate proximity to the site. The atmospheric conditions recorded are scientifically consistent with the mechanism required to produce severe electrical surges and overvoltage damage to electronic equipment.
+This report serves as an official technical record of the weather conditions and does not constitute an evaluation of structural integrity or specific property loss.
+AUTHORIZED SIGNATURE:
+Dr. Elena V. Novak
+Chief Meteorologist, Department of Atmospheric Physics
+National Hydrometeorological Institute (NHMI)
+OFFICIAL SEAL APPLIED

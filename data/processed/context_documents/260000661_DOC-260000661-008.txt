@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000661
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Basement perimeter reinforced concrete retaining wall (House): Repair: materials €2,966.10, labor €5,141.05, disposal €1,392.85  --> €9,500.00
+  * Internal gypsum plasterboard partition lining (House): Replacement item value  --> €6,880.00
+  * Timber stud framework supporting internal finishes (House): Repair: materials €2,908.72, labor €4,489.30, disposal €101.98  --> €7,500.00
+  * Cast iron soil stack penetration sealant (House): Repair: materials €1,021.02, labor €2,207.59, disposal €996.39  --> €4,225.00
+  * Ground floor cementitious screed layer (House): Repair: materials €3,189.80, labor €4,680.74, disposal €1,696.09  --> €9,566.63
+
+Assessed total: €37,671.63
+VAT 20%: €7,534.33
+Total assessed: €45,205.96

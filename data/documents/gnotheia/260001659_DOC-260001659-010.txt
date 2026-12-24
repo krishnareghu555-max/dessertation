@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001659
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Three-seater beige linen sofa (Household contents): Repair: materials €2,450.62, labor €625.93, disposal €384.25  --> €3,460.80
+  * Solid oak dining table (Household contents): Replacement item value  --> €3,102.08
+  * Hand-woven wool area rug (Household contents): Repair: materials €265.64, labor €81.86, disposal €41.00  --> €388.50
+  * Heavy velvet bedroom drapes (Household contents): Repair: materials €275.03, labor €101.05, disposal €38.03  --> €414.11
+  * Leather document portfolio (Household contents): Repair: materials €182.74, labor €43.03, disposal €64.26  --> €290.03
+  * Ceramic floor vase (Household contents): Replacement item value  --> €13,382.84
+  * Debris removal expenses (Debris removal expenses): Service: materials €157.77, labor €221.19, disposal €96.04  --> €475.00
+
+Assessed total: €21,513.36
+VAT 20%: €4,302.67
+Total assessed: €25,816.03

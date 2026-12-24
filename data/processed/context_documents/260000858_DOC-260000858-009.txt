@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0826-LTN-01
+ISSUANCE DATE: 2026-08-26
+PRIMARY STATION ID: SYN-MET-01-KRP-23
+COORDINATE REFERENCE: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document provides a technical verification of the severe convective weather event recorded by the National Hydrometeorological Institute (NHMI) monitoring network on 2026-08-26. The analysis confirms the occurrence of a localized, high-intensity thunderstorm system characterized by extreme atmospheric electrical activity, heavy precipitation, and rapid barometric fluctuations. The meteorological parameters recorded during the evening hours align with the criteria for a Class III Severe Convective Event (Lightning-Dominant) under the NHMI Severe Weather Classification Protocol. This report is strictly limited to atmospheric, hydrological, and geophysical data relevant to the specified date and geographic coordinates.
+2. SYNOPTIC OVERVIEW AND ATMOSPHERIC INSTABILITY
+On 2026-08-26, the broader region experienced a highly unstable late-summer synoptic pattern. A warm, moisture-laden air mass originating from the southern quadrants advected northward, interacting with a stationary frontal boundary. Upper-level divergence and strong low-level jet stream activity created favorable conditions for deep convection. Radiosonde data from the nearest upper-air station indicated a Convective Available Potential Energy (CAPE) index exceeding 2,800 J/kg prior to storm initiation. The lifted index (LI) dropped to -9, indicating extreme conditional instability. These thermodynamic parameters established a high probability for the development of severe multicell thunderstorms with intense electrical discharge characteristics.
+3. LOCALIZED EVENT ANALYSIS AND MEASUREMENT DATA
+The primary weather monitoring station (ID: SYN-MET-01-KRP-23), located within the immediate vicinity of the referenced coordinates, recorded the following meteorological and geophysical parameters during the event window (18:15 to 20:45 local time):
+- Atmospheric Pressure: A rapid mesoscale pressure drop was recorded, falling from a pre-storm baseline of 1014.2 hPa to a minimum of 996.8 hPa at 19:12. The rate of pressure decrease peaked at 4.5 hPa per minute, consistent with the downdraft dynamics of a severe microburst.
+- Precipitation: The event produced intense rainfall. The peak hourly accumulation reached 52.4 mm between 19:00 and 20:00. Total precipitation for the three-hour event window was 78.6 mm. Rainfall intensity exceeded the 10-year return period threshold for the region.
+- Wind Velocity: Sustained winds averaged 48 km/h, with peak gusts reaching 98 km/h at 19:18. Wind direction shifted rapidly from south-southwest to north-northwest, indicating the passage of a mature squall line.
+- Atmospheric Temperature: Surface temperature decreased sharply from 28.4°C to 21.1°C following the arrival of the cold pool outflow.
+4. ATMOSPHERIC ELECTRICAL ACTIVITY AND GEOPHYSICAL IMPACT
+The defining characteristic of this event was its extreme electrical activity. The NHMI Lightning Detection Network (LDN) recorded a high-density cluster of cloud-to-ground (CG) and intra-cloud (IC) discharges centered on the monitoring zone.
+- Strike Density: A total of 47 cloud-to-ground strikes were detected within a 3-kilometer radius of the primary station during the two-hour peak period.
+- Peak Current Magnitude: Three distinct strikes registered peak currents exceeding 150 kiloamperes (kA), with the highest recorded at 188 kA at 19:08.
+- Electromagnetic Field Intensity: The rapid succession of high-current discharges generated significant transient electromagnetic fields. The resulting ground current dispersion and electrostatic induction potentials were sufficient to induce substantial voltage transients in local low-voltage distribution networks and metallic infrastructure. The electrical activity profile matches the signature of a severe, lightning-dominant convective cell capable of generating widespread overvoltage surges through both direct coupling and inductive mechanisms.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated data from radar telemetry, surface observations, and lightning mapping, the NHMI classifies the event of 2026-08-26 as follows:
+- Event Type: Severe Multicell Thunderstorm (Late Summer Convective)
+- Severity Rating: Class III (High Impact / Electrical Hazard Dominant)
+- Primary Hazard: Extreme Lightning Activity / Induced Overvoltage Potential
+- Secondary Hazards: Heavy Rainfall / Strong Wind Gusts
+The meteorological and geophysical data conclusively verify that a severe thunderstorm with exceptional electrical intensity impacted the area corresponding to 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country during the evening of 2026-08-26. The recorded parameters of lightning current magnitude, strike density, and electromagnetic field generation confirm the presence of atmospheric conditions capable of inducing significant electrical surges within local power distribution systems. This report serves as the official technical record of the atmospheric event.
+AUTHORIZED SIGNATURE:
+Dr. M. Vltanek
+Chief Meteorologist, Convective Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

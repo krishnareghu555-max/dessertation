@@ -1,0 +1,17 @@
+Invoice No. F260000697
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - High-back upholstered armchair (Household contents): Material €1,303.51, Labor €407.85, Disposal €277.89  ... €1,989.25
+  - Solid pine bookshelf (Household contents): Material €585.58, Labor €171.02, Disposal €43.40  ... €800.00
+  - Woven wool area rug (Household contents): Material €245.03, Labor €76.52, Disposal €28.45  ... €350.00
+  - Cotton window drapes (Household contents): Material €318.37, Labor €89.41, Disposal €57.85  ... €465.63
+  - Ceramic dinner service set (Household contents): Material €353.29, Labor €128.84, Disposal €88.70  ... €570.83
+
+Subtotal: €4,175.71
+VAT 20%: €835.14
+Total: €5,010.85

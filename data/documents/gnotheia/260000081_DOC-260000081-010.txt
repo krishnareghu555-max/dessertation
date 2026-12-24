@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0727-LT-084-KRP
+Date of Issue: 2026-07-27
+Classification: Severe Convective Storm / Direct Lightning Strike Event
+Subject: Technical Verification of Atmospheric Conditions and Lightning Discharge Parameters
+LOCATION OF INTEREST:
+84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report provides a formal meteorological assessment of the atmospheric conditions prevailing on 27 July 2026, specifically regarding the severe convective storm system that impacted the coordinates of the location of interest. Data has been compiled from the National Automated Meteorological Network (N-AMN), regional lightning detection arrays, and mesoscale radar systems. The analysis confirms the occurrence of a severe thunderstorm characterized by intense lightning activity and a recorded high-energy direct cloud-to-ground discharge at the specified location during the late afternoon hours.
+2. SYNOPTIC AND MESOSCALE ANALYSIS
+On the date of the event, a deep mid-tropospheric trough moved eastward across the region, interacting with a warm, moisture-laden air mass originating from the southern sectors. This synoptic configuration generated a highly unstable atmospheric profile. Radiosonde data from the nearest reference station indicated elevated Convective Available Potential Energy (CAPE) values exceeding 2800 J/kg in the lower troposphere, combined with strong vertical wind shear between 0 and 6 kilometers altitude. These parameters are indicative of organized supercell thunderstorm development, capable of producing severe wind gusts, torrential rainfall, and high-intensity electrical discharges.
+3. LOCALIZED INSTRUMENTAL OBSERVATIONS
+Primary meteorological data was recorded at reference station SYN-STA-04-KRP, located approximately 3.2 kilometers northwest of the location of interest. The following measurements were logged during the critical event window (15:00 to 18:00 local time):
+- Air Temperature: Peak of 29.4 °C recorded at 15:45.
+- Wind Conditions: Sustained winds of 18 m/s with peak gusts reaching 34 m/s at 16:42.
+- Precipitation: Intense rainfall rates peaked at 42 mm per hour between 16:30 and 17:15. Total event accumulation was 38 mm.
+- Barometric Pressure: Rapid fall of 4 hPa observed between 16:20 and 16:50, consistent with the passage of a mature thunderstorm cell.
+4. LIGHTNING DISCHARGE CHARACTERISTICS
+The national lightning detection network registered a high-density cluster of cloud-to-ground (CG) discharges centered within a 5-kilometer radius of the location of interest. Peak electrical activity occurred at 16:47. Technical analysis of the discharge parameters recorded at 16:47:12 indicates the following:
+- Discharge Type: Direct Cloud-to-Ground (CG)
+- Polarity: Positive (+CG)
+- Peak Current: 42 kA (kiloamperes)
+- Strike Location: Coordinates correspond to the immediate vicinity of the location of interest.
+Positive cloud-to-ground strikes of this magnitude are classified as high-energy events. The 42 kA peak current represents a significant concentration of electrical energy delivered to the ground interface, which is technically sufficient to induce rapid thermal expansion, structural fracturing of masonry and roofing materials, and localized ignition of combustible substances within the immediate impact zone.
+5. TECHNICAL CORRELATION WITH EVENT PARAMETERS
+The recorded atmospheric data confirms the occurrence of a direct lightning strike event at the specified location and time. The measured peak current and discharge characteristics align with the physical mechanisms required to produce structural damage and thermal ignition consistent with a direct atmospheric discharge. The presence of smoke and localized fire in the reported event is meteorologically consistent with the thermodynamic effects of a high-energy electrical return stroke interacting with building voids and materials. The data strictly supports a direct lightning strike mechanism, distinguishing the event from indirect overvoltage phenomena or non-atmospheric electrical faults.
+6. OFFICIAL DETERMINATION
+Based on the instrumental data from station SYN-STA-04-KRP and the national lightning detection array, the National Hydrometeorological Institute verifies that a severe thunderstorm with intense lightning activity occurred on 27 July 2026. A direct, high-current cloud-to-ground lightning discharge was recorded at the location of interest. The atmospheric parameters confirm the presence of a direct lightning strike event capable of causing the described structural and thermal damage mechanisms.
+This report serves as an official technical record of the meteorological conditions and lightning parameters for the specified date and location.
+Authorized Signature:
+Dr. A. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Official Verification Stamp: NHMI-VERIFIED-2026-0727-LT-084

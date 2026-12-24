@@ -1,0 +1,17 @@
+Invoice No. F260000267
+Supplier: SYN-Contractor-98623
+Address: 721 SYN-Street-98623, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 22 098622
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Three-seater fabric sofa (Household contents): Material €2,794.53, Labor €685.51, Disposal €323.50  ... €3,803.54
+  - Solid oak dining table (Household contents): Material €1,384.29, Labor €578.59, Disposal €199.10  ... €2,161.98
+  - Wool area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic floor vase (Household contents): Replacement item value  ... €5,523.25
+  - Wooden bookshelf unit (Household contents): Material €1,116.18, Labor €273.70, Disposal €84.13  ... €1,474.01
+
+Subtotal: €13,312.78
+VAT 20%: €2,662.56
+Total: €15,975.34

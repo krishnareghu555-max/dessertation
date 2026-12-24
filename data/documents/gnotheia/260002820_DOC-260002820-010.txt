@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002820
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €2,506.56, labor €517.78, disposal €77.74  --> €3,102.08
+  * Hand-knotted wool area rug (Household contents): Replacement item value  --> €300.00
+  * Ceramic decorative vases (Household contents): Replacement item value  --> €10,274.01
+  * Upholstered linen armchair (Household contents): Replacement item value  --> €2,141.73
+  * Wooden wardrobe cabinet (Household contents): Repair: materials €610.71, labor €237.08, disposal €98.19  --> €945.98
+
+Assessed total: €16,763.80
+VAT 20%: €3,352.76
+Total assessed: €20,116.56

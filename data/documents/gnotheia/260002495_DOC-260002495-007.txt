@@ -1,0 +1,17 @@
+Invoice No. F260002495
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Light grey linen-upholstered three-seater sofa (Household contents): Replacement item value  ... €3,946.04
+  - Solid oak rectangular dining table (Household contents): Material €2,038.61, Labor €726.51, Disposal €161.59  ... €2,926.71
+  - King-size white cotton duvet and pillowcase set (Household contents): Replacement item value  ... €457.65
+  - Woven beige wool area rug (Household contents): Material €241.62, Labor €84.61, Disposal €23.77  ... €350.00
+  - Leather-bound personal journal collection (Household contents): Replacement item value  ... €144.81
+
+Subtotal: €7,825.21
+VAT 20%: €1,565.04
+Total: €9,390.25

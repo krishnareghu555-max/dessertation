@@ -1,0 +1,13 @@
+Invoice No. F260002824
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Floor covering (Flat): Material €2,091.58, Labor €3,394.98, Disposal €1,154.61  ... €6,641.17
+
+Subtotal: €6,641.17
+VAT 20%: €1,328.23
+Total: €7,969.40

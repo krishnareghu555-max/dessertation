@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002970
+Assessor: SYN-Inspector-92896
+Address: 988 SYN-Street-92896, SYN-City-06, KRP-68 01, SYN-Country
+Property Address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 95 092895
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Cedar structural floor joists (southern bay) (House): Repair: materials €2,506.58, labor €5,989.57, disposal €1,943.85  --> €10,440.00
+  * Birch plywood subfloor panels (eastern quadrant) (House): Repair: materials €361.28, labor €653.10, disposal €320.62  --> €1,335.00
+  * High-density polyethylene vapor barrier membrane (House): Replacement item value  --> €7,360.00
+  * Perimeter French drain PVC conduit section (House): Repair: materials €1,822.96, labor €4,283.23, disposal €1,093.81  --> €7,200.00
+  * Pressure-treated timber sill plates (House): Repair: materials €1,917.04, labor €2,468.64, disposal €675.80  --> €5,061.48
+
+Assessed total: €31,396.48
+VAT 20%: €6,279.30
+Total assessed: €37,675.78

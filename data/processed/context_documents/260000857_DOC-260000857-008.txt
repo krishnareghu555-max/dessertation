@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-57
+- Policy ID: PZ-PBI-000000058
+- Claim ID: 260000857
+- Date of loss: 2026-07-23
+- Date reported: 2026-07-25
+- Risk: Earthquake
+- Cause of loss: Earthquake caused cracks in load-bearing walls and ceilings across multiple rooms
+- Loss summary: Damage to House
+- Damage description: Earthquake caused cracks in load-bearing walls and ceilings across multiple rooms
+- Contact address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+- Contact phone: SYN-Phone+884 60 000060
+- Contact IBAN: VLT00 0000 0000 0000 0000 61
+Damaged items
+- Interior load-bearing brick partition wall separating living room and hallway (House / Earthquake): REPAIR  Estimated cost: €6500
+- Reinforced concrete floor slab supporting first-floor landing area (House / Earthquake): REPAIR  Estimated cost: €9500
+- Exterior rendered façade panel on northern elevation above ground floor windows (House / Earthquake): REPLACEMENT  Estimated cost: €1200
+- Internal timber staircase stringer and tread assembly connecting ground to upper floor (House / Earthquake): REPAIR  Estimated cost: €10000
+- Basement retaining wall segment along eastern perimeter boundary (House / Earthquake): REPAIR  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+CLAIM SUBMISSION NARRATIVE
+POLICYHOLDER DETAILS AND INCIDENT OVERVIEW
+My name is SYN-Given-5 SYN-Family-57, and I am submitting this claim under policy number PZ-PBI-000000058 regarding incident 260000857. On the morning of Thursday, July 23, 2026, while I was at home, a severe earthquake struck our region. It was early in the day, and the weather conditions were clear and warm, consistent with peak summer in the Northern Hemisphere, with no rain or storms occurring. The ground shook violently for several minutes, registering as a major seismic event that caused widespread structural damage to homes in our immediate vicinity.
+DAMAGE DESCRIPTION
+The seismic event caused significant structural damage throughout the house, specifically creating cracks in load-bearing walls and ceilings across multiple rooms. Inside, a major vertical crack has split the load-bearing brick wall separating the living room and the hallway, completely destroying the plaster lining on both sides. Upstairs, the concrete floor slab on the first-floor landing near the central column is heavily cracked diagonally over a large area, which has compromised its stability. The wooden staircase running from the ground floor to the upper floor was also severely affected; the support brackets broke due to the shaking, leaving the steps misaligned and the entire stairway unsafe to use. Outside, on the northern elevation above the ground floor windows, large sections of the exterior render have spalled off and fallen away, exposing the blocks underneath. Additionally, the basement retaining wall along the eastern perimeter has begun to bulge outward and crack at the mortar joints due to the ground movement and soil pressure.
+MITIGATION ACTIONS TAKEN
+Immediately after the tremors stopped, I took steps to secure the property and make the area safe. I moved all undamaged personal belongings away from the damaged zones to prevent further loss. I have already contacted a professional structural engineer to assess the severity of the damage and confirm the seismic origin of the cracks.
+CONTACT INFORMATION
+My current contact details for this claim are as follows: I reside at 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country. You can reach me directly at SYN-Phone+884 60 000060. For any payments related to this claim, please use the bank account ending in VLT00 0000 0000 0000 0000 61.
+DECLARATIONS
+I hereby confirm the following regarding this claim: The residential building and associated premises are owned by me as the policyholder. The insured location is used primarily for its intended residential purpose as specified in the policy. To the best of my knowledge, there have been no material increases in risk, no changes to the property use, and no periods of long-term unoccupancy prior to this event. Immediate mitigating action was taken to secure the site and prevent further damage. I fully allow inspection of the property and confirm that damaged items have been preserved and documented with photographs before any permanent repairs begin.

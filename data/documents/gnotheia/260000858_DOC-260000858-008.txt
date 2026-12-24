@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-58
+- Policy ID: PZ-PHI-000000059
+- Claim ID: 260000858
+- Date of loss: 2026-08-26
+- Date reported: 2026-08-27
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+- Contact phone: SYN-Phone+884 61 000061
+- Contact IBAN: VLT00 0000 0000 0000 0000 62
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Samsung QN90B Neo QLED 65-inch Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2700
+- Apple MacBook Pro 16-inch (M2 Max) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2200
+- Philips Hue Bridge + Smart Lights (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- TP-Link Archer AX73 WiFi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- Sony PlayStation 5 Digital Edition Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €500
+- Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-6 SYN-Family-58, and I am submitting this claim under Policy ID PZ-PHI-000000059 regarding the loss that occurred at my residence on August 26, 2026. I live at 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country. On the evening of that day, while the property was occupied, a severe summer thunderstorm struck our region. The weather conditions included intense lightning activity and heavy rainfall, which are typical for late summer in this area. This storm caused a significant utility grid malfunction, resulting in a massive overvoltage surge entering my home through the main electrical connection.
+The impact of the surge was immediate and severe. The primary event involved a power spike where lightning overvoltage destroyed coffee machine internal electronics, serving as the initial indicator of the severity of the electrical fault. Following this, the surge traveled through my electrical system, causing extensive destruction to my electronic devices and household contents across multiple rooms.
+In the living room, my Samsung QN90B Neo QLED 65-inch Television was completely destroyed. I observed distinct burn marks on the rear chassis input ports, and the main power supply board was fried. In the home office, my Apple MacBook Pro 16-inch (M2 Max), which was connected to the mains charger at the time, suffered a short circuit; the logic board components were fused, rendering the device internally non-functional. In the kitchen, the Philips Hue Bridge and Smart Lights situated on the counter were fried; the digital display went dark instantly, and the internal control module was destroyed.
+The damage extended to other areas of the house as well. In the hallway utility closet, the TP-Link Archer AX73 WiFi 6 Router suffered melted wiring; the plastic casing had warped from the heat, and smoke residue was visible inside the vents. My Sony PlayStation 5 Digital Edition Console, stored in the entertainment cabinet, was heavily damaged with a burnt power regulation unit preventing it from booting. Additionally, in the bedroom, my Bose SoundLink Revolve+ II Bluetooth Speaker short-circuited while charging, destroying the amplifier circuitry. Beyond these specific electronic devices, I also confirmed that general household contents were moderately damaged by the overvoltage.
+Upon realizing the extent of the damage, I took immediate mitigating action. I disconnected all affected equipment from the power source to prevent further harm and arranged for a professional assessment. A licensed building electrician inspected my distribution board and outlets. He confirmed that the damage signatures were consistent with an external high-voltage surge entering via the utility connection, validating that this was an overvoltage event caused by the storm.
+I am making the following declarations regarding this claim: I confirm that all damaged household contents and electronic devices are owned by me or permanent household members. I declare that the insured location at 61 SYN-Street-61 is used primarily for private residential purposes. There have been no material increases in risk, no changes in property use, and no periods of long-term unoccupancy leading up to this event. I have taken immediate action to mitigate further damage and I allow for the inspection of the property. I have preserved the damaged items and provided photo documentation to support this claim.
+Please process this claim under the referenced policy. You can contact me at SYN-Phone+884 61 000061. My IBAN for settlement is VLT00 0000 0000 0000 0000 62.

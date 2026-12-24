@@ -1,0 +1,15 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-08-13
+Location: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Meteorological Assessment:
+On 2026-08-13, automated station SYN-STA-09 recorded severe convective storm activity in the vicinity of the specified coordinates. Atmospheric conditions were characterized by extreme electrical instability and rapid barometric fluctuations.
+Recorded Measurements:
+- Maximum Wind Gust: 29 m/s
+- Precipitation Intensity: 52 mm/h
+- Lightning Strike Frequency: >180 flashes/km²
+- Barometric Pressure Drop: 12 hPa within 60 minutes
+The observed high-frequency lightning discharge and intense convective parameters confirm the presence of a severe thunderstorm capable of inducing significant electromagnetic transients within local infrastructure.
+Severity Classification:
+EXTREME (Category 5 Electrical Hazard)
+END OF REPORT

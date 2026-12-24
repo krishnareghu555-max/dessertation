@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001338
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Engineered Oak Flooring Planks (House): Repair: materials €1,849.44, labor €4,871.64, disposal €798.92  --> €7,520.00
+  * Moisture-Resistant Plasterboard Wall Panels (House): Replacement item value  --> €1,365.00
+  * Cast Iron Soil Stack Connector (House): Replacement item value  --> €7,360.00
+  * Ceramic Floor Tile Adhesive Bedding (House): Repair: materials €2,462.21, labor €3,690.65, disposal €1,527.14  --> €7,680.00
+  * Painted Timber Skirting Boards (House): Repair: materials €82.86, labor €142.92, disposal €24.22  --> €250.00
+
+Assessed total: €24,175.00
+VAT 20%: €4,835.00
+Total assessed: €29,010.00

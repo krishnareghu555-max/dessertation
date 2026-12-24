@@ -1,0 +1,19 @@
+Invoice No. F260001823
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - uPVC double-glazed window unit (House): Replacement item value  ... €2,000.00
+  - Asphalt shingle roofing section (House): Material €1,609.48, Labor €2,478.50, Disposal €1,050.78  ... €5,138.76
+  - Pressure-treated timber boundary fence panel row (House): Replacement item value  ... €1,500.00
+  - Insulated steel sectional garage door panel set (Outbuilding): Material €385.78, Labor €806.38, Disposal €307.84  ... €1,500.00
+  - Galvanized steel roller track system (Outbuilding): Replacement item value  ... €4,000.00
+  - Over torsion spring assembly (Outbuilding): Replacement item value  ... €4,000.00
+  - Reinforced concrete lintel beam (Outbuilding): Material €1,305.99, Labor €1,980.70, Disposal €713.31  ... €4,000.00
+
+Subtotal: €22,138.76
+VAT 20%: €4,427.75
+Total: €26,566.51

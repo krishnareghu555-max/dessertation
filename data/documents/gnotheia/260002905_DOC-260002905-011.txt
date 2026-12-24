@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002905
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Load-bearing brick partition wall between kitchen and corridor (Flat): Repair: materials €1,857.66, labor €2,592.71, disposal €1,049.63  --> €5,500.00
+  * Fixed reinforced concrete floor slab spanning living area (Flat): Repair: materials €2,404.45, labor €3,644.82, disposal €830.73  --> €6,880.00
+  * Exterior uPVC double-glazed entrance door assembly (Flat): Replacement item value  --> €712.00
+  * Built-in ceramic-tiled kitchen splashback and substrate board (Flat): Repair: materials €4,149.94, labor €6,148.75, disposal €3,201.31  --> €13,500.00
+  * Rigid steel gas supply riser penetrating basement-to-flat slab (Flat): Replacement item value  --> €4,250.00
+
+Assessed total: €30,842.00
+VAT 20%: €6,168.40
+Total assessed: €37,010.40

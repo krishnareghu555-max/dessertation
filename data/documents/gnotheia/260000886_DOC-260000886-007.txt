@@ -1,0 +1,17 @@
+Invoice No. F260000886
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid Oak Extending Dining Table (Household contents): Replacement item value  ... €2,939.85
+  - Deep Red Velvet Armchair (Household contents): Replacement item value  ... €1,930.69
+  - Antique Brass Candelabra Set (Household contents): Replacement item value  ... €8,855.26
+  - Secure Cash Deposit Box (Household contents): Replacement item value  ... €150.00
+  - Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €14,225.80
+VAT 20%: €2,845.16
+Total: €17,070.96

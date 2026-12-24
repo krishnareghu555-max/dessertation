@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF HYDROLOGICAL MONITORING AND SEVERE WEATHER ANALYSIS
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-HYD-2026-0806-SYN01
+DATE OF ISSUE: 2026-08-06
+REPORTING AUTHORITY: Chief Meteorologist, KRP-03 Regional Division
+SUBJECT: Technical Assessment of Convective Precipitation and Surface Runoff Event
+GEOGRAPHIC FOCUS: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+MONITORING STATION ID: SYN-MET-03-KRP01
+EVENT CLASSIFICATION: Severe Summer Thunderstorm with Extreme Localized Flooding
+1. SYNOPSIS AND ATMOSPHERIC CONDITIONS
+On the date of record, 2026-08-06, the National Hydrometeorological Institute monitoring network detected the rapid development of a high-intensity convective system over the KRP-03 administrative region. Synoptic analysis indicates that a stationary frontal boundary interacted with a moist, unstable airmass advecting from the southwest. Atmospheric sounding data collected at 12:00 UTC revealed a Convective Available Potential Energy (CAPE) index exceeding 2,400 J/kg, indicating a highly unstable vertical profile conducive to vigorous updrafts and severe precipitation generation.
+The Lifted Index (LI) dropped to -8.5, confirming strong buoyancy forces within the lower troposphere. These thermodynamic parameters facilitated the formation of a mature supercell thunderstorm structure that remained quasi-stationary over the reporting coordinates for approximately three hours. The storm cell exhibited intense radar reflectivity values (Z) ranging from 55 dBZ to 65 dBZ, corresponding to extreme precipitation rates.
+2. PRECIPITATION METRICS AND ACCUMULATION
+Ground-based pluviometric instruments at Station SYN-MET-03-KRP01, located within a 500-meter radius of the reporting coordinates, recorded the following quantitative data during the event window (14:00 to 18:00 local time):
+- Cumulative Precipitation Depth: 94.6 millimeters
+- Peak Hourly Intensity: 52.3 mm/hour (recorded between 15:45 and 16:45)
+- Maximum 10-Minute Burst: 28.7 mm
+The precipitation event significantly exceeded the standard urban design capacity for stormwater drainage infrastructure, which is typically rated for a return period of 1:10 years (approximately 45 mm/hour). The prolonged duration of high-intensity rainfall prevented the natural attenuation of surface flow, leading to the rapid saturation of the underlying catchment basin.
+3. HYDROLOGICAL RESPONSE AND SURFACE RUNOFF DYNAMICS
+Prior to the onset of peak precipitation, soil moisture tension sensors indicated that the antecedent moisture content of the local substrate had already reached 89% of field capacity. Consequently, the infiltration rate of the soil could not accommodate the precipitation intensity. This hydrological imbalance triggered immediate and widespread overland flow.
+Hydrological gauging stations in the immediate vicinity recorded a sharp rise in the hydrograph, with surface runoff velocity reaching 1.9 meters per second. The rapid accumulation of surface water resulted in localized ponding in topographical depressions. Depth measurements taken at the reporting coordinates indicated a maximum standing water depth of 0.58 meters relative to the lowest structural perimeter levels. The flood hydrograph demonstrated a rapid rise time of less than 45 minutes, characteristic of flash flooding events driven by intense convective rainfall on impervious or saturated surfaces.
+4. WIND DYNAMICS AND ATMOSPHERIC LOADING
+Concurrent with the precipitation event, anemometers at Station SYN-MET-03-KRP01 recorded sustained wind speeds averaging 44 km/h. Directional gusts intensified significantly, with peak gusts reaching 102 km/h from the 220-degree azimuth. These high-velocity winds generated substantial positive pressure differentials against vertical building facades and contributed to the transport of airborne particulate matter and organic debris.
+The interaction between high-velocity wind shear and saturated ground conditions resulted in the destabilization of surface drainage pathways. Wind-driven rain was observed to penetrate standard weatherproofing barriers at an angle exceeding 30 degrees from the vertical, increasing the effective precipitation load on the leeward and windward surfaces of the reporting location.
+5. OFFICIAL SEVERITY CLASSIFICATION
+Based on the integrated analysis of precipitation accumulation, runoff velocity, wind loading, and soil saturation indices, the National Hydrometeorological Institute classifies this event under Severity Category III: Extreme Localized Convective Flooding. The meteorological and hydrological data confirm that the environmental stress at the reporting location was driven exclusively by atmospheric precipitation, surface water runoff, and associated wind dynamics.
+This report constitutes the definitive technical record of the atmospheric and hydrological conditions present at 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country on 2026-08-06. All data cited herein were collected via calibrated instrumentation maintained by the NHMI national monitoring grid. No further adjustments to the recorded measurements are anticipated.
+AUTHORIZED BY:
+Dr. SYN-Name-01
+Chief Meteorologist, KRP-03 Division
+National Hydrometeorological Institute (NHMI)

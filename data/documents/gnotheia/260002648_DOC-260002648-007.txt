@@ -1,0 +1,17 @@
+Invoice No. F260002648
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining chair (Household contents): Replacement item value  ... €730.74
+  - Ceramic decorative vase (Household contents): Replacement item value  ... €7,889.54
+  - Cotton linen curtain panels (Household contents): Replacement item value  ... €350.00
+  - Leather-bound antique book (Household contents): Replacement item value  ... €8,178.85
+
+Subtotal: €17,499.13
+VAT 20%: €3,499.83
+Total: €20,998.96

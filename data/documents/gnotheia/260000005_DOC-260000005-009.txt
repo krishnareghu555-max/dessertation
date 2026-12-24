@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000005
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Rear exterior load-bearing brick wall (House): Repair: materials €3,002.08, labor €5,120.70, disposal €1,177.22  --> €9,300.00
+  * Roof slate tiling on rear slope (House): Repair: materials €6,550.62, labor €10,396.83, disposal €852.55  --> €17,800.00
+  * Timber-framed sash window (kitchen rear) (House): Repair: materials €455.69, labor €784.72, disposal €479.59  --> €1,720.00
+  * External solid wood door casing (House): Repair: materials €396.02, labor €721.06, disposal €282.92  --> €1,400.00
+  * Cement-rendered gable end plaster (House): Repair: materials €1,631.39, labor €4,143.71, disposal €1,724.90  --> €7,500.00
+
+Assessed total: €37,720.00
+VAT 20%: €7,544.00
+Total assessed: €45,264.00

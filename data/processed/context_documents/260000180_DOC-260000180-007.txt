@@ -1,0 +1,17 @@
+Invoice No. F260000180
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Solid oak free-standing bookcase with five adjustable shelves (Household contents): Material €1,134.87, Labor €252.46, Disposal €78.51  ... €1,465.84
+  - Hand-woven wool area rug measuring two meters by three meters (Household contents): Material €277.47, Labor €118.32, Disposal €72.48  ... €468.27
+  - Set of twelve glazed ceramic dinner plates with floral motif (Household contents): Material €148.16, Labor €27.93, Disposal €10.53  ... €186.62
+  - Collection of forty-five hardcover literary novels (Household contents): Replacement item value  ... €139.70
+  - Pack of four folded cotton-linen blend duvet covers (Household contents): Material €338.13, Labor €100.11, Disposal €48.83  ... €487.07
+
+Subtotal: €2,747.50
+VAT 20%: €549.50
+Total: €3,297.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000248
+Assessor: SYN-Inspector-52848
+Address: 900 SYN-Street-52848, SYN-City-08, KRP-32 01, SYN-Country
+Property Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Phone: SYN-Phone+884 47 052847
+Calculation Date: 2026-01-09
+
+Damage assessment:
+  * Aluminum seamless guttering run (north elevation) (House): Repair: materials €2,300.27, labor €4,247.27, disposal €1,372.46  --> €7,920.00
+  * Galvanized steel gutter hanger brackets (House): Replacement item value  --> €7,520.00
+  * Oak fascia board section (west corner) (House): Repair: materials €2,016.25, labor €4,329.35, disposal €1,334.40  --> €7,680.00
+  * PVC external downpipe assembly (south junction) (House): Repair: materials €2,437.04, labor €3,902.61, disposal €540.35  --> €6,880.00
+  * Brickwork cavity wall section (north-west corner) (House): Repair: materials €895.54, labor €1,407.07, disposal €442.34  --> €2,744.95
+  * Clay roof tile ridge cap (House): Repair: materials €2,494.51, labor €4,975.20, disposal €979.30  --> €8,449.01
+
+Assessed total: €41,193.96
+VAT 20%: €8,238.79
+Total assessed: €49,432.75

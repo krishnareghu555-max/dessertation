@@ -1,0 +1,17 @@
+Invoice No. F260002439
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Clay Roof Tile Array (Southern Face) (House): Replacement item value  ... €20,000.00
+  - Brick Chimney Stack Masonry (House): Material €1,946.96, Labor €4,432.99, Disposal €1,620.05  ... €8,000.00
+  - Galvanized Steel Roof Flashing (House): Replacement item value  ... €20,000.00
+  - Softwood Roof Batten Framework (House): Material €5,125.71, Labor €12,494.72, Disposal €2,379.57  ... €20,000.00
+  - Steel Roof Truss Member (House): Material €7,155.72, Labor €9,014.67, Disposal €3,829.61  ... €20,000.00
+
+Subtotal: €88,000.00
+VAT 20%: €17,600.00
+Total: €105,600.00

@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-18
+- Claim ID: 260001318
+- Date of loss: 2026-08-27
+- Date reported: 2026-08-28
+- Risk: Overvoltage
+- Cause of loss: Garage door motor unrepairable after overvoltage damage post-warranty
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Garage door motor unrepairable after overvoltage damage post-warranty
+- Contact address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+- Contact phone: SYN-Phone+884 21 000021
+- Contact IBAN: VLT00 0000 0000 0000 0000 22
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Samsung QN55Q80B 55-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €938
+- Sony PlayStation 5 Slim Digital Edition (Electronic devices / Overvoltage): REPAIR  Estimated cost: €600
+- Apple iMac 24-inch M3 (Midnight) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Denon AVR-X3800H AV Surround Receiver (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Incident Overview
+My name is SYN-Given-18 SYN-Family-18, and I am submitting claim reference 260001318 regarding a loss that occurred on August 27, 2026. I currently do not have access to my policy documents and cannot provide the policy number at this time. On that Thursday, during a severe summer thunderstorm with frequent lightning strikes in the late afternoon, a sudden high-voltage surge entered our home’s electrical system. The official cause of loss is Garage door motor unrepairable after overvoltage damage post-warranty. Our residence was occupied when this happened, and the sudden power spike caused multiple connected devices to fail almost simultaneously.
+Damaged Items
+The electrical surge resulted in immediate and extensive damage to our electronics and household contents. In the living room, my Samsung QN55Q80B 55-inch Neo QLED Smart TV was surge-damaged and destroyed, showing visible burn marks and melted capacitors on the main logic board and T-Con panel. Also located in the living room media center, the Denon AVR-X3800H AV Surround Receiver suffered melted wiring and heavily damaged amplifier modules with distinct scorch marks on the rear terminals. In the home office, the Sony PlayStation 5 Slim Digital Edition short-circuited, with charred traces on the motherboard indicating direct overvoltage impact rather than gradual wear. My Apple iMac 24-inch M3 in the bedroom was fried and destroyed, with a blacked-out screen and melted display driver components. Furthermore, the TP-Link Archer AX73 Wi-Fi 6 Router in the hallway network cabinet exhibits burnt control boards and thermal deformation. General household contents throughout the residence were also moderately damaged by the overvoltage event.
+Mitigation and Contact Information
+I took immediate mitigating action by isolating the main fuse box to prevent further damage and have arranged a professional assessment of the damage. You can reach me at 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country, via phone at SYN-Phone+884 21 000021, or for payments use IBAN VLT00 0000 0000 0000 0000 22.
+Declarations
+The damaged household contents are OWNED by the policyholder / permanent household members. The insured location is used primarily for PRIVATE RESIDENTIAL purposes. There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy. IMMEDIATE MITIGATING ACTION was taken to prevent further damage. The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

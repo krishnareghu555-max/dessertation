@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-06-SYN10-CONV
+DATE OF ISSUANCE: 2026-08-06
+SUBJECT: Meteorological Conditions and Hydrological Impact Assessment
+1. EVENT IDENTIFICATION AND LOCATION
+This report documents the atmospheric parameters and precipitation data recorded for the coordinates corresponding to the subject property located at 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country. The data pertains to the convective weather event that occurred on the afternoon of 2026-08-06.
+Reference Meteorological Station: SYN-MET-10-A (SYN-City-10 Central Observatory)
+Distance from Subject Property: 2.4 km
+2. METEOROLOGICAL DATA RECORD
+During the period of interest, specifically between 13:00 and 16:30 Local Time, the region experienced a severe, localized convective thunderstorm. Automated sensors and Doppler radar networks recorded the following peak values relevant to the event:
+- Total Precipitation Accumulation (3-hour duration): 68.4 mm
+- Peak Precipitation Intensity (1-hour duration): 45.2 mm/hr
+- Peak Wind Gust Speed: 94 km/h
+- Wind Direction: South-Westerly (225°)
+- Barometric Pressure: Rapid drop of 5.2 hPa recorded 45 minutes prior to peak intensity.
+3. RADAR ANALYSIS AND EVENT CHARACTERIZATION
+Radar imagery confirms the development of a high-intensity precipitation core directly over the SYN-City-10 district. The storm cell exhibited characteristics typical of severe summer convection, including high vertical development and rapid horizontal movement.
+The recorded wind speeds indicate significant dynamic pressure against vertical surfaces. When combined with the extreme rainfall intensity, these conditions create a phenomenon known as "wind-driven rain." Under these parameters, water is forced horizontally against building envelopes with sufficient kinetic energy to penetrate microscopic defects in external rendering or cladding. The meteorological data confirms that the hydrological stress applied to the subject property was strictly atmospheric in origin, resulting from direct precipitation and wind-driven infiltration.
+4. HYDROLOGICAL ASSESSMENT
+Analysis of local hydrological sensors indicates that while surface saturation occurred rapidly due to the high precipitation rate, there was no evidence of riverine flooding, flash flooding, or groundwater table rise at the subject coordinates during the event window. The water accumulation was strictly superficial and related to the immediate atmospheric input.
+The observed parameters (intensity >40 mm/hr with gusts >90 km/h) exceed standard design thresholds for external building finishes, creating conditions highly conducive to water ingress through compromised external barriers. The data supports the conclusion that the primary mechanism of water presence at the site was direct atmospheric precipitation associated with the identified convective storm.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-06, the subject location was subjected to an intense, localized atmospheric precipitation event characterized by heavy rainfall and strong gusty winds. The recorded meteorological conditions are consistent with the physical mechanism of rainwater infiltration through external building envelopes. No hydrological anomalies indicative of groundwater rise or inundation were detected.
+Signed,
+Department of Atmospheric Physics and Hydrology
+National Hydrometeorological Institute (NHMI)
+SYN-Country

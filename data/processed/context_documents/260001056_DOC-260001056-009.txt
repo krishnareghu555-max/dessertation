@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001056
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Gypsum board kitchen ceiling paneling (Flat): Replacement item value  --> €5,500.00
+  * Plastered internal partition wall behind cooking zone (Flat): Repair: materials €1,721.86, labor €3,072.72, disposal €705.42  --> €5,500.00
+  * Built-in laminated wood kitchen cabinet carcass housing gas appliance (Flat): Replacement item value  --> €13,500.00
+  * Double-glazed uPVC kitchen window unit with aluminum frame (Flat): Replacement item value  --> €1,128.00
+  * Ceramic floor tiling in immediate vicinity of explosion (Flat): Repair: materials €2,253.92, labor €3,327.11, disposal €1,778.97  --> €7,360.00
+
+Assessed total: €32,988.00
+VAT 20%: €6,597.60
+Total assessed: €39,585.60

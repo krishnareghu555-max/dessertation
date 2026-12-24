@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001592
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Double-layer plasterboard ceiling lining (House): Repair: materials €2,802.53, labor €5,568.84, disposal €1,128.63  --> €9,500.00
+  * Softwood timber roof rafters (House): Repair: materials €5,724.67, labor €9,066.29, disposal €1,811.92  --> €16,602.88
+  * Decorative painted plaster finish (House): Repair: materials €2,404.63, labor €3,815.19, disposal €580.18  --> €6,800.00
+  * Cast iron valley gutter assembly (House): Replacement item value  --> €7,500.00
+  * Solid wood floorboards (House): Repair: materials €2,492.88, labor €4,175.16, disposal €1,091.96  --> €7,760.00
+
+Assessed total: €48,162.88
+VAT 20%: €9,632.58
+Total assessed: €57,795.46

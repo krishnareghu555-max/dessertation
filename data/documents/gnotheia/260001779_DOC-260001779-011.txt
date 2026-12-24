@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001779
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Mid-century upholstered armchair (Household contents): Repair: materials €1,178.28, labor €459.69, disposal €125.23  --> €1,763.20
+  * Solid wood dining table (Household contents): Repair: materials €1,379.78, labor €143.34, disposal €316.81  --> €1,839.93
+  * Wool-woven hallway runner (Household contents): Repair: materials €1,350.64, labor €216.80, disposal €251.91  --> €1,819.35
+  * Glass-door storage cabinet (Household contents): Replacement item value  --> €90.00
+  * Cotton-linen bedding set (Household contents): Replacement item value  --> €680.83
+
+Assessed total: €6,193.31
+VAT 20%: €1,238.66
+Total assessed: €7,431.97

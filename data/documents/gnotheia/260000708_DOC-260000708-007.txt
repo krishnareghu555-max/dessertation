@@ -1,0 +1,17 @@
+Invoice No. F260000708
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Dark Green Velvet Armchair (Household contents): Material €1,229.71, Labor €412.26, Disposal €220.75  ... €1,862.72
+  - Hand-Woven Wool Area Rug (Household contents): Material €275.48, Labor €53.52, Disposal €21.00  ... €350.00
+  - Hardcover Fiction Book Collection (Household contents): Replacement item value  ... €142.24
+  - King-Size Cotton Bedding Set (Household contents): Material €558.27, Labor €123.52, Disposal €114.81  ... €796.60
+  - Large Decorative Ceramic Floor Vase (Household contents): Replacement item value  ... €9,208.51
+
+Subtotal: €12,360.07
+VAT 20%: €2,472.01
+Total: €14,832.08

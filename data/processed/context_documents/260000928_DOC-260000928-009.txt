@@ -1,0 +1,7 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-24
+Event Date: 2026-08-24
+Location: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Station ID: NHMI-SYN-CITY01-04
+At 19:45 local time, a severe convective system was recorded over the specified coordinates. Meteorological sensors registered peak wind gusts of 52 km/h and intense precipitation rates reaching 34 mm within a 10-minute interval. Atmospheric pressure dropped rapidly by 4.2 hPa, indicating strong updraft dynamics. The Lightning Detection Network logged 18 cloud-to-ground discharges within a 500-meter radius of the site, with a maximum peak current of 45 kA. These parameters exceed the national threshold for severe thunderstorm classification. The observed electrical activity and rapid barometric fluctuations are consistent with high-voltage surge potential in localized infrastructure. Data collection concluded at 20:15.

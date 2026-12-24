@@ -1,0 +1,17 @@
+Invoice No. F260001686
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Material €1,501.63, Labor €156.31, Disposal €86.06  ... €1,744.00
+  - Apple MacBook Pro 14-inch M3 Laptop Computer (Electronic devices): Replacement item value  ... €2,320.45
+  - Sony PlayStation 5 Gaming Console (Electronic devices): Replacement item value  ... €693.79
+  - Apple MacBook Pro 16-inch M3 Max control boards (Electronic devices): Replacement item value  ... €2,468.50
+
+Subtotal: €8,766.09
+VAT 20%: €1,753.22
+Total: €10,519.31

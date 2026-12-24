@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-28
+- Policy ID: PZ-PBI-000000029
+- Claim ID: 260001828
+- Date of loss: 2026-08-19
+- Date reported: 2026-08-20
+- Risk: Atmospheric precipitation
+- Cause of loss: Rainwater entered through a failed valley gutter on the roof
+- Loss summary: Damage to House
+- Damage description: Rainwater entered through a failed valley gutter on the roof
+- Contact address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+- Contact phone: SYN-Phone+884 31 000031
+- Contact IBAN: VLT00 0000 0000 0000 0000 32
+Damaged items
+- Internal suspended plasterboard ceiling (House / Atmospheric precipitation): REPLACEMENT  Estimated cost: €7000
+- Softwood load-bearing roof truss (House / Atmospheric precipitation): REPAIR  Estimated cost: €20500
+- Interior partition wall finish (House / Atmospheric precipitation): REPAIR  Estimated cost: €6500
+- Solid wood skirting board molding (House / Atmospheric precipitation): REPAIR  Estimated cost: €250
+Incident details
+- Property occupied: True
+- Mitigation: Covered the affected area to limit further water entering; Moved undamaged belongings away from the affected area
+Claimant narrative
+On 19 August 2026, a severe summer thunderstorm caused rainwater to enter my property through a failed valley gutter on the roof. This breach destroyed the suspended plasterboard ceiling and stained the partition wall in the living room, while soaking the softwood roof truss in the attic and warping the solid wood skirting boards. I immediately covered the affected area and moved my belongings to limit further damage.
+Declarations: I confirm that I own this building, it is used for its intended residential purpose, there has been no material increase in risk, I took immediate mitigating action, and I allow inspection of the preserved damaged items.

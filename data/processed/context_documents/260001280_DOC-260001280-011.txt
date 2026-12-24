@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001280
+Assessor: SYN-Inspector-11490
+Address: 501 SYN-Street-11490, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 89 011489
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Three-Seater Beige Fabric Sofa (Household contents): Repair: materials €2,225.74, labor €714.14, disposal €675.45  --> €3,615.33
+  * Hand-Woven Persian Style Wool Rug (Household contents): Replacement item value  --> €360.50
+  * Solid Oak Extension Dining Table (Household contents): Repair: materials €1,227.58, labor €498.01, disposal €133.80  --> €1,859.39
+  * Heavyweight Cotton Duvet Set (Household contents): Repair: materials €193.16, labor €61.16, disposal €20.18  --> €274.50
+  * Antique Mahogany Bookcase (Household contents): Repair: materials €3,977.88, labor €708.22, disposal €353.06  --> €5,039.16
+
+Assessed total: €11,148.88
+VAT 20%: €2,229.78
+Total assessed: €13,378.66

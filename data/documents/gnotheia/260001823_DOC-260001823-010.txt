@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-23
+- Policy ID: PZ-PBI-000000024
+- Claim ID: 260001823
+- Date of loss: 2026-09-02
+- Date reported: 2026-09-04
+- Risk: Storm
+- Cause of loss: Garage door blown in by storm winds
+- Loss summary: Damage to House, Outbuilding
+- Damage description: Garage door blown in by storm winds
+- Contact address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+- Contact phone: SYN-Phone+884 26 000026
+- Contact IBAN: VLT00 0000 0000 0000 0000 27
+Damaged items
+- uPVC double-glazed window unit (House / Storm): REPLACEMENT  Estimated cost: €2000
+- Asphalt shingle roofing section (House / Storm): REPAIR  Estimated cost: €4700
+- Pressure-treated timber boundary fence panel row (House / Storm): REPLACEMENT  Estimated cost: €1300
+- Insulated steel sectional garage door panel set (Outbuilding / Storm): REPAIR  Estimated cost: €1600
+- Galvanized steel roller track system (Outbuilding / Storm): REPLACEMENT  Estimated cost: €4400
+- Over torsion spring assembly (Outbuilding / Storm): REPLACEMENT  Estimated cost: €2300
+- Reinforced concrete lintel beam (Outbuilding / Storm): REPAIR  Estimated cost: €2900
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage; Cleared dangerous debris from the affected area
+Claimant narrative
+Claimant Details
+Name: SYN-Given-23 SYN-Family-23
+Policy ID: PZ-PBI-000000024
+Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 26 000026
+IBAN: VLT00 0000 0000 0000 0000 27
+Incident Narrative
+On September 2, 2026, a severe autumn storm with high winds struck my residence. The garage door was blown in by the wind, destroying the insulated panels, bending the steel tracks, snapping the torsion springs, and cracking the concrete lintel. The force also damaged the house, shattering a kitchen window, displacing roof shingles, and toppling the eastern fence. I immediately covered the damaged areas and cleared debris to prevent further loss.
+Declarations
+I confirm the building is owned by me and used for residential purposes. There has been no material increase in risk, change of use, or long-term unoccupancy. I took immediate mitigating action to prevent further damage and allow inspection while preserving the damaged items.

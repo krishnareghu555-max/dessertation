@@ -1,0 +1,15 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-07-26-SYN-01
+DATE OF OCCURRENCE: 2026-07-26
+REPORTING DATE: 2026-07-26
+LOCATION OF INTEREST: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+NEAREST MONITORING STATION: STN-SYN-01 (KRP-33 Sector)
+METEOROLOGICAL ANALYSIS:
+On the date specified, the regional monitoring network recorded a severe convective weather system characterized by intense localized instability and high turbulent kinetic energy. Station STN-SYN-01, situated within the KRP-33 administrative sector, registered a rapid barometric pressure drop of 14 hPa over a 90-minute interval preceding the event. At the time of peak intensity during the afternoon, the station measured sustained wind speeds of 55 km/h with maximum gusts reaching 98 km/h. These readings indicate conditions consistent with a severe summer thunderstorm exhibiting micro-burst characteristics and significant vertical wind shear.
+Precipitation gauges recorded a total accumulation of 58 mm within a two-hour window. The intensity of the rainfall exceeded the standard urban drainage capacity thresholds for the region, resulting in rapid surface runoff generation. Hydrological sensors in the immediate vicinity confirmed that while surface saturation levels were critical, piezometer readings remained stable. There was no evidence of a rise in the groundwater table, indicating that the observed moisture accumulation was strictly the result of surface precipitation rather than subsurface intrusion.
+ASSESSMENT OF ENVIRONMENTAL IMPACT:
+The recorded meteorological parameters confirm the presence of a high-energy weather event capable of causing structural failure and the displacement of loose objects. While the synoptic data confirms the severity of the wind and precipitation, the specific aerodynamic load acting upon the exact coordinates of 91 SYN-Street-91 cannot be definitively isolated from the broader field data. The spatial variance inherent in localized convective storms implies that the vector forces acting on the outdoor installation at the reported address may have differed in magnitude from the nearest station. Consequently, the precise mechanism of damage—whether attributed primarily to direct wind force, kinetic energy transfer from displaced structural debris, or hydrostatic pressure—remains technically indeterminate based on the available atmospheric data alone.
+The environmental conditions described above constitute a valid meteorological hazard. The data supports the occurrence of a severe storm event at the location of interest, which serves as the designated causal context for the insured subject classified as Household contents (Storm).
+END OF REPORT
+NHMI TECHNICAL DIVISION

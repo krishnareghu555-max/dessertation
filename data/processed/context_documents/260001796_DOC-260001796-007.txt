@@ -1,0 +1,17 @@
+Invoice No. F260001796
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Solid oak dining chair set (four units) (Household contents): Material €461.82, Labor €180.50, Disposal €116.34  ... €758.66
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Mahogany chest of drawers (Household contents): Material €1,276.83, Labor €294.57, Disposal €107.34  ... €1,678.74
+  - Personal hardcover book collection (Household contents): Replacement item value  ... €138.53
+  - Cotton sateen bedding ensemble (Household contents): Material €1,325.57, Labor €341.50, Disposal €235.07  ... €1,902.14
+
+Subtotal: €4,828.07
+VAT 20%: €965.61
+Total: €5,793.68

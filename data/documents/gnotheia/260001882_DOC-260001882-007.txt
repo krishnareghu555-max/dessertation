@@ -1,0 +1,17 @@
+Invoice No. F260001882
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Furniture (Household contents): Replacement item value  ... €1,999.01
+  - Carpets (Household contents): Replacement item value  ... €2,909.81
+  - Clothing (Household contents): Replacement item value  ... €1,900.35
+  - Personal effects (Household contents): Replacement item value  ... €1,812.81
+  - Personal documents (Household contents): Replacement item value  ... €1,983.72
+
+Subtotal: €10,605.70
+VAT 20%: €2,121.14
+Total: €12,726.84

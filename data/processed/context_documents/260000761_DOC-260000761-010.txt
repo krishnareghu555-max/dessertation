@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000761
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Reinforced concrete load-bearing floor slab (Flat): Repair: materials €2,214.63, labor €4,016.51, disposal €1,268.86  --> €7,500.00
+  * Bonded anhydrite screed layer (Flat): Replacement item value  --> €4,950.00
+  * Mineral-based interior wall plaster (Flat): Repair: materials €1,841.10, labor €3,178.90, disposal €480.00  --> €5,500.00
+
+Assessed total: €17,950.00
+VAT 20%: €3,590.00
+Total assessed: €21,540.00

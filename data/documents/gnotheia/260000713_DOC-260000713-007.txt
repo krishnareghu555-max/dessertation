@@ -1,0 +1,17 @@
+Invoice No. F260000713
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Grey fabric three-seater sofa (Household contents): Material €2,403.84, Labor €501.64, Disposal €377.31  ... €3,282.79
+  - Beige wool blend area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton bed linen set (Household contents): Replacement item value  ... €761.96
+  - Solid oak dining chair (Household contents): Material €541.32, Labor €116.57, Disposal €72.85  ... €730.74
+  - Leather-bound family photo album (Household contents): Replacement item value  ... €146.90
+
+Subtotal: €5,272.39
+VAT 20%: €1,054.48
+Total: €6,326.87

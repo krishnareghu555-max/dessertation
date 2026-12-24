@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0816-SYN07-FLOOD
+DATE OF ISSUANCE: 2026-08-16
+REPORTING AUTHORITY: Department of Atmospheric Physics and Hydrology
+SUBJECT: Verification of Severe Convective Storm and Surface Water Inundation Event
+1. EVENT IDENTIFICATION
+This report serves as the official technical record of meteorological and hydrological conditions observed at the location of 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country, on the date of August 16, 2026. The event is classified as a localized severe convective storm resulting in flash flooding and surface water inundation.
+2. METEOROLOGICAL OBSERVATIONS
+Data collected from the nearest certified monitoring station, Station ID: SYN-MET-07-A, located within the immediate vicinity of the affected coordinates, indicates extreme atmospheric instability consistent with severe summer thunderstorm activity.
+Atmospheric parameters recorded between 12:00 and 16:00 hours (local time) included:
+- Precipitation Intensity: Peak hourly accumulation reached 68 millimeters (mm), with a maximum 15-minute burst of 32 mm. Total storm accumulation exceeded 95 mm.
+- Wind Speed: Sustained winds of 45 km/h with peak gusts recorded at 92 km/h from the southwest quadrant.
+- Temperature: Ambient air temperature peaked at 29.5°C prior to storm onset, providing significant thermal energy for convective development.
+- Barometric Pressure: Rapid pressure fall of 4.2 hPa observed within a two-hour window preceding the storm cell arrival.
+3. HYDROLOGICAL ASSESSMENT
+The intensity and duration of the precipitation event resulted in a critical hydrological response in the urban environment. Analysis of runoff coefficients and drainage capacity indicates that the precipitation rate significantly exceeded the infiltration capacity of the soil and the hydraulic capacity of local surface drainage infrastructure.
+Field assessments and remote sensing data confirm the presence of rapid surface runoff. The accumulation of water on impermeable surfaces created a hydraulic gradient sufficient to force water ingress into ground-level structures. Estimated water depth at the exterior perimeter of the subject property ranged between 0.35 meters and 0.50 meters. The mechanism of water entry is consistent with external surface water pressure overcoming standard building envelope resistance at drainage channels and window perimeters.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the quantitative data provided, the event is classified as a Category 2 Flash Flood Event driven by extreme convective rainfall. The meteorological conditions confirm that the water ingress was caused by external surface water accumulation resulting from torrential precipitation and subsequent rapid runoff.
+This report verifies that the physical conditions required for surface water flooding were present and active at the specified location and time. The data excludes mechanisms related to internal plumbing failure, groundwater seepage, or desiccation.
+Signed,
+Chief Hydrological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,17 @@
+Invoice No. F260000169
+Supplier: SYN-Contractor-61095
+Address: 156 SYN-Street-61095, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 061094
+Issue Date: 2026-02-23
+Due Date: 2026-03-09
+
+Items:
+  - Engineered Softwood Roof Truss Framework (Outbuilding): Replacement item value  ... €8,000.00
+  - Interlocking Fiberglass Asphalt Roof Shingles (Outbuilding): Replacement item value  ... €8,000.00
+  - Load-Bearing Red Brick Masonry Walls (Outbuilding): Material €929.49, Labor €1,751.47, Disposal €257.05  ... €2,938.01
+  - Reinforced Concrete Foundation Slab (Outbuilding): Material €367.60, Labor €693.38, Disposal €148.83  ... €1,209.81
+  - Galvanized Steel Roller-Shutter Door Mechanism (Outbuilding): Material €219.09, Labor €306.28, Disposal €74.63  ... €600.00
+
+Subtotal: €20,747.82
+VAT 20%: €4,149.56
+Total: €24,897.38

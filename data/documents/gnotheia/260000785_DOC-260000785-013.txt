@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000785
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Cast Iron Rainwater Guttering System (North Elevation) (House): Replacement item value  --> €7,040.00
+  * Rendered Brickwork Facade Panels (North Wall) (House): Repair: materials €452.59, labor €808.69, disposal €138.72  --> €1,400.00
+  * Hardwood Window Frame Surrounds (Living Room) (House): Repair: materials €475.94, labor €1,159.27, disposal €324.79  --> €1,960.00
+  * Clay Roof Ridge Tiles (Strike Point) (House): Replacement item value  --> €19,800.00
+  * External Timber Fascia Board (First Floor) (House): Repair: materials €3,422.14, labor €5,307.98, disposal €2,309.88  --> €11,040.00
+
+Assessed total: €41,240.00
+VAT 20%: €8,248.00
+Total assessed: €49,488.00

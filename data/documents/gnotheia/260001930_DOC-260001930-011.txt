@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001930
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Samsung QN65Q80C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,821.94
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Repair: materials €495.66, labor €120.91, disposal €123.42  --> €739.99
+  * Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Replacement item value  --> €2,376.57
+  * LG OLED55C2 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,504.78
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €615.85
+  * Bose QuietComfort Ultra Wireless Headphones (Electronic devices): Repair: materials €174.70, labor €54.03, disposal €21.27  --> €250.00
+
+Assessed total: €8,309.13
+VAT 20%: €1,661.83
+Total assessed: €9,970.96

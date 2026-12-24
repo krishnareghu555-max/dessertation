@@ -1,0 +1,18 @@
+Invoice No. F260001421
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €2,097.03, Labor €691.81, Disposal €137.87  ... €2,926.71
+  - High-back upholstered recliner chair (Household contents): Replacement item value  ... €1,963.52
+  - Woven natural-fibre area rug (Household contents): Material €252.69, Labor €50.21, Disposal €47.10  ... €350.00
+  - Glass-fronted corner display cabinet (Household contents): Material €74.72, Labor €20.10, Disposal €5.18  ... €100.00
+  - Cotton sateen bedding ensemble (Household contents): Replacement item value  ... €1,902.14
+  - Debris removal expenses (Debris removal expenses): Service: Material €58.84, Labor €137.11, Disposal €77.84  ... €273.79
+
+Subtotal: €7,516.16
+VAT 20%: €1,503.23
+Total: €9,019.39

@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-4
+- Policy ID: PZ-PBI-000000005
+- Claim ID: 260002304
+- Date of loss: 2026-08-30
+- Date reported: 2026-08-31
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+- Contact phone: SYN-Phone+884 07 000007
+- Contact IBAN: VLT00 0000 0000 0000 0000 08
+Damaged items
+- Main Consumer Unit Enclosure and Internal Busbar Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €950
+- Internal Copper Service Cabling Running Through Ground-Floor Walls (House / Overvoltage): REPAIR  Estimated cost: €10000
+- Primary Incoming Cable Termination Lugs at Meter Base (House / Overvoltage): REPAIR  Estimated cost: €9000
+- Earth Leakage Protection Switch Module Integrated into Consumer Unit (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- l-Conduit Protective Sheathing for Primary Feed Lines (House / Overvoltage): REPAIR  Estimated cost: €4800
+- Fixed Wall-Mounted Socket Faceplates in Hallway and Kitchen (House / Overvoltage): REPAIR  Estimated cost: €150
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Personal Details: My name is SYN-Given-4 SYN-Family-4, and I am the registered policyholder for policy number PZ-PBI-000000005. I am submitting claim number 260002304 concerning my residential property located at 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country. For all correspondence and settlement purposes, you may contact me at SYN-Phone+884 07 000007, and my designated bank account is IBAN VLT00 0000 0000 0000 0000 08.
+Incident Overview: On Sunday, 30 August 2026, during the late afternoon, a severe summer thunderstorm developed with heavy rainfall and frequent cloud-to-ground lightning strikes across the region. A direct lightning-induced power surge entered the local utility grid and propagated into my home’s electrical system. This event caused lightning overvoltage that damaged the main electrical entrance panel and distribution board. The property was fully occupied at the time, and I immediately arranged a professional assessment to evaluate the damage and prevent further deterioration of the fixed installation.
+Damage Description: The overvoltage event critically compromised the building’s fixed electrical infrastructure. In the utility corridor, the main consumer unit enclosure and internal busbar assembly were destroyed, with visible severe melting and charring on the terminal blocks. The earth leakage protection switch module integrated into that same consumer unit was short-circuited and destroyed, leaving its internal relay contacts fused together. At the external meter base, the primary incoming cable termination lugs exhibit distinct arc-flash scorching and physical deformation. Within the ground-floor interior walls, the internal copper service cabling is short-circuited, with insulation jackets blistered and partially melted from internal arcing. Additionally, the rigid l-conduit protective sheathing embedded in the ceiling voids above the consumer unit is heat-damaged, thermally warped, and discolored. Finally, several fixed wall-mounted socket faceplates in the hallway and kitchen are surge-damaged, showing burn marks and corrosion on their rear contact assemblies. No other structural elements, movable contents, or external features were damaged.
+Declarations: I confirm that I am the legal owner of this residential building and that it is used exclusively for its intended residential purpose as stated in the policy. There have been no material increases in risk, no changes to the property’s use, and no periods of long-term unoccupancy. Immediate mitigating action was taken by arranging a professional assessment to limit further damage. I fully allow inspection of the premises and have preserved all damaged items and provided photographic documentation before undertaking any permanent repairs. This claim relates strictly to the structural and fixed-installation damage caused by the lightning overvoltage event described above.

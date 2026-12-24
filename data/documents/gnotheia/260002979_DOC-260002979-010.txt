@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002979
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Steel roof support column (rear extension) (House): Replacement item value  --> €19,500.00
+  * Clay roof tiles (Section 4B, approx 50 units) (House): Repair: materials €4,919.73, labor €12,207.41, disposal €2,372.86  --> €19,500.00
+  * Load-bearing rear brick wall segment (House): Repair: materials €2,205.67, labor €4,883.47, disposal €2,110.86  --> €9,200.00
+  * Timber roof rafter pair (connected to failed column) (House): Replacement item value  --> €18,800.00
+  * Plasterboard ceiling panel (upper hallway) (House): Repair: materials €440.12, labor €633.94, disposal €325.94  --> €1,400.00
+
+Assessed total: €68,400.00
+VAT 20%: €13,680.00
+Total assessed: €82,080.00

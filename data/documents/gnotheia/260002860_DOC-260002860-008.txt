@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-HAIL-2026-0728-003
+REPORT DATE: 2026-07-28
+EVENT DATE: 2026-07-28
+MONITORING STATION ID: SYN-MET-03-A (SYN-City-03 Regional Node)
+SUBJECT LOCATION: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+METEOROLOGICAL SUMMARY:
+On 2026-07-28, between 14:30 and 16:15 local time, Station SYN-MET-03-A recorded the passage of a highly unstable supercell thunderstorm complex directly over the subject coordinates. Atmospheric conditions were characterized by elevated convective available potential energy (CAPE > 3,500 J/kg) and strong vertical wind shear, resulting in severe localized precipitation and intense hail generation. The event is classified as a violent convective storm with high kinetic impact potential.
+MEASUREMENT DATA:
+- Maximum Hailstone Diameter: 48 mm ± 2 mm (consistent with golf-ball scale).
+- Hail Accumulation Depth: 12 cm within a 20-minute window.
+- Peak Wind Gust: 92 km/h (NW quadrant).
+- Precipitation Intensity: 42 mm in 30 minutes (cumulative 58 mm).
+- Barometric Pressure Drop: 9.2 hPa over 45 minutes.
+- Ambient Temperature: 29°C pre-event; 18°C post-event.
+- Lightning Strike Density: 145 strikes per square kilometer within 5 km radius.
+SEVERITY CLASSIFICATION:
+Based on the National Hail Severity Index (NHSI), this event is categorized as Level 4 (Severe). This classification indicates a high probability of structural compromise to exposed architectural elements, including ventilation systems, ridge tiling, and metal fixtures. The kinetic energy transfer from hailstones exceeding 40 mm in diameter is sufficient to cause catastrophic failure of brittle materials (ceramic, clay, glass) and deformation of thin-gauge metals.
+HYDROLOGICAL ASSESSMENT:
+Groundwater monitoring wells at the SYN-MET-03-A node recorded stable water tables with no anomalous rise during the event period. Surface runoff was attributed exclusively to convective rainfall intensity. No fluvial flooding or subsurface inundation was detected. The primary damage mechanism is confirmed as direct atmospheric kinetic impact (hail) rather than hydrostatic pressure or water ingress.
+VERIFICATION STATEMENT:
+The recorded meteorological parameters confirm the presence of severe hail and high-velocity wind gusts at the subject coordinates on the specified date. The observed conditions are physically consistent with the reported pattern of structural damage to roof-mounted ventilation units and ridge components.
+AUTHORIZED BY:
+Dr. L. Kováčik
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

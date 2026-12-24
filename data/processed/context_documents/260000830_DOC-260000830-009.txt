@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2025-12-03-KRP27-001
+Issue Date: 2025-12-03
+1. EVENT IDENTIFICATION
+Date of Observation: 2025-12-03
+Reporting Interval: 13:00–19:00 Local Time
+Primary Location: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Monitoring Station: SYN-WS-03-KRP (Automated Surface Observing Network)
+2. SYNOPTIC OVERVIEW
+A severe winter storm system traversed the KRP-27 sector, characterized by a strong temperature gradient and high atmospheric moisture content. The interaction between a cold polar air mass and a moist southerly flow generated intense solid precipitation events. Barometric pressure trends indicated rapid cyclogenesis, driving sustained wind fields and heavy precipitation accumulation across the monitored region.
+3. MEASUREMENT DATA
+The following meteorological parameters were recorded at the primary monitoring station during the critical event window:
+- Ambient Temperature: Sustained average of -6.1°C (minimum -8.4°C, maximum -4.2°C).
+- Precipitation Intensity: Peak rate of 34.2 mm/hour recorded at 15:12.
+- Total Solid Accumulation: 175 cm of wet snowfall within 5.5 hours.
+- Snow Density: Measured at 298 kg/m³, indicating high-moisture content and significant mass per unit volume.
+- Wind Conditions: Sustained northwest flow at 46 km/h with gusts reaching 74 km/h, creating dynamic lateral and asymmetric loading forces.
+- Relative Humidity: Consistently above 94% during precipitation phases.
+- Visibility: Reduced to less than 40 meters during peak accumulation intervals.
+4. TECHNICAL ASSESSMENT
+The recorded data confirms an extreme snow load event. The combination of high precipitation intensity, elevated snow density, and sustained sub-zero thermal conditions created exceptional vertical stress on overhead architectural surfaces. The high density of the wet snow significantly increased the gravitational load beyond typical seasonal averages. Persistent freezing temperatures prevented natural drainage or runoff, forcing complete retention of accumulated mass on horizontal and sloped surfaces. Wind-driven drift patterns further concentrated mass on specific structural zones, exacerbating localized stress points. The physical conditions align with parameters known to induce structural failure in light-frame overhead supports due to excessive weight of solid precipitation.
+5. SEVERITY CLASSIFICATION
+Based on the aggregated meteorological data and physical impact parameters:
+- Severity Level: Category IV – Extreme Snow Load Hazard
+- Official Determination: The primary mechanism of physical stress was confirmed as the weight of accumulated wet snow. No evidence of surface water inundation, groundwater rise, or fluvial flooding was recorded. Conditions strictly reflect atmospheric precipitation loading.
+END OF REPORT
+National Hydrometeorological Institute (NHMI)
+SYN-City-03, KRP-27 01, SYN-Country

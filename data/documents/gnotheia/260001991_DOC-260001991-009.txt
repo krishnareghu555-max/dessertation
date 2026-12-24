@@ -1,0 +1,16 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL HYDROMETEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Date: 2026-08-02
+Event Date: 2026-08-02
+Reference Location: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Primary Monitoring Station ID: SYN-MET-04-ALPHA
+Secondary Radar Node: SYN-RAD-SOUTH-09
+METEOROLOGICAL CONDITIONS:
+On the afternoon of August 2, 2026, a high-intensity localized convective storm system developed over the SYN-City-04 administrative zone. The event was characterized by extreme atmospheric instability, with a rapid barometric pressure decline of 14 hPa recorded within a 60-minute window between 13:45 and 14:45 local time. Doppler radar analysis indicated a maximum reflectivity of 58 dBZ, corresponding to severe precipitation bands. Peak rainfall intensity at the reference station reached 52 mm per hour between 14:20 and 14:50, with a cumulative three-hour total of 94 mm. Associated microburst activity generated peak wind gusts of 105 km/h from the southwest quadrant. Ambient air temperature decreased by 7°C during the active phase due to evaporative cooling and cold pool advection.
+HYDROLOGICAL ASSESSMENT AND STRUCTURAL IMPACT:
+The extreme precipitation rate significantly exceeded the local soil infiltration capacity and municipal drainage design thresholds, triggering immediate surface runoff generation and flash flooding. Hydrological modeling based on site topography and runoff coefficients confirms rapid water accumulation in the immediate vicinity of the reported structure. The flood event caused acute inundation of the House’s foundational perimeter. Surface water levels rose rapidly, reaching a measured depth of 0.9 meters against the exterior foundation walls and basement access points.
+The hydrostatic pressure exerted by the accumulated floodwater resulted in mechanical stress on the House’s structural envelope. Water ingress was confirmed through subsurface drainage pathways and foundation joints, leading to saturation of the ground floor concrete slab and basement exterior. Groundwater piezometric readings at adjacent monitoring wells remained stable below the structural foundation level, confirming that the inundation source was exclusively surface-derived storm runoff rather than subsurface aquifer rise. The hydraulic gradient analysis indicates that the rapid rise in external water levels created a positive differential pressure against the foundation slab, forcing water migration through drainage interfaces. This hydrodynamic mechanism is consistent with standard flash flood loading patterns. No secondary meteorological factors, such as desiccation, biological rot, or prolonged drought, contributed to the structural compromise during the reporting period.
+SEVERITY CLASSIFICATION:
+Event Severity: EXTREME (Category 4)
+Hazard Type: Flash Flood / Convective Storm
+Conclusion: NHMI technical assessment confirms that the structural impact to the House was directly caused by acute floodwater inundation resulting from the severe thunderstorm event on 2026-08-02.

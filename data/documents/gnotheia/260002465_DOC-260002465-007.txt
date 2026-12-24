@@ -1,0 +1,16 @@
+Invoice No. F260002465
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Double-glazed rear kitchen window unit (House): Replacement item value  ... €2,000.00
+  - Terracotta clay roof tiling (House): Material €2,630.20, Labor €4,848.76, Disposal €2,037.42  ... €9,516.38
+  - uPVC rainwater guttering system (House): Material €2,434.40, Labor €3,287.99, Disposal €997.33  ... €6,719.72
+  - Composite front entrance door (House): Material €500.67, Labor €738.30, Disposal €261.03  ... €1,500.00
+
+Subtotal: €19,736.10
+VAT 20%: €3,947.22
+Total: €23,683.32

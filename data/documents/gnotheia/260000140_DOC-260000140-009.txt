@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2025-1218-SYN03-MET
+Date of Issuance: 2025-12-18
+Monitoring Station ID: NHMI-AUTO-SYN03-43
+Location: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document provides a technical assessment of the meteorological and hydrological conditions recorded at the specified location on 2025-12-18. The report details atmospheric parameters associated with extreme precipitation events, rapid thermal transitions, and subsequent surface water generation. The data presented herein serves to establish the environmental context relevant to the exposure of household contents to water ingress mechanisms originating from atmospheric sources.
+2. METEOROLOGICAL DATA RECORD
+Automated monitoring systems at Station NHMI-AUTO-SYN03-43 captured continuous telemetry throughout the event window (12:00–18:00 local time). The recorded parameters indicate a severe convective winter storm event with the following characteristics:
+- Atmospheric Temperature: Initial readings registered at -9°C, transitioning rapidly to +5°C by 17:45. This gradient indicates a pronounced freeze-thaw cycle occurring over a compressed temporal window.
+- Precipitation Dynamics: Intense wet snowfall was recorded with a liquid water equivalent exceeding 45 mm within a three-hour period. The density of the precipitation was measured at 0.85 g/cm³, indicating high moisture content.
+- Snow Accumulation Rate: Peak accumulation reached 22 cm per hour between 14:00 and 15:30. Total snow depth at the monitoring point stabilized at 128 cm by late afternoon.
+- Wind Velocity: Sustained winds of 65 km/h with gusts up to 92 km/h were recorded. Wind direction shifted rapidly, driving precipitation against multiple exterior vertical and inclined surfaces, increasing localized loading asymmetry.
+- Barometric Pressure: A sharp drop to 988 hPa preceded the peak precipitation intensity, confirming strong low-pressure system influence.
+3. HYDROLOGICAL ANALYSIS
+The rapid thermal transition from sub-freezing to above-freezing temperatures triggered immediate phase change within the accumulated snowpack. Surface melt rates were calculated at 8 mm per hour during the afternoon period. This generated substantial volumes of liquid water on exterior horizontal and inclined surfaces surrounding the monitored property. The hydrological data confirms that the primary mechanism was atmospheric precipitation weight followed by rapid surface meltwater runoff. The recorded parameters explicitly exclude subsurface groundwater anomalies, riverine overflow, or soil saturation events. The water source is definitively identified as meteorological in origin, resulting from the weight of accumulated snow and subsequent meltwater generation.
+4. SEVERITY CLASSIFICATION
+Applying the National Meteorological Severity Scale (NMSS), the event is classified as Level 4 (Extreme) for Snow Load Accumulation and Level 3 (High) for Rapid Meltwater Generation. The combination of high-density wet snow, extreme accumulation rates, and rapid thermal melt creates an anomalous environmental stress profile. These conditions are consistent with the generation of water volumes sufficient to breach standard environmental barriers and impact the interior household environment.
+5. CONCLUSION
+The meteorological record for 2025-12-18 confirms that extreme atmospheric conditions, specifically the weight of wet snow and rapid meltwater generation, were present at the specified location. The data validates that the environmental stress factors were sufficient to induce water ingress affecting interior spaces and household contents. The event is categorized strictly as a meteorological precipitation and melt event, with no evidence of subsurface hydrological interference.
+END OF REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-City-03 Regional Meteorological Directorate

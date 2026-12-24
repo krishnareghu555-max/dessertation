@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-16-SYN-07-WIND
+DATE OF ISSUE: 2026-07-16
+SUBJECT: Severe Convective Storm Event Analysis
+1. EVENT SUMMARY
+This technical report documents the atmospheric conditions observed on 2026-07-16 within the administrative district of SYN-City-07. Data was aggregated from the primary monitoring station located proximate to the coordinates corresponding to 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country. The observations confirm the occurrence of a high-intensity severe summer thunderstorm during the late afternoon period, characterized by rapid barometric fluctuations, heavy precipitation, and extreme wind shear.
+2. METEOROLOGICAL OBSERVATIONS
+Station ID: STN-SYN-07-27
+Monitoring Period: 14:00 – 18:30 Local Time
+Atmospheric Pressure:
+A significant drop in surface pressure was recorded as a deepening low-pressure trough traversed the region. Minimum sea-level pressure reached 992 hPa at 16:15, indicating a highly unstable atmospheric profile conducive to the strong vertical development of cumulonimbus clouds.
+Wind Velocity and Gusts:
+Anemometric data confirms sustained mean wind speeds of 62 km/h from the West-Southwest. Crucially, peak gust velocities were recorded at 98.4 km/h at 16:42. These transient wind bursts significantly exceeded the standard threshold for severe convective events in the region. The wind profile exhibited high turbulence intensity, creating substantial aerodynamic loading on vertical surfaces and temporary structures.
+Precipitation:
+Radar reflectivity and local rain gauge data indicate a total accumulation of 42 mm over a two-hour window. Rainfall intensity peaked at 28 mm/hour between 16:00 and 16:30, coinciding with the maximum wind gusts.
+Electrical Activity:
+The local lightning detection network registered 14 ground strikes within a 5-kilometer radius of the reporting location between 15:45 and 17:00, confirming the presence of intense intra-cloud and cloud-to-ground discharge activity associated with the storm cell.
+3. SEVERITY CLASSIFICATION
+Based on the recorded parameters, specifically the peak gust velocity exceeding 90 km/h and the associated convective energy, this event is classified under the NHMI Severe Weather Scale as Category 3 (High Impact). The meteorological conditions present at the time were sufficient to generate extreme dynamic forces capable of destabilizing lightweight temporary constructions and unsecured external fixtures.
+END OF REPORT

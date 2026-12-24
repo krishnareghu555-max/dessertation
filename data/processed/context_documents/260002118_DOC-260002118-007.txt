@@ -1,0 +1,16 @@
+Invoice No. F260002118
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - dark green velvet three-seat sofa (Household contents): Material €2,672.94, Labor €618.46, Disposal €208.60  ... €3,500.00
+  - natural jute woven area rug (Household contents): Replacement item value  ... €350.00
+  - solid oak four-drawer chest of drawers (Household contents): Material €1,120.89, Labor €461.14, Disposal €85.70  ... €1,667.73
+  - cream cotton linen dining curtains (Household contents): Material €268.74, Labor €57.80, Disposal €23.46  ... €350.00
+
+Subtotal: €5,867.73
+VAT 20%: €1,173.55
+Total: €7,041.28

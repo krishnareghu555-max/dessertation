@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001608
+Assessor: SYN-Inspector-87993
+Address: 81 SYN-Street-87993, SYN-City-03, KRP-47 01, SYN-Country
+Property Address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 92 087992
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Modern Grey Fabric 3-Seater Sofa (Household contents): Replacement item value  --> €4,413.15
+  * Solid Oak Coffee Table (Household contents): Repair: materials €1,648.06, labor €350.44, disposal €457.74  --> €2,456.24
+  * LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  --> €1,880.51
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Repair: materials €388.68, labor €104.26, disposal €90.05  --> €582.99
+  * Emergency Debris Clearance and Site Demolition Services (Debris removal expenses): Service: materials €93.58, labor €158.58, disposal €113.40  --> €365.56
+
+Assessed total: €9,698.45
+VAT 20%: €1,939.69
+Total assessed: €11,638.14

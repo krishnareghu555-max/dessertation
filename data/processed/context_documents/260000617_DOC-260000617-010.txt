@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000617
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,087.40, labor €418.13, disposal €206.61  --> €1,712.14
+  * Sony Bravia KD-65X90J 65-inch 4K LED Television (Electronic devices): Replacement item value  --> €944.16
+  * Apple MacBook Pro 16-inch M2 Model A2780 (Electronic devices): Repair: materials €1,183.10, labor €202.36, disposal €227.56  --> €1,613.02
+  * Samsung Galaxy Tab S9 Ultra 14.6-inch Android Tablet (Electronic devices): Replacement item value  --> €1,118.63
+
+Assessed total: €5,387.95
+VAT 20%: €1,077.59
+Total assessed: €6,465.54

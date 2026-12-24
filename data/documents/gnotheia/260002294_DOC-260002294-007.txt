@@ -1,0 +1,17 @@
+Invoice No. F260002294
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Large translucent plastic storage container (Household contents): Material €1,522.03, Labor €229.95, Disposal €224.99  ... €1,976.97
+  - Corrugated cardboard document box (Household contents): Replacement item value  ... €150.00
+  - Solid wood utility workbench (Household contents): Material €536.08, Labor €156.14, Disposal €36.83  ... €729.05
+  - Bundle of woven wool blankets (Household contents): Material €216.17, Labor €82.27, Disposal €51.56  ... €350.00
+  - Galvanized steel manual tool chest (Household contents): Material €459.92, Labor €115.67, Disposal €79.94  ... €655.53
+
+Subtotal: €3,861.55
+VAT 20%: €772.31
+Total: €4,633.86

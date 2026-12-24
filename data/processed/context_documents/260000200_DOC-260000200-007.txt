@@ -1,0 +1,13 @@
+Invoice No. F260000200
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Samsung Galaxy S24 Ultra Smartphone damage (Electronic devices): Material €726.77, Labor €142.91, Disposal €44.49  ... €914.17
+
+Subtotal: €914.17
+VAT 20%: €182.83
+Total: €1,097.00

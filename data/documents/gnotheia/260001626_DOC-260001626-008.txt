@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001626
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Dark grey upholstered 3-seat fabric sofa (Household contents): Repair: materials €2,331.51, labor €621.37, disposal €498.35  --> €3,451.23
+  * Large hand-woven wool area rug (Household contents): Repair: materials €218.09, labor €31.72, disposal €75.69  --> €325.50
+  * Solid oak freestanding bookcase (Household contents): Repair: materials €1,005.92, labor €390.36, disposal €101.62  --> €1,497.90
+  * White Egyptian cotton bedding set (Household contents): Replacement item value  --> €703.54
+  * Tan leather armchair (Household contents): Repair: materials €117.95, labor €41.89, disposal €44.16  --> €204.00
+
+Assessed total: €6,182.17
+VAT 20%: €1,236.43
+Total assessed: €7,418.60

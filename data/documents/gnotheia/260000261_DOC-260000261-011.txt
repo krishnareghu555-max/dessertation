@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000261
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Red brick load-bearing rear exterior wall (House): Repair: materials €3,200.20, labor €4,049.62, disposal €2,350.18  --> €9,600.00
+  * White uPVC double-glazed ground floor patio door (House): Replacement item value  --> €1,400.00
+  * Cream-colored timber-framed first-floor bedroom window (House): Repair: materials €742.23, labor €966.37, disposal €191.40  --> €1,900.00
+  * Terracotta clay roof tile run along rear ridge (House): Repair: materials €1,335.31, labor €2,348.91, disposal €386.18  --> €4,070.40
+  * Painted plasterboard interior partition wall (House): Repair: materials €1,289.74, labor €2,160.31, disposal €346.82  --> €3,796.87
+
+Assessed total: €20,767.27
+VAT 20%: €4,153.45
+Total assessed: €24,920.72

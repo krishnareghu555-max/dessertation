@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-18-0042
+Date of Issue: 2026-07-18
+Event Date: 2026-07-18
+Reporting Authority: Division of Convective Storm Analysis
+Monitoring Station ID: SYN-MS-0042-LTC
+Geolocation Coordinates: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with High-Density Cloud-to-Ground Discharge
+METEOROLOGICAL SUMMARY:
+On the afternoon of 2026-07-18, monitoring station SYN-MS-0042-LTC recorded the rapid development of a localized severe thunderstorm cell over the specified coordinates. The event was characterized by intense convective uplift, rapid barometric pressure depression, and sustained high-frequency electrostatic discharge. Atmospheric conditions met the criteria for a Level 4 Severe Weather Event according to the SYN-National Storm Severity Scale.
+RECORDING DATA AND MEASUREMENTS:
+- Peak Wind Gust Velocity: 94 km/h (Northwest quadrant)
+- Maximum Precipitation Intensity: 45 mm/hour
+- Total Accumulated Precipitation (Event Window): 38 mm
+- Lightning Activity: 152 cloud-to-ground (CG) strikes detected within a 5-kilometer radius; 11 high-amplitude return strokes recorded within 500 meters of the reporting coordinates.
+- Barometric Pressure Drop: 9 hPa recorded over a 40-minute interval.
+- Ambient Temperature: Pre-frontal 34°C; Post-frontal 23°C.
+- Atmospheric Ionization: Peak electric field strength reached 480 V/m prior to discharge events.
+TECHNICAL ASSESSMENT:
+The recorded lightning strike density and peak electric field intensities significantly exceed regional baseline safety thresholds for unshielded electrical infrastructure. The observed high-amplitude cloud-to-ground discharges are meteorologically consistent with the generation of transient overvoltage events in external utility distribution networks. The rapid pressure drop and convective intensity indicate a mature storm cell capable of inducing substantial electromagnetic interference (EMI) in connected grid systems. These atmospheric parameters confirm the presence of extreme electrical stressors originating from the external environment.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that the meteorological conditions recorded on 2026-07-18 at the specified location constitute a severe thunderstorm event with high-frequency lightning activity. These conditions are technically consistent with external electrical surge generation capable of penetrating standard residential utility entry points. This report serves as the official technical verification of the atmospheric hazard parameters.
+Authorized Signature:
+Dr. L. K. Voss
+Chief Meteorologist, Convective Analysis Division
+National Hydrometeorological Institute (NHMI)

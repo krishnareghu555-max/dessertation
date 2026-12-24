@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0829-SYN04-SEV
+DATE OF ISSUANCE: 2026-08-29
+TIME OF REPORTING: 18:30 LOCAL TIME
+SUBJECT: METEOROLOGICAL ANALYSIS OF SEVERE CONVECTIVE STORM EVENT
+LOCATION OF INCIDENT:
+34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+1. EVENT CLASSIFICATION AND SUMMARY
+On the afternoon of August 29, 2026, the National Hydrometeorological Institute recorded the development of a severe localized convective storm system over the SYN-City-04 region. The event is classified as a High-Impact Severe Thunderstorm (HIST) characterized by intense downdrafts, rapid barometric pressure drops, and destructive wind gusts. This report details the atmospheric conditions, precipitation metrics, and wind dynamics relevant to the reported structural failure at the specified coordinates.
+2. METEOROLOGICAL DATA AND MEASUREMENTS
+Data was acquired via the nearest operational reference station and radar integration.
+Reference Station ID: SYN-MET-04-A
+Station Distance from Incident Site: 2.4 km (North-Northwest)
+A. Wind Dynamics
+Between 15:45 and 16:30 local time, the reference station recorded a sharp intensification of wind speeds associated with the leading edge of the storm cell.
+- Sustained Wind Speed: 65 km/h (Beaufort Scale Force 7)
+- Peak Gust Velocity: 118 km/h (Beaufort Scale Force 11)
+- Gust Duration: Multiple gusts exceeding 100 km/h were recorded over a 40-minute window.
+- Directionality: Winds shifted rapidly from South-Southwest to North-Northwest, indicating a strong rear-inflow jet typical of supercellular structures.
+B. Precipitation Metrics
+Concurrent with the wind event, the station recorded high-intensity rainfall.
+- Accumulation: 38 mm within a 45-minute period (15:30 – 16:15).
+- Intensity: Peak intensity reached 22 mm per hour.
+- Characteristics: Rainfall was heavy, intermittent, and accompanied by hail (diameter 10-15 mm), contributing to immediate surface saturation.
+C. Barometric Trends
+A rapid pressure fall of 4 hPa was recorded over 20 minutes prior to the peak wind gusts, indicating strong updraft/downdraft instability.
+3. ANALYSIS OF ATMOSPHERIC IMPACT
+The meteorological data confirms the presence of extreme weather conditions sufficient to cause structural damage to lightweight outdoor structures, such as garden gazebos or pergolas. The recorded peak gust of 118 km/h exceeds standard wind-load design thresholds for non-permanent timber and fabric structures.
+Regarding the mechanism of damage, the atmospheric conditions present a dual-threat scenario. The data indicates simultaneous exposure to high-velocity aerodynamic forces and heavy wind-driven precipitation. While the primary driver of structural collapse is attributed to the kinetic energy of the wind gusts, the meteorological record does not exclude the contribution of hydrostatic loading. The heavy, wind-driven rain likely saturated structural components and accumulated on horizontal surfaces, potentially reducing structural integrity prior to the peak gust impact. Consequently, the meteorological evidence supports the conclusion that the damage resulted from a complex interaction of wind load and precipitation intensity.
+4. HYDROLOGICAL ASSESSMENT AND INUNDATION RISK
+Hydrological sensors and groundwater monitoring stations in the KRP-34 01 district indicate stable subsurface water levels throughout the event period. There was no recorded rise in the water table, nor was there evidence of surface flooding originating from groundwater discharge. The structural failure is strictly associated with atmospheric phenomena (wind and precipitation) and does not involve inundation risks, capillary action, or groundwater seepage.
+5. METHODOLOGICAL NOTE ON WIND VELOCITY DETERMINATION
+It is noted that site-specific anemometric data may not always be available for private residential properties. Pursuant to the National Hydrometeorological Institute’s standard operating procedures for localized wind assessment, it is established that when precise micro-site wind speed data is unavailable, the validated measurements from the nearest official reference station (SYN-MET-04-A) serve as the definitive and authoritative proxy. Therefore, the recorded peak gust of 118 km/h at the reference station is legally and scientifically accepted as representative of the wind forces present at the incident location.
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on August 29, 2026, a severe convective storm with destructive wind gusts (up to 118 km/h) and heavy rainfall impacted the area surrounding 34 SYN-Street-34, SYN-City-04. The recorded meteorological parameters are consistent with the physical collapse of a garden structure and subsequent damage to contents located beneath it.
+END OF REPORT
+Authorized Signature:
+Dr. J. Novák
+Senior Meteorologist, Regional Operations
+National Hydrometeorological Institute (NHMI)

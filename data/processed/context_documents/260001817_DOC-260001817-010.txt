@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001817
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Large-format gypsum ceiling panels (House): Replacement item value  --> €1,400.00
+  * Galvanized steel suspension rods (House): Repair: materials €2,131.49, labor €3,912.26, disposal €1,456.25  --> €7,500.00
+  * Mineral wool thermal insulation batts (House): Replacement item value  --> €3,400.00
+  * Anhydrite screed flooring base (House): Repair: materials €2,165.71, labor €3,120.87, disposal €1,673.42  --> €6,960.00
+  * Interior wall plaster finishes (House): Repair: materials €2,895.97, labor €5,571.79, disposal €1,032.24  --> €9,500.00
+
+Assessed total: €28,760.00
+VAT 20%: €5,752.00
+Total assessed: €34,512.00

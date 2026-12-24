@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002317
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Terracotta Roof Tiling (Ridge and Slope) (House): Replacement item value  --> €19,200.00
+  * Softwood Structural Roof Rafters (House): Repair: materials €6,226.86, labor €9,035.06, disposal €3,938.08  --> €19,200.00
+  * Plasterboard Ceiling Lining (House): Repair: materials €2,205.72, labor €5,076.96, disposal €2,217.32  --> €9,500.00
+  * Oak Internal Door Frame (House): Repair: materials €408.47, labor €698.29, disposal €288.24  --> €1,395.00
+  * Fixed Copper Electrical Wiring (House): Replacement item value  --> €720.00
+
+Assessed total: €50,015.00
+VAT 20%: €10,003.00
+Total assessed: €60,018.00

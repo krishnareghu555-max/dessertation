@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-15
+- Claim ID: 260002715
+- Date of loss: 2026-08-15
+- Date reported: 2026-08-16
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to House
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+- Contact phone: SYN-Phone+884 18 000018
+- Contact IBAN: VLT00 0000 0000 0000 0000 19
+Damaged items
+- Main electrical distribution board (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Internal copper wiring cables (House / Overvoltage): REPAIR  Estimated cost: €750
+- Standard white plastic wall socket outlets (House / Overvoltage): REPAIR  Estimated cost: €70
+- Circuit breaker panel cover (House / Overvoltage): REPAIR  Estimated cost: €900
+- Protective wiring conduit pipes (House / Overvoltage): REPAIR  Estimated cost: €500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Date of Loss: 2026-08-15
+Cause of Loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+Location: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Contact Phone: SYN-Phone+884 18 000018
+Contact IBAN: VLT00 0000 0000 0000 0000 19
+Description of Damage: Hallway main distribution board destroyed; living room internal copper wiring short-circuited; kitchen wall sockets melted; hallway breaker panel cover cracked; ceiling void conduit pipes deformed. Immediate mitigation: disconnected power, arranged inspection.
+Declarations: I confirm the building/residential premises are owned by me. The location is used for residential purposes. No material increase in risk, change of use, or long-term unoccupancy occurred. Immediate mitigating action was taken. I allow inspection and preserved damaged items with photos.

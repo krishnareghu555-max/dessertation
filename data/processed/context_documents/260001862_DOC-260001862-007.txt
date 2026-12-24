@@ -1,0 +1,17 @@
+Invoice No. F260001862
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Internal partition wall separating kitchen and hallway (Flat): Material €2,096.07, Labor €3,053.55, Disposal €850.38  ... €6,000.00
+  - Bathroom ceiling panel system (Flat): Replacement item value  ... €1,500.00
+  - Hallway ceramic floor tiling (Flat): Replacement item value  ... €6,494.74
+  - Living room aluminum window frame assembly (Flat): Replacement item value  ... €1,200.00
+  - Internal wooden door to storage closet (Flat): Material €220.35, Labor €483.50, Disposal €96.15  ... €800.00
+
+Subtotal: €15,994.74
+VAT 20%: €3,198.95
+Total: €19,193.69

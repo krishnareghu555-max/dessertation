@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0810-SYN01
+Monitoring Station: SYN-STM-01
+Event Date: 2026-08-10
+Location: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Between 13:00 and 16:00 local time, Station SYN-STM-01 recorded a severe convective storm system. Peak wind gusts reached 85 km/h. Total precipitation measured at 42 mm within a three-hour interval. The national lightning detection network registered 127 cloud-to-ground strikes within a five-kilometer radius of the reporting coordinates, with peak charge density exceeding 250 Coulombs.
+Severity Classification: Severe Thunderstorm with High Lightning Risk (Category 4). Atmospheric electric field sensors detected transient intensities consistent with near-field lightning attachment.
+Conclusion: Meteorological data confirms an intense localized thunderstorm with significant lightning activity and high precipitation rates affecting the specified coordinates on the reported date.

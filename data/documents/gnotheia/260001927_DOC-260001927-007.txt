@@ -1,0 +1,17 @@
+Invoice No. F260001927
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Solid mahogany four-poster bed frame (Household contents): Material €1,619.26, Labor €576.44, Disposal €229.42  ... €2,425.12
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Velvet-upholstered two-seater sofa (Household contents): Material €2,554.91, Labor €778.13, Disposal €166.96  ... €3,500.00
+  - Large ceramic decorative floor vase (Household contents): Replacement item value  ... €9,881.96
+  - Solid oak dining table with six matching chairs (Household contents): Material €1,622.97, Labor €684.19, Disposal €192.84  ... €2,500.00
+
+Subtotal: €18,657.08
+VAT 20%: €3,731.42
+Total: €22,388.50

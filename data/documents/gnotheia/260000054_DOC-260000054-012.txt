@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000054
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Sony Bravia XR-65A80L 65-inch OLED Television (Electronic devices): Replacement item value  --> €2,771.26
+  * Denon AVR-X3800H Home Theater Receiver (Electronic devices): Repair: materials €1,364.75, labor €185.52, disposal €170.66  --> €1,720.93
+  * Apple MacBook Pro 16-inch M3 Max Laptop (Electronic devices): Replacement item value  --> €2,135.00
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Repair: materials €404.70, labor €56.69, disposal €42.59  --> €503.98
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  --> €739.99
+  * Household contents (Household contents): Repair: materials €1,108.16, labor €243.93, disposal €71.69  --> €1,423.78
+
+Assessed total: €11,049.80
+VAT 20%: €2,209.96
+Total assessed: €13,259.76

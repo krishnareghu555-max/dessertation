@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000084
+Assessor: SYN-Inspector-16263
+Address: 279 SYN-Street-16263, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 62 016262
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Solid wood dining table (Household contents): Repair: materials €919.57, labor €107.42, disposal €77.46  --> €1,104.45
+  * Upholstered fabric armchair (Household contents): Repair: materials €302.45, labor €66.89, disposal €50.69  --> €420.03
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Repair: materials €636.10, labor €52.42, disposal €69.66  --> €758.18
+  * Apple MacBook Pro 14-inch M3 (Electronic devices): Replacement item value  --> €2,313.01
+
+Assessed total: €6,060.47
+VAT 20%: €1,212.09
+Total assessed: €7,272.56

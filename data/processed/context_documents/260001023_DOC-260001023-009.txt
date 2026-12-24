@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001023
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Gypsum Board Ceiling Assembly (Flat): Replacement item value  --> €5,700.00
+  * Masonry Interior Partition Walls (Flat): Repair: materials €1,401.11, labor €3,797.58, disposal €301.31  --> €5,500.00
+  * Timber Floor Joist Structure (Flat): Replacement item value  --> €7,920.00
+  * Hardwood Floor Paneling (Flat): Replacement item value  --> €7,280.00
+  * Aluminum Window Frames and Double-Glazed Units (Flat): Replacement item value  --> €1,100.00
+  * Solid Wood Internal Doors and Frames (Flat): Repair: materials €208.72, labor €482.10, disposal €59.18  --> €750.00
+  * Built-In Sanitary Fixtures and Drainage Pipes (Flat): Replacement item value  --> €270.00
+
+Assessed total: €28,520.00
+VAT 20%: €5,704.00
+Total assessed: €34,224.00

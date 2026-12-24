@@ -1,0 +1,18 @@
+Invoice No. F260002181
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Solid oak dining sideboard (Household contents): Material €1,289.76, Labor €315.19, Disposal €90.82  ... €1,695.77
+  - Woven wool area rug (Household contents): Material €254.23, Labor €79.56, Disposal €16.21  ... €350.00
+  - Linen drapery panels (Household contents): Replacement item value  ... €1,915.44
+  - Ceramic decorative floor vase (Household contents): Material €3,045.53, Labor €1,076.93, Disposal €450.37  ... €4,572.83
+  - Upholstered fabric armchair (Household contents): Material €840.08, Labor €176.01, Disposal €227.45  ... €1,243.54
+  - Wooden bookshelf unit (Household contents): Material €414.46, Labor €160.23, Disposal €74.52  ... €649.21
+
+Subtotal: €10,426.79
+VAT 20%: €2,085.36
+Total: €12,512.15

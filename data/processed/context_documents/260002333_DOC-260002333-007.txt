@@ -1,0 +1,17 @@
+Invoice No. F260002333
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Hand-blown cobalt blue glass vase (Household contents): Replacement item value  ... €100.00
+  - Clear glass rectangular serving tray (Household contents): Material €73.74, Labor €17.94, Disposal €8.32  ... €100.00
+  - Set of four tempered glass storage jars (Household contents): Material €76.05, Labor €18.28, Disposal €5.67  ... €100.00
+  - Blown-glass decorative candle holder (Household contents): Replacement item value  ... €100.00
+  - Oval glass-front display panel (Household contents): Material €66.65, Labor €25.36, Disposal €7.99  ... €100.00
+
+Subtotal: €500.00
+VAT 20%: €100.00
+Total: €600.00

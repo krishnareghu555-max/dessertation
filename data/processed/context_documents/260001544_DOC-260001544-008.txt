@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-14-SYN07-MET
+DATE OF ISSUE: 2026-08-14
+TIME OF ISSUE: 16:30 LOCAL TIME
+SUBJECT: Verification of Severe Convective Weather Conditions
+LOCATION OF RECORD:
+47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe localized convective storm event over the administrative district of SYN-City-07 on 14 August 2026. This report provides a technical assessment of the atmospheric parameters, precipitation intensity, and hail characteristics recorded by the nearest operational monitoring station during the incident window.
+2. MONITORING STATION DATA
+Primary Data Source: Automated Surface Observing System (ASOS) – Station ID: SYN-07-AUTO-01
+Grid Coordinates: 48.12N, 17.55E
+Elevation: 245m ASL
+RECORDED PARAMETERS (14 AUGUST 2026):
+- Event Onset: 13:12 Local Time
+- Event Termination: 14:05 Local Time
+- Maximum Wind Gust: 114 km/h (recorded at 13:48)
+- Mean Wind Speed (10-min): 42 km/h
+- Total Precipitation: 34.6 mm
+- Peak Intensity: 22.0 mm per hour (13:45–13:55)
+- Atmospheric Pressure: Minimum of 1002 hPa (13:50)
+- Temperature: 24°C dropping to 18°C post-storm
+3. HAIL CHARACTERISTICS
+Visual confirmation and radar reflectivity analysis (Level 2 Data) indicate the presence of significant hail within the storm cell affecting the specified coordinates.
+- Estimated Maximum Hail Diameter: 35mm – 40mm
+- Hail Duration: Approximately 18 minutes (13:40 – 13:58)
+- Impact Potential: High kinetic energy consistent with damage to standard roofing materials.
+4. ATMOSPHERIC CLASSIFICATION
+The meteorological conditions on 14 August 2026 were characterized by high convective available potential energy (CAPE > 2500 J/kg) and strong vertical wind shear. These parameters facilitated the development of a supercell thunderstorm capable of producing large hail and damaging wind gusts. The event is classified under the NHMI Severe Weather Scale as a "Severe Thunderstorm with Large Hail" (Category 3).
+5. CONCLUSION
+The technical data recorded by Station SYN-07-AUTO-01 verifies that the location at 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country was subjected to an intense convective weather event on the date specified. The recorded parameters, specifically hail diameter and wind velocity, are consistent with the physical conditions required to inflict impact damage on exposed building structures.
+This report constitutes a technical record of the atmospheric environment and does not constitute an assessment of structural liability or property valuation.
+AUTHORIZED SIGNATORY:
+Dr. L. Novák
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-07-12-SYN10-001
+REPORT DATE: 2026-07-12
+MONITORING STATION: NHMI-SYN-10-001 (Primary Convective & Lightning Node)
+GEOGRAPHIC SECTOR: SYN-City-10 Regional Network
+REPORTED LOCATION: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+EVENT CLASSIFICATION: SEVERE CONVECTIVE THUNDERSTORM WITH DIRECT LIGHTNING IMPACT
+SEVERITY LEVEL: 4 (EXTREME ELECTRICAL ACTIVITY)
+METEOROLOGICAL DATA SUMMARY:
+On July 12, 2026, between 16:15 and 17:45 Local Standard Time (LST), a high-intensity convective system developed over the SYN-City-10 sector. Automated monitoring networks recorded the following atmospheric parameters at the specified coordinates during the event window:
+- Peak Wind Gust: 94 km/h (North-Northwest quadrant)
+- Precipitation Intensity: 28.5 mm per hour (convective rainfall)
+- Atmospheric Pressure: Rapid decline from 1012 hPa to 1004 hPa preceding frontal passage
+- Convective Available Potential Energy (CAPE): 2,850 J/kg (indicating strong vertical updrafts)
+- Radar Reflectivity: > 65 dBZ at the storm core altitude (12,000 ft MSL)
+- Lightning Activity Density: 152 cloud-to-ground (CG) strikes per km² per hour
+- Strike Current Estimation: Primary discharge channel recorded peak current exceeding 35 kA
+TECHNICAL ASSESSMENT:
+Telemetry from the Lightning Mapping Array (LMA) and localized electromagnetic sensors confirms a direct cloud-to-ground electrical discharge terminating at surface coordinates corresponding to the reported location. The storm cell exhibited a classic mature cumulonimbus lifecycle with a well-defined updraft/downdraft structure. Continuous data from the NHMI-SYN-10-001 node confirms that the electrical breakdown occurred within a localized radius of 50 meters from the monitoring coordinates, eliminating the possibility of remote induction or secondary voltage effects.
+The discharge trajectory indicates a vertical leader attachment to an elevated structure, consistent with a direct lightning strike mechanism. The rapid dissipation of the electrical charge into the ground structure was recorded via localized voltage spike sensors, corroborating the direct impact classification. Hydrological monitoring at the site detected no anomalous groundwater rise, flash flooding, or subsurface water intrusion during the event window. The meteorological record isolates the causal factor to extreme convective electrical activity. The observed conditions satisfy the criteria for a severe thunderstorm event with direct lightning termination, providing definitive atmospheric verification of the reported incident parameters.
+AUTHORIZED BY:
+Dr. SYN-Meteorologist
+Head of Convective Operations Division
+National Hydrometeorological Institute (NHMI), SYN-Country

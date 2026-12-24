@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL TECHNICAL WEATHER ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0715-LT-001
+DATE OF ISSUE: 2026-07-15
+SUBJECT: Meteorological Analysis of Convective Event and Electrical Discharge
+1. EVENT IDENTIFICATION AND LOCATION
+This report documents the atmospheric conditions and electrical activity recorded on the date of July 15, 2026. The specific area of interest corresponds to the reporting coordinates located at:
+50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country.
+The assessment is based on data retrieved from the nearest automated meteorological station (ID: SYN-STN-10-01) and the National Lightning Detection Network (NLDN).
+2. METEOROLOGICAL CONDITIONS
+During the late evening hours of the specified date, the region experienced a severe convective weather system. The thermodynamic profile of the atmosphere indicated extreme instability, characterized by a steep vertical temperature lapse rate and elevated Convective Available Potential Energy (CAPE) values exceeding 3500 J/kg.
+At the time of the reported incident (approximately 20:40 - 21:00 local time), Station SYN-STN-10-01 recorded the following peak parameters:
+- Wind Speed (Gusts): 96 km/h from the Southwest quadrant.
+- Barometric Pressure: 994 hPa (rapidly falling trend observed).
+- Precipitation Intensity: 42 mm within a 60-minute window.
+- Relative Humidity: 94%.
+These measurements confirm the presence of a mature, high-intensity thunderstorm cell capable of producing severe wind gusts and heavy precipitation.
+3. ELECTRICAL ACTIVITY AND LIGHTNING CLASSIFICATION
+The NLDN logged a high density of intra-cloud and cloud-to-ground (CG) discharges within the vicinity of the reporting location. Crucially, the detection array confirmed a direct Cloud-to-Ground (CG) lightning strike occurring at the specific coordinates associated with the address cited above.
+The strike is classified as a primary electrical discharge originating from the storm base. The return stroke current magnitude was consistent with high-energy thermodynamic instability events. The spatial data confirms the strike point was at ground level, directly impacting the specific location reported.
+4. SEVERITY CLASSIFICATION AND IMPACT POTENTIAL
+Based on the recorded wind speeds, pressure drop, and the confirmed direct CG discharge, this event is classified under the National Hazard Scale as:
+SEVERITY LEVEL 4: SEVERE THUNDERSTORM WITH DIRECT LIGHTNING HAZARD.
+The intensity of the recorded atmospheric discharge indicates a high potential for significant localized thermal and kinetic energy transfer upon impact with surface-level objects. The meteorological data supports the occurrence of a direct lightning strike event at the specified location on the date of July 15, 2026.
+END OF REPORT

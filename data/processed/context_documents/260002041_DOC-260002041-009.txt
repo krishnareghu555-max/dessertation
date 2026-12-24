@@ -1,0 +1,40 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-41
+- Policy ID: PZ-PHI-000000042
+- Claim ID: 260002041
+- Date of loss: 2026-08-05
+- Date reported: 2026-08-08
+- Risk: Fire
+- Cause of loss: Repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment
+- Contact address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+- Contact phone: SYN-Phone+884 44 000044
+- Contact IBAN: VLT00 0000 0000 0000 0000 45
+Damaged items
+- Household contents (Household contents / Fire): REPAIR  Estimated cost:
+- Samsung QN65Q80C 65-inch Neo QLED Smart Television (Electronic devices / Fire): REPLACEMENT  Estimated cost: €4000
+- Dell OptiPlex 7090 Micro Desktop Computer (Electronic devices / Fire): REPAIR  Estimated cost: €1700
+- Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices / Fire): REPLACEMENT  Estimated cost: €550
+- LG WM4000HVA Front-Load Washer-Dryer Combination Appliance (Electronic devices / Fire): REPAIR  Estimated cost: €850
+- Whirlpool WMT841CS 80 cm Wide Counter-Depth French Door Refrigerator (Electronic devices / Fire): REPAIR  Estimated cost: €600
+Incident details
+- Property occupied: True
+- Mitigation: Secured the property against further damage
+Claimant narrative
+My name is SYN-Given-15 SYN-Family-41, and I am the policyholder associated with Policy ID PZ-PHI-000000042. I am submitting this notification regarding a loss event that occurred at my residence on the evening of Wednesday, August 5, 2026, which I reported on August 8, 2026, under Claim ID 260002041. My contact address is 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country, and I can be reached at SYN-Phone+884 44 000044. For any settlement payments, please utilize the IBAN VLT00 0000 0000 0000 0000 45.
+The incident unfolded during a period of intense summer heat, with clear skies and temperatures reaching approximately 34 degrees Celsius. Around 19:30 local time, the regional electrical grid became unstable due to isolated dry thunderstorms, leading to a series of repeated power outages. When the power was restored, it was accompanied by violent restart surges. The specific cause of the loss is that these repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment. This failure triggered a cascading overvoltage event throughout the low-voltage distribution network of my home, causing immediate thermal runaway in connected electronic devices and appliances.
+A licensed building electrician, Mr. Klaus Reinhardt (license EL-2847-KRP), inspected the property and verified the presence of persistent overvoltage signatures and arc-fault residues on the main consumer unit. He confirmed that the damage originated from these surge events rather than an external fire source. Consequently, several electronic devices and household contents suffered severe fire and heat damage.
+In the living room, my Samsung QN65Q80C 65-inch Neo QLED Smart Television, positioned inside the entertainment cabinet, was burned and destroyed. It exhibited severe thermal degradation, including melted polycarbonate rear housing panels and visibly charred ventilation louvers. The internal mainboard was completely destroyed, with carbonization extending across the printed circuit traces near the AC power inlet.
+In my home office, the Dell OptiPlex 7090 Micro Desktop Computer on my workstation was burned and heavily damaged. The lower steel chassis surfaces sustained extensive scorching, and the aluminum heatsink fins were warped. The switching power supply failed catastrophically, with a cracked outer shell revealing internally fused copper windings and melted solder joints.
+In the family lounge, my Sony PlayStation 5 Disc Edition Gaming Console, resting on the media shelf, was heat-damaged and destroyed. The white ABS plastic side panels showed pronounced melting, and the USB-C and HDMI port housings were blackened. The liquid-metal-cooled processor module suffered irreversible thermal breakdown, resulting in total operational loss.
+In the ground-floor utility cupboard, the LG WM4000HVA Front-Load Washer-Dryer Combination Appliance was burned and heavily damaged. The capacitive touch-control interface suffered blistering of the glass overlay, and the driver circuit boards behind the display were exposed and fused. Additionally, the silicone door-seal gasket melted due to prolonged overheating following the initial voltage spike.
+In the kitchen, the Whirlpool WMT841CS 80 cm Wide Counter-Depth French Door Refrigerator, standing against the wall, was burned and moderately damaged. There was severe charring around the rear-mounted condenser fan compartment, and the refrigerant-line fittings were swollen and ruptured. The thermostat-sensor module was completely blackened, indicating failure from sustained overcurrent conditions.
+Furthermore, general household contents throughout the affected areas were moderately damaged by the fire and smoke infiltration. I have taken immediate mitigating action to secure the property against further damage and have preserved the damaged items for inspection.
+Declarations:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001543
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-07-22
+
+Damage assessment:
+  * Serie 6 Compact Washer-Dryer (Household contents): Repair: materials €873.30, labor €276.23, disposal €15.69  --> €1,165.22
+  * Sony Bravia KD-65X90K 65-inch LED Smart Television (Electronic devices): Replacement item value  --> €749.00
+  * Apple MacBook Pro 14-inch Laptop (M3 Pro Chip) (Electronic devices): Replacement item value  --> €2,679.87
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,286.42, labor €392.90, disposal €75.54  --> €1,754.86
+  * LG OLED55C3 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,928.32
+  * Canon EOS R6 Mark II Mirrorless Camera Body (Electronic devices): Repair: materials €1,013.50, labor €264.37, disposal €153.72  --> €1,431.59
+  * Professional Post-Fire Smoke Decontamination Service (Cleaning and drying property expenses): Service: materials €210.65, labor €705.99, disposal €215.59  --> €1,132.23
+
+Assessed total: €10,841.09
+VAT 20%: €2,168.22
+Total assessed: €13,009.31

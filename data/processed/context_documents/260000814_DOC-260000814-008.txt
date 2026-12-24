@@ -1,0 +1,18 @@
+Invoice No. F260000814
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - House (House): Replacement item value  ... €8,000.00
+  - Heavy-gauge steel roller shutter guide rail assembly (Outbuilding): Replacement item value  ... €4,000.00
+  - Reinforced external security door hinge set (Outbuilding): Replacement item value  ... €600.00
+  - Exterior masonry brickwork panel (Outbuilding): Replacement item value  ... €1,500.00
+  - Internal concrete load-bearing column base finish (Outbuilding): Replacement item value  ... €1,133.46
+  - Steel security ventilation grille (Outbuilding): Replacement item value  ... €1,000.00
+
+Subtotal: €16,233.46
+VAT 20%: €3,246.69
+Total: €19,480.15

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002152
+Assessor: SYN-Inspector-74689
+Address: 763 SYN-Street-74689, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 88 074688
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Main Ridge Roof Tiling (House): Replacement item value  --> €17,000.00
+  * External l Guttering System (House): Repair: materials €2,484.33, labor €5,057.49, disposal €138.18  --> €7,680.00
+  * Northern Façia Boarding (House): Replacement item value  --> €7,200.00
+  * External Wall Rendering (House): Repair: materials €2,480.12, labor €5,658.57, disposal €1,661.31  --> €9,800.00
+  * First Floor Window Assemblies (House): Replacement item value  --> €1,980.00
+
+Assessed total: €43,660.00
+VAT 20%: €8,732.00
+Total assessed: €52,392.00

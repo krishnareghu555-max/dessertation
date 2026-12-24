@@ -1,0 +1,18 @@
+Invoice No. F260002730
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Three-seater charcoal grey microfiber sofa (Household contents): Material €2,874.34, Labor €862.30, Disposal €211.68  ... €3,948.32
+  - Solid oak rectangular dining table (Household contents): Material €1,880.72, Labor €312.64, Disposal €125.18  ... €2,318.54
+  - Set of four upholstered dining chairs with beige linen seats (Household contents): Material €581.07, Labor €173.18, Disposal €45.13  ... €799.38
+  - Queen-size white cotton percale sheet set (Household contents): Material €137.75, Labor €28.58, Disposal €33.67  ... €200.00
+  - Hardcover leather-bound reference book collection (ten volumes) (Household contents): Replacement item value  ... €140.64
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €243.23, Labor €376.22, Disposal €207.53  ... €826.98
+
+Subtotal: €8,233.86
+VAT 20%: €1,646.77
+Total: €9,880.63

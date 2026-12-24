@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0715-003
+Date of Issue: 2026-07-15
+EVENT IDENTIFICATION
+Event Type: Severe Convective Storm with Localized Surface Water Accumulation
+Date of Occurrence: 2026-07-15
+Active Period: 14:30 – 17:45 SYN Local Time
+Affected Location: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+MONITORING INFRASTRUCTURE
+Primary Reference Station: SYN-STN-KRP07-03 (Urban Microclimate Node)
+Secondary Validation: SYN-RADAR-SECTOR-04 (Doppler Weather Radar)
+Data Verification: Automated telemetry cross-referenced with localized gauge proxies. All readings fall within calibrated operational parameters and have been validated by senior analysts.
+METEOROLOGICAL MEASUREMENTS
+The event was characterized by a high-intensity convective cell with rapid onset and slow translational velocity. Recorded parameters at the primary reference station include:
+- Peak 1-Hour Rainfall Intensity: 48 mm/hr
+- Total Accumulated Precipitation (Event Duration): 64 mm
+- Maximum Instantaneous Wind Gust: 72 km/h (Direction: 225° SW)
+- Sustained Wind Speed (10-Minute Average): 45 km/h
+- Barometric Pressure Drop: 16 hPa over 90-minute window
+- Lightning Activity Density: 14 strikes/km² within 5 km radius
+- Radar Reflectivity Peak: 55 dBZ (indicating heavy precipitation core)
+HYDROLOGICAL IMPACT ASSESSMENT
+Analysis of local precipitation intensity relative to ground permeability indicates immediate saturation of surface soils. Antecedent soil moisture index was recorded at 78% (Near Saturation) prior to event onset, significantly reducing infiltration potential. The rapid precipitation rate exceeded local infiltration capacity, resulting in significant overland flow generation.
+- Surface Water Depth at Property Perimeter: Estimated 18–28 cm based on localized topographic modeling.
+- Ingress Classification: Non-fluvial surface water accumulation.
+- Impact Zone: Ground-level elevation consistent with the exterior thresholds of the monitored structure at 73 SYN-Street-73.
+- Flow Dynamics: Unidirectional surface runoff converging at the lowest elevation points of the immediate property footprint.
+SEVERITY CLASSIFICATION
+- Meteorological Severity: CODE RED (Severe Thunderstorm with Torrential Rainfall)
+- Hydrological Severity: LEVEL 2 (Localized Surface Ponding with Property-Level Ingress)
+- Event Designation: Convective Flash Flood Event
+TECHNICAL CONCLUSION
+The recorded meteorological parameters confirm a severe localized storm event producing torrential rainfall and high-velocity winds. The hydrological data indicates that surface water accumulation at the specified coordinates was a direct physical consequence of the measured precipitation intensity, duration, and antecedent soil conditions. The conditions observed are consistent with external surface water ingress at ground level. This report serves as the definitive technical record of the atmospheric and hydrological conditions present at the time of the event.
+Authorized Signature:
+Dr. J. SYN-Voráč
+Senior Hydro-Meteorological Analyst
+National Hydrometeorological Institute (NHMI)

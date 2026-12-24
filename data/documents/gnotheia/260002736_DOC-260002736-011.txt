@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002736
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Rendered South-Facing Exterior Wall Section (House): Repair: materials €2,320.47, labor €5,184.91, disposal €1,994.62  --> €9,500.00
+  * Painted Timber Front Entrance Door Assembly (House): Repair: materials €419.46, labor €835.30, disposal €145.24  --> €1,400.00
+  * Brickwork Side Elevation Panel (House): Repair: materials €363.89, labor €717.82, disposal €193.29  --> €1,275.00
+  * Aluminum Composite Cladding Strip (House): Repair: materials €1,875.32, labor €4,462.05, disposal €529.35  --> €6,866.72
+  * External Wooden Fascia Board Run (House): Repair: materials €2,108.39, labor €3,930.29, disposal €1,461.32  --> €7,500.00
+
+Assessed total: €26,541.72
+VAT 20%: €5,308.34
+Total assessed: €31,850.06

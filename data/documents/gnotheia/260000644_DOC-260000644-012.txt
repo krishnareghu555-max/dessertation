@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000644
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Built-in wooden upper kitchen cabinet run (House): Repair: materials €5,202.82, labor €10,064.07, disposal €4,333.11  --> €19,600.00
+  * Plaster wall finish behind cooker (House): Repair: materials €3,571.70, labor €4,778.65, disposal €1,549.65  --> €9,900.00
+  * Suspended ceiling panel assembly (House): Repair: materials €420.61, labor €818.55, disposal €160.84  --> €1,400.00
+  * Ceramic tiled splashback panel (House): Repair: materials €434.97, labor €679.14, disposal €285.89  --> €1,400.00
+  * Painted interior door casing (House): Repair: materials €512.11, labor €691.84, disposal €196.05  --> €1,400.00
+
+Assessed total: €33,700.00
+VAT 20%: €6,740.00
+Total assessed: €40,440.00

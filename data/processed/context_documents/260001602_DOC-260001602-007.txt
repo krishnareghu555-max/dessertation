@@ -1,0 +1,13 @@
+Invoice No. F260001602
+Supplier: SYN-Contractor-66679
+Address: 745 SYN-Street-66679, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 78 066678
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - bathroom and personal care items (Household contents): Material €1,206.02, Labor €448.50, Disposal €239.28  ... €1,893.80
+
+Subtotal: €1,893.80
+VAT 20%: €378.76
+Total: €2,272.56

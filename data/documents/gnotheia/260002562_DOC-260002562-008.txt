@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002562
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * South-Facing External Load-Bearing Wall (House): Repair: materials €2,781.74, labor €5,005.55, disposal €1,612.71  --> €9,400.00
+  * Double-Glazed Aluminum Casement Window Unit (House): Replacement item value  --> €1,980.00
+  * Reinforced Concrete Foundation Perimeter Beam (House): Repair: materials €2,339.91, labor €4,526.91, disposal €893.18  --> €7,760.00
+  * External Weatherproof Render Coating (House): Repair: materials €2,430.35, labor €4,075.05, disposal €934.60  --> €7,440.00
+  * Perimeter Subsurface Drainage Pipe (House): Replacement item value  --> €356.00
+
+Assessed total: €26,936.00
+VAT 20%: €5,387.20
+Total assessed: €32,323.20

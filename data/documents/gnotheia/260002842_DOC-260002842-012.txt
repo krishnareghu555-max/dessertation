@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002842
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Brick chimney stack masonry (House): Repair: materials €2,684.05, labor €4,018.72, disposal €797.23  --> €7,500.00
+  * Clay roof tiling (House): Replacement item value  --> €19,500.00
+  * Softwood ceiling joists (House): Replacement item value  --> €8,800.00
+  * Gypsum plasterboard partition wall (House): Repair: materials €3,136.80, labor €4,840.81, disposal €1,522.39  --> €9,500.00
+  * Solid oak internal door frame (House): Repair: materials €315.54, labor €729.07, disposal €260.39  --> €1,305.00
+
+Assessed total: €46,605.00
+VAT 20%: €9,321.00
+Total assessed: €55,926.00

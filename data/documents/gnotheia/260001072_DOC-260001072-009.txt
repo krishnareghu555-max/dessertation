@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001072
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Solid oak coffee table (Household contents): Repair: materials €1,654.94, labor €301.16, disposal €500.14  --> €2,456.24
+  * Heavy cotton drapes (Household contents): Repair: materials €339.97, labor €102.18, disposal €22.50  --> €464.65
+  * Ceramic decorative vase set (Household contents): Replacement item value  --> €10,040.46
+  * Upholstered armchair (Household contents): Repair: materials €1,093.87, labor €492.11, disposal €270.24  --> €1,856.22
+  * Wool area rug (Household contents): Repair: materials €194.74, labor €91.44, disposal €21.82  --> €308.00
+
+Assessed total: €15,125.57
+VAT 20%: €3,025.11
+Total assessed: €18,150.68

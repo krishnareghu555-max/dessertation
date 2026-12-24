@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0817-SYN05-ATM
+DATE OF ISSUE: 2026-08-17
+OBSERVATION PERIOD: 2026-08-17 11:00 – 17:30 LOCAL TIME
+LOCATION: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-CITY05-CENTRAL (ID: 44291)
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm (SCS) with High-Intensity Precipitation Phase (HIPP)
+METEOROLOGICAL DATA SUMMARY:
+Analysis of synoptic charts, automated surface observing systems (ASOS), and Doppler radar reflectivity confirms the development of a localized severe convective cell over the designated coordinates on the afternoon of 2026-08-17.
+PRECIPITATION METRICS:
+- Total Accumulated Rainfall: 72.8 mm recorded within a 4-hour window.
+- Peak Intensity Rate: 48.3 mm per hour observed at 13:45 local time.
+- Duration of High-Intensity Phase (>15 mm/hr): 2 hours and 40 minutes.
+- Vertical Precipitation Flux: Sustained downward water load exceeding regional design standards for external building envelopes.
+ATMOSPHERIC DYNAMICS:
+- Wind Speeds: Sustained winds averaged 34 km/h from the southwest sector. Peak gust velocity reached 78 km/h at 14:10, coinciding with the leading edge of the precipitation core.
+- Barometric Pressure: Rapid pressure depression observed, falling from 1011 hPa at 10:00 to 996 hPa at 12:30, indicating strong convective instability.
+- Thermodynamic Indices: Pre-storm Convective Available Potential Energy (CAPE) measured at 1,850 J/kg. Lifted Index (LI) reached -7.2, confirming extreme atmospheric instability conducive to prolonged heavy downpour.
+- Radar Reflectivity: Maximum reflectivity values (Z) peaked at 58 dBZ over the target location, indicative of large raindrop diameters and high liquid water content.
+HYDROLOGICAL IMPACT ASSESSMENT:
+Surface moisture monitoring indicates rapid soil saturation. Field capacity thresholds were exceeded at approximately 13:00. The continuous vertical precipitation rate significantly surpassed standard subsurface infiltration capacity for the local soil profile. This resulted in immediate surface ponding and high hydrostatic pressure against vertical external surfaces. The meteorological conditions created a sustained environment of high external moisture loading, consistent with mechanisms driving rapid water ingress through porous or degraded external facades.
+CONCLUSION:
+The National Hydrometeorological Institute confirms the occurrence of a severe convective weather event characterized by prolonged high-intensity rainfall, strong gust fronts, and critical surface saturation at the specified location on 2026-08-17. The atmospheric data aligns with a high-volume precipitation event capable of overwhelming standard external drainage and facade resistance parameters.
+END OF REPORT

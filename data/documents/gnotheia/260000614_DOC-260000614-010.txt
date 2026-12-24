@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Identifier: NHMI-2026-0707-KRP15-SYN07
+Date of Issue: 2026-07-07
+REPORTING COORDINATES: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN07-KRP15 (Automated Surface Observing System)
+OBSERVATION WINDOW: 12:00 – 17:00 LOCAL TIME
+METEOROLOGICAL SUMMARY:
+During the afternoon of 2026-07-07, the KRP-15 administrative sector experienced the rapid development and passage of a severe localized convective storm system. Synoptic analysis indicates high atmospheric instability, with convective available potential energy (CAPE) exceeding 2,800 J/kg and vertical wind shear greater than 20 knots. These conditions fostered intense updrafts and strong charge separation within the cumulonimbus structure.
+RECORDED MEASUREMENTS:
+- Precipitation: Cumulative rainfall of 52.3 mm recorded over a 110-minute interval. Peak intensity reached 38 mm/hr between 13:50 and 14:20.
+- Wind Dynamics: Sustained surface winds of 48 km/h with maximum gusts of 102 km/h recorded at 14:05.
+- Lightning Activity: The integrated lightning detection network registered 214 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reporting coordinates. Peak current amplitudes exceeded 115 kiloamperes. Multiple high-energy strikes directly impacted regional high-voltage transmission infrastructure and overhead distribution lines.
+- Atmospheric Pressure: A sharp barometric drop from 1,019 hPa to 1,003 hPa was observed within 90 minutes, confirming strong convective dynamics.
+- Electric Field Intensity: Localized atmospheric electric field strength peaked at 14 kV/m immediately preceding major discharge events.
+SEVERITY CLASSIFICATION:
+Event classified as SEVERE SUMMER THUNDERSTORM (Level 4) with EXTREME LIGHTNING DENSITY and HIGH SURGE INDUCTION POTENTIAL. The measured parameters confirm a high-energy electrical discharge environment. The proximity of multiple high-amplitude cloud-to-ground strikes to local utility infrastructure is consistent with the physical mechanisms required to generate transient overvoltages and electromagnetic surges within connected low-voltage residential electrical networks.
+CONCLUSION:
+NHMI certifies that the meteorological conditions recorded on 2026-07-07 at the specified coordinates constitute a severe convective event with extreme lightning activity. The data confirms the presence of environmental factors capable of inducing significant electrical transients in nearby infrastructure. No anomalous hydrological inundation or groundwater rise was detected at this station during the observation period.
+Dr. E. Novák
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

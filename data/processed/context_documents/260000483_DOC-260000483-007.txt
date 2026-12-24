@@ -1,0 +1,17 @@
+Invoice No. F260000483
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Load-bearing masonry wall (House): Material €3,746.57, Labor €4,374.55, Disposal €1,878.88  ... €10,000.00
+  - Reinforced concrete foundation slab (House): Material €2,407.45, Labor €4,687.02, Disposal €905.53  ... €8,000.00
+  - Structural steel I-beam (House): Replacement item value  ... €8,000.00
+  - Timber roof rafter assembly (House): Replacement item value  ... €20,000.00
+  - Plaster interior partition wall (House): Material €1,685.25, Labor €4,026.76, Disposal €1,557.97  ... €7,269.98
+
+Subtotal: €53,269.98
+VAT 20%: €10,654.00
+Total: €63,923.98

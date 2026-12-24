@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0808-SYN06
+DATE OF ISSUE: 2026-08-08
+LOCATION OF RECORD: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+SUBJECT: SEVERE CONVECTIVE STORM AND LOCALIZED EXTREME PRECIPITATION ANALYSIS
+EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe convective weather event over the specified coordinates on the afternoon of August 8, 2026. This report details the meteorological parameters, hydrological impact, and severity classification based on data collected from the regional monitoring network. The recorded conditions are consistent with atmospheric precipitation events capable of inducing hydraulic overload in standard drainage infrastructure.
+METEOROLOGICAL OBSERVATIONS
+Primary Data Source: Station ID SYN-MET-06 (Regional Convective Monitor)
+Observation Window: 13:00 to 16:30 (Local Time)
+On the date in question, a rapidly developing supercell thunderstorm traversed the SYN-City-06 sector. The NHMI Doppler radar network recorded a peak reflectivity of 58 dBZ, indicating extremely heavy precipitation cores directly over the incident location.
+Quantitative Measurements:
+- Total Accumulated Precipitation: 74.2 mm within a 110-minute period.
+- Peak Intensity: 48.6 mm per hour, recorded at 14:52.
+- Wind Conditions: Sustained winds of 32 km/h with peak gusts reaching 81 km/h from the southwest quadrant.
+- Barometric Pressure: Rapid drop of 5.1 hPa observed between 13:15 and 14:30, indicative of intense convective instability.
+- Ambient Temperature: Decreased from 29.4°C to 21.1°C during the active precipitation phase.
+HYDROLOGICAL IMPACT ASSESSMENT
+The precipitation intensity significantly exceeded the standard design discharge capacity for typical residential roof catchment systems and localized surface drainage in the region. Hydrological modeling confirms that rainfall rates exceeding 40 mm/hr generate immediate surface saturation and rapid volume accumulation in roof valleys and gutter networks.
+Under these conditions, the hydraulic load on catchment structures increases exponentially. When combined with localized wind-driven rain, the probability of overflow at structural junctions, seams, or degraded containment points rises sharply. The observed meteorological parameters confirm a scenario where atmospheric water volume would overwhelm standard drainage retention, resulting in water ingress through compromised exterior barriers.
+SEVERITY CLASSIFICATION
+Event Type: Severe Thunderstorm with Extreme Localized Rainfall
+Classification: Category 3 (High Impact)
+Risk Profile: Structural Water Ingress / Hydraulic Overload
+CONCLUSION
+The NHMI confirms that on August 8, 2026, an extreme atmospheric precipitation event occurred at the specified location. The recorded precipitation rates and wind velocities were sufficient to cause hydraulic failure in standard drainage components. The physical mechanism of the event is consistent with atmospheric precipitation overwhelming localized containment systems, leading to water ingress.
+[OFFICIAL SEAL OF THE NATIONAL HYDROMETEOROLOGICAL INSTITUTE]
+Chief Meteorologist
+Department of Convective Storm Analysis

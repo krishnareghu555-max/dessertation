@@ -1,0 +1,21 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-70
+- Policy ID: PZ-PBI-000000071
+- Claim ID: 260001370
+- Date of loss: 2026-08-24
+- Date reported: 2026-08-25
+- Risk: Waterleakage
+- Cause of loss: Overflow from a bathtub caused water damage
+- Loss summary: Damage to Flat
+- Damage description: Overflow from a bathtub caused water damage
+- Contact address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+- Contact phone: SYN-Phone+884 73 000073
+- Contact IBAN: VLT00 0000 0000 0000 0000 74
+Damaged items
+- Door frames (Flat / Waterleakage): REPAIR  Estimated cost: €700
+Incident details
+- Property occupied: True
+- Mitigation: Stopped the source of the leak and contained the spreading water
+Claimant narrative
+On Monday, August 24, 2026, during the late afternoon, I experienced a sudden water leakage incident at my Flat located at 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country. The property was occupied at the time. An overflow from the bathtub in the bathroom caused water damage to the Flat. It was a clear summer day with high ambient temperatures. The water spread rapidly, saturating the floor and affecting the interior structure of the Flat. I took immediate mitigating action by stopping the source of the leak and containing the spreading water to prevent further damage. I am submitting this claim for the damage sustained by the Flat resulting from this overflow event.

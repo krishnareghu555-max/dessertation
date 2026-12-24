@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000375
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Ceramic Mosaic Wall Tiling System (House): Repair: materials €2,270.41, labor €6,450.67, disposal €378.92  --> €9,100.00
+  * Cementitious Tile Adhesive Bedding Layer (House): Replacement item value  --> €7,500.00
+  * Polymer-Modified Waterproofing Membrane (House): Repair: materials €1,728.51, labor €4,440.72, disposal €1,330.77  --> €7,500.00
+  * Epoxy Grout Joint Network (House): Repair: materials €2,344.37, labor €4,075.08, disposal €1,080.55  --> €7,500.00
+  * Moisture-Resistant Gypsum Backing Boards (House): Repair: materials €912.95, labor €1,086.02, disposal €456.09  --> €2,455.06
+
+Assessed total: €34,055.06
+VAT 20%: €6,811.01
+Total assessed: €40,866.07

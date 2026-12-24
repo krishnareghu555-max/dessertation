@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001323
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Polished black granite kitchen worktop (House): Repair: materials €5,422.94, labor €10,465.41, disposal €357.66  --> €16,246.01
+  * White glazed ceramic tile splashback (House): Replacement item value  --> €7,500.00
+  * Solid oak kitchen base cabinet carcass (House): Repair: materials €4,763.77, labor €6,609.89, disposal €709.67  --> €12,083.33
+  * Porcelain stoneware kitchen floor tiling (House): Repair: materials €1,040.13, labor €2,162.93, disposal €644.99  --> €3,848.05
+  * Emulsion painted plaster kitchen wall (House): Repair: materials €1,859.42, labor €3,143.74, disposal €980.36  --> €5,983.52
+
+Assessed total: €45,660.91
+VAT 20%: €9,132.18
+Total assessed: €54,793.09

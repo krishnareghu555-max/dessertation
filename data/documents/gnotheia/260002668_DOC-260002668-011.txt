@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002668
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Ground Floor Gypsum Board Partition Walls (House): Replacement item value  --> €10,320.00
+  * Multi-Layer Engineered Wood Flooring System (House): Repair: materials €1,493.04, labor €3,932.35, disposal €1,614.61  --> €7,040.00
+  * Suspended Mineral Fiber Ceiling Panels (House): Replacement item value  --> €1,400.00
+  * Perimeter Foundation Waterproofing Membrane (House): Repair: materials €2,018.83, labor €3,817.39, disposal €1,603.78  --> €7,440.00
+  * Sanitary Soil Stack and Branch pipe (House): Repair: materials €73.53, labor €208.29, disposal €68.18  --> €350.00
+
+Assessed total: €26,550.00
+VAT 20%: €5,310.00
+Total assessed: €31,860.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000097
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Samsung QN85B 65-inch Neo QLED 4K Smart TV (Electronic devices): Replacement item value  --> €2,867.36
+  * Apple MacBook Pro 16-inch Laptop (M2 Max) (Electronic devices): Replacement item value  --> €2,142.10
+  * Sony PlayStation 5 Disc Drive Model CFI-1015B (Electronic devices): Repair: materials €487.41, labor €114.70, disposal €61.95  --> €664.06
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €615.85
+  * Bose SoundTouch 30 Series III Smart Speaker (Electronic devices): Repair: materials €524.16, labor €32.97, disposal €95.81  --> €652.94
+
+Assessed total: €6,942.31
+VAT 20%: €1,388.46
+Total assessed: €8,330.77

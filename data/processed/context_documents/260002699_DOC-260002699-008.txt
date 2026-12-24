@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Policy ID: PZ-PHI-000000100
+- Claim ID: 260002699
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-23
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- Samsung QN55Q80CAGXZA 55-inch Neo QLED 4K Smart TV (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2400
+- Dell XPS 8960 Desktop Tower (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2500
+- Sony PlayStation 5 Digital Edition (CFI-1215B) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- Apple iPhone 15 Pro (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €950
+- HP LaserJet Pro MFP M404n (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2800
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-21 SYN-Family-99, and I am submitting this claim under policy ID PZ-PHI-000000100 and claim reference 260002699 regarding a loss event that occurred on Friday, August 21, 2026. I reside at 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country, which is strictly a private residential property. That evening, during a severe summer thunderstorm with heavy rainfall and frequent cloud-to-ground lightning, a high-voltage surge was induced into our local utility grid. The lightning overvoltage destroyed the air conditioning control board in a multi-split system, which served as the primary entry point for the surge into our domestic electrical circuit. This catastrophic overvoltage event simultaneously damaged several electronic devices connected to our home’s power outlets.
+In the living room, my Samsung QN55Q80CAGXZA 55-inch Neo QLED 4K Smart TV was surge-damaged and heavily damaged; the display now shows vertical white lines and backlight flickering, while the internal power and logic boards exhibit scorch marks and burnt components. In the home office, my Dell XPS 8960 Desktop Tower was short-circuited and destroyed, with a failed motherboard and arcing around the CPU socket preventing it from powering on. Also located in the home office, my HP LaserJet Pro MFP M404n printer was burnt and heavily damaged, displaying a fatal electrical error code after its formatter board and power supply failed. In the master bedroom, my Sony PlayStation 5 Digital Edition was fried and destroyed; its power supply and main logic board are fused internally, emitting a burning smell and refusing to boot. Additionally, my Apple iPhone 15 Pro, which was at the master bedroom charging station, was surge-damaged and heavily damaged when the voltage spike traveled through the wall adapter, destroying the battery management circuit and leaving the device dead.
+Upon noticing the incident, I took immediate mitigating action by disconnecting all affected equipment from the power supply to prevent further damage. I subsequently arranged a professional assessment, and a licensed electrician confirmed the overvoltage origin through inspection of our distribution board and outlet char marks. I confirm that all damaged household contents are owned by me or permanent household members, and this property is used solely for private residential purposes. There have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy. I fully allow inspection of the premises and have preserved all damaged items, providing photo documentation and serial numbers for each unit. For processing this claim, please use my contact phone SYN-Phone+884 02 000102 and my bank account ending in IBAN VLT00 0000 0000 0000 0001 03.

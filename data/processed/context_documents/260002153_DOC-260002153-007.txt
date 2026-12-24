@@ -1,0 +1,17 @@
+Invoice No. F260002153
+Supplier: SYN-Contractor-60141
+Address: 201 SYN-Street-60141, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 060140
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Three-seater dark green fabric sofa (Household contents): Replacement item value  ... €3,735.52
+  - Solid oak rectangular dining table (Household contents): Material €1,669.89, Labor €626.40, Disposal €439.72  ... €2,736.01
+  - Wool area rug in neutral beige tone (Household contents): Material €249.27, Labor €80.55, Disposal €20.18  ... €350.00
+  - Ceramic floor standing vase (Household contents): Replacement item value  ... €14,453.86
+  - Cotton velvet window drapes (Household contents): Replacement item value  ... €497.70
+
+Subtotal: €21,773.09
+VAT 20%: €4,354.62
+Total: €26,127.71

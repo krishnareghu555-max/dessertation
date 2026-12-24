@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-WEA-2026-0804-SYN07
+Date of Issue: 2026-08-04
+Reporting Authority: Department of Synoptic Meteorology and Climatology
+SUBJECT: Atmospheric Condition Assessment
+LOCATION: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+MONITORING STATION: Automated Synoptic Node SYN07-WND-04 (Synthetic Coordinates: 48.2°N, 19.5°E)
+METEOROLOGICAL OBSERVATIONS (12:00 – 16:00 LOCAL TIME):
+On the afternoon of August 4, 2026, the National Hydrometeorological Institute recorded localized convective wind activity corresponding to the specified geographic coordinates. The following anemometric and barometric data were captured via calibrated instrumentation at Station SYN07-WND-04:
+- Maximum Instantaneous Gust Velocity: 62 km/h
+- Sustained Wind Speed (10-minute average): 29 km/h
+- Prevailing Wind Direction: West-Northwest (WNW)
+- Ambient Air Temperature: 25.8 °C
+- Relative Humidity: 41%
+- Atmospheric Pressure (Mean Sea Level): 1013 hPa
+- Total Precipitation (Event Window): 0.0 mm
+ATMOSPHERIC ANALYSIS:
+Synoptic analysis indicates the presence of a stable high-pressure ridge overlying the region during the afternoon hours. Thermal instability within the planetary boundary layer generated transient convective cells, resulting in localized downburst activity. The recorded peak gust velocity of 62 km/h aligns with Beaufort Scale Force 6 (Strong Breeze). These aerodynamic conditions are technically consistent with the displacement of unsecured or loosely stacked surface materials due to elevated drag and lift forces. No significant hydrological events, flash flooding, or precipitation-induced soil saturation were detected during the observation period.
+SEVERITY CLASSIFICATION:
+Event Category: Moderate Convective Wind Event
+National Scale Rating: Level 2 (on a 5-tier operational scale)
+Impact Potential: High for unanchored surface materials; Low for reinforced structural integrity.
+OFFICIAL CERTIFICATION:
+This document certifies that the meteorological parameters recorded on 2026-08-04 at the specified location confirm the occurrence of strong gusty wind conditions. Data integrity has been verified under NHMI Quality Assurance Protocol v4.2. This report is issued strictly for technical atmospheric verification purposes.
+AUTHORIZED SIGNATORY:
+Dr. [Redacted], Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

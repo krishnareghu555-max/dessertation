@@ -1,0 +1,17 @@
+Invoice No. F260000939
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Particleboard kitchen base cabinet carcass beneath gas hob (Flat): Replacement item value  ... €15,000.00
+  - Wall-mounted ceramic tile splashback panel behind cooktop (Flat): Material €420.54, Labor €841.42, Disposal €238.04  ... €1,500.00
+  - Plasterboard interior wall partition adjacent to oven unit (Flat): Material €2,094.05, Labor €2,650.53, Disposal €1,255.42  ... €6,000.00
+  - Fixed laminate flooring planks surrounding stove perimeter (Flat): Material €1,098.70, Labor €2,722.64, Disposal €1,178.66  ... €5,000.00
+  - Solid wood internal kitchen entrance door frame (Flat): Material €190.42, Labor €494.81, Disposal €114.77  ... €800.00
+
+Subtotal: €28,300.00
+VAT 20%: €5,660.00
+Total: €33,960.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001531
+Assessor: SYN-Inspector-96919
+Address: 16 SYN-Street-96919, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 18 096918
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * High-density fiber cement wall cladding panel (House): Repair: materials €533.86, labor €768.10, disposal €138.04  --> €1,440.00
+  * Moisture-resistant gypsum plasterboard lining sheet (House): Replacement item value  --> €7,200.00
+  * Engineered hardwood composite flooring planks (House): Repair: materials €2,511.67, labor €4,109.16, disposal €1,219.17  --> €7,840.00
+  * Pre-cast reinforced concrete lintel beam segment (House): Repair: materials €1,414.46, labor €2,682.00, disposal €566.65  --> €4,663.11
+  * Thermally insulated rigid foam cavity fill block (House): Replacement item value  --> €7,760.00
+
+Assessed total: €28,903.11
+VAT 20%: €5,780.62
+Total assessed: €34,683.73

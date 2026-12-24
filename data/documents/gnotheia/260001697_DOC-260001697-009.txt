@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0824-LT-9601
+DATE OF ISSUE: 2026-08-24
+MONITORING STATION ID: SYN-WS-9601-KRP
+REFERENCE LOCATION: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+EXECUTIVE SUMMARY:
+This technical report provides an official verification of the atmospheric and hydrological conditions recorded at the specified reference location on 24 August 2026. Data extracted from the National Convective Monitoring Network, local ground sensors, and the NHMI Lightning Detection Grid confirm the occurrence of a severe localized thunderstorm event characterized by a high-intensity direct atmospheric lightning discharge.
+METEOROLOGICAL CONDITIONS AND THERMODYNAMICS:
+Prior to 15:00 local time, the region experienced stable, high-heat parameters typical of late-summer convective buildup. Surface temperature readings reached 34.8°C with relative humidity at 82% and barometric pressure at 1014 hPa. Thermodynamic analysis indicates a Convective Available Potential Energy (CAPE) index exceeding 2,800 J/kg, creating highly unstable atmospheric conditions favorable for severe electrification. Between 15:45 and 16:30, a rapid destabilization occurred as a localized cold front intrusion triggered intense convective development.
+RECORDED ENVIRONMENTAL MEASUREMENTS (15:45–17:00):
+- Maximum Wind Gust: 29.4 m/s (Direction: NW)
+- Total Precipitation: 48.2 mm (Peak intensity: 22 mm/hour)
+- Minimum Barometric Pressure: 996 hPa (Rapid fall of 18 hPa within 45 minutes)
+- Atmospheric Potential Gradient: >15 kV/m prior to discharge event
+LIGHTNING ACTIVITY ASSESSMENT:
+The NHMI Lightning Detection Network (LDN) registered a critical electrical anomaly at 16:12:44. Ground-based sensors at Station SYN-WS-9601-KRP detected a high-amplitude return stroke consistent with a direct lightning strike. The measured peak current amplitude was 42 kA (Class 4 discharge). The strike epicenter was triangulated within 15 meters of the reference location coordinates. The discharge waveform exhibits a clear ground-attachment signature, distinguishing it from intra-cloud or cloud-to-cloud discharges. The recorded energy magnitude indicates a high potential for catastrophic equipment failure via power surge mechanisms through connected conductive pathways.
+SEVERITY CLASSIFICATION:
+Event Classification: Severe Thunderstorm (Category 3 on the National Convective Hazard Scale)
+Electrical Hazard Rating: CRITICAL (Direct Strike Confirmed)
+Hydrological Risk: LOW (Surface runoff only; no pluvial flooding, inundation, or groundwater rise parameters exceeded)
+TECHNICAL CONCLUSION:
+The meteorological data unequivocally confirms a direct lightning strike event at the reference location. The recorded atmospheric potential, ground-attachment waveform, and peak current amplitude align with a direct atmospheric discharge mechanism. The event parameters support the physical possibility of high-voltage surge propagation into adjacent infrastructure. No evidence of indirect strike-only, distant surge, or flood-related damage mechanisms was recorded.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Met-Evaluator
+Senior Meteorologist, National Hydrometeorological Institute
+SYN-Country

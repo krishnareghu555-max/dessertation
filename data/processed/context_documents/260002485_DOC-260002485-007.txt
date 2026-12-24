@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-14-LTN-88
+DATE ISSUED: 2026-08-14
+OBSERVATION PERIOD: 2026-08-14 13:00 – 18:30 LOCAL TIME
+PRIMARY MONITORING STATION: SYN-MET-08-KRP (Regional Convective Node)
+REFERENCE LOCATION: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Summer Thunderstorm with Intense Localized Lightning and High-Voltage Transient Activity
+SYNOPTIC OVERVIEW:
+On 14 August 2026, a highly unstable air mass moved across the KRP-12 sector, characterized by elevated convective available potential energy (CAPE) and strong vertical wind shear. Atmospheric instability indices reached critical thresholds during the late afternoon, triggering rapid development of supercellular convection. The primary storm cell tracked within a 5-kilometer radius of the reference location between 15:45 and 17:15, producing heavy precipitation, severe wind gusts, and frequent cloud-to-ground lightning discharges.
+LOCALIZED METEOROLOGICAL MEASUREMENTS:
+The SYN-MET-08-KRP station recorded the following peak parameters during the event window:
+- Maximum Wind Gust Velocity: 98 km/h (recorded at 16:52)
+- Accumulated Precipitation: 48.5 mm within 120 minutes
+- Barometric Pressure Tendency: Rapid fall of 6.2 hPa over 45 minutes
+- Lightning Strike Density: 14 cloud-to-ground discharges recorded within 3 km of reference coordinates
+- Peak Electromagnetic Field Intensity: Exceeded 15 kV/m threshold, indicating close-proximity lightning attachment
+ATMOSPHERIC IMPACT ASSESSMENT:
+The recorded lightning activity generated significant electromagnetic transients in the local environment. High-intensity discharges induced voltage surges exceeding standard grid tolerance levels, directly correlating with widespread electrical infrastructure stress in the immediate vicinity. The combination of rapid pressure changes and intense electrical discharge created hazardous conditions for connected electronic systems and low-voltage distribution networks.
+SEVERITY CLASSIFICATION:
+- Lightning Hazard Level: CRITICAL (Class 4)
+- Wind Hazard Level: SEVERE (Class 3)
+- Overall Event Severity: HIGH
+- Infrastructure Impact Indicator: Significant (Electrical Transient Overstress Confirmed)
+This report confirms the occurrence of a severe meteorological event consistent with high-intensity convective activity and lightning-induced electrical surges at the specified location and time. All data has been verified by the NHMI Regional Data Integrity Unit.
+AUTHORIZED SIGNATURE:
+Dr. A. K. Voss
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country Meteorological Operations Directorate

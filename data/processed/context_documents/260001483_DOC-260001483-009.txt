@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001483
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * Terracotta clay hip and ridge roof tiles (House): Replacement item value  --> €19,500.00
+  * Red brick chimney stack masonry (House): Repair: materials €2,339.16, labor €3,869.03, disposal €911.81  --> €7,120.00
+  * Bitumen waterproofing membrane sheet (House): Repair: materials €1,977.96, labor €3,979.82, disposal €1,322.22  --> €7,280.00
+  * Lead roof flashing strip around chimney base (House): Repair: materials €7,044.07, labor €9,539.22, disposal €3,283.49  --> €19,866.78
+  * Softwood timber rafter beam (House): Repair: materials €654.74, labor €1,489.45, disposal €334.07  --> €2,478.26
+
+Assessed total: €56,245.04
+VAT 20%: €11,249.01
+Total assessed: €67,494.05

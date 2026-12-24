@@ -1,0 +1,17 @@
+Invoice No. F260002382
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Three-seat solid wood frame sofa with tightly woven natural linen upholstery (Household contents): Replacement item value  ... €3,809.62
+  - Large hand-knotted wool pile area rug with geometric border pattern (Household contents): Replacement item value  ... €350.00
+  - Rectangular solid oak dining table accompanied by six matching spindle-back chairs (Household contents): Replacement item value  ... €2,740.94
+  - Floor-length heavy weight cotton blackout curtain panels with brass rod pockets (Household contents): Material €217.51, Labor €72.59, Disposal €59.90  ... €350.00
+  - Hand-glazed stoneware decorative floor vase with matte earth-tone finish (Household contents): Material €275.21, Labor €102.20, Disposal €67.78  ... €445.19
+
+Subtotal: €7,695.75
+VAT 20%: €1,539.15
+Total: €9,234.90

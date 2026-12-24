@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001134
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Clay interlocking roof tiles (House): Repair: materials €6,640.52, labor €10,218.13, disposal €2,641.35  --> €19,500.00
+  * Timber casement window assembly (House): Replacement item value  --> €1,740.00
+  * Gypsum plasterboard partition wall (House): Repair: materials €3,511.02, labor €4,459.11, disposal €1,529.87  --> €9,500.00
+  * Solid oak floorboards (House): Repair: materials €2,382.74, labor €3,672.27, disposal €1,444.99  --> €7,500.00
+  * Brick veneer cladding (House): Repair: materials €2,432.66, labor €3,578.80, disposal €1,108.54  --> €7,120.00
+
+Assessed total: €45,360.00
+VAT 20%: €9,072.00
+Total assessed: €54,432.00

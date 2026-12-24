@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002639
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Solid wood bathroom storage cabinet (Household contents): Replacement item value  --> €2,046.07
+  * Chrome-finished wall-mounted towel rail (Household contents): Repair: materials €69.78, labor €15.46, disposal €4.76  --> €90.00
+  * Set of white cotton bath linens (Household contents): Replacement item value  --> €1,675.76
+  * Upholstered fabric armchair (Household contents): Repair: materials €873.91, labor €209.00, disposal €27.62  --> €1,110.53
+  * Ceramic decorative table lamp base (Household contents): Repair: materials €363.11, labor €116.66, disposal €26.40  --> €506.17
+
+Assessed total: €5,428.53
+VAT 20%: €1,085.71
+Total assessed: €6,514.24

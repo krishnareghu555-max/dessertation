@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL TECHNICAL METEOROLOGICAL REPORT
+Report Reference: NHMI-MET-2026-0711-KRP18-0046
+Date of Issue: 2026-07-11
+Reporting Period: 2026-07-11, 17:30 to 21:15 Local Time
+Geographic Reference: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with High-Energy Electrical Discharge (Category 4 / Extreme)
+This document certifies the atmospheric and hydrometeorological conditions recorded by the National Hydrometeorological Institute monitoring network. On the date specified, a highly unstable air mass moved across the KRP-18 administrative district, resulting in the formation of a mature mesoscale convective system. Primary surface station SYN-MET-06-18, located within the immediate vicinity of the reporting coordinates, logged critical convective parameters consistent with severe storm criteria.
+Thermodynamic profiling indicated a steep environmental lapse rate exceeding 9.5°C per kilometer in the lower troposphere. Convective Available Potential Energy (CAPE) values measured at the primary station exceeded 2,950 Joules per kilogram, indicating an extremely unstable atmosphere conducive to violent vertical development and sustained updraft velocities greater than 28 meters per second.
+Surface observations recorded peak wind gusts of 34.8 meters per second from a 240-degree bearing. Mean sea-level pressure exhibited a rapid fall of 5.6 hectopascals over a ninety-minute interval. Doppler radar imagery confirmed a supercell structure with maximum reflectivity values reaching 72 dBZ, indicating heavy precipitation cores. Hourly precipitation rates peaked at 48 millimeters, causing rapid surface saturation and localized runoff accumulation.
+The defining characteristic of this event was intense atmospheric electrification. The regional lightning detection array registered 214 cloud-to-ground discharges within a five-kilometer radius of the reporting location between 18:45 and 20:30. Notably, multiple high-current strikes were recorded within 250 meters of the local high-voltage transmission corridors. The associated transient electromagnetic field intensity exceeded 18 kilovolts per meter during peak activity. This configuration is scientifically consistent with the induction of severe overvoltage transients on grounded utility infrastructure and local distribution networks.
+The data confirms a severe meteorological anomaly characterized by extreme convective instability and high-frequency lightning activity directly impacting the local power grid sector. These atmospheric conditions are consistent with the physical mechanisms required to generate transient electrical surges within the municipal distribution network.
+Director of Meteorological Services
+NHMI KRP-18 Regional Directorate

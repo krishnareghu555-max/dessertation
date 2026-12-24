@@ -1,0 +1,17 @@
+Invoice No. F260002262
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Navy blue velvet armchair (Household contents): Material €1,346.18, Labor €443.69, Disposal €137.36  ... €1,927.23
+  - Solid oak coffee table (Household contents): Material €702.43, Labor €189.15, Disposal €44.42  ... €936.00
+  - Patterned wool area rug (Household contents): Material €264.01, Labor €66.59, Disposal €19.40  ... €350.00
+  - Set of leather-bound hardcover books (Household contents): Replacement item value  ... €145.31
+  - Heavy cotton blackout curtains (Household contents): Material €265.92, Labor €62.79, Disposal €21.29  ... €350.00
+
+Subtotal: €3,708.54
+VAT 20%: €741.71
+Total: €4,450.25

@@ -1,0 +1,18 @@
+Invoice No. F260000516
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - EPDM Rubber Roof Waterproofing Membrane (Flat): Material €1,556.70, Labor €2,444.70, Disposal €998.60  ... €5,000.00
+  - Extruded Polystyrene Thermal Insulation Boards (Flat): Replacement item value  ... €2,000.00
+  - Reinforced Concrete Structural Roof Slab (Flat): Material €1,285.05, Labor €3,001.18, Disposal €713.77  ... €5,000.00
+  - Suspended Gypsum Plasterboard Ceiling System (Flat): Material €1,707.14, Labor €3,524.60, Disposal €768.26  ... €6,000.00
+  - Mineral Wool Acoustic Insulation Batts (Flat): Replacement item value  ... €2,000.00
+  - Painted Interior Partition Walls (Flat): Material €2,333.38, Labor €3,157.07, Disposal €509.55  ... €6,000.00
+
+Subtotal: €26,000.00
+VAT 20%: €5,200.00
+Total: €31,200.00

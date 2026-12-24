@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001804
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Porcelain stoneware floor tiling set (Flat): Repair: materials €1,668.08, labor €4,478.61, disposal €893.31  --> €7,040.00
+  * Gypsum plasterboard partition wall lining (Flat): Replacement item value  --> €5,820.00
+  * Engineered timber entrance door frame (Flat): Repair: materials €220.21, labor €463.73, disposal €66.06  --> €750.00
+  * Suspended l ceiling grid framework (Flat): Repair: materials €1,886.55, labor €2,888.07, disposal €685.38  --> €5,460.00
+  * Cast iron vertical drainage stack segment (Flat): Repair: materials €1,376.81, labor €2,709.05, disposal €650.67  --> €4,736.53
+
+Assessed total: €23,806.53
+VAT 20%: €4,761.31
+Total assessed: €28,567.84

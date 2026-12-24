@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002463
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,279.65, labor €356.68, disposal €118.53  --> €1,754.86
+  * Dyson V15 Detect Cordless Vacuum Cleaner (Electronic devices): Replacement item value  --> €648.98
+  * Xiaomi Mi Smart Home Automation Hub (Electronic devices): Repair: materials €424.71, labor €47.42, disposal €74.59  --> €546.72
+  * Microsoft Xbox Series X (Electronic devices): Replacement item value  --> €596.67
+  * Sony WH-1000XM5 Wireless Noise-Canceling Headphones (Electronic devices): Repair: materials €207.56, labor €18.75, disposal €23.69  --> €250.00
+  * Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Repair: materials €244.44, labor €36.36, disposal €29.65  --> €310.45
+
+Assessed total: €5,572.48
+VAT 20%: €1,114.50
+Total assessed: €6,686.98

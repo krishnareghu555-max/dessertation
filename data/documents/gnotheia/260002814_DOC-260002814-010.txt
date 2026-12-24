@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002814
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Reinforced concrete basement retaining wall (House): Repair: materials €2,485.38, labor €5,376.94, disposal €937.68  --> €8,800.00
+  * Load-bearing masonry foundation beam (House): Repair: materials €1,472.69, labor €3,461.48, disposal €1,865.83  --> €6,800.00
+  * Cast-concrete cellar floor slab (House): Repair: materials €2,471.17, labor €4,295.36, disposal €875.08  --> €7,641.61
+  * Internal steel nforcement mesh (House): Replacement item value  --> €7,500.00
+
+Assessed total: €30,741.61
+VAT 20%: €6,148.32
+Total assessed: €36,889.93

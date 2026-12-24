@@ -1,0 +1,18 @@
+Invoice No. F260001816
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid timber front door with glazed panels (House): Replacement item value  ... €1,500.00
+  - Exterior brickwork facade paneling (House): Material €2,973.36, Labor €4,851.94, Disposal €2,174.70  ... €10,000.00
+  - Timber roof trusses and rafters (House): Replacement item value  ... €20,000.00
+  - Composite uPVC double-glazed window unit (House): Replacement item value  ... €2,000.00
+  - Plasterboard internal partition wall (House): Material €3,041.47, Labor €4,927.55, Disposal €2,030.98  ... €10,000.00
+  - Copper guttering and downspout assembly (House): Material €2,570.33, Labor €3,887.14, Disposal €1,542.53  ... €8,000.00
+
+Subtotal: €51,500.00
+VAT 20%: €10,300.00
+Total: €61,800.00

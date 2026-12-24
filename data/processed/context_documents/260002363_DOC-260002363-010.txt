@@ -1,0 +1,15 @@
+Damage Calculation No. KS260002363
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Interior drywall partition (Flat): Repair: materials €1,054.14, labor €2,642.47, disposal €803.39  --> €4,500.00
+  * Hardwood floorboards (Flat): Replacement item value  --> €4,750.00
+  * Fixed electrical wiring conduit (Flat): Repair: materials €195.62, labor €446.78, disposal €107.60  --> €750.00
+
+Assessed total: €10,000.00
+VAT 20%: €2,000.00
+Total assessed: €12,000.00

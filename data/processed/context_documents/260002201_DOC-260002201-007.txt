@@ -1,0 +1,17 @@
+Invoice No. F260002201
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - White glazed ceramic wall tiles (Flat): Replacement item value  ... €6,000.00
+  - Built-in timber vanity unit with sink (Flat): Replacement item value  ... €600.00
+  - Plasterboard ceiling finish (Flat): Material €1,401.29, Labor €3,517.01, Disposal €1,081.70  ... €6,000.00
+  - Double-glazed internal door assembly (Flat): Replacement item value  ... €800.00
+  - Internal partition wall surface (Flat): Material €1,624.53, Labor €3,165.25, Disposal €1,210.22  ... €6,000.00
+
+Subtotal: €19,400.00
+VAT 20%: €3,880.00
+Total: €23,280.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002677
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Terracotta ridge roof tiles (House): Replacement item value  --> €19,500.00
+  * Reinforced brick chimney stack (House): Repair: materials €1,778.87, labor €4,361.26, disposal €1,359.87  --> €7,500.00
+  * Lead valley flashing assembly (House): Repair: materials €2,341.68, labor €3,113.51, disposal €2,064.81  --> €7,520.00
+  * Oak roof truss rafters (House): Repair: materials €6,167.60, labor €11,093.88, disposal €2,538.52  --> €19,800.00
+  * Cast iron external downpipe (House): Repair: materials €2,331.94, labor €4,122.34, disposal €1,045.72  --> €7,500.00
+
+Assessed total: €61,820.00
+VAT 20%: €12,364.00
+Total assessed: €74,184.00

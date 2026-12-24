@@ -1,0 +1,17 @@
+Invoice No. F260000583
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Solid oak storage chest (Household contents): Material €1,260.95, Labor €470.12, Disposal €147.05  ... €1,878.12
+  - Thick hand-woven wool rug (Household contents): Replacement item value  ... €350.00
+  - Canvas utility tool roll (Household contents): Material €872.94, Labor €179.09, Disposal €224.85  ... €1,276.88
+  - Ceramic decorative vase (Household contents): Material €203.01, Labor €36.26, Disposal €48.40  ... €287.67
+  - Glass preserving jar set (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €3,892.67
+VAT 20%: €778.53
+Total: €4,671.20

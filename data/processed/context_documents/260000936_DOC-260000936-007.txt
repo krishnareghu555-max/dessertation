@@ -1,0 +1,16 @@
+Invoice No. F260000936
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding sideboard (Household contents): Material €1,180.32, Labor €389.19, Disposal €222.23  ... €1,791.74
+  - Set of four upholstered dining chairs (Household contents): Material €445.76, Labor €209.53, Disposal €115.15  ... €770.44
+  - Hardcover culinary reference library (12 volumes) (Household contents): Replacement item value  ... €148.50
+
+Subtotal: €3,060.68
+VAT 20%: €612.14
+Total: €3,672.82

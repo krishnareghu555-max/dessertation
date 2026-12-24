@@ -1,0 +1,17 @@
+Invoice No. F260000565
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Three-cushion linen-upholstered armchair (Household contents): Material €176.37, Labor €60.11, Disposal €13.52  ... €250.00
+  - High-pile wool blend area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding bookcase (Household contents): Material €999.96, Labor €330.83, Disposal €109.50  ... €1,440.29
+  - Heavyweight cotton blackout drapes (Household contents): Replacement item value  ... €474.61
+  - Genuine leather storage ottoman (Household contents): Material €366.55, Labor €63.63, Disposal €69.82  ... €500.00
+
+Subtotal: €3,014.90
+VAT 20%: €602.98
+Total: €3,617.88

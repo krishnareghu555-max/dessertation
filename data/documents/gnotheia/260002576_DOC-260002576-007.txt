@@ -1,0 +1,17 @@
+Invoice No. F260002576
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Load-bearing gypsum board partition wall (House): Material €2,197.28, Labor €5,806.91, Disposal €1,995.81  ... €10,000.00
+  - Suspension-mounted l ceiling grid (House): Material €3,491.05, Labor €5,578.49, Disposal €930.46  ... €10,000.00
+  - External masonry facade render coating (House): Material €2,808.60, Labor €4,512.18, Disposal €679.22  ... €8,000.00
+  - Hardwood door frame casing assembly (House): Material €446.69, Labor €780.85, Disposal €272.46  ... €1,500.00
+  - Interior reinforced concrete floor screed slab (House): Material €3,791.99, Labor €6,662.30, Disposal €1,545.71  ... €12,000.00
+
+Subtotal: €41,500.00
+VAT 20%: €8,300.00
+Total: €49,800.00

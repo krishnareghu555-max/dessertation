@@ -1,0 +1,18 @@
+Invoice No. F260002642
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  ... €677.90
+  - Lenovo ThinkPad X1 Carbon Gen 11 Notebook Computer (Electronic devices): Replacement item value  ... €2,484.47
+  - Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Material €458.90, Labor €71.27, Disposal €36.19  ... €566.36
+  - Apple iPhone 15 Pro Smartphone (Electronic devices): Replacement item value  ... €1,552.58
+  - Household contents (Household contents): Material €830.70, Labor €320.45, Disposal €159.49  ... €1,310.64
+
+Subtotal: €9,864.59
+VAT 20%: €1,972.92
+Total: €11,837.51

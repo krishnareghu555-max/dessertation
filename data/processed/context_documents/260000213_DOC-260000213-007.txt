@@ -1,0 +1,17 @@
+Invoice No. F260000213
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Beige linen-upholstered armchair (Household contents): Replacement item value  ... €1,958.72
+  - Oak-veneer wooden coffee table (Household contents): Material €1,147.64, Labor €349.34, Disposal €174.80  ... €1,671.78
+  - Cotton-woven rectangular area rug (Household contents): Replacement item value  ... €350.00
+  - Hardcover book collection set (Household contents): Material €93.36, Labor €25.15, Disposal €21.38  ... €139.89
+  - Ceramic decorative floor vase (Household contents): Replacement item value  ... €12,845.54
+
+Subtotal: €16,965.93
+VAT 20%: €3,393.19
+Total: €20,359.12

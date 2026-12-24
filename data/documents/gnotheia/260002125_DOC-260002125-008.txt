@@ -1,0 +1,17 @@
+Invoice No. F260002125
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Main Electrical Distribution Panel (Flat): Replacement item value  ... €1,500.00
+  - Fixed Two-Core Copper Wiring Run (Flat): Material €189.25, Labor €489.65, Disposal €121.10  ... €800.00
+  - Built-In Double Socket Outlet Assembly (Flat): Replacement item value  ... €80.00
+  - Residual Current Circuit Breaker Module (Flat): Replacement item value  ... €5,000.00
+  - Fixed Ceiling Rose Junction Box (Flat): Material €1,559.89, Labor €3,164.87, Disposal €1,275.24  ... €6,000.00
+
+Subtotal: €13,380.00
+VAT 20%: €2,676.00
+Total: €16,056.00

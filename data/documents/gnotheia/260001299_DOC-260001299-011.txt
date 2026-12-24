@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001299
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €930.58, labor €203.56, disposal €104.27  --> €1,238.41
+  * Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  --> €3,413.78
+  * Sony PlayStation 5 Disc Edition Console (Electronic devices): Replacement item value  --> €645.72
+  * Lenovo Legion 5i 16-inch Gaming Laptop (Electronic devices): Repair: materials €1,462.04, labor €301.12, disposal €119.43  --> €1,882.59
+  * Apple AirPods Pro 2nd Generation Wireless Earbuds (Electronic devices): Repair: materials €320.62, labor €42.43, disposal €26.50  --> €389.55
+  * Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Replacement item value  --> €317.57
+
+Assessed total: €7,887.62
+VAT 20%: €1,577.52
+Total assessed: €9,465.14

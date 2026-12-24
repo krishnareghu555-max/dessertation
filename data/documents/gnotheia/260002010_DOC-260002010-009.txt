@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0721-SYN03
+REPORT DATE: 2026-07-21
+SUBJECT LOCATION: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-STN-03-A (Synoptic Reference Node)
+1. METEOROLOGICAL EVENT SUMMARY
+On 2026-07-21, the regional atmospheric monitoring network recorded the development of a severe localized convective storm system impacting the SYN-City-03 metropolitan zone. The event occurred during the afternoon diurnal heating cycle, characterized by rapid atmospheric destabilization and elevated convective available potential energy (CAPE) values exceeding 2,400 J/kg. The storm structure exhibited strong vertical wind shear and intense updraft dynamics typical of high-impact summer thunderstorms.
+2. QUANTITATIVE MEASUREMENT DATA
+Precipitation Analysis:
+Total accumulated rainfall at the primary reference station (SYN-STN-03-A) reached 52.3 millimeters over a 110-minute duration. Peak rainfall intensity was recorded at 14:18 local time, reaching 24.6 mm per hour, which exceeds the 95th percentile threshold for historical late-summer events in this region. Doppler radar reflectivity scans indicated a concentrated precipitation core with values exceeding 58 dBZ positioned directly over the subject coordinates during the peak intensity window.
+Wind and Pressure Analysis:
+Surface anemometers recorded sustained wind speeds of 19.2 m/s (69.1 km/h). Peak gust velocities reached 29.4 m/s (105.8 km/h) at 14:22. Barometric pressure tendency showed a rapid drop of 4.8 hPa within 50 minutes preceding the peak rainfall, consistent with strong downdraft activity and microburst potential associated with mature thunderstorm cells.
+3. HYDROLOGICAL ASSESSMENT
+Groundwater monitoring wells (SYN-GW-03-Alpha, SYN-GW-03-Beta) located within a 500-meter radius of the subject location recorded stable piezometric levels throughout the entire event window. No anomalous rise in the local water table was detected. River gauge stations along the nearest tributaries showed no exceedance of bank-full levels or overflow conditions. The hydrological data confirms that any water ingress at the subject location is attributable exclusively to direct atmospheric precipitation and surface runoff, with zero contribution from subsurface groundwater saturation, fluvial flooding, or soil waterlogging.
+4. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the combined meteorological and hydrological parameters, this event is officially classified under NHMI Protocol 7 as a "Severe Localized Thunderstorm with High-Impact Atmospheric Precipitation." The recorded intensity of rainfall and wind-driven hydrostatic pressure is technically sufficient to force water through compromised exterior building penetrations. The data confirms the active risk factor was atmospheric precipitation, explicitly excluding inundation or groundwater risks.
+AUTHORIZED SIGNATURE:
+Dr. L. Novák
+Senior Meteorologist, Regional Division SYN-City-03
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

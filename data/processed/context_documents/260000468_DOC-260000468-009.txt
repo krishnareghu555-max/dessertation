@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000468
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Copper-clad steel antenna mounting bracket (House): Replacement item value  --> €7,280.00
+  * Lead-in copper electrical wiring bundle (House): Repair: materials €278.78, labor €431.45, disposal €39.77  --> €750.00
+  * Main polycarbonate distribution panel enclosure (House): Repair: materials €381.36, labor €745.26, disposal €273.38  --> €1,400.00
+  * Gypsum plaster ceiling finish (House): Repair: materials €1,392.52, labor €2,331.07, disposal €719.76  --> €4,443.35
+  * Ceramic-faced wall socket outlet assembly (House): Replacement item value  --> €90.00
+
+Assessed total: €13,963.35
+VAT 20%: €2,792.67
+Total assessed: €16,756.02

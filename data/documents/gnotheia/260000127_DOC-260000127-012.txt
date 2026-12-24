@@ -1,0 +1,19 @@
+Invoice No. F260000127
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-07-21
+Due Date: 2026-08-04
+
+Items:
+  - Solid oak rectangular dining table with six matching upholstered chairs (Household contents): Material €2,194.81, Labor €576.59, Disposal €173.41  ... €2,944.81
+  - Large hand-knotted wool area rug (Household contents): Material €239.36, Labor €71.62, Disposal €39.02  ... €350.00
+  - Queen-sized wooden bed frame with attached board (Household contents): Material €1,488.99, Labor €430.30, Disposal €374.55  ... €2,293.84
+  - LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  ... €1,725.24
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Material €458.86, Labor €126.98, Disposal €92.06  ... €677.90
+  - Bose SoundLink Revolve+ Portable Bluetooth Speaker (Electronic devices): Material €444.44, Labor €102.48, Disposal €25.99  ... €572.91
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €327.74, Labor €874.22, Disposal €298.04  ... €1,500.00
+
+Subtotal: €10,064.70
+VAT 20%: €2,012.94
+Total: €12,077.64

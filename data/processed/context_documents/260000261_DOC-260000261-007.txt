@@ -1,0 +1,17 @@
+Invoice No. F260000261
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Red brick load-bearing rear exterior wall (House): Material €3,430.51, Labor €4,302.45, Disposal €2,267.04  ... €10,000.00
+  - White uPVC double-glazed ground floor patio door (House): Replacement item value  ... €1,500.00
+  - Cream-colored timber-framed first-floor bedroom window (House): Material €749.26, Labor €991.40, Disposal €259.34  ... €2,000.00
+  - Terracotta clay roof tile run along rear ridge (House): Material €1,316.57, Labor €2,322.18, Disposal €391.35  ... €4,030.10
+  - Painted plasterboard interior partition wall (House): Material €1,330.78, Labor €2,317.49, Disposal €524.12  ... €4,172.39
+
+Subtotal: €21,702.49
+VAT 20%: €4,340.50
+Total: €26,042.99

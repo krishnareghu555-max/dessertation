@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001456
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Main electrical distribution board assembly (House): Replacement item value  --> €1,485.00
+  * Fixed over copper cabling run (House): Repair: materials €1,935.62, labor €3,939.90, disposal €1,624.48  --> €7,500.00
+  * Wall-mounted socket outlet cluster (House): Repair: materials €27.32, labor €45.27, disposal €13.41  --> €86.00
+  * External earthing rod connection point (House): Repair: materials €2,054.70, labor €4,674.32, disposal €550.98  --> €7,280.00
+  * Integrated heat pump control housing unit (House): Replacement item value  --> €7,500.00
+
+Assessed total: €23,851.00
+VAT 20%: €4,770.20
+Total assessed: €28,621.20

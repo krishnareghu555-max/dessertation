@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-25-SYN08-LT
+Date of Issue: 2026-07-25
+Location of Interest: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Primary Observation Station: SYN-08-MET-01 (Synoptic Class A)
+EXECUTIVE SUMMARY
+This technical document certifies the occurrence of a severe convective storm event on 25 July 2026, impacting the administrative territory of SYN-City-08. Analysis is based on certified surface observations, upper-air sounding data, and regional lightning mapping networks maintained by the NHMI. The meteorological conditions recorded during the late afternoon hours confirm a high-energy atmospheric disturbance characterized by intense electrical activity and rapid pressure fluctuations.
+METEOROLOGICAL OBSERVATIONS (14:00 TO 17:30 LOCAL TIME)
+Between 14:30 and 16:15, a mature multicellular thunderstorm system traversed the coordinates of interest. Key parameters recorded at Station SYN-08-MET-01 include:
+- Atmospheric Instability: Convective Available Potential Energy (CAPE) peaked at 2,450 J/kg, indicating extreme vertical instability conducive to deep convection.
+- Vertical Development: Radar echo tops reached altitudes exceeding 12,000 meters above mean sea level. Doppler analysis indicated strong updraft velocities of 25 m/s within the storm core.
+- Temperature: Surface temperatures reached 34.2 degrees Celsius prior to storm onset, followed by a rapid drop of 8.5 degrees Celsius within 20 minutes of precipitation initiation.
+- Barometric Pressure: A sharp pressure trough was observed, with sea-level pressure falling from 1,012 hPa to 998 hPa over a 90-minute interval.
+- Wind Velocity: Sustained winds of 45 km/h were recorded, with peak gusts reaching 95 km/h at 15:42.
+- Precipitation: Total rainfall accumulation measured 42.5 mm within the event window, with peak intensity exceeding 28 mm per hour.
+- Lightning Activity: The regional lightning detection network registered 185 cloud-to-ground (CG) discharges within a 10-kilometer radius of the location of interest. Peak electrical activity occurred at 15:45, with a maximum stroke current density exceeding 120 kA.
+- Electrical Field: Atmospheric electric field mills at the monitoring station recorded transient field intensities exceeding 8 kV/m immediately preceding the peak lightning activity.
+SEVERE WEATHER CLASSIFICATION
+Based on the recorded parameters, the event is officially classified under NHMI Standard Operating Protocol as:
+- Event Type: Severe Summer Thunderstorm (Convective Storm)
+- Severity Rating: Category 3 (High Hazard)
+- Lightning Hazard Level: Critical
+- Electrical Transient Risk: Elevated
+TECHNICAL CONCLUSION
+The meteorological data confirms the presence of an intense convective system with significant electromagnetic potential. The combination of high CAPE values, rapid pressure drops, and dense cloud-to-ground lightning activity created atmospheric conditions capable of inducing substantial voltage transients and electromagnetic interference in local electrical distribution networks and connected infrastructure. These observations are consistent with the physical mechanisms required for severe overvoltage events during late-summer convective storms.
+AUTHORIZED SIGNATURE
+Dr. A. V. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Official Seal: NHMI-AUTH-2026-07-25

@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-10
+- Policy ID: PZ-PHI-000000011
+- Claim ID: 260002910
+- Date of loss: 2026-07-18
+- Date reported: 2026-07-20
+- Risk: Fire
+- Cause of loss: Arson attack set the property on fire during the night
+- Loss summary: Damage to Household contents, Electronic devices, Cleaning and drying property expenses
+- Damage description: Arson attack set the property on fire during the night
+- Contact address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+- Contact phone: SYN-Phone+884 13 000013
+- Contact IBAN: VLT00 0000 0000 0000 0000 14
+Damaged items
+- Household contents (Household contents / Fire): REPAIR  Estimated cost:
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Fire): REPLACEMENT  Estimated cost: €3300
+- Apple MacBook Pro 14-inch M2 Pro Laptop (Electronic devices / Fire): REPAIR  Estimated cost: €919
+- Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices / Fire): REPLACEMENT  Estimated cost: €750
+- Xiaomi Mi Band 8 Fitness Tracker (Electronic devices / Fire): REPAIR  Estimated cost: €700
+Expense claims
+- Cleaning and drying property expenses (Cleaning and drying property expenses / Fire): Estimated cost: €800
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-10 SYN-Family-10, submitting a claim under policy PZ-PHI-000000011. On the night of July 18, 2026, an arson attack set the property on fire during the night at my residence located at 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. The incident occurred during a hot summer evening. The fire caused significant damage to my household contents and various electronic devices inside the home. I immediately took action to extinguish the flames, secure the area, and arrange for cleaning and drying property expenses to mitigate further harm.
+Declarations: I confirm the damaged household contents and electronics are owned by me for private residential use. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken, and I allow inspection of the preserved damaged items.

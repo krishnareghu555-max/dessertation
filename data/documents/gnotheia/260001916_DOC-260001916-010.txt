@@ -1,0 +1,16 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-18
+Station ID: NHMI-SYN-09-LG
+Location: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+EVENT CLASSIFICATION: Severe Localized Thunderstorm with Intense Electrical Activity
+OBSERVATIONS (14:00–16:00 Local Time):
+- Ambient Temperature: 31.0°C
+- Precipitation Rate: 42 mm/h (cumulative 85 mm)
+- Wind Gusts: Peak 98 km/h from SW quadrant
+- Atmospheric Pressure: 1008 hPa with rapid falling trend
+- Lightning Detection: 47 cloud-to-ground discharges recorded within 5 km radius; peak electromagnetic field intensity > 5 kV/m.
+SEVERITY ASSESSMENT: HIGH
+The recorded parameters indicate a mature convective storm cell with significant electrostatic discharge potential. Meteorological data confirms atmospheric conditions capable of inducing transient overvoltage surges in local electrical infrastructure and low-voltage distribution networks.
+CERTIFIED BY: NHMI Central Operations
+END OF REPORT

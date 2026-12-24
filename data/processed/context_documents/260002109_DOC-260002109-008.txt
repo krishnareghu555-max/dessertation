@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-9
+- Policy ID: PZ-PHI-000000010
+- Claim ID: 260002109
+- Date of loss: 2026-07-27
+- Date reported: 2026-07-29
+- Risk: Direct lightning strike
+- Cause of loss: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Loss summary: Damage to Household contents
+- Damage description: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Contact address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+- Contact phone: SYN-Phone+884 12 000012
+- Contact IBAN: VLT00 0000 0000 0000 0000 13
+Damaged items
+- Three-seater linen-upholstered sofa (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €3100
+- Hand-woven wool area rug (Household contents / Direct lightning strike): REPAIR  Estimated cost: €350
+- Set of four solid oak dining chairs (Household contents / Direct lightning strike): REPAIR  Estimated cost: €450
+- Heavy cotton blackout curtains (Household contents / Direct lightning strike): REPAIR  Estimated cost: €300
+- Collection of hardcover novels (Household contents / Direct lightning strike): REPAIR  Estimated cost: €110
+- Ceramic decorative vase set (Household contents / Direct lightning strike): REPAIR  Estimated cost: €300
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-9 SYN-Family-9, and I am submitting this claim regarding policy PZ-PHI-000000010, reference number 260002109. The incident occurred at my primary residence located at 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country. On the afternoon of July 27, 2026, during a severe summer thunderstorm, a direct lightning strike impacted the exterior of my home. The lightning conductor system failed causing the strike to damage the building instead of being safely grounded. This critical failure allowed the electrical energy to ignite a localized fire within the wall cavities, generating intense radiant heat and heavy smoke that infiltrated several rooms while the property was occupied.
+The resulting fire and heat surge caused significant damage to my household contents across multiple areas. In the ground-floor living room, my three-seater linen-upholstered sofa was completely burned and destroyed, with the back cushions and right armrest exhibiting heavy charring and melted fabric from direct flame contact originating from the adjacent burning wall void. Also in the living room window bay, the heavy cotton blackout curtains are burned and moderately damaged, showing multiple burn-through perforations along the lower hem and complete greying from dense smoke. In the dining room, my set of four solid oak dining chairs is heavily heat-damaged; the upholstered seats are singed, and the wooden frames display deep thermal cracks with blistered varnish. In the master bedroom, my hand-woven wool area rug is heavily smoke-damaged, with smoldered, curled edges and extensive soot staining across the central pile. The intense ambient heat also affected my home office, where a collection of hardcover novels on open shelving now has severely warped, yellowed pages and soot-stained leather spines. Finally, in the hallway, the ceramic decorative vase set on the console table shows widespread craquelure and fine hairline fractures from rapid thermal shock.
+Immediately following the incident, I took mitigating action by disconnecting the affected equipment from power to prevent further damage. I am formally reporting this loss on July 29, 2026. I confirm that all damaged household contents are personally owned by me and used exclusively within this private residential property. There have been no material increases in risk, no changes to the property’s residential use, and no periods of long-term unoccupancy. I fully allow inspection of the premises and have preserved all damaged items and provided clear photographic documentation before any permanent repairs begin. For further contact, please reach me at SYN-Phone+884 12 000012, and any settlement payments may be directed to IBAN VLT00 0000 0000 0000 0000 13.

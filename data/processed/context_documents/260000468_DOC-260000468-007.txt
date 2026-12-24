@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-21-SEV-LT-71
+Date of Issue: 2026-08-21
+Subject: Analysis of Severe Convective Storm and Direct Lightning Discharge
+Location of Interest: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document presents the official meteorological and hydrological data recorded by the National Hydrometeorological Institute for the afternoon of 2026-08-21. The analysis focuses on atmospheric instability, convective intensity, precipitation metrics, and lightning discharge patterns within a five-kilometer radius of the specified coordinates. The data confirms the occurrence of a high-intensity severe thunderstorm characterized by extreme lightning density and rapid pressure fluctuations.
+2. DATA SOURCES AND METHODOLOGY
+Observations were aggregated from the following primary and secondary monitoring assets:
+- Primary Synoptic Station: SYN-01-MAIN (Grid Reference: 44.2N, 19.8E), located approximately 3.2 km northwest of the subject location.
+- Automated Lightning Detection Network (ALDN): Node LTN-SYN-01-A, providing triangulated geolocation of all cloud-to-ground (CG) and intra-cloud (IC) discharges.
+- Doppler Weather Radar: SYN-RADAR-03, operating at 10 cm wavelength, providing reflectivity and velocity data at 0.5° elevation.
+All timestamps are recorded in local standard time. Instrumentation was calibrated according to World Meteorological Organization (WMO) guidelines prior to the event window.
+3. ATMOSPHERIC INSTABILITY AND THERMODYNAMICS
+Pre-storm sounding data from 13:00 indicated a highly unstable atmospheric profile conducive to severe convection. The Convective Available Potential Energy (CAPE) value reached 2,850 J/kg, while the Lifted Index (LI) registered -9.5, indicating strong buoyancy. The level of free convection was situated at 850 hPa. These thermodynamic parameters established a high-risk environment for the rapid development of mature supercell structures with intense updraft velocities exceeding 25 m/s.
+4. PRECIPITATION AND WIND METRICS
+Between 14:15 and 15:45, the subject area experienced intense convective precipitation. Station SYN-01-MAIN recorded a cumulative rainfall total of 54.2 mm over the 90-minute period. Peak precipitation intensity reached 28.4 mm/hour at 15:10. Concurrently, wind speeds fluctuated significantly due to microburst activity associated with the storm's downdraft. Sustained winds averaged 42 km/h, with a maximum gust of 88 km/h recorded at 15:14. Surface pressure exhibited a rapid drop of 5.8 hPa over 40 minutes preceding the peak intensity phase, followed by a sharp rebound indicative of cold pool outflow.
+5. LIGHTNING DISCHARGE ANALYSIS
+The most critical parameter for this event was the lightning activity. The ALDN network detected 142 total discharges within a two-kilometer radius of the subject coordinates between 14:40 and 15:35. Of these, 24 were classified as direct Cloud-to-Ground (CG) strikes. The CG strike density peaked at 18.5 strikes per square kilometer per hour.
+At 15:14:22, the network geolocated a high-amplitude CG discharge with a horizontal uncertainty of less than 30 meters. This specific event was recorded directly adjacent to the subject location. The measured peak current of this discharge was 44.2 kA, with a positive polarity signature. The discharge trajectory indicates a direct impact on an elevated protruding object, followed by immediate current dissipation into the surrounding structure and ground plane. This magnitude of current is consistent with severe thermal and electrical system compromise.
+6. SEVERITY CLASSIFICATION AND OFFICIAL DETERMINATION
+Based on the recorded parameters, the event is classified under NHMI Standard Operating Protocols as follows:
+- Convective Intensity: Level 4 (Severe)
+- Lightning Hazard: Level 5 (Extreme)
+- Precipitation Impact: Level 3 (Heavy)
+- Wind Impact: Level 3 (Gusty/Damaging)
+7. CONCLUSION
+The meteorological and hydrological data collected on 2026-08-21 confirm the presence of a severe thunderstorm with extreme lightning activity at the specified location. The recorded high-current direct lightning discharge, combined with the documented atmospheric instability and convective intensity, provides definitive technical evidence of the environmental conditions present during the incident. This report serves as the official institutional record of these weather parameters.
+Authorized Signature:
+Dr. M. V. Horváth
+Senior Chief Meteorologist
+Convective Storm and Lightning Division
+National Hydrometeorological Institute

@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-55
+- Policy ID: PZ-PBI-500000056
+- Claim ID: 260001855
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-22
+- Risk: Backflow waste
+- Cause of loss: Category 3 sewage contamination from public sewer requiring specialized disinfection
+- Loss summary: Damage to House
+- Damage description: Category 3 sewage contamination from public sewer requiring specialized disinfection
+- Contact address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+- Contact phone: SYN-Phone+884 58 000058
+- Contact IBAN: VLT00 0000 0000 0000 0000 59
+Damaged items
+- Kitchen ceramic floor tiling (House / Backflow waste): REPAIR  Estimated cost: €9500
+- Hallway wall plasterwork (House / Backflow waste): REPAIR  Estimated cost: €6500
+- Ground-floor wooden skirting boards (House / Backflow waste): REPAIR  Estimated cost: €8500
+- Internal soil pipe gaskets (House / Backflow waste): REPLACEMENT  Estimated cost: €300
+Incident details
+- Property occupied: True
+- Mitigation: Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+My name is SYN-Given-3 SYN-Family-55, and I am submitting this claim under policy number PZ-PBI-500000056 regarding loss reference 260001855. On Friday, 21 August 2026, around mid-afternoon, my residence suffered severe structural damage due to a Category 3 sewage contamination event originating directly from the public sewer system. That day, intense summer thunderstorms overwhelmed the municipal drainage network, causing pressurized sewage to backflow into my property’s internal drainage infrastructure. A municipal utility engineer subsequently confirmed that the contamination stemmed from the external public main, ruling out any internal valve failure, intentional acts, or chronic maintenance neglect on my part.
+The backflow severely impacted multiple areas of the house. In the kitchen, the ground-level ceramic floor tiles became completely saturated with Category 3 sewage effluent flowing upward from the main soil stack. The grout lines have eroded, and the tile surfaces are deeply stained, rendering them heavily damaged beyond superficial cleaning. Moving into the hallway, the contaminated backflow water was absorbed by the plaster finish on the lower sections of the corridor walls, causing visible surface softening and discoloration extending approximately 0.9 meters vertically. Additionally, the perimeter wooden skirting boards throughout the living and dining areas have warped and discolored heavily due to prolonged exposure to the rising sewage moisture and pressure infiltration. The damage also compromised the internal soil pipe gaskets at the main vertical stack junctions; the rubber sealing gaskets were destroyed by direct contact with the pressurized sewage contaminants and require full replacement.
+As soon as the backflow occurred, I took immediate mitigating action to protect the property. I contained the backed-up water to limit its spread, began preliminary cleaning efforts, and moved all undamaged belongings away from the affected zones. Given the hazardous nature of Category 3 sewage, specialized disinfection contractors are required, as standard cleaning methods are insufficient for this level of contamination.
+DECLARATIONS:
+- The BUILDING is OWNED by me as the policyholder.
+- The insured location is used primarily for its intended RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage, including containing the water and moving belongings.
+- I ALLOW INSPECTION and have preserved the damaged items and provided photo documentation before any permanent repairs.

@@ -1,0 +1,16 @@
+Invoice No. F260000059
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - External aluminum casement window unit (Flat): Replacement item value  ... €1,200.00
+  - Aluminum-framed internal glass partition (Flat): Material €1,567.64, Labor €2,638.53, Disposal €793.83  ... €5,000.00
+  - Painted gypsum plasterboard wall paneling (Flat): Material €1,541.09, Labor €3,475.49, Disposal €983.42  ... €6,000.00
+  - Solid oak hardwood flooring section (Flat): Material €316.65, Labor €541.79, Disposal €141.56  ... €1,000.00
+
+Subtotal: €13,200.00
+VAT 20%: €2,640.00
+Total: €15,840.00

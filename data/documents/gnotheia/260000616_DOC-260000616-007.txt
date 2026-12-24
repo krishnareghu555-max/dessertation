@@ -1,0 +1,18 @@
+Invoice No. F260000616
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Three-seater velvet sofa (Household contents): Material €1,851.63, Labor €516.36, Disposal €464.12  ... €2,832.11
+  - Solid oak dining table (Household contents): Material €1,344.08, Labor €339.02, Disposal €279.44  ... €1,962.54
+  - Large woven area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered reading chair (Household contents): Material €552.05, Labor €133.39, Disposal €40.46  ... €725.90
+  - Wooden shelving unit (Household contents): Material €210.83, Labor €78.88, Disposal €31.10  ... €320.81
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €560.85, Labor €1,078.76, Disposal €358.66  ... €1,998.27
+
+Subtotal: €8,189.63
+VAT 20%: €1,637.93
+Total: €9,827.56

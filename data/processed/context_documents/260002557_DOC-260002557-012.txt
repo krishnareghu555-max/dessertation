@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002557
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * uPVC window frame perimeter sealant strip (Flat): Repair: materials €273.96, labor €611.03, disposal €215.01  --> €1,100.00
+  * Internal plasterboard wall section with base skirting (Flat): Repair: materials €1,309.59, labor €3,402.01, disposal €568.40  --> €5,280.00
+  * Solid timber external door threshold beam (Flat): Repair: materials €200.64, labor €469.57, disposal €121.79  --> €792.00
+  * External window sill cladding panel (Flat): Repair: materials €525.81, labor €753.51, disposal €160.68  --> €1,440.00
+  * Interior emulsion paint finish on load-bearing wall (Flat): Repair: materials €849.77, labor €1,266.30, disposal €515.15  --> €2,631.22
+
+Assessed total: €11,243.22
+VAT 20%: €2,248.64
+Total assessed: €13,491.86

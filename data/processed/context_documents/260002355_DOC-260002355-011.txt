@@ -1,0 +1,15 @@
+Site Inspection Report
+Inspector: SYN-Inspector-53598
+Inspection Date: 2026-07-28
+Location: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Inspection Summary:
+A site inspection was conducted to assess physical damage to household contents and electronic devices within the occupied residential property. The cause of loss is identified as Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards. This event generated a severe transient overvoltage surge that traveled through the building’s electrical grid into the insured apartment, resulting in the destruction of multiple connected electronic assets.
+Detailed Damage Assessment:
+In the living room entertainment center, the LG OLED55C1 55-inch OLED Television is destroyed. The main power supply board and t-con board were completely fried by the voltage spike, rendering the screen permanently black with visible scorch marks around the rear input ports.
+Also located in the living room audio rack, the Denon AVR-X2800H Surround Sound Receiver is destroyed. The amplifier stages and protection relay circuits were melted down by the grid fluctuation, leaving charred traces on the printed circuit board.
+In the home office, the Apple MacBook Pro 14-inch (M3 Chip, 2024 Model) situated on the desk is heavily damaged. The surge traveled through the charging cable, destroying the logic board and battery management system; the device fails to respond to any power inputs.
+In the bedroom gaming corner, the Sony PlayStation 5 Disc Edition Gaming Console is destroyed. Internal circuitry short-circuited upon impact, producing a distinct burning odor from the ventilation grilles and preventing boot-up entirely.
+In the hallway, the Samsung Galaxy S24 Ultra Smartphone is destroyed. While charging via the wall outlet, the mainboard controller and battery module were obliterated by the instantaneous overvoltage, causing the casing to warp slightly from heat.
+Finally, in the utility closet mounted near the network junction box, the Netgear Nighthawk AX12 Wi-Fi 6 Router is moderately damaged. The Ethernet transceivers and internal switching chip failed catastrophically, resulting in a destroyed control board.
+Conclusion:
+The physical evidence confirms widespread electronic failure consistent with a high-voltage surge event. All inspected items exhibit physical characteristics such as burnt components, melted circuitry, or warped casings indicative of overvoltage stress. No other damage mechanisms or structural defects were observed.

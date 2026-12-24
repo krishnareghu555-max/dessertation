@@ -1,0 +1,17 @@
+Invoice No. F260000081
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Clay ridge roof tiles (Flat): Replacement item value  ... €5,000.00
+  - Refractory chimney bricks (Flat): Material €1,639.19, Labor €2,804.05, Disposal €556.76  ... €5,000.00
+  - Gypsum plasterboard ceiling (Flat): Material €2,190.51, Labor €3,515.50, Disposal €293.99  ... €6,000.00
+  - Main consumer unit (fuse box) (Flat): Replacement item value  ... €1,500.00
+  - External lime render facade (Flat): Material €350.27, Labor €847.78, Disposal €199.71  ... €1,397.76
+
+Subtotal: €18,897.76
+VAT 20%: €3,779.55
+Total: €22,677.31

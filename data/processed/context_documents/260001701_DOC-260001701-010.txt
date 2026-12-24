@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001701
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Solid oak dining chair (Household contents): Repair: materials €430.64, labor €159.67, disposal €89.28  --> €679.59
+  * Woven jute area rug (Household contents): Replacement item value  --> €311.50
+  * Upholstered velvet ottoman (Household contents): Repair: materials €362.78, labor €61.13, disposal €51.09  --> €475.00
+  * Wooden bedside cabinet (Household contents): Repair: materials €1,130.08, labor €354.80, disposal €225.68  --> €1,710.56
+  * Glass display cabinet (Household contents): Repair: materials €54.31, labor €26.22, disposal €9.47  --> €90.00
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €409.18, labor €466.66, disposal €216.61  --> €1,092.45
+
+Assessed total: €4,359.10
+VAT 20%: €871.82
+Total assessed: €5,230.92

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001263
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Polycarbonate Roof Hatch Cover (House): Replacement item value  --> €19,500.00
+  * Spruce Timber Ceiling Joist (House): Repair: materials €1,879.82, labor €5,452.02, disposal €2,168.16  --> €9,500.00
+  * White Gypsum Board Ceiling Panel (House): Repair: materials €412.58, labor €911.85, disposal €160.57  --> €1,485.00
+  * Mineral Wool Insulation Batt (House): Repair: materials €866.07, labor €2,240.02, disposal €293.91  --> €3,400.00
+  * External Vinyl Siding Panel (House): Repair: materials €281.02, labor €744.07, disposal €374.91  --> €1,400.00
+  * Wooden Window Frame Assembly (House): Repair: materials €511.59, labor €1,109.87, disposal €278.54  --> €1,900.00
+
+Assessed total: €37,185.00
+VAT 20%: €7,437.00
+Total assessed: €44,622.00

@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-79
+- Policy ID: PZ-PBI-000000080
+- Claim ID: 260002979
+- Date of loss: 2026-08-11
+- Date reported: 2026-08-18
+- Risk: Landslide, rockfall
+- Cause of loss: Landslide caused roof support column to shift compromising roof structure
+- Loss summary: Damage to House
+- Damage description: Landslide caused roof support column to shift compromising roof structure
+- Contact address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+- Contact phone: SYN-Phone+884 82 000082
+- Contact IBAN: VLT00 0000 0000 0000 0000 83
+Damaged items
+- Steel roof support column (rear extension) (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €15000
+- Clay roof tiles (Section 4B, approx 50 units) (House / Landslide, rockfall): REPAIR  Estimated cost: €17000
+- Load-bearing rear brick wall segment (House / Landslide, rockfall): REPAIR  Estimated cost: €7500
+- Timber roof rafter pair (connected to failed column) (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €11500
+- Plasterboard ceiling panel (upper hallway) (House / Landslide, rockfall): REPAIR  Estimated cost: €1300
+Incident details
+- Property occupied: True
+- Mitigation: Secured the area against further rockfall; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+Date of Loss: 2026-08-11
+Location: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Event Description: A landslide caused roof support column to shift compromising roof structure following overnight summer rainfall. This displaced rear clay tiles, cracked the load-bearing brick wall, fractured timber rafters, and deformed the hallway plasterboard ceiling.
+Actions Taken: I secured the area against further rockfall, moved belongings, and arranged a professional assessment.
+Declarations: I confirm ownership, residential use, no increased risk or unoccupancy, immediate mitigating action, and allow inspection with preserved items.

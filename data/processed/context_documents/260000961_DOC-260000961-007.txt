@@ -1,0 +1,18 @@
+Invoice No. F260000961
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Heavyweight Cotton Waffle-Weave Kitchen Towel Set (Household contents): Replacement item value  ... €241.49
+  - Solid Oak Upholstered Dining Side Chair (Household contents): Material €469.97, Labor €177.93, Disposal €94.38  ... €742.28
+  - Samsung Galaxy S24 Ultra 5G Smartphone (Electronic devices): Material €1,117.50, Labor €209.46, Disposal €136.24  ... €1,463.20
+  - Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Replacement item value  ... €300.00
+  - LG OLED55C1 55-Inch 4K OLED Television (Electronic devices): Material €1,263.46, Labor €256.90, Disposal €143.84  ... €1,664.20
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €142.94, Labor €14.57, Disposal €10.18  ... €167.69
+
+Subtotal: €4,578.86
+VAT 20%: €915.77
+Total: €5,494.63

@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL AND LIGHTNING ACTIVITY REPORT
+Report Reference: NHMI/2026/08/13/LTS-SYN-08
+Date of Issue: 2026-08-13
+Subject Location: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Monitoring Station: NHMI-SYN-08 (Grid Coordinates: 48.21N, 17.15E)
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute (NHMI) certifies that on 2026-08-13, the subject location was subjected to a severe convective weather event classified as a "High-Intensity Thunderstorm with Direct Lightning Impact." The atmospheric conditions during the afternoon hours were characterized by extreme instability, rapid vertical development of cumulonimbus clouds, and significant electrostatic charge separation conducive to high-energy discharges.
+2. METEOROLOGICAL PARAMETERS
+Between 12:00 and 18:00 local time, monitoring station NHMI-SYN-08 recorded the following critical parameters:
+- Maximum Wind Gust: 112 km/h (Direction: Southwest), sustained for 4 minutes.
+- Precipitation Intensity: 48 mm/hour peak rate; total accumulation of 65 mm over the event duration.
+- Barometric Pressure: Rapid fall of 4.2 hPa within a 30-minute window preceding the peak activity.
+- Temperature: Ambient air temperature dropped from 28°C to 19°C within 20 minutes due to downdraft cooling associated with the storm cell.
+3. LIGHTNING ACTIVITY ANALYSIS
+The NHMI Wideband Lightning Detection Network registered a total of 184 lightning discharges within a 10-kilometer radius of the subject location. Of particular significance, at 14:42:15 local time, a single high-current Cloud-to-Ground (CG) discharge was detected.
+Technical analysis of the waveform indicates:
+- Peak Current Amplitude: 85 kA (Positive Polarity).
+- Strike Location: The epicenter of the discharge was triangulated to within 15 meters of the subject coordinates (38 SYN-Street-38).
+- Impact Nature: The current magnitude and localized electromagnetic field data confirm a direct physical connection to the ground at the subject site. This distinguishes the event from induced voltage surges or distant electrostatic coupling, which typically exhibit current amplitudes below 20 kA and broader dispersion patterns. The data supports the conclusion that the energy release was the result of a primary, direct atmospheric discharge.
+4. SEVERITY ASSESSMENT
+Based on the recorded data, the event is classified as "Extreme Severity." The combination of high-amplitude direct current, rapid pressure changes, and intense precipitation created a hazardous environment capable of causing immediate thermal and kinetic damage to objects located at the impact site.
+5. CONCLUSION
+The meteorological data conclusively confirms that a direct lightning strike occurred at the subject location on 2026-08-13. The physical parameters of the discharge are consistent with a primary impact event, validating the presence of a direct lightning hazard at the specified coordinates during the reported timeframe.
+Authorized Signature:
+Dr. SYN-Meteorologist
+Head of Lightning Hazard Division
+National Hydrometeorological Institute

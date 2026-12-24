@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0827-SYN08-22
+Issuance Date: 2026-08-27
+Reporting Authority: Division of Convective Storm Analysis
+LOCATION OF INTEREST:
+18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN08-22 (Grid Reference Sector 22)
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm Complex
+Severity Designation: Orange Alert / Severe Thunderstorm Warning Level 3
+METEOROLOGICAL SUMMARY:
+On the evening of August 27, 2026, between 18:30 and 20:45 local time, the designated geographic sector experienced intense convective activity characteristic of a severe summer thunderstorm. The meteorological synoptic environment was defined by high atmospheric instability, elevated convective available potential energy (CAPE), and strong low-level wind shear, creating optimal conditions for the development of high-impact convective cells with significant wind loading potential.
+STATION MEASUREMENT DATA:
+Primary observations recorded at monitoring station NHMI-SYN08-22 indicate the following parameters during the peak intensity phase of the event:
+- Peak Wind Gust Velocity: 108 km/h (Direction: 290° West-Northwest)
+- Sustained Wind Speed: 58 km/h
+- Maximum 1-Minute Average Wind: 92 km/h
+- Precipitation Accumulation: 34.2 mm recorded within a 45-minute interval
+- Maximum 1-Hour Rainfall Intensity: 41.5 mm/h
+- Atmospheric Pressure Drop: Rapid fall of 4.8 hPa recorded 20 minutes prior to peak wind onset
+- Lightning Activity: 19 cloud-to-ground (CG) discharges detected within a 5-kilometer radius of the reporting coordinates
+HYDROLOGICAL ASSESSMENT:
+The intense precipitation rate exceeded the local infiltration capacity of the soil profile, resulting in immediate surface saturation and rapid overland flow. Hydrological monitoring indicates localized ponding and elevated surface runoff rates consistent with convective rainfall events. No anomalies in subsurface water tables, groundwater uplift, or aquifer pressure were detected in the immediate vicinity. The hydrological impact is strictly limited to surface saturation and convective rainfall accumulation.
+SEVERITY AND IMPACT ANALYSIS:
+The recorded wind parameters significantly exceed standard design thresholds for non-structurally anchored external fixtures. A peak gust velocity exceeding 100 km/h generates substantial aerodynamic drag and lateral loading forces. Under these specific convective conditions, the combination of high-velocity gusts and turbulent wind shear is meteorologically sufficient to cause the structural displacement, uprooting, or collapse of external metal fixtures and street lighting infrastructure. The recorded atmospheric conditions provide a direct physical mechanism for the displacement of external objects onto adjacent property boundaries.
+CONCLUSION:
+The official meteorological and hydrological data confirms the occurrence of a severe convective thunderstorm event at the specified location and timeframe. The recorded wind speeds, precipitation intensity, and convective turbulence are consistent with high-impact wind loading scenarios capable of displacing external structures. This report serves as a technical verification of the atmospheric conditions present during the incident period.
+AUTHORIZED SIGNATURE:
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Division of Severe Weather Analysis

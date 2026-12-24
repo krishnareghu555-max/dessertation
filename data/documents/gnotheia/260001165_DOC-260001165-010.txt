@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001165
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * House (House): Replacement item value  --> €7,500.00
+  * Heavy-gauge steel workshop cabinetry bolted to north wall (Outbuilding): Replacement item value  --> €3,239.23
+  * Reinforced concrete floor slab section near east entrance (Outbuilding): Replacement item value  --> €4,650.00
+  * Brick-lined ventilation duct assembly embedded in south wall (Outbuilding): Replacement item value  --> €3,640.00
+  * Steel roller shutter guide tracks for main garage door (Outbuilding): Replacement item value  --> €576.00
+  * Internal steel security gate framework separating office area (Outbuilding): Replacement item value  --> €1,553.44
+
+Assessed total: €21,158.67
+VAT 20%: €4,231.73
+Total assessed: €25,390.40

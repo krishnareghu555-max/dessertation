@@ -1,0 +1,10 @@
+{
+  "document_id": "DOC-260000020-007",
+  "claim_id": "260000020",
+  "polycontext_id": "1050",
+  "policy_id": "PZ-PHI-000000021",
+  "product": "PHI",
+  "doc_type": "context_document",
+  "document_type": "invoice",
+  "source_dataset": "GNOTHEIA_V2"
+}

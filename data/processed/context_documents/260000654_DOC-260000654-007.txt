@@ -1,0 +1,18 @@
+Invoice No. F260000654
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Three-seater upholstered fabric sofa (Household contents): Material €2,919.67, Labor €638.59, Disposal €189.42  ... €3,747.68
+  - Hand-woven wool area rug (Household contents): Material €262.17, Labor €57.17, Disposal €30.66  ... €350.00
+  - Solid oak dining chair set (Household contents): Material €502.70, Labor €112.80, Disposal €131.69  ... €747.19
+  - Cotton blackout curtain panels (Household contents): Material €169.55, Labor €41.17, Disposal €52.24  ... €262.96
+  - Leather-bound travel trunk (Household contents): Material €406.01, Labor €120.85, Disposal €33.07  ... €559.93
+  - Ceramic decorative vase collection (Household contents): Material €1,544.10, Labor €523.84, Disposal €410.94  ... €2,478.88
+
+Subtotal: €8,146.64
+VAT 20%: €1,629.33
+Total: €9,775.97

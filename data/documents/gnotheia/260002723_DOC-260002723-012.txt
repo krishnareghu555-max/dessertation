@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002723
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * South-facing external masonry wall (Flat): Repair: materials €1,885.63, labor €2,960.33, disposal €914.04  --> €5,760.00
+  * Bituminous roof membrane and insulation (Flat): Replacement item value  --> €1,980.00
+  * Aluminum-framed double-glazed windows (Flat): Replacement item value  --> €1,100.00
+  * Internal gypsum board partition walls (Flat): Repair: materials €1,655.92, labor €3,291.35, disposal €552.73  --> €5,500.00
+
+Assessed total: €14,340.00
+VAT 20%: €2,868.00
+Total assessed: €17,208.00

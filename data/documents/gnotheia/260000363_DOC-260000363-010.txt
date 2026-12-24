@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0725-LTN-006
+DATE OF ISSUE: 2026-07-25
+SUBJECT LOCATION: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute confirms the occurrence of a Severe Convective Thunderstorm with High-Density Lightning Activity on 2026-07-25. The event is classified under the national severe weather scale as Category 3 (High Impact Localized Storm), characterized by intense electrostatic discharge, rapid barometric pressure fluctuations, and heavy convective precipitation.
+2. MONITORING INFRASTRUCTURE & DATA SOURCES
+Meteorological and hydrological data were aggregated from the primary surface observation node SYN-MS-006-KRP58, the regional lightning detection array SYN-LDN-06, and the operational C-band weather radar network. All instrumentation was calibrated, fully operational, and synchronized to UTC+1 throughout the event window.
+3. METEOROLOGICAL PARAMETERS & TEMPORAL EVOLUTION
+Event Window: 2026-07-25, 14:15 to 18:30 Local Standard Time.
+Peak Intensity Period: 16:10 to 16:50.
+Recorded Parameters at Node SYN-MS-006-KRP58:
+- Cumulative Precipitation: 52.4 mm.
+- Maximum 1-Hour Rainfall Rate: 24.8 mm (16:22–17:22).
+- Peak Wind Gust: 26.3 m/s (95 km/h) at 16:34.
+- Barometric Pressure: Rapid decline from 1013.2 hPa at 14:00 to a minimum of 1003.8 hPa at 16:15, followed by a sharp post-storm rebound.
+- Temperature: Pre-storm maximum 29.1°C; post-storm minimum 19.8°C.
+- Visibility: Dropped below 400 meters during peak convective intensity.
+4. ATMOSPHERIC STABILITY & ELECTRICAL ACTIVITY ANALYSIS
+Prior to onset, Convective Available Potential Energy (CAPE) exceeded 3,100 J/kg, indicating extreme vertical atmospheric instability. The K-Index reached 34, and the Lifted Index was -12, confirming conditions highly favorable for strong thunderstorm development.
+Lightning Detection Array SYN-LDN-06 registered 158 cloud-to-ground (CG) discharges within a 5-kilometer radius of the subject coordinates. Peak discharge density reached 42 CG strikes per square kilometer during the 16:15–16:45 interval. Electric field mill sensors recorded intensities exceeding 18 kV/m immediately preceding major ground discharges. The high frequency of negative CG strokes, combined with rapid charge neutralization cycles and steep pressure gradients, created a localized electromagnetic environment highly conducive to direct lightning impacts and strong transient induction in surface-level conductive infrastructure.
+5. HYDROLOGICAL & SURFACE IMPACT ASSESSMENT
+Intense precipitation rates temporarily exceeded local soil infiltration capacity, generating significant surface runoff and localized ponding. Radar reflectivity data confirmed a well-defined, high-intensity precipitation core moving directly over the reporting sector. No fluvial flooding, riverine overflow, or abnormal groundwater table elevation was detected at the monitoring station.
+6. OFFICIAL TECHNICAL CONCLUSION
+The recorded meteorological and electrical parameters confirm a severe, highly localized atmospheric disturbance on 2026-07-25. The combination of extreme convective instability, high-density cloud-to-ground lightning activity, and rapid pressure gradients is technically consistent with the generation of acute electrical overstress and transient voltage surges affecting exposed or grounded surface installations within the specified vicinity.
+Authorized Signature:
+Dr. SYN-Name-06
+Director of Operational Meteorology & Lightning Research
+National Hydrometeorological Institute (NHMI)
+SYN-Country

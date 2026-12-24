@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000100
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Solid oak freestanding bookcase (Household contents): Repair: materials €1,225.67, labor €231.51, disposal €40.72  --> €1,497.90
+  * Hand-woven wool floor rug (Household contents): Replacement item value  --> €374.50
+  * Stacked cotton duvet cover set (Household contents): Repair: materials €565.89, labor €92.91, disposal €84.37  --> €743.17
+  * Glass-door display cabinet with ceramic ornaments (Household contents): Repair: materials €62.60, labor €15.99, disposal €18.41  --> €97.00
+  * Upholstered fabric armchair (Household contents): Repair: materials €374.29, labor €91.13, disposal €102.54  --> €567.96
+  * Wooden folding table used for hobby projects (Household contents): Repair: materials €725.18, labor €208.54, disposal €235.15  --> €1,168.87
+
+Assessed total: €4,449.40
+VAT 20%: €889.88
+Total assessed: €5,339.28

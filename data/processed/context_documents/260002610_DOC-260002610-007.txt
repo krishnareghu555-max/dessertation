@@ -1,0 +1,17 @@
+Invoice No. F260002610
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Rendered concrete basement perimeter wall (House): Material €3,317.80, Labor €5,076.44, Disposal €1,605.76  ... €10,000.00
+  - Structural timber ground floor joists (House): Material €2,669.29, Labor €6,184.54, Disposal €2,077.95  ... €10,931.78
+  - Plaster finish on ground-floor hallway walls (House): Material €2,640.60, Labor €7,044.34, Disposal €2,315.06  ... €12,000.00
+  - Rubberized underlay beneath vinyl flooring (House): Replacement item value  ... €8,000.00
+  - Steel support beam near rear entrance (House): Material €2,404.47, Labor €5,060.05, Disposal €535.48  ... €8,000.00
+
+Subtotal: €48,931.78
+VAT 20%: €9,786.36
+Total: €58,718.14

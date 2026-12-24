@@ -1,0 +1,17 @@
+Invoice No. F260002555
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Solid oak hall console table (Household contents): Material €1,860.95, Labor €520.52, Disposal €118.53  ... €2,500.00
+  - Hand-woven wool hallway runner (Household contents): Material €1,780.65, Labor €444.73, Disposal €332.26  ... €2,557.64
+  - Upholstered velvet lounge chair (Household contents): Material €298.65, Labor €94.45, Disposal €21.60  ... €414.70
+  - Ceramic decorative storage jar (Household contents): Material €193.35, Labor €76.22, Disposal €13.99  ... €283.56
+  - Hardwood coat stand with hooks (Household contents): Material €187.34, Labor €62.47, Disposal €50.19  ... €300.00
+
+Subtotal: €6,055.90
+VAT 20%: €1,211.18
+Total: €7,267.08

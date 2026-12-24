@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000437
+Assessor: SYN-Inspector-8702
+Address: 710 SYN-Street-8702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 01 008701
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Multi-wall polycarbonate roofing sheet set (12mm thickness) (Outbuilding): Repair: materials €1,601.45, labor €2,251.27, disposal €107.28  --> €3,960.00
+  * Galvanized steel ridge cap assembly (Outbuilding): Replacement item value  --> €3,900.00
+  * Copper downspout elbow joint (Outbuilding): Replacement item value  --> €3,900.00
+  * Vinyl siding panel cluster (beige textured finish) (House): Repair: materials €569.15, labor €802.99, disposal €27.86  --> €1,400.00
+  * Aluminum seamless gutter run section (House): Repair: materials €2,154.78, labor €4,015.58, disposal €1,329.64  --> €7,500.00
+  * Fiberglass-reinforced plastic skylight frame (House): Repair: materials €1,808.81, labor €4,210.81, disposal €860.38  --> €6,880.00
+
+Assessed total: €27,540.00
+VAT 20%: €5,508.00
+Total assessed: €33,048.00

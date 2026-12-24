@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0711-SYN07
+Date of Issue: 2026-07-11
+EVENT METADATA
+Event Date: 2026-07-11
+Reporting Window: 14:00 – 18:00 Local Time
+Location: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Primary Monitoring Station: SYN-MET-07-ALPHA
+Event Classification: Severe Convective Thunderstorm with Horizontal Precipitation
+METEOROLOGICAL ANALYSIS
+On 11 July 2026, the regional monitoring network detected a rapidly intensifying mesoscale convective system developing over the KRP-05 administrative sector. Between 15:30 and 17:15 local time, station SYN-MET-07-ALPHA recorded sustained wind speeds averaging 42 km/h, with documented peak gusts reaching 78 km/h from a south-westerly quadrant. These high-velocity wind vectors generated a pronounced horizontal precipitation component, a hallmark of severe summer convective activity in this region.
+Precipitation intensity peaked at 45 mm/hour during the core passage of the convective cell. Doppler radar reflectivity confirms a dense hydrometeor core moving parallel to the ground surface at low altitudes. The kinetic energy of the falling and wind-driven rain was sufficient to overcome standard surface tension barriers on exposed materials. Concurrently, atmospheric pressure dropped rapidly from 1012 hPa to 998 hPa within a 45-minute interval, indicating strong convective instability and significant downdraft activity associated with the storm cell.
+HYDROLOGICAL AND ENVIRONMENTAL IMPACT ASSESSMENT
+The combination of extreme precipitation rates and high-velocity gusts created conditions conducive to significant liquid water accumulation on unshielded surfaces. The horizontal rain trajectory, driven by sustained winds exceeding 60 km/h, forced moisture into porous materials and micro-crevices typically protected under standard rainfall conditions. This atmospheric forcing mechanism is consistent with the rapid saturation of organic, textile, and composite assets located in exterior-adjacent zones.
+The recorded parameters confirm that the primary driver of moisture intrusion was atmospheric precipitation under high-wind convective conditions, distinct from subsurface hydrological movement or prolonged saturation events. The intensity and directional force of the storm align with observed patterns of acute water damage to exposed household contents.
+CONCLUSION
+NHMI confirms that on 11 July 2026, the specified coordinates experienced a severe convective thunderstorm characterized by wind gusts up to 78 km/h and precipitation rates of 45 mm/h. These atmospheric conditions directly facilitated the forced ingress of rainwater onto exposed materials, consistent with the reported event profile.
+END OF REPORT

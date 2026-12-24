@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002140
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-03-10
+
+Damage assessment:
+  * Porch roof timber framing system (House): Replacement item value  --> €19,500.00
+  * Composite front entrance door frame (House): Repair: materials €322.49, labor €808.65, disposal €233.86  --> €1,365.00
+  * Exterior brick facade cladding (House): Repair: materials €2,211.41, labor €5,506.45, disposal €1,582.14  --> €9,300.00
+  * Pressure-treated porch floor joists (House): Repair: materials €3,088.62, labor €6,697.50, disposal €1,713.88  --> €11,500.00
+  * Aluminum rain gutter run (House): Replacement item value  --> €7,500.00
+  * Interior entryway ceiling drywall (House): Repair: materials €2,023.17, labor €6,101.49, disposal €1,775.34  --> €9,900.00
+
+Assessed total: €59,065.00
+VAT 20%: €11,813.00
+Total assessed: €70,878.00

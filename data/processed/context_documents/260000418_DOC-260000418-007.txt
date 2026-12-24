@@ -1,0 +1,17 @@
+Invoice No. F260000418
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Velvet-upholstered accent armchair (Household contents): Material €1,186.97, Labor €538.82, Disposal €91.62  ... €1,817.41
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak coffee table (Household contents): Material €910.92, Labor €235.61, Disposal €75.60  ... €1,222.13
+  - Set of glazed ceramic vases (Household contents): Material €520.69, Labor €135.69, Disposal €77.71  ... €734.09
+  - Cotton throw blankets (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €4,473.63
+VAT 20%: €894.73
+Total: €5,368.36

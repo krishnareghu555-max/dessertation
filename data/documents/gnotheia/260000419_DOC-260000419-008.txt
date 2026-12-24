@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000419
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Large plastic shampoo bottle (Household contents): Replacement item value  --> €1,648.56
+  * Woven cotton bath mat (Household contents): Replacement item value  --> €69.51
+  * Ceramic wall-mounted soap dispenser (Household contents): Repair: materials €972.94, labor €424.63, disposal €270.11  --> €1,667.68
+  * Hardwood toothbrush holder (Household contents): Repair: materials €130.14, labor €31.50, disposal €22.36  --> €184.00
+  * Packaged facial tissue box (Household contents): Replacement item value  --> €147.00
+  * Plastic loofah sponge (Household contents): Replacement item value  --> €40.00
+
+Assessed total: €3,756.75
+VAT 20%: €751.35
+Total assessed: €4,508.10

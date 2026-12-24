@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001494
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €2,009.49, labor €674.96, disposal €362.20  --> €3,046.65
+  * Woven rattan armchair (Household contents): Replacement item value  --> €1,900.00
+  * Embroidered cotton bedspread (Household contents): Repair: materials €444.45, labor €150.94, disposal €20.43  --> €615.82
+  * Hand-blown glass decorative bowl (Household contents): Replacement item value  --> €88.00
+  * Mahogany writing desk (Household contents): Repair: materials €832.84, labor €242.58, disposal €144.50  --> €1,219.92
+
+Assessed total: €6,870.39
+VAT 20%: €1,374.08
+Total assessed: €8,244.47

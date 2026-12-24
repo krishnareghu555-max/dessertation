@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001175
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Solid oak dining table with six matching chairs (Household contents): Repair: materials €1,753.77, labor €355.33, disposal €415.94  --> €2,525.04
+  * Hand-woven wool area rug measuring eight by ten feet (Household contents): Replacement item value  --> €250.58
+  * Upholstered linen reading chair with wooden frame (Household contents): Repair: materials €378.54, labor €137.03, disposal €126.00  --> €641.57
+  * Hardwood three-tier bookshelf unit (Household contents): Repair: materials €987.63, labor €231.47, disposal €85.23  --> €1,304.33
+  * Cotton duvet cover and sheet set (Household contents): Repair: materials €95.50, labor €39.58, disposal €14.92  --> €150.00
+
+Assessed total: €4,871.52
+VAT 20%: €974.30
+Total assessed: €5,845.82

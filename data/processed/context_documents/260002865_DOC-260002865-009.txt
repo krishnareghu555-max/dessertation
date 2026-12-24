@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002865
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Kitchen West Wall Plaster Surface (House): Repair: materials €2,628.15, labor €4,932.00, disposal €1,239.85  --> €8,800.00
+  * Bathroom Ceiling Gypsum Board (House): Repair: materials €2,574.73, labor €6,191.88, disposal €933.39  --> €9,700.00
+  * Living Room Timber Floorboards (House): Repair: materials €1,485.42, labor €2,632.93, disposal €243.27  --> €4,361.62
+  * Dining Room Internal Wall Paint (House): Repair: materials €3,083.07, labor €4,061.22, disposal €1,575.71  --> €8,720.00
+  * Hallway Wooden Baseboard Skirting (House): Repair: materials €83.80, labor €131.07, disposal €35.13  --> €250.00
+
+Assessed total: €31,831.62
+VAT 20%: €6,366.32
+Total assessed: €38,197.94

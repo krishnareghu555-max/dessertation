@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Reference: NHMI-2026-0825-EL-08
+Date of Issue: 2026-08-25
+SUBJECT: Meteorological and Electrical Discharge Analysis
+LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+EVENT WINDOW: 2026-08-25, 15:45–16:30 Local Time
+SYNOPSIS:
+On 25 August 2026, a severe convective weather system traversed the region, characterized by intense vertical development and high electrical charge density. The National Lightning Detection Network (NLDN) and primary synoptic station SYN-STN-08A recorded parameters consistent with a high-energy cloud-to-ground (CG) discharge event terminating at the specified coordinates.
+OBSERVED METEOROLOGICAL PARAMETERS (STATION SYN-STN-08A):
+- Atmospheric Pressure: 1001.8 hPa (falling at 1.4 hPa/hour)
+- Air Temperature: 24.2°C
+- Relative Humidity: 88%
+- Wind: Sustained 38 km/h NW; Peak Gusts 92 km/h at 16:12
+- Precipitation: 24.5 mm accumulated within 60-minute interval
+- Convective Available Potential Energy (CAPE): 3,150 J/kg
+- Radar Reflectivity: >55 dBZ at low levels, indicating heavy precipitation cores and strong updrafts.
+LIGHTNING DISCHARGE DATA (NODE SYN-LDN-08B):
+The regional lightning mapping array detected 53 cloud-to-ground flashes within a 5-kilometer radius during the event window. A primary discharge event was geolocated directly over the subject address coordinates.
+- Discharge Type: Cloud-to-Ground (Direct Termination)
+- Polarity: Positive (+)
+- Peak Current: 45 kA
+- Return Stroke Duration: 180 µs
+- Charge Transfer: 12 Coulombs
+- Proximity to Structure: <5 meters horizontal deviation
+- Path Characteristics: The return stroke originated from the upper structure level and propagated downward through conductive pathways, consistent with observed thermal damage patterns in metallic infrastructure.
+TECHNICAL ASSESSMENT:
+The recorded electrical parameters indicate a direct atmospheric strike with significant thermal and electromagnetic energy release. The positive polarity and peak current magnitude exceed standard background thresholds and are physically consistent with the generation of extreme localized heat and conductive path failure in metallic infrastructure. The detection network confirms the primary causal mechanism was a direct cloud-to-ground interaction. The event does not exhibit characteristics of indirect induced surges, substation faults, or hydrological pressure anomalies. The data isolates the loss mechanism to a singular, high-energy atmospheric discharge event.
+SEVERITY CLASSIFICATION:
+Level 4 – Severe Thunderstorm with Direct High-Energy Electrical Discharge.
+CERTIFICATION:
+This document certifies the objective meteorological and electrophysical conditions recorded by NHMI monitoring infrastructure. The data confirms a direct lightning strike event at the specified location on the stated date.
+AUTHORIZED SIGNATURE:
+Dr. [Redacted], Chief Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country
+Contact: SYN-Phone+884 082 1199

@@ -1,0 +1,13 @@
+Invoice No. F260002146
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-10-03
+Due Date: 2026-10-17
+
+Items:
+  - damaged House (House): Material €2,605.17, Labor €4,132.07, Disposal €1,262.76  ... €8,000.00
+
+Subtotal: €8,000.00
+VAT 20%: €1,600.00
+Total: €9,600.00

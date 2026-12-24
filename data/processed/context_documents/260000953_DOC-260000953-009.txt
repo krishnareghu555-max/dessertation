@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000953
+Assessor: SYN-Inspector-714
+Address: 714 SYN-Street-714, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 13 000713
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Rear elevation load-bearing brickwork section (House): Repair: materials €2,518.93, labor €3,721.60, disposal €959.47  --> €7,200.00
+  * Ground floor plaster-lined cavity wall partition (House): Repair: materials €3,607.33, labor €6,308.66, disposal €1,004.01  --> €10,920.00
+  * External uPVC casement window assembly (House): Replacement item value  --> €1,900.00
+  * Timber gable-end roof truss framework (House): Repair: materials €4,081.81, labor €10,231.72, disposal €4,686.47  --> €19,000.00
+  * Fixed ceramic roof tiling slope (House): Repair: materials €5,328.30, labor €12,049.99, disposal €2,121.71  --> €19,500.00
+  * Steel-reinforced external security door unit (Outbuilding): Repair: materials €201.13, labor €314.66, disposal €78.21  --> €594.00
+  * Masonry retaining wall segment (integral) (Outbuilding): Repair: materials €1,018.01, labor €1,955.39, disposal €546.60  --> €3,520.00
+
+Assessed total: €62,634.00
+VAT 20%: €12,526.80
+Total assessed: €75,160.80

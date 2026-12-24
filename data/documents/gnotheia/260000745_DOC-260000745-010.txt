@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000745
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Pressed wood laminate flooring panels (Flat): Repair: materials €340.67, labor €863.09, disposal €281.24  --> €1,485.00
+  * Solid wood internal door frame casing (Flat): Repair: materials €199.57, labor €402.38, disposal €150.05  --> €752.00
+  * Engineered oak parquet flooring (Flat): Repair: materials €1,307.16, labor €2,462.58, disposal €530.26  --> €4,300.00
+  * Plasterboard wall skirting section (Flat): Repair: materials €692.56, labor €985.09, disposal €167.85  --> €1,845.50
+
+Assessed total: €8,382.50
+VAT 20%: €1,676.50
+Total assessed: €10,059.00

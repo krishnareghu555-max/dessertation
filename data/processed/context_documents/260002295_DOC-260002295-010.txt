@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002295
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * 1200x1500mm tempered safety glass rooflight pane (House): Replacement item value  --> €7,500.00
+  * Extruded anodized aluminum rooflight support frame (House): Repair: materials €2,772.33, labor €4,067.95, disposal €659.72  --> €7,500.00
+  * Moisture-resistant plasterboard ceiling panel (House): Repair: materials €487.04, labor €822.74, disposal €55.22  --> €1,365.00
+  * Interior painted drywall surface section (House): Repair: materials €2,590.17, labor €3,882.24, disposal €1,027.59  --> €7,500.00
+  * Solid oak engineered wood flooring planks (House): Repair: materials €2,358.30, labor €4,094.56, disposal €1,147.14  --> €7,600.00
+  * Load-bearing timber ceiling joist (House): Repair: materials €2,395.77, labor €5,351.02, disposal €1,953.21  --> €9,700.00
+
+Assessed total: €41,165.00
+VAT 20%: €8,233.00
+Total assessed: €49,398.00

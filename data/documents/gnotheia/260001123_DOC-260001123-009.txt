@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001123
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,287.89, labor €361.41, disposal €337.21  --> €1,986.51
+  * LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,831.20
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * Dell XPS 8960 Desktop Computer (Electronic devices): Repair: materials €1,104.26, labor €224.51, disposal €201.23  --> €1,530.00
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices): Repair: materials €480.91, labor €103.39, disposal €30.25  --> €614.55
+
+Assessed total: €8,475.30
+VAT 20%: €1,695.06
+Total assessed: €10,170.36

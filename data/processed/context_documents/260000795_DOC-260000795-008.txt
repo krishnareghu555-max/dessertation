@@ -1,0 +1,34 @@
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+INSTITUTION: NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT: SEVERE WEATHER MONITORING AND ANALYSIS
+REPORT REFERENCE: NHMI-WX-2026-0821-08-SYN
+DATE OF ISSUE: 2026-08-21
+SUBJECT: TECHNICAL VERIFICATION OF METEOROLOGICAL CONDITIONS FOR INCIDENT AT 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-COUNTRY
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has conducted a comprehensive analysis of atmospheric and hydrological data corresponding to the reported incident at the geolocation specified above. This report serves as an official technical assessment of the weather phenomena present on the date of the event. Based on data retrieved from the nearest operational monitoring stations and regional radar networks, this document confirms the occurrence of a severe localized convective storm system characterized by high-velocity wind gusts and intense precipitation rates. The findings indicate that the environmental conditions were sufficient to generate significant wind pressure differentials and rapid water infiltration potential, consistent with the reported damage to movable household contents.
+2. LOCATION AND GEOSPATIAL CONTEXT
+The subject location is georeferenced at coordinates corresponding to the municipal district of SYN-City-08, KRP-82 01, SYN-Country. The specific site at 98 SYN-Street-98 is situated in a topographical zone classified as a moderate urban drainage basin. The surrounding terrain consists of flat residential development with localized impervious surfaces. This geographical context influences the behavior of convective storms, often leading to rapid pooling of surface water and the concentration of wind turbulence in built-up areas.
+3. METEOROLOGICAL ANALYSIS
+3.1 Synoptic Setup
+On the date of the incident, the regional atmosphere was characterized by a highly unstable thermodynamic profile. A stationary frontal boundary interacting with a localized low-pressure trough created favorable conditions for deep convection. Vertical wind shear and high Convective Available Potential Energy (CAPE) values exceeded 2,500 J/kg, indicating a high probability of severe thunderstorm development.
+3.2 Wind Velocity and Pressure Analysis
+Data from the primary monitoring station (ID: WX-STN-08-SYN), located within a 2.5 km radius of the subject address, recorded a distinct shift in wind patterns during the late afternoon hours (15:00–17:30 local time).
+- Sustained Wind Speed: Averaged 35 km/h with directional shifts from the South-West.
+- Peak Gusts: Maximum instantaneous gusts were recorded at 72 km/h.
+- Gust Factor: The ratio of peak gusts to sustained wind speed indicated high turbulence levels.
+These wind velocities generate substantial dynamic pressure against vertical surfaces. At the recorded speeds, the wind load is sufficient to compromise the integrity of building envelopes, potentially forcing air and moisture through minor structural gaps or openings. This mechanism explains the likelihood of wind-driven rain and debris entering the interior occupied space, directly impacting household contents.
+3.3 Precipitation and Hydrological Impact
+Concurrent with the wind event, the region experienced a period of intense precipitation.
+- Precipitation Intensity: Peak rainfall rates reached 45 mm per hour during the 15-minute window of maximum storm activity.
+- Total Accumulation: Approximately 38 mm of rainfall was recorded at the subject location within a two-hour window.
+The rapid accumulation of rainfall exceeded the infiltration capacity of the local soil, leading to immediate surface saturation. This condition promotes the generation of sheet flow and localized surface runoff. The hydrological analysis confirms that the volume and velocity of this runoff are capable of elevating water levels near building foundations and facilitating the ingress of water into ground-floor and lower-level interior spaces.
+4. SEVERITY CLASSIFICATION
+Based on the combined metrics of wind velocity, precipitation intensity, and convective energy, the event is classified by the NHMI as a "Severe Localized Convective Storm" (Class III). This classification denotes a weather event with a high potential for property exposure, specifically regarding wind-driven infiltration and surface water damage.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-21, the subject location was subjected to extreme meteorological conditions. The recorded wind gusts exceeding 65 km/h and the intense precipitation rates provide a scientifically valid causal link for the reported damage to household contents. The data supports the conclusion that the damage mechanism was driven by external storm forces—specifically wind pressure and surface water runoff—rather than internal structural failure or groundwater intrusion.
+This report is issued for the purpose of technical verification of weather conditions. All data presented is derived from official NHMI monitoring networks and is subject to the institute’s quality assurance protocols.
+AUTHORIZED SIGNATURE:
+Dr. E. V. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

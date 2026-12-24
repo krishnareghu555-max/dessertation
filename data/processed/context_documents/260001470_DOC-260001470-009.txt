@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0803-SYN03-LT
+DATE OF ISSUE: 2026-08-03
+OBSERVATION PERIOD: 2026-08-03, 16:00 to 22:00 Local Time
+PRIMARY REFERENCE STATION: SYN-MET-03-KRP07
+SUBJECT COORDINATES: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+EXECUTIVE SUMMARY:
+This document constitutes an official technical assessment issued by the National Hydrometeorological Institute (NHMI) regarding severe convective atmospheric conditions recorded on 2026-08-03. The purpose of this report is to document meteorological parameters, including precipitation intensity, wind dynamics, barometric fluctuations, and lightning discharge density, observed in the vicinity of the specified subject location. The data presented herein confirms the occurrence of a high-impact thunderstorm event characterized by extreme atmospheric electrical activity. These conditions are scientifically documented as capable of inducing transient overvoltages and electromagnetic interference within low-voltage distribution networks and connected electrical systems.
+SYNOPTIC AND ATMOSPHERIC ANALYSIS:
+On the afternoon of 2026-08-03, the KRP-07 region was influenced by a highly unstable synoptic pattern. A deep upper-level trough positioned over western SYN-Country interacted with a warm, moist low-level jet stream advancing from the south. By 14:00, surface temperatures at reference station SYN-MET-03-KRP07 had risen to 31.4°C, while the dew point remained elevated at 22.1°C. This thermal profile generated a steep lapse rate, resulting in Convective Available Potential Energy (CAPE) values exceeding 2,850 J/kg. Such energy levels indicate a high propensity for vigorous vertical development of cumulonimbus clouds. At 16:45, rapid condensation nuclei activation triggered the formation of a multi-cellular thunderstorm complex approximately 9 kilometers west of the subject coordinates.
+PRECIPITATION AND WIND METRICS:
+Between 17:30 and 19:30, the storm complex intensified significantly as it approached the subject area. Reference station SYN-MET-03-KRP07 recorded extreme precipitation rates during this window. The peak intensity reached 44.2 mm/hour at 18:15, with a cumulative rainfall total of 71.5 mm recorded over the three-hour observation period. This volume exceeds the regional 95th percentile threshold for August meteorological events. Concurrent anemometer data indicated severe wind gusts associated with strong downdrafts. Peak gust speeds reached 98 km/h (27.2 m/s) at the standard 10-meter height. These wind parameters are consistent with microburst activity often observed in mature severe thunderstorms.
+LIGHTNING ACTIVITY AND ELECTRICAL PARAMETERS:
+The most critical meteorological parameter for this event was the density and magnitude of lightning discharges. The NHMI lightning detection array registered a total of 387 distinct strikes within a 5-kilometer radius of the subject location between 17:40 and 19:20. Notably, 18 direct or near-miss cloud-to-ground (CG) strikes were logged within a 1-kilometer perimeter of the subject coordinates. The peak current magnitude for the closest recorded strike was measured at 92 kiloamperes (kA). High-amplitude discharges of this nature generate intense electromagnetic pulse (EMP) fields, with local field strengths exceeding 5,000 volts per meter. From a physics standpoint, these rapid changes in the electromagnetic environment are technically documented as the primary mechanism for inducing voltage transients and surges in local power distribution grids and connected electronic infrastructure.
+SEVERITY CLASSIFICATION:
+Based on the integrated analysis of CAPE indices, precipitation intensity, wind gusts, and lightning density, this event is officially classified under the NHMI Severe Weather Scale as follows:
+CLASSIFICATION: SEVERE THUNDERSTORM – LEVEL 3 (HIGH IMPACT)
+DEFINITION: A convective storm event producing extreme lightning density, heavy precipitation, and strong winds, with a high probability of causing electrical grid instability and transient overvoltage events in the affected zone.
+TECHNICAL CONCLUSION:
+The National Hydrometeorological Institute confirms that on 2026-08-03, the subject location at 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country was subjected to a severe thunderstorm event. The recorded atmospheric data, specifically the high-frequency lightning discharges and associated electromagnetic field intensities, are scientifically consistent with mechanisms that generate power surges and overvoltage transients in electrical systems. This report serves as an official verification of the meteorological conditions present at the time of the incident.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

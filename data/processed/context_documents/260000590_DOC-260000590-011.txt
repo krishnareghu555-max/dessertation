@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000590
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Solid mahogany dining table (Household contents): Replacement item value  --> €2,640.72
+  * Hand-knotted wool area rug (Household contents): Repair: materials €211.20, labor €78.13, disposal €10.67  --> €300.00
+  * Set of six upholstered linen dining chairs (Household contents): Replacement item value  --> €762.13
+  * Ceramic decorative vase collection (Household contents): Replacement item value  --> €13,564.31
+  * Personal leather-bound document archive box (Household contents): Repair: materials €96.19, labor €18.28, disposal €19.03  --> €133.50
+  * Wooden freestanding bookcase (Household contents): Repair: materials €995.37, labor €411.77, disposal €105.50  --> €1,512.64
+  * Debris removal expenses (Debris removal expenses): Service: materials €112.94, labor €251.60, disposal €110.46  --> €475.00
+
+Assessed total: €19,388.30
+VAT 20%: €3,877.66
+Total assessed: €23,265.96

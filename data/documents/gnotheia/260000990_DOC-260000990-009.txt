@@ -1,0 +1,16 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-25-SYN03-KRP
+DATE OF ISSUE: 2026-07-25
+REPORTING STATION: SYN-WS-03-KRP (Primary Synoptic Station)
+SUBJECT: Meteorological Assessment of Convective Activity and Wind Parameters
+This official document certifies the meteorological conditions recorded by the National Hydrometeorological Institute (NHMI) regarding the severe weather event that impacted the KRP-47 administrative district. The data presented herein pertains exclusively to the atmospheric state observed at the reporting station located in proximity to the reference coordinates: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country.
+**EVENT TIMELINE AND CLASSIFICATION**
+On 25 July 2026, between 14:00 and 17:00 local time, the region experienced a severe localized summer thunderstorm. Based on synoptic analysis and real-time telemetry from Station SYN-WS-03-KRP, the event is classified as a High-Impact Convective Storm.
+**METEOROLOGICAL MEASUREMENTS**
+1. **Wind Velocity and Gusts:** The anemometer recorded a rapid intensification of wind speeds starting at 15:30. While sustained winds averaged 35 km/h, the critical parameter for this event was the peak gust velocity. The station registered maximum gusts reaching 64 km/h (17.8 m/s) at a standard height of 10 meters. These gusts exhibited significant directional shear consistent with microburst outflows. Such wind intensities exceed the structural threshold for mature vegetation stability and are capable of generating substantial mechanical stress on external building components.
+2. **Precipitation Intensity:** The event was accompanied by torrential rainfall. The tipping-bucket rain gauge recorded a total accumulation of 38.2 mm over a 90-minute duration. The peak intensity reached 24 mm/hour between 15:45 and 16:15. This rate of precipitation aligns with the WMO classification for heavy rainfall, contributing to saturated ground conditions and increased weight loads on organic matter.
+3. **Atmospheric Pressure:** Barometric pressure dropped precipitously from 1014 hPa to 1005 hPa within a two-hour window, indicating a deepening low-pressure system and high atmospheric instability (CAPE values exceeding 1,800 J/kg).
+**CONCLUSION**
+The National Hydrometeorological Institute confirms that on 25 July 2026, the KRP-47 region was subjected to a severe thunderstorm characterized by torrential rain and peak wind gusts exceeding 60 km/h. The recorded meteorological parameters are sufficient to explain the detachment of large organic matter and the subsequent impact on exposed exterior surfaces due to wind force. This report serves as a technical verification of the weather conditions at the time of the incident.
+END OF REPORT

@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference No.: NHMI-SYN-2026-08-18-0042
+Reporting Station ID: STN-SYN01-WX
+DATE OF OBSERVATION: 2026-08-18
+REPORTING DATE: 2026-08-18
+LOCATION: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with High-Wind Gusts
+SEVERITY LEVEL: Category 3 (High Impact / Structural Stress Threshold Exceeded)
+METEOROLOGICAL DATA SUMMARY:
+- Peak Wind Gust Velocity: 105 km/h (Direction: North-Northwest)
+- Sustained Wind Speed (10-min average): 68 km/h
+- Maximum Hourly Precipitation Rate: 32 mm/h
+- Total Event Precipitation Accumulation: 45 mm
+- Surface Atmospheric Pressure: 996 hPa (Rapidly falling; -12 hPa in 90 minutes)
+- Surface Temperature: 29°C
+- Visibility at Peak Intensity: < 200 meters
+- Radar Reflectivity (Z): > 60 dBZ (Core of convective cell)
+- Convective Available Potential Energy (CAPE): 2,850 J/kg
+TECHNICAL ANALYSIS:
+On the afternoon of 2026-08-18, automated monitoring systems at the designated coordinates recorded the rapid intensification of a severe convective weather system. Atmospheric profiling between 13:30 and 14:45 local time indicated a highly unstable air mass, characterized by elevated CAPE values and significant low-level vertical wind shear. These thermodynamic conditions facilitated the development of a mature supercell structure with strong downdrafts and microburst activity.
+The recorded wind parameters demonstrate that gusts reached velocities sufficient to generate substantial aerodynamic lift and shear stress on exposed objects and lightweight items within the vicinity. The rapid barometric pressure decline of 12 hPa over a short duration further contributed to explosive convection and turbulent airflow patterns. Concurrently, the event produced intense precipitation at rates exceeding 30 mm/h, creating conditions conducive to rapid surface runoff and wind-driven water intrusion into interior spaces through compromised barriers.
+The combination of high-velocity winds and heavy rainfall aligns with the national meteorological criteria for a severe thunderstorm event capable of displacing unsecured objects and causing secondary mechanical damage through impact and water ingress. All data points were verified against redundant sensor arrays, and no equipment malfunctions were detected during the observation period.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that the atmospheric conditions on 2026-08-18 at the specified location met the technical thresholds for a severe convective storm. The recorded wind speeds and precipitation rates provide a scientifically valid basis for the reported mechanical failure of exposed objects and subsequent environmental intrusion. This report serves as the official technical verification of the weather parameters for the stated date and location.
+AUTHORIZED SIGNATURE:
+Dr. Elena Voss
+Lead Senior Meteorologist
+National Hydrometeorological Institute
+Contact: SYN-Phone+884 01 22 33 44
+Official Seal: [NHMI-VERIFIED]

@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL VERIFICATION REPORT
+Reference Number: NHMI-2026-08-04-SYN-10-04
+Date of Issue: 2026-08-04
+Reporting Authority: Division of Severe Weather Analysis
+SUBJECT: Verification of Convective Weather Event and Electrical Discharge Activity
+LOCATION OF INTEREST:
+50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) hereby certifies the meteorological and hydrological conditions recorded at the above-referenced coordinates on the afternoon of 04 August 2026. This report provides technical data regarding atmospheric instability, precipitation intensity, and electrical discharge activity observed during the event window. The data confirms the presence of a severe convective system characterized by high-voltage electrical activity and significant kinetic energy transfer.
+METEOROLOGICAL OBSERVATION DATA:
+Data Source: Automated Synoptic Station `SYN-RAD-10-04` (Primary) and Regional Lightning Detection Network.
+Time Window: 16:00 – 19:00 Local Standard Time.
+1. Atmospheric Stability and Thermodynamics:
+- Convective Available Potential Energy (CAPE): 2,850 J/kg (High Instability).
+- Lifting Condensation Level (LCL): 650 meters (Low, indicating efficient cloud formation).
+- Surface Temperature: 28.4°C at event onset.
+- Pressure Trend: Rapid barometric fall of 4.2 hPa over 90 minutes, indicating strong updraft development.
+2. Wind and Kinetic Activity:
+- Sustained Wind Speed: 42 km/h (North-Northwest quadrant).
+- Peak Gust Velocity: 98.4 km/h recorded at 18:15.
+- Microburst Indicators: Doppler radar signatures consistent with localized downward vertical wind velocities exceeding 15 m/s.
+3. Precipitation and Hydrology:
+- Accumulated Rainfall: 41.5 mm within a 45-minute interval.
+- Peak Intensity: 28 mm/hour.
+- Runoff Potential: Critical saturation levels reached in immediate vicinity.
+4. Electrical Discharge Activity:
+- Total Cloud-to-Ground (CG) Strikes: 156 strikes detected within a 5km radius of the subject coordinates.
+- Peak Amplitude: 45 kA (Kiloamperes) recorded at 18:42.
+- Polarity: Mixed positive and negative leaders; positive leaders associated with higher current density and greater thermal potential.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event is classified as follows:
+- Storm Type: Severe Super-Cellular Thunderstorm.
+- Electrical Hazard Level: Class 4 (Extreme Risk of Direct Strike and Thermal Shock).
+- Wind Hazard: Gale Force (Beaufort Scale 9).
+CONCLUSION:
+The meteorological data confirms that the atmosphere over the subject location on 04 August 2026 contained sufficient energy and instability to support high-amperage direct lightning strikes and severe convective wind gusts. The recorded electrical discharge parameters are consistent with the physical mechanisms required to induce rapid thermal expansion and structural stress on exposed metallic conductors and adjacent building materials.
+Signed,
+Lead Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-10, SYN-Country

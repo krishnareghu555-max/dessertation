@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002141
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Exterior Front Brickwork Facade (House): Repair: materials €1,738.20, labor €4,819.23, disposal €1,942.57  --> €8,500.00
+  * Primary Entrance Timber Door Assembly (House): Replacement item value  --> €1,400.00
+  * Roof Overhang Fascia Boarding (House): Repair: materials €5,079.97, labor €11,236.46, disposal €2,283.57  --> €18,600.00
+  * Detached Garage External Sheathing Panels (Outbuilding): Repair: materials €484.32, labor €774.16, disposal €121.52  --> €1,380.00
+  * Internal Garage Support Beams (Outbuilding): Repair: materials €267.39, labor €827.73, disposal €320.72  --> €1,415.84
+
+Assessed total: €31,295.84
+VAT 20%: €6,259.17
+Total assessed: €37,555.01

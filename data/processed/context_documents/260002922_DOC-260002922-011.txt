@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002922
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Load-bearing brick exterior wall (House): Repair: materials €2,677.81, labor €6,416.88, disposal €405.31  --> €9,500.00
+  * Timber front entry door frame (House): Repair: materials €431.54, labor €737.59, disposal €230.87  --> €1,400.00
+  * External reinforced concrete stairs (House): Replacement item value  --> €7,500.00
+  * Perimeter concrete foundation slab (House): Repair: materials €1,844.04, labor €4,732.31, disposal €923.65  --> €7,500.00
+
+Assessed total: €25,900.00
+VAT 20%: €5,180.00
+Total assessed: €31,080.00

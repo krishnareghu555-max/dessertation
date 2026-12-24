@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002277
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Fixed 1.5-meter oak-effect kitchen cabinet run (Flat): Replacement item value  --> €12,750.00
+  * Standard gypsum plasterboard partition wall (Flat): Repair: materials €1,579.59, labor €3,283.33, disposal €637.08  --> €5,500.00
+  * High-pressure laminate floor covering (Flat): Repair: materials €2,315.67, labor €4,011.30, disposal €1,173.03  --> €7,500.00
+  * Suspended mineral fiber acoustic ceiling (Flat): Repair: materials €2,070.31, labor €3,368.72, disposal €440.97  --> €5,880.00
+  * Solid pine internal door frame (Flat): Repair: materials €193.03, labor €380.40, disposal €176.57  --> €750.00
+
+Assessed total: €32,380.00
+VAT 20%: €6,476.00
+Total assessed: €38,856.00

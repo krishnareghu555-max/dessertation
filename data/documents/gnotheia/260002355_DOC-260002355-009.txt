@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT CERTIFICATION
+REPORT REFERENCE: NHMI-LTN-2026-0723-08-KRP
+DATE OF ISSUE: 2026-07-23
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with High-Energy Cloud-to-Ground Discharge
+LOCALIZATION: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+MONITORING STATION IDs: SYN-WS-08-KRP (Primary Surface), SYN-LG-08 (Lightning Detection Array)
+EXECUTIVE SUMMARY:
+This report certifies the occurrence of a severe localized thunderstorm event on 2026-07-23. Based on integrated surface and atmospheric data, the event is classified as Category IV for transient electrical surge potential. The storm cell exhibited rapid intensification during the late afternoon hours, characterized by extreme electrification and significant barometric instability.
+METEOROLOGICAL MEASUREMENTS:
+- EVENT TIMELINE: Primary activity window 15:30–17:15 local time. Peak lightning density observed at 16:12.
+- ATMOSPHERIC PRESSURE: Rapid fluctuation recorded. Pressure dropped 4.2 hPa within 25 minutes preceding the primary discharge, followed by an abrupt rebound of 3.8 hPa, indicating strong vertical wind shear and downdraft intensity.
+- WIND PARAMETERS: Peak gust velocity of 82 km/h measured at 16:05, associated with the leading convective gust front. Sustained winds averaged 45 km/h during peak activity.
+- PRECIPITATION: Intensity peaked at 28 mm/hr over a 20-minute interval. Cumulative rainfall for the event window totaled 64 mm.
+- LIGHTNING ACTIVITY: The SYN-LG-08 detection array recorded 14 direct cloud-to-ground (CG) strikes within a 1.5-kilometer radius of the specified coordinates. The primary discharge event at 16:12 registered an estimated peak current of 95 kiloamperes (kA).
+- ELECTROMAGNETIC CONTEXT: Co-located grid monitoring sensors detected transient voltage potentials exceeding 6 kV correlated with the proximity of the 95 kA strike, consistent with standard induced surge propagation models.
+TECHNICAL ANALYSIS:
+The recorded parameters confirm a high-energy convective system with intense charge separation. The combination of rapid pressure changes, high-velocity gust fronts, and a high-current direct lightning strike created conditions for significant transient overvoltage events in localized infrastructure. The meteorological data aligns with established models for lightning-induced electrical surges affecting connected systems.
+CERTIFICATION:
+The National Hydrometeorological Institute confirms that on 2026-07-23, a severe thunderstorm with high-energy lightning activity directly impacted the specified location. The documented atmospheric and electrical measurements verify the occurrence of a natural weather event consistent with the described impact profile.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák
+Senior Meteorologist, Division of Convective Systems
+National Hydrometeorological Institute (NHMI)

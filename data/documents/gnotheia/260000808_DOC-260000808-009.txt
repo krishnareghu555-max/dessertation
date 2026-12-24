@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT DATE: 2026-07-07
+REFERENCE ID: NHMI-SYN-2026-0707-ATM-001
+1. EVENT IDENTIFICATION AND LOCATION
+Monitoring Station ID: SYN-WS-01 (Primary Synoptic Network)
+Geographic Coordinates: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Event Timestamp: 2026-07-07, 14:30–18:00 Local Time
+Event Classification: Severe Convective Atmospheric Precipitation
+2. METEOROLOGICAL OBSERVATIONS
+On July 7, 2026, the regional synoptic network detected the rapid intensification of a localized summer thunderstorm cell over the SYN-City-01 basin. During the late afternoon observation window, atmospheric instability indices reached critical thresholds, resulting in prolonged periods of high-intensity precipitation and associated wind shear. Doppler radar analysis confirmed a mature convective structure with maximum reflectivity values exceeding 65 dBZ, indicative of heavy hydrometeor concentration within the storm core.
+Recorded parameters for the event duration indicate the following:
+- Accumulated Precipitation Total: 68.5 mm
+- Peak Precipitation Intensity: 16.4 mm/min (recorded at 15:47)
+- Maximum Sustained Wind Speed: 58 km/h
+- Peak Wind Gust Velocity: 102 km/h (Southwesterly quadrant)
+- Barometric Pressure Trend: Rapid depression of -5.2 hPa within a 60-minute interval
+- Relative Humidity: 98% (saturation level maintained throughout event)
+- Ambient Temperature: 28.5°C (pre-storm) to 22.1°C (post-storm)
+3. HYDROLOGICAL ASSESSMENT AND SOURCE CLASSIFICATION
+Hydrological modeling of the precipitation event confirms the water ingress mechanism is directly attributable to atmospheric condensation and convective rainfall. The recorded precipitation intensity and duration exceed the standard threshold for surface saturation and gravitational water displacement.
+Analysis of the hydrological data indicates the moisture source is exclusively atmospheric in origin. There is no recorded evidence of fluvial flooding, pluvial surface water accumulation exceeding 200 mm depth, or subsurface groundwater rise contributing to the localized moisture conditions. The event profile is consistent with direct precipitation impact and rapid surface runoff, which aligns with the technical classification of an Atmospheric Precipitation Loss Event.
+4. SEVERITY AND IMPACT CLASSIFICATION
+Based on the measured parameters, this event is classified as Category III (Severe) under the National Meteorological Severity Index. The intensity of the convective system generated sufficient hydrostatic pressure and volumetric water flow to cause saturation-level exposure for movable assets and interior contents situated within the monitored geographic boundary.
+The recorded meteorological conditions provide conclusive technical evidence supporting the classification of the loss mechanism as atmospheric precipitation. No anomalous hydrological patterns indicative of groundwater inundation or structural envelope failure were detected within the station’s monitoring parameters.
+AUTHORIZED SIGNATORY
+Dr. SYN-Name-01
+Chief Meteorologist, NHMI Regional Division

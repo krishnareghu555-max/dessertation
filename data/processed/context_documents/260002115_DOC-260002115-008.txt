@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002115
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Rear foundation reinforced concrete wall (House): Repair: materials €2,502.61, labor €4,814.31, disposal €2,183.08  --> €9,500.00
+  * Ground floor interior gypsum plasterboard lining (House): Repair: materials €2,288.23, labor €7,083.31, disposal €2,128.46  --> €11,500.00
+  * Timber subfloor joist assembly (House): Replacement item value  --> €7,600.00
+  * External cavity mineral wool insulation (House): Replacement item value  --> €3,360.00
+  * Steel lintel over rear garden access (House): Repair: materials €2,457.66, labor €4,616.47, disposal €125.87  --> €7,200.00
+
+Assessed total: €39,160.00
+VAT 20%: €7,832.00
+Total assessed: €46,992.00

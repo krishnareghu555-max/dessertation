@@ -1,0 +1,17 @@
+Invoice No. F260000379
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Fixed main electrical distribution board (House): Replacement item value  ... €1,500.00
+  - Timber stud partition wall section (House): Material €2,359.79, Labor €5,412.61, Disposal €2,227.60  ... €10,000.00
+  - Suspended plasterboard ceiling assembly (House): Material €2,582.65, Labor €5,391.26, Disposal €2,026.09  ... €10,000.00
+  - Embedded copper wiring conduit run (House): Replacement item value  ... €800.00
+  - Roof truss timber framework (House): Material €6,819.59, Labor €11,046.59, Disposal €2,133.82  ... €20,000.00
+
+Subtotal: €42,300.00
+VAT 20%: €8,460.00
+Total: €50,760.00

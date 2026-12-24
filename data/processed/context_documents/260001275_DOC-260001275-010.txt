@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Identification Number: NHMI-2026-0901-LG-KRP42-088
+Date of Issuance: 2026-09-01
+Reporting Authority: Severe Weather & Lightning Division, NHMI
+Location of Interest: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Primary Monitoring Station: SYN-MET-08-PRIMARY (Coordinates: 48.12°N, 17.45°E)
+Event Classification: Severe Convective Thunderstorm with High-Energy Electrical Discharge
+1. EXECUTIVE SUMMARY
+On the evening of September 1, 2026, the KRP-42 administrative region, specifically the sector encompassing SYN-City-08, experienced a severe localized convective storm event. The National Hydrometeorological Institute (NHMI) confirms that atmospheric conditions during the period of 18:00 to 22:00 UTC were characterized by intense instability, heavy precipitation, and a high-density field of cloud-to-ground lightning discharges. This report provides a technical assessment of the meteorological parameters recorded during the event window, confirming the presence of atmospheric phenomena capable of generating significant electromagnetic transients and overvoltage conditions within local low-voltage distribution networks.
+2. SYNOPTIC AND THERMODYNAMIC ENVIRONMENT
+The broader synoptic pattern on September 1, 2026, featured a stationary frontal boundary interacting with a deepening low-pressure trough moving southeastward across SYN-Country. Upper-level divergence at the 300 hPa level, combined with strong low-level moisture advection from the southwest, created a highly unstable atmosphere. Vertical wind shear between the surface and 6 km altitude exceeded 25 m/s, supporting the organization of long-lived supercell structures. Convective Available Potential Energy (CAPE) values in the lower troposphere peaked at approximately 3,200 J/kg, while the Lifted Index (LI) dropped to -12, indicating extreme buoyancy and a high probability of severe thunderstorm development.
+3. LOCAL METEOROLOGICAL OBSERVATIONS
+Automated weather station SYN-MET-08-PRIMARY, located approximately 1.5 kilometers from the coordinates of interest, recorded the following peak parameters during the event:
+- Peak Gust Wind Speed: 31.2 m/s (112.3 km/h) recorded at 19:48 UTC
+- Mean Wind Speed (1-minute average): 19.8 m/s
+- Atmospheric Pressure Minimum: 992.8 hPa
+- Relative Humidity Peak: 98%
+- Surface Temperature: 23.4°C
+These measurements confirm the passage of a mature severe thunderstorm cell directly over or immediately adjacent to the location of interest.
+4. PRECIPITATION AND RADAR ANALYSIS
+NHMI Doppler radar data indicated maximum reflectivity values of 68 dBZ within the storm core, consistent with very heavy rainfall and large hail potential. Accumulated precipitation at the primary monitoring station reached 54.2 mm over a 110-minute duration. Peak rainfall intensity was recorded at 22.5 mm/hour at 19:55 UTC. The rapid accumulation of moisture contributed to high atmospheric conductivity and enhanced the likelihood of electrical breakdown between cloud bases and the ground.
+5. ELECTRICAL DISCHARGE ACTIVITY (LIGHTNING DATA)
+The NHMI Lightning Detection Network (LDN) logged a total of 187 cloud-to-ground (CG) strikes and 412 intra-cloud (IC) strikes within a 5-kilometer radius of the location of interest between 18:30 and 21:30 UTC.
+- Peak Strike Density: 24.8 strikes per minute per square kilometer at 19:52 UTC.
+- Closest Recorded CG Strike: 0.6 km bearing 215° from the location coordinates.
+- Estimated Peak Current Amplitude: Multiple strikes registered amplitudes exceeding 120 kA.
+The high frequency of high-amplitude cloud-to-ground discharges in close proximity to the site confirms a severe risk of direct lightning strikes and, more critically, powerful induced electromagnetic fields. Such fields are scientifically established to cause transient overvoltages in connected electrical infrastructure and sensitive electronic systems.
+6. SEVERITY CLASSIFICATION
+Based on the NHMI Severe Weather Classification Scale (NHSWS), the event is officially categorized as:
+- Classification Level: SEVERE (Class 4)
+- Criteria Met: Peak wind gusts >30 m/s, lightning density >20 strikes/min/km², radar reflectivity >65 dBZ.
+This classification denotes a hazardous atmospheric event with a high potential for structural stress, power grid disruption, and equipment failure due to electrical surges.
+7. CONCLUSION
+The meteorological and hydrological data collected by the NHMI conclusively verify that on September 1, 2026, the location at 78 SYN-Street-78, SYN-City-08 was subjected to a severe thunderstorm event. The combination of extreme atmospheric instability, high-intensity precipitation, and dense, high-amplitude lightning activity created an environment conducive to significant electromagnetic induction. These recorded atmospheric conditions are fully consistent with the physical mechanisms required to generate power surges and overvoltage phenomena affecting local electrical and electronic systems.
+Signed,
+Dr. L. Novák
+Senior Meteorologist, Lightning & Severe Storms Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

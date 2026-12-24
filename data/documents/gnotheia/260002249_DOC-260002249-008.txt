@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0723-0891
+DATE OF ISSUE: 2026-07-23
+SUBJECT LOCATION: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Extreme Wind Gusts
+PRIMARY MONITORING STATION: SYN-WX-02 (Fixed Automated Network)
+SECONDARY VERIFICATION: NHMI-MOB-04 (Mobile Mesonet Unit)
+METEOROLOGICAL PARAMETERS AND OBSERVATIONS:
+On 2026-07-23, between 13:45 and 16:15 Local Time, the subject location was affected by a mature supercell thunderstorm system. The following quantitative measurements were recorded during the peak intensity phase (14:20–15:45):
+- Wind Velocity: Peak gusts were measured at 89 km/h (bearing 245°). Sustained mean wind speed averaged 54 km/h during the peak interval. Low-level wind shear exceeded 35 knots, contributing to strong rotational dynamics.
+- Atmospheric Pressure: A rapid barometric depression of 5.4 hPa was recorded within a 40-minute window, indicative of intense convective updrafts and associated microburst activity.
+- Precipitation: Total accumulation reached 24.8 mm. Peak rainfall intensity was recorded at 19 mm/hour, accompanied by hailstones with a maximum diameter of 18 mm.
+- Instability Indices: Convective Available Potential Energy (CAPE) reached 1,920 J/kg. The Lifted Index recorded a value of -8.5, confirming extreme atmospheric instability.
+- Lightning Activity: 41 cloud-to-ground strikes were detected within a 3-kilometer radius of the subject coordinates.
+SEVERITY CLASSIFICATION:
+The event is classified as Level 4 (Extreme) on the National Convective Hazard Scale. The recorded wind gusts and associated downdraft velocities significantly exceed the standard aerodynamic retention thresholds for unsecured exterior objects, loose structural components, and materials stored at elevated positions.
+TECHNICAL ASSESSMENT OF WEATHER IMPACT:
+The National Hydrometeorological Institute confirms that the synoptic conditions on 2026-07-23 generated high-velocity airflow and substantial uplift forces. The extreme wind gusts recorded at the monitoring stations were sufficient to dislodge heavy unsecured objects and debris from adjacent elevated zones. The kinetic energy transfer from wind-driven displacement aligns with the reported impact mechanism affecting the subject property. The meteorological data validates that the atmospheric conditions were capable of causing the dislodgement and subsequent ground impact of heavy materials and structural debris.
+CONCLUSION:
+This report serves as the official technical record of the meteorological conditions associated with the event at the specified coordinates. The National Hydrometeorological Institute certifies that a severe convective storm with extreme wind parameters occurred on the date and time cited.
+AUTHORIZED BY:
+Dr. L. Novák
+Chief Meteorologist
+NHMI Regional Division SYN-02

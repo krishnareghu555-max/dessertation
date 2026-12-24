@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000020
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Three-Seater Beige Fabric Sofa (Household contents): Repair: materials €2,429.53, labor €820.24, disposal €588.95  --> €3,838.72
+  * Large Geometric Area Rug (Household contents): Replacement item value  --> €381.50
+  * Solid Oak Coffee Table (Household contents): Repair: materials €1,251.67, labor €204.16, disposal €143.75  --> €1,599.58
+  * Heavy Cotton Window Curtains (Household contents): Repair: materials €290.92, labor €68.07, disposal €26.01  --> €385.00
+
+Assessed total: €6,204.80
+VAT 20%: €1,240.96
+Total assessed: €7,445.76

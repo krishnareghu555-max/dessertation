@@ -1,0 +1,17 @@
+Invoice No. F260002346
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Solid oak dining table (Household contents): Material €1,976.24, Labor €844.27, Disposal €162.26  ... €2,982.77
+  - Cotton duvet cover and fitted sheet set (Household contents): Replacement item value  ... €200.00
+  - Upholstered fabric armchair (Household contents): Material €1,332.14, Labor €391.58, Disposal €272.06  ... €1,995.78
+  - Ceramic stoneware plate collection (Household contents): Replacement item value  ... €150.00
+  - Wooden wall-mounted coat rack (Household contents): Material €185.93, Labor €47.84, Disposal €16.23  ... €250.00
+
+Subtotal: €5,578.55
+VAT 20%: €1,115.71
+Total: €6,694.26

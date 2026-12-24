@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002182
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Double wall socket outlet (House): Replacement item value  --> €90.00
+  * Main distribution board assembly (House): Repair: materials €318.14, labor €804.08, disposal €277.78  --> €1,400.00
+  * Ring main copper cabling run (House): Repair: materials €2,972.47, labor €3,938.79, disposal €368.74  --> €7,280.00
+  * Three-gang switched socket unit (House): Replacement item value  --> €90.00
+  * Ceiling rose junction box (House): Repair: materials €2,765.19, labor €5,428.55, disposal €1,306.26  --> €9,500.00
+
+Assessed total: €18,360.00
+VAT 20%: €3,672.00
+Total assessed: €22,032.00

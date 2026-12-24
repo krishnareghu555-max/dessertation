@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0801-SYN10-4601
+Date of Issuance: 2026-08-01
+Subject: Atmospheric Conditions Analysis – Severe Convective Thunderstorm
+1. EVENT IDENTIFICATION AND TEMPORAL SCOPE
+This report documents the official meteorological observations recorded on 2026-08-01 concerning the geographic coordinates corresponding to 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country. The analysis covers the event window from 12:30 to 15:30 local time, during which a severe convective thunderstorm cell traversed the SYN-City-10 basin.
+2. METEOROLOGICAL OBSERVATIONS
+Data acquired from the primary monitoring network, specifically Station ID NHMI-SYN-10-46 (located 2.1 km northwest of the reference location), confirms extreme atmospheric instability.
+- Wind Dynamics: Peak wind gusts were recorded at 122 km/h at 13:45. Sustained winds exceeded 80 km/h for a continuous duration of 18 minutes. Vertical wind shear was measured at 35 m/s, supporting a rotating supercell structure.
+- Precipitation Metrics: Radar reflectivity peaked at 55 dBZ. The maximum instantaneous rainfall rate reached 52 mm per hour. Total accumulated precipitation within the storm core amounted to 68 mm over the event duration.
+- Atmospheric Instability: Convective Available Potential Energy (CAPE) values exceeded 3,200 J/kg, indicating a highly energetic environment conducive to violent updrafts and downdrafts.
+- Pressure Trends: A rapid barometric pressure fall of 6.1 hPa was logged between 13:20 and 13:40, characteristic of a strong mesocyclone.
+3. HYDROLOGICAL ASSESSMENT
+The hydrological modeling for the SYN-City-10 catchment area indicates that surface water accumulation was generated exclusively by direct atmospheric precipitation. Groundwater monitoring wells in the vicinity showed no anomalous rise in water tables. There is no evidence of fluvial flooding, subsurface waterlogging, or groundwater intrusion. The moisture ingress mechanism is confirmed to be driven by wind pressure and gravitational flow from the upper atmosphere, consistent with heavy convective rainfall impacting exposed structures.
+4. SEVERITY CLASSIFICATION
+According to the National Storm Severity Index, this event is classified as Category 5 (Extreme Severe Convection). The recorded parameters—specifically wind gusts exceeding 120 km/h combined with rainfall intensity surpassing 50 mm/hour—represent a high-magnitude weather hazard. These conditions are physically sufficient to dislodge unsecured external architectural components and force precipitation through compromised roof penetrations.
+5. OFFICIAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-01, the location at 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country was subjected to a severe convective thunderstorm. The documented atmospheric conditions, characterized by extreme wind gusts and intense localized rainfall, provide the meteorological basis for wind-driven rain ingress and structural component displacement. No hydrological indicators of non-atmospheric water sources were detected.
+Authorized by:
+Dr. M. Kováč, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Official Digital Seal Applied

@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Report Reference: NHMI-SYN-2026-0818-003
+Date of Issue: 2026-08-18
+Event Date: 2026-08-18
+Geolocation of Interest: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+1. PURPOSE AND SCOPE
+This document serves as an official technical record of atmospheric and hydrometeorological conditions observed by the National Hydrometeorological Institute (NHMI) on 2026-08-18. The report details quantitative measurements, temporal evolution, and severity classification of a convective weather system impacting the specified geolocation. Data presented herein is derived from the NHMI national monitoring network and is intended for technical verification of meteorological parameters associated with the reported event timeframe. This report is restricted strictly to observational meteorological and hydrological data.
+2. OBSERVATIONAL NETWORK AND METHODOLOGY
+Primary data acquisition for this event was conducted via Station ID: NHMI-SYN03-LTC (Synoptic Lightning and Convective Monitoring Node). This automated ground station, located within a 2.4 km radius of the target coordinates, utilizes calibrated instrumentation including a dual-polarization radar link, a high-frequency lightning mapping array, a tipping-bucket pluviometer, and an ultrasonic anemometer. Supplementary data was integrated from the regional upper-air sounding network and satellite-derived convective available potential energy (CAPE) indices. All sensor readings were synchronized to UTC and subjected to standard quality control protocols prior to archival.
+3. TEMPORAL EVOLUTION OF THE WEATHER SYSTEM
+On 2026-08-18, synoptic conditions across the region indicated a highly unstable airmass characterized by elevated moisture advection and strong thermal lift. Between 14:00 and 15:30 local time, radar imagery confirmed the rapid development of a mature supercell thunderstorm complex moving southeastward. The convective core directly overtook the coordinates of interest during the late afternoon period. The system exhibited classic characteristics of a severe multicell cluster, including a well-defined updraft core, significant vertical development, and intense microphysical processes within the precipitation shaft.
+4. QUANTITATIVE METEOROLOGICAL MEASUREMENTS
+During the peak intensity phase of the event (15:42 to 16:18 local time), the following parameters were recorded at the primary monitoring node:
+- Precipitation: Maximum instantaneous rainfall intensity reached 48.5 mm per hour. Cumulative precipitation over the one-hour duration of the storm cell passage totaled 62.3 mm. The precipitation profile indicated heavy convective rain with intermittent hail fragments, consistent with strong updraft dynamics.
+- Wind Field: Peak gust velocity was recorded at 87 km/h from a southwesterly direction (225 degrees). Sustained winds averaged between 45 and 55 km/h during the core passage. Rapid fluctuations in wind direction and speed were observed, indicative of localized downdraft outflow boundaries.
+- Lightning Activity: The lightning detection network registered a high density of electrical discharges. A total of 142 cloud-to-ground (CG) strikes were mapped within a 5 km radius of the target location during the active period. Notably, three direct or near-direct ground strikes were logged within a 500-meter perimeter of the specified coordinates between 15:54 and 16:02. The return stroke currents for these proximal events exceeded 30 kiloamperes, generating significant electromagnetic pulse (EMP) fields in the immediate vicinity.
+- Atmospheric Pressure: A rapid barometric pressure drop of 6.8 hPa was recorded over a 20-minute interval preceding the peak wind gusts, followed by a sharp recovery post-outflow boundary passage. This pressure tendency is characteristic of intense convective storms.
+- Thermodynamic Parameters: Surface temperature decreased by 7.2 degrees Celsius during the storm passage due to evaporative cooling. Relative humidity peaked at 98% during the heaviest precipitation phase.
+5. SEVERITY CLASSIFICATION AND METEOROLOGICAL ASSESSMENT
+Based on the recorded parameters, this weather event is officially classified under the NHMI Severe Convective Storm Scale as Level 3 (High Impact). The combination of extreme lightning density, high-current ground strikes, intense rainfall rates, and damaging wind gusts meets the threshold criteria for a severe thunderstorm warning. The proximity of high-amplitude lightning discharges to the specified location confirms the presence of a localized high-energy electromagnetic environment during the event window.
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-18, a severe convective thunderstorm with high-intensity lightning activity and heavy precipitation impacted the area surrounding 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country. The meteorological data unequivocally supports the occurrence of extreme atmospheric electrical activity and associated hydrometeorological parameters consistent with the reported timeframe. This report constitutes the official technical record of the weather conditions for the specified date and location.
+Authorized Signature:
+Dr. E. V. Krasnov
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

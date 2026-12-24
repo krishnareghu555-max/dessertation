@@ -1,0 +1,17 @@
+Invoice No. F260000333
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Three-seater charcoal grey linen upholstered sofa (Household contents): Material €2,720.47, Labor €817.03, Disposal €428.68  ... €3,966.18
+  - Hand-knotted wool area rug measuring two meters by three meters (Household contents): Material €358.83, Labor €69.01, Disposal €28.95  ... €456.79
+  - Solid oak dining table accompanied by six matching wooden chairs (Household contents): Material €499.27, Labor €88.37, Disposal €138.67  ... €726.31
+  - Cotton sateen duvet cover and pillowcase set (Household contents): Material €340.74, Labor €90.85, Disposal €42.79  ... €474.38
+  - Set of hand-painted ceramic decorative vases (Household contents): Replacement item value  ... €12,450.39
+
+Subtotal: €18,074.05
+VAT 20%: €3,614.81
+Total: €21,688.86

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001958
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Plasterboard partition wall (Master Bedroom) (House): Repair: materials €2,895.43, labor €5,068.50, disposal €1,536.07  --> €9,500.00
+  * Ceramic tiled flooring (Master Bedroom) (House): Repair: materials €1,835.13, labor €3,846.98, disposal €1,517.89  --> €7,200.00
+  * Painted timber skirting board (Master Bedroom) (House): Repair: materials €62.18, labor €140.44, disposal €58.38  --> €261.00
+  * Wooden door frame casing (Master Bedroom) (House): Repair: materials €405.65, labor €776.39, disposal €212.96  --> €1,395.00
+
+Assessed total: €18,356.00
+VAT 20%: €3,671.20
+Total assessed: €22,027.20

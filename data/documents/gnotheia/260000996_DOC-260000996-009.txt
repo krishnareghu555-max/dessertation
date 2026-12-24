@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0814-LGT-SYN09-V1
+ISSUED: 2026-08-14
+SUBJECT: Severe Convective Storm and Electrical Activity Assessment
+LOCATION: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+MONITORING STATION: SYN-MET-09-KRP89 (Primary Surface & Upper Air)
+EXECUTIVE SUMMARY:
+On the evening of August 14, 2026, between 18:45 and 20:30 local time, a severe localized convective storm system impacted the SYN-City-09 administrative district. The event was characterized by intense convective instability, heavy precipitation, and extreme electrical activity. Atmospheric conditions met the technical criteria for a high-energy summer thunderstorm with significant transient overvoltage potential.
+METEOROLOGICAL OBSERVATIONS:
+Analysis of surface and upper-air data from monitoring station SYN-MET-09-KRP89, supplemented by regional lightning detection arrays, confirms the following parameters during the event peak:
+• Atmospheric Instability: Convective Available Potential Energy (CAPE) exceeded 2,850 J/kg, indicating highly unstable air mass conditions favorable for strong vertical development.
+• Wind Field: Sustained winds of 45 km/h with peak gusts reaching 94 km/h at 10-meter elevation, associated with localized downbursts.
+• Precipitation: Cumulative rainfall of 48.2 mm recorded within a 60-minute window. Peak intensity reached 19.5 mm per 10-minute interval.
+• Electrical Activity: The regional lightning mapping network detected 142 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reported coordinates. Peak discharge current was estimated at 88 kA. Group Charge Moment Change (GCMD) values exceeded 1,100 C·km, indicating extremely energetic intra-cloud and ground interactions.
+• Pressure & Temperature: Surface pressure dropped rapidly from 1,012 hPa to 999 hPa. Ambient temperature fluctuated from 29.1°C to 21.4°C during the convective phase.
+SEVERITY CLASSIFICATION:
+Based on NHMI Standard Operating Guidelines for Severe Weather Events, this system is classified as Class III (Severe Thunderstorm with High Electrical Hazard). The recorded lightning density and peak current values exceed the 95th percentile threshold for the region during the specified seasonal period.
+TECHNICAL ASSESSMENT:
+The meteorological data confirms the presence of direct and near-field lightning strikes in close proximity to the reported location. The combination of high-current discharges and rapid atmospheric pressure changes creates conditions consistent with the induction of high-voltage transients into local low-voltage electrical distribution networks. The recorded parameters validate the external meteorological origin of any resulting electrical surges.
+AUTHORIZED SIGNATURE:
+Dr. [REDACTED]
+Chief Meteorologist, Regional Division SYN-City-09
+National Hydrometeorological Institute

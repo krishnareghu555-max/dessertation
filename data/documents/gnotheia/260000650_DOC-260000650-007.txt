@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0709-SYN03-014
+REPORT DATE: 2026-07-09
+STATION IDENTIFIER: SYN03-MET-01 (Primary Convective Monitoring Node)
+LOCATION OF RECORD: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+METEOROLOGICAL OBSERVATIONS:
+Between 13:30 and 16:45 local time on 2026-07-09, station SYN03-MET-01 recorded the passage of a severe localized convective thunderstorm cell directly over the specified coordinates. Doppler radar reflectivity values peaked at 58 dBZ, indicating extremely heavy precipitation cores. In-situ measurements confirmed a one-hour rainfall accumulation of 72.8 mm, with a maximum 10-minute intensity of 34.2 mm. Total event precipitation reached 128.5 mm. These values surpass the regional 99th percentile threshold for mid-July convective activity and exceed the standard design rainfall intensity for localized vertical drainage systems.
+WIND AND ATMOSPHERIC PARAMETERS:
+Concurrent anemometer data registered sustained wind speeds of 48 km/h with peak gusts reaching 94 km/h from a south-westerly bearing (235 degrees). A rapid barometric pressure decline of 9.4 hPa over 50 minutes was documented, correlating with intense convective updrafts and the generation of significant localized hydrostatic pressure differentials. The convective available potential energy (CAPE) index reached 2,450 J/kg, confirming the thermodynamic instability required for severe storm development. Ambient temperature and dew point spread indicated high atmospheric moisture content conducive to heavy rainfall generation.
+HYDROLOGICAL CLASSIFICATION AND IMPACT ASSESSMENT:
+This event is officially classified as a Category 4 Severe Atmospheric Precipitation Incident. Hydrological analysis confirms that the primary moisture ingress mechanism was direct atmospheric fallout (rain) driven by high-velocity wind and extreme precipitation rates. The recorded rainfall intensity generated hydrostatic loading that exceeded the infiltration resistance of standard vertical architectural barriers. Data explicitly excludes fluvial flooding, surface waterlogging, groundwater rise, or pluvial overflow as contributing factors. The event parameters are consistent with forced rain penetration through upper-level structural interfaces due to atmospheric pressure differentials and saturation.
+CONCLUSION:
+The meteorological and hydrological data recorded by the NHMI substantiate that the event was a high-severity convective thunderstorm producing extreme atmospheric precipitation. The measured parameters confirm that structural moisture ingress was driven exclusively by direct rain penetration under severe convective conditions, aligning with the physical characteristics of the reported incident.
+AUTHORIZED SIGNATURE:
+Dr. K. V. Novak
+Senior Hydrologist, Division of Convective Meteorology
+National Hydrometeorological Institute (NHMI)

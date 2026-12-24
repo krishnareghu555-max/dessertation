@@ -1,0 +1,18 @@
+Invoice No. F260001877
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Front Entrance Double-Glazed Door Unit (House): Replacement item value  ... €1,500.00
+  - Living Room Floor-to-Ceiling Window Assembly (House): Material €781.99, Labor €968.60, Disposal €249.41  ... €2,000.00
+  - Master Bedroom External Brick Wall Section (House): Material €3,805.05, Labor €5,416.78, Disposal €656.97  ... €9,878.80
+  - Kitchen Ceiling Plasterboard Panel System (House): Material €553.78, Labor €753.01, Disposal €193.21  ... €1,500.00
+  - Rear Patio Sliding Glass Door Track Rail (House): Material €626.67, Labor €778.27, Disposal €95.06  ... €1,500.00
+  - Ground Floor Internal Load-Bearing Partition Wall (House): Material €4,073.40, Labor €5,910.56, Disposal €2,016.04  ... €12,000.00
+
+Subtotal: €28,378.80
+VAT 20%: €5,675.76
+Total: €34,054.56

@@ -1,0 +1,17 @@
+Invoice No. F260001653
+Supplier: SYN-Contractor-60141
+Address: 201 SYN-Street-60141, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 060140
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Solid pine folding dining table (Household contents): Material €1,729.37, Labor €839.24, Disposal €241.88  ... €2,810.49
+  - Wool-blend area rugs set (Household contents): Material €224.65, Labor €95.64, Disposal €29.71  ... €350.00
+  - Cotton canvas storage bags (Household contents): Replacement item value  ... €1,868.59
+  - Ceramic decorative vase collection (Household contents): Material €381.86, Labor €91.51, Disposal €81.65  ... €555.02
+  - Leather-bound personal journals (Household contents): Replacement item value  ... €139.42
+
+Subtotal: €5,723.52
+VAT 20%: €1,144.70
+Total: €6,868.22

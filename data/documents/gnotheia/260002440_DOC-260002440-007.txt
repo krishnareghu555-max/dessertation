@@ -1,0 +1,17 @@
+Invoice No. F260002440
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Solid oak rectangular dining table with four matching chairs (Household contents): Replacement item value  ... €2,782.17
+  - Hand-woven wool area rug in beige and grey tones (Household contents): Replacement item value  ... €350.00
+  - Set of cream-colored heavy cotton velvet curtains (Household contents): Replacement item value  ... €350.00
+  - Tall solid wood wardrobe with brass handles (Household contents): Replacement item value  ... €2,330.54
+  - Ceramic decorative vase set (three pieces) (Household contents): Replacement item value  ... €6,891.86
+
+Subtotal: €12,704.57
+VAT 20%: €2,540.91
+Total: €15,245.48

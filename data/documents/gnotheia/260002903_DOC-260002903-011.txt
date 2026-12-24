@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002903
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Clay Pantile Roof Covering (Southern Rear Slope) (House): Replacement item value  --> €18,000.00
+  * Timber Roof Rafters (Rear Section) (House): Repair: materials €5,313.71, labor €10,935.90, disposal €3,250.39  --> €19,500.00
+  * Rendered Brickwork Façade (Upper Rear Wall) (House): Repair: materials €3,521.92, labor €5,391.83, disposal €586.25  --> €9,500.00
+  * Softwood Fascia Board (Rear Eave Line) (House): Replacement item value  --> €7,500.00
+  * Double-Glazed Casement Window Unit (Master Bedroom) (House): Replacement item value  --> €1,900.00
+  * Cast Iron Rainwater Gutter (Rear Run) (House): Replacement item value  --> €7,280.00
+
+Assessed total: €63,680.00
+VAT 20%: €12,736.00
+Total assessed: €76,416.00

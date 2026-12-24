@@ -1,0 +1,18 @@
+Invoice No. F260002630
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Three-cushion upholstered armchair (Household contents): Material €167.71, Labor €68.74, Disposal €13.55  ... €250.00
+  - Solid wood corner bookcase (Household contents): Material €1,081.24, Labor €289.01, Disposal €80.26  ... €1,450.51
+  - Woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Set of ceramic decorative vases (Household contents): Material €209.06, Labor €34.13, Disposal €29.41  ... €272.60
+  - Personal paper document storage box (Household contents): Material €111.12, Labor €28.35, Disposal €10.53  ... €150.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €429.02, Labor €839.71, Disposal €392.53  ... €1,661.26
+
+Subtotal: €4,134.37
+VAT 20%: €826.87
+Total: €4,961.24

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002703
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €2,311.17, labor €386.31, disposal €404.60  --> €3,102.08
+  * Beige linen curtains (Household contents): Repair: materials €218.44, labor €89.26, disposal €21.30  --> €329.00
+  * Wool hallway runner (Household contents): Replacement item value  --> €2,034.79
+  * Leather upholstered armchair (Household contents): Repair: materials €1,493.26, labor €388.80, disposal €189.74  --> €2,071.80
+  * Pine wooden bookcase (Household contents): Repair: materials €1,039.54, labor €217.28, disposal €66.19  --> €1,323.01
+
+Assessed total: €8,860.68
+VAT 20%: €1,772.14
+Total assessed: €10,632.82

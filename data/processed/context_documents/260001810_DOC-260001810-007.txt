@@ -1,0 +1,16 @@
+Invoice No. F260001810
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Large wool-blend area rug (Household contents): Material €231.75, Labor €73.94, Disposal €44.31  ... €350.00
+  - Solid oak coffee table (Household contents): Material €948.16, Labor €289.60, Disposal €102.36  ... €1,340.12
+  - Stack of hardcover novels (Household contents): Replacement item value  ... €149.91
+  - Fabric armchair (Household contents): Material €1,280.35, Labor €506.76, Disposal €101.72  ... €1,888.83
+
+Subtotal: €3,728.86
+VAT 20%: €745.77
+Total: €4,474.63

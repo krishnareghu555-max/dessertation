@@ -1,0 +1,17 @@
+Site Inspection Report
+Inspector: SYN-Inspector-30819
+Inspection Date: 2026-08-31
+Location: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+This report documents the physical condition and damage assessment of the insured property located at 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country. The inspection was conducted to verify damage to electronic devices and associated systems following a reported loss event on 2026-08-24.
+General Property Observations:
+The property is a private residence used as a dwelling. Evidence confirms the property was occupied at the time of the incident. The interior of the home shows no signs of water intrusion or structural damage from the storm itself. The damage is strictly limited to electrical and electronic components. Weather records and physical evidence indicate a severe summer thunderstorm occurred on the date of loss, with a direct lightning strike in close proximity to the premises.
+Cause of Loss Assessment:
+Inspection of the external utility connections and the heat pump system reveals the origin of the damage. The physical evidence confirms that the lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor. This failure allowed a high-voltage surge to propagate into the home’s internal electrical wiring and low-voltage data lines, affecting multiple connected devices simultaneously.
+Detailed Damage Assessment:
+1. Living Room: A Samsung QN55Q80B 55-inch Neo QLED 4K Smart TV was located in the entertainment center. The device experienced catastrophic failure. The main control board and T-Con panel are completely fried, and visible scorch marks are present on the rear chassis. The unit is non-functional. Condition: Destroyed.
+2. Study: An Apple MacBook Pro 14-inch M2 Pro laptop was situated on the study desk. The logic board has short-circuited. The device powers on briefly but fails to complete the boot sequence. A distinct smoke odor is detectable from the CPU socket area. Condition: Heavily damaged.
+3. Bedroom: A Sony PlayStation 5 Slim Disc Edition was placed in the gaming station. The internal power supply unit is destroyed. Visual inspection reveals melted components around the AC input connector. The console will not boot. Condition: Destroyed.
+4. Hallway: A TP-Link Archer AX73 Wi-Fi 6 Router was mounted in the utility closet. The PCB and WAN port circuitry are burnt beyond repair. Smoke residue is visible on the casing. Condition: Destroyed.
+5. Kitchen: A Bose SoundLink Revolve+ II Bluetooth Speaker was found on the kitchen counter. The internal Class-D amplifier and battery management system are short-circuited. The unit emits a continuous crackling noise and will not accept a charge. Condition: Moderately damaged.
+Conclusion:
+The physical damage observed across all inspected items is consistent with a single, simultaneous high-voltage surge event entering via the heat pump circuit and distributing through the home's electrical infrastructure.

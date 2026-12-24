@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+Reference: NHMI-2026-0717-SYN05-001
+Date of Issue: 2026-07-17
+Subject: Atmospheric and Hydrological Conditions Analysis – 2026-07-17
+Location: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Monitoring Station: SYN-STA-05-KRP (Primary Synoptic Node)
+1. Executive Summary
+This document presents a technical analysis of meteorological and hydrological parameters recorded on 2026-07-17 in the administrative sector of KRP-61. Data is sourced from NHMI-operated automated weather stations, Doppler radar networks, and surface pressure mapping systems. The assessment focuses exclusively on atmospheric conditions and their potential hydrological implications during the late afternoon period.
+2. Meteorological Observations
+Between 14:00 and 17:00 local time, the region experienced a rapidly developing severe convective system. Thermodynamic profiling indicated elevated Convective Available Potential Energy (CAPE) values exceeding 1,850 J/kg, supporting strong vertical updrafts. Surface observations at station SYN-STA-05-KRP recorded a sharp barometric pressure decline of 5.1 hPa within a 45-minute interval preceding peak precipitation activity.
+3. Precipitation and Wind Metrics
+Automated tipping-bucket rain gauges at the primary node registered a total accumulated precipitation of 52.3 mm over a 110-minute window. Peak intensity was measured at 24.8 mm per minute between 15:14 and 15:22. Dual-polarization radar data confirms a highly concentrated precipitation core with reflectivity values exceeding 55 dBZ directly overlying the specified coordinates.
+Concurrent anemometer readings recorded sustained wind speeds of 26 km/h from a southwest quadrant, with maximum gusts reaching 82 km/h at 15:28. Radar velocity data indicates strong low-level inflow jets, creating conditions consistent with wind-driven rain displacement and elevated hydrostatic pressure against vertical exterior surfaces.
+4. Hydrological Impact Assessment
+The combination of high-intensity convective rainfall and strong directional wind gusts generated a localized surface runoff potential index classified as "High" (Level 4) by NHMI standards. Atmospheric conditions were sufficient to overwhelm standard exterior drainage capacities and create transient water accumulation zones. The rapid onset and intensity of the precipitation event align with patterns typically associated with convective water ingress through compromised exterior building envelopes.
+5. Severity Classification and Conclusion
+Based on integrated observational data, the event is classified as a "Severe Localized Thunderstorm – Category 3" according to the NHMI Convective Storm Index. Recorded parameters confirm the presence of intense precipitation, strong convective winds, and rapid pressure changes at the specified date, time, and location. These atmospheric conditions are physically consistent with the mechanisms required for significant exterior water penetration and subsequent interior moisture exposure. This report contains only verified meteorological and hydrological data; no policy interpretations or liability assessments are included.
+Authorized Signature:
+Dr. V. Kovalík
+Senior Meteorologist & Hydrological Analyst
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000057
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Plasterboard partition wall (House): Repair: materials €2,490.40, labor €5,365.02, disposal €1,644.58  --> €9,500.00
+  * Reinforced concrete floor slab (House): Replacement item value  --> €10,800.00
+  * Timber-framed interior door (House): Repair: materials €495.19, labor €807.32, disposal €137.49  --> €1,440.00
+  * Copper hot-water riser pipe (House): Replacement item value  --> €360.00
+  * Rendered exterior brick façade (House): Repair: materials €2,653.86, labor €3,292.59, disposal €1,553.55  --> €7,500.00
+
+Assessed total: €29,600.00
+VAT 20%: €5,920.00
+Total assessed: €35,520.00

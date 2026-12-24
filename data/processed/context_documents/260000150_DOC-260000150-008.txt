@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0822-HAIL-SYN03
+Issue Date: 2026-08-22
+Reporting Authority: National Hydrometeorological Institute (NHMI), SYN-Country
+1. OBSERVATION PARAMETERS
+Location of Interest: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Primary Monitoring Station: SYN-STN-03-KRP67-AUTO
+Event Classification: Severe Convective Thunderstorm with Large Hail
+Observation Period: 13:45 – 16:30 Local Standard Time
+2. METEOROLOGICAL CONDITIONS SUMMARY
+On the afternoon of 2026-08-22, the regional monitoring network recorded the rapid development of a severe localized convective system over the KRP-67 sector. The event was characterized by intense atmospheric instability, high vertical wind shear, and strong updraft velocities conducive to significant hail formation. Surface pressure exhibited a sharp decline of 4.2 hPa within a 20-minute window preceding the onset of precipitation. Radar reflectivity values peaked at 65 dBZ, indicating dense precipitation cores. Thermodynamic analysis confirms a Convective Available Potential Energy (CAPE) value exceeding 2,500 J/kg, supporting the observed updraft strength required for hail growth.
+3. QUANTITATIVE MEASUREMENTS
+The following meteorological parameters were recorded at the primary station and corroborated by secondary radar and lightning detection data:
+- Maximum Hailstone Diameter: 45 mm (±2 mm). Estimated terminal impact velocity between 65–75 m/s.
+- Accumulated Precipitation: 38.5 mm over a 45-minute duration. Peak intensity reached 55 mm/hour.
+- Wind Speed: Sustained speeds of 65 km/h with gusts peaking at 95 km/h (Beaufort Scale 10). Gust direction predominantly north-westerly during the hail phase.
+- Lightning Activity: 142 cloud-to-ground strikes recorded within a 5 km radius of the observation point.
+4. SEVERITY CLASSIFICATION AND ENVIRONMENTAL IMPACT
+Based on the recorded parameters, the NHMI has classified this event under Hazard Level 4 (Severe). The kinetic energy associated with hailstones of this magnitude, combined with high-velocity wind gusts, presents a significant risk of mechanical impact damage to exterior structural envelopes, roofing materials, and glazing systems. The extreme precipitation intensity temporarily exceeded standard surface drainage thresholds, resulting in localized ponding and potential water ingress through compromised exterior barriers.
+This report confirms the presence of severe meteorological conditions consistent with high-impact hail and convective wind damage at the specified coordinates on the reported date.
+Authorized Signature:
+Dr. J. Kováčik, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

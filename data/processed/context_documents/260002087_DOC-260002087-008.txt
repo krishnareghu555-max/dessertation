@@ -1,0 +1,17 @@
+Invoice No. F260002087
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Red Clay Roof Tiles (House): Replacement item value  ... €20,000.00
+  - Brick Chimney Stack (House): Material €2,657.80, Labor €4,466.84, Disposal €875.36  ... €8,000.00
+  - Softwood Attic Rafters (House): Replacement item value  ... €8,000.00
+  - Internal Gypsum Plaster Walls (House): Material €3,476.38, Labor €5,688.26, Disposal €835.36  ... €10,000.00
+  - Timber Fascia Boards (House): Material €2,543.90, Labor €4,989.76, Disposal €466.34  ... €8,000.00
+
+Subtotal: €54,000.00
+VAT 20%: €10,800.00
+Total: €64,800.00

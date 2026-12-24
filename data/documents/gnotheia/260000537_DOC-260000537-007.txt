@@ -1,0 +1,18 @@
+Invoice No. F260000537
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - high-backed upholstered armchair (Household contents): Material €1,415.50, Labor €310.12, Disposal €91.02  ... €1,816.64
+  - hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - solid wood freestanding bookcase (Household contents): Material €965.71, Labor €269.97, Disposal €178.76  ... €1,414.44
+  - heavy cotton blackout curtains (Household contents): Material €212.69, Labor €70.73, Disposal €66.58  ... €350.00
+  - dark wooden side table (Household contents): Material €1,220.72, Labor €502.90, Disposal €332.57  ... €2,056.19
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €179.83, Labor €365.52, Disposal €87.85  ... €633.20
+
+Subtotal: €6,620.47
+VAT 20%: €1,324.09
+Total: €7,944.56

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000799
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Solid oak main entrance door frame (Flat): Repair: materials €130.56, labor €457.30, disposal €162.14  --> €750.00
+  * Painted softwood internal door frames (Flat): Repair: materials €159.04, labor €398.67, disposal €170.29  --> €728.00
+  * Fixed ceramic floor tiling (Flat): Repair: materials €2,387.34, labor €4,108.25, disposal €1,004.41  --> €7,500.00
+  * Plaster-finished interior wall surfaces (Flat): Repair: materials €376.56, labor €671.87, disposal €177.95  --> €1,226.38
+  * Composite skirting boards (Flat): Replacement item value  --> €174.00
+
+Assessed total: €10,378.38
+VAT 20%: €2,075.68
+Total assessed: €12,454.06

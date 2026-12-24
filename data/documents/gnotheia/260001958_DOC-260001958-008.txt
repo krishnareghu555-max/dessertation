@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0711-SYN01-WDR
+REPORT DATE: 2026-07-11
+ASSESSMENT LOCATION: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This technical document presents an objective analysis of atmospheric and hydrological parameters recorded on 11 July 2026, within the micro-climatic zone corresponding to the specified assessment location. Data has been aggregated from NHMI-certified automated weather station NHMI-STN-SYN01-04 and corroborated by regional radar reflectivity scans. The purpose of this report is to establish the meteorological context and physical intensity of the convective event relevant to the reported structural interaction with atmospheric moisture.
+2. METEOROLOGICAL PARAMETERS
+Between 14:30 and 16:45 local time, the monitoring network detected a rapid intensification of a severe summer thunderstorm cell moving through the SYN-City-01 sector. Key recorded metrics include:
+- Total Precipitation: 48.2 millimeters accumulated over a 135-minute period.
+- Peak Intensity: Maximum rainfall rate reached 22.5 millimeters per hour at 15:12.
+- Wind Velocity: Sustained winds averaged 42 kilometers per hour, with peak gusts recorded at 98 kilometers per hour from a north-westerly bearing.
+- Barometric Pressure: A rapid pressure fall of 6.5 hectopascals was observed prior to the downdraft onset, stabilizing at 994.2 hPa during the storm core passage.
+- Visibility: Horizontal visibility reduced to less than 150 meters during the peak precipitation phase.
+3. HYDROLOGICAL AND WIND-DRIVEN RAIN ASSESSMENT
+The combination of extreme precipitation intensity and high-velocity wind gusts generated significant dynamic pressure differentials across the external environment. Meteorological modeling indicates that wind speeds exceeding 80 kilometers per hour, when coupled with rainfall rates above 15 millimeters per hour, create substantial wind-driven rain (WDR) loading. Under these conditions, atmospheric moisture is forced laterally against vertical building surfaces, increasing the probability of moisture penetration through external envelope interfaces, including window reveals and wall joints. The recorded pressure fluctuations further contributed to transient suction and positive pressure cycles across facade elements. Surface runoff analysis confirms rapid saturation of the immediate perimeter, elevating local hydrostatic gradients.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the NHMI Convective Storm Severity Index (CSSI), the event is classified as Class 3 (Severe Convective Activity). The recorded atmospheric parameters confirm a high-energy meteorological episode characterized by extreme precipitation volume, intense wind loading, and rapid pressure transients. These physical conditions are technically consistent with mechanisms that facilitate the ingress of atmospheric moisture through external building envelopes via wind-driven rain and pressure differentials. This report serves solely as a technical verification of environmental conditions and does not constitute structural, legal, or administrative assessment.
+AUTHORIZED SIGNATURE:
+Dr. L. V. Koval
+Senior Lead Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

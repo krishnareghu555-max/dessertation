@@ -1,0 +1,18 @@
+Invoice No. F260002080
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Solid teak wood garden bench (Household contents): Replacement item value  ... €1,871.77
+  - Woven rattan sun lounger (Household contents): Replacement item value  ... €2,000.00
+  - Heavy-duty cast iron garden lantern (Household contents): Replacement item value  ... €1,847.35
+  - Thick wool outdoor area rug (Household contents): Replacement item value  ... €350.00
+  - Stainless steel portable barbecue grill (Household contents): Replacement item value  ... €397.61
+  - Set of hand-crafted ceramic patio planters (Household contents): Replacement item value  ... €275.66
+
+Subtotal: €6,742.39
+VAT 20%: €1,348.48
+Total: €8,090.87

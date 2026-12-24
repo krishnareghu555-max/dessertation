@@ -1,0 +1,17 @@
+Invoice No. F260002481
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Household contents - Main living area textiles and soft furnishings (Household contents): Material €1,352.77, Labor €234.82, Disposal €336.19  ... €1,923.78
+  - Household contents - Bedroom storage and paper goods (Household contents): Material €849.44, Labor €245.57, Disposal €168.21  ... €1,263.22
+  - Household contents - Hallway decorative and functional items (Household contents): Replacement item value  ... €1,922.78
+  - Household contents - Dining area linens and accessories (Household contents): Material €1,460.33, Labor €335.38, Disposal €114.96  ... €1,910.67
+  - Household contents - Utility room seasonal fabrics (Household contents): Material €926.22, Labor €382.44, Disposal €76.80  ... €1,385.46
+
+Subtotal: €8,405.91
+VAT 20%: €1,681.18
+Total: €10,087.09

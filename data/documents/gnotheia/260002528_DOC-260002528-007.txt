@@ -1,0 +1,17 @@
+Invoice No. F260002528
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Samsung QN90C Neo QLED 55-Inch 4K Smart TV (Electronic devices): Replacement item value  ... €1,724.96
+  - Sony PlayStation 5 Digital Edition Console (Electronic devices): Material €552.33, Labor €46.32, Disposal €92.88  ... €691.53
+  - Apple MacBook Pro 14-inch M3 Pro (Electronic devices): Replacement item value  ... €2,495.95
+  - Sonos Arc Soundbar (Electronic devices): Replacement item value  ... €563.63
+  - Sony Bravia XR-55A80K 55-inch OLED TV damage (Electronic devices): Material €697.79, Labor €113.64, Disposal €69.23  ... €880.66
+
+Subtotal: €6,356.73
+VAT 20%: €1,271.35
+Total: €7,628.08

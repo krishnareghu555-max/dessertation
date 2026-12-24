@@ -1,0 +1,17 @@
+Invoice No. F260001249
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Clay pantile roofing units (House): Material €2,856.46, Labor €4,441.49, Disposal €702.05  ... €8,000.00
+  - Bituminous underlayment membrane (House): Material €2,677.52, Labor €3,917.05, Disposal €1,405.43  ... €8,000.00
+  - Aluminum ridge cap (House): Material €2,058.39, Labor €4,313.93, Disposal €1,627.68  ... €8,000.00
+  - UPVC guttering system (House): Material €2,619.77, Labor €4,161.89, Disposal €1,218.34  ... €8,000.00
+  - Painted timber fascia boards (House): Material €1,449.80, Labor €2,556.29, Disposal €530.24  ... €4,536.33
+
+Subtotal: €36,536.33
+VAT 20%: €7,307.27
+Total: €43,843.60

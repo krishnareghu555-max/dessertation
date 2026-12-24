@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-07-22-SYN03-ALPHA
+REPORT DATE: 2026-07-22
+STATION ID: SYN-MET-03-ALPHA
+SUBJECT COORDINATES: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+1. EXECUTIVE SUMMARY OF ATMOSPHERIC CONDITIONS
+This technical document provides the authoritative record of meteorological and hydrological parameters recorded at the specified residential coordinates during the timeframe of the reported incident. The assessment is strictly limited to the environmental conditions surrounding the household contents at the time of the event. Data was collected via the NHMI automated monitoring network, utilizing calibrated thermohygrometric sensors, ultrasonic anemometers, and barometric pressure transducers. The objective is to establish the precise atmospheric state relevant to the physical integrity and environmental exposure of the residential property’s interior and immediate perimeter.
+2. METEOROLOGICAL MEASUREMENT DATA
+The primary monitoring node, Station ID: SYN-MET-03-ALPHA, located within a 400-meter radius of the subject address, recorded the following parameters for the evening of July 22, 2026 (18:00–22:00 local time):
+- Ambient Air Temperature: Peak of 29.8°C; Mean of 27.4°C.
+- Relative Humidity: Stable average of 31%; Minimum recorded at 24%.
+- Wind Velocity: Sustained mean of 1.8 km/h; Maximum instantaneous gust of 3.9 km/h from a northeasterly bearing.
+- Atmospheric Pressure: Stable high-pressure system; Mean sea level pressure recorded at 1024 hPa.
+- Precipitation Accumulation: 0.0 mm liquid/solid; No convective activity or radar returns detected.
+- Visibility: Excellent; Greater than 15 kilometers.
+- Cloud Cover: Clear sky (0 oktas); Solar radiation index consistent with unobstructed summer daylight.
+Atmospheric stability indices, including the Convective Available Potential Energy (CAPE), were recorded at negligible values (12 J/kg), indicating a fully stratified and thermally stable atmosphere. The recorded wind speeds are well below the aerodynamic loading threshold required to induce mechanical stress, vibration, or displacement of objects. The thermal gradient observed was gradual, consistent with standard diurnal cooling, and did not present conditions conducive to thermal shock or rapid material expansion.
+3. HYDROLOGICAL AND SUBSURFACE ASSESSMENT
+Hydrological sensors monitoring local soil moisture content and subsurface drainage gradients indicate stable, non-saturated conditions. Groundwater levels remained within the established seasonal baseline for SYN-City-03, showing no anomalous rise, lateral migration, or hydrostatic pressure buildup. There is no evidence of surface water accumulation, runoff, or soil saturation that would suggest environmental destabilization or moisture-related degradation. The hydrological profile confirms a dry, static subsurface environment throughout the incident timeframe.
+4. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated dataset, the meteorological severity classification for the event timeframe is designated as CLASS I: CALM / NON-ADVERSE. The environmental data confirms that the atmospheric and hydrological conditions surrounding the household contents were static, dry, and mechanically neutral. No adverse weather phenomena, including high-velocity wind, precipitation, thermal shock, or hydrological pressure, were present to contribute to object displacement, structural failure, or environmental degradation. This report serves as the definitive technical record of the atmospheric state for the referenced date, location, and incident context.
+AUTHORIZED SIGNATURE:
+Dr. E. V. SYNTHETIC
+Senior Atmospheric Physicist
+National Hydrometeorological Institute (NHMI)

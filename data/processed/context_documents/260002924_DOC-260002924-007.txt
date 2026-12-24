@@ -1,0 +1,17 @@
+Invoice No. F260002924
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - solid wood drafting table (Household contents): Replacement item value  ... €2,991.42
+  - brass measuring instrument set (Household contents): Replacement item value  ... €150.00
+  - hand-woven wool floor rug (Household contents): Replacement item value  ... €350.00
+  - leather-bound sketchbook collection (Household contents): Replacement item value  ... €1,821.75
+  - ceramic decorative vase set (Household contents): Replacement item value  ... €7,135.84
+
+Subtotal: €12,449.01
+VAT 20%: €2,489.80
+Total: €14,938.81

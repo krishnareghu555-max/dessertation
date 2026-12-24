@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-WX-2026-0818-304
+Date of Issue: 2026-08-18
+Subject: Severe Convective Storm Analysis — Sector KRP-06
+1. EVENT OVERVIEW
+On 2026-08-18, between 14:45 and 17:15 local time, a severe localized convective storm system developed and intensified over the northern administrative zone of SYN-City-10. The system exhibited supercellular characteristics, including strong vertical wind shear, intense updrafts, and a concentrated precipitation core. This report details the verified atmospheric and hydrological parameters recorded at the primary monitoring station proximate to the reference location: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country.
+2. MONITORING STATION DATA
+Primary Reference Station: SYN-STN-10-06
+Station Coordinates: 48.12N, 17.45E (Synthetic Grid Reference)
+Distance from Reference Location: 2.4 km Northeast
+Data Integrity: Verified / No transmission gaps detected
+3. METEOROLOGICAL MEASUREMENTS
+The following peak and cumulative values were recorded during the active convective phase:
+- Peak Gust Wind Speed: 102 km/h (Recorded at 15:42)
+- Sustained Wind Speed (10-min avg): 68 km/h
+- 1-Hour Precipitation Accumulation: 42.5 mm
+- 3-Hour Precipitation Accumulation: 58.2 mm
+- Lightning Activity: 147 cloud-to-ground and intra-cloud strikes within a 5-km radius
+- Barometric Pressure: Rapid drop of 12 hPa over 45 minutes preceding peak intensity
+- Air Temperature: Decreased from 24.8°C to 19.2°C during the downdraft phase
+- Atmospheric Instability (CAPE Index): 2,100 J/kg
+4. HYDROLOGICAL CONTEXT
+Antecedent soil moisture levels were classified as High (Category 4) due to preceding rainfall events earlier in the week. The rapid precipitation rate significantly exceeded the local soil infiltration capacity, resulting in immediate surface runoff generation and localized ponding. Continuous monitoring of the regional aquifer network confirmed stable groundwater levels throughout the event window. No subsurface water table anomalies, upward seepage, or groundwater-driven inundation were detected in the monitoring sector.
+5. SEVERITY CLASSIFICATION
+Based on the National Severe Weather Scale (NSWS), this event is classified as a Severe Thunderstorm (Level 3). The classification criteria met include:
+- Wind gusts exceeding 90 km/h threshold
+- Hourly rainfall accumulation exceeding 30 mm
+- High-frequency lightning density (>100 strikes/10km radius)
+The recorded atmospheric instability and wind shear parameters are consistent with the mechanical failure of mature vegetation and subsequent structural impact events.
+6. OFFICIAL VERIFICATION
+The National Hydrometeorological Institute confirms that extreme convective conditions were present at the specified coordinates and timeframe. The documented meteorological parameters provide a verified technical basis for weather-related structural and environmental impact occurring during this period.
+Authorized Signature:
+Dr. E. V. Novák
+Senior Lead Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

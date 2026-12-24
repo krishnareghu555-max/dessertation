@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002026
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Interior plaster finish on load-bearing wall beneath south-facing window (Flat): Repair: materials €326.09, labor €624.15, disposal €149.76  --> €1,100.00
+  * Solid timber skirting boards lining corridor perimeter (Flat): Repair: materials €51.67, labor €90.17, disposal €8.16  --> €150.00
+  * Engineered wood flooring panels in primary bedroom (Flat): Repair: materials €444.26, labor €657.22, disposal €233.52  --> €1,335.00
+  * Painted gypsum drywall partition adjacent to utility area (Flat): Repair: materials €806.79, labor €1,075.38, disposal €500.32  --> €2,382.49
+  * Exterior render coating around rear access door frame (Flat): Repair: materials €207.74, labor €349.94, disposal €162.32  --> €720.00
+
+Assessed total: €5,687.49
+VAT 20%: €1,137.50
+Total assessed: €6,824.99

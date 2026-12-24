@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+Report Reference: NHM-2026-07-26-ATM-81-SYN
+Date of Issuance: 2026-07-26
+Subject: Severe Convective Event Analysis — Atmospheric Precipitation Metrics
+Location of Interest: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+1. EVENT CLASSIFICATION AND OVERVIEW
+On 26 July 2026, the SYN-City-01 meteorological sector experienced a severe localized convective thunderstorm. This report details the atmospheric and hydrological parameters recorded during the event window (14:00–17:30 Local Time). The event is classified as a Class III Severe Convective Storm with Extreme Localized Rainfall, characterized by rapid vertical development, high liquid water content, and intense short-duration precipitation rates.
+2. PRIMARY METEOROLOGICAL MEASUREMENTS
+Data sourced from NHMI Automated Weather Station (AWS) `SYN-AWS-01`, located 1.4 km northwest of the subject coordinates, supplemented by Doppler radar reflectivity scans from the SYN-City-01 regional network.
+• Accumulated Precipitation: 58.7 mm recorded within a 90-minute period.
+• Peak Intensity: Maximum 1-minute rainfall rate reached 52.1 mm/hr at 15:44. Sustained rates exceeded 25 mm/hr for 45 minutes.
+• Wind Velocity: Peak gust recorded at 108 km/h (Beaufort Scale Force 10) at 15:39, coinciding with the downdraft phase of the mature storm cell.
+• Barometric Pressure: Rapid pressure fall of 5.1 hPa over 50 minutes, indicating strong convective instability and low-level inflow.
+• Temperature & Humidity: Surface temperature peaked at 33.2°C at 14:00. Relative humidity rose from 45% to 98% within the first hour of storm development. Convective Available Potential Energy (CAPE) exceeded 2,100 J/kg prior to initiation.
+3. HYDROLOGICAL ANALYSIS AND WATER SOURCE DETERMINATION
+Radar volumetric analysis confirms the precipitation originated exclusively from deep convective cloud systems. The event generated significant surface runoff potential due to rainfall intensity exceeding standard urban infiltration thresholds. Crucially, hydrological monitoring stations in the SYN-City-01 watershed report no anomalous groundwater table rise, no riverine overflow, and no fluvial flooding indicators. The water source is definitively identified as direct atmospheric deposition.
+4. STRUCTURAL IMPACT CORRELATION
+The recorded precipitation intensity and wind gust velocities are scientifically consistent with causing rapid water ingress through compromised, deteriorating, or unsealed horizontal roofing membranes. The high kinetic energy of the rainfall combined with wind-driven rain components creates conditions where atmospheric water bypasses standard drainage gradients. The data supports a loss mechanism driven solely by atmospheric precipitation impact and subsequent gravity-fed water migration through structural defects.
+5. OFFICIAL CONCLUSION
+The NHMI confirms that on 26 July 2026, extreme atmospheric precipitation metrics were recorded at the subject location. The event parameters rule out subsurface water migration, groundwater inundation, or external flood sources. The meteorological evidence confirms a severe convective rainfall event capable of penetrating deteriorated roofing systems and causing direct water damage to interior spaces and contents.
+Authorized Signature:
+Dr. M. Kováč
+Senior Hydro-Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-City-01 Regional Division
+Contact: SYN-Phone+884 202 1000

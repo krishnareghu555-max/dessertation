@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000041
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-07-28
+
+Damage assessment:
+  * Painted MDF skirting board section (Flat): Repair: materials €42.98, labor €83.89, disposal €43.13  --> €170.00
+  * Plasterboard wall partition panel (Flat): Repair: materials €493.33, labor €716.40, disposal €190.27  --> €1,400.00
+  * Composite wood floor planks (Flat): Repair: materials €1,739.85, labor €3,599.27, disposal €1,940.88  --> €7,280.00
+  * Internal radiator inlet pipe fitting (Flat): Replacement item value  --> €288.00
+  * Timber door frame assembly (Flat): Repair: materials €198.13, labor €378.45, disposal €173.42  --> €750.00
+
+Assessed total: €9,888.00
+VAT 20%: €1,977.60
+Total assessed: €11,865.60

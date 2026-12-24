@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000050
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Solid pine wooden bookcase (Household contents): Repair: materials €936.09, labor €141.72, disposal €284.30  --> €1,362.11
+  * Woven natural fiber area rug (Household contents): Repair: materials €310.66, labor €63.68, disposal €7.16  --> €381.50
+  * Canvas and wood storage trunk (Household contents): Repair: materials €456.82, labor €51.33, disposal €76.28  --> €584.43
+  * Cardboard document archival boxes (Household contents): Replacement item value  --> €140.00
+  * Wooden hall tree with hooks (Household contents): Repair: materials €1,596.95, labor €370.80, disposal €227.65  --> €2,195.40
+
+Assessed total: €4,663.44
+VAT 20%: €932.69
+Total assessed: €5,596.13

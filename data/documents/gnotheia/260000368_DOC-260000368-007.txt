@@ -1,0 +1,17 @@
+Invoice No. F260000368
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Red clay ridge tiles (chimney cap) (House): Replacement item value  ... €8,000.00
+  - Timber roof rafters (attic structure) (House): Material €6,356.52, Labor €12,455.38, Disposal €1,188.10  ... €20,000.00
+  - External brickwork (rear gable) (House): Material €2,559.23, Labor €4,879.55, Disposal €561.22  ... €8,000.00
+  - Copper guttering (north elevation) (House): Material €1,777.73, Labor €4,716.91, Disposal €1,505.36  ... €8,000.00
+  - Plasterboard ceiling lining (hallway) (House): Material €2,112.97, Labor €4,350.08, Disposal €429.55  ... €6,892.60
+
+Subtotal: €50,892.60
+VAT 20%: €10,178.52
+Total: €61,071.12

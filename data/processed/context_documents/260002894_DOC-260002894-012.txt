@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002894
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €2,977.08
+  * Dell XPS 15 9520 Laptop Computer (Electronic devices): Replacement item value  --> €2,271.01
+  * ASUS ROG Strix G16 Gaming Notebook (Electronic devices): Repair: materials €1,699.04, labor €119.15, disposal €209.36  --> €2,027.55
+  * TP-Link Archer AX73 Dual-Band Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €490.66
+  * Solid oak rectangular dining table (Household contents): Repair: materials €1,282.54, labor €360.50, disposal €415.88  --> €2,058.92
+  * Heavyweight cotton blackout curtains (Household contents): Repair: materials €229.17, labor €104.81, disposal €2.02  --> €336.00
+
+Assessed total: €10,161.22
+VAT 20%: €2,032.24
+Total assessed: €12,193.46

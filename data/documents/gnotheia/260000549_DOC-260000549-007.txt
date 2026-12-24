@@ -1,0 +1,17 @@
+Invoice No. F260000549
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Clay roof tiles on southern slope (House): Material €5,768.38, Labor €11,702.78, Disposal €2,528.84  ... €20,000.00
+  - Rendered exterior wall panel above ground floor (House): Material €436.17, Labor €957.59, Disposal €106.24  ... €1,500.00
+  - Aluminum guttering run along north gable (House): Replacement item value  ... €8,000.00
+  - Wooden casement window frames on second floor (House): Material €621.75, Labor €1,074.55, Disposal €303.70  ... €2,000.00
+  - External front door surround and transom (House): Material €596.97, Labor €683.21, Disposal €219.82  ... €1,500.00
+
+Subtotal: €33,000.00
+VAT 20%: €6,600.00
+Total: €39,600.00

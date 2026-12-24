@@ -1,0 +1,17 @@
+Invoice No. F260001244
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Ground Floor Concrete Slab (Flat): Material €2,836.69, Labor €4,508.04, Disposal €655.27  ... €8,000.00
+  - Interior Load-Bearing Brick Walls (Flat): Material €1,764.57, Labor €3,122.33, Disposal €1,113.10  ... €6,000.00
+  - Fixed Timber Skirting Boards (Flat): Replacement item value  ... €200.00
+  - External Window Frames and Sills (Flat): Material €275.29, Labor €703.63, Disposal €221.08  ... €1,200.00
+  - Main Entrance Door Frame (Flat): Material €270.04, Labor €471.68, Disposal €58.28  ... €800.00
+
+Subtotal: €16,200.00
+VAT 20%: €3,240.00
+Total: €19,440.00

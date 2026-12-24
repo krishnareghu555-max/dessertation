@@ -1,0 +1,17 @@
+Invoice No. F260002627
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Solid oak rectangular dining table with carved apron (Household contents): Material €139.43, Labor €50.57, Disposal €10.00  ... €200.00
+  - Hand-knotted wool area rug measuring three meters by two meters (Household contents): Material €277.13, Labor €104.81, Disposal €70.85  ... €452.79
+  - High-backed linen-upholstered armchair with turned wooden legs (Household contents): Material €1,261.70, Labor €208.85, Disposal €356.46  ... €1,827.01
+  - Five-shelf solid pine freestanding bookcase (Household contents): Material €476.29, Labor €189.54, Disposal €134.17  ... €800.00
+  - Egyptian cotton sateen bed linen set including quilt cover (Household contents): Material €227.79, Labor €82.92, Disposal €55.16  ... €365.87
+
+Subtotal: €3,645.67
+VAT 20%: €729.13
+Total: €4,374.80

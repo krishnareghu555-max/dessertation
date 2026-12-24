@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000525
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Double-glazed uPVC kitchen window with integrated steel security bars (Flat): Replacement item value  --> €1,100.00
+  * Plasterboard internal partition wall dividing kitchen and living room (Flat): Repair: materials €1,313.87, labor €2,642.05, disposal €1,324.08  --> €5,280.00
+  * Fixed fitted upper kitchen cabinet carcass (laminate-faced plywood) (Flat): Repair: materials €4,351.57, labor €6,868.28, disposal €3,280.15  --> €14,500.00
+  * Suspended acoustic tile ceiling grid system in adjacent corridor (Flat): Repair: materials €1,476.10, labor €3,220.28, disposal €703.62  --> €5,400.00
+  * Solid-core wooden internal front entry door with ironmongery (Flat): Repair: materials €217.31, labor €386.71, disposal €145.98  --> €750.00
+  * External rendered brickwork facade surrounding kitchen window aperture (Flat): Repair: materials €374.30, labor €488.54, disposal €237.16  --> €1,100.00
+
+Assessed total: €28,130.00
+VAT 20%: €5,626.00
+Total assessed: €33,756.00

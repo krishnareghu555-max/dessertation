@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001200
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Wooden seating and table units (Household contents): Replacement item value  --> €2,819.07
+  * Textiles and soft furnishings (Household contents): Replacement item value  --> €1,706.17
+  * Personal apparel and footwear (Household contents): Replacement item value  --> €2,038.58
+  * Dining utensils and cookware (Household contents): Replacement item value  --> €141.00
+  * Miscellaneous personal effects and documents (Household contents): Replacement item value  --> €2,182.15
+
+Assessed total: €8,886.97
+VAT 20%: €1,777.39
+Total assessed: €10,664.36

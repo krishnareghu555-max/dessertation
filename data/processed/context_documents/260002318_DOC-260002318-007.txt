@@ -1,0 +1,17 @@
+Invoice No. F260002318
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - High-backed linen armchair (Household contents): Material €1,192.03, Labor €434.33, Disposal €270.15  ... €1,896.51
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood sideboard cabinet (Household contents): Material €1,202.45, Labor €255.27, Disposal €86.19  ... €1,543.91
+  - Cotton sateen bedding set (Household contents): Material €318.64, Labor €137.00, Disposal €85.81  ... €541.45
+  - Ceramic decorative bowl (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €4,431.87
+VAT 20%: €886.37
+Total: €5,318.24

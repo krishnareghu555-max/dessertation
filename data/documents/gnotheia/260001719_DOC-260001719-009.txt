@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference Number: NHMI-MET-2026-07-09-SYN02
+Report Date: 2026-07-09
+Issuing Authority: National Hydrometeorological Institute, Regional Division SYN-02
+Subject Location: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+1. MONITORING STATION AND DATA SOURCES
+Primary Data Source: NHMI Automated Weather Station (AWS) SYN-02-A
+Secondary Reference: Lightning Mapping System (LMS) Grid Node 44-B
+Reporting Period: 2026-07-09, 12:00 to 18:00 Local Time
+2. METEOROLOGICAL CONDITIONS AND SEVERITY CLASSIFICATION
+On 2026-07-09, the subject region experienced a rapid and severe convective transition following an extended period of extreme atmospheric heating. Preceding conditions were characterized by an intense summer heatwave, with maximum dry-bulb temperatures recorded at 39.4°C and relative humidity dropping to 18% by midday. Convective Available Potential Energy (CAPE) values exceeded 2,900 J/kg, indicating a highly unstable atmospheric profile conducive to severe storm development.
+At approximately 15:52 local time, a severe electrical storm cell moved directly over the reported coordinates. The Lightning Mapping System confirmed a high-density cluster of cloud-to-ground (CG) discharges. A direct lightning strike event was logged at the precise geospatial location corresponding to the subject address, with a recorded peak current of 88 kA. The LMS data indicates 124 cloud-to-ground strikes within a 5-kilometer radius during a 45-minute interval.
+Concurrent with the electrical activity, precipitation intensity peaked at 74 mm/hour. Cumulative rainfall for the event window totaled 71 mm. Peak gust wind speeds reached 116 km/h, oriented from the southwest. Barometric pressure exhibited a sharp decline of 4.5 hPa within a 60-minute window preceding the peak of the storm.
+The National Hydrometeorological Institute classifies this event under Severe Weather Protocol Level 4: Extreme Convective Storm with Direct Electrical Impact.
+3. TECHNICAL ASSESSMENT
+The recorded atmospheric parameters confirm the presence of a violent electrical storm accompanied by torrential rainfall and high-velocity wind gusts during the late afternoon of 2026-07-09. The meteorological data establishes the occurrence of a direct lightning strike and immediate high-intensity precipitation at the specified site. These environmental conditions are consistent with rapid atmospheric moisture saturation and thermal stress events affecting exposed environments. The NHMI confirms that the primary meteorological driver was the direct electrical discharge coupled with subsequent convective rainfall. This report is limited to the assessment of weather and hydrological conditions.
+Authorized Signature:
+Dr. V. Kovařík
+Senior Meteorologist, Regional Division SYN-02
+National Hydrometeorological Institute
+Contact: SYN-Phone+884 02 11223344

@@ -1,0 +1,16 @@
+Invoice No. F260002688
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Load-bearing timber wall studs (Outbuilding): Replacement item value  ... €4,000.00
+  - Asphalt roofing shingles (Outbuilding): Replacement item value  ... €4,000.00
+  - Galvanized steel support brackets (Outbuilding): Material €1,313.05, Labor €2,240.47, Disposal €446.48  ... €4,000.00
+  - Plywood exterior sheathing panels (Outbuilding): Replacement item value  ... €1,500.00
+
+Subtotal: €13,500.00
+VAT 20%: €2,700.00
+Total: €16,200.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001540
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Primary roof truss assembly (spruce wood) (House): Repair: materials €6,605.28, labor €9,992.59, disposal €2,902.13  --> €19,500.00
+  * Gypsum plasterboard ceiling lining (House): Repair: materials €3,051.13, labor €4,777.53, disposal €1,671.34  --> €9,500.00
+  * Internal load-bearing masonry partition (House): Repair: materials €1,652.26, labor €3,481.90, disposal €911.57  --> €6,045.73
+  * Solid oak interior door casing (House): Replacement item value  --> €1,400.00
+  * Built-in copper waste pipe run (House): Repair: materials €114.00, labor €212.87, disposal €69.13  --> €396.00
+
+Assessed total: €36,841.73
+VAT 20%: €7,368.35
+Total assessed: €44,210.08

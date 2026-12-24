@@ -1,0 +1,16 @@
+Invoice No. F260000068
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Main Electrical Entrance Cut-Out Box (House): Replacement item value  ... €8,000.00
+  - Primary Consumer Distribution Board (House): Replacement item value  ... €1,500.00
+  - Internal Copper Feeder Cable Run (House): Material €1,957.94, Labor €4,199.91, Disposal €1,842.15  ... €8,000.00
+  - Fixed Double Wall Socket Outlet (House): Material €32.84, Labor €58.68, Disposal €8.48  ... €100.00
+
+Subtotal: €17,600.00
+VAT 20%: €3,520.00
+Total: €21,120.00

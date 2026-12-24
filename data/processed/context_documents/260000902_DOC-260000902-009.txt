@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT IDENTIFIER: NHMI-2026-0726-SYN05-ATM-PREC
+DATE OF ISSUE: 2026-07-26
+REPORTING AUTHORITY: NHMI Regional Weather Center – SYN-City Sector
+SUBJECT: Analysis of Severe Convective Precipitation Event and Associated Hydrological Overload at Reference Coordinates
+1. REFERENCE LOCATION AND SCOPE
+This report documents the official meteorological and hydrological conditions recorded on 2026-07-26 in the vicinity of the following reference location:
+5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+The scope of this document is restricted to the analysis of atmospheric variables, precipitation metrics, wind dynamics, and resultant surface hydrology as measured by the NHMI automated observation network. This report serves as the primary technical record of the weather event affecting the specified coordinates.
+2. SYNOPTIC OVERVIEW AND ATMOSPHERIC CONDITIONS
+On the afternoon of 2026-07-26, a highly unstable air mass dominated the SYN-City-05 metropolitan zone. Thermodynamic profiling indicated elevated Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg, creating optimal conditions for rapid vertical development of cumulonimbus clouds. Surface temperatures reached 31.5°C with a dew point of 24.2°C, resulting in a high moisture loading index that precipitated when triggered by localized thermal lift.
+Between 13:00 and 16:00 local time, a stationary mesoscale convective system developed directly over the KRP-31 sector. This system exhibited characteristics of a severe localized thunderstorm, marked by intense updraft velocities and rapid condensation rates. The atmospheric configuration resulted in a concentrated precipitation core that remained quasi-stationary over the reference location for approximately 90 minutes, maximizing localized rainfall accumulation.
+3. PRECIPITATION METRICS AND STATION DATA
+Primary observational data was collected via Automated Weather Station SYN-05-A (Elevation: 215m ASL), located within 1.2 km of the reference coordinates. Cross-validation was performed using Secondary Stations SYN-05-B and SYN-05-C, as well as X-band Doppler radar returns from the Regional Weather Center.
+Recorded precipitation data for the event window:
+- Peak 1-Hour Accumulation: 68.4 mm (recorded at 14:22)
+- 3-Hour Cumulative Total: 92.7 mm
+- Maximum Intensity Rate: 82 mm/hour (10-minute window at 14:25)
+- Radar Reflectivity Peak: 65 dBZ over target coordinates
+These measurements significantly exceed the standard design thresholds for urban drainage infrastructure in the SYN-City-05 zone. The observed 1-hour accumulation represents a return period exceeding 1-in-50 years for this specific micro-climate, classifying the rainfall event as extreme and statistically anomalous.
+4. WIND DYNAMICS AND PRESSURE FLUCTUATIONS
+The convective system was accompanied by severe wind shear and rapid barometric pressure changes. Wind telemetry from Station SYN-05-A recorded sustained winds of 45 km/h, with peak gust velocities reaching 108 km/h at 14:35. These gusts were associated with downbursts typical of intense thunderstorm cores.
+Barometric pressure exhibited a sharp decline from 1008 hPa to 996 hPa within a 45-minute period preceding the peak rainfall, followed by a rapid rebound post-event. These pressure fluctuations contributed to the violent displacement of air masses and intensified the vertical transport of moisture, further accelerating the precipitation rate at the surface level.
+5. HYDROLOGICAL RESPONSE AND DRAINAGE OVERLOAD ANALYSIS
+The extreme precipitation intensity generated immediate surface saturation across the impervious surfaces of the reference location. Hydrological modeling indicates a surface runoff coefficient approaching 0.95 during the peak intensity phase.
+Standard municipal and architectural drainage systems in the KRP-31 sector are engineered to handle continuous inflow rates up to 35 mm/hour. The recorded peak intensity of 82 mm/hour resulted in a hydraulic overload factor of approximately 2.34x. This surplus precipitation volume necessitated rapid discharge through all available architectural drainage pathways, including primary roof gutters and secondary balcony overflow systems.
+The physical mechanism of water ingress into lower residential levels is directly attributable to the exceedance of these localized drainage capacities. The acute atmospheric precipitation event forced excess runoff through balcony drainage outlets, overwhelming their designed discharge rate and causing hydraulic overflow into adjacent structural cavities. This represents a direct physical correlation between the recorded meteorological data and the observed water ingress pathway.
+6. SEVERITY CLASSIFICATION AND CONCLUSION
+In accordance with the NHMI Severe Weather Classification Protocol (SWCP-2024), this event is officially classified as:
+LEVEL 4 – SEVERE CONVECTIVE STORM WITH EXTREME LOCALIZED FLOODING POTENTIAL
+The atmospheric conditions on 2026-07-26 constituted an acute, high-magnitude weather event characterized by precipitation rates and wind velocities that significantly exceeded standard urban infrastructure design parameters. The resulting hydraulic overflow observed at the reference location is physically and meteorologically attributable to the extreme convective rainfall recorded by the NHMI observation network.
+This report serves as the definitive official record of the meteorological and hydrological conditions associated with the event.
+AUTHORIZED SIGNATURE:
+Dr. M. Vojtech
+Senior Lead Meteorologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 123 456 789
+Official Seal: NHMI-SYN-05-2026

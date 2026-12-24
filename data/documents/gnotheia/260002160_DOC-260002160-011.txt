@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002160
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Main electrical distribution board assembly (House): Replacement item value  --> €1,485.00
+  * Fixed copper lighting wiring circuit (House): Repair: materials €249.28, labor €389.13, disposal €111.59  --> €750.00
+  * Built-in double socket outlet unit (House): Replacement item value  --> €90.00
+  * Residual current device module (House): Replacement item value  --> €7,500.00
+  * External service cable glanding point (House): Repair: materials €1,413.51, labor €4,303.14, disposal €1,783.35  --> €7,500.00
+
+Assessed total: €17,325.00
+VAT 20%: €3,465.00
+Total assessed: €20,790.00

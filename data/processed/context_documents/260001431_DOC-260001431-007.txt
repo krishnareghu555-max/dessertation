@@ -1,0 +1,17 @@
+Invoice No. F260001431
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Reinforced steel exterior security door with multi-locking engagement (House): Replacement item value  ... €1,500.00
+  - Triple-glazed uPVC casement window unit (House): Replacement item value  ... €2,000.00
+  - Wall-anchored hardwood kitchen pantry shelving unit (House): Replacement item value  ... €10,000.00
+  - Ceramic pedestal washbasin fixture with chrome plumbing stack (House): Replacement item value  ... €700.00
+  - Integrated copper water supply riser pipe segment (House): Replacement item value  ... €500.00
+
+Subtotal: €14,700.00
+VAT 20%: €2,940.00
+Total: €17,640.00

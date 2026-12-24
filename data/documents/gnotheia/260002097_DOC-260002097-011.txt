@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002097
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Aluminum-framed roof access hatch assembly (House): Replacement item value  --> €19,600.00
+  * Polycarbonate safety glazing panel (House): Replacement item value  --> €1,400.00
+  * Moisture-resistant gypsum board ceiling sheet (House): Repair: materials €2,096.12, labor €5,125.81, disposal €1,478.07  --> €8,700.00
+  * Painted pine tongue-and-groove boarding (House): Repair: materials €2,763.40, labor €4,101.12, disposal €635.48  --> €7,500.00
+  * Bitumen roofing felt underlayment (House): Repair: materials €2,296.10, labor €3,518.24, disposal €1,685.66  --> €7,500.00
+
+Assessed total: €44,700.00
+VAT 20%: €8,940.00
+Total assessed: €53,640.00

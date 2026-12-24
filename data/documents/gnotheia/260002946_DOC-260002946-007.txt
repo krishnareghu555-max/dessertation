@@ -1,0 +1,17 @@
+Invoice No. F260002946
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Hand-carved solid oak dining table seating six persons (Household contents): Replacement item value  ... €2,790.05
+  - Wool woven area rug with traditional geometric border pattern (Household contents): Replacement item value  ... €350.00
+  - Set of twelve silver-plated ceremonial serving spoons (Household contents): Replacement item value  ... €350.00
+  - Velvet upholstered wingback reading chair with carved mahogany legs (Household contents): Replacement item value  ... €726.45
+  - Collection of four ceramic decorative vases with glazed blue finish (Household contents): Replacement item value  ... €11,516.45
+
+Subtotal: €15,732.95
+VAT 20%: €3,146.59
+Total: €18,879.54

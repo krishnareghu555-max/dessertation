@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002403
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Dark brown leather armchair (Household contents): Repair: materials €1,332.86, labor €389.13, disposal €430.67  --> €2,152.66
+  * Solid oak sideboard (Household contents): Repair: materials €1,191.06, labor €348.06, disposal €253.69  --> €1,792.81
+  * Hand-woven wool area rug (Household contents): Replacement item value  --> €388.50
+  * Porcelain decorative vase (Household contents): Replacement item value  --> €11,651.02
+  * White linen curtain set (Household contents): Repair: materials €242.08, labor €71.28, disposal €26.14  --> €339.50
+
+Assessed total: €16,324.49
+VAT 20%: €3,264.90
+Total assessed: €19,589.39

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Document Reference: NHMI-CONV-2026-0828-SYN05
+Date of Issue: 2026-08-28
+Reporting Authority: National Hydrometeorological Institute, Convective Hazards Division
+Reference Location: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Primary Monitoring Station: SYN-WS-05-NE (Network ID: 884-05-NE)
+1. EXECUTIVE SUMMARY AND EVENT CLASSIFICATION
+This document provides the official technical assessment of atmospheric and surface hydrological conditions recorded on 2026-08-28 within the administrative district of SYN-City-05. The event is classified as a severe localized convective storm system, designated under the National Convective Hazard Index (NCHI) as Level 4 (Critical) for wind and electrical activity, and Level 3 (High) for precipitation intensity. Observations indicate a mature supercell structure characterized by extreme vertical wind shear, high-reflectivity precipitation cores, and concentrated cloud-to-ground lightning activity. All data presented herein are derived from calibrated instruments within the National Synthetic Weather Observation Network and are intended solely for technical meteorological and hydrological reference.
+2. ATMOSPHERIC DYNAMICS AND PRESSURE TRENDS
+Barometric pressure monitoring at Station SYN-WS-05-NE recorded a rapid cyclogenesis event beginning at 13:30 local time. Surface pressure declined from a baseline of 1013.4 hPa to a minimum of 996.8 hPa by 15:45, representing a pressure drop of 16.6 hPa over a two-hour interval. This steep pressure gradient generated strong horizontal pressure forces conducive to rapid air mass displacement. Upper-level analysis indicates low-level jet stream velocities exceeding 35 m/s at 850 hPa, providing significant kinematic energy to the developing convective cells.
+3. WIND FIELD OBSERVATIONS
+Between 15:15 and 16:30, sustained surface wind speeds averaged 26.3 m/s, consistent with Beaufort Force 8–9 conditions. Peak gust velocity was recorded at 43.8 m/s (Beaufort Force 10) at 16:04. Doppler radar velocity scans confirmed a tightly wound mesocyclone with inflow winds rotating from south-southwest to west-northwest at speeds up to 48 m/s near the core. The sudden shift in wind vector and extreme gust factor created high aerodynamic loading on exposed vegetation and structural elements within the reference zone.
+4. PRECIPITATION AND LIGHTNING ACTIVITY
+Rainfall intensity peaked at 74.2 mm/hour between 15:50 and 16:10. Total accumulated precipitation over the three-hour observation window was 128.6 mm. Radar reflectivity factors (Z) reached maximum values of 62 dBZ, indicating a high concentration of large-diameter hydrometeors and hail-sized particles. The National Lightning Detection Network (NLDN) logged 912 total strikes within a 5-kilometer radius of the reference location. A high-density strike cluster was recorded at 15:57, with peak current amplitude estimated at 195 kA. These electrical discharges coincided temporally with the onset of maximum wind gusts and structural stress indicators.
+5. SURFACE HYDROLOGY AND SOIL SATURATION STATUS
+Antecedent soil moisture measurements prior to the event indicated moderate saturation levels, with volumetric water content averaging 29% at 30-centimeter depth. The rapid precipitation rate significantly exceeded local soil infiltration capacity, resulting in immediate Hortonian overland flow. Surface runoff velocity modeling estimates peak flow rates of 1.9 m/s in adjacent drainage corridors. Critically, piezometric monitoring wells in the district recorded stable groundwater tables at 4.5 meters below surface elevation throughout the event duration. No upward hydrostatic pressure, subsurface saturation anomalies, or rising water table indicators were detected. This confirms that all observed water ingress mechanisms were strictly attributable to convective wind-driven rain and surface overflow, with no contribution from subsurface groundwater rise or inundation-type hydrological failure.
+6. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated meteorological and hydrological parameters, the event meets the threshold for a severe convective hazard. The combination of extreme gust velocities exceeding 40 m/s, high-intensity precipitation, and concentrated lightning activity created a critical environmental stress condition. These atmospheric dynamics are technically consistent with mechanical failure of mature vegetation and subsequent wind-driven penetration of water and debris into ground-level structures. This report serves as the definitive technical record of atmospheric conditions for the specified location and timeframe.
+Authorized Signature:
+Dr. M. R. Synovský
+Chief Meteorologist, Regional Hazard Assessment
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 10 0000000
+End of Report

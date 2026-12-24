@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report No.: NHMI-2026-07-25-05A
+Date Issued: 2026-07-25
+SUBJECT: Severe Convective Storm Event with Direct Lightning Strike
+LOCATION: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+REPORTING STATION: NHMI-SYN-05-25 (Primary Reference)
+EVENT SUMMARY:
+On 2026-07-25, between 14:45 and 17:30 local time, the NHMI monitoring network recorded a severe convective weather system affecting the SYN-City-05 region. The event was characterized by intense lightning activity, rapid precipitation accumulation, and significant barometric pressure fluctuations. A direct lightning strike was geolocated precisely at the subject property coordinates, coinciding with the peak intensity of the convective cell.
+METEOROLOGICAL MEASUREMENTS:
+- Lightning Activity: Peak density of 44 cloud-to-ground (CG) strikes within a 2.5 km radius of the reporting station. One direct strike event was confirmed at the subject coordinates with an estimated peak current exceeding 125 kA.
+- Precipitation: Hourly rainfall intensity reached 51.2 mm at 16:15. Cumulative precipitation for the event period totaled 76.4 mm. The rapid accumulation rate indicates significant surface runoff potential.
+- Wind: Sustained winds of 58 km/h with peak gusts reaching 102 km/h at 16:08. Gust direction was predominantly south-southwest.
+- Atmospheric State: Surface temperature peaked at 34.8°C. Barometric pressure dropped sharply from 1009 hPa to 993 hPa within a 90-minute window, indicating a strong convective cell passage.
+HYDROLOGICAL & IMPACT ASSESSMENT:
+The combination of a high-energy direct lightning discharge and extreme convective precipitation rates created conditions conducive to rapid atmospheric water ingress into interior environments. The meteorological data confirms that the physical mechanisms active at the time—specifically thermal shock from the electrical discharge and immediate volumetric water entry—were sufficient to cause secondary moisture saturation and electrical stress affecting movable household contents. The event was strictly convective and atmospheric in origin. No prolonged surface flooding, riverine overflow, or groundwater rise was observed; the hydrological impact was limited to direct precipitation and storm-driven water penetration.
+SEVERITY CLASSIFICATION:
+Event Classification: Severe Summer Thunderstorm (Category 3)
+Primary Hazard: Direct Lightning Strike / Intense Convective Precipitation
+Secondary Hazard: Rapid Barometric Pressure Drop
+CONCLUSION:
+The National Hydrometeorological Institute certifies that the weather parameters recorded on 2026-07-25 were exceptional and directly correspond to the reported environmental conditions at the subject location. The documented meteorological phenomena provide the technical basis for the associated environmental impacts on interior assets.
+Dr. J. Kováč, Senior Meteorologist
+NHMI Regional Division SYN-05
+Contact: SYN-Phone+884 51 000 123
+Email: reports@nhmi.syn-country.gov

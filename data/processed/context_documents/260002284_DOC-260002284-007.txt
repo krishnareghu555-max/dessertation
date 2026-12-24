@@ -1,0 +1,15 @@
+Invoice No. F260002284
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Exterior window blind winding cable (Household contents): Replacement item value  ... €461.98
+  - Exterior window blind guide rail (Household contents): Material €349.51, Labor €63.92, Disposal €81.10  ... €494.53
+  - Exterior window blind tension spring (Household contents): Replacement item value  ... €484.64
+
+Subtotal: €1,441.15
+VAT 20%: €288.23
+Total: €1,729.38

@@ -1,0 +1,17 @@
+Invoice No. F260001238
+Supplier: SYN-Contractor-10053
+Address: 63 SYN-Street-10053, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 010052
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Brown upholstered fabric armchair (Household contents): Replacement item value  ... €1,976.38
+  - Wool area rug with geometric pattern (Household contents): Replacement item value  ... €350.00
+  - Solid wood display cabinet (Household contents): Replacement item value  ... €1,809.84
+  - Set of crystal drinking glasses (Household contents): Replacement item value  ... €100.00
+  - Leather wallet containing cash and personal documents (Household contents): Replacement item value  ... €382.83
+
+Subtotal: €4,619.05
+VAT 20%: €923.81
+Total: €5,542.86

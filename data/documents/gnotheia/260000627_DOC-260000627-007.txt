@@ -1,0 +1,17 @@
+Invoice No. F260000627
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-08-11
+Due Date: 2026-08-25
+
+Items:
+  - Stored Furniture (Household contents): Replacement item value  ... €1,980.35
+  - Household Textiles (Household contents): Material €1,307.02, Labor €521.86, Disposal €138.96  ... €1,967.84
+  - Decorative Glass Objects (Household contents): Replacement item value  ... €100.00
+  - Personal Storage Boxes (Household contents): Replacement item value  ... €150.00
+  - Kitchen Utensils (Household contents): Material €226.17, Labor €69.03, Disposal €54.80  ... €350.00
+
+Subtotal: €4,548.19
+VAT 20%: €909.64
+Total: €5,457.83

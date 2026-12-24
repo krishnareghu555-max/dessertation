@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002049
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Bathroom ceiling gypsum board panel system (Flat): Replacement item value  --> €1,400.00
+  * Kitchen glazed ceramic floor tile assembly (Flat): Repair: materials €1,919.50, labor €4,007.24, disposal €1,573.26  --> €7,500.00
+  * Living room triple-pane uPVC window unit (Flat): Replacement item value  --> €1,176.00
+  * Internal solid-core timber door assemblies (Flat): Replacement item value  --> €752.00
+  * Built-in bathroom vanity base cabinetry (Flat): Repair: materials €981.32, labor €2,652.02, disposal €866.66  --> €4,500.00
+  * Wall plaster render coating (Flat): Repair: materials €1,944.50, labor €3,221.29, disposal €294.21  --> €5,460.00
+
+Assessed total: €20,788.00
+VAT 20%: €4,157.60
+Total assessed: €24,945.60

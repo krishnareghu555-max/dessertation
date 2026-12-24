@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-78
+- Policy ID: PZ-PBI-000000079
+- Claim ID: 260002078
+- Date of loss: 2026-07-12
+- Date reported: 2026-07-13
+- Risk: Flood
+- Cause of loss: Floodwater contaminated with sewage damaged the property
+- Loss summary: Damage to House
+- Damage description: Floodwater contaminated with sewage damaged the property
+- Contact address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+- Contact phone: SYN-Phone+884 81 000081
+- Contact IBAN: VLT00 0000 0000 0000 0000 82
+Damaged items
+- Engineered Oak Flooring (House / Flood): REPAIR  Estimated cost: €4900
+- Plasterboard Partition Walls (House / Flood): REPLACEMENT  Estimated cost: €7000
+- Solid Timber Skirting Boards (House / Flood): REPAIR  Estimated cost: €200
+- Concrete Foundation Slab (House / Flood): REPAIR  Estimated cost: €3000
+- External Window Frames (House / Flood): REPAIR  Estimated cost: €1500
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water
+Claimant narrative
+On July 12, 2026, a severe summer thunderstorm overwhelmed local drainage, causing sewage-contaminated floodwater to breach my property. The floodwaters entered the house and caused significant structural damage. My engineered oak flooring in the living room has swollen and delaminated. The plasterboard partition walls in the hallway are saturated and destroyed. Solid timber skirting boards in the kitchen and bathroom are warped with mold growth. Hydrostatic pressure cracked the concrete foundation slab in the basement. Additionally, external timber window frames on the facade are swollen and no longer close properly. I was occupying the property during the incident and immediately began removing standing water to mitigate further damage.

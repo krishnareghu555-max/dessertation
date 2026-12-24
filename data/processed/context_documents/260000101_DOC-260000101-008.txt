@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-1
+- Policy ID: PZ-PHI-000000002
+- Claim ID: 260000101
+- Date of loss: 2026-08-05
+- Date reported: 2026-08-06
+- Risk: Burglary
+- Cause of loss: Burglary by breaching through a brick wall to gain entry
+- Loss summary: Damage to Household contents
+- Damage description: Burglary by breaching through a brick wall to gain entry
+- Contact address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+- Contact phone: SYN-Phone+884 04 000004
+- Contact IBAN: VLT00 0000 0000 0000 0000 05
+Damaged items
+- Solid oak four-poster bed frame (Household contents / Burglary): REPLACEMENT  Estimated cost: €2100
+- Hand-woven wool area rug (Household contents / Burglary): REPLACEMENT  Estimated cost: €400
+- Ceramic decorative vase set (Household contents / Burglary): REPLACEMENT  Estimated cost: €12500
+- Cotton sateen bedding ensemble (Household contents / Burglary): REPLACEMENT  Estimated cost: €1500
+- Leather upholstered reading chair (Household contents / Burglary): REPLACEMENT  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: balcony door
+- Mitigation: Reported the burglary to the police
+Claimant narrative
+On the clear, warm summer evening of August 5, 2026, intruders forced my balcony door and breached through a brick wall to gain entry to my home at 4 SYN-Street-4. They damaged my solid oak four-poster bed frame in the master bedroom, tore my wool area rug in the living room, shattered ceramic vases in the hallway, stole my cotton sateen bedding from the guest bedroom, and gouged my leather reading chair in the study. I immediately reported the burglary to the police and secured the property. I declare that all damaged household contents are owned by me for private residential use, there has been no material increase in risk or long-term unoccupancy, and I allow inspection while preserving the damaged items for assessment.

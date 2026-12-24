@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002176
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Softwood loft ceiling joist section (House): Repair: materials €3,049.89, labor €4,597.94, disposal €1,852.17  --> €9,500.00
+  * Mineral wool roof insulation panels (House): Replacement item value  --> €1,400.00
+  * Timber roof boarding sheets (House): Repair: materials €4,150.85, labor €11,775.39, disposal €2,273.76  --> €18,200.00
+  * Copper gutter downpipe section (House): Repair: materials €444.23, labor €1,296.46, disposal €147.42  --> €1,888.11
+  * Brickwork chimney breast lining segment (House): Repair: materials €803.01, labor €935.92, disposal €74.21  --> €1,813.14
+
+Assessed total: €32,801.25
+VAT 20%: €6,560.25
+Total assessed: €39,361.50

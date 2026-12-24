@@ -1,0 +1,19 @@
+Invoice No. F260001988
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €1,975.19, Labor €702.43, Disposal €249.09  ... €2,926.71
+  - Upholstered fabric wingback armchair (Household contents): Replacement item value  ... €1,937.98
+  - Pine wooden open-shelf bookcase (Household contents): Material €833.47, Labor €324.38, Disposal €199.36  ... €1,357.21
+  - Linen duvet cover and pillowcase set (Household contents): Material €318.80, Labor €105.42, Disposal €43.02  ... €467.24
+  - Woven natural fiber floor mat (Household contents): Replacement item value  ... €250.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €442.07, Labor €525.32, Disposal €205.32  ... €1,172.71
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €320.59, Labor €536.30, Disposal €162.21  ... €1,019.10
+
+Subtotal: €9,130.95
+VAT 20%: €1,826.19
+Total: €10,957.14

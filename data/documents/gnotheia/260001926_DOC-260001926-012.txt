@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001926
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Reinforced concrete basement perimeter wall section (House): Repair: materials €3,275.18, labor €5,362.09, disposal €862.73  --> €9,500.00
+  * Ground floor suspended timber subfloor joists (House): Replacement item value  --> €11,500.00
+  * Internal plaster finish on ground floor interior walls (House): Repair: materials €2,999.43, labor €6,228.21, disposal €2,292.36  --> €11,520.00
+  * External storm drainage pi network connection (House): Repair: materials €2,000.13, labor €5,090.98, disposal €408.89  --> €7,500.00
+  * Foundation support beam cap layer (House): Repair: materials €2,504.89, labor €3,675.69, disposal €347.03  --> €6,527.61
+  * Exterior brickwork cladding at ground level (House): Repair: materials €2,778.63, labor €3,815.37, disposal €906.00  --> €7,500.00
+
+Assessed total: €54,047.61
+VAT 20%: €10,809.52
+Total assessed: €64,857.13

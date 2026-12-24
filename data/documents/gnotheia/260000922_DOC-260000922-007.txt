@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-22
+- Policy ID: PZ-PBI-000000023
+- Claim ID: 260000922
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-06
+- Risk: Landslide, rockfall
+- Cause of loss: Landslide damaged the septic system causing contamination
+- Loss summary: Damage to House
+- Damage description: Landslide damaged the septic system causing contamination
+- Contact address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+- Contact phone: SYN-Phone+884 25 000025
+- Contact IBAN: VLT00 0000 0000 0000 0000 26
+Damaged items
+- Reinforced concrete foundation wall (north elevation) (House / Landslide, rockfall): REPAIR  Estimated cost: €7500
+- Structural steel beam supporting rear extension (House / Landslide, rockfall): REPAIR  Estimated cost: €5500
+- Load-bearing masonry chimney stack (House / Landslide, rockfall): REPAIR  Estimated cost: €7000
+- Basement concrete floor slab (House / Landslide, rockfall): REPAIR  Estimated cost: €8000
+- Interior plaster finish on west basement wall (House / Landslide, rockfall): REPAIR  Estimated cost: €9000
+Incident details
+- Property occupied: True
+- Mitigation: Secured the area against further rockfall; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+On August 3, 2026, heavy summer thunderstorms triggered a landslide at my residence located at 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country. The ground displacement directly impacted the subsurface infrastructure where the landslide damaged the septic system causing contamination. This movement fractured the north reinforced concrete foundation wall and the basement concrete floor slab. Uneven pressure also deformed the structural steel beam supporting the rear extension and cracked the load-bearing masonry chimney stack. Moisture infiltration subsequently caused extensive cracking and delamination in the interior plaster finish on the west basement wall. I immediately secured the site against further rockfall, moved undamaged belongings, and arranged a professional assessment.
+DECLARATIONS:
+- The building and business premises are owned by me.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage, including securing the area against further rockfall.
+- I allow inspection and have preserved the damaged items while providing photo documentation prior to permanent repairs.

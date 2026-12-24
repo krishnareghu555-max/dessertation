@@ -1,0 +1,17 @@
+Invoice No. F260000097
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Samsung QN85B 65-inch Neo QLED 4K Smart TV (Electronic devices): Replacement item value  ... €3,258.36
+  - Apple MacBook Pro 16-inch Laptop (M2 Max) (Electronic devices): Replacement item value  ... €2,406.85
+  - Sony PlayStation 5 Disc Drive Model CFI-1015B (Electronic devices): Material €487.13, Labor €99.67, Disposal €83.97  ... €670.77
+  - TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  ... €565.00
+  - Bose SoundTouch 30 Series III Smart Speaker (Electronic devices): Material €481.55, Labor €35.54, Disposal €77.98  ... €595.07
+
+Subtotal: €7,496.05
+VAT 20%: €1,499.21
+Total: €8,995.26

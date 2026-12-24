@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-56
+- Policy ID: PZ-PBI-000000057
+- Claim ID: 260001856
+- Date of loss: 2026-07-25
+- Date reported: 2026-07-28
+- Risk: Robbery
+- Cause of loss: Robbery in the building stairwell with personal items taken by force
+- Loss summary: Damage to Flat
+- Damage description: Robbery in the building stairwell with personal items taken by force
+- Contact address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+- Contact phone: SYN-Phone+884 59 000059
+- Contact IBAN: VLT00 0000 0000 0000 0000 60
+Damaged items
+- uPVC double-glazed window unit (Flat / Robbery): REPLACEMENT  Estimated cost: €850
+- Gypsum plasterboard internal wall panel (Flat / Robbery): REPLACEMENT  Estimated cost: €850
+- Solid wood skirting board strip (Flat / Robbery): REPLACEMENT  Estimated cost: €150
+- security latch assembly (Flat / Robbery): REPLACEMENT  Estimated cost: €3700
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: ground-floor window
+- Mitigation: Sought medical attention for the injuries sustained; Compiled a list of the missing belongings
+Claimant narrative
+On the evening of July 25, 2026, during clear summer weather, I experienced a robbery at my residence at 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country. An intruder forced entry through the ground-floor window, resulting in a robbery in the building stairwell with personal items taken by force. The incident damaged my flat: the living room uPVC window was smashed, the adjacent solid wood skirting fractured, a hallway gypsum wall panel was impacted, and the entrance hall security latch was bent and destroyed. I immediately sought medical attention and documented the missing items.
+Declarations: I confirm I own the building, use it for residential purposes, report no material increase in risk or change of use, took immediate mitigating action, and allow inspection of the preserved damaged items.

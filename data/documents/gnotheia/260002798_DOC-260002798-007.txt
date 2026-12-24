@@ -1,0 +1,17 @@
+Invoice No. F260002798
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Load-bearing interior partition wall (House): Material €2,952.43, Labor €4,681.59, Disposal €2,365.98  ... €10,000.00
+  - Ceramic tiled flooring slab (House): Material €2,615.53, Labor €4,679.98, Disposal €704.49  ... €8,000.00
+  - Fixed wooden staircase stringer (House): Material €2,338.93, Labor €4,653.33, Disposal €1,007.74  ... €8,000.00
+  - Built-in kitchen base cabinet carcass (House): Replacement item value  ... €20,000.00
+  - Exterior rendered brickwork panel (House): Material €523.06, Labor €782.57, Disposal €194.37  ... €1,500.00
+
+Subtotal: €47,500.00
+VAT 20%: €9,500.00
+Total: €57,000.00

@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Policy ID: PZ-PBI-500000100
+- Claim ID: 260001699
+- Date of loss: 2026-08-31
+- Date reported: 2026-09-01
+- Risk: Vandalism
+- Cause of loss: Paint thrown at the building exterior causing staining and damage
+- Loss summary: Damage to House
+- Damage description: Paint thrown at the building exterior causing staining and damage
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- South façade painted brick wall section (House / Vandalism): REPAIR  Estimated cost: €7500
+- Primary steel-composite front entrance door (House / Vandalism): REPAIR  Estimated cost: €1000
+- Ground-floor aluminum-clad uPVC window units (House / Vandalism): REPAIR  Estimated cost: €1300
+- East elevation rendered plaster wall surface (House / Vandalism): REPAIR  Estimated cost: €3500
+Incident details
+- Property occupied: True
+- no signs of forced entry: True
+- Mitigation: Secured the damaged surfaces against weather; Reported the vandalism to the police
+Claimant narrative
+On a warm summer evening of August 31, 2026, at my residence at 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country, unknown parties threw paint at the building exterior, causing staining and damage to the south brick wall, front door, windows, and east wall. There was no forced entry. I immediately reported the vandalism and secured the damaged surfaces.
+Declarations: I confirm I own the building, it is used for residential purposes, there have been no material risk changes, I took immediate mitigating action, and I allow inspection of the damaged items.

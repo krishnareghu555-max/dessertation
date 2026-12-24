@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0831-SYN05-CONV
+REPORT DATE: 2026-08-31
+STATION IDENTIFICATION:
+Primary Monitoring Station: SYN-MET-005
+Reporting Location: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Sensor Calibration Status: Verified / Operational
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Damaging Gust Front
+Severity Index: High (Category 3 Local Impact)
+METEOROLOGICAL OBSERVATIONS (15:00 – 17:00 LOCAL TIME):
+Peak Wind Gust Velocity: 96 km/h (measured at 10m standard height)
+Sustained Wind Speed: 58 km/h
+Gust Factor: 1.65
+Wind Direction: 290° shifting to 315° (NW to NW-NW)
+Atmospheric Pressure: Rapid barometric drop of 4.8 hPa recorded over 45 minutes preceding peak gusts
+Convective Precipitation: 22.5 mm accumulated within a 25-minute interval
+Vertical Wind Shear: 18 knots (0–6km), supporting organized storm cell structure
+Convective Available Potential Energy (CAPE): 1,850 J/kg, indicating strong atmospheric instability
+TECHNICAL ASSESSMENT:
+On 2026-08-31, the national monitoring network recorded a localized severe thunderstorm complex moving across the SYN-City-05 sector. The atmospheric profile exhibited significant thermodynamic instability and strong low-level wind shear, conducive to the development of a high-velocity gust front. The recorded peak gust of 96 km/h exceeds the standard threshold for damaging wind events (≥90 km/h) as defined by NHMI operational guidelines.
+The rapid pressure fall and elevated gust factor indicate a violent downdraft outflow, generating transient wind loads sufficient to induce structural failure in mature vegetation and overhead obstructions. These aerodynamic forces are consistent with the physical mechanism required to uproot or snap large trees, resulting in subsequent impact on adjacent residential structures.
+HYDROLOGICAL NOTE:
+Surface runoff was localized and transient due to convective rainfall intensity. No sustained riverine flooding, groundwater rise, or hydrological inundation was detected at the reporting station. The event remains classified strictly as a meteorological wind and convective precipitation hazard.
+CERTIFICATION:
+This report certifies the recorded atmospheric parameters for the specified date and location. Data has been validated against primary sensor logs and is issued for technical reference regarding environmental conditions.
+[END OF REPORT]

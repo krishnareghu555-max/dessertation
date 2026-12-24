@@ -1,0 +1,17 @@
+Invoice No. F260002499
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Three-seater linen-upholstered sofa (Household contents): Material €2,873.04, Labor €776.68, Disposal €192.20  ... €3,841.92
+  - Solid wood rectangular dining table (Household contents): Material €1,542.47, Labor €199.38, Disposal €375.01  ... €2,116.86
+  - Wool-blend hallway runner rug (Household contents): Material €223.40, Labor €88.29, Disposal €38.31  ... €350.00
+  - Glass-fronted wooden bookcase (Household contents): Replacement item value  ... €100.00
+  - Heavy cotton blackout curtains (Household contents): Material €213.76, Labor €91.63, Disposal €44.61  ... €350.00
+
+Subtotal: €6,758.78
+VAT 20%: €1,351.76
+Total: €8,110.54

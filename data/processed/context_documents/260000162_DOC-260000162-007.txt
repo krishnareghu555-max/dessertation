@@ -1,0 +1,17 @@
+Invoice No. F260000162
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Main Distribution Board (Consumer Unit) (House): Replacement item value  ... €1,500.00
+  - Elevator Control Cabinet Feed Cables (House): Material €2,128.19, Labor €5,057.78, Disposal €814.03  ... €8,000.00
+  - Primary Service Entrance Conduit Junction Box (House): Replacement item value  ... €8,000.00
+  - Main Earth Grounding Bar Assembly (House): Material €2,302.25, Labor €4,604.89, Disposal €1,092.86  ... €8,000.00
+  - Fixed Steel Window Frame Earthing Strips (House): Material €529.63, Labor €1,034.67, Disposal €435.70  ... €2,000.00
+
+Subtotal: €27,500.00
+VAT 20%: €5,500.00
+Total: €33,000.00

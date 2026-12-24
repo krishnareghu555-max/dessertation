@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002765
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-02-13
+
+Damage assessment:
+  * Clay Pantile Roof Covering (House): Replacement item value  --> €17,000.00
+  * Galvanized Steel Rain Gutter System (House): Repair: materials €2,070.79, labor €4,365.68, disposal €1,063.53  --> €7,500.00
+  * Softwood Roof Truss Framework (House): Repair: materials €5,492.99, labor €9,607.09, disposal €3,499.92  --> €18,600.00
+  * Internal Plasterboard Ceiling Panels (House): Repair: materials €416.86, labor €808.40, disposal €174.74  --> €1,400.00
+  * Solid Oak Hardwood Flooring (House): Repair: materials €1,936.17, labor €3,358.89, disposal €1,982.19  --> €7,277.25
+
+Assessed total: €51,777.25
+VAT 20%: €10,355.45
+Total assessed: €62,132.70

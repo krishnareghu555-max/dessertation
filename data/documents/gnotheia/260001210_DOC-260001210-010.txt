@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-20260821-KRP87
+Date of Issue: 2026-08-21
+Reporting Period: 2026-08-21, 13:30 – 17:00 Local Standard Time (+884)
+Geographic Coordinates: 48.52°N, 18.15°E
+Administrative Location: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Primary Monitoring Station: NHMI Automated Synoptic Station #8701 (Class I)
+EVENT SUMMARY:
+On 21 August 2026, a severe localized convective storm system developed over the KRP-87 01 administrative zone. The event was driven by the interaction of a stationary frontal boundary with elevated convective available potential energy (CAPE) exceeding 2,100 J/kg. The storm cell exhibited rapid vertical development, reaching a maximum echo top height of 14.2 kilometers above ground level, as recorded by the regional Doppler radar network. The convective structure remained stationary over the reporting coordinates for approximately 90 minutes, resulting in concentrated meteorological impacts.
+METEOROLOGICAL MEASUREMENTS:
+The following parameters were recorded by Station #8701 and corroborated by adjacent monitoring nodes within a 3-kilometer radius:
+- Precipitation: Intense convective rainfall peaked at 42.3 mm/hour at 14:58. Total accumulated precipitation for the event duration was 58.7 mm.
+- Wind: Maximum sustained wind speed reached 38 km/h, with a peak gust of 62 km/h (direction 245°) recorded at 15:02.
+- Lightning Activity: A total of 187 cloud-to-ground (CG) lightning strikes were detected within a 5-kilometer radius of the reporting coordinates between 14:00 and 16:30. Peak strike density reached 24 CG/km²/hour at 15:15.
+- Electrical Field: Peak ambient electric field intensity prior to discharge events exceeded 900 kV/m, indicating a highly charged convective environment.
+- Atmospheric Pressure: A rapid barometric drop of 7.2 hPa was observed over a 45-minute interval during storm passage.
+SEVERITY CLASSIFICATION:
+Based on the National Severe Weather Scale (NSWS), this event is classified as:
+- Thunderstorm Severity: Level III (Severe)
+- Lightning Hazard Index: Critical (Category 4)
+- Convective Stability: Extremely Unstable
+TECHNICAL ASSESSMENT:
+The recorded electrical discharge parameters and convective intensity confirm the presence of high-voltage transient potentials in the immediate vicinity of the reported coordinates. The frequency, proximity, and peak current magnitude of the cloud-to-ground discharges are consistent with meteorological conditions capable of inducing significant overvoltage surges in low-voltage electrical distribution networks. The storm's electrostatic gradient was sufficient to generate transient voltage spikes exceeding standard residential equipment tolerances.
+CONCLUSION:
+The NHMI confirms that the meteorological conditions on 21 August 2026 at the specified location met the established thresholds for a severe thunderstorm with critical lightning activity. The recorded data substantiates the occurrence of a high-intensity electrical storm event consistent with lightning-induced overvoltage mechanisms.
+Authorized by:
+Head of Regional Meteorological Operations
+National Hydrometeorological Institute, SYN-City-03 Branch

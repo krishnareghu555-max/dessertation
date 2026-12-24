@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-41
+- Claim ID: 260000341
+- Date of loss: 2026-07-10
+- Date reported: 2026-07-11
+- Risk: Overvoltage
+- Cause of loss: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Contact address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+- Contact phone: SYN-Phone+884 44 000044
+- Contact IBAN: VLT00 0000 0000 0000 0000 45
+Damaged items
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Apple MacBook Pro 14-inch M3 Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2100
+- Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €750
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPAIR  Estimated cost: €846
+- Philips Hue White Ambiance Smart Bridge Hub (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-15 SYN-Family-41, and I am submitting this claim regarding loss number 260000341. On the afternoon of Friday, July 10, 2026, while at my residence at 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country, a severe summer thunderstorm struck with heavy rain and intense lightning. This weather event resulted in a probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed. While the exact origin of the voltage spike remains technically unconfirmed pending utility analysis, the acute failure of my devices clearly distinguishes this from gradual wear.
+Immediately following the storm, I discovered multiple electronic devices had been destroyed. In the living room, my LG OLED55C1 55-inch television would not power on; the screen remained completely black, and inspection revealed distinct scorch marks on the main power supply board. In my home office, my Apple MacBook Pro 14-inch laptop, still plugged into its wall charger, suffered a catastrophic short-circuit on the logic board. In the master bedroom, my Sony PlayStation 5 gaming console emitted an acrid burning odor and would not boot, showing melted solder joints and a fried motherboard. In the kitchen, my Samsung Galaxy S24 Ultra smartphone was heavily damaged while charging; the battery rapidly swelled, cracking the rear glass due to excessive amperage. In the hallway, my Philips Hue Smart Bridge Hub became completely unresponsive with all LEDs dark, indicating a destroyed control board. General household contents also sustained moderate damage from the overvoltage.
+A licensed residential electrician inspected the distribution board and outlets, noting signs of a significant voltage transient but stating the precise source cannot be definitively isolated without utility telemetry. As soon as the storm passed, I took immediate mitigating action by disconnecting all affected equipment from power to prevent further damage.
+Declarations: I confirm that the damaged household contents are owned by me as the policyholder or permanent household members. I declare that this insured location is used primarily for private residential purposes. I confirm there have been no material increases in risk, no change in property use, and no long-term unoccupancy. I acknowledge that immediate mitigating action was taken to prevent further damage. I fully allow inspection of the premises and have preserved all damaged items with photo documentation.
+Please contact me regarding this claim at SYN-Phone+884 44 000044. Any reimbursement should be directed to my account with IBAN VLT00 0000 0000 0000 0000 45.

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000420
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Water-saturated gypsum plasterboard ceiling panels (Flat): Repair: materials €473.21, labor €841.82, disposal €84.97  --> €1,400.00
+  * Moisture-warped engineered wood flooring planks (Flat): Repair: materials €1,439.22, labor €2,514.64, disposal €546.14  --> €4,500.00
+  * Damp-compromised interior wall partitions (Flat): Repair: materials €1,864.94, labor €3,016.26, disposal €638.80  --> €5,520.00
+  * Swollen solid timber skirting boards (Flat): Repair: materials €45.50, labor €67.70, disposal €36.80  --> €150.00
+  * Degraded single-ply roofing membrane sheets (Flat): Replacement item value  --> €4,500.00
+  * Bubbling emulsion-painted interior wall surfaces (Flat): Repair: materials €2,033.85, labor €2,778.73, disposal €687.42  --> €5,500.00
+
+Assessed total: €21,570.00
+VAT 20%: €4,314.00
+Total assessed: €25,884.00

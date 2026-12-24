@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000373
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Solid wood six-seater dining table (Household contents): Repair: materials €1,977.46, labor €856.18, disposal €432.83  --> €3,266.47
+  * Three-cushion fabric sofa (Household contents): Replacement item value  --> €240.00
+  * Glass-front display cabinet (Household contents): Repair: materials €68.21, labor €19.44, disposal €2.35  --> €90.00
+  * Wool-blend floor rug (Household contents): Replacement item value  --> €325.50
+  * Hardwood bookshelf (Household contents): Repair: materials €1,055.28, labor €245.46, disposal €314.56  --> €1,615.30
+
+Assessed total: €5,537.27
+VAT 20%: €1,107.45
+Total assessed: €6,644.72

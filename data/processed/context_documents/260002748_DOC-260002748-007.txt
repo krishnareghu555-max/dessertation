@@ -1,0 +1,17 @@
+Invoice No. F260002748
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-07-21
+Due Date: 2026-08-04
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of six upholstered dining chairs (Household contents): Replacement item value  ... €753.36
+  - Carved hardwood bookshelf unit (Household contents): Replacement item value  ... €1,471.38
+  - Collection of glazed ceramic decorative vases (Household contents): Replacement item value  ... €10,533.01
+
+Subtotal: €16,034.46
+VAT 20%: €3,206.89
+Total: €19,241.35

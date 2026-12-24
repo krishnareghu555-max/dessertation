@@ -1,0 +1,17 @@
+Invoice No. F260000142
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Clay Pantile Roof Section (Rear Slope) (House): Replacement item value  ... €20,000.00
+  - Aluminum Fascia Gutter Run (East Elevation) (House): Material €2,924.07, Labor €3,738.14, Disposal €1,337.79  ... €8,000.00
+  - Softwood Ceiling Joist Assembly (Master Bedroom Loft) (House): Material €2,606.07, Labor €5,151.52, Disposal €2,242.41  ... €10,000.00
+  - Painted Timber Fascia Board (East Elevation) (House): Material €2,656.12, Labor €4,042.51, Disposal €1,301.37  ... €8,000.00
+  - Bitumen Felt Underlayment (Loft Penetration Zone) (House): Material €2,912.76, Labor €4,376.43, Disposal €710.81  ... €8,000.00
+
+Subtotal: €54,000.00
+VAT 20%: €10,800.00
+Total: €64,800.00

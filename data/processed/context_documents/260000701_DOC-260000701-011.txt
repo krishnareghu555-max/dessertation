@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000701
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Primary main distribution board (Flat): Replacement item value  --> €1,400.00
+  * Fixed kitchen circuit copper cabling (Flat): Repair: materials €4,946.85, labor €8,082.98, disposal €1,470.17  --> €14,500.00
+  * Living room double-gang wall socket assembly (Flat): Replacement item value  --> €70.00
+  * Bathroom extractor fan hard-wired junction box (Flat): Repair: materials €1,324.05, labor €2,923.52, disposal €252.43  --> €4,500.00
+  * Bedroom ceiling rose and mounting plate (Flat): Repair: materials €1,084.76, labor €2,321.51, disposal €920.94  --> €4,327.21
+
+Assessed total: €24,797.21
+VAT 20%: €4,959.44
+Total assessed: €29,756.65

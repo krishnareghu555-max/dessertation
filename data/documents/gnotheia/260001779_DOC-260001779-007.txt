@@ -1,0 +1,17 @@
+Invoice No. F260001779
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Mid-century upholstered armchair (Household contents): Material €1,228.83, Labor €458.33, Disposal €168.84  ... €1,856.00
+  - Solid wood dining table (Household contents): Material €1,618.81, Labor €219.81, Disposal €300.83  ... €2,139.45
+  - Wool-woven hallway runner (Household contents): Material €1,381.84, Labor €233.66, Disposal €240.98  ... €1,856.48
+  - Glass-door storage cabinet (Household contents): Replacement item value  ... €100.00
+  - Cotton-linen bedding set (Household contents): Replacement item value  ... €732.07
+
+Subtotal: €6,684.00
+VAT 20%: €1,336.80
+Total: €8,020.80

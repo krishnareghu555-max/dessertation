@@ -1,0 +1,23 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-32
+- Claim ID: 260002232
+- Date of loss: 2026-08-25
+- Date reported: 2026-08-26
+- Risk: Landslide, rockfall
+- Cause of loss: Landslide damaged the septic system causing contamination
+- Loss summary: Damage to House
+- Damage description: Landslide damaged the septic system causing contamination
+- Contact address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+- Contact phone: SYN-Phone+884 35 000035
+- Contact IBAN: VLT00 0000 0000 0000 0000 36
+Damaged items
+- Cast-In-Place Concrete Septic Tank Vault (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €8000
+- Buried Rigid PVC Waste Discharge Conduit (House / Landslide, rockfall): REPAIR  Estimated cost: €9000
+- Western Elevation Reinforced Concrete Foundation Wall (House / Landslide, rockfall): REPAIR  Estimated cost: €7000
+- Perimeter French Drain Gravel Filtration Bed (House / Landslide, rockfall): REPAIR  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+I, SYN-Given-6 SYN-Family-32, submit claim 260002232 for my residence at 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country. On August 25, 2026, a summer landslide struck the rear hillside. The event resulted in: Landslide damaged the septic system causing contamination. The sliding mass destroyed the concrete septic vault, crushed the buried PVC conduit, impacted the western foundation wall, and blocked the perimeter French drain with debris. I immediately arranged a professional assessment and moved undamaged belongings away. Declarations: I confirm the building is owned by me for residential use, there has been no material increase in risk or long-term vacancy, immediate mitigating actions were taken, and I allow full inspection while preserving damaged items.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002528
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Samsung QN90C Neo QLED 55-Inch 4K Smart TV (Electronic devices): Replacement item value  --> €1,914.71
+  * Sony PlayStation 5 Digital Edition Console (Electronic devices): Repair: materials €507.97, labor €66.96, disposal €54.36  --> €629.29
+  * Apple MacBook Pro 14-inch M3 Pro (Electronic devices): Replacement item value  --> €2,570.83
+  * Sonos Arc Soundbar (Electronic devices): Replacement item value  --> €574.90
+  * Sony Bravia XR-55A80K 55-inch OLED TV damage (Electronic devices): Repair: materials €764.97, labor €114.10, disposal €89.66  --> €968.73
+
+Assessed total: €6,658.46
+VAT 20%: €1,331.69
+Total assessed: €7,990.15

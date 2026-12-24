@@ -1,0 +1,18 @@
+Invoice No. F260000352
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Heavy hand-woven wool area rug (Household contents): Material €225.92, Labor €94.13, Disposal €29.95  ... €350.00
+  - Set of three glazed ceramic vases (Household contents): Replacement item value  ... €9,152.30
+  - Natural linen blackout curtains (Household contents): Material €245.22, Labor €88.08, Disposal €16.70  ... €350.00
+  - Hardwood freestanding bookcase unit (Household contents): Material €761.36, Labor €259.68, Disposal €56.65  ... €1,077.69
+  - Collection of leather-bound reference volumes (Household contents): Material €498.26, Labor €190.69, Disposal €51.66  ... €740.61
+
+Subtotal: €14,597.31
+VAT 20%: €2,919.46
+Total: €17,516.77

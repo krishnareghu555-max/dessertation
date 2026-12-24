@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2025-12-28-ACCUMULATION-0492
+Date of Issue: 2025-12-28
+Reporting Authority: Department of Atmospheric Physics and Climatology
+SUBJECT:
+Analysis of Atmospheric Conditions and Precipitation Metrics at 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country.
+1. LOCATION AND STATION REFERENCE:
+This report details the meteorological parameters recorded on the date of the incident. Data is derived from the nearest calibrated reference station, SYN-Station-Alpha-06, located within the immediate topographical basin of the subject location.
+2. OBSERVED METEOROLOGICAL CONDITIONS:
+On 2025-12-28, the region was impacted by a persistent synoptic low-pressure system characterized by prolonged solid precipitation. The atmospheric profile indicated a saturated vertical column with a precipitable water content of approximately 45 mm.
+Precipitation Analysis:
+- Type: Heavy wet snow (stratiform precipitation).
+- Duration: Continuous accumulation observed from 06:00 UTC through 18:00 UTC.
+- Intensity: Peak hourly precipitation rates reached 14 mm/hour between 14:30 and 16:00 local time.
+- Accumulation Depth: Total snow depth increased by 52 centimeters within a 12-hour observation window.
+Thermal Profile:
+Ambient air temperatures fluctuated narrowly around the freezing point, ranging from -1.2°C to +1.5°C throughout the event. This specific thermal regime is critical for structural loading analysis. Temperatures near the phase-change threshold result in the formation of high-density "wet snow," which possesses significantly higher mass per unit volume compared to dry, crystalline snow.
+Wind Conditions:
+Surface winds were recorded as light and variable, averaging 2.5 m/s from the Southeast. Gust speeds did not exceed 6 m/s. The absence of strong wind shear or high-velocity gusts prevented the natural redistribution or shedding of snow from elevated horizontal surfaces.
+3. HYDROLOGICAL AND LOAD ASSESSMENT:
+The combination of high precipitation intensity and near-freezing temperatures resulted in a rapid increase in snow density. Based on the observed liquid water equivalent and temperature profile, field estimates indicate a snow density of approximately 380 kg/m³.
+Calculated static surface loading on horizontal planes in the vicinity of the subject location exceeded 1,800 Pascals (approximately 180 kg/m²) by late afternoon. These parameters represent a significant deviation from standard seasonal averages for the coordinates provided. The meteorological data confirms a "High-Impact Winter Storm" classification, defined by rapid accumulation rates exceeding the typical shedding capacity of standard structural geometries.
+4. CONCLUSION:
+The National Hydrometeorological Institute certifies that the atmospheric conditions on 2025-12-28 were sufficient to generate extreme gravitational loads on exposed roof structures. The observed density of precipitation and the duration of accumulation without thermal relief align with the physical mechanics required for a snow-weight-induced structural failure.
+Dr. E. V. Novak
+Senior Hydro-Meteorologist
+National Hydrometeorological Institute
+86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country

@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-3
+- Policy ID: PZ-PHI-500000004
+- Claim ID: 260002103
+- Date of loss: 2026-07-06
+- Date reported: 2026-07-07
+- Risk: Overvoltage
+- Cause of loss: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Contact address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+- Contact phone: SYN-Phone+884 06 000006
+- Contact IBAN: VLT00 0000 0000 0000 0000 07
+Damaged items
+- Ceramic Table Lamp with Linen Shade (Household contents / Overvoltage): REPAIR  Estimated cost: €500
+- Wooden Mantel Clock (Household contents / Overvoltage): REPAIR  Estimated cost: €200
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Dell XPS 15 9530 Laptop Computer (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1092
+- TP-Link Archer AX73 Wi-Fi Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+On Monday, 6 July 2026, a severe summer thunderstorm brought a nearby lightning strike that caused a sudden overvoltage surge into my home’s electrical system. The spike instantly damaged several of my devices. In the bedroom, my ceramic table lamp with linen shade suffered melted internal wiring. The wooden mantel clock in the dining room short-circuited. My LG OLED television in the living room was completely fried. In the home office, my Dell XPS 15 laptop failed to boot. The TP-Link router in the hallway was also burnt out. I immediately disconnected all affected equipment to prevent further damage.
+Declarations: I confirm these items are owned by me, my property is used for private residential purposes, there were no material increases in risk or long-term unoccupancy, I took immediate mitigating action, and I allow inspection while preserving the damaged items.

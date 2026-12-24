@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002625
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Tempered glass pane of basement egress window (House): Replacement item value  --> €1,820.00
+  * Steel security grille mounted on exterior basement window (House): Replacement item value  --> €1,720.00
+  * sliding bolt lock assembly on basement window (House): Replacement item value  --> €1,900.00
+  * Plaster finish on interior basement wall adjacent to window (House): Replacement item value  --> €1,700.00
+  * Wooden window sill casing (House): Replacement item value  --> €1,900.00
+
+Assessed total: €9,040.00
+VAT 20%: €1,808.00
+Total assessed: €10,848.00

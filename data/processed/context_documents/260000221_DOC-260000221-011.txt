@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000221
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Water-damaged Household contents (Living Room North Wall) (Household contents): Repair: materials €1,126.22, labor €473.98, disposal €228.14  --> €1,828.34
+  * Soaked Household contents (Entrance Hallway Flooring) (Household contents): Replacement item value  --> €2,047.90
+  * Moisture-affected Household contents (Storage Nook) (Household contents): Repair: materials €1,034.43, labor €179.45, disposal €241.13  --> €1,455.01
+
+Assessed total: €5,331.25
+VAT 20%: €1,066.25
+Total assessed: €6,397.50

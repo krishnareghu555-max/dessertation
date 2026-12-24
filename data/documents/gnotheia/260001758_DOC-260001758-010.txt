@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001758
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * uPVC casement window unit with laminated safety glass (Flat): Replacement item value  --> €1,100.00
+  * Aluminum-framed sliding patio door assembly (Flat): Repair: materials €198.65, labor €420.48, disposal €124.87  --> €744.00
+  * Exterior rendered masonry wall section (Flat): Repair: materials €1,950.76, labor €3,074.01, disposal €435.23  --> €5,460.00
+  * Interior gypsum plasterboard partition wall (Flat): Repair: materials €1,430.02, labor €3,015.97, disposal €1,374.01  --> €5,820.00
+  * Engineered hardwood flooring panels (Flat): Repair: materials €402.18, labor €752.40, disposal €245.42  --> €1,400.00
+
+Assessed total: €14,524.00
+VAT 20%: €2,904.80
+Total assessed: €17,428.80

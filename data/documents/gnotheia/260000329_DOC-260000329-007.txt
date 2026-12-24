@@ -1,0 +1,17 @@
+Invoice No. F260000329
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Aluminum roller shutter assembly (front facade) (House): Replacement item value  ... €10,000.00
+  - Composite roller shutter housing (kitchen elevation) (House): Material €5,523.27, Labor €12,989.08, Disposal €1,487.65  ... €20,000.00
+  - Clay roof tile cluster (south-facing slope) (House): Material €4,705.42, Labor €11,431.34, Disposal €1,512.99  ... €17,649.75
+  - Rendered masonry surface (side elevation) (House): Material €1,252.40, Labor €3,454.38, Disposal €1,295.78  ... €6,002.56
+  - Tempered glass dormer skylight (attic access) (House): Material €2,636.39, Labor €4,136.60, Disposal €1,227.01  ... €8,000.00
+
+Subtotal: €61,652.31
+VAT 20%: €12,330.46
+Total: €73,982.77

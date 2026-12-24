@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0705-LTS-0091
+Date of Issuance: 2026-07-05
+SUBJECT: SEVERE CONVECTIVE STORM AND CLOUD-TO-GROUND LIGHTNING ACTIVITY
+LOCATION: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+1. EVENT SUMMARY
+On 5 July 2026, between 13:30 and 15:45 local time, a severe summer thunderstorm cell developed and tracked through the specified coordinates. The event was characterized by intense convective precipitation, rapid barometric pressure drops, and high-frequency cloud-to-ground (CG) lightning discharges. This report details the meteorological parameters recorded by the NHMI monitoring network during the event window.
+2. MONITORING STATION DATA
+Primary Reference Station: SYN-MET-05-KRP91 (Grid Reference: 49.11N, 19.82E)
+Secondary Array: SYN-LIGHT-05-ARRAY (National Lightning Detection Network)
+3. METEOROLOGICAL MEASUREMENTS
+- Atmospheric Pressure: Rapid depression observed. Minimum recorded: 998.2 hPa at 14:32.
+- Precipitation: Intense convective rainfall. Peak intensity: 52.4 mm/hr at 14:45. Total hourly accumulation: 68.5 mm.
+- Wind Velocity: Peak gust recorded: 31.2 m/s (112.3 km/h) at 14:50. Sustained mean wind speed: 14.5 m/s.
+- Temperature: Pre-storm 28.4°C; post-frontal drop to 21.2°C.
+- Atmospheric Instability: Convective Available Potential Energy (CAPE) index peaked at 2,450 J/kg, indicating strong vertical development potential.
+4. LIGHTNING ACTIVITY ANALYSIS
+The SYN-LIGHT-05-ARRAY detected a significant concentration of electrical discharges.
+- Discharge Type: Predominantly Cloud-to-Ground (CG).
+- Strike Density: Peak density of 48 strikes per km² per hour between 14:30 and 15:10.
+- Proximity Analysis: Multiple high-current return strokes (>18 kA estimated) were recorded within a 500-meter radius of the specified address.
+- Electromagnetic Impact: The density and proximity of these discharges generated a strong transient electromagnetic field, consistent with conditions capable of inducing high-voltage transients in external electrical grids and fixed infrastructure.
+5. SEVERITY CLASSIFICATION
+Based on NHMI Severe Weather Scale criteria, this event is classified as:
+CLASS IV – EXTREME CONVECTIVE STORM WITH HAZARDOUS LIGHTNING DENSITY.
+Risk Assessment: High. The recorded parameters significantly exceed national safety thresholds for outdoor activities and electrical infrastructure exposure.
+6. CONCLUSION
+The meteorological data confirms that the specified location experienced a severe thunderstorm with exceptional lightning activity on 5 July 2026. The recorded atmospheric instability, wind speeds, and lightning strike density align with the conditions required for significant electrical infrastructure stress. No flash flood or hydrological inundation risk was recorded at this location.
+END OF REPORT.

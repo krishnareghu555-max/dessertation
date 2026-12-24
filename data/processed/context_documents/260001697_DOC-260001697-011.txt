@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001697
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Samsung QN65Q80C 65-inch QLED Smart TV (Electronic devices): Replacement item value  --> €3,905.71
+  * Dell XPS 8950 High-Performance Desktop Computer (Electronic devices): Replacement item value  --> €2,170.01
+  * Sony PlayStation 5 Slim Digital Edition Gaming Console (Electronic devices): Replacement item value  --> €657.29
+  * Denon AVR-X3800H Home Theater Receiver (Electronic devices): Repair: materials €1,369.31, labor €367.79, disposal €188.37  --> €1,925.47
+  * Apple iPhone 15 Pro Max Smartphone (Electronic devices): Replacement item value  --> €1,609.22
+
+Assessed total: €10,267.70
+VAT 20%: €2,053.54
+Total assessed: €12,321.24

@@ -1,0 +1,17 @@
+Invoice No. F260002484
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-07-23
+Due Date: 2026-08-06
+
+Items:
+  - Solid pine two-drawer nightstand (Household contents): Material €396.47, Labor €75.89, Disposal €83.52  ... €555.88
+  - Heavyweight cotton blackout drapes (Household contents): Material €355.64, Labor €62.47, Disposal €56.50  ... €474.61
+  - Woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered reading chair in beige linen (Household contents): Material €404.44, Labor €186.40, Disposal €68.76  ... €659.60
+  - Mahogany four-shelf bookcase (Household contents): Material €1,069.23, Labor €249.89, Disposal €79.99  ... €1,399.11
+
+Subtotal: €3,439.20
+VAT 20%: €687.84
+Total: €4,127.04

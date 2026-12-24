@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002254
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * tweed-upholstered armchair (Household contents): Repair: materials €1,450.23, labor €327.02, disposal €269.90  --> €2,047.15
+  * hand-woven wool area rug (Household contents): Repair: materials €259.11, labor €74.18, disposal €55.21  --> €388.50
+  * solid oak bookcase (Household contents): Repair: materials €1,029.92, labor €286.85, disposal €123.79  --> €1,440.56
+  * heavy cotton blackout curtains (Household contents): Repair: materials €205.58, labor €35.69, disposal €56.23  --> €297.50
+  * pure linen bed sheet set (Household contents): Replacement item value  --> €150.00
+
+Assessed total: €4,323.71
+VAT 20%: €864.74
+Total assessed: €5,188.45

@@ -1,0 +1,16 @@
+Invoice No. F260000362
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - 3-seater beige linen sofa (Household contents): Replacement item value  ... €3,655.72
+  - hand-knotted wool area rug (Household contents): Material €249.55, Labor €54.55, Disposal €45.90  ... €350.00
+  - solid oak dining table set (Household contents): Material €1,301.89, Labor €447.81, Disposal €171.56  ... €1,921.26
+  - cotton quilted bedspread (Household contents): Replacement item value  ... €570.77
+
+Subtotal: €6,497.75
+VAT 20%: €1,299.55
+Total: €7,797.30

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000301
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Load-bearing reinforced concrete basement retaining wall panel (South elevation) (Flat): Repair: materials €438.81, labor €790.44, disposal €170.75  --> €1,400.00
+  * Cement-based interior wall plaster system (Lower hallway) (Flat): Repair: materials €1,469.08, labor €2,899.72, disposal €1,131.20  --> €5,500.00
+  * Structural concrete foundation ring beam segment (Flat): Repair: materials €1,485.49, labor €2,698.11, disposal €316.40  --> €4,500.00
+  * Timber-framed basement service access doorway (Flat): Repair: materials €1,413.53, labor €2,363.73, disposal €722.74  --> €4,500.00
+  * Gypsum board internal partition cladding (Flat): Repair: materials €1,160.02, labor €2,328.90, disposal €1,011.08  --> €4,500.00
+
+Assessed total: €20,400.00
+VAT 20%: €4,080.00
+Total assessed: €24,480.00

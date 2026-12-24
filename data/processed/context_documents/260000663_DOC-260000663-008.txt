@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0724-LTG-SYN06-001
+DATE OF ISSUE: 2026-07-24
+SUBJECT: Verification of Severe Convective Storm and Direct Cloud-to-Ground Lightning Strike Parameters
+LOCATION OF INTEREST: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+PRIMARY REFERENCE STATION: NHMI-SYN-006 (Synthetic Regional Monitoring Node)
+1. SYNOPSIS AND METEOROLOGICAL CONTEXT
+On 24 July 2026, the regional atmospheric environment over SYN-City-06 was characterized by a high-energy convective setup resulting from the rapid breakdown of a persistent summer high-pressure ridge. Upper-level trough advection combined with significant low-level moisture transport from the southern quadrant generated extreme conditional instability. The National Hydrometeorological Institute (NHMI) monitoring network detected the development of a localized severe thunderstorm complex during the late afternoon hours. This report provides a technical verification of the meteorological parameters associated with the event, specifically focusing on convective intensity, precipitation metrics, and lightning discharge characteristics recorded at the specified coordinates.
+2. LOCAL ENVIRONMENTAL PARAMETERS
+Data retrieved from Primary Reference Station NHMI-SYN-006, located within a 2.5-kilometer radius of the subject location, indicates the following environmental conditions during the event window (15:00–17:00 local time):
+- Atmospheric Pressure: A rapid barometric drop was recorded, decreasing from 1012 hPa to a minimum of 994 hPa, indicative of intense convective updrafts.
+- Wind Velocity: Sustained winds reached 45 km/h, with peak gusts measured at 98 km/h. Gust direction shifted abruptly from the southwest to the northwest, consistent with the passage of a mature squall line.
+- Precipitation: Intense convective rainfall was observed, totaling 32 millimeters within a 45-minute accumulation period. Rainfall intensity peaked at 28 mm/hour, sufficient to cause localized surface runoff but not indicative of prolonged inundation or groundwater rise.
+- Temperature and Humidity: Ambient temperature decreased by 9 degrees Celsius during the storm passage. Relative humidity surged to 98%, with a dew point of 22°C, confirming a highly unstable and moisture-saturated boundary layer.
+3. LIGHTNING DETECTION NETWORK (LDN) ANALYSIS
+The NHMI Lightning Detection Network recorded multiple cloud-to-cloud (CC) discharges preceding the primary event. At 15:47 local time, a distinct cloud-to-ground (CG) lightning discharge was registered with coordinates matching the subject location within a 15-meter radius of error.
+Technical parameters of the discharge are as follows:
+- Strike Classification: Direct Cloud-to-Ground Discharge (Type D1).
+- Peak Current: 142 kiloamperes (kA).
+- Voltage Potential: Estimated at 650 megavolts (MV) at the point of ground contact.
+- Charge Transfer: 28 coulombs.
+- Return Stroke Count: Single major return stroke with negligible subsequent strokes.
+The recorded peak current and voltage potential significantly exceed the threshold required for immediate thermal ignition of exposed materials. The LDN data confirms a direct physical connection between the storm cell and the ground surface at the specified coordinates. No secondary electrical surges from distant strikes were detected as the primary energy source. The event is classified strictly as a direct strike event, excluding mechanisms associated with indirect lightning, electrical short circuits, or non-convective power failures.
+4. SEVERITY CLASSIFICATION AND METEOROLOGICAL DETERMINATION
+Based on the integrated analysis of synoptic patterns, local station data, and lightning network telemetry, the NHMI classifies this event as a Category 3 Severe Localized Convective Storm with Direct Lightning Impact.
+The meteorological evidence confirms that the conditions at 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country were dominated by a single, high-intensity convective cell producing a direct lightning strike. The parameters recorded—specifically the 142 kA peak current and 98 km/h wind gusts—are consistent with the reported nature of the event. The data explicitly rules out alternative meteorological causes such as prolonged groundwater inundation, indirect lightning effects, or non-convective electrical anomalies. The intensity of the recorded atmospheric and electrical parameters indicates a high-impact meteorological event with potential for substantial localized property impact.
+This report serves as an official technical verification of the meteorological event. All measurements are derived from calibrated NHMI instrumentation and are provided for objective environmental reference.
+END OF REPORT

@@ -1,0 +1,19 @@
+Invoice No. F260002493
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Three-seater grey linen sofa (Household contents): Replacement item value  ... €3,863.96
+  - Solid oak dining table with six chairs (Household contents): Material €1,878.22, Labor €865.49, Disposal €147.96  ... €2,891.67
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic decorative vase collection (Household contents): Material €883.37, Labor €322.05, Disposal €97.40  ... €1,302.82
+  - Cotton quilted bedspread set (Household contents): Material €449.75, Labor €78.01, Disposal €34.13  ... €561.89
+  - Wooden bookshelf unit (Household contents): Material €1,010.77, Labor €252.91, Disposal €210.33  ... €1,474.01
+  - Debris removal expenses (Debris removal expenses): Service: Material €92.05, Labor €138.93, Disposal €109.20  ... €340.18
+
+Subtotal: €10,784.53
+VAT 20%: €2,156.91
+Total: €12,941.44

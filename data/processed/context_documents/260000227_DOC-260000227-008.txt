@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Ref: NHMI-2026-0813-LT-0042
+Date of Issue: 2026-08-13
+SUBJECT: Meteorological Conditions Assessment – Severe Thunderstorm Activity
+REPORTING LOCATION: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+EVENT DATE/TIME: 2026-08-13, Late Afternoon (14:30–17:00 Local Time)
+METEOROLOGICAL SUMMARY:
+On the date specified, the reporting location was subjected to a high-intensity convective weather system characterized by severe thunderstorm activity. Synoptic analysis confirms the presence of a highly unstable atmospheric profile with elevated convective available potential energy (CAPE), resulting in rapid vertical cloud development and frequent atmospheric electrification. The event is classified as a localized severe thunderstorm complex with significant electrical discharge activity and associated convective hazards.
+INSTRUMENTATION AND MEASUREMENT DATA:
+Data recorded by the nearest calibrated monitoring station (Station ID: SYN-CITY10-MET-04) and the Regional Lightning Detection Network (LDN-06) indicate the following parameters during the event window:
+- Lightning Activity: The LDN-06 network registered 34 distinct cloud-to-ground (CG) lightning strikes within a 2-kilometer radius of the reporting coordinates between 15:20 and 16:45. Peak strike density reached 8 CG events per square kilometer. Multiple high-current return strokes exceeding 30 kA were detected, confirming intense electrostatic potential gradients between storm cells and the ground surface.
+- Precipitation: Cumulative rainfall of 42.5 mm was recorded over a 90-minute period. Peak intensity reached 18.2 mm per hour at 15:45, consistent with heavy convective downpour.
+- Wind Conditions: Sustained winds of 45 km/h were recorded, with peak gusts reaching 78 km/h at 16:10. These gusts correspond to localized downburst activity associated with the mature phase of the thunderstorm cells.
+- Atmospheric Pressure: A rapid barometric depression of 3.8 hPa was observed over a 45-minute interval immediately preceding the onset of heavy precipitation.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event meets the criteria for a Level 3 Severe Thunderstorm Warning under the National Hazard Classification System. The combination of high-frequency cloud-to-ground discharges, significant wind gusts, and intense precipitation confirms hazardous meteorological conditions. The detected electrical discharge patterns are consistent with atmospheric overvoltage generation, which can induce transient voltage spikes in localized electrical infrastructure and utility grids.
+CONCLUSION:
+The NHMI confirms that the weather conditions prevailing at the specified location and time were consistent with a severe thunderstorm event involving frequent lightning discharges and high electrical potential. These meteorological factors provide the technical basis for reported atmospheric overvoltage incidents.
+AUTHORIZED SIGNATURE:
+Dr. SYN-METEOROLOGIST-09
+Senior Lead, Atmospheric Electricity & Severe Weather Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 001 5500

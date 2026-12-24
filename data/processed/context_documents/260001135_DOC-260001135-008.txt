@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001135
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Reinforced concrete basement floor slab (House): Repair: materials €3,394.91, labor €7,138.24, disposal €386.85  --> €10,920.00
+  * External stone-clad foundation retaining wall (House): Repair: materials €2,740.15, labor €5,641.27, disposal €1,118.58  --> €9,500.00
+  * Interior cellar rendered plaster finish (House): Repair: materials €2,131.12, labor €4,322.51, disposal €1,306.37  --> €7,760.00
+  * Perimeter sub-slab drainage conduit assembly (House): Replacement item value  --> €7,360.00
+  * Applied bituminous waterproofing membrane (House): Repair: materials €2,536.65, labor €3,860.21, disposal €883.14  --> €7,280.00
+
+Assessed total: €42,820.00
+VAT 20%: €8,564.00
+Total assessed: €51,384.00

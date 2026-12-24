@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-88
+- Policy ID: PZ-PBI-000000089
+- Claim ID: 260002388
+- Date of loss: 2026-08-14
+- Date reported: 2026-08-15
+- Risk: Explosion
+- Cause of loss: Valve rupture on a gas boiler caused an explosive release of gas, flooding the upper floors with water from ruptured pipework
+- Loss summary: Damage to House
+- Damage description: Valve rupture on a gas boiler caused an explosive release of gas, flooding the upper floors with water from ruptured pipework
+- Contact address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+- Contact phone: SYN-Phone+884 91 000091
+- Contact IBAN: VLT00 0000 0000 0000 0000 92
+Damaged items
+- Suspended plasterboard ceiling system in kitchen (House / Explosion): REPLACEMENT  Estimated cost: €9500
+- Load-bearing brickwork partition in utility room (House / Explosion): REPAIR  Estimated cost: €8000
+- Internal stud partition walls separating living areas (House / Explosion): REPLACEMENT  Estimated cost: €6000
+- Subfloor hardwood joist framework in hallway (House / Explosion): REPAIR  Estimated cost: €5500
+- Roof truss timber supports adjacent to chimney breast (House / Explosion): REPAIR  Estimated cost: €12500
+- Primary gas supply copper pipe run along exterior façade (House / Explosion): REPLACEMENT  Estimated cost: €550
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Moved undamaged belongings away from the affected area
+Claimant narrative
+On the afternoon of August 14, 2026, during a hot and humid summer day at my residence located at 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country, a catastrophic structural failure occurred. A valve rupture on my gas boiler caused an explosive release of gas, flooding the upper floors with water from ruptured pipework. The resulting blast severely compromised my house. The suspended plasterboard ceiling in my kitchen collapsed from water saturation and blast deformation, while the load-bearing brickwork partition in the utility room suffered significant structural fracturing. Internal stud partition walls separating my living areas were completely blown apart, and the subfloor hardwood joist framework in the hallway warped irreversibly from floodwater. Additionally, roof truss timber supports near the chimney breast were heat-charred, and the primary gas supply copper pipe along the exterior façade was ruptured and deformed at the manifold. I immediately secured the property and moved undamaged belongings to mitigate further loss.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

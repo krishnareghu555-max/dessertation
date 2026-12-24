@@ -1,0 +1,18 @@
+Invoice No. F260000774
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Household contents (Household contents): Material €1,083.77, Labor €461.81, Disposal €206.49  ... €1,752.07
+  - LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  ... €1,744.00
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €1,279.91, Labor €130.25, Disposal €129.19  ... €1,539.35
+  - Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Material €216.71, Labor €42.30, Disposal €40.99  ... €300.00
+  - Apple MacBook Pro 16-inch M3 Max (Electronic devices): Replacement item value  ... €2,498.88
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €471.60, Labor €774.60, Disposal €204.14  ... €1,450.34
+
+Subtotal: €9,284.64
+VAT 20%: €1,856.93
+Total: €11,141.57

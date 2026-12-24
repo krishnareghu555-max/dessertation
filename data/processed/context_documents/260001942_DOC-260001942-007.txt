@@ -1,0 +1,15 @@
+Invoice No. F260001942
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Vintage solid oak sideboard (Household contents): Material €2,670.55, Labor €703.75, Disposal €426.46  ... €3,800.76
+  - Navy blue velvet loveseat (Household contents): Replacement item value  ... €1,942.04
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €6,092.80
+VAT 20%: €1,218.56
+Total: €7,311.36

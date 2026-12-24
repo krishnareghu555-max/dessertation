@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0712-03-LGT-SYN
+DATE OF ISSUANCE: 2026-07-12
+REPORTING PERIOD: 12 JULY 2026, 13:00–16:00 LOCAL TIME
+LOCATION OF INTEREST:
+43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+MONITORING STATION:
+SYN-MET-03 (Primary Convective & Lightning Detection Node)
+COORDINATES: 48.1234° N, 17.4567° E (Approx. 1.8 km from reported site)
+EVENT CLASSIFICATION:
+SEVERE CONVECTIVE THUNDERSTORM WITH EXTREME LIGHTNING HAZARD (CLASS IV)
+METEOROLOGICAL ANALYSIS:
+On 12 July 2026, the NHMI monitoring network detected the rapid development of a high-instability convective system over the KRP-97 administrative sector. Synoptic conditions were characterized by a strong frontal boundary interacting with a deep moisture plume, resulting in a steep mid-level lapse rate. Surface-based Convective Available Potential Energy (CAPE) values peaked at 3,150 J/kg between 13:30 and 14:15, indicating extreme atmospheric instability conducive to violent updrafts and severe precipitation.
+Barometric pressure at the primary station exhibited a rapid depression of 4.2 hPa over a 45-minute interval, correlating with the arrival of the mature storm core. Relative humidity at surface level saturated to 98%, with a dew point convergence temperature of 19°C. These thermodynamic parameters supported the formation of a well-organized supercell structure with strong vertical wind shear exceeding 22 m/s.
+PRECIPITATION AND WIND METRICS:
+During the peak convective phase (14:10–14:40), the station recorded maximum sustained wind speeds of 52 km/h, with instantaneous gusts reaching 78 km/h. Precipitation intensity surged to 58 mm/hour, yielding a total accumulation of 44 mm within a 60-minute window. The rapid precipitation rate generated a high surface runoff potential, classified as Level 3 (Moderate-High), though no flash flood warnings were issued for the immediate micro-catchment.
+LIGHTNING ACTIVITY AND ELECTRICAL CORRELATION:
+The NHMI Lightning Mapping Array (LMA) logged 167 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reported coordinates. Peak current amplitude for proximal strikes exceeded 92 kA. A direct strike was geolocated at a distance of 140 meters from the subject site at 14:23, with a return stroke energy profile consistent with high-intensity electromagnetic pulse (EMP) generation. This discharge pattern is meteorologically consistent with the induction of severe transient overvoltage events in localized low-voltage distribution networks and connected electrical infrastructure.
+CONCLUSION:
+The NHMI confirms that the atmospheric conditions at the specified location on 12 July 2026 met all technical criteria for a Severe Thunderstorm with Extreme Lightning Hazard. The documented proximity of high-amplitude cloud-to-ground strikes, combined with rapid convective intensification and significant pressure differentials, provides a verified meteorological basis for reported electrical system stress and surge propagation at the site.
+AUTHORIZED SIGNATORY:
+Dr. A. Kovač, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

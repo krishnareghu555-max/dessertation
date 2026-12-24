@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002331
+Assessor: SYN-Inspector-96919
+Address: 16 SYN-Street-96919, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 18 096918
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Traditional Terracotta Plain Clay Roof Tiles (House): Replacement item value  --> €19,500.00
+  * Painted Softwood Fascia Board (House): Repair: materials €2,140.69, labor €4,115.76, disposal €1,243.55  --> €7,500.00
+  * Hardwood Double-Casement Window Frame (House): Repair: materials €406.68, labor €998.66, disposal €494.66  --> €1,900.00
+  * Exposed Red Brick Chimney Stack (House): Repair: materials €2,033.74, labor €4,735.08, disposal €731.18  --> €7,500.00
+  * Galvanized Steel Downpipe Section (House): Repair: materials €2,340.08, labor €4,380.69, disposal €779.23  --> €7,500.00
+
+Assessed total: €43,900.00
+VAT 20%: €8,780.00
+Total assessed: €52,680.00

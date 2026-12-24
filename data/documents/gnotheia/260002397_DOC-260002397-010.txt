@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002397
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Three-seater linen-upholstered sofa (Household contents): Replacement item value  --> €3,880.34
+  * Solid oak rectangular dining table (Household contents): Replacement item value  --> €3,102.31
+  * Hand-woven wool hallway runner (Household contents): Replacement item value  --> €10,279.96
+  * Cotton queen-size bedding ensemble (Household contents): Replacement item value  --> €1,991.43
+  * Ceramic stoneware kitchen service set (Household contents): Repair: materials €490.41, labor €126.84, disposal €132.75  --> €750.00
+
+Assessed total: €20,004.04
+VAT 20%: €4,000.81
+Total assessed: €24,004.85

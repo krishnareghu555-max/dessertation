@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-27-SYN-0042
+DATE OF ISSUE: 2026-08-27
+SUBJECT: Meteorological Analysis of Severe Thunderstorm and Direct Lightning Impact
+1. LOCATION AND STATION DATA
+This report details atmospheric conditions recorded at the reference location: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country. Data is aggregated from the nearest automated synoptic station (STN-ID: SYN-07-KRP) and the National Lightning Detection Network (NLDN).
+2. TEMPORAL PARAMETERS
+Event Date: 2026-08-27
+Critical Time Window: 15:45 – 16:30 Local Time (Late Afternoon)
+3. METEOROLOGICAL MEASUREMENTS
+During the critical time window, the station recorded the following parameters indicative of an extreme convective weather system: Air Temperature: 28.4°C Relative Humidity: 94% (Near Saturation) Barometric Pressure: 996 hPa (Rapidly Falling) Wind Speed: Sustained 45 km/h; Peak Gusts recorded at 82 km/h (North-West direction). Precipitation: 42mm accumulated within a 60-minute interval.
+4. LIGHTNING ACTIVITY ANALYSIS
+The NLDN detected a high-density cluster of electrical discharges in the vicinity of the subject property. Strike Classification: Direct Cloud-to-Ground (CG) Impact. Current Amplitude: 48 kiloamperes (kA). Polarity: Negative. Coordinates: The strike epicenter was triangulated within a 5-meter radius of the property address, specifically aligning with the vertical elevation of the building’s chimney stack.
+5. SEVERITY CLASSIFICATION AND CAUSALITY
+Based on the recorded data, the weather event is classified as a Severe Thunderstorm (Level IV). The meteorological conditions—specifically the high humidity, elevated temperature, and rapid pressure drop—created an unstable atmosphere conducive to intense electrical activity.
+The data confirms that the physical impact on the structure was caused by a Direct Lightning Strike. The recorded current amplitude is consistent with the thermal and mechanical energy required to ignite combustible materials and cause structural fracturing in masonry and timber. The event represents a primary meteorological hazard, distinct from secondary electrical faults or internal system failures.
+CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-27, a severe thunderstorm occurred at the specified location. A direct lightning strike of high magnitude impacted the property, serving as the primary meteorological cause of the subsequent structural and thermal damage.
+AUTHORIZED SIGNATURE:
+Dr. A. Novák
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country

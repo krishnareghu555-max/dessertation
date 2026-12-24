@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000259
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Steel security door leaf (House): Replacement item value  --> €1,400.00
+  * Timber door frame casing (House): Replacement item value  --> €1,470.00
+  * Mechanical multi-point locking mechanism (House): Replacement item value  --> €7,500.00
+  * Exterior wall plaster finish (House): Replacement item value  --> €9,500.00
+  * threshold plate (House): Replacement item value  --> €7,920.00
+  * Hinged brass door handle (House): Replacement item value  --> €1,400.00
+
+Assessed total: €29,190.00
+VAT 20%: €5,838.00
+Total assessed: €35,028.00

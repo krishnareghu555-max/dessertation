@@ -1,0 +1,18 @@
+Invoice No. F260002632
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Solid teak wood dining table (Household contents): Replacement item value  ... €2,750.05
+  - Hand-knotted wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Set of twelve white ceramic dinner plates (Household contents): Replacement item value  ... €189.79
+  - Upholstered linen reading chair (Household contents): Replacement item value  ... €299.41
+  - Brass-finish freestanding coat rack (Household contents): Replacement item value  ... €250.00
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €57.83, Labor €85.44, Disposal €25.53  ... €168.80
+
+Subtotal: €4,008.05
+VAT 20%: €801.61
+Total: €4,809.66

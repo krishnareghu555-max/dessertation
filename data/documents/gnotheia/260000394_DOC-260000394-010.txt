@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-SYN-2026-08-10-07A
+DATE OF ISSUE: 2026-08-10
+SUBJECT: Verification of Convective Weather Conditions and Precipitation Data
+1. EXECUTIVE SUMMARY
+This report serves as an official technical assessment of meteorological and hydrological conditions recorded on the date of 2026-08-10. The analysis focuses on the atmospheric phenomena observed in the vicinity of the geographic coordinates corresponding to the address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country.
+The National Hydrometeorological Institute confirms that during the afternoon hours of the specified date, a localized severe convective storm system developed over the region. This event was characterized by intense updrafts, heavy precipitation, and the formation of large hailstones. The data presented herein is derived from automated weather stations, radar reflectivity analysis, and localized hydrometric gauges operated by the Institute. This document establishes the physical parameters of the weather event to support technical inquiries regarding environmental impact.
+2. METEOROLOGICAL ANALYSIS
+On 2026-08-10, atmospheric instability indices (CAPE) in the region of SYN-City-07 exceeded 2,500 J/kg, creating favorable conditions for severe thunderstorm development. Between 14:30 and 15:15 local time, a supercell structure moved through the target area.
+2.1 Hail Characteristics
+Radar data and ground observations from Station ID SYN-07-RA-01 indicate the presence of significant hailfall. The maximum estimated diameter of hailstones recorded at the ground level was approximately 45 millimeters. This size classification corresponds to "Severe Hail" according to national meteorological standards. The kinetic energy associated with hailstones of this diameter is sufficient to cause high-velocity impact stress on exposed structural elements and building envelopes.
+2.2 Wind Speed and Gusts
+Concurrent with the hail event, the convective system generated strong downdrafts. Peak wind gusts were recorded at 112 kilometers per hour. Sustained wind speeds during the core of the storm averaged between 65 and 75 kilometers per hour. These wind speeds exceed the threshold for "Strong Wind" warnings and contribute to dynamic loading on external building fixtures and roofing materials.
+2.3 Precipitation Intensity
+The storm produced rapid, high-intensity rainfall. Hydrological monitoring indicates a precipitation rate of approximately 45 millimeters per hour during the peak interval (14:45–15:00). The total accumulated rainfall for the event duration was measured at 38 millimeters. This volume of water, delivered over a short timeframe, significantly increases surface runoff velocity and places immediate hydraulic demand on drainage systems, including roof catchment areas and downspout infrastructure.
+3. STATION DATA AND OBSERVATIONS
+The following data points were logged by the nearest automated synoptic station, designated as SYN-07-RA-01, located within the municipal limits of SYN-City-07.
+- Time of Event Onset: 14:28
+- Time of Peak Intensity: 14:52
+- Minimum Barometric Pressure: 998.4 hPa
+- Maximum Wind Gust: 112 km/h (Direction: West-Northwest)
+- Maximum Hail Diameter: 45 mm
+- Total Precipitation: 38.0 mm
+- Visibility at Peak: < 500 meters
+4. HYDROLOGICAL IMPACT ASSESSMENT
+The combination of heavy rainfall and high-intensity hail resulted in a significant temporary increase in surface water volume. The rapid accumulation of precipitation exceeded the natural infiltration capacity of the soil in the immediate vicinity of 97 SYN-Street-97. This condition typically results in increased flow rates through surface drainage channels and elevated pressure on vertical drainage components attached to structures.
+The meteorological data confirms that the environmental forces present—specifically the impact energy of large hailstones and the hydraulic load of concentrated rainfall—were of a magnitude capable of inducing physical stress on external building components.
+5. CONCLUSION
+The National Hydrometeorological Institute certifies that on 2026-08-10, between 14:30 and 15:15, the location identified as 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country was subjected to a severe convective weather event.
+Key parameters verified include:
+- Severe hailfall with stone diameters reaching 45 mm.
+- Peak wind gusts of 112 km/h.
+- Heavy precipitation intensity exceeding 40 mm/hour.
+These meteorological conditions are classified as a severe localized storm event. The data provided herein reflects the objective atmospheric state at the time of the incident and is intended for technical correlation with observed environmental effects.
+Signed,
+Dr. L. V. K.
+Senior Meteorologist
+Department of Convective Storm Analysis
+National Hydrometeorological Institute
+SYN-Country

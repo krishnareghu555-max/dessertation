@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001041
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,470.35, labor €268.26, disposal €242.09  --> €1,980.70
+  * Main Front Entrance Euro-Cylinder Lock (Lock cylinder replacement expenses): Service: materials €358.09, labor €493.98, disposal €173.90  --> €1,025.97
+  * Rear Garden Access Door Lock Cylinder (Lock cylinder replacement expenses): Service: materials €247.73, labor €269.45, disposal €129.20  --> €646.38
+  * Ground Floor Bedroom Window Lock Mechanism (Lock cylinder replacement expenses): Service: materials €151.76, labor €251.89, disposal €111.35  --> €515.00
+  * Side Passage Door Lock Cylinder (Lock cylinder replacement expenses): Service: materials €306.61, labor €320.25, disposal €98.48  --> €725.34
+
+Assessed total: €4,893.39
+VAT 20%: €978.68
+Total assessed: €5,872.07

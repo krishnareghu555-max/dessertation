@@ -1,0 +1,19 @@
+Invoice No. F260000676
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Solid oak six-seater dining table (Household contents): Material €2,047.08, Labor €357.37, Disposal €541.53  ... €2,945.98
+  - Three-seater cotton-linen upholstered sofa (Household contents): Replacement item value  ... €3,943.00
+  - Hand-woven wool area rug (rectangular) (Household contents): Material €222.62, Labor €74.45, Disposal €52.93  ... €350.00
+  - Ceramic-glazed kitchen storage cabinet set (Household contents): Material €563.36, Labor €193.02, Disposal €43.62  ... €800.00
+  - Double-door solid wood wardrobe (Household contents): Material €1,812.68, Labor €471.57, Disposal €143.16  ... €2,427.41
+  - Glass-fronted oak-framed display cabinet (Household contents): Material €78.48, Labor €12.41, Disposal €9.11  ... €100.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €376.36, Labor €876.64, Disposal €169.64  ... €1,422.64
+
+Subtotal: €11,989.03
+VAT 20%: €2,397.81
+Total: €14,386.84

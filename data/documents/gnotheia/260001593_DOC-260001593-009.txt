@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001593
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Red clay roofing tile run (House): Replacement item value  --> €7,500.00
+  * Treated softwood roof trusses set (House): Repair: materials €5,265.63, labor €11,384.38, disposal €2,849.99  --> €19,500.00
+  * Brickwork external gable wall (House): Repair: materials €2,543.81, labor €4,227.73, disposal €2,728.46  --> €9,500.00
+  * Plasterboard attic ceiling lining (House): Repair: materials €2,644.85, labor €6,064.29, disposal €890.86  --> €9,600.00
+
+Assessed total: €46,100.00
+VAT 20%: €9,220.00
+Total assessed: €55,320.00

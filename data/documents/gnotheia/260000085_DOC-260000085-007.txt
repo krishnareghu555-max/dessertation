@@ -1,0 +1,17 @@
+Invoice No. F260000085
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Ground-floor uPVC window frame assembly (Living Room elevation) (House): Material €690.51, Labor €1,107.11, Disposal €202.38  ... €2,000.00
+  - Exterior front entrance door casing and jamb (House): Material €468.56, Labor €835.49, Disposal €195.95  ... €1,500.00
+  - North-facing cement-rendered brickwork panel (Kitchen elevation) (House): Material €450.44, Labor €938.95, Disposal €110.61  ... €1,500.00
+  - South-east aluminum fascia board and gutter support brackets (House): Material €707.52, Labor €1,166.21, Disposal €373.98  ... €2,247.71
+  - Rear utility access door steel security shutter housing (House): Material €517.78, Labor €703.21, Disposal €279.01  ... €1,500.00
+
+Subtotal: €8,747.71
+VAT 20%: €1,749.54
+Total: €10,497.25

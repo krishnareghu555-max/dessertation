@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-63
+- Policy ID: PZ-PBI-000000064
+- Claim ID: 260000763
+- Date of loss: 2026-07-03
+- Date reported: 2026-07-04
+- Risk: Direct lightning strike
+- Cause of loss: Lightning struck a roof-mounted antenna destroying connected equipment inside
+- Loss summary: Damage to House
+- Damage description: Lightning struck a roof-mounted antenna destroying connected equipment inside
+- Contact address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+- Contact phone: SYN-Phone+884 66 000066
+- Contact IBAN: VLT00 0000 0000 0000 0000 67
+Damaged items
+- Terracotta ridge tiling assembly surrounding antenna base (House / Direct lightning strike): REPLACEMENT  Estimated cost: €4600
+- Main consumer unit distribution board housing (House / Direct lightning strike): REPAIR  Estimated cost: €900
+- Copper earthing conductor cable run (House / Direct lightning strike): REPLACEMENT  Estimated cost: €4800
+- Reconstituted stone cladding panel adjacent to strike vector (House / Direct lightning strike): REPAIR  Estimated cost: €1100
+- PVCu fascias and soffits at roof perimeter (House / Direct lightning strike): REPAIR  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+On July 3, 2026, Lightning struck a roof-mounted antenna destroying connected equipment inside at my residence, 66 SYN-Street-66. The direct strike shattered the terracotta ridge tiling, burned the main consumer unit and copper earthing conductor, cracked the stone cladding, and heat-damaged the PVCu fascias. I confirm I own this residential property, there was no material increase in risk or change of use, and I immediately disconnected power and secured the site. I allow full inspection of the damaged items and affirm this claim is valid under my policy.

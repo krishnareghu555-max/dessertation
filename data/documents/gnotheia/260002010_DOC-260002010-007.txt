@@ -1,0 +1,17 @@
+Invoice No. F260002010
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Upholstered wingback armchair with tufted backrest (Household contents): Material €1,319.09, Labor €410.70, Disposal €85.51  ... €1,815.30
+  - Woven jute-and-cotton blend area rug (Household contents): Material €231.26, Labor €85.20, Disposal €33.54  ... €350.00
+  - Solid oak side table with turned legs (Household contents): Material €1,888.97, Labor €642.56, Disposal €298.57  ... €2,830.10
+  - Collection of hardcover reference volumes (Household contents): Replacement item value  ... €1,983.52
+  - Heavy cotton-linen curtain panels (Household contents): Material €266.57, Labor €62.43, Disposal €21.00  ... €350.00
+
+Subtotal: €7,328.92
+VAT 20%: €1,465.78
+Total: €8,794.70

@@ -1,0 +1,15 @@
+Invoice No. F260001309
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid oak four-drawer chest (Household contents): Material €1,391.89, Labor €271.08, Disposal €210.59  ... €1,873.56
+  - Wool-blend area rug measuring 2x3 meters (Household contents): Replacement item value  ... €150.00
+  - Cardboard storage box containing seasonal clothing (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €2,173.56
+VAT 20%: €434.71
+Total: €2,608.27

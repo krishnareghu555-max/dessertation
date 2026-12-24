@@ -1,0 +1,18 @@
+Invoice No. F260002344
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Porcelain-tiled bathroom floor (Flat): Replacement item value  ... €8,000.00
+  - Gypsum-board internal partition wall (Flat): Material €2,109.22, Labor €2,824.76, Disposal €1,066.02  ... €6,000.00
+  - White uPVC double-glazed window unit (Flat): Replacement item value  ... €1,200.00
+  - Solid wood internal access door (Flat): Material €263.26, Labor €421.36, Disposal €115.38  ... €800.00
+  - High-pressure laminate kitchen worktop surface (Flat): Material €3,678.63, Labor €8,595.03, Disposal €2,726.34  ... €15,000.00
+  - Cast iron waste drainage pipe section (Flat): Replacement item value  ... €300.00
+
+Subtotal: €31,300.00
+VAT 20%: €6,260.00
+Total: €37,560.00

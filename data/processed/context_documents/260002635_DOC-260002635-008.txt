@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-14-KRP62-SYN08
+Date of Issue: 14 July 2026
+Event Date: 14 July 2026
+Reference Location: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Primary Monitoring Station: Automated Synoptic Station SYN-08-A (Grid Sector KRP-62)
+EVENT CLASSIFICATION:
+The National Hydrometeorological Institute confirms the occurrence of a Severe Convective Thunderstorm (SCT) classified as Level 4 under the National Severe Weather Scale. This event was characterized by rapid convective development, extreme precipitation intensity, and strong localized wind gusts affecting the KRP-62 sector during the afternoon hours.
+METEOROLOGICAL MEASUREMENTS (12:00 – 18:00 LMT):
+- Total Accumulated Precipitation: 68.5 mm
+- Peak Precipitation Intensity: 24.3 mm per 10-minute interval (recorded at 14:45)
+- Radar Reflectivity Maximum: 58 dBZ (indicative of heavy rain cores and possible hail)
+- Sustained Wind Speed: 52 km/h
+- Maximum Wind Gust: 94 km/h from 245° (recorded at 14:52)
+- Barometric Pressure Trend: Rapid fall from 1012 hPa to 996 hPa during convective onset
+- Ambient Temperature: 28°C pre-storm, dropping to 21°C during peak downdraft activity
+- Relative Humidity: Increased from 65% to 98% within a 45-minute window
+HYDROLOGICAL ASSESSMENT:
+Rainfall intensity significantly exceeded standard urban drainage design thresholds for the SYN-City-08 region. Hydrological modeling indicates rapid surface runoff accumulation and temporary localized ponding across the KRP-62 grid sector. The combination of torrential precipitation and high-velocity wind gusts created conditions conducive to hydrostatic pressure differentials against building envelopes. These meteorological parameters are consistent with mechanisms leading to water ingress through compromised or elevated architectural features, including stairwell windows, roof structures, and external wall penetrations.
+OFFICIAL DETERMINATION:
+The NHMI certifies that the atmospheric conditions recorded on 14 July 2026 at the specified coordinates meet the criteria for a severe weather event. The documented precipitation volume and wind force were sufficient to cause significant water accumulation and potential structural saturation in the vicinity of the reference location. This report serves as the official technical record of the meteorological phenomena associated with the event.
+Authorized by:
+Dr. SYN-Weather-Official
+Chief Meteorologist, KRP-62 Regional Division
+National Hydrometeorological Institute (NHMI)

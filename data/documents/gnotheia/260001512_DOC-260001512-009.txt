@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-08-26
+REFERENCE ID: NHMI-2026-0826-SYN05-ATM
+MONITORING STATION: NHMI-SYN05-CENTRAL / LOCAL NODE 15
+EVENT LOCATION: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm (Atmospheric Precipitation)
+METEOROLOGICAL PARAMETERS:
+Date of Onset: 2026-08-26
+Time Window: 13:45 – 15:30 Local Standard Time
+Atmospheric Pressure: Rapid barometric drop of 5.4 hPa recorded prior to event initiation.
+Wind Velocity: Sustained winds 45 km/h; Peak gusts measured at 94 km/h (Beaufort Scale 10).
+Precipitation Intensity: Peak hourly rate 52.3 mm/hr. Total accumulated atmospheric precipitation: 68.7 mm.
+Temperature Profile: Ambient air temperature decreased from 29.1°C to 24.5°C during convective core passage.
+Humidity: Relative humidity saturated to 98% during peak rainfall interval.
+HYDROLOGICAL AND ENVIRONMENTAL OBSERVATIONS:
+Monitoring data confirms a localized severe summer thunderstorm characterized by high-intensity convective rainfall and strong wind shear. Atmospheric conditions generated significant wind-driven rain impacting vertical architectural surfaces. Hydrological sensors recorded rapid surface runoff consistent with intense atmospheric water input, with no detection of fluvial overflow, sewer backup, or rising groundwater tables in the monitored sector.
+The meteorological environment indicates substantial atmospheric moisture ingress potential through external building envelopes. Convective dynamics and wind velocity parameters are consistent with mechanisms capable of driving precipitation into structural expansion joints and saturating cavity insulation materials via direct atmospheric water contact. No evidence of subsurface water migration or groundwater inundation was detected.
+SEVERITY CLASSIFICATION:
+Meteorological Severity Index (MSI): 8.9/10
+Event Type: High-Impact Atmospheric Precipitation Event
+Risk Category: Convective Storm / Wind-Driven Rain
+CERTIFICATION:
+This report certifies the presence of severe atmospheric precipitation and associated meteorological conditions at the specified coordinates and time. Data reflects official NHMI monitoring records for the reported date.
+[END OF REPORT]

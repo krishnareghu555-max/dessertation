@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002112
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Engineered oak parquet flooring (Flat): Repair: materials €1,081.69, labor €2,563.52, disposal €654.79  --> €4,300.00
+  * Commercial-grade waterproof vinyl flooring (Flat): Repair: materials €1,288.55, labor €2,121.70, disposal €1,089.75  --> €4,500.00
+  * Solid pine timber door frame assembly (Flat): Replacement item value  --> €712.00
+  * Painted MDF composite door frame (Flat): Repair: materials €219.39, labor €410.81, disposal €145.80  --> €776.00
+  * Cementitious subfloor screed (Flat): Repair: materials €1,224.95, labor €2,114.72, disposal €1,310.33  --> €4,650.00
+
+Assessed total: €14,938.00
+VAT 20%: €2,987.60
+Total assessed: €17,925.60

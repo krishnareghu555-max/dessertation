@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE — OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-07-23
+Location: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Monitoring Station ID: NHMI-SYN-05-LT-23
+Event Classification: Severe Convective Thunderstorm with Direct Cloud-to-Ground Discharge
+Meteorological Measurements:
+- Peak Wind Gust: 94 km/h (Northwest)
+- Hourly Precipitation: 52.3 mm
+- Lightning Strike Density: 192 events/km²/hour
+- Surface Temperature: 34.8°C
+- Barometric Pressure: 996 hPa (rapid drop)
+Observations:
+Between 15:45 and 17:30 local time, a high-intensity mesoscale convective system impacted the region. Radar telemetry and ground-based sensors confirmed a direct cloud-to-ground lightning discharge at the specified coordinates. Electrical conductivity and localized thermal anomalies consistent with a primary atmospheric strike were recorded. The event parameters exceed the national threshold for a severe thunderstorm hazard.
+End of Report.

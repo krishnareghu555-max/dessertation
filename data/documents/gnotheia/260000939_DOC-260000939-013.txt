@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000939
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Particleboard kitchen base cabinet carcass beneath gas hob (Flat): Replacement item value  --> €14,500.00
+  * Wall-mounted ceramic tile splashback panel behind cooktop (Flat): Repair: materials €439.09, labor €813.75, disposal €147.16  --> €1,400.00
+  * Plasterboard interior wall partition adjacent to oven unit (Flat): Repair: materials €1,987.55, labor €2,473.72, disposal €938.73  --> €5,400.00
+  * Fixed laminate flooring planks surrounding stove perimeter (Flat): Repair: materials €1,092.22, labor €2,573.17, disposal €984.61  --> €4,650.00
+  * Solid wood internal kitchen entrance door frame (Flat): Repair: materials €190.88, labor €470.07, disposal €89.05  --> €750.00
+
+Assessed total: €26,700.00
+VAT 20%: €5,340.00
+Total assessed: €32,040.00

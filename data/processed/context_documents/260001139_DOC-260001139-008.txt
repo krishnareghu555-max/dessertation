@@ -1,0 +1,16 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Date: 2026-08-28
+Reference ID: NHMI-MET-2026-0828-SYN02
+Monitoring Station: SYN-CITY02-GRID-04
+Subject Coordinates: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+On 2026-08-28, between 14:45 and 17:30 local time, the NHMI synoptic network recorded a severe localized convective storm system affecting the vicinity of the subject coordinates. The event has been formally classified under the National Severe Weather Index as a Category 3 Severe Thunderstorm (ST-3), characterized by extreme atmospheric instability, intense convective updrafts, and high-frequency electrostatic discharge.
+Automated meteorological instrumentation and lightning detection arrays registered the following peak parameters within a five-kilometer radius of the reported location:
+- Maximum wind gusts: 98 km/h (sustained mean: 62 km/h)
+- Total accumulated precipitation: 48.3 mm (peak intensity: 24.1 mm per 15-minute interval)
+- Cloud-to-ground lightning strikes: 142 detected events, including 8 direct discharges within a 1.2-kilometer radius of the subject coordinates
+- Peak lightning current magnitude: 185 kA (positive polarity discharge)
+- Rapid barometric pressure depression: 14 hPa over a 45-minute period
+- Doppler radar maximum reflectivity: 68 dBZ, indicating heavy precipitation cores and strong hail potential
+These measurements confirm a high-energy convective environment with extreme electromagnetic field fluctuations. The proximity of high-current cloud-to-ground discharges generated a measurable ground potential rise and electromagnetic induction across the regional low-voltage distribution infrastructure. NHMI data verifies that the atmospheric conditions on 2026-08-28 were directly conducive to the propagation of transient external overvoltage surges through utility networks and connected electrical systems. No anomalous hydrological flooding or groundwater saturation was recorded that would alter the primary electrical discharge mechanism.
+This document constitutes the official meteorological verification of the severe thunderstorm event. All data presented is derived from calibrated NHMI synoptic stations and lightning detection instrumentation, maintained in accordance with national meteorological standards.

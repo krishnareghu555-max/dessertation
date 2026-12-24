@@ -1,0 +1,17 @@
+Invoice No. F260001920
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Entrance solid wood door frame (Flat): Replacement item value  ... €800.00
+  - Main bathroom painted MDF door frame (Flat): Replacement item value  ... €800.00
+  - Kitchen glazed aluminum door frame (Flat): Material €227.97, Labor €448.57, Disposal €123.46  ... €800.00
+  - Master bedroom oak veneer door frame (Flat): Material €258.95, Labor €491.03, Disposal €50.02  ... €800.00
+  - Guest room pine door frame (Flat): Material €277.54, Labor €430.60, Disposal €91.86  ... €800.00
+
+Subtotal: €4,000.00
+VAT 20%: €800.00
+Total: €4,800.00

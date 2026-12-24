@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+DEPARTMENT OF OPERATIONAL METEOROLOGY AND HYDROLOGY
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0729-001
+DATE OF ISSUANCE: 2026-07-29
+SUBJECT: Analysis of Severe Convective Atmospheric Event
+1. LOCATION AND MONITORING PARAMETERS
+This report details the atmospheric and hydrological conditions recorded on the date of the incident.
+Geographic Coordinates: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country.
+Primary Monitoring Station: STN-SYN-CITY-01-A (Class A Synoptic Station).
+Secondary Reference: Mobile Doppler Radar Node MD-04 (Sector North).
+2. ATMOSPHERIC OBSERVATIONS
+On 2026-07-29, the region experienced a rapid intensification of convective activity consistent with a severe localized summer thunderstorm.
+Event Timeline:
+- Event Onset: 14:45 Local Standard Time (LST).
+- Peak Intensity Window: 15:10 – 15:45 LST.
+- Termination: 16:30 LST.
+Precipitation Data:
+Total liquid precipitation accumulation at the primary station reached 48.5 millimeters over a 90-minute interval. The maximum hourly intensity was recorded at 26.4 mm/hour. Raindrop size distribution analysis indicates a high frequency of large-diameter drops (>5mm), characteristic of heavy convective downpours.
+Wind Velocity and Direction:
+Mean wind speed averaged 34 km/h during the event window. Peak gusts were recorded at 88 km/h, originating from the Northwest quadrant (315°). This vector indicates a significant horizontal component to the precipitation trajectory, creating high dynamic pressure against vertical building facades.
+Barometric Pressure:
+A rapid barometric depression was observed, with pressure falling by 5.2 hPa within 40 minutes, confirming strong updraft dynamics associated with mature thunderstorm cells.
+3. HYDROLOGICAL ASSESSMENT
+Groundwater monitoring stations (GW-01 through GW-04) in the immediate vicinity recorded stable water table levels with no anomalous rise. Surface runoff drainage channels functioned within standard capacity limits. The hydrological data confirms that the water ingress mechanism was exclusively atmospheric in origin, driven by precipitation intensity and wind-driven infiltration potential, rather than subsurface saturation, riverine flooding, or groundwater exfiltration.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded metrics, this event is classified under the National Severity Scale as a Category 3 Severe Localized Convective Storm.
+The combination of high-intensity vertical precipitation (exceeding 25 mm/hour) and strong directional wind gusts (approaching 90 km/h) creates conditions where the kinetic energy of rainwater significantly exceeds the passive resistance of standard external building envelopes. These meteorological parameters are sufficient to force water ingress through micro-fissures, degraded sealants, or expansion joints, leading to rapid saturation of internal materials.
+The data supports the conclusion that the environmental conditions on 2026-07-29 were severe, transient, and directly attributable to natural atmospheric instability.
+AUTHORIZED SIGNATORY:
+Dr. [Redacted]
+Senior Meteorologist
+National Hydrometeorological Institute
+SYN-City-01, SYN-Country

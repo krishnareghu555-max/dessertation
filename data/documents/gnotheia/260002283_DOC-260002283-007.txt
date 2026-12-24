@@ -1,0 +1,17 @@
+Invoice No. F260002283
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Three-seater linen-upholstered sofa (Household contents): Material €2,973.08, Labor €437.15, Disposal €241.98  ... €3,652.21
+  - Solid oak dining table (Household contents): Material €535.21, Labor €152.33, Disposal €142.55  ... €830.09
+  - Hand-woven wool hallway runner (Household contents): Replacement item value  ... €6,177.83
+  - Pair of glazed ceramic floor vases (Household contents): Replacement item value  ... €9,722.37
+  - Velvet upholstered reading armchair (Household contents): Material €1,553.78, Labor €251.02, Disposal €179.07  ... €1,983.87
+
+Subtotal: €22,366.37
+VAT 20%: €4,473.27
+Total: €26,839.64

@@ -1,0 +1,17 @@
+Invoice No. F260002186
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-11
+Due Date: 2026-08-25
+
+Items:
+  - Three-seater upholstered fabric sofa (Household contents): Material €2,656.59, Labor €745.03, Disposal €346.06  ... €3,747.68
+  - Solid oak dining table with six chairs (Household contents): Material €1,850.79, Labor €247.06, Disposal €116.94  ... €2,214.79
+  - High-pile wool area rug (Household contents): Replacement item value  ... €350.00
+  - Double-bed cotton mattress and bedding set (Household contents): Replacement item value  ... €765.59
+  - Freestanding wooden wardrobe (Household contents): Material €1,226.99, Labor €328.99, Disposal €122.23  ... €1,678.21
+
+Subtotal: €8,756.27
+VAT 20%: €1,751.25
+Total: €10,507.52

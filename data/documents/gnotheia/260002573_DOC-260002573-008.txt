@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002573
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,612.01, labor €228.03, disposal €140.66  --> €1,980.70
+  * Household contents (Household contents): Repair: materials €897.09, labor €257.02, disposal €132.23  --> €1,286.34
+  * Household contents (Household contents): Repair: materials €340.65, labor €99.23, disposal €94.33  --> €534.21
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €1,915.77, labor €3,476.09, disposal €1,491.57  --> €6,883.43
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €2,095.71, labor €3,573.24, disposal €1,931.05  --> €7,600.00
+
+Assessed total: €18,284.68
+VAT 20%: €3,656.94
+Total assessed: €21,941.62

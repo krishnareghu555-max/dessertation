@@ -1,0 +1,16 @@
+Invoice No. F260001970
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Hand-woven jute area rug (Household contents): Material €266.85, Labor €62.36, Disposal €20.79  ... €350.00
+  - Solid pine freestanding shelving unit (Household contents): Material €476.42, Labor €144.80, Disposal €125.90  ... €747.12
+  - Set of heavy cotton bath towels (Household contents): Replacement item value  ... €100.00
+  - Large wicker laundry collection hamper (Household contents): Material €133.69, Labor €56.13, Disposal €10.18  ... €200.00
+
+Subtotal: €1,397.12
+VAT 20%: €279.42
+Total: €1,676.54

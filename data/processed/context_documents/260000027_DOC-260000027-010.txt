@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000027
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * White painted gypsum board wall partition (House): Repair: materials €2,998.92, labor €5,733.50, disposal €767.58  --> €9,500.00
+  * Varnished pine baseboard trim (House): Replacement item value  --> €7,500.00
+  * Copper-sheathed electrical cabling run (House): Replacement item value  --> €7,500.00
+  * Textured white ceiling plasterboard sheet (House): Repair: materials €3,268.97, labor €4,592.50, disposal €938.53  --> €8,800.00
+
+Assessed total: €33,300.00
+VAT 20%: €6,660.00
+Total assessed: €39,960.00

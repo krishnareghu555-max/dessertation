@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-39
+- Policy ID: PZ-PBI-000000040
+- Claim ID: 260002339
+- Date of loss: 2026-07-29
+- Date reported: 2026-07-30
+- Risk: Direct lightning strike
+- Cause of loss: Fire from a lightning strike spread from roof to the entire upper floor
+- Loss summary: Damage to House
+- Damage description: Fire from a lightning strike spread from roof to the entire upper floor
+- Contact address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+- Contact phone: SYN-Phone+884 42 000042
+- Contact IBAN: VLT00 0000 0000 0000 0000 43
+Damaged items
+- Red clay roof tiles (House / Direct lightning strike): REPLACEMENT  Estimated cost: €17500
+- Softwood roof trusses (House / Direct lightning strike): REPAIR  Estimated cost: €19000
+- Brick chimney stack (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+- Plaster ceiling finish (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- Hardwood parquet flooring (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Secured the property against further damage
+Claimant narrative
+I, SYN-Given-13 SYN-Family-39, submit claim 260002339 under policy PZ-PBI-000000040. On the evening of July 29, 2026, a direct lightning strike during a severe summer thunderstorm hit the chimney at 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country. The impact caused fire from a lightning strike spread from roof to the entire upper floor, shattering red clay roof tiles, burning softwood roof trusses, cracking the brick chimney stack, heat-damaging the plaster ceiling finish, and scorching the hardwood parquet flooring. I immediately disconnected affected equipment from power and secured the property. Declarations: The building is owned by me, used for residential purposes, with no material increase in risk or long-term unoccupancy. I confirm immediate mitigating action was taken, allow inspection, and have preserved damaged items.

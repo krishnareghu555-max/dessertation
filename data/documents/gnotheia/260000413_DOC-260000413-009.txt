@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000413
+Assessor: SYN-Inspector-60323
+Address: 383 SYN-Street-60323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Phone: SYN-Phone+884 22 060322
+Calculation Date: 2025-12-24
+
+Damage assessment:
+  * Suspended plasterboard ceiling panels (Living Room) (Flat): Repair: materials €322.65, labor €741.37, disposal €335.98  --> €1,400.00
+  * Interior partition wall plaster finish (Master Bedroom) (Flat): Repair: materials €1,872.32, labor €2,820.71, disposal €706.97  --> €5,400.00
+  * Built-in hallway wardrobe carcass timber (Entrance Hall) (Flat): Repair: materials €1,116.51, labor €2,769.22, disposal €764.27  --> €4,650.00
+  * Laminate flooring planks (Kitchen Area) (Flat): Repair: materials €1,316.32, labor €2,426.76, disposal €695.54  --> €4,438.62
+  * Aluminum window frame seals and jamb insulation (Living Room) (Flat): Repair: materials €364.03, labor €570.90, disposal €121.07  --> €1,056.00
+
+Assessed total: €16,944.62
+VAT 20%: €3,388.92
+Total assessed: €20,333.54

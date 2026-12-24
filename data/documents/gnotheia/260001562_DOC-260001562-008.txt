@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-62
+- Policy ID: PZ-PHI-000000063
+- Claim ID: 260001562
+- Date of loss: 2026-08-15
+- Date reported: 2026-08-16
+- Risk: Direct lightning strike
+- Cause of loss: Fire from a lightning strike spread from roof to the entire upper floor
+- Loss summary: Damage to Household contents
+- Damage description: Fire from a lightning strike spread from roof to the entire upper floor
+- Contact address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+- Contact phone: SYN-Phone+884 65 000065
+- Contact IBAN: VLT00 0000 0000 0000 0000 66
+Damaged items
+- Solid oak rectangular dining table (Household contents / Direct lightning strike): REPAIR  Estimated cost: €2800
+- Hand-knotted wool area rug (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €200
+- Upholstered linen reading chair (Household contents / Direct lightning strike): REPAIR  Estimated cost: €900
+- Hardwood freestanding wardrobe (Household contents / Direct lightning strike): REPAIR  Estimated cost: €1500
+- Ceramic decorative vase collection (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €14000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Secured the property against further damage
+Claimant narrative
+On August 15, 2026, a direct lightning strike at my home at 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country caused fire from a lightning strike spread from roof to the entire upper floor. This severely damaged my household contents, including my solid oak dining table, hand-knotted rug, linen reading chair, guest bedroom wardrobe, and ceramic vase collection. I confirm these items are owned by me and kept solely for private residential use with no increased risk. I took immediate mitigating action by disconnecting power and securing the property, and I fully allow inspection while preserving all damaged items for documentation.

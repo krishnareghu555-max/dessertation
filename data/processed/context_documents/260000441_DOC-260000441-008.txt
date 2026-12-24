@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+Report ID: NHMI-2026-0820-SYN04-LT
+Date of Issuance: 2026-08-20
+Reporting Period: 14:00–19:00 Local Time
+LOCATION: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+MONITORING STATION: SYN-MET-04 (Primary Regional Observatory)
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with High-Frequency Lightning Activity
+EXECUTIVE SUMMARY:
+On 2026-08-20, the National Hydrometeorological Institute recorded a severe localized convective system moving across the SYN-City-04 sector. Meteorological parameters indicate a mature cumulonimbus cell characterized by intense vertical development, high electrical charge separation, and rapid pressure fluctuations. The atmospheric conditions were highly conducive to the generation of transient overvoltage events and electromagnetic induction within local infrastructure.
+METEOROLOGICAL MEASUREMENTS:
+- Peak Precipitation Intensity: 52.4 mm/hr recorded at 16:45 LT. Total accumulation: 88.6 mm over 120 minutes.
+- Wind Velocity: Sustained winds of 48 km/h with peak gusts reaching 112 km/h from 245° (WSW).
+- Atmospheric Pressure: Rapid barometric drop from 1016 hPa to 998 hPa within 35 minutes of storm onset.
+- Temperature: Pre-storm ambient temperature of 34.2°C; post-frontal drop to 22.8°C.
+- Lightning Activity: The National Lightning Detection Network (NLDN) logged 187 cloud-to-ground (CG) and 412 intra-cloud (IC) discharges within a 5-kilometer radius of the reporting coordinates. Three direct CG strikes were mapped within 800 meters of the subject location. Peak current density exceeded 120 kA.
+TECHNICAL ASSESSMENT:
+Radar reflectivity data (Z > 55 dBZ) confirms a highly organized supercell structure with a strong updraft core. The high frequency of cloud-to-ground discharges, combined with the rapid potential gradient changes, created significant electromagnetic interference (EMI) across the regional power distribution grid. These conditions are technically consistent with the induction of high-magnitude voltage transients into residential electrical systems. Hydrological monitoring indicates surface runoff saturation levels reached 94%, contributing to localized ground conductivity anomalies that may have exacerbated electrical fault propagation.
+SEVERITY CLASSIFICATION:
+CATEGORY 4 (EXTREME) — High Risk of Atmospheric Overvoltage and Structural Electrical Stress.
+CONCLUSION:
+The recorded meteorological and hydrological data definitively substantiate the occurrence of a severe lightning-rich thunderstorm event at the specified coordinates on 2026-08-20. The atmospheric parameters align with established physical models for grid-induced overvoltage propagation.
+AUTHORIZED SIGNATURE:
+Dr. L. Kováčik, Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

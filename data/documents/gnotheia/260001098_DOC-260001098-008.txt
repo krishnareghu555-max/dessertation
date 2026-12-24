@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001098
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-07-21
+
+Damage assessment:
+  * Reinforced concrete perimeter foundation wall (House): Repair: materials €2,867.10, labor €4,794.69, disposal €1,138.21  --> €8,800.00
+  * Timber ground floor joist system (House): Replacement item value  --> €11,500.00
+  * Load-bearing brick masonry exterior wall (House): Repair: materials €1,908.01, labor €5,108.72, disposal €1,883.27  --> €8,900.00
+  * Fixed steel-framed sash window unit (House): Repair: materials €642.76, labor €1,140.26, disposal €116.98  --> €1,900.00
+  * Built-in reinforced concrete internal staircase (House): Repair: materials €2,318.53, labor €4,383.28, disposal €798.19  --> €7,500.00
+  * Ceramic tiled bathroom floor screed (House): Replacement item value  --> €10,200.00
+
+Assessed total: €48,800.00
+VAT 20%: €9,760.00
+Total assessed: €58,560.00

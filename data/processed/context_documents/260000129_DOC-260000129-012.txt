@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000129
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Double-glazed safety glass pane (House): Replacement item value  --> €7,500.00
+  * Hardwood window frame assembly (House): Replacement item value  --> €1,780.00
+  * Steel security grille (House): Replacement item value  --> €7,500.00
+  * Interior gypsum plasterboard wall section (House): Replacement item value  --> €2,583.88
+
+Assessed total: €19,363.88
+VAT 20%: €3,872.78
+Total assessed: €23,236.66

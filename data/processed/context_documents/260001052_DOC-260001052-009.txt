@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001052
+Assessor: SYN-Inspector-74689
+Address: 763 SYN-Street-74689, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 88 074688
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Internal load-bearing wall plaster surface (Flat): Repair: materials €1,850.41, labor €2,892.66, disposal €1,016.93  --> €5,760.00
+  * Wooden parquet flooring in the corridor (Flat): Repair: materials €1,303.09, labor €2,136.97, disposal €1,059.94  --> €4,500.00
+  * Hallway ceiling plaster layer (Flat): Repair: materials €1,219.89, labor €1,500.08, disposal €497.82  --> €3,217.79
+  * Painted finish on partition walls (Flat): Repair: materials €1,404.88, labor €2,444.97, disposal €1,650.15  --> €5,500.00
+
+Assessed total: €18,977.79
+VAT 20%: €3,795.56
+Total assessed: €22,773.35

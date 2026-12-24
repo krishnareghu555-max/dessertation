@@ -1,0 +1,16 @@
+Invoice No. F260001607
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Reinforced steel security door frame (House): Replacement item value  ... €1,500.00
+  - Cast iron decorative window grille (House): Replacement item value  ... €2,000.00
+  - Solid oak interior staircase newel post cap (House): Replacement item value  ... €8,000.00
+  - Ceramic tiled fireplace surround panel (House): Replacement item value  ... €1,500.00
+
+Subtotal: €13,000.00
+VAT 20%: €2,600.00
+Total: €15,600.00

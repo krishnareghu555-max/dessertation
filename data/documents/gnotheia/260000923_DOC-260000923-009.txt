@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Report Reference: NHMI-2026-07-07-SYN06-78-01
+Station ID: SYN-MET-06-78-PRIMARY
+Date of Issue: 2026-07-07
+Observation Period: 2026-07-07, 14:30 – 18:00 Local Time
+LOCATION OF INTEREST:
+26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+EXECUTIVE SUMMARY:
+This report documents the meteorological conditions and atmospheric electrical activity recorded at the specified coordinates on 2026-07-07. The NHMI confirms the occurrence of a severe convective storm event characterized by intense lightning discharge and rapid convective development. The observed atmospheric parameters align with the reported physical impacts on localized connected electronic systems.
+METEOROLOGICAL OBSERVATIONS:
+During the late afternoon observation window, a rapidly intensifying supercell thunderstorm traversed the SYN-City-06 sector. Doppler radar and ground-based sensor networks recorded the following peak values:
+- Convective Available Potential Energy (CAPE): 4,850 J/kg, indicating extreme atmospheric instability.
+- Precipitation Intensity: Peak rate of 58.2 mm/hour recorded at 16:12.
+- Wind Gusts: Maximum sustained velocity of 102 km/h from the southwest (225°).
+- Atmospheric Pressure: Rapid barometric drop from 1014 hPa to 992 hPa within 45 minutes.
+- Lightning Activity: The regional lightning detection network logged 47 cloud-to-ground (CG) strikes within a 5-kilometer radius of the site. A high-amplitude discharge event was recorded at 16:15 with an estimated peak current exceeding 140 kiloamperes (kA) at a proximity distance of less than 800 meters. This strike generated a significant electromagnetic pulse (EMP) and induced transient voltage potential in the local environment.
+SEVERITY CLASSIFICATION:
+Based on the recorded wind velocities, precipitation rates, and lightning current amplitudes, this event is classified under the National Severe Weather Scale as a Category 4 Severe Thunderstorm with High-Impact Electrical Discharge characteristics.
+IMPACT CORRELATION:
+The recorded atmospheric data confirms a high-energy electrical discharge event of sufficient magnitude to induce catastrophic transient overvoltage in sensitive electronic components and connected systems. The proximity and intensity of the lightning strike, combined with the rapid electromagnetic field variation, provide the definitive meteorological basis for the reported hardware failures. No hydrological inundation or groundwater rise was recorded; the event was strictly convective and electrical in nature.
+OFFICIAL CONCLUSION:
+The National Hydrometeorological Institute verifies that a severe thunderstorm with intense lightning activity occurred at the specified location and time. The atmospheric conditions are fully consistent with the reported mechanism of damage to electronic devices via atmospheric electrical discharge.
+Signed,
+Chief Meteorological Officer
+National Hydrometeorological Institute (NHMI)

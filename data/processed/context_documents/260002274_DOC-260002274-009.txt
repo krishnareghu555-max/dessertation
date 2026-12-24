@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0718-SYN07-LT
+Date of Issue: 2026-07-18
+Reporting Authority: Division of Severe Weather Monitoring, NHMI
+SUBJECT: Severe Convective Storm and Direct Lightning Activity Assessment
+LOCATION: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+MONITORING STATIONS: NHMI-SYN07-MET-01 (Surface), NHMI-SYN07-LDN-04 (Lightning Detection), NHMI-SYN07-RDR-02 (Doppler Radar)
+EXECUTIVE SUMMARY:
+On July 18, 2026, a severe localized convective system developed over the KRP-35 administrative region, generating hazardous meteorological conditions including extreme wind gusts, heavy precipitation, and high-frequency electrical discharges. This report provides the official technical assessment of the atmospheric parameters recorded during the event window of 14:00 to 18:00 local time.
+THERMODYNAMIC AND RADAR ANALYSIS:
+Pre-storm environmental profiling indicated highly unstable atmospheric conditions. Surface-based Convective Available Potential Energy (CAPE) values exceeded 2,800 J/kg, supporting vigorous vertical updrafts. Doppler radar data from station NHMI-SYN07-RDR-02 recorded maximum reflectivity values of 62 dBZ directly over the reported coordinates, consistent with a mature supercell structure containing large hail and intense precipitation cores.
+SURFACE OBSERVATIONS:
+Automated weather station NHMI-SYN07-MET-01, located within a 3-kilometer radius of the subject address, recorded the following peak parameters during the storm passage:
+- Maximum Wind Gust: 94 km/h (measured at 15:44 local time)
+- Peak Precipitation Intensity: 24 mm/min (15:38 to 15:42)
+- Two-Hour Accumulation: 52.4 mm
+- Minimum Barometric Pressure: 997.8 hPa
+- Ambient Temperature: 28.4°C with relative humidity exceeding 92%
+LIGHTNING ACTIVITY ASSESSMENT:
+The NHMI Lightning Detection Network (LDN), specifically node NHMI-SYN07-LDN-04, monitored a dense concentration of electrical activity. Between 15:30 and 16:15, the network logged 156 cloud-to-ground (CG) discharges within a 5-kilometer radius of the subject location. A direct atmospheric electrical discharge was confirmed impacting the immediate vicinity of the reported coordinates at 15:47 local time. The strike was characterized by a peak current amplitude of 44 kA with a negative polarity signature, indicating a primary lightning leader channel originating from the storm’s main updraft region. This discharge pattern is consistent with a direct strike mechanism rather than induced voltage or secondary branching effects.
+SEVERITY CLASSIFICATION:
+Based on the recorded wind speeds, precipitation rates, and electrical discharge density, the event is officially classified as a Severe Localized Convective Storm (SLCS-3) with Extreme Lightning Hazard. The meteorological data conclusively supports the occurrence of a direct lightning strike under severe thunderstorm conditions at the specified location on the reported date. No hydrological flooding or groundwater rise anomalies were recorded at the site.
+AUTHORIZED SIGNATURE:
+Director of Meteorological Operations
+National Hydrometeorological Institute (NHMI)

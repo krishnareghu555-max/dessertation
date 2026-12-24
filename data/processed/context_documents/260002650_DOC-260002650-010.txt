@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002650
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Replacement item value  --> €1,485.00
+  * Residual Current Device (RCD) Unit (Flat): Repair: materials €1,210.00, labor €3,172.23, disposal €117.77  --> €4,500.00
+  * Primary Copper Supply Cable (Flat): Repair: materials €1,688.64, labor €2,127.29, disposal €684.07  --> €4,500.00
+  * Wall-Mounted Double Power Outlet (Flat): Repair: materials €30.11, labor €43.80, disposal €13.09  --> €87.00
+  * Fixed Hallway Lighting Wiring Harness (Flat): Repair: materials €288.53, labor €387.22, disposal €60.25  --> €736.00
+
+Assessed total: €11,308.00
+VAT 20%: €2,261.60
+Total assessed: €13,569.60

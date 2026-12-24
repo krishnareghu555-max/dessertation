@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-85
+- Policy ID: PZ-PBI-000000086
+- Claim ID: 260000585
+- Date of loss: 2026-08-28
+- Date reported: 2026-08-30
+- Risk: Overvoltage
+- Cause of loss: Power surge from nearby lightning destroyed household appliances with electronic components
+- Loss summary: Damage to Flat
+- Damage description: Power surge from nearby lightning destroyed household appliances with electronic components
+- Contact address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+- Contact phone: SYN-Phone+884 88 000088
+- Contact IBAN: VLT00 0000 0000 0000 0000 89
+Damaged items
+- Main Electrical Distribution Board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Fixed Wall Socket Outlet Assembly (Kitchen) (Flat / Overvoltage): REPAIR  Estimated cost: €50
+- Internal Copper Wiring Run (Living Room) (Flat / Overvoltage): REPAIR  Estimated cost: €550
+- Built-in Lighting Wiring Junction Box (Hallway) (Flat / Overvoltage): REPAIR  Estimated cost: €600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-7 SYN-Family-85, and I am submitting this claim under Policy ID PZ-PBI-000000086 and Claim ID 260000585 regarding damage to my flat located at 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country. The loss occurred on Friday, August 28, 2026, in the afternoon, and I formally reported it on August 30, 2026.
+On the day of the incident, a severe summer thunderstorm with frequent lightning strikes and heavy rain developed in the area. A powerful electrical surge from nearby lightning traveled through the local utility grid and overloaded the fixed electrical infrastructure of my flat. This sudden overvoltage event caused irreversible thermal damage to several essential building components. Specifically, the main electrical distribution board housed in the entrance hallway cupboard was completely destroyed, with the main isolator and multiple downstream circuit breakers fused together and showing severe charring. In the kitchen, a fixed wall socket outlet assembly sustained heavy damage, including a warped, blackened faceplate and partially melted internal contact strips. Within the living room, a concealed run of internal copper wiring inside the partition walls suffered melted and blistered insulation. Furthermore, a built-in lighting wiring junction box in the hallway ceiling was heavily damaged, exhibiting significant scorching and a fractured, carbonized terminal block due to localized arcing.
+Upon discovering the damage, I immediately took mitigating action by disconnecting the affected circuits and equipment from the power supply to prevent any further damage or fire hazard. I subsequently arranged for a professional assessment by a certified building electrician, who confirmed that the damage to these fixed installations was directly caused by the lightning-induced power surge.
+I hereby provide the following declarations regarding this claim:
+- The building and business premises are owned by me, the policyholder.
+- The insured location is used primarily as a private residential flat, consistent with its intended purpose as specified in the policy.
+- There have been no material increases in risk, no changes to the property’s residential use, and no periods of long-term unoccupancy.
+- Immediate mitigating action was taken to isolate the damaged circuits and prevent further harm.
+- I allow full inspection of the property and have preserved the damaged items and provided photographic documentation prior to any permanent repairs.
+For any correspondence or payment processing, my contact number is SYN-Phone+884 88 000088, and my designated IBAN is VLT00 0000 0000 0000 0000 89.

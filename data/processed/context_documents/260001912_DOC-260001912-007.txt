@@ -1,0 +1,13 @@
+Invoice No. F260001912
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Elevator (Flat): Material €1,506.93, Labor €2,439.27, Disposal €1,053.80  ... €5,000.00
+
+Subtotal: €5,000.00
+VAT 20%: €1,000.00
+Total: €6,000.00

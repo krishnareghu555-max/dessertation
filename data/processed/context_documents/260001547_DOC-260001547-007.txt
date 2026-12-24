@@ -1,0 +1,17 @@
+Invoice No. F260001547
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Dark charcoal microfiber recliner chair (Household contents): Material €1,298.14, Labor €442.86, Disposal €85.43  ... €1,826.43
+  - Natural fiber braided area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak wooden side table (Household contents): Material €739.18, Labor €228.95, Disposal €137.14  ... €1,105.27
+  - White cotton duvet and pillowcase set (Household contents): Material €159.28, Labor €28.35, Disposal €12.37  ... €200.00
+  - Brown leather storage ottoman (Household contents): Material €362.94, Labor €61.70, Disposal €75.36  ... €500.00
+
+Subtotal: €3,981.70
+VAT 20%: €796.34
+Total: €4,778.04

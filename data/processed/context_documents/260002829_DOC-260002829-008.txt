@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-29
+- Policy ID: PZ-PHI-000000030
+- Claim ID: 260002829
+- Date of loss: 2026-07-13
+- Date reported: 2026-07-13
+- Risk: Overvoltage
+- Cause of loss: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Contact address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+- Contact phone: SYN-Phone+884 32 000032
+- Contact IBAN: VLT00 0000 0000 0000 0000 33
+Damaged items
+- Samsung Galaxy S24 Ultra smartphone (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €900
+- LG OLED55C1 55-inch OLED TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+- Sony PlayStation 5 gaming console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Apple MacBook Air M2 notebook computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2700
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPAIR  Estimated cost: €450
+- Front-load washing hine (Household contents / Overvoltage): REPAIR  Estimated cost: €1800
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-3 SYN-Family-29, and I am submitting this notification regarding claim ID 260002829 under policy number PZ-PHI-000000030. The loss occurred on July 13, 2026, at my primary residence located at 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country. I can be reached at SYN-Phone+884 32 000032, and for payment purposes, my banking details are IBAN VLT00 0000 0000 0000 0000 33.
+Incident Overview
+On the afternoon of Monday, July 13, 2026, a severe summer thunderstorm developed rapidly in the region, bringing heavy rainfall and frequent, intense cloud-to-ground lightning strikes near my home. The weather conditions were typical of a high-intensity summer storm, with no freezing temperatures or snow, yet the electrical activity was extreme. While the property was occupied, a sudden and powerful electrical surge traveled through the utility grid and into the residence’s wiring. Although a licensed electrician later identified burn marks and voltage-spike indicators consistent with an external strike, the precise causal mechanism linking the external event to the internal wiring faults remains technically ambiguous. Consequently, the cause is described as probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed.
+Detailed Description of Damage
+The surge resulted in catastrophic damage to several electronic devices and one household appliance distributed across the home. In the bedroom, my personal Samsung Galaxy S24 Ultra smartphone was destroyed while charging; it is completely non-responsive with visible scorch marks on the USB-C port and a fried motherboard. In the living room, my primary LG OLED55C1 55-inch OLED TV short-circuited; the display is permanently blacked out, and a distinct burnt odor emanates from the rear ventilation slots due to a destroyed power supply and T-Con board.
+Moving to the den, my Sony PlayStation 5 gaming console failed to power on; diagnostic testing revealed melted traces on the main logic board and a destroyed HDMI output module. In the study, my Apple MacBook Air M2 notebook, which was plugged into a desk outlet, suffered overvoltage damage resulting in a swollen battery and an irreparably damaged logic board. Additionally, in the hallway closet, my TP-Link Archer AX73 Wi-Fi 6 Router was moderately damaged, with indicator lights fused solid red and the plastic casing warped near the power inlet due to complete switching circuitry failure.
+Finally, in the utility room, my front-load washing machine experienced heavy damage to its control board. While the mechanical drum and tub remain intact, the electronic control panel is blank and the motor driver board is shorted out, rendering the appliance inoperable. These items represent the full extent of the loss to my household contents and electronic devices. I confirm that none of the damaged items include software, stored data, drones, or electric personal mobility devices, nor do they relate to the building structure itself or any financial loss.
+Mitigation & Professional Assessment
+Immediately upon noticing the malfunctioning equipment, I took mitigating action by disconnecting all affected devices from the power source to prevent further damage or fire hazard. I subsequently arranged for a professional assessment by a licensed residential electrician, who documented the voltage-spike indicators and confirmed the damage pattern is consistent with a high-voltage transient event.
+Declarations
+I hereby confirm the following statements regarding this claim: The damaged household contents and electronic devices are owned by me, the policyholder, and are used by permanent household members. The insured location at 32 SYN-Street-32 is used primarily for private residential purposes. There have been no material increases in risk, no change in the property’s use, and no periods of long-term unoccupancy prior to this loss. Immediate mitigating action was taken to disconnect affected equipment and prevent further damage. I allow inspection of the premises and have preserved the damaged items and provided photo documentation before any permanent repairs are undertaken.

@@ -1,0 +1,16 @@
+Invoice No. F260000257
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Internal gypsum partition wall paneling behind water heater (Flat): Material €1,279.18, Labor €4,134.94, Disposal €585.88  ... €6,000.00
+  - Glazed ceramic floor tiling surrounding water heater base (Flat): Material €2,107.61, Labor €4,724.90, Disposal €1,167.49  ... €8,000.00
+  - Painted MDF skirting board along north bathroom wall (Flat): Material €2,303.28, Labor €3,297.70, Disposal €399.02  ... €6,000.00
+  - Interior wooden door jamb at bathroom entrance (Flat): Material €304.59, Labor €442.34, Disposal €53.07  ... €800.00
+
+Subtotal: €20,800.00
+VAT 20%: €4,160.00
+Total: €24,960.00

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001887
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Gypsum plasterboard ceiling panel (House): Repair: materials €418.37, labor €738.65, disposal €282.98  --> €1,440.00
+  * Softwood roof rafter assembly (House): Repair: materials €7,289.67, labor €10,683.43, disposal €1,526.90  --> €19,500.00
+  * Interior wall plaster coating (House): Repair: materials €3,279.11, labor €5,582.82, disposal €938.07  --> €9,800.00
+  * valley flashing strip (House): Replacement item value  --> €7,680.00
+
+Assessed total: €38,420.00
+VAT 20%: €7,684.00
+Total assessed: €46,104.00

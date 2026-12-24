@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0722-SYN03-WIND
+Date of Issuance: 2026-07-22
+Subject: Convective Storm Analysis for Geographic Zone SYN-City-03
+1. EVENT CLASSIFICATION AND TEMPORAL PARAMETERS
+The National Hydrometeorological Institute confirms the occurrence of a severe convective thunderstorm system over the administrative district of SYN-City-03. The event was classified as a HIGH-INTENSITY MACROBURST EVENT (NHMI Scale Level 3). The primary active window for hazardous atmospheric conditions was recorded between 14:45 and 17:30 Local Standard Time (LST) on 2026-07-22.
+2. MONITORING STATION AND GEOGRAPHIC REFERENCE
+Primary data acquisition was conducted via Regional Weather Station SYN-CITY-03-MET-01, located in close proximity to the referenced geographic coordinates: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country. Secondary validation was performed using mobile radar telemetry and upper-air sounding data from the SYN-Country regional network.
+3. METEOROLOGICAL MEASUREMENTS AND ATMOSPHERIC CONDITIONS
+Atmospheric analysis indicates extreme instability conducive to severe structural wind loading. Recorded parameters during the peak intensity phase (15:10–15:45 LST) include:
+- Wind Speed (Sustained): 88 km/h (South-West quadrant)
+- Peak Gust Velocity: 132 km/h (WNW direction)
+- Wind Shear (0–6km): 45 knots, indicating strong vertical storm rotation potential
+- Surface Pressure: Dropped rapidly from 1008.2 hPa to a minimum of 996.5 hPa, confirming intense downdraft dynamics
+- Precipitation Intensity: 42 mm recorded within a 30-minute interval
+- Convective Available Potential Energy (CAPE): 2,850 J/kg, denoting high explosive upward motion followed by violent collapse
+- Lightning Activity: 115 cloud-to-ground and intra-cloud strikes detected within a 5-kilometer radius of the monitoring station
+4. HYDROLOGICAL AND AERODYNAMIC IMPACT ASSESSMENT
+The rapid pressure gradient and high-velocity downdrafts generated localized wind speeds exceeding 130 km/h. Aerodynamic modeling confirms that these conditions create significant lateral stress on mature arboreal structures and light exterior fixtures. The atmospheric mechanics align precisely with the physical requirements necessary for structural failure of vegetation and associated outdoor assets. No anomalous hydrological flooding or groundwater saturation was detected in the immediate vicinity; the primary hazard vector was strictly aerodynamic.
+5. OFFICIAL CERTIFICATION
+The NHMI certifies that the recorded meteorological data for 2026-07-22 in the SYN-City-03 district constitutes a verified severe weather event. The documented wind velocities and convective parameters are scientifically consistent with the reported timeframe of the incident and provide the necessary atmospheric context for the observed physical impacts.
+END OF REPORT
+AUTHORIZED SIGNATURE: DR. E. NOVAK, SENIOR METEOROLOGIST
+NHMI REGIONAL DIRECTORATE, SYN-COUNTRY

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002715
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Main electrical distribution board (House): Replacement item value  --> €1,485.00
+  * Internal copper wiring cables (House): Repair: materials €175.29, labor €375.06, disposal €199.65  --> €750.00
+  * Standard white plastic wall socket outlets (House): Repair: materials €26.80, labor €47.87, disposal €16.33  --> €91.00
+  * Circuit breaker panel cover (House): Repair: materials €293.21, labor €727.74, disposal €379.05  --> €1,400.00
+  * Protective wiring conduit pipes (House): Repair: materials €288.54, labor €333.71, disposal €57.75  --> €680.00
+
+Assessed total: €4,406.00
+VAT 20%: €881.20
+Total assessed: €5,287.20

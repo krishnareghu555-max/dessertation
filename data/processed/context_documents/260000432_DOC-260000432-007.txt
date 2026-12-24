@@ -1,0 +1,17 @@
+Invoice No. F260000432
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Solid oak dining table with six matching chairs (Household contents): Material €2,208.11, Labor €524.02, Disposal €176.77  ... €2,908.90
+  - Three-seater fabric-upholstered sofa (Household contents): Replacement item value  ... €3,945.28
+  - Wool woven hallway runner carpet (Household contents): Replacement item value  ... €2,802.22
+  - Freestanding wooden wardrobe with mirrored doors (Household contents): Material €1,169.42, Labor €539.89, Disposal €334.92  ... €2,044.23
+  - Heavy cotton blackout window curtains (Household contents): Material €234.23, Labor €85.52, Disposal €30.25  ... €350.00
+
+Subtotal: €12,050.63
+VAT 20%: €2,410.13
+Total: €14,460.76

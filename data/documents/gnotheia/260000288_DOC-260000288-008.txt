@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-88
+- Policy ID: PZ-PBI-000000089
+- Claim ID: 260000288
+- Date of loss: 2026-08-10
+- Date reported: 2026-08-12
+- Risk: Flood
+- Cause of loss: Flash flood from heavy rainfall overwhelmed property drainage
+- Loss summary: Damage to House
+- Damage description: Flash flood from heavy rainfall overwhelmed property drainage
+- Contact address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+- Contact phone: SYN-Phone+884 91 000091
+- Contact IBAN: VLT00 0000 0000 0000 0000 92
+Damaged items
+- Ground-Floor Reinforced Concrete Slab (House / Flood): REPAIR  Estimated cost: €7000
+- Exterior Load-Bearing Masonry Walls (House / Flood): REPAIR  Estimated cost: €6000
+- Internal Gypsum Partition Walls (House / Flood): REPLACEMENT  Estimated cost: €8500
+- Perimeter Foundation Waterproofing Membrane (House / Flood): REPAIR  Estimated cost: €6000
+- Timber-Framed Roof Support Beams (House / Flood): REPAIR  Estimated cost: €17000
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Started drying out the affected area
+Claimant narrative
+On 2026-08-10, a flash flood from heavy rainfall overwhelmed the property drainage at my residence at 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country. This event caused extensive damage to the structure. The ground-floor reinforced concrete slab is heavily water-damaged with surface spalling. The exterior load-bearing masonry walls show deep water penetration and mortar softening. Internal gypsum partition walls are destroyed and delaminated. The perimeter foundation waterproofing membrane is mechanically damaged and torn. The timber-framed roof support beams are warped and water-damaged. I have commenced removing standing water and drying the affected areas to prevent further harm.

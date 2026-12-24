@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002024
+Assessor: SYN-Inspector-17740
+Address: 757 SYN-Street-17740, SYN-City-10, KRP-76 01, SYN-Country
+Property Address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 39 017739
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Front entrance uPVC double door with glazed sidelights (House): Replacement item value  --> €1,470.00
+  * Ground floor living room bay window assembly (aluminum framed) (House): Repair: materials €486.90, labor €1,279.04, disposal €134.06  --> €1,900.00
+  * North elevation external rendered brick wall section (House): Repair: materials €3,704.70, labor €5,122.44, disposal €672.86  --> €9,500.00
+  * Cast iron roof valley guttering run (House): Replacement item value  --> €19,500.00
+  * Rear kitchen patio sliding door track and frame (House): Repair: materials €401.69, labor €727.44, disposal €190.87  --> €1,320.00
+  * South elevation external timber weatherboarding (House): Repair: materials €2,478.13, labor €4,304.95, disposal €716.92  --> €7,500.00
+  * Brick chimney stack cap and flue access cover (House): Repair: materials €1,205.16, labor €2,273.43, disposal €943.28  --> €4,421.87
+
+Assessed total: €45,611.87
+VAT 20%: €9,122.37
+Total assessed: €54,734.24

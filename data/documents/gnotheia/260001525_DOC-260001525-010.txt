@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001525
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Internal load-bearing brick partition wall (Flat): Repair: materials €1,725.58, labor €2,686.94, disposal €1,087.48  --> €5,500.00
+  * Gypsum plasterboard ceiling assembly (Flat): Repair: materials €1,480.46, labor €2,626.01, disposal €1,393.53  --> €5,500.00
+  * Fixed ceramic tile flooring (Flat): Replacement item value  --> €4,500.00
+  * Solid wood internal door casing (Flat): Repair: materials €193.40, labor €436.76, disposal €121.84  --> €752.00
+  * Plastered masonry surface (Flat): Repair: materials €1,445.64, labor €2,260.22, disposal €468.19  --> €4,174.05
+
+Assessed total: €20,426.05
+VAT 20%: €4,085.21
+Total assessed: €24,511.26

@@ -1,0 +1,16 @@
+Invoice No. F260000102
+Supplier: SYN-Contractor-66679
+Address: 745 SYN-Street-66679, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 78 066678
+Issue Date: 2026-07-24
+Due Date: 2026-08-07
+
+Items:
+  - Exterior cast-brass letterbox slot cover (House): Replacement item value  ... €8,000.00
+  - Set of 3 white ceramic kitchen splashback tiles (House): Replacement item value  ... €8,000.00
+  - Stainless steel bathroom towel rail bracket set (House): Replacement item value  ... €8,000.00
+  - Aluminum downspout elbow joint (House): Replacement item value  ... €8,000.00
+
+Subtotal: €32,000.00
+VAT 20%: €6,400.00
+Total: €38,400.00

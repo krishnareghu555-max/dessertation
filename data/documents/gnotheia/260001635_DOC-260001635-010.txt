@@ -1,0 +1,48 @@
+SITE INSPECTION REPORT
+INSPECTOR: SYN-Inspector-20614
+INSPECTION DATE:
+2026-07-29
+LOCATION:
+38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+CLAIMANT: SYN-Given-9 SYN-Family-35
+DATE OF LOSS: 2026-07-24
+INSPECTION SUMMARY
+Inspection conducted regarding reported damage to House. Property occupied at time of loss. Residential use confirmed. No evidence of vacancy. No evidence of intentional damage or neglect. Building maintained in reasonable state of repair prior to event.
+Incident summary: Severe summer thunderstorm. Frequent lightning strikes. Overvoltage event.
+CAUSE OF LOSS
+Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor.
+DAMAGE ASSESSMENT
+General observation: Electrical damage restricted to fixed installation. No fire spread. Structural shell intact. Damage to building electrical infrastructure confirmed.
+ITEM 1: Main Distribution Board Surge Protection Device
+Location: Hallway Electrical Closet.
+Description: Built-in protection module installed within primary consumer unit.
+Observation: Device examined. Blown. Fused solid. Residue indicates high current absorption. Module non-functional. Visual inspection confirms catastrophic failure of protective element.
+Condition: Destroyed.
+Severity: Significant.
+ITEM 2: Concealed Copper Power Cabling Run
+Location: Wall Cavity (Utility Room to Hallway).
+Description: Fixed electrical wiring routed through internal wall cavity. Links distribution board to heat pump.
+Observation: Insulation melted. Conductors corroded. Intense arcing evident. Wall cavity compromised by heat. Wiring continuity lost. Physical damage to building structure (cavity) noted due to thermal impact.
+Condition: Moderately damaged.
+Severity: Moderate.
+ITEM 3: Integrated Heat Pump Electrical Control Board
+Location: Utility Room.
+Description: Fixed printed circuit board managing heat pump operational parameters. Located within utility room machinery housing.
+Observation: Board completely fried. Visible scorching. Traces melted. Voltage spike impact confirmed. Control functions lost. Components charred black.
+Condition: Destroyed.
+Severity: Significant.
+ITEM 4: Hardwired Heat Pump Connection Terminals
+Location: Utility Room.
+Description: Fixed terminal blocks securing electrical feed to heat pump unit.
+Observation: Contacts welded together. Charred. Excessive current overload evident. Connection compromised. Metal deformation noted.
+Condition: Heavily damaged.
+Severity: Significant.
+ITEM 5: Fixed Heat Pump Fan Motor Assembly
+Location: Exterior Wall (attached).
+Description: Permanently mounted motor unit connected to heat pump exterior casing.
+Observation: Internal copper windings short-circuited. Mechanism seized. Unit non-functional. Housing intact. Internal destruction confirmed.
+Condition: Heavily damaged.
+Severity: Significant.
+PHOTO REFERENCE
+Photos taken of all damaged items. Images confirm physical condition described above.
+END OF REPORT

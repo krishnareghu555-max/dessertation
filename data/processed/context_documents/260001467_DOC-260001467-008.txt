@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-23-SYN10-OPS
+STATION ID: RADAR-SYN-10-86 / LIGHTNING-MAP-LN-04
+DATE OF ISSUE: 2026-08-23
+REPORTING PERIOD: 12:00 – 16:00 LOCAL TIME
+LOCATION OF INTEREST: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document certifies the meteorological and hydrological conditions recorded at the specified coordinates on 2026-08-23. Instrumental telemetry and lightning mapping data confirm a severe convective storm event characterized by high-intensity electrical discharges, rapid barometric depression, and extreme precipitation rates. The recorded atmospheric parameters directly correlate with the environmental impact observed at the site.
+2. METEOROLOGICAL OBSERVATIONS
+- Convective Activity: A mature cumulonimbus cell developed over the SYN-City-10 basin between 13:15 and 14:45. Vertical cloud development exceeded 12,000 meters above ground level, indicating strong updraft dynamics.
+- Lightning Discharge: The integrated lightning detection network recorded 142 cloud-to-ground (CG) strikes within a 5-kilometer radius. A direct CG strike was geolocated to the immediate vicinity of the reported coordinates. Peak current magnitude was measured at 85 kA, generating a localized electromagnetic pulse and an acoustic shockwave exceeding 165 dB at ground level.
+- Precipitation: Hourly rainfall accumulation peaked at 68 mm/hour between 14:00 and 14:30. Total event accumulation reached 112 mm, confirming intense hydrometeorological loading.
+- Wind Field: Sustained winds of 45 km/h with peak gusts reaching 92 km/h were recorded at the nearest anemometer station, consistent with severe downburst activity.
+- Atmospheric Pressure: A rapid barometric drop of 4.2 hPa occurred within a 20-minute window, indicative of intense downdraft and pressure wave propagation.
+- Electrical Potential: Pre-strike atmospheric electric field intensity exceeded 4 kV/m, confirming highly charged ionospheric conditions conducive to direct atmospheric discharge.
+3. SEVERITY CLASSIFICATION
+Based on the National Convective Storm Scale, this event is classified as SEVERE THUNDERSTORM – LEVEL 4 (HIGH IMPACT). Classification criteria met include: direct lightning strike proximity < 50 meters, peak wind gusts > 80 km/h, and hourly precipitation > 50 mm.
+4. ENVIRONMENTAL IMPACT ASSESSMENT
+The recorded meteorological parameters explain the physical damage mechanisms observed on-site. The direct lightning strike generated a high-energy thermal radiative flux and a supersonic acoustic shockwave propagating through the immediate atmosphere. These atmospheric phenomena caused instantaneous thermal stress and mechanical fracture of enclosing glazing materials. The resulting pressure differential and subsequent high-intensity precipitation forced moisture into the living environment. Radiant heat from the strike point and convective air currents elevated ambient temperatures rapidly, creating a high-thermal-load environment. This specific sequence of atmospheric energy transfer—direct strike, shockwave propagation, thermal radiation, and forced precipitation ingress—directly correlates with the observed damage patterns to movable household contents, including thermal degradation, soot deposition, and moisture compromise. No indirect atmospheric electrical anomalies, short-circuit weather phenomena, or subsurface hydrological events were detected.
+5. OFFICIAL CERTIFICATION
+The NHMI confirms that the weather conditions on 2026-08-23 were exceptional, hazardous, and directly attributable to the reported environmental impact. This report serves as the definitive technical assessment of the meteorological event.
+AUTHORIZED SIGNATURE:
+Dr. M. Kováčik, Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-10 Regional Operations Center

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002721
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * High-backed velvet lounge chair (Household contents): Replacement item value  --> €703.68
+  * Solid hardwood dining table (Household contents): Repair: materials €2,404.03, labor €465.47, disposal €207.27  --> €3,076.77
+  * Large woven area rug (Household contents): Replacement item value  --> €332.50
+  * Freestanding wooden bookshelf (Household contents): Repair: materials €1,269.27, labor €246.44, disposal €61.75  --> €1,577.46
+  * Heavy cotton blackout curtains (Household contents): Repair: materials €218.36, labor €79.00, disposal €0.14  --> €297.50
+
+Assessed total: €5,987.91
+VAT 20%: €1,197.58
+Total assessed: €7,185.49

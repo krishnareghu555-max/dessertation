@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-7
+- Policy ID: PZ-PBI-000000008
+- Claim ID: 260002907
+- Date of loss: 2026-08-07
+- Date reported: 2026-08-08
+- Risk: Direct lightning strike
+- Cause of loss: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Loss summary: Damage to House
+- Damage description: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Contact address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+- Contact phone: SYN-Phone+884 10 000010
+- Contact IBAN: VLT00 0000 0000 0000 0000 11
+Damaged items
+- Primary oak roof ridge beam (House / Direct lightning strike): REPLACEMENT  Estimated cost: €24500
+- Upper hall gypsum plasterboard ceiling sheet (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+- Rear chimney brickwork and mortar joints (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- Western eaves softwood fascia board strip (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+- Mineral wool loft insulation batts (House / Direct lightning strike): REPLACEMENT  Estimated cost: €3100
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-7 SYN-Family-7, policyholder for policy PZ-PBI-000000008, submitting claim 260002907 for damage to my residence at 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country. On the evening of August 7, 2026, a direct lightning strike ignited a fire in my roof structure that spread to the upper floor. The incident severely burned the primary oak roof ridge beam and mineral wool loft insulation, while heavily damaging the upper hall ceiling, western eaves fascia, and rear chimney brickwork. I immediately disconnected power, secured the property, and arranged a professional assessment. I confirm I own the building, it is used solely for residential purposes with no material increase in risk or long-term vacancy, and I allow inspection while preserving all damaged items for documentation.

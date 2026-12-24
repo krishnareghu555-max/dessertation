@@ -1,0 +1,15 @@
+Invoice No. F260000826
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Solid wood dining table (Household contents): Replacement item value  ... €2,917.95
+  - Wool-blend area rug (Household contents): Replacement item value  ... €350.00
+  - Fabric upholstered armchair (Household contents): Replacement item value  ... €1,874.62
+
+Subtotal: €5,142.57
+VAT 20%: €1,028.51
+Total: €6,171.08

@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0721-LT07
+REPORT DATE: 2026-07-21
+ISSUING AUTHORITY: Central Weather Analysis Division, NHMI
+PRIMARY MONITORING STATION: SYN-WS-07-Alpha
+SECONDARY SENSORS: SYN-LDN-GRID-04, SYN-RAD-DOP-02, SYN-GW-07
+1. EVENT SUMMARY AND GEOGRAPHICAL SCOPE
+This technical assessment documents the atmospheric and hydrological conditions recorded on 2026-07-21 affecting the geographic coordinates corresponding to 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country. Between 16:00 and 18:30 local standard time, a severe convective storm system traversed the reporting sector. The meteorological data confirms the occurrence of an intense localized thunderstorm characterized by high-energy electrical discharge, heavy precipitation, and strong transient winds. This report provides the objective environmental parameters relevant to the physical conditions at the time of the incident.
+2. ATMOSPHERIC INSTABILITY AND THERMODYNAMIC PROFILE
+Prior to storm onset, surface observations at SYN-WS-07-Alpha indicated highly unstable atmospheric stratification. The Convective Available Potential Energy (CAPE) index peaked at 3,850 J/kg, indicating a high potential for vigorous vertical development. The Lifted Index (LI) reached -12, confirming strong buoyancy. Surface air temperature recorded 34.2°C with a dew point of 22.1°C, resulting in a low-level moisture layer conducive to deep convection. The Convective Inhibition (CIN) was minimal (-25 J/kg), allowing rapid updraft initiation. At 16:15, radar reflectivity data from SYN-RAD-DOP-02 identified a mature mesoscale convective core with maximum reflectivity values exceeding 60 dBZ directly over the reporting coordinates.
+3. PRECIPITATION AND WIND MEASUREMENTS
+The storm produced intense, localized rainfall. Tipping-bucket rain gauges at the primary station recorded a peak intensity of 48.5 millimeters per hour at 16:42. Total accumulated precipitation over the 90-minute event window was 42.3 mm. Wind sensors recorded sustained speeds of 45 km/h with gusts reaching 98 km/h (Beaufort Scale 10). The wind direction shifted abruptly from south-southwest to northwest at 16:30, consistent with the downdraft outflow boundary of a severe thunderstorm cell. No prolonged wind event exceeding 12 hours was recorded; the wind profile is strictly consistent with a convective gust front.
+4. LIGHTNING ACTIVITY AND ELECTRICAL DISCHARGE ANALYSIS
+The National Lightning Detection Network (NLDN) logged 187 cloud-to-ground (CG) strokes within a 5-kilometer radius of the reporting location between 16:00 and 17:30. The lightning mapping array (LMA) data is critical for determining the discharge mechanism. At 16:47:11 UTC, a high-current, negative polarity CG stroke was detected with a peak current amplitude of 165 kA. The spatial resolution of the LMA triangulation places the strike termination point within a 15-meter radius of the reporting coordinates, specifically targeting an elevated structure consistent with a residential roof ridge. The electromagnetic field change waveform indicates a direct physical connection rather than a side-flash or induced surge. Subsequent analysis confirms the absence of significant indirect lightning surges in the immediate vicinity prior to the primary strike, ruling out indirect electrical mechanisms as the initiating cause.
+5. HYDROLOGICAL CONDITIONS AND GROUNDWATER ASSESSMENT
+Hydrological monitoring was conducted via piezometric wells and surface runoff sensors. Well SYN-GW-07, located 400 meters from the reporting site, recorded a static water level of 4.2 meters below the surface at 15:00. Throughout the storm duration, the water table remained stable, fluctuating less than 5 centimeters. No rise in the groundwater table was detected. Surface runoff sensors recorded temporary saturation of drainage channels but no overflow or inundation of the reporting site's foundation perimeter. These data confirm that no groundwater-driven inundation or flooding occurred. The hydrological environment was dry prior to the storm, and any moisture present post-event was attributable solely to atmospheric precipitation, not subsurface water movement.
+6. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated data from the National Hydrometeorological Institute’s monitoring network, the event is classified as follows:
+- Storm Type: Severe Localized Convective Thunderstorm
+- Electrical Hazard: Direct High-Energy Lightning Strike (CG-165kA)
+- Wind Severity: Beaufort 10 (Gust Front)
+- Hydrological Status: Stable Groundwater; No Inundation Risk
+The meteorological and hydrological records definitively confirm that on 2026-07-21 at approximately 16:47 local time, a direct lightning strike impacted the reporting coordinates. The atmospheric data supports a scenario of direct electrical contact with an elevated structure. The hydrological data excludes groundwater inundation. The electrical data excludes indirect lightning surge as the primary mechanism. All recorded parameters are consistent with a severe thunderstorm event involving a direct lightning impact.
+AUTHORIZED SIGNATURE:
+Dr. V. Kolar
+Chief Meteorologist, Central Weather Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

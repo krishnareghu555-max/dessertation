@@ -1,0 +1,17 @@
+Invoice No. F260002349
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Solid-timber exterior back door frame (Flat): Replacement item value  ... €800.00
+  - Integrated door lock cylinder housing (Flat): Replacement item value  ... €500.00
+  - Interior load-bearing wall plaster section (Flat): Replacement item value  ... €6,000.00
+  - Fixed wooden door threshold (Flat): Replacement item value  ... €800.00
+  - Exterior solid-core door panel (Flat): Replacement item value  ... €1,500.00
+
+Subtotal: €9,600.00
+VAT 20%: €1,920.00
+Total: €11,520.00

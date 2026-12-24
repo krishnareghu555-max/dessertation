@@ -1,0 +1,16 @@
+Invoice No. F260000919
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Front Door Motorized Aluminum Roller Shutter Assembly (House): Material €550.29, Labor €843.24, Disposal €106.47  ... €1,500.00
+  - Ground Floor Kitchen Window Electric Shutter Unit (House): Replacement item value  ... €2,000.00
+  - First Floor Master Bedroom Fabric-Coated Steel Roller Blind (House): Material €2,920.48, Labor €7,326.00, Disposal €1,753.52  ... €12,000.00
+  - Rear Garden Patio Door Integrated Security Shutter System (House): Material €469.07, Labor €860.11, Disposal €170.82  ... €1,500.00
+
+Subtotal: €17,000.00
+VAT 20%: €3,400.00
+Total: €20,400.00

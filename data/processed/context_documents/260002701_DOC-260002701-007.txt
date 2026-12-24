@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-1
+- Policy ID: PZ-PBI-500000002
+- Claim ID: 260002701
+- Date of loss: 2026-08-28
+- Date reported: 2026-08-31
+- Risk: Falling trees, poles and other objects
+- Cause of loss: Scaffolding on a neighbouring property fell against the insured building
+- Loss summary: Damage to House
+- Damage description: Scaffolding on a neighbouring property fell against the insured building
+- Contact address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+- Contact phone: SYN-Phone+884 04 000004
+- Contact IBAN: VLT00 0000 0000 0000 0000 05
+Damaged items
+- Re-rendered Brickwork Exterior Wall Section (House / Falling trees, poles and other objects): REPAIR  Estimated cost: €5500
+- Timber Fascia Board Assembly (House / Falling trees, poles and other objects): REPLACEMENT  Estimated cost: €7000
+- Interlocking Clay Roof Tile Units (House / Falling trees, poles and other objects): REPLACEMENT  Estimated cost: €14000
+- UPVC Casement Window Frame Unit (House / Falling trees, poles and other objects): REPAIR  Estimated cost: €1400
+- Galvanized Steel Rainwater Downpipe (House / Falling trees, poles and other objects): REPLACEMENT  Estimated cost: €6500
+- Gypsum Plasterboard Internal Partition (House / Falling trees, poles and other objects): REPAIR  Estimated cost: €2000
+Incident details
+- Property occupied: True
+- Mitigation: Cleared the fallen object from the affected area; Secured the area against further falling debris; Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-1 SYN-Family-1, submitting claim 260002701 under policy PZ-PBI-500000002 for damage to my home at 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country. On Friday, 28 August 2026, around mid-afternoon, scaffolding on a neighbouring property fell against my insured building during strong gusty winds from a summer thunderstorm. The impact fractured my rear exterior brick wall, splintered the roofline timber fascia, shattered clay roof tiles, deformed my kitchen window frame, crushed the exterior steel downpipe, and cracked the utility room plasterboard partition. I immediately cleared the debris, secured the area, and arranged a professional assessment. I declare that I own this residential building, confirm no increased risk or change of use, took immediate mitigating action, and authorize your inspection while preserving the damaged items.

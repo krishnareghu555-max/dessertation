@@ -1,0 +1,17 @@
+Invoice No. F260002159
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Leather-bound family recipe journal (Household contents): Replacement item value  ... €142.00
+  - Set of antique paper wall maps (Household contents): Material €3,989.83, Labor €1,012.74, Disposal €497.43  ... €5,500.00
+  - Children's illustrated storybook collection (Household contents): Replacement item value  ... €1,983.92
+  - Silver-plated serving tray (Household contents): Material €112.09, Labor €20.75, Disposal €17.16  ... €150.00
+  - Hardcover medical reference textbook set (Household contents): Replacement item value  ... €138.15
+
+Subtotal: €7,914.07
+VAT 20%: €1,582.81
+Total: €9,496.88

@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+Report Generation Date: 2026-07-29
+Event Observation Date: 2026-07-29
+Reference Code: NHMI-2026-0729-LT-04-KRP94
+Reporting Coordinates: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Primary Observing Station: SYN-WS-04-KRP94 (Automated Surface Network Node)
+SYNOPSIS OF ATMOSPHERIC CONDITIONS:
+During the afternoon hours of July 29, 2026, the regional meteorological regime was dominated by a persistent anticyclonic ridge, resulting in elevated surface temperatures and significant atmospheric moisture loading. Thermodynamic profiling indicated a rapid destabilization of the lower troposphere. By 13:30 local standard time, Convective Available Potential Energy (CAPE) values exceeded 3,200 J/kg, accompanied by a lifted index of -12. These parameters established a highly unstable environment conducive to the rapid vertical development of cumulonimbus clouds with intense electrification potential. The atmospheric boundary layer exhibited a moist adiabatic lapse rate, facilitating strong updraft velocities estimated between 25 and 35 m/s within the developing convective cells.
+INSTRUMENTAL MEASUREMENTS AND OBSERVATIONS:
+Data retrieved from Station SYN-WS-04-KRP94 and the National Lightning Detection Array (NLDA-SYN) for the period between 14:30 and 15:45 LST recorded the following critical parameters:
+- Surface Air Temperature: 36.4 degrees Celsius pre-onset, dropping rapidly to 24.1 degrees Celsius following the convective passage.
+- Dew Point Temperature: 28.5 degrees Celsius, indicating high absolute humidity.
+- Relative Humidity: 84 percent at the time of peak electrical activity.
+- Sea Level Pressure: 1008.2 hPa, with a barometric tendency of -4.5 hPa over a 60-minute window, characteristic of mesoscale convective system inflow.
+- Wind Velocity: Sustained winds of 42 km/h from the southwest, with peak gusts reaching 118 km/h, consistent with downburst microburst dynamics associated with severe thunderstorms.
+- Precipitation Intensity: 62 mm/hour recorded over a 10-minute interval, classified as heavy rainfall.
+- Electrical Discharge Activity: The NLDA-SYN network logged a localized cluster of 53 cloud-to-ground (CG) lightning strikes within a 2-kilometer radius of the reporting coordinates between 14:48 and 15:02. Peak return stroke current amplitude measurements exceeded 48 kA. The spatial distribution and temporal sequence of these discharges confirm the occurrence of a direct atmospheric electrical discharge event originating from the base of the convective tower.
+SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT:
+Based on the aggregated observational data, the National Severe Storms Center issued a Level 3 Severe Thunderstorm Warning for the KRP-94 sector at 14:25 LST. The event meets the technical criteria for an extreme convective electrical hazard. The high CAPE values, combined with significant vertical wind shear exceeding 25 knots, supported the formation of a mature, electrically charged supercell. Radar reflectivity data indicated a strong updraft core with maximum reflectivity values exceeding 70 dBZ. The recorded parameters confirm the presence of a direct cloud-to-ground lightning discharge of sufficient magnitude to induce immediate thermal and structural impact on ground-level infrastructure. No significant surface water inundation or flash flooding was recorded at the specific reporting coordinates; the primary hazard mechanism was identified as atmospheric electrical discharge.
+CONCLUSION:
+The NHMI officially verifies that the meteorological conditions observed on July 29, 2026, at the specified location were consistent with a severe convective thunderstorm producing a direct, high-intensity cloud-to-ground lightning strike. This report serves as the authoritative technical record of the atmospheric event parameters.

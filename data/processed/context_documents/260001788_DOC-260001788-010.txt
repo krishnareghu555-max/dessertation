@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0802-SYN01-KRP
+ISSUANCE DATE: 2026-08-02
+CLASSIFICATION: PUBLIC / TECHNICAL RECORD
+SUBJECT: DOCUMENTATION OF SEVERE CONVECTIVE THUNDERSTORM AND ASSOCIATED HAIL EVENT
+1. EVENT IDENTIFICATION AND LOCATION
+This report documents the atmospheric and hydrological parameters recorded during a severe convective event affecting the municipal jurisdiction of SYN-City-01. The primary observation zone corresponds to the coordinates associated with the address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country. The event was monitored via the automated surface observing network and dual-polarization weather radar systems.
+2. PRIMARY METEOROLOGICAL OBSERVATIONS
+Data extracted from monitoring station SYN-OPS-01-KRP, located 2.4 kilometers northeast of the event epicenter. All measurements reflect local standard time.
+- EVENT TIMELINE: Initial development at 13:15; peak intensity between 14:20 and 14:55; dissipation by 16:10.
+- ATMOSPHERIC TEMPERATURE: Pre-storm maximum of 29.6°C recorded at 13:00. Temperature dropped rapidly to 24.1°C at 14:30 due to downdraft cooling and evaporative cooling from heavy precipitation.
+- BAROMETRIC PRESSURE: Rapid pressure trough detected. Surface pressure fell from 1004.2 hPa to a minimum of 995.8 hPa within a 45-minute window, indicating strong convective instability.
+- WIND VELOCITY: Sustained winds averaged 38 km/h. Peak gusts were recorded at 94 km/h (North-Northwest quadrant) at 14:32. Gust factors exceeded 2.4, consistent with microburst activity.
+- PRECIPITATION: Total accumulation of 48.7 millimeters recorded over a 90-minute period. Peak intensity reached 22.4 mm/hour.
+- HAIL PARAMETERS: Maximum hailstone diameter measured at 46 millimeters. Hail density was classified as heavy, with a fall duration of approximately 18 minutes. Stone morphology indicates rapid growth within strong updrafts.
+3. RADAR AND THERMODYNAMATIC ANALYSIS
+Dual-polarization radar (SYN-RAD-01) indicated a mature supercell structure with a well-defined hook echo at the time of peak intensity. Key indices recorded:
+- CONVECTIVE AVAILABLE POTENTIAL ENERGY (CAPE): 2,850 J/kg, indicating highly unstable atmospheric conditions.
+- LIFTED INDEX (LI): -9.4, confirming strong buoyancy.
+- ECHO TOP HEIGHT: 14.2 kilometers above mean sea level.
+- RADAR REFLECTIVITY (Z): Peak values exceeded 65 dBZ within the core precipitation shield, consistent with large hail production.
+4. HYDROLOGICAL ASSESSMENT
+The rapid precipitation rate resulted in immediate surface saturation. Localized runoff was observed across impervious surfaces and roof planes. No riverine flooding was recorded; however, the intensity of the downpour was sufficient to overwhelm standard drainage capacity, leading to temporary ponding and accelerated water infiltration through compromised roofing interfaces.
+5. SEVERITY CLASSIFICATION
+Based on the National Storm Severity Scale (NSSS):
+- THUNDERSTORM CATEGORY: SEVERE (Class III)
+- HAIL SEVERITY INDEX: HIGH (H-4)
+- WIND IMPACT CLASSIFICATION: DAMAGING GUSTS
+CONCLUSION
+The meteorological data confirms a high-intensity, short-duration convective event on 2026-08-02. The combination of golf-ball-sized hail (46 mm), damaging wind gusts (94 km/h), and rapid precipitation rates created physical conditions capable of causing acute structural impact to exposed architectural elements, specifically roof ventilation units and metal flashing. These parameters are consistent with the reported timeframe and location of the event.
+AUTHORIZED BY:
+DR. SYN-NAME-01
+CHIEF METEOROLOGIST
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-KRP23-2026-0716-LTG
+Station ID: SYN-MET-01-KRP23
+Report Date: 2026-07-16
+SUBJECT: METEOROLOGICAL CONDITIONS ASSESSMENT FOR COORDINATES 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-COUNTRY
+1. EVENT CLASSIFICATION AND SYNOPSIS
+On 16 July 2026, a severe convective thunderstorm complex developed over the KRP-23 administrative region. The system originated from an unstable warm air mass interacting with a stationary frontal boundary. Between 14:00 and 18:00 local time, the storm exhibited characteristics consistent with a high-intensity electrical storm, producing heavy precipitation, strong convective winds, and frequent cloud-to-ground lightning discharges. The meteorological profile aligns with national classification standards for severe thunderstorm activity capable of inducing voltage transients in low-voltage distribution networks.
+2. OBSERVED METEOROLOGICAL PARAMETERS
+Data was collected via the NHMI automated weather station network (SYN-MET-01-KRP23) and the regional lightning detection array (SYN-LDN). Key measurements recorded within a five-kilometer radius of the reporting coordinates are as follows:
+- Precipitation: Total accumulation of 48.3 millimeters recorded between 15:15 and 16:45. Peak intensity reached 22.5 mm/hour at 15:50, indicating heavy rainfall consistent with mature convective cells.
+- Wind Speed: Sustained winds averaged 28 knots, with peak gusts reaching 62 knots at 16:05. Wind shear was observed at mid-levels, supporting storm longevity.
+- Lightning Activity: The SYN-LDN network logged 94 cloud-to-ground (CG) strikes within the defined sector. Strike density peaked at 15 strikes per square kilometer per hour between 15:40 and 16:10. Multiple return strokes were detected within 800 meters of the reported location.
+- Atmospheric Pressure: A rapid barometric decline of 5.1 hPa was recorded between 14:45 and 15:30, confirming strong updraft dynamics associated with severe thunderstorm development.
+- Temperature: Surface temperature dropped from 29.2°C to 21.8°C during the peak convective phase, indicating significant evaporative cooling.
+3. SEVERITY CLASSIFICATION AND IMPACT ASSESSMENT
+Based on the recorded parameters, this event is classified as a CLASS IV ELECTRICAL STORM (SEVERE). The combination of high strike density, proximity of return strokes, and rapid atmospheric pressure changes created conditions scientifically consistent with induced overvoltage surges on local power infrastructure. The observed meteorological data confirms the presence of a high-energy electrical discharge environment at the time and location specified.
+CERTIFIED BY:
+Dr. M. V. Synovský
+Senior Meteorologist, Regional Office KRP-23
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

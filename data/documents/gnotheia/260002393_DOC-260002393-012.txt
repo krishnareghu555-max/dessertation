@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002393
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Asphalt roofing sheeting (Outbuilding): Replacement item value  --> €3,400.00
+  * Timber load-bearing wall stud (Outbuilding): Repair: materials €1,025.45, labor €2,054.44, disposal €793.21  --> €3,873.10
+  * Cement-rendered masonry block (Outbuilding): Repair: materials €1,123.11, labor €2,031.90, disposal €341.45  --> €3,496.46
+  * Treated pine floor joist (Outbuilding): Repair: materials €1,564.04, labor €2,258.36, disposal €677.60  --> €4,500.00
+  * Galvanized steel guttering run (Outbuilding): Repair: materials €1,347.98, labor €1,986.40, disposal €565.62  --> €3,900.00
+
+Assessed total: €19,169.56
+VAT 20%: €3,833.91
+Total assessed: €23,003.47

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002988
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Perimeter drywall base panel section (Flat): Repair: materials €347.95, labor €827.01, disposal €190.04  --> €1,365.00
+  * Softwood subfloor joist board (Flat): Repair: materials €1,352.73, labor €2,869.17, disposal €278.10  --> €4,500.00
+  * PVC electrical conduit outer casing (Flat): Repair: materials €1,141.08, labor €2,432.11, disposal €725.46  --> €4,298.65
+  * Interior gypsum plaster finish layer (Flat): Repair: materials €1,193.83, labor €2,260.55, disposal €1,045.62  --> €4,500.00
+  * Fixed l utility access cover (Flat): Repair: materials €1,518.74, labor €2,517.24, disposal €714.02  --> €4,750.00
+
+Assessed total: €19,413.65
+VAT 20%: €3,882.73
+Total assessed: €23,296.38

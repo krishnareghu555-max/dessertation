@@ -1,0 +1,13 @@
+Invoice No. F260002472
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - kitchen appliances and utensils; Artwork and decorations (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €350.00
+VAT 20%: €70.00
+Total: €420.00

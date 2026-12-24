@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000796
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €2,145.07, labor €727.62, disposal €150.71  --> €3,023.40
+  * Cotton quilted bedspread (Household contents): Repair: materials €360.58, labor €104.63, disposal €42.78  --> €507.99
+  * Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED television (Electronic devices): Replacement item value  --> €1,464.80
+  * Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Repair: materials €799.69, labor €250.86, disposal €39.92  --> €1,090.47
+
+Assessed total: €7,841.52
+VAT 20%: €1,568.30
+Total assessed: €9,409.82

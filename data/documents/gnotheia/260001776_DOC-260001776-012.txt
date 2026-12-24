@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001776
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Terracotta clay roof tiles (Southern Ridge Line) (House): Replacement item value  --> €17,400.00
+  * Softwood roof truss beams (Attic Level) (House): Repair: materials €4,961.45, labor €10,415.46, disposal €4,123.09  --> €19,500.00
+  * Gypsum plasterboard ceiling (Master Bedroom) (House): Repair: materials €2,902.02, labor €6,064.00, disposal €533.98  --> €9,500.00
+  * Red brick chimney stack (Rear Elevation) (House): Repair: materials €1,247.85, labor €2,217.10, disposal €961.32  --> €4,426.27
+
+Assessed total: €50,826.27
+VAT 20%: €10,165.25
+Total assessed: €60,991.52

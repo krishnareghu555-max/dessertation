@@ -1,0 +1,17 @@
+Invoice No. F260001762
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Clay Roof Tiles (South Ridge) (House): Replacement item value  ... €20,000.00
+  - Chimney Stack Masonry (House): Material €1,706.31, Labor €4,760.49, Disposal €1,533.20  ... €8,000.00
+  - Timber Roof Trusses (House): Material €7,581.82, Labor €11,153.05, Disposal €1,265.13  ... €20,000.00
+  - Plaster Interior Walls (South Bedroom) (House): Material €3,477.62, Labor €4,500.27, Disposal €1,642.07  ... €9,619.96
+  - uPVC Double-Glazed Windows (House): Replacement item value  ... €2,000.00
+
+Subtotal: €59,619.96
+VAT 20%: €11,923.99
+Total: €71,543.95

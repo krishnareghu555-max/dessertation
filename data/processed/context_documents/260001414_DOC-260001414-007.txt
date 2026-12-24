@@ -1,0 +1,17 @@
+Invoice No. F260001414
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Dark green velvet armchair (Household contents): Material €1,523.04, Labor €234.03, Disposal €105.65  ... €1,862.72
+  - Solid oak four-shelf bookcase (Household contents): Material €902.69, Labor €188.90, Disposal €215.25  ... €1,306.84
+  - Thick wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Set of white cotton kitchen towels (Household contents): Material €180.92, Labor €35.32, Disposal €11.62  ... €227.86
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €551.68, Labor €990.38, Disposal €116.98  ... €1,659.04
+
+Subtotal: €5,406.46
+VAT 20%: €1,081.29
+Total: €6,487.75

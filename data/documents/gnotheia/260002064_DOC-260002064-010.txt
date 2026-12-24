@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002064
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Three-Seater Linen-Upholstered Armchair with Tufted Backrest (Household contents): Repair: materials €1,174.25, labor €474.30, disposal €42.68  --> €1,691.23
+  * Solid Oak Double Bed Frame with High Panel board (Household contents): Repair: materials €673.22, labor €297.44, disposal €33.16  --> €1,003.82
+  * Hand-Woven Wool Area Rug with Geometric Border (Household contents): Replacement item value  --> €332.50
+  * Tall Free-Standing Wooden Wardrobe with Sliding Doors (Household contents): Repair: materials €1,769.82, labor €628.89, disposal €23.33  --> €2,422.04
+  * Extendable Solid Wood Dining Table with Six Matching Chairs (Household contents): Repair: materials €135.85, labor €31.52, disposal €28.63  --> €196.00
+
+Assessed total: €5,645.59
+VAT 20%: €1,129.12
+Total assessed: €6,774.71

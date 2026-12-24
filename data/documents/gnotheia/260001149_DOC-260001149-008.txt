@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001149
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * External aluminum-framed window pane assembly (Flat): Replacement item value  --> €1,100.00
+  * Tempered glass internal partition screen (Flat): Repair: materials €930.03, labor €2,860.82, disposal €709.15  --> €4,500.00
+  * Steel support bracket set for internal partition (Flat): Replacement item value  --> €4,500.00
+  * Interior gypsum plasterboard wall section (Flat): Repair: materials €1,485.12, labor €2,733.08, disposal €941.80  --> €5,160.00
+  * Wooden baseboard trim run (Flat): Repair: materials €1,077.93, labor €2,560.00, disposal €1,062.07  --> €4,700.00
+  * Plaster cornice molding strip (Flat): Repair: materials €1,101.12, labor €2,740.44, disposal €658.44  --> €4,500.00
+  * Solid wood door frame jamb (Flat): Repair: materials €264.05, labor €400.11, disposal €79.84  --> €744.00
+
+Assessed total: €25,204.00
+VAT 20%: €5,040.80
+Total assessed: €30,244.80

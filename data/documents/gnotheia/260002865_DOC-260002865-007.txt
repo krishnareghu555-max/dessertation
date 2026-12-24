@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+REPORT REFERENCE: NHMI-WEA-2026-0715-SYN08-REV01
+DATE OF ISSUE: 2026-07-15
+REPORTING PERIOD: 2026-07-15 12:00 TO 18:00 LOCAL TIME
+GEOGRAPHIC SCOPE: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe localized convective weather event affecting the specified geographic coordinates on July 15, 2026. Primary observational data indicates a high-intensity summer thunderstorm characterized by extreme precipitation rates, significant atmospheric instability, and damaging wind gusts. Hydrological monitoring confirms that the event was driven exclusively by atmospheric moisture deposition, with no concurrent groundwater rise, riverine flooding, or surface waterlogging detected in the immediate vicinity. This report provides the quantitative meteorological and hydrological parameters required for technical documentation of atmospheric conditions.
+2. METEOROLOGICAL OBSERVATIONS AND DATA ACQUISITION
+Data was aggregated from the primary automated synoptic station NHMI-AUTO-SYN08-01, located 1.4 kilometers northeast of the subject coordinates, and cross-verified with regional Doppler radar networks (NHMI-RAD-SYN-CENTRAL). All instruments underwent standard calibration protocols prior to the event.
+2.1 Precipitation Metrics
+Between 13:45 and 16:15 local time, the station recorded a cumulative liquid-equivalent precipitation of 64.8 millimeters. The event exhibited a classic flash-flood intensity profile typical of severe summer convection. Peak hourly rainfall intensity reached 48.2 millimeters per hour between 14:10 and 15:10. Precipitation type analysis confirmed 100 percent liquid-phase rainfall during the peak intensity window, with a maximum instantaneous rate of 85 millimeters per hour recorded at 14:42. The high kinetic energy of the falling droplets, combined with the volumetric load, indicates significant impulsive loading on exterior vertical surfaces.
+2.2 Wind Field Analysis
+Concurrent with the precipitation peak, sustained wind speeds averaged 38 kilometers per hour from the southwest (225 degrees). Maximum gust velocity was recorded at 104 kilometers per hour at 14:55. Vector analysis of the wind field indicates a strong horizontal component driving precipitation against vertical building facades. The wind-to-rain angle ratio during the peak interval exceeded 0.6, a threshold commonly associated with wind-driven rain infiltration into building envelopes that are not fully sealed or are experiencing material degradation.
+2.3 Atmospheric Pressure and Stability Indices
+Surface barometric pressure exhibited a rapid fall of 12 hPa over a 90-minute period, dropping from 1008 hPa to 996 hPa, indicative of a deepening convective cell. Thermodynamic profiling revealed a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg, confirming extreme atmospheric instability. The Lifted Index (LI) reached -14, supporting the development of strong vertical updrafts and downdrafts characteristic of severe thunderstorms.
+3. HYDROLOGICAL BOUNDARY CONDITIONS
+To accurately classify the moisture source, NHMI hydrological sensors monitored subsurface and surface water levels throughout the event.
+3.1 Groundwater and Soil Moisture
+The local water table remained stable at a depth of 4.5 meters below ground level. No upward hydraulic pressure or capillary rise anomalies were detected. Pre-event soil moisture content was moderate (42 percent volumetric water content), ruling out pre-saturation conditions that might contribute to lateral subsurface drainage failures.
+3.2 Surface Water and Flooding Status
+Regional river gauges and urban drainage monitors reported no overflow events. Surface water accumulation was limited to temporary puddling on impermeable surfaces, with complete drainage occurring within 45 minutes post-event. There is zero evidence of fluvial flooding, pluvial flooding exceeding building foundation levels, or groundwater inundation. The moisture ingress potential is therefore isolated strictly to atmospheric precipitation vectors.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated data, this event is classified under the NHMI Severe Weather Scale as a Level 3 Severe Convective Storm with Heavy Precipitation and Damaging Winds. The meteorological parameters—specifically the combination of high-intensity rainfall (48.2 mm/hr peak), high-velocity wind gusts (104 km/h), and the absence of non-atmospheric water sources—confirm that the environmental conditions were sufficient to cause water ingress through exterior building envelopes via atmospheric deposition.
+This report serves as the official technical record of weather conditions for the specified date and location.
+AUTHORIZED BY:
+Dr. SYN-Meteorologist-01
+Chief of Operational Meteorology
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,17 @@
+Invoice No. F260000548
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Upholstered fabric armchair (Household contents): Material €1,410.38, Labor €395.36, Disposal €190.04  ... €1,995.78
+  - Solid wood dining table (Household contents): Material €1,503.54, Labor €633.63, Disposal €113.87  ... €2,251.04
+  - Cotton-blend duvet cover set (Household contents): Replacement item value  ... €794.67
+  - Woven synthetic area rug (Household contents): Replacement item value  ... €350.00
+  - Glass-topped side table (Household contents): Material €75.43, Labor €18.70, Disposal €5.87  ... €100.00
+
+Subtotal: €5,491.49
+VAT 20%: €1,098.30
+Total: €6,589.79

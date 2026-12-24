@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0819-LT-SYN09
+Date of Issue: 2026-08-19
+1. EVENT IDENTIFICATION
+Event Date/Time: 2026-08-19, 15:30–17:45 Local Standard Time (LST)
+Reporting Location: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Primary Weather Phenomenon: Severe Convective Thunderstorm with High-Frequency Cloud-to-Ground Lightning
+2. METEOROLOGICAL OBSERVATIONS
+Data Source: Automated Synoptic Station STN-SYN09-01 (Elevation: 215 m ASL)
+Validation Status: Verified by NHMI Central Operations
+Recorded Parameters:
+- Maximum Wind Gust: 32.4 m/s (Direction: 240°) at 16:12 LST
+- Hourly Precipitation Total: 18.6 mm
+- Peak Rainfall Intensity: 24.1 mm/hr (Recorded at 16:15 LST)
+- Lightning Activity: 47 confirmed cloud-to-ground (CG) discharges within a 5 km radius of the reporting location.
+- Peak Lightning Density: 12.3 strikes/km²/hr between 16:00–17:00 LST.
+- Estimated Peak Stroke Current: 38.5 kA (Positive polarity)
+- Barometric Pressure: Minimum 998.2 hPa at 15:45 LST (Rapid fall of 8.5 hPa over 45 minutes preceding onset)
+- Ambient Temperature: Peak 29.8°C prior to convective initiation; rapid cooling to 18.4°C by 16:30 LST.
+3. SEVERITY CLASSIFICATION
+NHMI Convective Severity Index: Level 4 (SEVERE)
+Classification Criteria Met:
+- Cloud-to-ground lightning density exceeding 10 strikes/km²/hr.
+- Peak wind gusts exceeding 25 m/s.
+- Rapid barometric pressure drop indicative of mature mesocyclonic development.
+4. METEOROLOGICAL CONCLUSION
+The recorded synoptic and local parameters confirm the presence of a high-energy, mature thunderstorm cell directly overlying the reporting coordinates during the specified timeframe. The observed cloud-to-ground strike density, combined with peak current estimates exceeding 35 kA, establishes meteorological conditions consistent with direct atmospheric electrical discharge to elevated conductive structures. Hydrological data indicates intense convective rainfall, contributing to rapid surface saturation. All measurements align with standard operational thresholds for severe convective weather events.
+END OF REPORT
+AUTHORIZED SIGNATURE: DR. E. NOVÁK, CHIEF METEOROLOGIST, NHMI REGIONAL DIRECTORATE

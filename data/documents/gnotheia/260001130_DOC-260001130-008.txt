@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001130
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Porcelain Tiled Flooring (House): Repair: materials €2,204.08, labor €4,789.10, disposal €506.82  --> €7,500.00
+  * Internal Plaster Rendering (House): Repair: materials €2,306.26, labor €3,499.35, disposal €1,154.39  --> €6,960.00
+  * Cast Iron Soil Pipe (House): Replacement item value  --> €350.00
+  * Reinforced Concrete Floor Slab (House): Repair: materials €1,306.93, labor €2,229.56, disposal €253.58  --> €3,790.07
+  * Timber Sub-Flooring Boards (House): Repair: materials €2,856.05, labor €4,528.41, disposal €295.54  --> €7,680.00
+
+Assessed total: €26,280.07
+VAT 20%: €5,256.01
+Total assessed: €31,536.08

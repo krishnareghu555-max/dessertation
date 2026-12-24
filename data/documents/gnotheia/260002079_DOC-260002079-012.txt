@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002079
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Load-bearing red brick rear wall (House): Replacement item value  --> €9,500.00
+  * Fixed copper gas distribution pipe (House): Replacement item value  --> €384.00
+  * Interior gypsum board partition wall (House): Repair: materials €2,895.42, labor €5,238.74, disposal €1,365.84  --> €9,500.00
+  * Engineered oak hardwood flooring (House): Repair: materials €2,338.03, labor €4,626.56, disposal €715.41  --> €7,680.00
+  * Steel-framed uPVC rear exit door (House): Replacement item value  --> €1,400.00
+
+Assessed total: €28,464.00
+VAT 20%: €5,692.80
+Total assessed: €34,156.80

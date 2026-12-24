@@ -1,0 +1,18 @@
+Invoice No. F260000030
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Clay roof tiles on north-facing slope (House): Replacement item value  ... €20,000.00
+  - Timber ceiling joists in master bedroom (House): Material €2,911.47, Labor €5,136.00, Disposal €1,952.53  ... €10,000.00
+  - Double-glazed uPVC window in upstairs hallway (House): Material €536.54, Labor €1,184.89, Disposal €278.57  ... €2,000.00
+  - Plasterboard internal partition wall in living room (House): Material €2,884.08, Labor €3,950.28, Disposal €1,251.59  ... €8,085.95
+  - Copper downpipe along east façade (House): Material €2,315.84, Labor €4,301.70, Disposal €1,382.46  ... €8,000.00
+  - Hardwood parquet flooring on upper landing (House): Material €2,421.35, Labor €3,639.07, Disposal €1,939.58  ... €8,000.00
+
+Subtotal: €56,085.95
+VAT 20%: €11,217.19
+Total: €67,303.14

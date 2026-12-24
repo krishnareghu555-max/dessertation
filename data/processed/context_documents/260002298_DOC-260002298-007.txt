@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-98
+- Policy ID: PZ-PHI-000000099
+- Claim ID: 260002298
+- Date of loss: 2026-08-09
+- Date reported: 2026-08-16
+- Risk: Overvoltage
+- Cause of loss: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Contact address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+- Contact phone: SYN-Phone+884 01 000101
+- Contact IBAN: VLT00 0000 0000 0000 0001 02
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €4800
+- Sony WH-1000XM5 Noise Cancelling Wireless Headphones (Electronic devices / Overvoltage): REPAIR  Estimated cost: €250
+- Apple MacBook Pro 14-inch M2 Laptop Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2600
+- HP Spectre x360 14-inch Laptop wiring (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1900
+- High-speed countertop blender with stainless steel pitcher (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €214
+- Upright bagless vacuum cleaner with digital control panel (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+On August 9, 2026, during a late afternoon summer thunderstorm at my residence at 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country, I am reporting an Overvoltage loss. Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed. The surge destroyed my Samsung TV and HP laptop in the living room, Sony headphones in the bedroom, MacBook in the home office, blender in the kitchen, and vacuum in the hallway. I confirm these items are my personal property, the home is strictly residential with no material increase in risk, and I took immediate mitigating action. I allow full inspection and have preserved all damaged items.

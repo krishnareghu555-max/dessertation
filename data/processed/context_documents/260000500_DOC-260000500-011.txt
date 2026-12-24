@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000500
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-02-19
+
+Damage assessment:
+  * Blue Velvet Chesterfield Sofa (Household contents): Repair: materials €1,944.69, labor €638.50, disposal €53.74  --> €2,636.93
+  * Hand-Knotted Persian Wool Area Rug (Household contents): Replacement item value  --> €322.00
+  * Solid Oak Free-Standing Bookcase (Household contents): Repair: materials €1,122.63, labor €186.70, disposal €315.49  --> €1,624.82
+  * Natural Linen Bedroom Curtain Panels (Household contents): Replacement item value  --> €360.50
+  * Set of Three Glazed Ceramic Vases (Household contents): Replacement item value  --> €5,789.06
+
+Assessed total: €10,733.31
+VAT 20%: €2,146.66
+Total assessed: €12,879.97

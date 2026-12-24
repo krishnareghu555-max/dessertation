@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001563
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Beige linen-upholstered wingback armchair (Household contents): Repair: materials €1,534.38, labor €305.78, disposal €212.33  --> €2,052.49
+  * Solid oak freestanding bookcase (Household contents): Repair: materials €663.25, labor €191.93, disposal €82.69  --> €937.87
+  * Woven jute hallway runner rug (Household contents): Replacement item value  --> €371.00
+  * Teak rectangular coffee table (Household contents): Repair: materials €292.45, labor €132.28, disposal €9.43  --> €434.16
+
+Assessed total: €3,795.52
+VAT 20%: €759.10
+Total assessed: €4,554.62

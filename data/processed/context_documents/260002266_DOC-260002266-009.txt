@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-20
+Reference No: NHMI-2026-08-20-LT-09
+Location of Interest: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Event Period: 2026-08-20, 15:00–18:00 Local Time
+EXECUTIVE SUMMARY
+This report provides a technical assessment of the atmospheric conditions and electrical activity recorded in the vicinity of the specified coordinates on August 20, 2026. Data collected from regional monitoring stations and lightning detection networks confirm the occurrence of a severe convective storm system characterized by intense lightning discharge activity during the late afternoon hours.
+EVENT CLASSIFICATION
+Based on the National Storm Severity Index (NSSI), the weather event is classified as a Category III Severe Thunderstorm with High Electrical Potential. The convective cell exhibited rapid vertical development, reaching altitudes exceeding 14,000 meters above mean sea level. These conditions created a highly unstable atmosphere conducive to significant cloud-to-ground (CG) lightning discharges.
+METEOROLOGICAL AND LIGHTNING MEASUREMENTS
+Primary Monitoring Station: SYN-CITY09-MET-01
+Lightning Detection Network: LTA-KRP79 Array
+During the peak intensity window (16:45–17:15 Local Time), the following parameters were recorded:
+- Surface Wind: Sustained speeds of 62 km/h with peak gusts reaching 94 km/h.
+- Barometric Pressure: Rapid decrease from 1013 hPa to 998 hPa within a 45-minute interval.
+- Precipitation: Peak intensity of 45 mm/hour; total accumulated rainfall of 68 mm over the event duration.
+- Lightning Density: The detection array recorded 142 cloud-to-ground strikes within a 5-kilometer radius of the subject coordinates between 16:30 and 17:30. Discharge density peaked at 38 strikes per square kilometer per hour.
+LIGHTNING DISCHARGE ANALYSIS
+Analysis of the LTA-KRP79 data indicates multiple high-current discharges exceeding 80 kiloamperes (kA). Geospatial triangulation of the electrical field confirms a high-energy discharge event (estimated peak current >120 kA) impacting the immediate vicinity of the subject location at approximately 17:04 local time. The discharge profile, polarity, and current magnitude are technically consistent with a direct atmospheric electrical strike.
+CONCLUSION
+The National Hydrometeorological Institute confirms that on August 20, 2026, the area surrounding 69 SYN-Street-69 experienced a severe convective storm event. The recorded meteorological data substantiates the presence of extreme lightning activity and confirms a high-energy discharge event impacting the subject location. The atmospheric conditions fully support the classification of the event as a severe thunderstorm involving a direct lightning strike.
+Authorized by: Dr. A. Kováč, Senior Meteorologist
+Department of Atmospheric Physics & Lightning Research
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 01 555 1234

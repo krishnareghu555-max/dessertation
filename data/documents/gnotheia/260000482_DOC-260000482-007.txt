@@ -1,0 +1,17 @@
+Invoice No. F260000482
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Wall-mounted ceramic tiling (Flat): Replacement item value  ... €6,000.00
+  - Rigid PVC waste pipe assembly (Flat): Replacement item value  ... €300.00
+  - Built-in mirrored vanity cabinet (Flat): Replacement item value  ... €5,000.00
+  - Gypsum plaster ceiling paneling (Flat): Material €1,499.42, Labor €4,066.53, Disposal €434.05  ... €6,000.00
+  - Solid timber internal door frame (Flat): Material €262.43, Labor €391.65, Disposal €145.92  ... €800.00
+
+Subtotal: €18,100.00
+VAT 20%: €3,620.00
+Total: €21,720.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002725
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Reinforced concrete ground floor slab (Outbuilding): Repair: materials €1,548.38, labor €2,667.04, disposal €284.58  --> €4,500.00
+  * Load-bearing clay brick external walls (Outbuilding): Repair: materials €1,476.85, labor €2,206.79, disposal €216.36  --> €3,900.00
+  * Pitched timber roof structure (Outbuilding): Repair: materials €2,238.31, labor €4,080.60, disposal €1,281.09  --> €7,600.00
+  * Steel-reinforced sectional garage door (Outbuilding): Replacement item value  --> €558.00
+  * Perimeter foundation retaining wall (Outbuilding): Repair: materials €1,109.47, labor €1,820.34, disposal €470.19  --> €3,400.00
+
+Assessed total: €19,958.00
+VAT 20%: €3,991.60
+Total assessed: €23,949.60

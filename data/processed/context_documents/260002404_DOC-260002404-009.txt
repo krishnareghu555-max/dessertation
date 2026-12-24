@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-09-SYN07-LT
+Date of Issue: 2026-08-09
+EVENT IDENTIFICATION
+Event Date: 2026-08-09
+Active Time Window: 14:15 – 16:45 Local Time
+Designated Location: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Primary Monitoring Station: STN-ID SYN-07-LT-001
+Secondary Validation Station: STN-ID SYN-07-LT-003
+METEOROLOGICAL CLASSIFICATION
+Event Type: Severe Summer Thunderstorm with Frequent Cloud-to-Ground Lightning
+Severity Classification: Level 4 (Severe) – National Convective Storm Scale
+Atmospheric State: Highly unstable air mass with elevated convective available potential energy (CAPE > 2600 J/kg) and strong vertical wind shear.
+OBSERVATIONAL DATA SUMMARY
+During the reported period, the regional monitoring network detected a rapidly intensifying mesoscale convective system moving through the SYN-City-07 administrative zone. The following key meteorological parameters were logged at the primary station and corroborated by secondary sensors:
+- Maximum Sustained Wind Speed: 46 km/h
+- Peak Wind Gusts: 89.4 km/h (recorded at 15:28 local time)
+- Total Precipitation Accumulation: 36.2 mm within a 60-minute interval
+- Lightning Activity Density: 158 total flashes detected within a 5-kilometer radius of the designated coordinates
+- Cloud-to-Ground (CG) Strikes: 42 direct strikes confirmed via optical and electromagnetic detection arrays
+- Barometric Pressure Trend: Rapid decline of 4.8 hPa within 90 minutes preceding storm onset
+- Electrical Field Gradient: Extreme vertical intensification recorded prior to strike termination events
+STRIKE CORRELATION & TECHNICAL ASSESSMENT
+At approximately 15:41 local time, the lightning detection network registered a high-current direct cloud-to-ground strike (designated CG-Event #94) terminating within 120 meters of the referenced location. The strike characteristics indicate a primary return stroke current exceeding 52 kiloamperes, consistent with severe convective electrification patterns. Atmospheric electrical field measurements prior to termination confirmed extreme gradient intensification, indicating a high probability of direct attachment to elevated terrain or structural features in the immediate vicinity. The recorded parameters align with standard severe convective storm profiles and confirm the presence of hazardous atmospheric electrical conditions capable of causing significant localized physical impact.
+CONCLUSION
+The meteorological data conclusively supports the occurrence of a severe thunderstorm event characterized by frequent, high-intensity direct lightning activity and damaging wind gusts over the specified location on 2026-08-09. All recorded measurements are consistent with a direct lightning strike mechanism and severe convective weather conditions.
+AUTHORIZED SIGNATURE
+Dr. M. Kollár
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

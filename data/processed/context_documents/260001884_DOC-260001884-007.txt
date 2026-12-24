@@ -1,0 +1,17 @@
+Invoice No. F260001884
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €229.52, Labor €63.46, Disposal €57.02  ... €350.00
+  - Three-seater grey fabric sofa (Household contents): Replacement item value  ... €3,646.22
+  - Heavy cotton blackout drapes (Household contents): Material €342.55, Labor €93.67, Disposal €62.68  ... €498.90
+  - Solid oak coffee table (Household contents): Material €1,836.68, Labor €753.44, Disposal €139.04  ... €2,729.16
+  - Ceramic drum floor lamp shade (Household contents): Replacement item value  ... €597.24
+
+Subtotal: €7,821.52
+VAT 20%: €1,564.30
+Total: €9,385.82

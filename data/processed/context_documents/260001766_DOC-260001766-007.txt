@@ -1,0 +1,18 @@
+Invoice No. F260001766
+Supplier: SYN-Contractor-28245
+Address: 273 SYN-Street-28245, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 44 028244
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Solid wood open shelving unit (Household contents): Material €505.50, Labor €146.75, Disposal €135.66  ... €787.91
+  - Cotton woven storage baskets (Household contents): Material €123.44, Labor €47.36, Disposal €29.20  ... €200.00
+  - Natural rubber floor mat (Household contents): Material €175.98, Labor €36.64, Disposal €37.38  ... €250.00
+  - Cardboard archive storage box (Household contents): Replacement item value  ... €150.00
+  - Wicker laundry hamper (Household contents): Material €146.35, Labor €23.45, Disposal €30.20  ... €200.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €463.56, Labor €633.14, Disposal €257.46  ... €1,354.16
+
+Subtotal: €2,942.07
+VAT 20%: €588.41
+Total: €3,530.48

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002215
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Northern basement concrete block partition wall section (House): Repair: materials €2,335.24, labor €6,179.49, disposal €985.27  --> €9,500.00
+  * Embedded mineral wool insulation batts within northern partition cavity (House): Replacement item value  --> €3,465.00
+  * Eastern gypsum-lined partition wall segment (House): Repair: materials €2,936.97, labor €4,601.25, disposal €1,961.78  --> €9,500.00
+  * Southern partition galvanized steel framing track and stud assembly (House): Repair: materials €2,919.34, labor €3,955.61, disposal €625.05  --> €7,500.00
+  * Western concrete footing slab edge beneath partition junction (House): Repair: materials €910.10, labor €1,815.85, disposal €648.59  --> €3,374.54
+
+Assessed total: €33,339.54
+VAT 20%: €6,667.91
+Total assessed: €40,007.45

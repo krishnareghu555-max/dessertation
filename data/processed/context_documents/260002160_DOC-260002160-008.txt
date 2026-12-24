@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0820-03
+Date of Issue: 2026-08-20
+Classification: Technical Meteorological Assessment
+LOCATION OF INTEREST:
+63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+EXECUTIVE SUMMARY:
+This document records the synoptic, local meteorological, and hydrological conditions observed on 2026-08-20. Data is sourced from the primary automated monitoring station NHMI-SYN-03-LT, located 2.3 kilometers from the referenced coordinates, supplemented by regional lightning detection arrays and Doppler radar imaging.
+METEOROLOGICAL MEASUREMENTS:
+Between 18:30 and 21:00 local time, a severe convective storm cell traversed the region. Peak precipitation intensity was measured at 54 mm/hour at 19:16, with a total event accumulation of 71 mm. Wind velocities reached a sustained maximum of 25 m/s, with gusts peaking at 38 m/s. Atmospheric pressure exhibited a rapid depression, falling from 1015 hPa to 994 hPa within 45 minutes. Ambient temperature dropped sharply from 30°C to 17°C coincident with the precipitation onset.
+ELECTRICAL ACTIVITY AND SEVERITY CLASSIFICATION:
+The national lightning detection network registered 312 cloud-to-ground discharges within a 5-kilometer radius of the site during the event window. Peak strike density reached 21 strikes per square kilometer per hour at 19:09. The maximum recorded discharge current exceeded 95 kA. Based on these parameters, the event is classified under National Meteorological Standard Code T-4 as a "Severe Thunderstorm with High Electrical Hazard."
+HYDROLOGICAL ASSESSMENT:
+Rapid surface runoff was observed due to high-intensity rainfall on saturated soil. The hydrological model confirms that water accumulation was strictly surface-level; no anomalous subsurface groundwater rise was detected that would indicate inundation risk from below-grade sources.
+CONCLUSION:
+The recorded atmospheric pressure differentials, wind shear, and high-current lightning activity provide a verified meteorological basis for induced voltage transients and power surges in fixed electrical infrastructure. The conditions satisfy the technical criteria for a severe electrical weather event capable of causing overvoltage incidents in residential distribution networks.
+AUTHORIZED SIGNATORY:
+Dr. K. SYN-Official
+Senior Meteorologist & Chief Analyst
+National Hydrometeorological Institute (NHMI)

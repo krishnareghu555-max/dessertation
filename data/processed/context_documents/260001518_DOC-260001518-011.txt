@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001518
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * 12mm Tempered Glass Rooflight Pane (House): Replacement item value  --> €7,500.00
+  * Galvanized Steel Rooflight Frame (House): Repair: materials €3,004.49, labor €3,554.44, disposal €941.07  --> €7,500.00
+  * Plasterboard Ceiling Sheet (House): Repair: materials €2,985.49, labor €6,180.90, disposal €333.61  --> €9,500.00
+  * Timber Ceiling Joist (House): Repair: materials €1,776.31, labor €3,587.68, disposal €1,833.86  --> €7,197.85
+  * Decorative Plaster Cornice (House): Repair: materials €2,101.27, labor €4,560.28, disposal €1,018.45  --> €7,680.00
+
+Assessed total: €39,377.85
+VAT 20%: €7,875.57
+Total assessed: €47,253.42

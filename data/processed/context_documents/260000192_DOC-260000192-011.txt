@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000192
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * 12mm gypsum plasterboard wall panel (House): Repair: materials €423.06, labor €753.65, disposal €308.29  --> €1,485.00
+  * uPVC double-glazed casement window unit (House): Repair: materials €589.71, labor €1,066.10, disposal €244.19  --> €1,900.00
+  * Solid timber interior door frame assembly (House): Repair: materials €571.99, labor €725.18, disposal €37.83  --> €1,335.00
+  * l-framed suspended ceiling grid with acoustic tiling (House): Replacement item value  --> €9,500.00
+  * Engineered oak hardwood flooring board section (House): Repair: materials €2,309.33, labor €4,099.68, disposal €950.99  --> €7,360.00
+
+Assessed total: €21,580.00
+VAT 20%: €4,316.00
+Total assessed: €25,896.00

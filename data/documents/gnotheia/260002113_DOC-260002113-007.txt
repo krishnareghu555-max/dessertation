@@ -1,0 +1,17 @@
+Invoice No. F260002113
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Natural Slate Roofing Tiles (House): Material €2,191.45, Labor €3,994.40, Disposal €1,814.15  ... €8,000.00
+  - External Lime Render (House): Material €2,632.87, Labor €4,427.53, Disposal €939.60  ... €8,000.00
+  - Fixed Concrete Patio Pavers (House): Replacement item value  ... €8,000.00
+  - Polycarbonate Skylight Panel (House): Replacement item value  ... €1,500.00
+  - Cast Iron Fascia Guttering (House): Material €2,764.12, Labor €4,623.31, Disposal €612.57  ... €8,000.00
+
+Subtotal: €33,500.00
+VAT 20%: €6,700.00
+Total: €40,200.00

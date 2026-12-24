@@ -1,0 +1,19 @@
+SITE INSPECTION REPORT
+INSPECTOR: SYN-Inspector-44232
+INSPECTION DATE: 2026-08-11
+LOCATION: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+PROPERTY STATUS: Occupied. Residential dwelling. Mixed-use room noted for freelance work.
+LOSS EVENT: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously.
+WEATHER: Severe summer thunderstorm. Heavy rain. External grid surge confirmed by licensed electrician.
+DAMAGE ASSESSMENT:
+1. LG OLED65C3 Television. Location: Living Room. Main processing board and display panel instantly fried by voltage spike. Visible burn marks around HDMI ports. Screen black. Casing heat-damaged. Hardware failure only. No software loss. Condition: Destroyed.
+2. Apple MacBook Pro 14-inch. Location: Bedroom. Logic board suffered total short-circuiting. Aluminum chassis melted near MagSafe port due to extreme current flow. Keyboard non-responsive. Serial number recorded. Melted metal visible. Condition: Destroyed.
+3. Bose SoundLink Flex Speaker. Location: Master Bedroom. Driver components and internal wiring incinerated by surge. Plastic housing deformed by heat. Internal components carbonized. Condition: Heavily damaged.
+4. Solid Oak Dining Table. Location: Dining Area. Positioned near kitchen wall. Surface exhibits deep charring and warping where electrical arc jumped from faulty outlet. Wood grain blackened. Arc track visible on wood surface. Condition: Moderately damaged.
+5. High-Density Memory Foam Mattress. Location: Guest Bedroom. Corner edge singed and discolored from heat radiating off burning socket cover. Foam texture altered. Acute electrical damage only. No gradual wear. Discoloration localized to corner. Condition: Lightly damaged.
+6. Bosch Serie 6 Washing Machine. Location: Home Office. Control module and inverter board fused by overvoltage. Exterior casing intact. Internal electronics destroyed. No water leakage. Note: Device legally owned by visiting friend, not policyholder. Condition: Destroyed.
+GENERAL PROPERTY CONDITION:
+Electrical panel inspected. No signs of internal fire or arcing within main breaker box. Outlets in affected rooms show signs of overheating or scorching consistent with back-feed surge. Wiring intact in walls. No structural damage to building envelope. No water ingress from storm.
+OBSERVATIONS:
+Simultaneous failure of multiple devices. Damage pattern consistent with overvoltage event. No water intrusion damage observed. No mechanical failure. Damage restricted to electronics and specific household contents. Inspection confirms physical damage matches reported surge event.
+END OF REPORT.

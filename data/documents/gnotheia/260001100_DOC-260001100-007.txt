@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-08-17 | Event Date: 2026-08-17
+Location: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Primary Monitoring Station: STN-SYN-03-17
+METEOROLOGICAL ASSESSMENT:
+During the late afternoon hours, a severe convective thunderstorm cell impacted the designated coordinates. Synoptic data recorded an ambient temperature of 28.4°C, cumulative precipitation of 46.8 mm, and peak wind gusts reaching 84 km/h. High-frequency electrical monitoring detected 22 cloud-to-ground lightning strikes within a 500-meter radius of the site. One primary discharge event registered a peak return-stroke current of 142 kA, with electromagnetic field readings confirming a direct atmospheric electrical impact at the specified location. Convective instability indices exceeded critical thresholds for severe storm development.
+SEVERITY CLASSIFICATION: Level 4 – Severe Thunderstorm with High-Energy Direct Electrical Discharge.
+Data validated via NHMI Automated Synoptic Network.

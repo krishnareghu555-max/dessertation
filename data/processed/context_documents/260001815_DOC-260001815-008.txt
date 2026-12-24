@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2025-12-19-SYN08-042
+Date of Issue: 2025-12-19
+Reporting Authority: NHMI Regional Synoptic Office, SYN-City-08
+SUBJECT: SEVERE WINTER STORM AND ACUTE SNOW/ICE ACCUMULATION EVENT
+REFERENCE LOCATION:
+18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+MONITORING STATION:
+SYN-City-08 Primary Synoptic Station (Station ID: SYN08-PRIM)
+Coordinates: 48.5N, 18.2E (Local Microclimate Zone 4)
+EVENT CLASSIFICATION:
+Category 4 – Extreme Winter Weather Hazard (Heavy Wet Snowfall with Rapid Glaze Ice Formation)
+METEOROLOGICAL SUMMARY:
+On 2025-12-19, between 03:00 and 08:00 local time, the reference location experienced a severe winter storm characterized by intense precipitation, sustained sub-zero temperatures, and rapid atmospheric cooling. A deep cold-air mass advected across the region, intersecting with a moisture-laden frontal system. This interaction produced heavy, high-density wet snowfall followed immediately by a sharp temperature drop, facilitating rapid glaze ice accretion on all exposed horizontal and vertical surfaces.
+The combination of high snow density and subsequent freezing generated critical static vertical loads on building perimeters. Meteorological modeling indicates that localized snow and ice accumulation on rooflines, eaves, and exterior architectural components exceeded standard structural tolerance thresholds for light-frame exterior elements in this microclimate zone. The rapid phase transition from liquid precipitation to solid ice significantly increased the effective weight and shear stress on attached building components.
+RECORDED METEOROLOGICAL DATA (Period: 2025-12-18 20:00 to 2025-12-19 08:00):
+- Minimum Air Temperature: -14.2°C
+- Maximum Air Temperature: -3.8°C
+- Mean Air Temperature: -8.5°C
+- Total Precipitation (Water Equivalent): 42.5 mm
+- Peak Hourly Precipitation Rate: 12.8 mm/hr (04:30–05:30)
+- Fresh Snow Depth Increase: 28 cm
+- Snow Density: 0.35 g/cm³ (Heavy Wet Snow)
+- Peak Wind Speed: 42 km/h (NW)
+- Peak Wind Gust: 58 km/h
+- Relative Humidity: 98–100%
+- Visibility: Reduced to < 200 meters during peak intensity
+- Ice Accretion Rate: > 3.5 mm/hour on exposed surfaces
+SEVERITY ASSESSMENT:
+The recorded atmospheric parameters confirm a high-risk winter weather event. The sustained sub-zero thermal profile, combined with high-intensity precipitation and moderate wind gusts, created conditions conducive to rapid, uneven snow drift and heavy ice bonding. The estimated combined load of snow and glaze ice on horizontal exterior surfaces reached approximately 35–40 kg/m². These meteorological conditions are consistent with acute structural overloading of exterior building components, including fascia, soffits, and gutter systems, due to the weight of accumulated precipitation and ice.
+CONCLUSION:
+The NHMI confirms that severe winter storm conditions occurred at the referenced coordinates on 2025-12-19. The recorded precipitation volume, snow density, temperature profile, and wind data support the occurrence of rapid ice accretion and excessive static loading on building exteriors. The event meets the criteria for a Category 4 meteorological hazard capable of generating acute physical stress on light-frame exterior architectural elements.
+Signed:
+Dr. A. Novák
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-08 Regional Office

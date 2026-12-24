@@ -1,0 +1,16 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Reference: NHMI-2026-0728-SYN07-WX
+Date of Issuance: 2026-07-28
+This document serves as the official technical record of atmospheric and surface hydrological conditions observed on 2026-07-28 within the administrative boundaries of SYN-City-07. The data presented herein pertains specifically to the micro-climatic sector encompassing the geographic coordinates corresponding to 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country. This report is limited strictly to the quantification of meteorological variables and their direct hydrological manifestations.
+Synoptic Analysis and Convective Development:
+Late afternoon telemetry indicates the rapid intensification of a localized convective system. Upper-air sounding data revealed a steep lapse rate and elevated convective available potential energy (CAPE) values exceeding 1,800 J/kg prior to storm initiation. Surface barometric pressure dropped sharply, falling from 1013 hPa to 1004 hPa within a 90-minute window, signaling the approach of a mature mesoscale convective cell.
+Precipitation Metrics:
+Automated precipitation gauges (Station ID: SYN-CITY07-PREC-04), calibrated to ISO standards for extreme rainfall measurement, recorded anomalous accumulation rates. Between 15:45 and 16:30 local time, the station logged a peak intensity of 49.5 millimeters per hour. The total hourly accumulation for the event reached 54.2 millimeters. These values significantly exceed the standard urban drainage design thresholds for this region.
+Wind Dynamics and Atmospheric Forcing:
+Concurrent anemometry (Station ID: SYN-CITY07-ANEMO-02) documented high-velocity downdrafts associated with the convective core. Sustained wind speeds averaged 18 m/s, with transient gusts peaking at 27.5 m/s. These wind events contributed to enhanced surface runoff velocity and reduced effective drainage capacity due to wind-driven ponding.
+Hydrological Response and Surface Conditions:
+Soil moisture index (SMI) readings prior to the event indicated near-saturation conditions (SMI > 0.85). The combination of antecedent moisture and extreme rainfall intensity resulted in immediate surface saturation. Hydrological monitoring confirms rapid accumulation of surface water exceeding standard infiltration rates. The measured precipitation volume and intensity are consistent with conditions capable of generating localized flash flooding and rapid inundation of subsurface utility access points.
+Severity Classification:
+Based on the aggregate measurement data, this event is classified under NHMI Protocol 7-B as a "Severe Localized Convective Event with Flash Flood Potential." The recorded atmospheric and hydrological parameters are sufficient to explain rapid water accumulation and surface inundation at the specified coordinates.
+This report contains no assessment of structural integrity, liability, or coverage applicability. It serves solely as a verified record of environmental conditions.

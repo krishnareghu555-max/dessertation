@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001265
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Heaved reinforced concrete driveway apron slabs (House): Repair: materials €1,897.09, labor €4,850.19, disposal €752.72  --> €7,500.00
+  * Subsided limestone terrace pavers (House): Repair: materials €2,807.92, labor €4,156.92, disposal €535.16  --> €7,500.00
+  * Displaced granite bluestone walkway stones (House): Repair: materials €1,729.93, labor €2,381.65, disposal €155.15  --> €4,266.73
+
+Assessed total: €19,266.73
+VAT 20%: €3,853.35
+Total assessed: €23,120.08

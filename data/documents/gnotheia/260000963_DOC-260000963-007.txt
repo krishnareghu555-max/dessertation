@@ -1,0 +1,17 @@
+Invoice No. F260000963
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Heavyweight woven cotton bath towels (set of 6) (Household contents): Material €66.32, Labor €17.12, Disposal €16.56  ... €100.00
+  - Solid wood freestanding kitchen cart (Household contents): Material €372.10, Labor €130.46, Disposal €56.78  ... €559.34
+  - Natural sisal floor mat (Household contents): Replacement item value  ... €250.00
+  - Transparent polypropylene food storage set (Household contents): Material €238.50, Labor €74.26, Disposal €48.28  ... €361.04
+  - Decorative ceramic dinner plates (hand-painted) (Household contents): Material €118.71, Labor €22.39, Disposal €8.90  ... €150.00
+
+Subtotal: €1,420.38
+VAT 20%: €284.08
+Total: €1,704.46

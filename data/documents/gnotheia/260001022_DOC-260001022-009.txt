@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001022
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Solid oak exterior back door assembly (House): Replacement item value  --> €1,400.00
+  * Tempered glass kitchen window pane (House): Replacement item value  --> €1,900.00
+  * Brass front entry door lock cylinder (House): Replacement item value  --> €760.00
+  * Painted drywall section of corridor wall (House): Replacement item value  --> €4,463.15
+  * Steel security gate latch mechanism (House): Replacement item value  --> €1,100.00
+
+Assessed total: €9,623.15
+VAT 20%: €1,924.63
+Total assessed: €11,547.78

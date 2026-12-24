@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001614
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Three-seat beige linen sofa (Household contents): Repair: materials €2,080.09, labor €336.34, disposal €633.91  --> €3,050.34
+  * Set of four solid oak dining chairs (Household contents): Replacement item value  --> €781.48
+  * Cream-colored wool hallway runner rug (Household contents): Repair: materials €194.47, labor €65.40, disposal €40.13  --> €300.00
+  * Amber-tinted glass decorative floor vase (Household contents): Replacement item value  --> €96.00
+  * Brown leather reclining armchair (Household contents): Repair: materials €1,335.23, labor €477.59, disposal €130.89  --> €1,943.71
+
+Assessed total: €6,171.53
+VAT 20%: €1,234.31
+Total assessed: €7,405.84

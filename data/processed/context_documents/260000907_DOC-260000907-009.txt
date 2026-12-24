@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-LT-2026-0713-0892
+Issuing Authority: Department of Severe Weather Monitoring
+Date of Issue: 2026-07-13
+SUBJECT: Severe Convective Storm with Direct Lightning Impact Assessment
+1. EVENT PARAMETERS AND LOCATION
+Monitoring Station ID: SYN-MET-10-KRP66
+Geographic Zone: SYN-City-10 Central Basin
+Reference Coordinates: 48.1234° N, 17.5678° E (Synthetic Grid Reference)
+Event Timestamp: 2026-07-13, 15:45 – 16:30 Local Standard Time
+Monitored Address Sector: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+2. METEOROLOGICAL CONDITIONS
+On 2026-07-13, a severe convective weather system developed across the SYN-City-10 region. The synoptic setup featured elevated convective available potential energy (CAPE) exceeding 2,800 J/kg, combined with significant low-level wind shear. Atmospheric pressure exhibited rapid instability, dropping from 1,004 hPa to 991 hPa within a 45-minute interval prior to peak storm activity.
+Primary atmospheric hazards included intense electrostatic discharge, heavy precipitation, and localized convective wind gusts. The storm cell was classified as a mature cumulonimbus system with a well-defined anvil structure and strong updraft velocities exceeding 25 m/s.
+3. INSTRUMENTAL MEASUREMENTS
+Data recorded at Station SYN-MET-10-KRP66 during the event window:
+- Mean Sea Level Pressure: 992 hPa (Minimum recorded)
+- Barometric Fall Rate: 8.2 hPa per hour (Peak instability)
+- Ambient Temperature: 31.5°C
+- Dew Point: 24.0°C
+- Relative Humidity: 78%
+- Peak Wind Gust: 94 km/h (Direction: 270°)
+- Hourly Precipitation: 42.5 mm
+- Lightning Activity Density: 142 strikes per km² per hour
+- Direct Strike Confirmation: 1 (One) cloud-to-ground discharge recorded at monitored coordinates.
+4. SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT
+Based on the National Severe Weather Scale (NSWS), this event is classified as:
+- Thunderstorm Severity: Level 4 (Severe)
+- Lightning Hazard Index: Extreme (Class 5)
+- Atmospheric Instability: High
+- Primary Hazard Vector: Direct Electrical Discharge and Convective Wind
+The meteorological data confirms a high-energy convective event characterized by a direct lightning strike impacting the specified geographic sector. The atmospheric conditions were conducive to significant thermal and electrical impact on surface structures. No regional inundation or groundwater rise was recorded at the monitoring station; the primary hydro-meteorological risk was confined to convective rainfall and direct electrical discharge.
+5. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute certifies that on 2026-07-13, severe thunderstorm conditions occurred at the referenced location. The recorded parameters, specifically the direct cloud-to-ground lightning strike and associated atmospheric instability, provide the meteorological basis for the reported localized thermal and smoke-related impacts.
+Authorized Signature:
+Dr. SYN-Meteorologist-01
+Chief of Severe Weather Operations
+National Hydrometeorological Institute (NHMI)
+SYN-Country

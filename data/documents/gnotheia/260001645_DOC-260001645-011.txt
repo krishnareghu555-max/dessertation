@@ -1,0 +1,37 @@
+SITE INSPECTION REPORT
+Inspector: SYN-Inspector-45035
+Inspection Date: 2026-09-10
+Location: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+REPORT SUMMARY
+I conducted a physical inspection of the property on 2026-09-10 to assess damage reported following the severe summer convective thunderstorm on 2026-08-27. The property was occupied at the time of the loss and remains inhabited. The inspection focused on damage to household electronic devices resulting from hail impact on the roof-mounted solar panels, subsequent water ingress, and electrical surges.
+CAUSE OF LOSS OBSERVATION
+Visual inspection confirms hail damage to the roof-mounted solar panels. The impact compromised the integrity of the solar array and adjacent roofing elements. This damage facilitated water ingress through a compromised skylight frame and triggered high-voltage surges through the home electrical network connected to the solar inverters.
+DETAILED DAMAGE ASSESSMENT
+The following specific items were inspected and found damaged consistent with the reported mechanisms:
+1. Samsung Galaxy Tab S9 FE+ 12.4-inch WiFi Tablet
+Location: Home office/studio
+Observation: Positioned horizontally on a workstation desk directly beneath the compromised skylight frame. Rainwater penetrated through the shattered glazing pane, saturating the chassis.
+Condition: The device exhibits immediate motherboard corrosion, total screen blackout, and irreversible liquidation failure.
+Assessment: Water-damaged; Destroyed.
+2. Sony WH-1000XM5 Wireless Over-Ear Headphones
+Location: Living area
+Observation: Stored upright on a shelving unit along the interior wall affected by skylight leakage. Continuous dripping of conductive rainwater entered the earcup housings.
+Condition: Catastrophic short circuit observed in the audio driver assemblies and battery regulation module.
+Assessment: Electrically damaged; Heavily damaged.
+3. LG OLED55C3 55-inch 4K Smart Television
+Location: Entertainment lounge
+Observation: Mounted on the wall opposite the damaged window zone. Sustained a high-voltage surge transmitted through the home electrical network originating from compromised external cabling near the solar inverters.
+Condition: Completely blackened organic display panel and fried power supply board.
+Assessment: Impact-damaged; Destroyed.
+4. Apple Watch Series 9 GPS + Cellular 45mm Aluminum Case
+Location: Kitchen/utility area
+Observation: Worn by the occupant during post-storm cleanup. Moisture infiltrated the sealed digital crown assembly while handling wet debris near the skylight perimeter.
+Condition: Persistent touch-screen latency, compass drift, and backlight failure.
+Assessment: Water-damaged; Moderately damaged.
+5. Bose SoundLink Flex Portable Bluetooth Speaker
+Location: Outdoor balcony
+Observation: Resting on the exterior railing immediately below the roofline. Directly struck by large hailstones dislodged from the solar array.
+Condition: Fractured rubberized outer shell; internal amplifier and battery compartment crushed.
+Assessment: Impact-damaged; Heavily damaged.
+CONCLUSION
+The physical evidence supports the assessment that damage to the listed electronic devices was caused by hail damage to the roof-mounted solar panels, leading to water ingress and electrical surges. No other sources of damage were observed.

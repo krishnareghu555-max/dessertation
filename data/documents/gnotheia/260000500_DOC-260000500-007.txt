@@ -1,0 +1,17 @@
+Invoice No. F260000500
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-02-24
+Due Date: 2026-03-10
+
+Items:
+  - Blue Velvet Chesterfield Sofa (Household contents): Material €1,961.92, Labor €586.69, Disposal €142.14  ... €2,690.75
+  - Hand-Knotted Persian Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Free-Standing Bookcase (Household contents): Material €1,049.85, Labor €228.31, Disposal €212.50  ... €1,490.66
+  - Natural Linen Bedroom Curtain Panels (Household contents): Replacement item value  ... €350.00
+  - Set of Three Glazed Ceramic Vases (Household contents): Replacement item value  ... €6,731.47
+
+Subtotal: €11,612.88
+VAT 20%: €2,322.58
+Total: €13,935.46

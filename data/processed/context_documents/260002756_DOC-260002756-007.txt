@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-56
+- Policy ID: PZ-PHI-500000057
+- Claim ID: 260002756
+- Date of loss: 2026-08-04
+- Date reported: 2026-08-06
+- Risk: Direct lightning strike
+- Cause of loss: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Loss summary: Damage to Household contents
+- Damage description: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Contact address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+- Contact phone: SYN-Phone+884 59 000059
+- Contact IBAN: VLT00 0000 0000 0000 0000 60
+Damaged items
+- Solid mahogany dining sideboard (Household contents / Direct lightning strike): REPAIR  Estimated cost: €1800
+- Heavy wool area rug (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €250
+- Velvet-upholstered wingback armchair (Household contents / Direct lightning strike): REPAIR  Estimated cost: €1500
+- Decorative ceramic floor vases (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €8000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-4 SYN-Family-56, submitting claim 260002756 under policy PZ-PHI-500000057. On Wednesday, August 4, 2026, a severe summer thunderstorm struck my home at 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country. The lightning conductor system failed causing the strike to damage the building instead of being safely grounded. This directly destroyed my household contents: the solid mahogany sideboard in the dining room is burned, the heavy wool rug in the hallway is destroyed, the velvet wingback chair in the living room is heat-damaged, and the ceramic vases in the foyer are broken. I immediately disconnected power and secured the property. I declare these items are owned by me, the home is private residential, there were no risk changes or unoccupancy, immediate mitigation was taken, and I allow full inspection.

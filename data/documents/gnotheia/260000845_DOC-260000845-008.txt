@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-45
+- Policy ID: PZ-PHI-000000046
+- Claim ID: 260000845
+- Date of loss: 2026-08-12
+- Date reported: 2026-08-13
+- Risk: Vandalism
+- Cause of loss: Third-party negligence causing construction dust contamination of property
+- Loss summary: Damage to Household contents
+- Damage description: Third-party negligence causing construction dust contamination of property
+- Contact address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+- Contact phone: SYN-Phone+884 48 000048
+- Contact IBAN: VLT00 0000 0000 0000 0000 49
+Damaged items
+- Three-seater woven fabric sofa (Household contents / Vandalism): REPAIR  Estimated cost: €3100
+- Hand-woven wool area rug (Household contents / Vandalism): REPLACEMENT  Estimated cost: €300
+- Solid oak dining table (Household contents / Vandalism): REPAIR  Estimated cost: €1800
+- Cotton blackout curtain pair (Household contents / Vandalism): REPLACEMENT  Estimated cost: €250
+- Wooden storage cabinet (Household contents / Vandalism): REPAIR  Estimated cost: €1500
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Cleaned up the damaged area where possible; Secured the damaged surfaces against weather; Reported the vandalism to the police
+Claimant narrative
+I am submitting a claim for vandalism that occurred on the evening of August 12, 2026, at my home at 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country. While I was present, intruders forced entry through the basement window and maliciously damaged my household contents. In the living room, my woven sofa was slashed and covered in red spray paint, and the blackout curtains were torn and stained. The hand-woven rug in the hallway was cut and defaced with graffiti. Furthermore, the solid oak dining table in the dining room was heavily scratched and chipped, and the wooden storage cabinet in my bedroom was broken and dented. I have reported the incident to the police and secured the affected areas.

@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-41
+- Policy ID: PZ-PBI-000000042
+- Claim ID: 260000541
+- Date of loss: 2026-07-30
+- Date reported: 2026-08-01
+- Risk: Direct lightning strike
+- Cause of loss: Direct lightning strike caused structural damage to the roof and chimney
+- Loss summary: Damage to House
+- Damage description: Direct lightning strike caused structural damage to the roof and chimney
+- Contact address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+- Contact phone: SYN-Phone+884 44 000044
+- Contact IBAN: VLT00 0000 0000 0000 0000 45
+Damaged items
+- Clay Pantile Roofing Section (House / Direct lightning strike): REPLACEMENT  Estimated cost: €6000
+- Brick Chimney Stack (House / Direct lightning strike): REPAIR  Estimated cost: €4500
+- Galvanized Steel Valley Flashing (House / Direct lightning strike): REPLACEMENT  Estimated cost: €4800
+- Main Electrical Consumer Unit (House / Direct lightning strike): REPLACEMENT  Estimated cost: €850
+- Plasterboard Suspended Ceiling Panel (House / Direct lightning strike): REPAIR  Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-15 SYN-Family-41, and I am submitting this claim under policy number PZ-PBI-000000042 for incident reference 260000541. The loss occurred at my residence located at 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country. I am reachable at SYN-Phone+884 44 000044, and my banking details for settlement are IBAN VLT00 0000 0000 0000 0000 45.
+On the afternoon of Thursday, July 30, 2026, a severe summer thunderstorm developed rapidly over our region. While I was at home, a direct lightning bolt struck the rear slope of my roof, specifically targeting the area adjacent to the chimney structure. The impact was immediate and devastating. The extreme thermal shock and mechanical force completely shattered a cluster of clay pantiles directly beneath the point of impact, leaving the masonry disintegrated into fragments. The adjacent brick chimney stack suffered deep longitudinal cracks and significant spalling of the cementitious mortar joints along the upper two meters where the lightning current traveled vertically through the structure.
+The violent discharge also tore and buckled the galvanized steel valley flashing that connects the main roof plane to the side dormer extension. Due to the sudden structural breach in the roofing materials, heavy rainfall poured directly into the interior, causing extensive dark water staining and downward sagging to the plasterboard suspended ceiling panel installed in the room below. Furthermore, the instantaneous overvoltage surge propagated through the fixed wiring system and destroyed the main electrical consumer unit mounted in the utility cupboard, leaving the internal copper busbars and circuit breaker modules carbonized and melted.
+I took immediate mitigating action by disconnecting the affected electrical equipment from the power supply to prevent further hazards. I promptly arranged for a professional assessment of the damage by an emergency roofing contractor and a licensed electrician, who verified the direct strike mechanics and confirmed the absence of any pre-existing faults. I formally reported this incident on August 1, 2026.
+DECLARATIONS
+I confirm the following regarding this claim:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

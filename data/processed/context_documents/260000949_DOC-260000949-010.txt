@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000949
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Solid oak dining chair (Household contents): Repair: materials €436.09, labor €161.31, disposal €82.19  --> €679.59
+  * Heavy wool area rug (Household contents): Replacement item value  --> €343.00
+  * Upholstered fabric sofa (Household contents): Repair: materials €972.95, labor €151.97, disposal €33.79  --> €1,158.71
+  * Hardbound encyclopedia set (Household contents): Repair: materials €115.04, labor €38.05, disposal €2.68  --> €155.77
+  * Glass display cabinet (Household contents): Replacement item value  --> €90.00
+
+Assessed total: €2,427.07
+VAT 20%: €485.41
+Total assessed: €2,912.48

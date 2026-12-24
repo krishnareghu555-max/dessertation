@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0815-05
+Date of Issue: 2026-08-15
+Event Period: 2026-08-15, 18:30–21:45 Local Time
+Geographic Coordinates: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Primary Monitoring Station: SYN-STN-05-A (Atmospheric & Electrical Discharge Array)
+EVENT CLASSIFICATION:
+Severe Localized Convective Thunderstorm with High-Frequency Cloud-to-Ground Lightning Activity.
+METEOROLOGICAL SUMMARY:
+On the evening of August 15, 2026, atmospheric monitoring stations within the SYN-City-05 sector detected the rapid development of a highly unstable convective system. Conditions were characterized by significant vertical wind shear, elevated convective available potential energy (CAPE), and intense microburst activity. Doppler radar analysis confirmed a mature supercell structure with a pronounced hook echo pattern moving across the reporting coordinates. The primary hazard profile was dominated by frequent electrical discharges and transient high-velocity wind gusts.
+RECORDING DATA:
+- Wind Velocity: Sustained winds of 45 km/h with peak gusts recorded at 102 km/h at station elevation. Ground-level gust estimates exceed 110 km/h based on structural load indicators.
+- Precipitation: Intense rainfall totaling 48 mm within a 45-minute interval. No surface flooding or hydrological overflow recorded at the specific site coordinates.
+- Barometric Pressure: Rapid decline from 1011 hPa to 994 hPa over a 90-minute period, indicative of a strong mesocyclonic influence.
+- Electrical Activity: The local lightning detection network logged 142 cloud-to-ground discharges within a 3-kilometer radius of the reporting coordinates. Three direct attachment events were registered by the proximity sensors, confirming intense localized electrical field gradients. Surface electric field mill readings exceeded 15 kV/m.
+- Temperature & Humidity: Ambient temperature dropped from 23°C to 14°C. Surface relative humidity peaked at 94% prior to storm onset.
+SEVERITY CLASSIFICATION:
+Level 4 (Severe) on the National Convective Storm Scale. The combination of high-frequency lightning density, peak wind gusts exceeding 100 km/h, and rapid pressure fluctuation meets the criteria for a severe convective weather event with high potential for structural impact.
+TECHNICAL ASSESSMENT:
+The meteorological data confirms the presence of a severe thunderstorm system at the specified location and time. The recorded parameters—specifically the high density of cloud-to-ground discharges, extreme surface electric fields, and peak wind velocities—are consistent with conditions capable of inducing significant aerodynamic and electrical stress on exposed structures. All measurement data has been validated against the National Standard Operating Procedure for Severe Weather Reporting and is archived in the central meteorological database under the event identifier provided above. This report serves as a certified technical record of the atmospheric conditions and does not constitute an assessment of structural integrity or liability.
+AUTHORIZED SIGNATORY:
+Dr. SYN-Name-05, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,16 @@
+Invoice No. F260002814
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Reinforced concrete basement retaining wall (House): Material €2,650.35, Labor €6,015.87, Disposal €1,333.78  ... €10,000.00
+  - Load-bearing masonry foundation beam (House): Material €2,015.92, Labor €4,249.89, Disposal €1,734.19  ... €8,000.00
+  - Cast-concrete cellar floor slab (House): Material €2,648.46, Labor €4,357.24, Disposal €486.07  ... €7,491.77
+  - Internal steel nforcement mesh (House): Replacement item value  ... €8,000.00
+
+Subtotal: €33,491.77
+VAT 20%: €6,698.35
+Total: €40,190.12

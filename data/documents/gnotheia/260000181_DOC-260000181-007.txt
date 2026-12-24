@@ -1,0 +1,17 @@
+Invoice No. F260000181
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Solid Oak Dining Table (Household contents): Replacement item value  ... €2,982.77
+  - Wool Weave Area Rug (Household contents): Replacement item value  ... €350.00
+  - Linen Upholstered Armchair (Household contents): Material €1,317.13, Labor €262.24, Disposal €282.58  ... €1,861.95
+  - Cotton Quilt Set (Household contents): Material €303.21, Labor €124.30, Disposal €68.59  ... €496.10
+  - Ceramic Planters (Household contents): Replacement item value  ... €298.63
+
+Subtotal: €5,989.45
+VAT 20%: €1,197.89
+Total: €7,187.34

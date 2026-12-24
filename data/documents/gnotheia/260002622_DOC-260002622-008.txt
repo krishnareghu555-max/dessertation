@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-22
+- Policy ID: PZ-PBI-000000023
+- Claim ID: 260002622
+- Date of loss: 2026-08-30
+- Date reported: 2026-08-31
+- Risk: Storm
+- Cause of loss: Damage from high winds to household contents
+- Loss summary: Damage to House
+- Damage description: Damage from high winds to household contents
+- Contact address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+- Contact phone: SYN-Phone+884 25 000025
+- Contact IBAN: VLT00 0000 0000 0000 0000 26
+Damaged items
+- Clay interlocking ridge tiles (House / Storm): REPAIR  Estimated cost: €4500
+- Painted softwood fascia boards (House / Storm): REPLACEMENT  Estimated cost: €7000
+- White uPVC double-glazed sash window unit (House / Storm): REPLACEMENT  Estimated cost: €1700
+- Aluminum sectional gutter run (House / Storm): REPAIR  Estimated cost: €6000
+- Terracotta chimney pot cap assembly (House / Storm): REPLACEMENT  Estimated cost: €9500
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage; Cleared dangerous debris from the affected area; Secured the property against further damage
+Claimant narrative
+Claimant: SYN-Given-22 SYN-Family-22
+Policy ID: PZ-PBI-000000023 | Claim ID: 260002622 | Date of Loss: 2026-08-30
+Contact: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country | SYN-Phone+884 25 000025 | VLT00 0000 0000 0000 0000 26
+Loss Description:
+On 2026-08-30, extreme summer winds damaged my home. Forty-five clay ridge tiles displaced onto the courtyard. A four-meter east-facing softwood fascia tore away. A master bedroom uPVC sash window pane shattered from wind-driven debris. A six-meter rear kitchen aluminum gutter detached and buckled. The main chimney’s terracotta pot cap dislodged and fractured. I immediately covered exposed areas, cleared debris, and secured the property.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

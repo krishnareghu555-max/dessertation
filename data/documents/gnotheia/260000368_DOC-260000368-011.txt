@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000368
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Red clay ridge tiles (chimney cap) (House): Replacement item value  --> €7,680.00
+  * Timber roof rafters (attic structure) (House): Repair: materials €5,702.94, labor €11,870.45, disposal €1,926.61  --> €19,500.00
+  * External brickwork (rear gable) (House): Repair: materials €2,526.32, labor €4,647.44, disposal €326.24  --> €7,500.00
+  * Copper guttering (north elevation) (House): Repair: materials €1,759.12, labor €4,555.93, disposal €1,364.95  --> €7,680.00
+  * Plasterboard ceiling lining (hallway) (House): Repair: materials €1,917.92, labor €4,149.54, disposal €618.36  --> €6,685.82
+
+Assessed total: €49,045.82
+VAT 20%: €9,809.16
+Total assessed: €58,854.98

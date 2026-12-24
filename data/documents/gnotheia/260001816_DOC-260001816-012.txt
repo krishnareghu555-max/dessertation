@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001816
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Solid timber front door with glazed panels (House): Replacement item value  --> €1,400.00
+  * Exterior brickwork facade paneling (House): Repair: materials €2,949.66, labor €4,700.90, disposal €1,849.44  --> €9,500.00
+  * Timber roof trusses and rafters (House): Replacement item value  --> €19,500.00
+  * Composite uPVC double-glazed window unit (House): Replacement item value  --> €1,880.00
+  * Plasterboard internal partition wall (House): Repair: materials €3,114.08, labor €4,844.96, disposal €1,540.96  --> €9,500.00
+  * Copper guttering and downspout assembly (House): Repair: materials €2,624.21, labor €3,792.14, disposal €1,023.65  --> €7,440.00
+
+Assessed total: €49,220.00
+VAT 20%: €9,844.00
+Total assessed: €59,064.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001394
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Load-bearing masonry partition wall (Flat): Replacement item value  --> €5,500.00
+  * UPVC double-glazed front entrance door assembly (Flat): Replacement item value  --> €760.00
+  * Suspended acoustic tile ceiling grid system (Flat): Repair: materials €1,634.09, labor €3,334.30, disposal €531.61  --> €5,500.00
+  * Engineered wood floor screed layer (Flat): Repair: materials €2,832.18, labor €3,366.55, disposal €1,301.27  --> €7,500.00
+  * Cast iron vertical drainage stack pipe (Flat): Repair: materials €79.68, labor €154.72, disposal €38.60  --> €273.00
+  * Timber internal doorframe casing (Flat): Repair: materials €1,371.01, labor €2,387.12, disposal €941.87  --> €4,700.00
+
+Assessed total: €24,233.00
+VAT 20%: €4,846.60
+Total assessed: €29,079.60

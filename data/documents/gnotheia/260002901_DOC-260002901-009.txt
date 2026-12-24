@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-01-23
+REFERENCE: NHMI/SYN/2026-0123-04
+STATION ID: SYN-MET-04-KRP (Primary Monitoring Node)
+LOCATION: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+SEVERITY CLASSIFICATION: EXTREME ACCUMULATION EVENT (CLASS IV)
+EXECUTIVE SUMMARY:
+This document records the official atmospheric and hydro-meteorological conditions observed at the specified coordinates on 23 January 2026. Instrumental data confirms a localized, high-intensity precipitation event characterized by rapid solid precipitation accumulation and sustained sub-freezing thermal profiles. The recorded metrics are consistent with environmental conditions capable of generating significant static surface loads on exposed horizontal planes, followed by localized thermal instability conducive to phase transition and water infiltration into underlying enclosed spaces.
+METEOROLOGICAL OBSERVATIONS:
+Thermal Profile:
+Ambient air temperatures remained persistently below the freezing threshold throughout the event window.
+Minimum recorded temperature: -8.2°C.
+Maximum recorded temperature: -2.1°C.
+Mean daily temperature: -5.0°C.
+Surface radiative cooling was pronounced during early morning hours, maintaining a stable thermal gradient.
+Precipitation & Accumulation Metrics:
+Total liquid water equivalent (LWE) precipitation measured: 48.5 mm over a 5-hour period (02:00–07:00 local time).
+Precipitation type: 100% solid crystalline (snow).
+Average snowfall intensity peaked at 9.2 mm/hour.
+Fresh snow depth at ground level reached 62 cm.
+Measured snow density: 245 kg/m³.
+Calculated static surface load: approximately 1,520 Pascals (Pa).
+Wind & Atmospheric Conditions:
+Wind speed averaged 3.5 km/h from the northeast. Low wind velocity facilitated uninterrupted vertical accumulation without significant wind-drift redistribution. Atmospheric pressure remained stable at 1022 hPa, indicating a stationary high-pressure system.
+HYDROLOGICAL & ENVIRONMENTAL ASSESSMENT:
+The recorded thermal gradient and precipitation metrics confirm conditions highly favorable for rapid mass accumulation on unheated horizontal surfaces. Subsequent localized temperature fluctuations near the dew point created conditions where partial phase transition (solid to liquid) could occur at interface boundaries, leading to water ingress into adjacent enclosed areas.
+Official monitoring confirms no indicators of subsurface water table rise, groundwater inundation, or fluvial flooding were present. The event is classified strictly as an atmospheric precipitation and static load anomaly.
+CERTIFICATION:
+This report reflects official instrument readings from Station SYN-MET-04-KRP. Data is certified for technical and environmental verification purposes only.
+END OF REPORT

@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-07
+Station ID: NHMI-SYN-04-LT
+Location: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Event Window: 2026-07-07, 13:00–16:00 Local Time
+Synoptic Analysis: A severe convective system impacted the specified coordinates. Automated stations recorded peak gusts of 88 km/h and cumulative precipitation of 42 mm. Barometric pressure declined rapidly from 1012 hPa to 998 hPa, while relative humidity reached 94%. Lightning detection networks logged 1,240 cloud-to-ground discharges within a 5-km radius, with a peak density of 18 strikes per square kilometer per hour at 14:32. Electrical field intensity exceeded 15 kV/m, indicating a high-probability environment for direct cloud-to-ground discharge.
+Severity Classification: Severe Thunderstorm (Level 3) / High Lightning Hazard.
+End of Report.

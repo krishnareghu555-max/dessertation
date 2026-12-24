@@ -1,0 +1,17 @@
+Invoice No. F260002674
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Clay roof tiles (rear slope) (House): Replacement item value  ... €20,000.00
+  - Timber roof rafters (House): Material €7,134.85, Labor €11,520.35, Disposal €1,344.80  ... €20,000.00
+  - Brickwork wall (side elevation) (House): Material €3,129.80, Labor €5,897.17, Disposal €973.03  ... €10,000.00
+  - uPVC window frame (ground floor rear) (House): Material €502.68, Labor €1,191.73, Disposal €305.59  ... €2,000.00
+  - Wooden fascia board (rear eaves) (House): Replacement item value  ... €8,000.00
+
+Subtotal: €60,000.00
+VAT 20%: €12,000.00
+Total: €72,000.00

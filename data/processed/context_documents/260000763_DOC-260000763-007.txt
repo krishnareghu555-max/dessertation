@@ -1,0 +1,17 @@
+Invoice No. F260000763
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Terracotta ridge tiling assembly surrounding antenna base (House): Replacement item value  ... €8,000.00
+  - Main consumer unit distribution board housing (House): Material €520.16, Labor €772.79, Disposal €207.05  ... €1,500.00
+  - Copper earthing conductor cable run (House): Replacement item value  ... €8,000.00
+  - Reconstituted stone cladding panel adjacent to strike vector (House): Material €497.91, Labor €778.65, Disposal €223.44  ... €1,500.00
+  - PVCu fascias and soffits at roof perimeter (House): Material €1,125.78, Labor €2,687.06, Disposal €928.12  ... €4,740.96
+
+Subtotal: €23,740.96
+VAT 20%: €4,748.19
+Total: €28,489.15

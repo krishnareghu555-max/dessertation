@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-04-SYN03-AFT
+Date of Issuance: 2026-08-04
+Subject: Convective Precipitation Event and Resultant Surface Flooding
+Location: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Monitoring Station: NHMI-SYN03-AFT (Automated Synoptic Network)
+EXECUTIVE SUMMARY
+This report documents the meteorological and hydrological conditions recorded on 2026-08-04 between 13:45 and 16:30 local time, which directly precipitated significant surface flooding at the designated location. Data confirms a high-intensity convective thunderstorm complex characterized by extreme localized rainfall, rapid surface runoff generation, and subsequent watercourse overflow.
+METEOROLOGICAL OBSERVATIONS
+At 13:45, atmospheric pressure at the monitoring station dropped sharply to 992 hPa, indicating the onset of an unstable convective cell. Between 14:00 and 16:00, the station recorded cumulative precipitation of 44.2 millimeters. Peak rainfall intensity reached 22.5 millimeters per hour at 14:32. Concurrently, wind speeds averaged 35 km/h, with peak gusts recorded at 68 km/h from the south-southwest quadrant. Relative humidity remained at saturation (100%) throughout the event window. These parameters exceed the regional threshold for severe convective activity by a factor of 1.4.
+HYDROLOGICAL ANALYSIS
+The intense precipitation rate exceeded the infiltration capacity of the local soil matrix, resulting in immediate surface runoff generation. Hydrological sensors indicate that the adjacent natural watercourse experienced a rapid discharge increase. Water levels rose by 1.2 meters within a 90-minute period, surpassing the bankfull stage by 0.85 meters at 15:15. This overflow generated uncontrolled sheet flow and concentrated channelized flooding extending into the surrounding low-lying topography.
+Field measurements confirm that the flooding mechanism was driven by surface water inundation originating from the overflowing watercourse. The hydrodynamic pressure associated with the floodwaters resulted in significant hydrostatic loading against perimeter structures. The event is classified as a pluvial-fluvial flood interaction, where rainfall-induced runoff directly caused watercourse failure and subsequent property inundation.
+SEVERITY CLASSIFICATION
+Based on the recorded precipitation intensity, duration, and resultant hydrological impact, this event is classified as SEVERE (Class III) under the NHMI Convective Storm Severity Index. The combination of extreme rainfall rates and rapid watercourse response created conditions consistent with significant inundation risk.
+CONCLUSION
+The meteorological and hydrological data conclusively establish that the conditions at the specified location on 2026-08-04 were caused by a severe convective thunderstorm producing intense localized rainfall, followed by rapid runoff and watercourse overflow. The physical mechanism of loss was direct surface flooding and hydrostatic pressure exertion from the overflowing watercourse.
+END OF REPORT

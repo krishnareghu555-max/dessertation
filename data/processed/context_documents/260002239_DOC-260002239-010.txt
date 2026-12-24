@@ -1,0 +1,44 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC HAZARD REPORT
+Report Reference: NHMI-2026-0819-CONV-0042-SYN
+Date of Issuance: 2026-08-19
+Reporting Authority: Department of Convective Hazards and Electrical Meteorology
+Classification: OFFICIAL TECHNICAL ASSESSMENT
+SUBJECT: Severe Convective Storm and High-Intensity Lightning Activity Assessment
+REPORTING COORDINATES: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+EVENT TIMEFRAME: 2026-08-19, 14:30 – 17:45 Local Standard Time
+1.0 SYNOPSIS AND EVENT CLASSIFICATION
+On 19 August 2026, a rapidly intensifying mesoscale convective system developed over the central basin of SYN-Country. The system exhibited characteristics consistent with a severe multicellular thunderstorm complex. The primary hazard profile was dominated by extreme electrical discharge activity, accompanied by localized gust fronts and heavy precipitation. This report details the meteorological parameters recorded by the NHMI monitoring network in the vicinity of the subject coordinates during the event window.
+2.0 METEOROLOGICAL STATION DATA AND OBSERVATIONS
+Primary Reference Station: NHMI-SYN02-CENTRAL (Grid Sector 4)
+Secondary Reference Station: NHMI-SYN02-NORTHERN ARRAY
+Data Quality Status: Validated (Automated Quality Control Level 1 Passed)
+Atmospheric Pressure:
+A rapid barometric depression was recorded preceding the storm front arrival. Pressure decreased from 1013.2 hPa to 1008.4 hPa within a 45-minute interval, indicating strong upward vertical motion and convective instability.
+Wind Dynamics:
+Peak sustained winds reached 18.5 m/s. Maximum gust velocities were recorded at 27.8 m/s (Beaufort Scale Force 10) at 15:42 Local Time. Gust fronts were associated with the leading edge of the cold pool outflow from the convective core.
+Precipitation Metrics:
+Total accumulated rainfall at the primary station was 44.2 mm over a 90-minute duration. Peak intensity reached 18.5 mm/hour between 15:10 and 15:40. Raindrop size distribution analysis indicated a high concentration of large-diameter drops, consistent with strong updrafts within a mature thunderstorm cell.
+Thermodynamic Parameters:
+Ambient temperature dropped sharply from 29.4°C to 21.1°C following the passage of the gust front. Relative humidity spiked to 96% prior to precipitation onset. The Lifted Condensation Level (LCL) was observed at 650 meters, facilitating rapid cloud base development.
+3.0 LIGHTNING AND ELECTRICAL ACTIVITY ANALYSIS
+The defining characteristic of this event was the exceptional density and intensity of lightning discharges. Data was aggregated from the NHMI Lightning Mapping Array (LMA) and ground-based stroke counters.
+Flash Density:
+Peak cloud-to-ground (CG) flash density reached 18.4 flashes per square kilometer per 10 minutes within a 3-kilometer radius of the reporting coordinates. This exceeds the national average for severe convective events by a factor of 2.3.
+Strike Proximity and Current Magnitude:
+A total of 127 cloud-to-ground strikes were registered within a 5-kilometer perimeter of the subject location. The NHMI LMA detected three direct or near-direct strikes (distance < 200 meters) with estimated peak currents ranging from 35 kA to 48 kA. These current magnitudes are sufficient to induce significant electromagnetic transients in low-voltage distribution networks.
+Electromagnetic Field Intensity:
+Calculated peak electric field strength at ground level reached 12.5 kV/m during the period of highest discharge frequency. This intensity level is recognized as capable of inducing overvoltage surges in unshielded electrical infrastructure and connected electronic loads through capacitive and inductive coupling.
+4.0 SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT
+Based on the aggregated observational data, the NHMI classifies this event under the following hazard indices:
+Convective Severity Index (CSI): Level 4 (High)
+Lightning Hazard Rating: Extreme (L4)
+Electrical Surge Potential: High
+The combination of high-peak-current lightning discharges in close proximity to the reporting coordinates, coupled with rapid atmospheric pressure changes and intense electromagnetic field fluctuations, confirms the presence of severe electrical storm conditions. These meteorological parameters are technically consistent with the generation of high-magnitude overvoltage transients within localized electrical distribution systems.
+5.0 OFFICIAL CERTIFICATION
+This document certifies that, on 19 August 2026, between 14:30 and 17:45 Local Time, the area encompassing 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country was subjected to a severe convective thunderstorm event characterized by extreme lightning activity and high-intensity electrical discharge. The recorded meteorological data confirms conditions conducive to lightning-induced electrical surges and overvoltage phenomena in the immediate vicinity.
+Authorized by:
+Dr. J. Novák
+Senior Meteorologist, Convective Hazards Division
+National Hydrometeorological Institute (NHMI)
+Official Digital Seal: NHMI-AUTH-2026-0819-0042

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001040
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * White glossy ceramic wall tiles (30x60cm) (Flat): Replacement item value  --> €5,640.00
+  * 12mm suspended gypsum board ceiling panels (Flat): Replacement item value  --> €1,395.00
+  * Solid wood internal door frame (Flat): Repair: materials €303.13, labor €387.82, disposal €59.05  --> €750.00
+  * Rigid copper hot water supply pipe (Flat): Replacement item value  --> €300.00
+  * Plastered masonry partition wall section (Flat): Repair: materials €1,583.26, labor €3,122.03, disposal €794.71  --> €5,500.00
+
+Assessed total: €13,585.00
+VAT 20%: €2,717.00
+Total assessed: €16,302.00

@@ -1,0 +1,15 @@
+Damage Calculation No. KS260002766
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * External Load-Bearing Masonry Wall Section (House): Repair: materials €3,789.93, labor €5,332.74, disposal €377.33  --> €9,500.00
+  * Fixed Double-Glazed Casement Window Assembly (House): Replacement item value  --> €1,900.00
+  * Roof Covering System (Clay Tiles) (House): Repair: materials €3,383.33, labor €11,741.50, disposal €2,675.17  --> €17,800.00
+
+Assessed total: €29,200.00
+VAT 20%: €5,840.00
+Total assessed: €35,040.00

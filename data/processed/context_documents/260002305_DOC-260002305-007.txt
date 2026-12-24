@@ -1,0 +1,17 @@
+Invoice No. F260002305
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Hand-woven wool area rug (Household contents): Material €238.74, Labor €77.89, Disposal €33.37  ... €350.00
+  - Upholstered linen reading chair (Household contents): Material €575.12, Labor €94.93, Disposal €84.01  ... €754.06
+  - Solid oak display cabinet (Household contents): Material €1,127.44, Labor €252.38, Disposal €197.84  ... €1,577.66
+  - Printed cotton curtain panels (Household contents): Material €261.63, Labor €71.43, Disposal €16.94  ... €350.00
+  - Decorative ceramic floor vase (Household contents): Replacement item value  ... €12,421.36
+
+Subtotal: €15,453.08
+VAT 20%: €3,090.62
+Total: €18,543.70

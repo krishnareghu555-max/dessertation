@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-19
+Reference ID: NHMI-CONV-2026-0819-KRP00-02
+1. EVENT IDENTIFICATION
+Date of Occurrence: 2026-08-19
+Primary Observation Window: 15:30 – 18:45 Local Standard Time (LST)
+Geographic Focal Point: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with High-Frequency Cloud-to-Ground Lightning
+2. METEOROLOGICAL OBSERVATIONS
+Primary Monitoring Station: SYN-MS-02-KRP (Located 1.2 km NW of focal point)
+Secondary Reference Station: SYN-MS-04-NET (Located 4.5 km SE of focal point)
+Peak intensity parameters recorded at 16:42 LST by Station SYN-MS-02-KRP:
+- Wind Speed: Sustained 14.2 m/s; Maximum Gust 24.8 m/s (Beaufort Scale Force 8)
+- Precipitation: Instantaneous rate 42.5 mm/hr; Cumulative 3-hour total 68.4 mm
+- Atmospheric Pressure: Minimum 998.2 hPa
+- Temperature: 24.5°C
+- Relative Humidity: 94%
+- Atmospheric Instability: Convective Available Potential Energy (CAPE) measured at 2,850 J/kg prior to initiation. Vertical wind shear (0-6 km) exceeded 25 knots.
+3. LIGHTNING ACTIVITY DATA
+Automated Lightning Detection Network (ALDN) Analysis:
+The ALDN system, utilizing magnetic direction finding and time of arrival algorithms, logged 147 distinct cloud-to-ground (CG) strikes within a 5-kilometer radius of the focal coordinates between 15:30 and 17:15 LST.
+- Strike Density: Peak density reached 22.4 strikes per square kilometer per hour.
+- Current Amplitude: Measured return stroke currents ranged between 15 kA and 45 kA. Two discrete events exceeded 60 kA amplitude.
+- Proximity Analysis: Three direct strikes were geolocated within 800 meters of the focal address coordinates. The temporal distribution indicates a highly active, mature multicell thunderstorm complex.
+4. HYDROLOGICAL CONTEXT
+Antecedent soil moisture conditions were classified as Category 3 (High Saturation) prior to the event. Rapid precipitation intensity exceeded local infiltration capacity, resulting in localized surface runoff. No fluvial flooding, riverine overflow, or groundwater inundation was recorded at the focal coordinates during the observation window.
+5. SEVERITY CLASSIFICATION
+Based on the National Storm Severity Index (NSSI), the event at the specified coordinates is classified as Level 4 (Severe). The recorded parameters for wind loading, precipitation intensity, and atmospheric electrical discharge align with criteria for high-intensity convective activity capable of generating significant transient overvoltage effects and structural environmental stress.
+6. CERTIFICATION
+This report certifies the occurrence of the described meteorological event based on instrumented station data and automated detection networks. The data is provided for technical and meteorological reference regarding atmospheric conditions on the stated date.
+Authorized By:
+Dr. SYN-Name-01
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

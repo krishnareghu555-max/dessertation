@@ -1,0 +1,10 @@
+Site Inspection Report
+Inspector: SYN-Inspector-43969
+Inspection Date: 2026-08-19
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+This report documents the physical condition and damage assessment conducted at the insured residence. Upon arrival, the property was confirmed to be an occupied private dwelling where the claimant was present. The exterior of the building showed no signs of direct lightning impact, suggesting the surge originated via the utility grid connection. The inspection focuses on damage sustained during a severe summer thunderstorm on 2026-08-10. Physical evidence indicates a high-voltage lightning strike caused a catastrophic overvoltage surge through the local power grid, which propagated into the dwelling’s electrical outlets and damaged connected electronic devices.
+In the living room, the Sony Bravia XR-55A95K 55-inch OLED Smart TV was inspected. The unit exhibits surge damage where the main processing board and HDMI input circuits are completely fused. The device is assessed as destroyed. Additionally, the TP-Link Archer AX73 Wi-Fi 6 Router mounted on a shelf in this room shows melted internal switching components and a destroyed power supply unit.
+In the home office, the Apple MacBook Pro M3 14-inch Laptop positioned on the desk was examined. The logic board is short-circuited and the power delivery unit is melted, consistent with a sudden grid voltage spike. The laptop is assessed as heavily damaged.
+In the bedroom, the Microsoft Xbox Series X resting on the nightstand was evaluated. The internal battery management system and charging controller are permanently fried by the surge, resulting in a destroyed condition.
+In the master bedroom, the Samsung Galaxy S24 Ultra Smartphone found on the bedside table was inspected. The motherboard and power IC were destroyed when the surge traveled through the wall outlet charger. The smartphone is assessed as destroyed.
+The damage pattern is consistent across all inspected items, indicating a single electrical surge event. No evidence of other damage mechanisms or unrelated losses was observed.

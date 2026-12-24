@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000897
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Triple-glazed aluminum window pane (south-facing) (Flat): Replacement item value  --> €1,152.00
+  * Reinforced concrete balcony floor slab (Flat): Repair: materials €2,618.29, labor €3,693.41, disposal €888.30  --> €7,200.00
+  * External mineral fiber render coating (Flat): Repair: materials €1,323.23, labor €1,681.00, disposal €755.77  --> €3,760.00
+  * Gypsum plasterboard ceiling panel (Flat): Repair: materials €484.71, labor €658.17, disposal €297.12  --> €1,440.00
+
+Assessed total: €13,552.00
+VAT 20%: €2,710.40
+Total assessed: €16,262.40

@@ -1,0 +1,17 @@
+Invoice No. F260000113
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Woven rattan bistro chair set (2 chairs) (Household contents): Material €486.11, Labor €206.91, Disposal €47.08  ... €740.10
+  - Heavy cotton outdoor floor rug (Household contents): Material €228.24, Labor €81.26, Disposal €40.50  ... €350.00
+  - Linen patio seat cushions (set of 4) (Household contents): Material €150.75, Labor €57.49, Disposal €41.76  ... €250.00
+  - Powder-coated steel side table (Household contents): Material €907.39, Labor €138.47, Disposal €66.71  ... €1,112.57
+  - Foldable wooden privacy screen (Household contents): Material €1,127.47, Labor €428.99, Disposal €289.90  ... €1,846.36
+
+Subtotal: €4,299.03
+VAT 20%: €859.81
+Total: €5,158.84

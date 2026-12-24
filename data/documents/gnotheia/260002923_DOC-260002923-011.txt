@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002923
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Three-seater fabric sofa (Household contents): Repair: materials €3,113.38, labor €623.71, disposal €142.52  --> €3,879.61
+  * Wool-blend area rug (Household contents): Repair: materials €243.12, labor €69.58, disposal €75.80  --> €388.50
+  * Solid wood sideboard cabinet (Household contents): Repair: materials €1,245.34, labor €219.08, disposal €193.72  --> €1,658.14
+  * Cotton blackout curtain panels (Household contents): Replacement item value  --> €378.00
+
+Assessed total: €6,304.25
+VAT 20%: €1,260.85
+Total assessed: €7,565.10

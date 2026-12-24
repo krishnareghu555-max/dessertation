@@ -1,0 +1,17 @@
+Invoice No. F260000747
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Reinforced concrete load-bearing basement wall (House): Material €2,959.64, Labor €5,582.38, Disposal €1,457.98  ... €10,000.00
+  - Timber staircase stringers and risers (House): Replacement item value  ... €8,000.00
+  - Aluminum-framed double-glazed window units (House): Replacement item value  ... €2,000.00
+  - Internal plasterboard partition walls (House): Material €3,377.49, Labor €5,239.95, Disposal €1,382.56  ... €10,000.00
+  - Asphalt tiled roofing surface (House): Material €1,048.74, Labor €1,914.55, Disposal €583.12  ... €3,546.41
+
+Subtotal: €33,546.41
+VAT 20%: €6,709.28
+Total: €40,255.69

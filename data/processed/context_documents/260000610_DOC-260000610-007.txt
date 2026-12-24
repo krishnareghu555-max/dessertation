@@ -1,0 +1,17 @@
+Invoice No. F260000610
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - 12mm gypsum plasterboard panel section (House): Material €542.69, Labor €642.44, Disposal €314.87  ... €1,500.00
+  - Rockwool mineral insulation batt (House): Replacement item value  ... €3,500.00
+  - Treated softwood stud member (House): Material €2,428.15, Labor €4,948.33, Disposal €623.52  ... €8,000.00
+  - Galvanized steel furring channel (House): Material €2,782.24, Labor €3,912.27, Disposal €1,305.49  ... €8,000.00
+  - Cementitious damp-proof rendering coat (House): Material €1,528.32, Labor €4,746.59, Disposal €1,725.09  ... €8,000.00
+
+Subtotal: €29,000.00
+VAT 20%: €5,800.00
+Total: €34,800.00

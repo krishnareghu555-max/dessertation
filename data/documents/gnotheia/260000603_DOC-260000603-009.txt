@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-2026-0830-WX-06
+Issue Date: 2026-08-30
+LOCATION: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+EVENT PERIOD: Late Afternoon, 2026-08-30
+STATION IDENTIFIER: SYN-WS-06-A (Primary Automated Synoptic Station)
+1. METEOROLOGICAL OBSERVATIONS
+Atmospheric monitoring systems recorded a rapid intensification of convective activity within the designated locality. The following parameters were logged during the peak event window (14:30–16:15 local time):
+- Maximum Sustained Wind Speed: 72 km/h
+- Peak Gust Velocity: 114 km/h
+- Wind Direction: Variable (Southwest to West-Northwest shift)
+- Hourly Precipitation Accumulation: 48.5 mm
+- Barometric Pressure Drop: 4.2 hPa over 45 minutes
+- Ambient Temperature: 28.4 °C
+Doppler radar cross-section analysis confirms the presence of a mature supercell structure exhibiting strong low-level mesocyclonic rotation. The event was characterized by intense downdrafts, rapid pressure gradients, and localized wind shear exceeding standard residential structural load thresholds.
+2. SEVERITY CLASSIFICATION
+Based on the National Convective Storm Severity Index (NCSSI), this event is classified as:
+LEVEL 4 – SEVERE THUNDERSTORM (WIND-DOMINANT)
+Hazard Rating: High Probability of Mechanical Failure for Unsecured External Objects.
+3. TECHNICAL ASSESSMENT
+The interaction between high-velocity airflow and the geometric profile of external installations generates critical stress concentration points. When wind speeds exceed 100 km/h, the resultant aerodynamic force vector can overcome standard fastening friction and material integrity limits. This dynamic is particularly pronounced during rapid pressure drops associated with severe convective cells, where localized turbulence amplifies the kinetic energy transferred to dislodged masses. The recorded parameters indicate a high-energy environment capable of inducing structural fatigue and immediate mechanical failure in lightweight external fixtures.
+4. CONCLUSION
+Meteorological data confirms that the atmospheric conditions at the specified location and time were sufficient to cause the failure of wind-load tolerances for external objects. The observed high-velocity gust fronts and microburst activity are consistent with the mechanical displacement of unsecured items due to aerodynamic lift and drag. This report verifies that the prevailing weather parameters directly support the risk of falling objects impacting lower-lying structures and interior spaces, independent of hydrostatic or flood-related mechanisms.
+Authorized Signature:
+Dr. L. Novák, Senior Atmospheric Physicist
+National Hydrometeorological Institute (NHMI)

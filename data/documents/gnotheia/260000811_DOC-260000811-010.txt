@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000811
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Water-saturated general household furnishings (Household contents): Repair: materials €1,352.98, labor €414.27, disposal €38.49  --> €1,805.74
+  * Affected textile-based personal effects (Household contents): Repair: materials €907.76, labor €294.53, disposal €90.76  --> €1,293.05
+  * Items requiring professional moisture removal (Cleaning and drying property expenses): Service: materials €42.17, labor €95.78, disposal €30.36  --> €168.31
+
+Assessed total: €3,267.10
+VAT 20%: €653.42
+Total assessed: €3,920.52

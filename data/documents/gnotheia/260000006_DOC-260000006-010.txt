@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000006
+Assessor: SYN-Inspector-88867
+Address: 955 SYN-Street-88867, SYN-City-07, KRP-65 01, SYN-Country
+Property Address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+Phone: SYN-Phone+884 66 088866
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Glazed ceramic floor tiling (Flat): Repair: materials €2,419.81, labor €3,767.28, disposal €852.91  --> €7,040.00
+  * Gypsum plasterboard ceiling panels (Flat): Replacement item value  --> €1,400.00
+  * Solid wood skirting boards (Flat): Repair: materials €50.23, labor €87.63, disposal €12.14  --> €150.00
+  * Cementitious screed sub-base (Flat): Repair: materials €1,585.01, labor €2,726.21, disposal €538.78  --> €4,850.00
+
+Assessed total: €13,440.00
+VAT 20%: €2,688.00
+Total assessed: €16,128.00

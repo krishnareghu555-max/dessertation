@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0125-0048
+Date of Issue: 2026-01-25
+EVENT IDENTIFICATION
+Date of Event: 2026-01-25
+Primary Observation Window: 04:00 – 09:00 Local Time
+Geographic Location: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Primary Monitoring Station: SYN-STN-KRP48-06A (Regional Synoptic & Snow Load Reference)
+Secondary Validation: Mobile LiDAR Survey Unit 04 (Post-Event Verification)
+METEOROLOGICAL SUMMARY
+On 25 January 2026, the KRP-48 administrative sector experienced a severe winter storm event classified as a Blizzard with Extreme Snow Accumulation. Synoptic conditions were characterized by a deep low-pressure system moving across the northern quadrant, generating sustained cold air advection and rapid moisture transport.
+Surface temperatures remained consistently sub-zero throughout the event window, ranging from -8.5°C to -12.2°C. These thermal conditions facilitated rapid ice bonding on exposed surfaces and prevented natural snow sublimation. Wind speeds were sustained between 45 km/h and 65 km/h from the northwest, with peak gusts reaching 94 km/h at 05:30 local time. These high-velocity winds generated significant dynamic pressure and induced localized snow drifts, creating asymmetric loading patterns on building envelopes, particularly on northern and western elevations.
+PRECIPITATION AND SNOW LOAD ASSESSMENT
+Total liquid-equivalent precipitation recorded at Station SYN-STN-KRP48-06A was 42.5 mm over the six-hour observation period. Due to the low ambient temperature and high moisture content, precipitation fell as heavy, dense wet snow. Average snow density measured at 340–380 kg/m³.
+Accumulation rates peaked at 14 cm per hour between 04:30 and 05:45. By 08:00 local time, unmanaged snow depth at ground level exceeded 85 cm in sheltered zones. The combination of high-density wet snow and wind-driven drifts resulted in a static gravitational load on horizontal and semi-horizontal surfaces significantly exceeding standard regional design thresholds for light residential structures. The NHMI hazard model confirms that these meteorological parameters alone are sufficient to induce structural deformation of entrance assemblies, displacement of external fixtures, and potential failure of perimeter drainage components due to excessive weight and wind pressure.
+TEMPORAL DATA LOG (STATION SYN-STN-KRP48-06A)
+04:15 | Temp: -10.4°C | Wind: NW 58 km/h | Gust: 82 km/h | Precip Rate: 4.8 mm/hr
+05:30 | Temp: -11.8°C | Wind: NW 72 km/h | Gust: 94 km/h | Snow Depth Inc: +19 cm
+06:45 | Temp: -12.2°C | Wind: NW 65 km/h | Gust: 88 km/h | Ice Accretion: High
+08:00 | Temp: -9.5°C | Wind: N 48 km/h | Gust: 68 km/h | Total Liquid Eq: 42.5 mm
+SEVERITY CLASSIFICATION AND CONCLUSION
+Event Classification: EXTREME (Level 5)
+Primary Hazards: Blizzard, Snow Load, Wind Drift, Ice Accumulation
+Hydrological Note: Rapid temperature fluctuations combined with heavy ice accretion created conditions conducive to meltwater generation and potential ingress through compromised structural joints.
+The NHMI confirms that the meteorological conditions recorded on 25 January 2026 at the specified location represent a statistically significant winter weather event. The observed wind speeds, precipitation volume, snow density, and thermal profile are consistent with the physical mechanisms required to generate the reported structural loads and environmental impacts. No microclimatic anomalies or non-meteorological factors were detected that would alter the validity of this assessment.
+Authorized Signature:
+Dr. A. Novák, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

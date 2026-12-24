@@ -1,0 +1,17 @@
+Invoice No. F260000484
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Main copper electrical wiring run connecting distribution board to upper circuits (House): Material €300.53, Labor €456.46, Disposal €43.01  ... €800.00
+  - Plasterboard wall cladding panel in central hallway (House): Material €370.42, Labor €976.22, Disposal €153.36  ... €1,500.00
+  - Drywall ceiling sheet in kitchen area above exposed cable channel (House): Material €1,861.63, Labor €2,868.82, Disposal €1,035.77  ... €5,766.22
+  - Thermal insulation batts surrounding attic electrical conduit (House): Replacement item value  ... €3,500.00
+  - Wooden subfloor joist section near attic access hatch (House): Material €1,630.52, Labor €2,525.72, Disposal €617.53  ... €4,773.77
+
+Subtotal: €16,339.99
+VAT 20%: €3,268.00
+Total: €19,607.99

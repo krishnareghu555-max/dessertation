@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000177
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * Large grey wool area rug (Household contents): Replacement item value  --> €339.50
+  * Solid oak dining table (Household contents): Repair: materials €1,575.75, labor €299.86, disposal €256.95  --> €2,132.56
+  * Heavy blue velvet curtains (Household contents): Repair: materials €276.96, labor €93.54, disposal €4.00  --> €374.50
+  * Brown leather recliner chair (Household contents): Repair: materials €592.02, labor €230.01, disposal €49.21  --> €871.24
+  * Light wood bedside cabinet (Household contents): Replacement item value  --> €2,059.31
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €161.19, labor €533.93, disposal €246.71  --> €941.83
+
+Assessed total: €6,718.94
+VAT 20%: €1,343.79
+Total assessed: €8,062.73

@@ -1,0 +1,17 @@
+Invoice No. F260000098
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Hand-carved solid oak dining table (Household contents): Replacement item value  ... €2,773.99
+  - Woven silk wall tapestry (Household contents): Replacement item value  ... €12,609.67
+  - Brass-bound vintage leather trunk (Household contents): Replacement item value  ... €8,059.08
+  - Ceramic decorative figurine set (Household contents): Replacement item value  ... €1,967.84
+  - Thick wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €25,760.58
+VAT 20%: €5,152.12
+Total: €30,912.70

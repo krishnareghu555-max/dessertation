@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Date: 2026-07-13
+Event Date: 2026-07-13
+Reference Station ID: NHMI-SYN-07-KRP15-WS
+Geographic Coordinates Under Review: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+EXECUTIVE SUMMARY
+This technical document certifies the atmospheric and surface hydrological conditions recorded at the specified location on the date indicated. A severe convective thunderstorm complex traversed the region during the late afternoon. Instrumented monitoring stations registered extreme precipitation intensity and high-velocity wind gusts. The combined meteorological parameters generated significant surface runoff, exceeding standard drainage capacity thresholds and creating conditions conducive to forced water ingress through exterior barriers.
+METEOROLOGICAL MEASUREMENTS
+Data was collected via calibrated anemometers and tipping-bucket rain gauges operating at standard 10-meter elevation.
+- Peak Wind Gust Velocity: 94 km/h
+- Sustained Wind Speed: 52 km/h
+- Prevailing Wind Direction: Northwest, shifting to North-Northwest during peak intensity
+- Maximum Precipitation Rate: 46 mm/hour
+- Total Event Accumulation: 71 mm
+- Barometric Pressure: Dropped rapidly by 9 hPa over a 50-minute interval, indicating strong convective updrafts.
+- Visibility: Reduced to less than 150 meters during the peak precipitation phase.
+HYDROLOGICAL ASSESSMENT
+Surface hydrology sensors detected immediate soil saturation and rapid accumulation of runoff water. The precipitation rate surpassed the infiltration capacity of the local substrate, resulting in high-velocity sheet flow. Hydrodynamic modeling confirms that wind vectors acting upon vertical surfaces, combined with the volume of rainfall, would overwhelm standard perimeter drainage systems (such as gutters and downspouts). This overflow creates hydrostatic pressure against exterior seals, facilitating water penetration into interior spaces.
+SEVERITY CLASSIFICATION
+Event Classification: HIGH SEVERITY CONVECTIVE STORM
+Hydrological Risk: ELEVATED SURFACE RUNOFF AND INGRESS POTENTIAL
+TECHNICAL NOTES
+The recorded parameters confirm a storm-origin event characterized by high-velocity wind and heavy precipitation. These conditions align with the mechanical stress required to force water past standard exterior barriers, supporting the reported mechanism of water ingress. It is noted that while regional station data is definitive, micro-climatic wind speeds at the exact property coordinates may vary if no localized anemometer was deployed on-site. Furthermore, hydrological sensors confirm zero anomaly in subsurface aquifer levels; the event is strictly atmospheric and surface-runoff in nature, with no contribution from rising groundwater.
+CERTIFICATION
+This report serves as an objective technical assessment of the weather and hydrological conditions present at the time of the event.
+Authorized Signature: NHMI Technical Division

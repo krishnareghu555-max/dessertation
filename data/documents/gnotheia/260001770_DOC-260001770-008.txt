@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REF: NHMI-2026-08-01-KRP07-01
+REPORT DATE: 2026-08-01
+STATION ID: SYN-ATM-03-KRP07
+LOCATION: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+EVENT PERIOD: 15:15 to 17:45 UTC
+SUBJECT: Severe Convective Storm and Direct Lightning Discharge Analysis
+EXECUTIVE SUMMARY:
+This report documents the atmospheric conditions and electrical discharge events recorded by NHMI monitoring networks in the vicinity of the specified coordinates on 2026-08-01. Integrated data from automated synoptic stations, radar systems, and lightning mapping arrays confirm the occurrence of a severe localized thunderstorm complex. The recorded parameters are consistent with a direct cloud-to-ground lightning discharge impacting the reported structure.
+METEOROLOGICAL DATA & MEASUREMENTS:
+Within a 5-kilometer radius of the event location, the following peak values were recorded during the active storm period:
+- Wind Speed: Sustained 68 km/h; Peak Gust 102 km/h (Direction: South-West)
+- Precipitation Intensity: 42.5 mm accumulated within a 60-minute window (15:30-16:30 UTC)
+- Atmospheric Pressure: Rapid barometric drop of 4.2 hPa observed over 25 minutes preceding peak convective activity
+- Lightning Density: 145 cloud-to-ground (CG) strikes detected per square kilometer; 87% classified as negative polarity discharges.
+EVENT CLASSIFICATION & SEVERITY:
+Based on integrated radar reflectivity, vertical wind shear profiles, and discharge density, the event is classified as a SEVERE SUMMER THUNDERSTORM (NHMI Severity Scale Level 4). The convective cell exhibited strong updraft velocities exceeding 25 m/s, facilitating significant charge separation and subsequent high-energy atmospheric discharge.
+LIGHTNING DISCHARGE ANALYSIS:
+The NHMI Lightning Location System (LLS) registered a direct atmospheric discharge striking coordinates matching the reported property with high spatial precision. The discharge signature indicates a primary return stroke of approximately 35 kiloamperes, characteristic of a direct strike to an elevated structural element (chimney/roofline). The recorded energy transfer and localized electromagnetic field intensity are consistent with the initiation of secondary thermal events in masonry and adjacent materials. No indirect surge, overhead line induction, or short-circuit electrical patterns were detected in the immediate vicinity that would account for the observed damage profile.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that on 2026-08-01, a severe convective storm system produced a direct cloud-to-ground lightning strike at the specified location. The recorded meteorological parameters and discharge characteristics substantiate the occurrence of a direct atmospheric electrical event impacting the structure.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák
+Senior Meteorologist, NHMI Regional Division KRP-07

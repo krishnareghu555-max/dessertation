@@ -1,0 +1,19 @@
+Invoice No. F260000296
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Porcelain ceramic floor tiles (Flat): Material €2,573.95, Labor €4,180.48, Disposal €1,245.57  ... €8,000.00
+  - PVC vertical waste pipe assembly (Flat): Replacement item value  ... €300.00
+  - Moisture-resistant gypsum plasterboard lining (Flat): Material €1,575.81, Labor €2,666.15, Disposal €758.04  ... €5,000.00
+  - Engineered wood subfloor decking (Flat): Material €1,632.53, Labor €2,512.80, Disposal €854.67  ... €5,000.00
+  - Acrylic fixed splashback paneling (Flat): Material €1,025.48, Labor €2,977.61, Disposal €996.91  ... €5,000.00
+  - Vinyl composite skirting board trim (Flat): Material €78.52, Labor €95.05, Disposal €26.43  ... €200.00
+  - Steel-framed powder-coated ventilation grille (Flat): Material €429.82, Labor €962.54, Disposal €107.64  ... €1,500.00
+
+Subtotal: €25,000.00
+VAT 20%: €5,000.00
+Total: €30,000.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001458
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Three-seater upholstered fabric sofa (Household contents): Repair: materials €1,925.21, labor €628.11, disposal €583.46  --> €3,136.78
+  * Wool blend area rug measuring two meters by three meters (Household contents): Repair: materials €109.69, labor €38.54, disposal €1.77  --> €150.00
+  * Set of four cotton dining chairs with wooden frames (Household contents): Repair: materials €503.18, labor €206.34, disposal €151.89  --> €861.41
+  * Double bed frame with foam mattress and box spring (Household contents): Replacement item value  --> €140.00
+  * Cotton sateen duvet set including pillowcases (Household contents): Replacement item value  --> €462.94
+
+Assessed total: €4,751.13
+VAT 20%: €950.23
+Total assessed: €5,701.36

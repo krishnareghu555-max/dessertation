@@ -1,0 +1,18 @@
+Invoice No. F260000026
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Navy blue linen-upholstered armchair (Household contents): Material €1,273.92, Labor €366.82, Disposal €227.16  ... €1,867.90
+  - Wool pile area rug with geometric border (Household contents): Replacement item value  ... €350.00
+  - Solid oak finished side table (Household contents): Material €1,363.98, Labor €452.53, Disposal €92.33  ... €1,908.84
+  - Heavy cotton blackout drapes (Household contents): Material €344.13, Labor €131.07, Disposal €23.70  ... €498.90
+  - Cardboard storage box containing personal correspondence (Household contents): Replacement item value  ... €150.00
+  - Plumbing access and isolation labor costs (Waterleakage expenses): Service: Material €297.86, Labor €371.51, Disposal €163.09  ... €832.46
+
+Subtotal: €5,608.10
+VAT 20%: €1,121.62
+Total: €6,729.72

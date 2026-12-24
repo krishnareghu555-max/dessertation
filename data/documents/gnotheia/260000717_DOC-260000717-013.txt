@@ -1,0 +1,18 @@
+Invoice No. F260000717
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Three-Seater Beige Linen Sofa (Household contents): Material €664.83, Labor €257.69, Disposal €187.75  ... €1,110.27
+  - Solid Oak Dining Table (Household contents): Material €365.86, Labor €108.15, Disposal €77.87  ... €551.88
+  - LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  ... €1,725.24
+  - Apple MacBook Air M2 Laptop (Electronic devices): Material €1,899.13, Labor €492.37, Disposal €107.63  ... €2,499.13
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €544.33, Labor €77.60, Disposal €37.62  ... €659.55
+  - Professional Post-Loss Deep Cleaning Service (Cleaning and drying property expenses): Service: Material €131.36, Labor €378.46, Disposal €143.12  ... €652.94
+
+Subtotal: €7,199.01
+VAT 20%: €1,439.80
+Total: €8,638.81

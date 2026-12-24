@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001586
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Master bedroom interior plasterboard partition wall (Flat): Repair: materials €1,996.13, labor €3,045.74, disposal €458.13  --> €5,500.00
+  * Main hallway engineered hardwood flooring (Flat): Repair: materials €1,571.39, labor €2,436.45, disposal €842.16  --> €4,850.00
+  * Kitchen entrance solid wood door frame (Flat): Repair: materials €207.31, labor €461.54, disposal €43.15  --> €712.00
+  * Bathroom ceramic wall tiling (Flat): Repair: materials €1,245.56, labor €2,471.30, disposal €655.82  --> €4,372.68
+  * Living room suspended gypsum board ceiling panels (Flat): Repair: materials €358.62, labor €830.97, disposal €145.41  --> €1,335.00
+
+Assessed total: €16,769.68
+VAT 20%: €3,353.94
+Total assessed: €20,123.62

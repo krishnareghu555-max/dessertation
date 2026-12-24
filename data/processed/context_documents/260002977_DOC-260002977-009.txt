@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF FLUVIAL AND ATMOSPHERIC MONITORING
+OFFICIAL TECHNICAL REPORT: METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+Report Reference: NHMI-SYN-2026-0804-001
+Date of Issuance: 2026-08-04
+Reporting Authority: Senior Hydrological Analyst, NHMI Regional Office SYN-City-10
+1. EVENT IDENTIFICATION AND TEMPORAL PARAMETERS
+This report documents the atmospheric and hydrological conditions recorded on 2026-08-04 in the administrative jurisdiction of SYN-City-10, KRP-56 01, SYN-Country. The primary event window was identified between 15:15 Local Standard Time (LST) and 19:30 LST. The assessment focuses on the environmental parameters at the site coordinates corresponding to 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country.
+2. METEOROLOGICAL OBSERVATIONS (STATION: STN-SYN10-04)
+Automated synoptic station STN-SYN10-04, located 2.4 km upstream of the subject coordinates, registered a severe convective weather system consistent with a high-intensity summer thunderstorm.
+- Precipitation Accumulation: 92.7 millimeters over a four-hour duration.
+- Peak Intensity: 38.5 mm per hour recorded at 16:22 LST.
+- Wind Velocity: Sustained winds of 45 km/h with peak gusts reaching 98 km/h from the southwest quadrant.
+- Barometric Pressure: Rapid depression observed, dropping from 1013 hPa to 1001 hPa within the initial two-hour window, indicating strong convective uplift.
+- Atmospheric Stability: High convective available potential energy (CAPE) values exceeding 2,500 J/kg prior to storm onset.
+3. HYDROLOGICAL MONITORING AND FLUVIAL DYNAMICS (GAUGE: HYD-SYN10-RVR-02)
+Hydrological sensors monitoring the adjacent fluvial channel (Designation: FC-SYN10) detected a rapid hydrograph response directly correlated with the precipitation event.
+- Initial Water Level: 1.8 meters above established datum at 15:00 LST.
+- Peak Water Level: 5.2 meters above datum, reached at 17:45 LST.
+- Bankfull Threshold: The natural channel capacity threshold is established at 3.6 meters.
+- Discharge Rate: Peak flow velocity measured at 165 cubic meters per second.
+- Inundation Status: Continuous sensor data confirms the water level exceeded the bankfull threshold by 1.6 meters, resulting in uncontrolled lateral overflow into the immediate floodplain and adjacent low-lying zones, including the specified street grid.
+4. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated data from stations STN-SYN10-04 and HYD-SYN10-RVR-02, the event is classified under NHMI protocols as follows:
+- Meteorological Severity: Level 4 (Severe Convective Storm with Torrential Rainfall).
+- Hydrological Severity: Category III Fluvial Inundation (Flash Flood Emergency).
+- Drainage Capacity Assessment: The precipitation rate significantly exceeded the maximum design capacity of local surface drainage infrastructure, necessitating reliance on natural fluvial conveyance, which subsequently failed due to volumetric overload.
+The recorded conditions confirm a direct causal link between the extreme meteorological event and the subsequent riverine overflow. The hydrological data indicates that the inundation originated exclusively from external fluvial sources, with no recorded anomalies suggesting subsurface groundwater upwelling or internal mechanical system failures within the immediate vicinity. This technical assessment serves as the authoritative record of environmental conditions for the specified date and location.
+END OF REPORT

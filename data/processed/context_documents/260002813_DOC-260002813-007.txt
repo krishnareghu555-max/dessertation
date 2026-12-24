@@ -1,0 +1,17 @@
+Invoice No. F260002813
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Three-Seater Leather Armchair (Household contents): Replacement item value  ... €1,836.22
+  - Solid Wood Coffee Table (Household contents): Replacement item value  ... €2,761.72
+  - Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Brass Standing Lamp (Household contents): Replacement item value  ... €1,872.96
+  - Ceramic Vase Collection (Household contents): Replacement item value  ... €3,041.68
+
+Subtotal: €9,862.58
+VAT 20%: €1,972.52
+Total: €11,835.10

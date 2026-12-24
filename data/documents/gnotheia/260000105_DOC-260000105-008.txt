@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0819-SYN08-WX
+Date of Issuance: 2026-08-19
+Reporting Period: 2026-08-19, 14:00 Local Time to 18:00 Local Time
+LOCATION OF INTEREST:
+8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Primary Monitoring Station: SYN-WS-08-CENTRAL
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe convective weather event at the specified coordinates on 2026-08-19. The event was characterized by intense localized wind gusts, heavy precipitation, and significant barometric pressure fluctuations. Meteorological parameters recorded during the event exceed standard operational thresholds for severe thunderstorms and are consistent with high-impact environmental loading on exposed vegetation and adjacent structures.
+OBSERVATIONAL DATA:
+Instrumental measurements were collected via certified anemometers, pluviometers, and barometric sensors at Station SYN-WS-08-CENTRAL, located within 2.5 kilometers of the site of interest.
+- Peak Sustained Wind Speed (10-minute average): 68 km/h
+- Maximum Recorded Wind Gust (3-second peak): 118 km/h
+- Wind Direction at Peak Gust: 315° (Northwest)
+- Total Precipitation Accumulation (60-minute window): 32.6 mm
+- Maximum Rainfall Intensity: 18.4 mm per hour
+- Surface Pressure: Decreased from 1016.2 hPa to 1008.7 hPa during the event core
+- Atmospheric Temperature: Dropped from 29.4°C to 21.8°C following cold pool outflow
+- Lightning Activity: 52 cloud-to-ground discharges detected within a 5-kilometer radius
+RADAR AND REMOTE SENSING ANALYSIS:
+Dual-polarization weather radar (SYN-RAD-08) identified a mature supercell structure moving southeastward across the region. Reflectivity values peaked at 62 dBZ, indicating extremely heavy precipitation cores. Vertically Integrated Liquid (VIL) values exceeded 55 kg/m², confirming substantial convective mass. Doppler velocity data revealed a strong rear-flank downdraft (RFD) with outflow velocities consistent with downburst phenomena, generating transient wind loads significantly higher than sustained averages.
+SEVERITY CLASSIFICATION:
+Based on the National Severe Weather Scale (NSWS), this event is classified as a Severe Thunderstorm (Category 2). The classification is derived from the combination of wind gusts exceeding 100 km/h, precipitation rates surpassing 15 mm/hour, and the presence of a defined mesocyclone signature on radar.
+METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT:
+The late afternoon timing coincided with peak diurnal heating, which, combined with elevated Convective Available Potential Energy (CAPE > 2100 J/kg) and strong mid-level wind shear, created an unstable atmosphere conducive to violent convective development. The rapid pressure drop and intense downdrafts generated extreme aerodynamic drag on exposed vegetation. Under these specific wind load parameters, the structural failure of mature tree branches is a statistically probable outcome. Hydrological models indicate rapid surface runoff potential due to intense precipitation rates on urbanized surfaces, though primary structural stress was driven by convective wind forces.
+OFFICIAL CERTIFICATION:
+The data presented herein represents verified instrumental readings from NHMI-certified monitoring networks. The atmospheric conditions recorded on 2026-08-19 at the specified coordinates are scientifically consistent with severe convective storm impacts, including high-velocity wind gusts capable of causing vegetation failure and structural displacement.
+AUTHORIZED SIGNATORY:
+Dr. L. Varga
+Senior Meteorologist, Convective Storm Analysis Division
+National Hydrometeorological Institute (NHMI)

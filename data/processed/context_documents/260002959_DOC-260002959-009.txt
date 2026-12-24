@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002959
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  --> €3,090.89
+  * LG Gram 17-inch Z90P Notebook Computer (Electronic devices): Repair: materials €1,434.81, labor €245.67, disposal €177.40  --> €1,857.88
+  * Sony PlayStation 5 Disc Edition Console (Electronic devices): Replacement item value  --> €645.72
+  * Dell UltraSharp U2723QE 27-inch USB-C Monitor (Electronic devices): Repair: materials €90.59, labor €28.33, disposal €4.69  --> €123.61
+  * Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices): Repair: materials €485.43, labor €116.33, disposal €12.79  --> €614.55
+  * home entertainment and computing (Household contents): Repair: materials €1,072.35, labor €261.73, disposal €194.45  --> €1,528.53
+
+Assessed total: €7,861.18
+VAT 20%: €1,572.24
+Total assessed: €9,433.42

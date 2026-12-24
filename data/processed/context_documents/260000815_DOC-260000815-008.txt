@@ -1,0 +1,17 @@
+Invoice No. F260000815
+Supplier: SYN-Contractor-66152
+Address: 218 SYN-Street-66152, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 51 066151
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Main l Consumer Unit Enclosure (House): Replacement item value  ... €1,500.00
+  - Fixed Copper Cable Run (Kitchen Circuit) (House): Material €7,522.53, Labor €10,598.31, Disposal €1,879.16  ... €20,000.00
+  - Residual Current Device (RCD) Breaker Module (House): Replacement item value  ... €8,000.00
+  - Surface-Mounted Double Socket Assembly (House): Replacement item value  ... €100.00
+  - Built-In Floor Heating Control Thermostat (House): Replacement item value  ... €12,000.00
+
+Subtotal: €41,600.00
+VAT 20%: €8,320.00
+Total: €49,920.00

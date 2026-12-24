@@ -1,0 +1,17 @@
+Invoice No. F260002436
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Upholstered wingback armchair (Household contents): Replacement item value  ... €1,976.00
+  - Solid oak dining sideboard (Household contents): Material €1,205.34, Labor €412.77, Disposal €77.66  ... €1,695.77
+  - Cotton percale bedding set (Household contents): Material €480.22, Labor €174.84, Disposal €99.06  ... €754.12
+  - Woven wool area rug (Household contents): Material €219.37, Labor €74.87, Disposal €14.09  ... €308.33
+  - Debris removal expenses (Debris removal expenses): Service: Material €158.84, Labor €205.41, Disposal €135.75  ... €500.00
+
+Subtotal: €5,234.22
+VAT 20%: €1,046.84
+Total: €6,281.06

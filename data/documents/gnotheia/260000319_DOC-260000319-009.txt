@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-19
+- Policy ID: PZ-PHI-000000020
+- Claim ID: 260000319
+- Date of loss: 2026-08-26
+- Date reported: 2026-08-29
+- Risk: Overvoltage
+- Cause of loss: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Contact address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+- Contact phone: SYN-Phone+884 22 000022
+- Contact IBAN: VLT00 0000 0000 0000 0000 23
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Sony PlayStation 5 CFI-1215B (Electronic devices / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-19 SYN-Family-19, and I am formally submitting this claim under policy number PZ-PHI-000000020, reference 260000319, for a loss that occurred on the evening of Wednesday, August 26, 2026. The incident took place at my primary residence located at 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country, which was fully occupied at the time. During a severe summer thunderstorm characterized by frequent lightning strikes and heavy rainfall, a sudden and powerful electrical surge entered the property’s wiring. This overvoltage event critically overloaded the electrical circuits, causing immediate and irreversible damage to key household appliances and electronic devices.
+The most significant result of this surge was the complete destruction of the dishwasher’s base board and motor. This specific damage occurred after the appliance’s original manufacturer warranty had already expired. Beyond the dishwasher, the electrical spike also severely damaged various household contents distributed throughout the home. Additionally, my Sony PlayStation 5 gaming console, specifically model CFI-1215B, was directly struck by the overvoltage and is now completely non-functional. All affected items were situated in their normal, intended locations within the residence when the power fluctuation occurred. The nature of the failure across these devices is consistent with a high-voltage grid anomaly, rendering the internal components beyond economical repair.
+Upon realizing the electrical instability and the subsequent failure of the appliances, I immediately took mitigating action by disconnecting all affected equipment from the main power supply to prevent any further escalation or secondary damage. I have retained all damaged items in their current condition and have compiled clear photographic evidence to substantiate the extent of the loss. I am available for any required inspection and can be contacted at SYN-Phone+884 22 000022. For any financial processing related to this claim, please use the account ending in VLT00 0000 0000 0000 0000 23.
+- Miele W1 WWR840WPS Washing Machine: Estimated cost: €750
+- Samsung Bespoke RB38A633DSA Refrigerator: Estimated cost: €750
+- Panasonic NN-ST651M Microwave Oven: Estimated cost: €750
+Declarations:
+- The damaged household contents are owned by the policyholder or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage by disconnecting the affected equipment from power.
+- The policyholder allows inspection and has preserved the damaged items, having provided photo documentation prior to any permanent repairs.

@@ -1,0 +1,17 @@
+Invoice No. F260002395
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Upholstered 3-seat beige sofa (Household contents): Material €2,732.45, Labor €763.72, Disposal €214.65  ... €3,710.82
+  - Solid oak rectangular dining table (Household contents): Material €858.30, Labor €113.72, Disposal €90.43  ... €1,062.45
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of six upholstered dining chairs (Household contents): Material €509.87, Labor €83.56, Disposal €159.93  ... €753.36
+  - Hardcover literary book collection (Household contents): Material €93.16, Labor €25.39, Disposal €20.75  ... €139.30
+
+Subtotal: €6,015.93
+VAT 20%: €1,203.19
+Total: €7,219.12

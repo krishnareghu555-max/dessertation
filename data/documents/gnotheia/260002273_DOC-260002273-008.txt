@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-73
+- Policy ID: PZ-PBI-000000074
+- Claim ID: 260002273
+- Date of loss: 2026-08-14
+- Date reported: 2026-08-17
+- Risk: Burglary
+- Cause of loss: Break-in at a kindergarten building with equipment and supplies stolen
+- Loss summary: Damage to House
+- Damage description: Break-in at a kindergarten building with equipment and supplies stolen
+- Contact address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+- Contact phone: SYN-Phone+884 76 000076
+- Contact IBAN: VLT00 0000 0000 0000 0000 77
+Damaged items
+- Solid timber exterior back door (House / Burglary): REPLACEMENT  Estimated cost: €850
+- Steel-reinforced door frame assembly (House / Burglary): REPLACEMENT  Estimated cost: €1400
+- Multi-point security locking mechanism (House / Burglary): REPLACEMENT  Estimated cost: €4400
+- Double-glazed rear window unit (House / Burglary): REPLACEMENT  Estimated cost: €1900
+- Interior plasterboard wall partition (House / Burglary): REPLACEMENT  Estimated cost: €10000
+- Wooden threshold strip (House / Burglary): REPLACEMENT  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: back door
+- Mitigation: Secured the entry point used by the intruder; Reported the burglary to the police
+Claimant narrative
+On the afternoon of August 14, 2026, during a clear warm summer day, unknown individuals committed a break-in at a kindergarten building with equipment and supplies stolen at my insured house located at 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country. They gained access by forcing the solid timber exterior back door, which heavily damaged the steel-reinforced door frame and destroyed the multi-point security locking mechanism. A double-glazed rear window was shattered during a secondary access attempt, and the impact transmitted force that cracked the interior plasterboard wall partition and splintered the wooden threshold strip. I immediately secured the compromised entry point and reported the incident to the police.

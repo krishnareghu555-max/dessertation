@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-49
+- Policy ID: PZ-PBI-000000050
+- Claim ID: 260000749
+- Date of loss: 2026-07-15
+- Date reported: 2026-07-22
+- Risk: Robbery
+- Cause of loss: Robbery after the intruder gained entry by posing as a utility worker
+- Loss summary: Damage to House
+- Damage description: Robbery after the intruder gained entry by posing as a utility worker
+- Contact address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+- Contact phone: SYN-Phone+884 52 000052
+- Contact IBAN: VLT00 0000 0000 0000 0000 53
+Damaged items
+- Heavy-gauge steel door hinge set (main entrance) (House / Robbery): REPLACEMENT  Estimated cost: €1500
+- External cast-iron security bolt latch (side service door) (House / Robbery): REPLACEMENT  Estimated cost: €1100
+- Solid brass exterior door handle rosette set (garden exit) (House / Robbery): REPLACEMENT  Estimated cost: €1300
+- Copper-clad downpipe mounting bracket assembly (north elevation) (House / Robbery): REPLACEMENT  Estimated cost: €5500
+- Timber casement window sash cord mechanism (living area) (House / Robbery): REPLACEMENT  Estimated cost: €1700
+Incident details
+- Property occupied: True
+- no signs of forced entry: True
+- Mitigation: Sought medical attention for the injuries sustained; Reported the robbery to the police; Compiled a list of the missing belongings
+Claimant narrative
+Incident Description:
+On July 15, 2026, during a hot summer afternoon, an individual posing as a utility worker gained undisturbed access to my occupied residence at 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country. They committed a robbery by unscrewing and stealing fixed building hardware, including main entrance steel hinges, a service door iron latch, garden exit brass handles, north wall copper downpipe brackets, and living area window sash cords. No forced entry occurred. I reported the loss to police and secured the property.
+Declarations:
+- The building is owned by me and used for residential purposes.
+- No material increase in risk, change of use, or long-term unoccupancy occurred.
+- Immediate mitigating actions were taken to prevent further damage.
+- I allow inspection and have preserved damaged items for review.
+- No keys were stolen in this incident.

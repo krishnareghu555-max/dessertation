@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001034
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Internal Plasterboard Partition Wall System (House): Replacement item value  --> €9,700.00
+  * Fixed Copper Electrical Wiring Circuit (House): Replacement item value  --> €750.00
+  * Hardwood Parquet Flooring Section (House): Repair: materials €3,185.21, labor €3,681.94, disposal €632.85  --> €7,500.00
+  * Drywall Paneling Assembly (House): Repair: materials €2,060.16, labor €4,769.93, disposal €669.91  --> €7,500.00
+  * Mineral Wool Insulation Batts (House): Replacement item value  --> €3,255.00
+  * Paint Surface Finish Layer (House): Repair: materials €1,499.20, labor €3,169.80, disposal €1,031.00  --> €5,700.00
+
+Assessed total: €34,405.00
+VAT 20%: €6,881.00
+Total assessed: €41,286.00

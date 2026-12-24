@@ -1,0 +1,15 @@
+Damage Calculation No. KS260002145
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Basement concrete floor slab (House): Repair: materials €3,915.07, labor €5,496.45, disposal €1,388.48  --> €10,800.00
+  * Main basement floor drain assembly (House): Replacement item value  --> €11,500.00
+  * Basement interior wall plaster finish (House): Repair: materials €1,524.00, labor €4,960.59, disposal €2,215.41  --> €8,700.00
+
+Assessed total: €31,000.00
+VAT 20%: €6,200.00
+Total assessed: €37,200.00

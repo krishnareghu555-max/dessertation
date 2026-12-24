@@ -1,0 +1,17 @@
+Invoice No. F260002685
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Primary Electrical Distribution Board (House): Replacement item value  ... €1,500.00
+  - Integrated Garage Door Motor Control Unit (House): Material €501.94, Labor €688.51, Disposal €309.55  ... €1,500.00
+  - Fixed Residential Wiring Circuit (Ground Floor) (House): Material €189.96, Labor €536.96, Disposal €73.08  ... €800.00
+  - Secondary Sub-Panel Junction Box (House): Material €397.31, Labor €1,007.08, Disposal €95.61  ... €1,500.00
+  - Exterior Fixed Lighting Feed Line (House): Material €961.29, Labor €1,853.95, Disposal €509.48  ... €3,324.72
+
+Subtotal: €8,624.72
+VAT 20%: €1,724.94
+Total: €10,349.66

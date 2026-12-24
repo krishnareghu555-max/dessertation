@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001847
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Reinforced concrete basement floor slab (House): Repair: materials €3,027.31, labor €5,362.81, disposal €2,529.88  --> €10,920.00
+  * Gypsum-based interior wall plaster (House): Repair: materials €2,401.97, labor €5,552.81, disposal €745.22  --> €8,700.00
+  * Solid oak internal doorframe (House): Repair: materials €2,058.46, labor €4,093.78, disposal €1,347.76  --> €7,500.00
+  * Ceramic tile flooring grout joints (House): Repair: materials €2,285.36, labor €4,669.73, disposal €544.91  --> €7,500.00
+  * Mineral wool thermal insulation batts (House): Replacement item value  --> €3,400.00
+
+Assessed total: €38,020.00
+VAT 20%: €7,604.00
+Total assessed: €45,624.00

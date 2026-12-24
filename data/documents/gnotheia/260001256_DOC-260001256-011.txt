@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001256
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Dark grey fabric armchair (Household contents): Replacement item value  --> €1,881.16
+  * Solid oak coffee table (Household contents): Repair: materials €944.46, labor €229.84, disposal €239.62  --> €1,413.92
+  * LG OLED55C3 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,655.28
+  * Sony WH-1000XM5 wireless headphones (Electronic devices): Replacement item value  --> €250.00
+
+Assessed total: €5,200.36
+VAT 20%: €1,040.07
+Total assessed: €6,240.43

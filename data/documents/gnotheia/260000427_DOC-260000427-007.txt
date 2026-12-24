@@ -1,0 +1,15 @@
+Invoice No. F260000427
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Household contents (Household contents): Replacement item value  ... €1,961.09
+  - Household contents (Household contents): Material €1,432.29, Labor €267.61, Disposal €261.19  ... €1,961.09
+  - Household contents (Household contents): Material €1,005.94, Labor €279.91, Disposal €73.27  ... €1,359.12
+
+Subtotal: €5,281.30
+VAT 20%: €1,056.26
+Total: €6,337.56

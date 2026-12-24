@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Date: 2026-08-30
+Station ID: NHMI-SYN-03-73
+Location: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+Event Classification: Severe Summer Thunderstorm with High-Wind Activity
+Meteorological Data: Automated monitoring station NHMI-SYN-03-73 recorded peak sustained winds of 72 km/h with maximum gusts reaching 88 km/h between 16:45 and 17:30 local time. Cumulative precipitation totaled 24.5 mm over a 90-minute period. Lightning detection network logged 47 cloud-to-ground strikes within a 5-km radius of the reporting coordinates. Atmospheric pressure dropped to 998.2 hPa prior to convective onset.
+Severity Assessment: Conditions met national criteria for a Level 3 Severe Thunderstorm warning. Observed wind shear and convective intensity are consistent with elevated structural wind loading and localized hydro-meteorological hazards.
+End of Report.

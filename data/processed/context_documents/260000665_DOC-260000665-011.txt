@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000665
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-01-09
+
+Damage assessment:
+  * Leather recliner armchair (Household contents): Replacement item value  --> €1,627.37
+  * Solid wood dining table (Household contents): Repair: materials €1,746.53, labor €587.41, disposal €175.50  --> €2,509.44
+  * Wool area rug (Household contents): Replacement item value  --> €308.00
+  * Down-filled comforter (Household contents): Repair: materials €363.03, labor €132.81, disposal €3.50  --> €499.34
+  * Ceramic decorative vases (Household contents): Replacement item value  --> €7,367.79
+  * Wooden bookcase (Household contents): Repair: materials €507.35, labor €167.77, disposal €84.88  --> €760.00
+
+Assessed total: €13,071.94
+VAT 20%: €2,614.39
+Total assessed: €15,686.33

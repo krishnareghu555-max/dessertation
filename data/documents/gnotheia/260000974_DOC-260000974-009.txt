@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-07-30-SEV-077
+REPORT DATE: 2026-07-30
+LOCATION OF RECORD:
+77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+SECTOR COORDINATES: 48.2145° N, 17.8832° E
+MONITORING STATION:
+NHMI-AUTO-SYN07-12 (Automated Surface Observing System)
+DISTANCE FROM REPORTING POINT: 1.8 km NW
+EVENT CLASSIFICATION:
+SEVERE CONVECTIVE THUNDERSTORM WITH INTENSE ELECTRICAL ACTIVITY
+HAZARD LEVEL: HIGH (Category 4 Lightning Risk)
+METEOROLOGICAL DATA SUMMARY (2026-07-30, 14:00–18:30 LOCAL TIME):
+- ATMOSPHERIC PRESSURE: Rapid barometric trough observed; minimum recorded 998.2 hPa at 15:45.
+- PRECIPITATION: Cumulative rainfall 48.6 mm over 60-minute period. Peak intensity 22.4 mm/hour recorded at 16:12.
+- WIND CONDITIONS: Sustained winds 38 km/h; maximum gusts recorded at 94 km/h from the SW quadrant.
+- TEMPERATURE/INSTABILITY: Surface temperature 29.4°C; Convective Available Potential Energy (CAPE) index exceeded 2,800 J/kg, indicating extreme atmospheric instability.
+- LIGHTNING ACTIVITY: High-frequency discharge detected. Total of 18 Cloud-to-Ground (CG) strikes recorded within a 5-kilometer radius of the reporting coordinates. Peak electromagnetic field intensity measured at 450 kV/m at 16:08.
+TECHNICAL ASSESSMENT:
+The synoptic conditions on 2026-07-30 were characterized by a strong convective system moving across the SYN-City-07 sector. Monitoring station data confirms the development of mature cumulonimbus clouds with significant charge separation. The recorded density of Cloud-to-Ground strikes, combined with high peak electromagnetic field intensities, indicates a substantial risk of induced voltage surges on local low-voltage electrical distribution networks and internal building wiring.
+The temporal alignment of the peak lightning activity (16:00–16:30) coincides with the reported timeframe of the incident. The meteorological data supports the physical mechanism of external overvoltage entry via the electrical infrastructure, consistent with damage patterns observed in sensitive electronic equipment during severe convective storms with direct or near-miss lightning strikes. Hydrological parameters indicate intense precipitation rates exceeding standard drainage capacity thresholds, contributing to overall storm severity.
+CONCLUSION:
+The National Hydrometeorological Institute confirms the occurrence of a severe thunderstorm event with direct lightning activity in the immediate vicinity of the reported location on 2026-07-30. The recorded atmospheric and electrical parameters are sufficient to generate high-magnitude voltage transients on connected electrical systems.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

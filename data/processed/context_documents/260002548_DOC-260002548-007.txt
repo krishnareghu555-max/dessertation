@@ -1,0 +1,18 @@
+Invoice No. F260002548
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Solid wooden dining table (Household contents): Material €1,924.11, Labor €366.63, Disposal €417.84  ... €2,708.58
+  - Wool area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered armchair (Household contents): Replacement item value  ... €1,953.92
+  - Ceramic dinnerware set (Household contents): Replacement item value  ... €553.72
+  - Cotton bed linen set (Household contents): Replacement item value  ... €761.96
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €272.34, Labor €629.34, Disposal €297.42  ... €1,199.10
+
+Subtotal: €7,527.28
+VAT 20%: €1,505.46
+Total: €9,032.74

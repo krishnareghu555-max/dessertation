@@ -1,0 +1,18 @@
+Invoice No. F260001977
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Solid oak freestanding bookcase (Household contents): Material €1,022.41, Labor €341.11, Disposal €76.77  ... €1,440.29
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of four upholstered dining chairs (Household contents): Material €575.96, Labor €113.87, Disposal €80.61  ... €770.44
+  - Hardbound leather family photo album (Household contents): Material €87.94, Labor €32.70, Disposal €16.28  ... €136.92
+  - Ceramic decorative vase collection (Household contents): Material €1,028.06, Labor €366.96, Disposal €236.34  ... €1,631.36
+  - Cotton linen bed sheet set (Household contents): Material €138.84, Labor €35.33, Disposal €25.83  ... €200.00
+
+Subtotal: €4,529.01
+VAT 20%: €905.80
+Total: €5,434.81

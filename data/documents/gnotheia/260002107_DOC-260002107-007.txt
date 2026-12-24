@@ -1,0 +1,17 @@
+Invoice No. F260002107
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered wing-back armchair (Household contents): Replacement item value  ... €1,929.54
+  - Solid wood dining chair (Household contents): Replacement item value  ... €777.30
+  - Cotton sateen bed linen set (Household contents): Replacement item value  ... €756.12
+  - External door lock cylinder unit (Lock cylinder replacement expenses): Service: Material €292.72, Labor €313.52, Disposal €157.13  ... €763.37
+
+Subtotal: €4,576.33
+VAT 20%: €915.27
+Total: €5,491.60

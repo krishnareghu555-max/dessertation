@@ -1,0 +1,17 @@
+Invoice No. F260000390
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Three-seater beige linen-upholstered sofa (Household contents): Replacement item value  ... €3,762.88
+  - Large hand-knotted wool area rug (Household contents): Material €268.24, Labor €52.21, Disposal €29.55  ... €350.00
+  - Floor-length heavy cotton blackout curtains (Household contents): Material €229.42, Labor €87.68, Disposal €32.90  ... €350.00
+  - Tall solid oak freestanding bookcase (Household contents): Material €838.60, Labor €356.08, Disposal €229.69  ... €1,424.37
+  - Standard white percale cotton bed sheet set (Household contents): Material €126.75, Labor €52.63, Disposal €20.62  ... €200.00
+
+Subtotal: €6,087.25
+VAT 20%: €1,217.45
+Total: €7,304.70

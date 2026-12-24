@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-REP-2026-0825-SYN07-CONV
+Date of Issue: 2026-08-25
+Reporting Period: Evening of 2026-08-25 (18:00 – 22:00 Local Time)
+LOCATION OF INTEREST:
+47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+PRIMARY MONITORING STATION:
+NHMI-SYN-07-25 (Surface Anemometry & Convective Radar Node)
+EVENT CLASSIFICATION:
+Severe Summer Thunderstorm with High-Impact Gust Front and Downburst Characteristics
+METEOROLOGICAL OBSERVATIONS AND DATA:
+Between 19:45 and 20:30 local time, automated surface sensors and Doppler radar systems recorded a rapid intensification of convective activity over the specified coordinates. Key atmospheric parameters measured during the event peak include:
+- Peak Gust Wind Speed: 92 km/h (recorded at 20:12)
+- Sustained Wind Velocity: 58 km/h during convective passage
+- Vertical Wind Shear (0–6 km): 35 knots, supporting organized supercellular structure
+- Precipitation Intensity: Maximum rate of 31 mm/hr; cumulative total of 48 mm over the 90-minute monitoring window
+- Barometric Pressure: Rapid fall of 5.1 hPa preceding storm onset, indicating strong low-level convergence
+- Lightning Activity: 168 cloud-to-ground discharges detected within a 5-kilometer radius of the site
+- Radar Reflectivity: Peak values of 65 dBZ, consistent with heavy rain cores and large hydrometeor development
+TECHNICAL ANALYSIS:
+The atmospheric environment was characterized by high convective available potential energy (CAPE) exceeding 2,200 J/kg, combined with a low-level jet stream that enhanced storm motion and localized wind loading. Surface observations confirm the passage of a mature cumulonimbus outflow boundary. The recorded wind speeds significantly exceed standard threshold values for vegetation stress and structural limb failure. The combination of saturated soil moisture from antecedent rainfall and the sudden onset of high-velocity gusts created conditions highly conducive to large-scale branch fracture and mechanical displacement. The precipitation mechanism was strictly convective, with rapid accumulation rates consistent with the reported environmental exposure and interior water ingress pathways.
+OFFICIAL DETERMINATION:
+The National Hydrometeorological Institute confirms that the atmospheric conditions recorded at the specified location and time meet the technical criteria for a severe convective weather event. The measured wind velocities, precipitation intensity, and storm structure are scientifically consistent with the physical mechanisms required to produce the reported environmental impacts and structural interactions.
+AUTHORIZED SIGNATORY:
+Dr. L. M. V., Senior Convective Meteorologist
+National Hydrometeorological Institute (NHMI)
+Division of Severe Weather Analysis

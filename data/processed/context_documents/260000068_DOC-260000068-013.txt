@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000068
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Main Electrical Entrance Cut-Out Box (House): Replacement item value  --> €7,440.00
+  * Primary Consumer Distribution Board (House): Replacement item value  --> €1,400.00
+  * Internal Copper Feeder Cable Run (House): Repair: materials €1,833.53, labor €3,913.87, disposal €1,692.60  --> €7,440.00
+  * Fixed Double Wall Socket Outlet (House): Repair: materials €26.35, labor €50.07, disposal €11.58  --> €88.00
+
+Assessed total: €16,368.00
+VAT 20%: €3,273.60
+Total assessed: €19,641.60

@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-66
+- Policy ID: PZ-PBI-500000067
+- Claim ID: 260000966
+- Date of loss: 2026-07-03
+- Date reported: 2026-07-17
+- Risk: Overvoltage
+- Cause of loss: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Loss summary: Damage to Flat
+- Damage description: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Contact address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+- Contact phone: SYN-Phone+884 69 000069
+- Contact IBAN: VLT00 0000 0000 0000 0000 70
+Damaged items
+- Fixed copper branch circuit wiring running along kitchen wall studs (Flat / Overvoltage): REPLACEMENT  Estimated cost: €700
+- Wall-mounted multi-gang power outlet assembly serving built-in appliances (Flat / Overvoltage): REPAIR  Estimated cost: €70
+- Main electrical distribution board enclosure and internal busbar terminals (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Built-in dishwasher fixed control interface panel mounted beneath countertop (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Surge arrestor module installed inside the primary electrical panel (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On July 3, 2026, a severe summer thunderstorm caused a lightning-induced overvoltage surge at my residential flat located at 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country. As the property owner, I confirm the surge immediately damaged fixed electrical infrastructure, specifically resulting in the dishwasher base board and motor destroyed by overvoltage after warranty, alongside the main distribution panel and wiring. I took immediate mitigating action by disconnecting the affected equipment and arranging a professional assessment. I allow inspection of the premises and have preserved the damaged items for documentation before any permanent repairs.

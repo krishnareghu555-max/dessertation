@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002334
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Three-seater linen armchair (Household contents): Replacement item value  --> €1,950.59
+  * Solid oak dining table (Household contents): Repair: materials €1,862.03, labor €698.90, disposal €541.15  --> €3,102.08
+  * Cotton quilt bedspread (Household contents): Repair: materials €322.45, labor €87.63, disposal €89.63  --> €499.71
+  * Ceramic floor vase (Household contents): Replacement item value  --> €8,660.32
+  * Woven wool area rug (Household contents): Repair: materials €222.94, labor €97.07, disposal €61.49  --> €381.50
+
+Assessed total: €14,594.20
+VAT 20%: €2,918.84
+Total assessed: €17,513.04

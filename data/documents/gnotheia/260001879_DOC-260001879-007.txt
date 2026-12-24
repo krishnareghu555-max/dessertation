@@ -1,0 +1,16 @@
+Invoice No. F260001879
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Solid oak parquet flooring (Flat): Material €1,718.57, Labor €2,535.78, Disposal €745.65  ... €5,000.00
+  - Interior gypsum drywall partition (Flat): Material €1,982.64, Labor €2,596.94, Disposal €420.42  ... €5,000.00
+  - Timber baseboard skirting (Flat): Replacement item value  ... €200.00
+  - Sub-floor plywood layer (Flat): Material €2,327.87, Labor €4,180.09, Disposal €1,492.04  ... €8,000.00
+
+Subtotal: €18,200.00
+VAT 20%: €3,640.00
+Total: €21,840.00

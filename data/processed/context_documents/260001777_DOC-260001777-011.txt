@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001777
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Solid oak dining bench (Household contents): Repair: materials €1,516.00, labor €527.54, disposal €96.39  --> €2,139.93
+  * Woven jute floor mat (Household contents): Replacement item value  --> €245.00
+  * Cotton dish towel set (Household contents): Replacement item value  --> €96.00
+  * Freestanding wooden spice cabinet (Household contents): Repair: materials €553.71, labor €213.02, disposal €133.66  --> €900.39
+  * Laundry hamper with lid (Household contents): Repair: materials €118.49, labor €23.49, disposal €8.02  --> €150.00
+
+Assessed total: €3,531.32
+VAT 20%: €706.26
+Total assessed: €4,237.58

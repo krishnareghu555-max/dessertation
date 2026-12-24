@@ -1,0 +1,35 @@
+FIRE BRIGADE INCIDENT RESPONSE REPORT
+REPORT NUMBER: FB-2026-0712-096
+DATE OF INCIDENT: 2026-07-12
+INCIDENT TYPE: EXPLOSION / STRUCTURAL FAILURE
+INCIDENT DATA:
+LOCATION: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+TIME OF DISPATCH: 06:15
+TIME OF ARRIVAL: 06:32
+WEATHER CONDITIONS: Clear, hot, high humidity
+PROPERTY OCCUPANCY: Occupied (Residential)
+RESOURCE DEPLOYMENT:
+- Unit 1: Heavy Rescue Engine
+- Unit 4: Ladder Truck
+- Personnel: 6 Firefighters, 1 Incident Commander
+- Equipment: Gas detection monitors, ventilation fans, structural shoring, gas-cutting tools
+INCIDENT NARRATIVE:
+At 06:15, the dispatch center received a report of a loud explosion and subsequent structural damage at the residential property located at 96 SYN-Street-96. No active fire was reported at the time of the call, though residents indicated a rupture in the utility room.
+Upon arrival at 06:32, the Incident Commander observed significant structural deformation. The primary entry door to the utility room was blown inward, and debris was scattered throughout the hallway. The air quality was compromised by dust and particulate matter resulting from the blast.
+Investigation determined the origin of the incident to be a catastrophic explosion of a fixed domestic heating boiler located within the utility room. The failure of the boiler unit generated a sudden release of high-pressure energy, resulting in severe overpressure damage. The blast wave impacted the interior of the structure, causing the following specific damages:
+1. Load-bearing brick partition walls in the utility room were cracked and partially collapsed.
+2. Timber floor joists at the kitchen/utility boundary were destroyed by shockwave force.
+3. Plasterboard ceiling linings in the hallway were heavily damaged by overpressure.
+4. The fixed steel gas supply pipe serving the appliance was ruptured.
+FIREFIGHTING ACTIONS:
+1. **Scene Safety:** Crews established a perimeter to prevent public access due to compromised structural integrity.
+2. **Hazard Mitigation:** The main gas supply valve was located and shut off immediately to prevent further gas leakage or secondary explosion risks.
+3. **Ventilation:** Mechanical ventilation fans were deployed to clear the interior of hazardous particulates and potential gas accumulation.
+4. **Structural Assessment:** The Incident Commander, in consultation with on-site structural assessment personnel, confirmed that the building’s load-bearing capacity had been significantly reduced. The residence was deemed uninhabitable.
+5. **Property Security:** The property was secured, and the scene was handed over to relevant authorities for further investigation.
+CONCLUSION:
+The incident is classified as a mechanical explosion originating from a fixed heating appliance. No active fire suppression was required; however, significant structural repairs will be necessary to restore the property to a safe condition.
+REPORT PREPARED BY:
+OFFICER J. NOVAK
+FIRE BRIGADE COMMAND
+DATE: 2026-07-12

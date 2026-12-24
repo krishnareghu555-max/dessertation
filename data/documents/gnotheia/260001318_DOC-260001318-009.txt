@@ -1,0 +1,44 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-27-STR-001
+DATE OF ISSUE: 2026-08-27
+STATUS: FINAL
+SUBJECT: Verification of Severe Convective Storm Event and Atmospheric Electrical Activity
+1. GENERAL INFORMATION
+The National Hydrometeorological Institute (NHMI) hereby submits this technical assessment regarding meteorological conditions observed on 2026-08-27. This report verifies the presence of severe convective activity within the designated zone.
+Location of Interest: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Primary Monitoring Station: STN-SYN-01 (Reference Grid: 48.12N, 17.05E)
+Reporting Period: 13:00 to 18:00 Local Time (UTC+2)
+2. EVENT CLASSIFICATION
+Based on observational data collected by the STN-SYN-01 network and satellite telemetry, the event is classified as a Severe Summer Thunderstorm with High Electrical Potential. The meteorological parameters exceeded the national thresholds for "Extreme Convective Hazard" (Level 4 on the National Storm Severity Scale).
+3. METEOROLOGICAL MEASUREMENTS
+During the late afternoon reporting window, the following critical measurements were recorded at the primary monitoring station and surrounding sub-stations:
+Atmospheric Pressure:
+- Minimum Barometric Pressure: 992.4 hPa (recorded at 14:45)
+- Pressure Drop Rate: -3.2 hPa per hour (indicative of rapid updraft instability)
+Precipitation:
+- Peak Hourly Rainfall Intensity: 58.4 mm/h
+- Total Accumulation (Event Duration): 72.1 mm
+- Classification: Heavy to Extreme Precipitation
+Wind Velocity:
+- Sustained Wind Speed: 45 km/h
+- Peak Gust Velocity: 108 km/h (recorded at 15:12)
+- Gust Direction: Variable (Shifting NW to SE)
+Electrical Activity (Lightning):
+- Cloud-to-Ground (CG) Strikes within 5km Radius: 142 strikes
+- Peak Strike Density: 35 strikes per minute (15:05–15:15)
+- Peak Current Estimate: >150 kA (High-Voltage Discharge)
+- Inter-Strike Interval: <4 seconds during peak activity
+4. ATMOSPHERIC STABILITY INDICES
+Analysis of vertical atmospheric profiles indicates extreme instability conducive to severe electrical discharge and induced voltage surges.
+- Convective Available Potential Energy (CAPE): 3,450 J/kg
+- Lifted Index (LI): -12.5
+- Electrical Potential Gradient: Critical Threshold Exceeded
+5. TECHNICAL CONCLUSION
+The NHMI confirms that on 2026-08-27, the location 21 SYN-Street-21, SYN-City-01 was subject to a severe meteorological event characterized by intense lightning activity and high-voltage atmospheric discharge. The recorded density of cloud-to-ground strikes and the associated electromagnetic pulse potential are consistent with conditions capable of inducing transient overvoltage events in local electrical infrastructure.
+The data presented herein is derived solely from official hydrometeorological instrumentation and represents the physical state of the atmosphere at the time of the incident.
+AUTHORIZED SIGNATURE:
+Dr. [Synthetic Name]
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01, SYN-Country

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-WEA-2026-0730-SYN04
+STATION IDENTIFIER: MET-SYN-C04-14
+OBSERVATION PERIOD: 2026-07-30, 13:00 – 18:00 LOCAL TIME
+GEOGRAPHIC SECTOR: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe convective thunderstorm complex affecting the specified geographic sector on the date of record. Atmospheric monitoring networks registered extreme meteorological parameters consistent with high-intensity electrical discharge phenomena and rapid pressure fluctuations. The observed conditions are technically classified as conducive to the induction of high-voltage transients within localized terrestrial electrical infrastructure due to proximity effects from cloud-to-ground lightning discharges.
+METEOROLOGICAL MEASUREMENTS:
+Automated synoptic stations and mobile radar units within the KRP-94 01 administrative grid recorded the following peak parameters during the event window:
+- Precipitation Intensity: Peak accumulation of 58.4 mm recorded within a 90-minute interval. Rainfall rate exceeded 35 mm/hr at 14:45 local time.
+- Wind Velocity: Sustained winds of 42 km/h with maximum gusts reaching 94 km/h from a south-southwesterly direction (210°). Gusts were associated with downdraft outflow boundaries.
+- Atmospheric Pressure: Barometric pressure exhibited a rapid fall of 6.8 hPa over a 45-minute period, indicative of a strong mesoscale convective vortex.
+- Electrical Activity: Lightning detection networks registered 142 cloud-to-ground (CG) discharges within a 5-kilometer radius of the observation point. Peak strike density reached 18 CG flashes per square kilometer per minute. Close-proximity strikes (within 300 meters) were confirmed by localized electromagnetic field sensors.
+HYDROLOGICAL AND ATMOSPHERIC CONTEXT:
+Soil moisture indices prior to the event indicated saturated conditions, enhancing convective instability. The vertical development of cumulonimbus clouds exceeded 12,000 meters above ground level, facilitating significant charge separation between ice crystals and graupel layers. This vertical charge gradient resulted in frequent intra-cloud and cloud-to-ground breakdown events.
+SEVERITY CLASSIFICATION:
+Based on the National Convective Storm Severity Index (NCSSI), this event is classified as CATEGORY 3 (SEVERE). The combination of high-velocity wind gusts, intense precipitation rates, and dense lightning activity exceeds the threshold for standard convective activity and aligns with parameters known to generate electromagnetic interference and conductive surges in unshielded electrical entry points.
+TECHNICAL CONCLUSION:
+The meteorological data conclusively verifies the presence of extreme atmospheric electrical activity and rapid pressure differentials at the specified location and time. The recorded lightning density and proximity parameters are consistent with the physical mechanisms required to induce overvoltage transients in residential electrical distribution panels through conductive coupling and electromagnetic induction.
+AUTHORIZED SIGNATORY:
+Dr. L. V. Kováč
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

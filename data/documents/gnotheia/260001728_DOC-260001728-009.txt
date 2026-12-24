@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-MET-2026-0709-KRP13
+ISSUANCE DATE: 2026-07-09
+STATION IDENTIFIER: SYN-01-AUTO (Primary Reference) / RADAR NODE KRP-13A
+OBSERVATION COORDINATES: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm / Extreme Atmospheric Precipitation
+SYNOPTIC CONTEXT: Unstable air mass with high convective available potential energy (CAPE)
+1. METEOROLOGICAL OBSERVATIONS AND DATA LOG
+During the observation window on 2026-07-09, the NHMI automated monitoring network recorded a significant convective weather system impacting the KRP-13 administrative district. The event was characterized by rapid vertical cloud development and intense, short-duration precipitation. The following quantitative parameters were logged at the primary reference station and corroborated by adjacent radar nodes:
+- TOTAL PRECIPITATION ACCUMULATION: 72.4 mm (recorded between 13:15 and 15:45 local time)
+- PEAK RAINFALL INTENSITY: 28.6 mm per 10-minute interval (observed at 14:22)
+- MAXIMUM WIND GUSTS: 84 km/h (associated with microburst downdrafts)
+- ATMOSPHERIC PRESSURE: Rapid barometric fall of 6.2 hPa preceding storm onset; minimum recorded at 998.4 hPa
+- CLOUD COVER TYPE: Cumulonimbus congestus with extensive anvil development
+- RADAR REFLECTIVITY: Peak values exceeding 65 dBZ, indicating heavy precipitation cores and high liquid water content
+- SURFACE TEMPERATURE: 29.4 °C dropping to 24.1 °C during peak convective activity
+- DEW POINT: 18.7 °C
+2. HYDROLOGICAL ASSESSMENT AND SEVERITY CLASSIFICATION
+The recorded precipitation intensity significantly exceeded the standard hourly design thresholds for the region. The hydrological response at the specified coordinates was strictly precipitation-driven. Radar imagery confirms that the convective cell maintained a stationary to slow-moving trajectory over the target zone for approximately 90 minutes, resulting in extreme localized saturation.
+The rapid rate of precipitation descent, combined with the high kinetic energy of the falling hydrometeors, generated immediate surface runoff. The event exhibits all technical characteristics of a severe atmospheric precipitation incident, including high intensity, short duration, and convective origin. No evidence of fluvial inundation, prolonged groundwater rise, or non-atmospheric hydrological drivers was detected within the monitoring data.
+3. OFFICIAL DETERMINATION
+Based on the verified station data and radar analysis, the NHMI confirms that on 2026-07-09, the location at 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country experienced an extreme atmospheric precipitation event. The meteorological conditions recorded satisfy the technical criteria for severe convective rainfall. The intensity and duration of the precipitation event are sufficient to account for significant surface water accumulation and subsequent hydrological impact at the site.
+This report serves as the official technical verification of the meteorological conditions associated with the reported event.
+AUTHORIZED SIGNATURE:
+Dr. J. Novak
+Senior Hydrologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

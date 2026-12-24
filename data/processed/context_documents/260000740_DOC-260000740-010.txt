@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000740
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Sealed corrugated cardboard box containing whole-wheat penne pasta (Household contents): Replacement item value  --> €140.00
+  * Glass mason jar preserving artisanal mixed-berry jam (Household contents): Repair: materials €58.60, labor €23.91, disposal €6.49  --> €89.00
+  * Vacuum-sealed polyethylene bag filled with dried black beans (Household contents): Repair: materials €570.23, labor €153.13, disposal €136.94  --> €860.30
+  * Rectangular steel canister storing long-grain white rice (Household contents): Replacement item value  --> €150.00
+  * Multi-chamber plastic organizer containing assorted culinary spice blends (Household contents): Repair: materials €1,051.45, labor €249.99, disposal €132.55  --> €1,433.99
+  * Stacked paper cartons of dehydrated vegetable soup mix (Household contents): Replacement item value  --> €1,771.17
+
+Assessed total: €4,444.46
+VAT 20%: €888.89
+Total assessed: €5,333.35

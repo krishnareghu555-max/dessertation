@@ -1,0 +1,8 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-08
+Station ID: NHMI-SYN-02-08
+Location: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Summary:
+On 2026-08-08, between 15:30 and 17:45 local time, automated monitoring networks recorded a severe localized thunderstorm event over the specified coordinates. Atmospheric conditions transitioned from stable high-pressure heat (peak 34.2°C) to rapid convective instability. Sensors logged peak wind gusts of 88 km/h and cumulative precipitation of 47.5 mm within a 90-minute window. The lightning detection array registered 142 cloud-to-ground discharges within a 3-kilometer radius of the site, indicating intense electrostatic activity consistent with hazardous storm conditions. The event is classified under Severity Category SLT-3 (Severe Localized Thunderstorm). Data confirms the presence of extreme meteorological parameters at the time of the reported incident.
+End of Report.

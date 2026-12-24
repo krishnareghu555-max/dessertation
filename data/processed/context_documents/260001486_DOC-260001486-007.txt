@@ -1,0 +1,16 @@
+Invoice No. F260001486
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Three-Seater Linen Upholstered Sofa (Household contents): Material €2,656.74, Labor €812.99, Disposal €169.65  ... €3,639.38
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Heavy Cotton Window Drapes (Household contents): Material €300.30, Labor €119.44, Disposal €48.00  ... €467.74
+  - Solid Wood Dining Table (Household contents): Material €354.30, Labor €107.52, Disposal €44.33  ... €506.15
+
+Subtotal: €4,963.27
+VAT 20%: €992.65
+Total: €5,955.92

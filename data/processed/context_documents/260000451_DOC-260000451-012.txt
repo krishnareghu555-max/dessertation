@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000451
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Corrugated galvanized steel roof panel (House): Replacement item value  --> €1,400.00
+  * Bituminous waterproof roof underlayment membrane (House): Repair: materials €4,731.45, labor €11,700.24, disposal €3,068.31  --> €19,500.00
+  * Softwood structural ceiling joist beam (House): Repair: materials €3,766.40, labor €4,480.97, disposal €1,252.63  --> €9,500.00
+  * Gypsum plasterboard ceiling tile (House): Replacement item value  --> €9,500.00
+  * Fiberglass cavity wall insulation batt (House): Repair: materials €2,559.42, labor €5,783.55, disposal €357.03  --> €8,700.00
+  * Aluminum exterior gutter downspout (House): Repair: materials €2,455.81, labor €3,912.24, disposal €1,311.95  --> €7,680.00
+
+Assessed total: €56,280.00
+VAT 20%: €11,256.00
+Total assessed: €67,536.00

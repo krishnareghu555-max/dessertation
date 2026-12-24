@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001814
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * Exterior render finish on south-facing masonry wall (House): Repair: materials €2,503.30, labor €4,808.71, disposal €1,787.99  --> €9,100.00
+  * Mineral wool thermal insulation batts in external wall cavity (House): Replacement item value  --> €9,300.00
+  * Interior gypsum plasterboard wall lining in living room (House): Repair: materials €3,162.89, labor €5,036.08, disposal €1,301.03  --> €9,500.00
+
+Assessed total: €27,900.00
+VAT 20%: €5,580.00
+Total assessed: €33,480.00

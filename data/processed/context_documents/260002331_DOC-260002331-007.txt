@@ -1,0 +1,44 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-31
+- Policy ID: PZ-PBI-000000032
+- Claim ID: 260002331
+- Date of loss: 2026-08-31
+- Date reported: 2026-09-01
+- Risk: Direct lightning strike
+- Cause of loss: Lightning traveled along metal guttering causing damage to the facade and window frames
+- Loss summary: Damage to House
+- Damage description: Lightning traveled along metal guttering causing damage to the facade and window frames
+- Contact address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+- Contact phone: SYN-Phone+884 34 000034
+- Contact IBAN: VLT00 0000 0000 0000 0000 35
+Damaged items
+- Traditional Terracotta Plain Clay Roof Tiles (House / Direct lightning strike): REPLACEMENT  Estimated cost: €23000
+- Painted Softwood Fascia Board (House / Direct lightning strike): REPAIR  Estimated cost: €5000
+- Hardwood Double-Casement Window Frame (House / Direct lightning strike): REPAIR  Estimated cost: €1800
+- Exposed Red Brick Chimney Stack (House / Direct lightning strike): REPAIR  Estimated cost: €4700
+- Galvanized Steel Downpipe Section (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Name: SYN-Given-5 SYN-Family-31
+Policy ID: PZ-PBI-000000032
+Claim ID: 260002331
+Contact Address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+Contact Phone: SYN-Phone+884 34 000034
+Contact IBAN: VLT00 0000 0000 0000 0000 35
+Date of Loss: 2026-08-31
+Date Reported: 2026-09-01
+Risk Category: Direct lightning strike
+Loss Summary: Damage to House
+Was Property Occupied: True
+Day of Incident: Monday
+Damage Description: On Monday, August 31, 2026, during a severe summer thunderstorm in the late afternoon, our property suffered a direct lightning strike. The lightning traveled along metal guttering causing damage to the facade and window frames. I was present at the property when the incident occurred. The initial impact shattered traditional terracotta plain clay roof tiles along the rear roof ridge near the chimney stack, exposing the underlying battens. These are original building components, and the structure was not undergoing construction or alteration at the time. The electrical current then traveled down the external metal guttering system, heavily damaging the painted softwood fascia board running horizontally beneath the eaves above the kitchen window with deep vertical charring. This intense localized heat also thermally shocked the hardwood double-casement window frame situated immediately below, causing longitudinal cracks and melting the glass glazing beads. Furthermore, the exposed red brick chimney stack on the rear elevation developed hairline fractures and spalling from the thermal stress, while a two-meter segment of the galvanized steel downpipe section on the side exterior wall melted with visible puncture holes where the discharge concentrated. I immediately disconnected the affected equipment from power and arranged for a certified building surveyor and forensic electrician to conduct a professional assessment of the damage.
+Mitigation Actions Taken: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

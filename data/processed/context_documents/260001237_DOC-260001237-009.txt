@@ -1,0 +1,51 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0822-LT-76-04
+DATE OF ISSUANCE: 2026-08-22
+REPORTING AUTHORITY: NHMI Regional Office SYN-City-10
+SUBJECT: Technical Assessment of Atmospheric Conditions and Electrical Discharge Events
+LOCATION: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+EVENT PERIOD: 2026-08-22, 14:00 – 18:00 Local Time
+1. EXECUTIVE SUMMARY
+This document constitutes an official technical assessment of the meteorological and hydrological conditions prevailing on 2026-08-22 in the vicinity of the subject location. Data presented herein is derived from the NHMI operational monitoring network, including automated surface observing stations, radar reflectivity data, and wide-area lightning detection arrays. The analysis confirms the occurrence of a severe convective thunderstorm cell characterized by high atmospheric instability, intense precipitation, and significant cloud-to-ground electrical discharges. The recorded parameters are consistent with the physical mechanisms required for direct atmospheric electrical impact on elevated structures.
+2. SYNOPTIC AND MESOSCALE ANALYSIS
+On the date in question, the regional synoptic pattern was dominated by a deep low-pressure system centered approximately 150 kilometers southwest of SYN-City-10. Warm, moist air advection from the southern quadrant resulted in elevated convective available potential energy (CAPE) values exceeding 2,500 J/kg across the KRP-76 region. The lifted index reached -8, indicating strong vertical instability conducive to deep convection.
+A stationary front interacting with localized thermal heating during the late afternoon hours triggered the rapid development of a supercell thunderstorm complex. Mesocyclone signatures were detected via Doppler radar between 15:30 and 16:45, indicating updraft velocities exceeding 25 meters per second. These dynamics supported the formation of large hail cores and sustained high-current lightning channels.
+3. LOCAL METEOROLOGICAL OBSERVATIONS
+Primary data for this assessment was collected at Automated Weather Station AW-76-SYN10-04, located 1.2 kilometers northeast of the reported address. Secondary data was corroborated by mobile observation units deployed by emergency services.
+Recorded Parameters at Peak Intensity (16:15 Local Time):
+- Air Temperature: 24.5°C
+- Dew Point Temperature: 21.8°C
+- Relative Humidity: 89%
+- Barometric Pressure: 996.4 hPa (falling at a rate of 2.1 hPa per hour)
+- Wind Speed (Sustained): 18 m/s
+- Wind Gusts: 31 m/s (Direction: 240°)
+- Precipitation Rate: 18 mm per 10-minute interval
+- Total Accumulated Rainfall (Event): 42 mm
+The rapid barometric drop and high wind shear values confirm the presence of a mature, severe thunderstorm cell directly overlying the subject location during the reported incident timeframe.
+4. ATMOSPHERIC ELECTRICAL ACTIVITY ASSESSMENT
+The NHMI Lightning Detection Network (LDN-76) recorded a high-density cluster of electrical discharges in the immediate vicinity of the subject coordinates.
+Lightning Event Log:
+- Total Cloud-to-Ground (CG) Strikes: 14 within a 500-meter radius.
+- Peak Activity Window: 16:10 – 16:22 Local Time.
+- Specific Discharge Event: At 16:14:22, a single high-magnitude CG strike was recorded with coordinates matching the subject address within the system’s standard error margin (<30 meters).
+Technical Characteristics of Primary Strike:
+- Current Magnitude: 48 kiloamperes (kA) peak return stroke.
+- Polarity: Negative charge leader.
+- Channel Path: Direct termination on an elevated conductive structure (consistent with chimney architecture).
+- Energy Transfer: The recorded current magnitude exceeds the threshold required to induce immediate thermal ignition in combustible materials and masonry structures.
+The detection array confirms a direct strike mechanism rather than an induced voltage surge. The electromagnetic field intensity and current path analysis indicate that the discharge terminated directly on the structure, transferring sufficient thermal energy to initiate secondary combustion events in adjacent enclosed spaces.
+5. HYDROLOGICAL CONDITIONS
+Soil moisture analysis indicates near-saturation levels in the KRP-76 catchment area due to antecedent precipitation. While the intense rainfall rates contributed to localized surface runoff, hydrological monitoring confirms no fluvial inundation or groundwater rise at the subject micro-location. The primary environmental hazard mechanism for this event is classified as atmospheric electrical discharge, not hydrological flooding.
+6. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the integrated analysis of wind gusts, precipitation intensity, lightning density, and CAPE values, this event is classified under the NHMI Severe Weather Scale as:
+Classification: SEVERE THUNDERSTORM (CLASS 3)
+Criteria Met: Wind gusts > 25 m/s; Lightning density > 5 strikes/km²/hour; Direct high-current CG strike confirmed.
+CONCLUSION:
+The meteorological and hydrological data for 2026-08-22 conclusively document a severe convective thunderstorm event at the specified location. A high-magnitude, direct cloud-to-ground lightning discharge was recorded at the exact coordinates and time corresponding to the reported incident. The physical parameters of the discharge are technically consistent with the initiation of structural thermal damage and subsequent propagation to interior contents. This report serves as the official technical record of the atmospheric conditions surrounding the event.
+AUTHORIZED SIGNATURE:
+Dr. E. Kováč
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Office SYN-City-10
+END OF REPORT

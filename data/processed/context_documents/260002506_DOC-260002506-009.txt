@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+REGIONAL OFFICE SYN-09
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-SYN-09-2026-0207-09
+DATE OF ISSUE: 2026-02-07
+REPORTING PERIOD: 2026-02-07 (00:00 to 12:00 Local Time)
+SUBJECT: SEVERE WINTER STORM AND SNOW ACCUMULATION EVENT
+LOCATION: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+1. SYNOPSIS
+On February 7, 2026, the subject coordinates were impacted by a high-intensity winter precipitation event. Synoptic analysis indicates a deepening low-pressure system situated to the northwest, interacting with a dense cold air mass. This configuration generated a strong moisture flux, resulting in prolonged heavy snowfall and significant accumulation across the region.
+2. STATION DATA
+Data sourced from automated weather station SYN-MET-09-KRP (Grid Ref: 49.1N, 18.2E), located within a 5km radius of the subject location.
+- Time of Peak Intensity: 09:45 to 10:30 Local Time.
+- Air Temperature: -8°C (Sustained); Freezing Level Altitude: 1,200m.
+- Precipitation Rate: 4.5 mm/hour (liquid equivalent).
+- Total Accumulation (12-hour period): 42 cm.
+- Snow Density: High (0.32 kg/L); Classification: Wet, cohesive snowpack.
+- Wind Speed: Sustained 35 km/h; Gusts recorded up to 84 km/h from the North-Northwest.
+3. HYDROMETEOROLOGICAL ANALYSIS
+The event is characterized by the rapid accumulation of high-density snow. Vertical profiling via radiosonde data indicates a stable inversion layer at 850 hPa, preventing vertical mixing and concentrating the precipitation load at surface level. The wind shear between 1,000 meters and the surface was recorded at 40 knots, creating significant aerodynamic drag on the snowpack.
+The thermal profile maintained temperatures near the freezing point, increasing the specific weight of the precipitation. This combination of high volumetric density and wind-induced drift generated extreme transient gravitational loads on exposed horizontal surfaces. The recorded parameters confirm that the primary hazard mechanism was the gravitational force exerted by the accumulated snow and ice mass, which destabilized and displaced the material onto lower elevations.
+4. SEVERITY CLASSIFICATION
+Based on the National Hazard Scale for Winter Weather Events, this occurrence is classified as:
+LEVEL 3: SEVERE SNOW LOAD EVENT
+The recorded parameters exceed the 90th percentile for historical winter data in the SYN-City-09 region.
+5. CONCLUSION
+The meteorological conditions recorded on February 7, 2026, constitute a severe natural hazard event. The atmospheric forces described above are the direct cause of the physical impact and displacement observed at the subject location.
+AUTHORIZED BY:
+Dr. SYN-Name-09
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+CONTACT: SYN-Phone+884 09 00000000
+EMAIL: syn-office@nhmi-syn.gov.svc

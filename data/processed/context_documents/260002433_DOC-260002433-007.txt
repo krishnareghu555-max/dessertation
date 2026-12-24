@@ -1,0 +1,16 @@
+Invoice No. F260002433
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Mineral wool thermal insulation batts (House): Material €1,101.87, Labor €1,725.43, Disposal €672.70  ... €3,500.00
+  - Internal low-voltage lighting control cabling (House): Replacement item value  ... €8,000.00
+  - Wooden roof sheathing boards (House): Material €4,401.07, Labor €7,156.15, Disposal €1,279.63  ... €12,836.85
+  - Steel ventilation grille mounting frame (House): Replacement item value  ... €2,500.00
+
+Subtotal: €26,836.85
+VAT 20%: €5,367.37
+Total: €32,204.22

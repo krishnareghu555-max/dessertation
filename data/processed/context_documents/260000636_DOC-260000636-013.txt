@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000636
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Repair: materials €179.27, labor €52.73, disposal €18.00  --> €250.00
+  * Apple MacBook Pro 14-inch M2 Laptop (Electronic devices): Replacement item value  --> €2,666.11
+  * Solid oak 6-seater dining table (Household contents): Repair: materials €1,250.64, labor €353.61, disposal €193.75  --> €1,798.00
+  * Grey cotton-linen blend duvet cover set (Household contents): Repair: materials €552.32, labor €198.22, disposal €58.73  --> €809.27
+
+Assessed total: €8,370.58
+VAT 20%: €1,674.12
+Total assessed: €10,044.70

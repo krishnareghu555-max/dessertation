@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001086
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Reinforced concrete basement floor slab (House): Repair: materials €3,702.32, labor €5,720.81, disposal €1,496.87  --> €10,920.00
+  * External brick masonry foundation wall (House): Repair: materials €2,750.37, labor €6,074.67, disposal €674.96  --> €9,500.00
+  * Bituminous waterproofing membrane (House): Replacement item value  --> €7,440.00
+  * Internal drainage discharge pipe (House): Repair: materials €92.81, labor €196.00, disposal €107.19  --> €396.00
+  * Interior gypsum board partition wall (House): Repair: materials €2,728.98, labor €5,916.50, disposal €854.52  --> €9,500.00
+
+Assessed total: €37,756.00
+VAT 20%: €7,551.20
+Total assessed: €45,307.20

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001143
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Stored general household contents - Lower shelf zone (Household contents): Repair: materials €448.02, labor €96.60, disposal €98.09  --> €642.71
+  * Stored personal effects and miscellaneous items - Container cluster (Household contents): Replacement item value  --> €1,880.49
+  * Stored seasonal household goods - Upper rack grou (Household contents): Repair: materials €139.98, labor €32.37, disposal €27.65  --> €200.00
+  * Stored general furnishing materials - Floor stack (Household contents): Repair: materials €1,362.35, labor €255.98, disposal €438.33  --> €2,056.66
+
+Assessed total: €4,779.86
+VAT 20%: €955.97
+Total assessed: €5,735.83

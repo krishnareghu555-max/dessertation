@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-2026-0726-SYN05-KRP
+Report Date: 2026-07-26
+Subject: Meteorological Conditions Assessment for 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+This document constitutes the official meteorological record issued by the National Hydrometeorological Institute regarding atmospheric conditions affecting the referenced location. The data presented herein is derived from calibrated surface monitoring stations and the national lightning detection grid. This report is strictly limited to synoptic and localized weather parameters and contains no evaluation of structural integrity, liability, or policy provisions.
+MONITORING STATION DATA:
+Primary Station ID: SYN-STN-KRP05-01
+Station Location: 2.4 km Northeast of incident coordinates
+Elevation: 218 meters Above Sea Level
+Data Collection Period: 17:00 – 21:30 Local Time (2026-07-26)
+RECORDED METEOROLOGICAL PARAMETERS:
+Atmospheric Pressure: 1006 hPa (Rapid falling trend indicative of convective cell approach)
+Surface Temperature: 27.8°C
+Dew Point Temperature: 21.5°C (High relative humidity and moisture content)
+Wind Conditions: Sustained 45 km/h; Peak gusts recorded at 98 km/h (Directional shift from Southwest to Northwest)
+Precipitation Intensity: Peak rate of 48.2 mm/hour; Cumulative total 124.5 mm over 4-hour window
+Lightning Activity: 156 Cloud-to-Ground (CG) strikes detected within 5 km radius. Peak strike density: 22 events per minute.
+EVENT CLASSIFICATION AND ANALYSIS:
+The synoptic environment on the evening of July 26, 2026, was characterized by extreme convective available potential energy (CAPE exceeding 2,800 J/kg) and strong vertical wind shear. These conditions generated a severe supercell thunderstorm with a well-defined mesocyclone. The national lightning detection network registered a high frequency of high-amplitude positive and negative cloud-to-ground discharges. Positive cloud-to-ground (+CG) strikes, which carry significantly higher current potential and energy transfer, were observed in close proximity to the reporting coordinates.
+The recorded parameters confirm an extreme electrical hazard environment. The density and amplitude of the cloud-to-ground discharges are consistent with conditions capable of producing direct atmospheric electrical contact with elevated residential structures. No anomalous subsurface hydrological activity, groundwater rise, or flood-related indicators were detected that would suggest alternative causation mechanisms. While the meteorological data confirms the presence of a severe direct-strike hazard environment, the precise attribution of individual structural failure points remains outside the scope of atmospheric analysis.
+The intensity of the convective system and the energy transfer associated with the recorded lightning activity represent a substantial physical risk to infrastructure. This report serves as the official technical verification of the severe weather event parameters for the stated date and location.
+Prepared by:
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute

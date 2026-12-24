@@ -1,0 +1,10 @@
+Site Inspection Report
+Inspector: SYN-Inspector-84489
+Date: 2026-08-28
+Location: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+This report documents the physical condition of the residential property following a loss event on 2026-08-16. At the time of the loss, the property was occupied. The damage corresponds to a severe localized summer thunderstorm with intense cloud-to-ground lightning strikes that triggered a utility grid malfunction. This event sent a lethal overvoltage surge through the electrical system, resulting in simultaneous failure of multiple connected devices.
+In the living room, a Sony Bravia KD-55X90K 55-inch 4K UHD Smart TV was found in a destroyed state. The main control board was short-circuited by the incoming power surge via the HDMI ports, rendering the screen permanently black and the unit non-functional. Also located in the living room on a shelf, a pair of Bose QuietComfort Ultra Wireless Headphones was heavily damaged. The internal battery management system and audio driver circuits were destroyed, with visible burn marks on the components indicating induced current damage.
+In the bedroom, a Samsung Galaxy S24 Ultra Smartphone was found on the nightstand in a destroyed condition. The motherboard was fried, and the lithium-ion battery is severely swollen due to the sudden voltage spike while the device was charging during the storm.
+In the kitchen, an Automatic Stainless Steel Microwave Oven located on the countertop was destroyed. The internal magnetron and control panel circuitry were melted, indicating a high-voltage surge passed through the mains socket.
+Finally, in the hallway, an Autonomous Robotic Vacuum Cleaner was found destroyed. The navigation sensors and central processing unit were burnt out, and melted wiring was observed, leaving the unit unable to operate.
+The damage pattern indicates a single event affecting multiple rooms. The overall physical damage is significant. Mitigation measures included disconnecting the affected equipment from power. No other structural anomalies were observed during this inspection.

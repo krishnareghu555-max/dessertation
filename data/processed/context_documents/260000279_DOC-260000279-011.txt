@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000279
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Utility Room Plasterboard Partition Wall (House): Repair: materials €2,687.60, labor €4,788.44, disposal €2,223.96  --> €9,700.00
+  * Ceramic Tiled Flooring in Utility Room (House): Replacement item value  --> €7,500.00
+  * Copper Hot-Water Supply Pipe (House): Replacement item value  --> €445.00
+  * Hallway Adjacent Door Frame (House): Repair: materials €301.57, labor €916.08, disposal €182.35  --> €1,400.00
+  * Suspended Plaster Ceiling Panel (House): Repair: materials €413.95, labor €748.55, disposal €172.50  --> €1,335.00
+
+Assessed total: €20,380.00
+VAT 20%: €4,076.00
+Total assessed: €24,456.00

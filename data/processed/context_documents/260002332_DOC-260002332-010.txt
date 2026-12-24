@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002332
+Assessor: SYN-Inspector-86706
+Address: 792 SYN-Street-86706, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 05 086705
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Rear Exterior Masonry Wall (House): Repair: materials €3,429.36, labor €4,753.09, disposal €1,517.55  --> €9,700.00
+  * Reinforced Concrete Foundation Slab (House): Repair: materials €2,929.80, labor €4,252.22, disposal €497.98  --> €7,680.00
+  * Fixed Stone Access Staircase (House): Replacement item value  --> €6,880.00
+  * Ground Floor Window Assembly (House): Replacement item value  --> €1,840.00
+  * Internal Plaster Partition Wall (House): Repair: materials €953.25, labor €2,153.12, disposal €826.10  --> €3,932.47
+
+Assessed total: €30,032.47
+VAT 20%: €6,006.49
+Total assessed: €36,038.96

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001596
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Basement reinforced concrete floor slab (House): Repair: materials €2,985.28, labor €5,192.21, disposal €2,142.51  --> €10,320.00
+  * Ground-floor interior partition drywall panels (House): Repair: materials €462.92, labor €718.06, disposal €304.02  --> €1,485.00
+  * Exterior grade-one timber cladding boards (House): Repair: materials €2,642.49, labor €3,698.57, disposal €698.94  --> €7,040.00
+  * Cellar ventilation ductwork assembly (House): Replacement item value  --> €2,400.00
+
+Assessed total: €21,245.00
+VAT 20%: €4,249.00
+Total assessed: €25,494.00

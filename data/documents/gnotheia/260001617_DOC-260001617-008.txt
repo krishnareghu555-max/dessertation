@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-17
+- Policy ID: PZ-PBI-500000018
+- Claim ID: 260001617
+- Date of loss: 2026-07-23
+- Date reported: 2026-08-02
+- Risk: Flood
+- Cause of loss: Prolonged heavy rainfall caused 3rd-degree flood activity and groundwater rise
+- Loss summary: Damage to House
+- Damage description: Prolonged heavy rainfall caused 3rd-degree flood activity and groundwater rise
+- Contact address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+- Contact phone: SYN-Phone+884 20 000020
+- Contact IBAN: VLT00 0000 0000 0000 0000 21
+Damaged items
+- Basement concrete foundation wall (House / Flood): REPAIR  Estimated cost: €9500
+- Ground floor reinforced concrete slab (House / Flood): REPLACEMENT  Estimated cost: €9000
+- Load-bearing masonry exterior walls (House / Flood): REPAIR  Estimated cost: €12000
+- Internal structural timber framing (House / Flood): REPAIR  Estimated cost: €5500
+- Interior partition drywall systems (House / Flood): REPLACEMENT  Estimated cost: €7000
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Started drying out the affected area
+Claimant narrative
+I am SYN-Given-17 SYN-Family-17, submitting claim 260001617 under policy PZ-PBI-500000018 for my residence at 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country. On July 23, 2026, prolonged heavy rainfall caused 3rd-degree flood activity and groundwater rise, resulting in severe structural damage. The basement concrete foundation wall and ground floor reinforced concrete slab were heavily saturated and compromised. Load-bearing masonry exterior walls, internal structural timber framing in the upper voids, and interior partition drywall systems throughout the living areas suffered extensive water damage. I confirm I own this residential property, there have been no material increases in risk or long-term unoccupancy, and I took immediate action to remove standing water and dry the affected areas. I allow full inspection and have preserved all damaged items for assessment.

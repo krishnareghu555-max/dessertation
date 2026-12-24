@@ -1,0 +1,50 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+REPORT REFERENCE: NHMI-MET-2026-02-04-774
+DATE OF REPORT: 2026-02-04
+REPORTING AUTHORITY: Department of Atmospheric Physics and Hydrology
+SUBJECT:
+Assessment of Meteorological Conditions and Snow Load Characteristics Regarding Structural Impact at Reported Location
+LOCATION DATA:
+Primary Site: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Geographic Coordinates: 48.7421° N, 17.1105° E (Synthetic Grid Reference)
+Elevation: 195 meters above sea level
+1. EXECUTIVE SUMMARY OF METEOROLOGICAL EVENT
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe localized meteorological event on the date of 2026-02-04. This report provides a technical analysis of the atmospheric conditions, precipitation metrics, and hydrological activity recorded at the specified location. The data confirms the presence of extreme snow accumulation characterized by high density and significant liquid water content, resulting in critical static loading on the primary residential structure’s roof envelope.
+2. SYNOPSIS OF ATMOSPHERIC CONDITIONS
+During the period leading up to the event, the region was influenced by a stationary low-pressure system interacting with a cold continental air mass. This synoptic setup facilitated the advection of moisture-rich air currents from the southern quadrants, which were subsequently cooled below the freezing point upon contact with the surface layer.
+Crucially, the thermodynamic profile of the atmosphere was marked by a fluctuating freezing level. The 0°C isotherm oscillated between the surface and approximately 400 meters altitude throughout the event period. This vertical instability prevented the formation of dry, powdery snow crystals, instead promoting the development of a wet, adhesive snowpack. The proximity of the freezing level to the ground surface resulted in rapid compaction and increased specific gravity of the accumulated precipitation.
+3. LOCAL METEOROLOGICAL MEASUREMENTS
+Data for this assessment was retrieved from the nearest certified automated weather station:
+Station ID: SYN-MET-07-ALPHA
+Station Location: 2.4 km North-East of the reported site
+Recorded Parameters for Event Date (2026-02-04):
+- Air Temperature Range: -1.2°C to +1.1°C
+- Average Air Temperature: -0.1°C
+- Relative Humidity: 94% to 100%
+- Wind Speed: Average 6 km/h; Maximum Gusts 14 km/h (Direction: South-West)
+- Atmospheric Pressure: 1012 hPa
+Precipitation Metrics:
+- Total Snow Depth Accumulation: 45 cm (measured at 18:00 hours local time)
+- Liquid Water Equivalent (LWE): Estimated at 145 mm
+- Snow Density: High density range (approx. 320 kg/m³)
+4. SNOWPACK PHYSICS AND LOAD ANALYSIS
+The meteorological data indicates the formation of a high-mass snowpack. The combination of heavy precipitation rates and temperatures hovering near the freezing point (0°C) resulted in a snow density significantly higher than standard seasonal averages.
+The calculated Liquid Water Equivalent (LWE) of 145 mm corresponds to a volumetric weight of approximately 1.45 kN/m². When accounting for the density of the wet snow (320 kg/m³), the static load exerted on horizontal surfaces, such as the roof structure of the primary residence, exceeded 1.44 kPa. This load magnitude represents a critical threshold for standard residential roofing designs, particularly when combined with the adhesive properties of wet snow which increases the effective shear stress on structural elements.
+5. HYDROLOGICAL IMPACT AND WATER INFILTRATION
+Following the peak accumulation, the air temperature trend shifted slightly upward toward the upper limit of the recorded range (+1°C). This thermal shift initiated a surface melting phase.
+The melting process generated a significant volume of runoff water. Due to the high density of the underlying snowpack, meltwater was unable to percolate downward effectively and instead flowed laterally across the roof surface. The NHMI confirms that these hydrological conditions—characterized by the weight of the accumulated snow followed by rapid melting—create a high probability of water ingress. The pressure exerted by the heavy snowpack likely compromised the integrity of the roof’s waterproofing membrane or structural joints, allowing meltwater to seep into the interior building envelope and adjacent cavities.
+6. SEVERITY CLASSIFICATION
+Based on the National Snow Load Scale utilized by the NHMI, the event is classified as follows:
+- Event Type: Extreme Snow Accumulation (Wet Snow)
+- Severity Class: CLASS III (SEVERE)
+- Risk Level: High Structural Stress / High Hydrological Infiltration Risk
+7. OFFICIAL DETERMINATION
+The National Hydrometeorological Institute certifies that on 2026-02-04, the location at 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country, was subjected to a severe meteorological event involving heavy wet snowfall. The recorded data confirms that the weight of the accumulated snow and the subsequent hydrological activity (melting and seepage) were sufficient to cause acute structural stress and potential damage to the primary residential building.
+This report is issued for technical verification of environmental conditions only.
+Signed,
+Dr. J. Novák
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Atmospheric Physics and Hydrology
+SYN-City-07, SYN-Country

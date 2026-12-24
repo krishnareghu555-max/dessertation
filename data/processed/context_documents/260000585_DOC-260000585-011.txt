@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000585
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Replacement item value  --> €1,485.00
+  * Fixed Wall Socket Outlet Assembly (Kitchen) (Flat): Repair: materials €22.59, labor €51.82, disposal €3.99  --> €78.40
+  * Internal Copper Wiring Run (Living Room) (Flat): Repair: materials €219.56, labor €446.62, disposal €83.82  --> €750.00
+  * Built-in Lighting Wiring Junction Box (Hallway) (Flat): Repair: materials €195.07, labor €368.20, disposal €186.73  --> €750.00
+
+Assessed total: €3,063.40
+VAT 20%: €612.68
+Total assessed: €3,676.08

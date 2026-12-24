@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002942
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Tempered Safety Glass Outer Panel (Front Entrance) (House): Replacement item value  --> €1,400.00
+  * Solid Wood Door Frame Assembly (Lower Right Quadrant) (House): Repair: materials €425.17, labor €622.10, disposal €362.73  --> €1,410.00
+  * Rubber Weather-Sealing Strip (Threshold Base) (House): Repair: materials €2,229.16, labor €3,510.28, disposal €1,760.56  --> €7,500.00
+  * Steel Security Hinge Plate (Top Exterior) (House): Repair: materials €1,657.52, labor €2,334.63, disposal €320.08  --> €4,312.23
+
+Assessed total: €14,622.23
+VAT 20%: €2,924.45
+Total assessed: €17,546.68

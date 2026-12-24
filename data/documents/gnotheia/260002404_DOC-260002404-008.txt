@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-4
+- Policy ID: PZ-PHI-000000005
+- Claim ID: 260002404
+- Date of loss: 2026-08-09
+- Date reported: 2026-08-11
+- Risk: Direct lightning strike
+- Cause of loss: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Loss summary: Damage to Household contents
+- Damage description: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Contact address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+- Contact phone: SYN-Phone+884 07 000007
+- Contact IBAN: VLT00 0000 0000 0000 0000 08
+Damaged items
+- Solid oak rectangular dining table (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €1800
+- Hand-knotted wool area rug (Household contents / Direct lightning strike): REPAIR  Estimated cost: €200
+- Set of twelve white ceramic dinner plates (Household contents / Direct lightning strike): REPAIR  Estimated cost: €160
+- Velvet upholstered reading chair (Household contents / Direct lightning strike): REPAIR  Estimated cost: €600
+- Hardwood bookcase containing literature (Household contents / Direct lightning strike): REPAIR  Estimated cost: €1300
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Secured the property against further damage
+Claimant narrative
+My name is SYN-Given-4 SYN-Family-4, and I am submitting this claim regarding policy PZ-PHI-000000005 for the loss that occurred at my residence located at 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country. The incident took place on Sunday, August 9, 2026, in the late afternoon while the property was occupied. At the time, we were experiencing a severe summer thunderstorm with frequent lightning strikes and gusty winds. A direct lightning strike impacted the exterior of the residence, resulting in significant damage to the household contents.
+The cause of the loss was that the lightning conductor system failed causing the strike to damage the building instead of being safely grounded. Because the system did not effectively ground the electrical current, the discharge ignited combustible materials in the attic space, triggering a localized fire that generated intense heat, smoke, and falling embers.
+The damage to my household contents was extensive. In the dining room, my solid oak rectangular dining table, which was located centrally, was burned and destroyed, with deep charring and blistering on the wooden surface. The hand-knotted wool area rug positioned directly beneath the dining table was also heavily damaged, exhibiting singed perimeter fibers and a melted central patch. In the kitchen area, a set of twelve white ceramic dinner plates stored in open cabinetry suffered cracks and glaze crazing due to the sudden extreme thermal shock. Additionally, in the hallway connecting to the living room, my velvet upholstered reading chair became smoke-damaged with heavy soot deposition and a persistent odor of combustion. Finally, a hardwood bookcase containing literature, which was leaning against the partition wall shared with the attic, was charred and heavily damaged, with several volumes on the top shelf showing burnt corners.
+Upon discovering the damage, I took immediate mitigating action by disconnecting the affected equipment from power and securing the property against further damage. A local fire brigade officer confirmed the fire origin, and a licensed electrician verified the lightning conductor failure. You may contact me regarding this claim at SYN-Phone+884 07 000007, and any payments should be directed to my IBAN VLT00 0000 0000 0000 0000 08.
+Declarations:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

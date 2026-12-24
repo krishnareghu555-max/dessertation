@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000797
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Red Clay Hip Roof Tiles (House): Replacement item value  --> €17,400.00
+  * Grey Asbestos-Cement External Cladding Panels (House): Repair: materials €458.45, labor €827.85, disposal €113.70  --> €1,400.00
+  * Clear Polycarbonate Attic Skylight Unit (House): Replacement item value  --> €7,920.00
+  * Galvanized Steel Fascia Board Section (House): Repair: materials €2,116.30, labor €4,320.76, disposal €1,062.94  --> €7,500.00
+  * Cast Iron Rainwater Downpipe Segment (House): Repair: materials €1,800.61, labor €4,816.29, disposal €1,223.10  --> €7,840.00
+
+Assessed total: €42,060.00
+VAT 20%: €8,412.00
+Total assessed: €50,472.00

@@ -1,0 +1,29 @@
+OFFICIAL INCIDENT RESPONSE REPORT
+AGENCY: SYN-FIRE-DEPARTMENT-07
+REPORT ID: FB-2026-0731-001
+DATE OF INCIDENT: 2026-07-31
+STATUS: CLOSED
+SECTION 1: DISPATCH AND RESPONSE LOG
+At 16:14 hours on July 31, 2026, the Central Dispatch Center received a priority call regarding a structural fire at a residential property located at 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country. The caller reported visible smoke and the smell of burning electronics.
+Units dispatched included Engine Company 4, Ladder Company 2, and the Battalion Chief. The estimated time of arrival was 16:27 hours. Upon arrival, crews observed moderate smoke venting from the rear windows and the main electrical panel area. The weather conditions were noted as extremely hot with intermittent lightning storms, contributing to regional grid instability.
+SECTION 2: SCENE CONDITIONS AND INITIAL ASSESSMENT
+Upon entry, the interior atmosphere was dense with smoke, significantly reducing visibility. Thermal Imaging Camera (TIC) usage revealed elevated heat signatures concentrated around the main electrical distribution hub in the utility corridor. No active flame was immediately visible at the point of entry, but secondary smoldering was detected in the living room and home office areas.
+The incident commander established a perimeter and ordered the immediate isolation of the main electrical supply. Crews confirmed that the primary circuit breakers had tripped due to excessive current load, likely resulting from external grid fluctuations. The property was occupied at the time of the call, though residents had evacuated safely prior to crew arrival.
+SECTION 3: FIRE ORIGIN, SPREAD, AND DAMAGE ANALYSIS
+Investigation of the scene indicates that the fire originated from the building’s electrical distribution hub. The mechanism appears to be a series of rapid power surges followed by restart cycles, consistent with the severe thunderstorm activity reported in the region. These electrical anomalies caused the internal components of the distribution hub to overheat, leading to insulation failure and subsequent ignition of surrounding materials.
+The fire spread via convection currents and smoke migration rather than direct flame front propagation. The surge and subsequent heat affected multiple electronic devices connected to the compromised circuit. Specific observations of damage include:
+- A large-screen television in the living room, showing signs of severe heat damage and burn marks.
+- A laser printer in the home office, with melted casing and internal component failure.
+- Various peripheral devices and audio equipment in the hallway and bedroom areas, exhibiting thermal degradation.
+The smoke contamination was pervasive, affecting the majority of the residence. The pattern of damage is consistent with an electrical surge event followed by secondary combustion and smoke inhalation of sensitive electronic components.
+SECTION 4: SUPPRESSION ACTIONS AND MITIGATION
+Firefighting operations commenced at 16:30 hours. Given the electrical nature of the hazard, crews initially utilized Carbon Dioxide (CO2) extinguishers to suppress the fire at the electrical panel without introducing water to the live components. Once the main power was confirmed dead, standard hose lines were deployed to cool the superheated electrical hub and suppress any remaining smoldering debris.
+Forced air ventilation was initiated at 16:45 hours to clear the toxic smoke from the residence. High-velocity fans were positioned at the main entrance and rear windows to create positive pressure, effectively exhausting the smoke and reducing the temperature inside the structure.
+A certified building electrician was summoned to the scene at 17:10 hours to perform a professional assessment. The electrician verified residual overvoltage signatures and confirmed that the damage to the electrical infrastructure was consistent with external grid surges rather than internal wiring faults.
+SECTION 5: CONCLUSION AND PROPERTY SECURITY
+By 17:45 hours, the fire was fully extinguished, and the structure was declared safe. No injuries were reported among the occupants or the responding personnel. The property was secured against further environmental damage, and a temporary tarp was placed over the affected roof section to prevent water intrusion.
+This report serves as the official record of the fire brigade intervention. The findings confirm a fire event caused by electrical overload and subsequent smoke damage to household contents. All relevant documentation, including photographic evidence and the electrician’s technical assessment, has been compiled and is available for further review.
+OFFICER IN CHARGE:
+COMMANDER J. NOVAK
+SYN-FIRE-DEPARTMENT-07
+DATE: 2026-07-31

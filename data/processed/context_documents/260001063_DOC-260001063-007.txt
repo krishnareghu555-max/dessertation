@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0720-06
+Date of Issue: 2026-07-20
+SUBJECT: Meteorological Analysis of Convective Storm Event Affecting Property at 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+1. EXECUTIVE SUMMARY
+On 2026-07-20, the National Hydrometeorological Institute recorded a severe convective storm system moving through the SYN-City-06 region. The event was characterized by rapid atmospheric instability, resulting in intense localized precipitation and high-velocity wind gusts. This report details the specific meteorological parameters recorded during the late afternoon timeframe relevant to the incident at the specified location. The data confirms the presence of environmental conditions capable of inducing significant structural stress on building envelopes and drainage systems.
+2. METEOROLOGICAL DATA RECORDS
+Data was collected from the nearest operational monitoring station (Station ID: SYN-06-LOC-01), located in close proximity to the subject property. The following peak values were recorded between 14:00 and 17:00 local time:
+- Peak Precipitation Intensity: 48.5 mm/hour.
+- Total Accumulated Precipitation: 34.2 mm within a 90-minute window.
+- Maximum Wind Gust Velocity: 94 km/h (approximately 26.1 m/s).
+- Sustained Wind Speed: 55 km/h.
+- Barometric Pressure Trend: A rapid drop of 4.5 hPa was recorded over a 20-minute interval, indicative of strong updrafts and downdrafts associated with severe thunderstorm cells.
+- Wind Directionality: Rapidly shifting from the northwest, creating variable pressure differentials across the building footprint.
+3. TECHNICAL ANALYSIS OF ENVIRONMENTAL IMPACT
+The combination of extreme precipitation intensity and high-velocity wind gusts created significant environmental stress on external building structures. The recorded wind speeds generated substantial uplift forces on roof surfaces, while the precipitation rate exceeded the standard discharge capacity of typical drainage systems.
+Specifically, the meteorological conditions observed are consistent with the mechanical failure of valley gutter systems. When high-volume water flow is directed into roof valleys, the resulting hydraulic load increases exponentially. If the drainage capacity is exceeded due to the intensity of the downpour, water backs up and exerts hydrostatic pressure against roofing materials and seals. The simultaneous application of wind uplift and hydrostatic pressure is a critical failure mechanism for roof intersections. The environmental forces recorded at Station SYN-06-LOC-01 were well above standard design thresholds for light precipitation events, confirming the severity of the atmospheric impact on the property.
+4. CLASSIFICATION AND CONCLUSION
+Based on the recorded data, the event is classified as a Severe Summer Thunderstorm (Category 3). The meteorological parameters confirm that the environmental conditions at the time of the incident were sufficient to cause structural compromise involving water ingress through compromised roof drainage. This report serves as the official technical record of the atmospheric conditions for the date and location specified.
+Signed,
+Chief Meteorologist
+National Hydrometeorological Institute
+SYN-Country

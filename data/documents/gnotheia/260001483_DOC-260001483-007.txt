@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-17-SYN06-LGT
+DATE OF ISSUE: 2026-08-17
+1. EVENT IDENTIFICATION
+Date of Occurrence: 2026-08-17
+Time Window: 13:15 – 15:45 Local Standard Time
+Subject Location: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Primary Phenomenon: Severe Convective Thunderstorm with Direct Cloud-to-Ground Lightning Discharge
+2. METEOROLOGICAL OBSERVATIONS
+Data sourced from automated synoptic station SYN-WS-006-CITY (Elevation: 340m ASL), located 1.2 km northwest of the subject coordinates.
+Atmospheric Pressure: Rapid barometric depression recorded, dropping from 1012 hPa to 1003 hPa within 45 minutes preceding the peak event.
+Wind Conditions: Sustained winds averaged 42 km/h, with peak gusts reaching 88 km/h from the southwest quadrant. Gust front dynamics were consistent with mature cumulonimbus outflow boundaries.
+Precipitation: Intense rainfall rates measured at 28 mm/hour at peak intensity. Total accumulated precipitation over the two-hour event window was 46.5 mm. Hydrological monitoring indicates localized surface runoff consistent with rapid saturation of urban infrastructure.
+Electrical Activity: The lightning detection network (LDN-GRID) recorded a total of 142 cloud-to-ground (CG) and intra-cloud (IC) discharges within a 5-kilometer radius of the subject location between 13:00 and 16:00. The charge polarity distribution indicated a dominant negative leader structure typical of severe summer convective systems.
+3. LIGHTNING DISCHARGE ANALYSIS
+Analysis of electromagnetic field signatures and strike density confirms the occurrence of a direct cloud-to-ground lightning attachment point within 50 meters of the subject property coordinates. The recorded peak current amplitude for the primary discharge sequence exceeded 45 kiloamperes. The temporal correlation of the strike event aligns precisely with the reported time of structural impact. The atmospheric instability index (CAPE) reached 2,800 J/kg, providing the necessary thermodynamic conditions for the development of intense vertical charge separation and subsequent high-energy discharge.
+4. SEVERITY CLASSIFICATION
+Based on aggregated parameters of wind gust velocity, precipitation intensity, and lightning current magnitude, this event is classified under the NHMI Hazardous Weather Severity Scale as Level 4 (Severe Hazardous Weather). The combination of high-energy electrical discharge and convective wind loading presents a recognized high-risk meteorological profile for structural fragmentation and localized infrastructure damage.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-17, the specified geographic area was subjected to a severe convective thunderstorm characterized by a direct high-current lightning strike. The recorded meteorological parameters are consistent with the physical mechanisms required to produce immediate structural impact on exposed architectural elements. The intensity of the discharge indicates significant potential for localized material failure. This report serves as a technical verification of the atmospheric conditions present at the time of the reported incident.
+END OF REPORT

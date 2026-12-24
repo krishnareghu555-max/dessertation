@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002641
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Rear foundation retaining wall segment (House): Repair: materials €2,578.59, labor €5,868.20, disposal €1,353.21  --> €9,800.00
+  * Main external gas supply pipeline (House): Replacement item value  --> €7,500.00
+  * Primary incoming electrical service cable (House): Replacement item value  --> €6,880.00
+  * External cold water inlet pipe (House): Repair: materials €102.50, labor €181.12, disposal €68.38  --> €352.00
+  * Ground floor rear load-bearing masonry wall (House): Repair: materials €3,985.36, labor €6,056.22, disposal €278.42  --> €10,320.00
+
+Assessed total: €34,852.00
+VAT 20%: €6,970.40
+Total assessed: €41,822.40

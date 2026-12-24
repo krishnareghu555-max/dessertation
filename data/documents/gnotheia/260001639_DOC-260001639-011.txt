@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001639
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * L-shaped dark grey fabric sofa (Household contents): Repair: materials €3,126.39, labor €696.22, disposal €61.15  --> €3,883.76
+  * Heavy wool pile hallway runner (Household contents): Replacement item value  --> €2,183.43
+  * Solid oak rectangular dining table (Household contents): Repair: materials €1,383.38, labor €211.05, disposal €362.66  --> €1,957.09
+  * Cotton linen bedding set (Household contents): Replacement item value  --> €859.01
+  * Ceramic stoneware dinner service (Household contents): Repair: materials €430.66, labor €113.90, disposal €95.80  --> €640.36
+
+Assessed total: €9,523.65
+VAT 20%: €1,904.73
+Total assessed: €11,428.38

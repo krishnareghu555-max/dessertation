@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0717-WND-09
+Observation Station: NHMI-REF-5901-KRP
+Reporting Date: 2026-07-17
+SUBJECT: SEVERE CONVECTIVE STORM AND MICROBURST ACTIVITY
+LOCATION: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+EVENT DATE/TIME: 2026-07-17, 15:30–16:45 Local Time
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute formally confirms the occurrence of an intense summer convective storm system affecting the specified coordinates on 2026-07-17. Comprehensive atmospheric analysis indicates the development of localized microburst phenomena generating extreme wind shear, rapid pressure fluctuations, and dynamic uplift pressures. These meteorological parameters are directly consistent with the structural damage mechanisms observed at the subject location.
+METEOROLOGICAL MEASUREMENTS:
+- Peak Gust Velocity: 102 km/h (calibrated to 10-meter standard height)
+- Sustained Wind Speed: 68 km/h
+- Wind Direction: Southwest (225°) with variable gust fronts
+- Barometric Pressure Drop: -4.2 hPa within 15 minutes (confirming downburst core passage)
+- Precipitation Intensity: 14 mm in 30 minutes
+- Ambient Temperature: 24°C
+SEVERITY CLASSIFICATION:
+The event is officially classified as Category III Wind Hazard (Severe Convective Event) according to NHMI Operational Standards. The recorded kinetic energy thresholds and gust velocities substantially exceed the standard design wind loads for residential roofing assemblies in this administrative district.
+CAUSALITY AND ATMOSPHERIC MECHANICS:
+Damage attribution is confirmed as strictly meteorological in origin. The primary causal factor is identified as acute kinetic wind forces acting upon exposed surfaces. Dual-Doppler radar velocity data and surface pressure telemetry verify that the storm cell produced a concentrated, high-velocity downdraft zone directly impacting the subject property. The atmospheric record conclusively establishes that the damage mechanism was driven by wind-borne forces rather than structural fatigue or environmental degradation.
+HYDROLOGICAL ASSESSMENT:
+Groundwater monitoring stations and surface hydrology sensors recorded stable baseline conditions throughout the event window. No evidence of fluvial flooding, pluvial inundation, or subsurface water migration was detected. The exclusion of hydrological causality is definitive; the recorded damage is attributable solely to atmospheric wind dynamics, with no contribution from rising groundwater or surface water accumulation.
+METHODOLOGY NOTE:
+Wind velocity determination was executed using dual-Doppler radar synthesis, cross-referenced with calibrated anemometer arrays at reference station NHMI-REF-5901. This technical procedure provides a definitive wind speed determination for the precise damage locus, ensuring full compliance with national meteorological verification standards for severe weather events.
+OFFICIAL CERTIFICATION:
+This document serves as the authoritative technical record of the atmospheric conditions prevailing on 2026-07-17. All measurement data is verified, archived, and available for official review.
+AUTHORIZED SIGNATURE:
+Dr. M. Varga
+Senior Meteorologist, Division of Severe Weather Analysis
+National Hydrometeorological Institute (NHMI), SYN-Country

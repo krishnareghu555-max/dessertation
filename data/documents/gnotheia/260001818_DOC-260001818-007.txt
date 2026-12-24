@@ -1,0 +1,17 @@
+Invoice No. F260001818
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Tempered glass window pane (Flat): Replacement item value  ... €1,200.00
+  - Oak wood window frame (Flat): Replacement item value  ... €1,200.00
+  - Steel window locking latch (Flat): Replacement item value  ... €1,200.00
+  - Granite external window sill (Flat): Replacement item value  ... €1,200.00
+  - Gypsum board interior wall panel (Flat): Replacement item value  ... €1,500.00
+
+Subtotal: €6,300.00
+VAT 20%: €1,260.00
+Total: €7,560.00

@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0123-SYN01
+REPORT DATE: 2026-01-23
+SUBJECT: SEVERE WEATHER EVENT ASSESSMENT
+LOCATION:
+101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe meteorological event at the coordinates specified above on January 23, 2026. This report details the atmospheric conditions, precipitation metrics, and hydrological impacts recorded by local monitoring infrastructure. The data indicates an extreme snow-load event characterized by rapid thermal fluctuations and significant ice formation.
+2. METEOROLOGICAL DATA
+Data Source: Local Monitoring Station SYN-STN-001 (Elevation: 340m) Precipitation Type: High-density snowfall with intermittent freezing rain. Total Accumulation: 52 centimeters (measured over a 24-hour period). Liquid Water Equivalent: 8.5 liters per square meter. Temperature Range: Minimum -9°C (02:00 hours); Maximum +1°C (14:00 hours). Wind Conditions: Sustained speeds of 12 km/h with gusts reaching 24 km/h from the Northwest. Atmospheric Pressure: 1012 hPa.
+3. HYDROLOGICAL AND PHYSICAL IMPACT ANALYSIS
+The recorded temperature oscillation—specifically the transition from sub-zero nighttime lows to near-freezing daytime highs—induced a rapid phase change within the snowpack. This thermal cycle resulted in the formation of substantial ice barriers (ice dams) along the eaves and roof planes.
+The gravitational load of the accumulated snow, combined with the added density of the refrozen ice layer, exerted excessive static pressure on the roofing structure. The hydrological analysis confirms that the ice dams obstructed natural drainage, leading to hydrostatic pressure buildup. This pressure forced meltwater beneath the roofing materials, resulting in structural displacement and secondary water ingress into the interior spaces.
+4. SEVERITY CLASSIFICATION
+Based on the parameters defined in the National Weather Hazard Scale, the conditions on January 23, 2026, are classified as: Category: EXTREME SNOW LOAD EVENT Risk Level: HIGH Impact: Structural compromise of roofing systems due to excessive weight and ice pressure.
+5. CONCLUSION
+The meteorological and hydrological data presented in this report objectively confirms that the location was subjected to exceptional atmospheric loading on the date of the incident. The physical damage mechanisms observed—including the displacement of roofing materials and water ingress—are consistent with the recorded weather patterns of heavy snowfall, rapid freeze-thaw cycles, and ice dam formation.
+AUTHORIZED BY:
+Dr. J. Novák
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01, SYN-Country

@@ -1,0 +1,16 @@
+Invoice No. F260002968
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - High-pile wool area rug (Household contents): Material €255.37, Labor €74.91, Disposal €19.72  ... €350.00
+  - Solid wood open shelving unit (Household contents): Material €521.28, Labor €163.92, Disposal €102.71  ... €787.91
+  - Woven wicker storage basket (Household contents): Replacement item value  ... €200.00
+  - Box of personal tax documents (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €1,487.91
+VAT 20%: €297.58
+Total: €1,785.49

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001250
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Red clay pantile roofing sheet (approx. 14 sqm affected area) (House): Replacement item value  --> €7,440.00
+  * Treated softwood principal roof rafter beam (House): Repair: materials €5,160.57, labor €8,694.96, disposal €4,544.47  --> €18,400.00
+  * Exterior rendered brickwork wall panel (upper section) (House): Repair: materials €437.16, labor €740.50, disposal €172.34  --> €1,350.00
+  * Seamless aluminium rainwater guttering run (approx. 4 meters) (House): Replacement item value  --> €7,500.00
+  * Double-glazed UPVC casement window unit with integrated security grille (House): Replacement item value  --> €1,900.00
+
+Assessed total: €36,590.00
+VAT 20%: €7,318.00
+Total assessed: €43,908.00

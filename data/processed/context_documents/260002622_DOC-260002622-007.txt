@@ -1,0 +1,17 @@
+Invoice No. F260002622
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Clay interlocking ridge tiles (House): Material €2,976.50, Labor €3,907.61, Disposal €1,115.89  ... €8,000.00
+  - Painted softwood fascia boards (House): Replacement item value  ... €8,000.00
+  - White uPVC double-glazed sash window unit (House): Replacement item value  ... €2,000.00
+  - Aluminum sectional gutter run (House): Material €2,598.34, Labor €4,669.89, Disposal €731.77  ... €8,000.00
+  - Terracotta chimney pot cap assembly (House): Replacement item value  ... €8,000.00
+
+Subtotal: €34,000.00
+VAT 20%: €6,800.00
+Total: €40,800.00

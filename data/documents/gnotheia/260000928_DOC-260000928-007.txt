@@ -1,0 +1,17 @@
+Invoice No. F260000928
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  ... €3,346.84
+  - Sony PlayStation 5 Slim Console (Electronic devices): Replacement item value  ... €689.44
+  - Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Material €1,726.76, Labor €537.72, Disposal €114.01  ... €2,378.49
+  - Bose Lifestyle 650 SoundSystem (Electronic devices): Replacement item value  ... €1,824.33
+  - Apple iPad Air M2 11-inch (Electronic devices): Replacement item value  ... €1,147.58
+
+Subtotal: €9,386.68
+VAT 20%: €1,877.34
+Total: €11,264.02

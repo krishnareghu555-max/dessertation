@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001821
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Double-glazed uPVC casement window with oak mullions (House): Repair: materials €610.80, labor €1,082.22, disposal €106.98  --> €1,800.00
+  * Vertical cedar tongue-and-groove siding panel (House): Replacement item value  --> €1,400.00
+  * Steel-reinforced timber boundary gate (House): Repair: materials €404.77, labor €625.17, disposal €86.06  --> €1,116.00
+  * Hardwood composite window reveal and sill assembly (House): Repair: materials €674.10, labor €1,092.51, disposal €93.39  --> €1,860.00
+
+Assessed total: €6,176.00
+VAT 20%: €1,235.20
+Total assessed: €7,411.20

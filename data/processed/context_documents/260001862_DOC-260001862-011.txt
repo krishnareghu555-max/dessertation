@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001862
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Internal partition wall separating kitchen and hallway (Flat): Repair: materials €1,773.58, labor €2,687.52, disposal €1,038.90  --> €5,500.00
+  * Bathroom ceiling panel system (Flat): Replacement item value  --> €1,400.00
+  * Hallway ceramic floor tiling (Flat): Replacement item value  --> €6,170.00
+  * Living room aluminum window frame assembly (Flat): Replacement item value  --> €1,100.00
+  * Internal wooden door to storage closet (Flat): Repair: materials €205.72, labor €428.30, disposal €61.98  --> €696.00
+
+Assessed total: €14,866.00
+VAT 20%: €2,973.20
+Total assessed: €17,839.20

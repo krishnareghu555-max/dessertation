@@ -1,0 +1,17 @@
+Invoice No. F260001586
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Master bedroom interior plasterboard partition wall (Flat): Material €2,061.35, Labor €3,241.20, Disposal €697.45  ... €6,000.00
+  - Main hallway engineered hardwood flooring (Flat): Material €1,520.76, Labor €2,438.75, Disposal €1,040.49  ... €5,000.00
+  - Kitchen entrance solid wood door frame (Flat): Material €215.83, Labor €510.10, Disposal €74.07  ... €800.00
+  - Bathroom ceramic wall tiling (Flat): Material €1,244.57, Labor €2,599.71, Disposal €857.53  ... €4,701.81
+  - Living room suspended gypsum board ceiling panels (Flat): Material €410.27, Labor €937.46, Disposal €152.27  ... €1,500.00
+
+Subtotal: €18,001.81
+VAT 20%: €3,600.36
+Total: €21,602.17

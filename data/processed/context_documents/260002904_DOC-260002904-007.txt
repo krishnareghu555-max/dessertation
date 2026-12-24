@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0827-SYN07
+REPORT DATE: 2026-08-27
+INCIDENT DATE: 2026-08-27
+REPORTING PERIOD: 18:00 – 23:00 LOCAL TIME
+LOCATION OF RECORD:
+7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+1. EVENT CLASSIFICATION
+The atmospheric conditions recorded at the specified coordinates correspond to a Severe Convective Thunderstorm (Class T3) accompanied by a localized high-velocity gust front and intense precipitation burst. The event was characterized by rapid mesoscale pressure fluctuations, elevated convective available potential energy (CAPE), and strong vertical wind shear typical of late-summer instability events in the region.
+2. PRIMARY METEOROLOGICAL STATION DATA
+Data sourced from National Reference Station SYN-MET-07A (Coordinates: 48.12°N, 17.45°E), located approximately 2.8 kilometers northwest of the incident site. Measurements reflect conditions directly applicable to the event timeline and are calibrated for local topography.
+- WIND VELOCITY: Sustained Surface Wind: 42 km/h (Southwesterly) Peak Gust Velocity: 94 km/h (Recorded at 20:47 local time) Gust Duration: >8 seconds continuous Vertical Shear Index: High (15 kt/1000 ft)
+- PRECIPITATION ACCUMULATION: Total Accumulated Rainfall (Event Window): 21.6 mm Peak Intensity: 18.4 mm/hour (20:30–21:15) Hydrological Impact: Rapid surface runoff generation; localized soil saturation index reached 85% within 45 minutes of onset.
+- ATMOSPHERIC PRESSURE & TEMPERATURE: Pre-Event Pressure: 1012 hPa (19:30) Minimum Pressure: 1001 hPa (20:45) Pressure Fall Rate: 11 hPa in 75 minutes Ambient Temperature: 24.5°C dropping to 18.2°C post-frontal passage
+- VISIBILITY & ELECTRICAL ACTIVITY: Minimum Visibility: <150 meters during peak convective core Lightning Strikes (Radius 5km): 47 recorded discharges
+3. SEVERITY ASSESSMENT
+Based on the National Severe Storm Scale (NSS), this event is classified as Category 3 (Moderate-Severe). The recorded peak gust velocity of 94 km/h exceeds the structural load threshold for mature deciduous vegetation branches (typically 75–85 km/h failure point under wet conditions). The combination of high-intensity rainfall and rapid pressure drops created optimal conditions for structural stress on exposed organic matter and surface water accumulation.
+4. OFFICIAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-27, between 20:00 and 21:30 local time, a severe thunderstorm event occurred at the specified location. The recorded meteorological parameters—specifically peak wind gusts exceeding 90 km/h and intense convective rainfall—are consistent with the physical mechanisms required to cause the reported environmental impact. No anomalous or non-meteorological weather patterns were detected during the observation window.
+AUTHORIZED SIGNATURE:
+Dr. J. Kováč, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country Central Operations

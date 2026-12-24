@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002649
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Rear load-bearing masonry wall (Flat): Repair: materials €1,217.17, labor €3,442.56, disposal €840.27  --> €5,500.00
+  * Internal plasterboard partition wall (Flat): Replacement item value  --> €5,500.00
+  * Ceramic tiled floor surface (Flat): Replacement item value  --> €7,600.00
+  * Aluminum-framed window assembly (Flat): Replacement item value  --> €1,100.00
+  * Solid wood door frame (Flat): Repair: materials €272.29, labor €420.92, disposal €56.79  --> €750.00
+
+Assessed total: €20,450.00
+VAT 20%: €4,090.00
+Total assessed: €24,540.00

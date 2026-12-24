@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002304
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Main Consumer Unit Enclosure and Internal Busbar Assembly (House): Replacement item value  --> €1,275.00
+  * Internal Copper Service Cabling Running Through Ground-Floor Walls (House): Repair: materials €3,641.68, labor €6,913.92, disposal €1,204.40  --> €11,760.00
+  * Primary Incoming Cable Termination Lugs at Meter Base (House): Repair: materials €2,736.17, labor €3,970.59, disposal €573.24  --> €7,280.00
+  * Earth Leakage Protection Switch Module Integrated into Consumer Unit (House): Replacement item value  --> €1,400.00
+  * l-Conduit Protective Sheathing for Primary Feed Lines (House): Repair: materials €1,854.57, labor €3,412.09, disposal €1,613.34  --> €6,880.00
+  * Fixed Wall-Mounted Socket Faceplates in Hallway and Kitchen (House): Repair: materials €23.11, labor €50.52, disposal €13.37  --> €87.00
+
+Assessed total: €28,682.00
+VAT 20%: €5,736.40
+Total assessed: €34,418.40

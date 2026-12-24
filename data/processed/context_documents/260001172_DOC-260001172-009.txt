@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001172
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Three-Seater Fabric Sofa in Navy Blue (Household contents): Replacement item value  --> €3,223.83
+  * Solid Oak Dining Table with Six Matching Chairs (Household contents): Repair: materials €1,854.54, labor €379.20, disposal €297.00  --> €2,530.74
+  * Cotton Quilted Bedspread Set with Pillowcases (Household contents): Repair: materials €400.67, labor €151.02, disposal €43.41  --> €595.10
+  * Ceramic Floor Vase with Dried Floral Arrangement (Household contents): Replacement item value  --> €13,068.09
+  * Sony Bravia KD-55X80K 55-inch 4K Smart LED TV (Electronic devices): Replacement item value  --> €424.22
+  * Apple MacBook Pro 16-inch M2 Space Gray Laptop (Electronic devices): Replacement item value  --> €2,410.69
+
+Assessed total: €22,252.67
+VAT 20%: €4,450.53
+Total assessed: €26,703.20

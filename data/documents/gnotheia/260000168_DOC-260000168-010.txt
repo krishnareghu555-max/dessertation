@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Reference ID: NHMI-2026-08-23-SYN-01
+Date of Issue: 2026-08-23
+SUBJECT: Meteorological Conditions and Atmospheric Electrical Activity Analysis
+Location of Interest: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+1. EVENT IDENTIFICATION
+On the 23rd of August 2026, the National Hydrometeorological Institute (NHMI) monitoring network detected a severe convective weather system impacting the administrative region of SYN-City-01. This report provides a technical assessment of the meteorological parameters, specifically focusing on atmospheric instability, precipitation intensity, and lightning activity recorded during the event window of 15:30 to 18:00 Local Standard Time.
+2. METEOROLOGICAL PARAMETERS
+Data was aggregated from the primary regional observation station (Station ID: SYN-MET-01-09), located within a 5-kilometer radius of the specified coordinates.
+- Atmospheric Pressure: A rapid barometric drop of 8 hPa was recorded over a 90-minute period, indicative of a strong low-pressure trough passage.
+- Wind Velocity: Sustained winds of 45 km/h with peak gusts reaching 98 km/h were measured at the 10-meter level.
+- Precipitation: Total accumulated rainfall for the event duration was 52 millimeters. The maximum intensity rate reached 18 mm per hour between 16:15 and 16:45.
+- Temperature: Surface air temperature decreased from 28°C to 19°C following the arrival of the cold downdraft associated with the storm cell.
+3. LIGHTNING ACTIVITY AND ELECTRICAL ANALYSIS
+The primary hazard mechanism during this event was intense atmospheric electrical discharge.
+- Strike Density: The lightning mapping array recorded a high density of cloud-to-ground (CG) discharges. Within the 1-kilometer radius surrounding the subject location (71 SYN-Street-71), 12 direct or near-miss CG strikes were registered.
+- Charge Polarity: The majority of strikes exhibited negative polarity, typical of mature cumulonimbus cells.
+- Electromagnetic Pulse (EMP): The proximity of multiple high-current discharges (>30 kA) creates a high probability of induced voltage transients in local power distribution networks and residential electrical intake systems.
+4. SEVERITY CLASSIFICATION
+Based on the Integrated Storm Severity Index (ISSI), this event is classified as Category 4 (Severe). The combination of high convective available potential energy (CAPE > 2500 J/kg), intense localized precipitation, and high-frequency lightning activity confirms extreme atmospheric conditions.
+5. CONCLUSION
+The meteorological data confirms that on 2026-08-23, the area of 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country was subjected to a severe thunderstorm with significant lightning activity. The recorded parameters are scientifically consistent with mechanisms capable of inducing high-voltage surges and direct lightning damage to residential electrical infrastructure. The severity of the event indicates a substantial potential for material and structural impact.
+END OF REPORT.

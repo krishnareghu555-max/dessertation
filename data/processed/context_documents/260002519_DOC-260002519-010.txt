@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002519
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Reinforced concrete foundation slab (Rear section) (House): Repair: materials €2,166.82, labor €3,617.46, disposal €1,815.72  --> €7,600.00
+  * Load-bearing red brick exterior wall (South rear facade) (House): Repair: materials €3,263.17, labor €5,149.35, disposal €1,087.48  --> €9,500.00
+  * Hardwood composite back door (House): Repair: materials €501.20, labor €620.99, disposal €152.81  --> €1,275.00
+  * Internal plasterboard partition wall (House): Repair: materials €2,359.27, labor €5,189.81, disposal €1,950.92  --> €9,500.00
+  * Double-glazed uPVC sash window (House): Replacement item value  --> €1,780.00
+
+Assessed total: €29,655.00
+VAT 20%: €5,931.00
+Total assessed: €35,586.00

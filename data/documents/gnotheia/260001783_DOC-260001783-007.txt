@@ -1,0 +1,16 @@
+Invoice No. F260001783
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Primary Front Entry Door Assembly (House): Replacement item value  ... €1,500.00
+  - Reinforced External Door Frame Jamb (House): Replacement item value  ... €1,500.00
+  - Integrated Exterior Locking Mechanism and Strike Plate (House): Replacement item value  ... €8,000.00
+  - Interior Plaster Finish Adjacent to Doorway (House): Replacement item value  ... €7,300.47
+
+Subtotal: €18,300.47
+VAT 20%: €3,660.09
+Total: €21,960.56

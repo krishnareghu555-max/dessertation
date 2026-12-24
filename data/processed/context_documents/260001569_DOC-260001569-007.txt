@@ -1,0 +1,17 @@
+Invoice No. F260001569
+Supplier: SYN-Contractor-61095
+Address: 156 SYN-Street-61095, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 061094
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Heavy solid-wood dining table with turned legs (Household contents): Material €1,789.60, Labor €739.58, Disposal €161.78  ... €2,690.96
+  - Thick hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - High-back velvet upholstered armchair (Household contents): Material €1,322.48, Labor €283.48, Disposal €294.39  ... €1,900.35
+  - Set of large glazed ceramic floor vases (Household contents): Replacement item value  ... €11,146.56
+  - Brown leather three-seat sofa (Household contents): Material €2,779.85, Labor €859.18, Disposal €342.73  ... €3,981.76
+
+Subtotal: €20,069.63
+VAT 20%: €4,013.93
+Total: €24,083.56

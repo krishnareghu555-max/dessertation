@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-42
+- Policy ID: PZ-PHI-000000043
+- Claim ID: 260002642
+- Date of loss: 2026-07-08
+- Date reported: 2026-07-11
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed video intercom units in the building
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage destroyed video intercom units in the building
+- Contact address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+- Contact phone: SYN-Phone+884 45 000045
+- Contact IBAN: VLT00 0000 0000 0000 0000 46
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3100
+- Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Lenovo ThinkPad X1 Carbon Gen 11 Notebook Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1900
+- Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €550
+- Apple iPhone 15 Pro Smartphone (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Information
+My name is SYN-Given-16 SYN-Family-42, and I am submitting this claim under policy number PZ-PHI-000000043. My current contact address is 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country. You may reach me directly at SYN-Phone+884 45 000045. For any applicable reimbursement, please utilize my account referenced as VLT00 0000 0000 0000 0000 46.
+Incident Description
+On Wednesday, July 8, 2026, a severe summer thunderstorm with intense lightning activity and heavy rain struck near my residence in the late afternoon. The property was fully occupied at the time of the event. A powerful lightning strike induced a massive electrical surge that entered the building’s wiring system. This lightning overvoltage destroyed video intercom units in the building and simultaneously caused extensive damage to my personal electronics and household contents inside my home. Upon discovering the failures, I immediately took mitigating action by disconnecting the affected equipment from power to prevent further damage. I subsequently arranged for a certified residential electrician to conduct a professional assessment, which confirmed the overvoltage origin through panel diagnostics. I formally reported this loss on July 11, 2026.
+Description of Damaged Items
+The surge caused specific, observable damage to several privately owned electronic devices distributed throughout my residence. In the living room entertainment center, my Samsung QN90B 65-inch Neo QLED Smart TV was surge-fried; the main motherboard and power regulation circuits were completely destroyed, leaving the display black and unresponsive. Located in the home office media cabinet, my Sony PlayStation 5 Disc Edition Gaming Console short-circuited violently, melting internal connectors and destroying the controller board beyond repair. My Lenovo ThinkPad X1 Carbon Gen 11 Notebook, found charging on the bedroom desk, suffered burnt motherboards and USB controllers with visible burn marks around the AC adapter port. Resting on the kitchen counter, the internal amplifier and speaker driver components of my Bose SoundLink Revolve+ II Portable Bluetooth Speaker melted and fused together. Additionally, my Apple iPhone 15 Pro Smartphone, which was charging overnight in the hallway nightstand drawer, experienced total electrical failure of its logic board and battery management system. Beyond these specific electronics, other household contents within the residence were also moderately damaged by the overvoltage event.
+Declarations
+I confirm the following regarding this claim: The damaged household contents are OWNED by the policyholder / permanent household members. The insured location is used primarily for PRIVATE RESIDENTIAL purposes. There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy. IMMEDIATE MITIGATING ACTION was taken to prevent further damage. The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

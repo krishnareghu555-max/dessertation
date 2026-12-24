@@ -1,0 +1,17 @@
+Invoice No. F260000175
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Grey linen-upholstered three-seater sofa (Household contents): Replacement item value  ... €3,715.00
+  - Solid oak rectangular dining table (Household contents): Material €1,941.45, Labor €524.94, Disposal €460.32  ... €2,926.71
+  - Patterned woven wool hallway runner (Household contents): Replacement item value  ... €1,923.18
+  - Upholstered double bed frame with storage drawers (Household contents): Material €570.08, Labor €191.53, Disposal €38.39  ... €800.00
+  - Main entrance door lock cylinder assembly (Household contents): Replacement item value  ... €1,869.98
+
+Subtotal: €11,234.87
+VAT 20%: €2,246.97
+Total: €13,481.84

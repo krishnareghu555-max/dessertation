@@ -1,0 +1,17 @@
+Invoice No. F260002544
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Clay pantile roof section (rear slope) (House): Replacement item value  ... €20,000.00
+  - External cement render finish (first floor rear wall) (House): Material €4,042.81, Labor €6,516.18, Disposal €605.58  ... €11,164.57
+  - Softwood fascia board (rear gable perimeter) (House): Replacement item value  ... €8,000.00
+  - Bituminous roof underlayment membrane (House): Material €7,230.73, Labor €11,440.67, Disposal €1,328.60  ... €20,000.00
+  - UPVC double-glazed window unit (master bedroom) (House): Replacement item value  ... €2,000.00
+
+Subtotal: €61,164.57
+VAT 20%: €12,232.91
+Total: €73,397.48

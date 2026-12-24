@@ -1,0 +1,11 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE – OFFICIAL EVENT REPORT
+Report ID: NHMI-2026-07-09-04
+Station ID: SYN-STN-04
+Location: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Date: 2026-07-09
+Meteorological Assessment:
+A severe convective thunderstorm system impacted the reporting sector during the late afternoon. Telemetry recorded peak wind gusts of 28 m/s and a rapid barometric pressure drop to 988 hPa. Precipitation intensity reached 15 mm per hour.
+Electrical Activity Analysis:
+The station logged extreme lightning density, with 52 cloud-to-ground strikes per square kilometer within a 30-minute interval. This indicates a high-risk electrical environment capable of inducing significant overvoltage transients in local infrastructure. The intensity of the electrical discharge corresponds to a high probability of significant infrastructure damage.
+Severity Classification:
+Category 4 – Extreme Electrical Hazard.

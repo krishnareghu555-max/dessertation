@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001434
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * South-facing red brick external wall surface (House): Repair: materials €2,532.33, labor €5,571.03, disposal €1,396.64  --> €9,500.00
+  * Upper-level painted timber fascia boards (House): Repair: materials €2,511.95, labor €2,951.12, disposal €1,336.93  --> €6,800.00
+  * Galvanized steel roof valley guttering (House): Repair: materials €5,853.85, labor €12,783.84, disposal €1,362.31  --> €20,000.00
+  * Ground-floor white PVCu window assemblies (House): Repair: materials €462.28, labor €1,217.47, disposal €280.25  --> €1,960.00
+  * Rendered chimney stack masonry (House): Repair: materials €2,682.64, labor €4,574.78, disposal €280.49  --> €7,537.91
+
+Assessed total: €45,797.91
+VAT 20%: €9,159.58
+Total assessed: €54,957.49

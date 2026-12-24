@@ -1,0 +1,17 @@
+Invoice No. F260001381
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Upholstered seating components and textile covers (Household contents): Replacement item value  ... €1,855.10
+  - Cotton bed linen ensembles and slee accessories (Household contents): Replacement item value  ... €558.76
+  - Non-electric culinary utensils and serving textiles (Household contents): Replacement item value  ... €150.00
+  - Ornamental home decor and framed visual arts (Household contents): Replacement item value  ... €575.59
+  - Everyday apparel articles and leather footwear (Household contents): Replacement item value  ... €1,905.12
+
+Subtotal: €5,044.57
+VAT 20%: €1,008.91
+Total: €6,053.48

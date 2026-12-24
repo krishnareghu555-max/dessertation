@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-58
+- Policy ID: PZ-PBI-000000059
+- Claim ID: 260002558
+- Date of loss: 2026-07-22
+- Date reported: 2026-07-24
+- Risk: Fire
+- Cause of loss: A faulty heating appliance overheated and ignited nearby materials
+- Loss summary: Damage to House
+- Damage description: A faulty heating appliance overheated and ignited nearby materials
+- Contact address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+- Contact phone: SYN-Phone+884 61 000061
+- Contact IBAN: VLT00 0000 0000 0000 0000 62
+Damaged items
+- Engineered oak flooring in living area (House / Fire): REPAIR  Estimated cost: €8500
+- Interior plasterboard wall panel (House / Fire): REPAIR  Estimated cost: €1200
+- Painted pine skirting board (House / Fire): REPAIR  Estimated cost: €165
+- Fixed wooden cabinetry carcass (House / Fire): REPAIR  Estimated cost: €7500
+- Interior door frame assembly (House / Fire): REPAIR  Estimated cost: €1200
+- PVC-insulated electrical conduit run (House / Fire): REPAIR  Estimated cost: €10000
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-6 SYN-Family-58, submitting claim 260002558 under policy PZ-PBI-000000059 for my residence located at 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country. You may contact me at SYN-Phone+884 61 000061 or via IBAN VLT00 0000 0000 0000 0000 62. On Wednesday, July 22, 2026, during the late afternoon of an extreme summer heatwave with ambient temperatures reaching 36°C, a fire occurred while the property was occupied. The loss was caused by a faulty heating appliance that overheated and ignited nearby materials. I immediately extinguished the fire and made the area safe, then secured the property against further damage. An adjacent neighbor observed the smoke plumes, and a certified electrician later confirmed the appliance failure mode.
+The incident resulted in structural damage to the house across several areas. In the Living Room, the engineered oak flooring burned heavily directly beneath the appliance, with the surface veneer charred and delaminated, requiring full replacement. The adjacent interior plasterboard wall panel in the same room suffered thermal degradation and surface blistering from radiant heat. Moving to the Hallway, the painted pine skirting board was heavily damaged by blackened soot deposits and localized charring near the fire origin. In the Kitchen, the fixed wooden cabinetry carcass sustained moderate heat damage, showing warping and superficial scorch marks on the exterior panels. Further down in the Bedroom corridor, the interior door frame assembly was lightly damaged by deep soot staining and discoloration. Finally, in the Utility closet, the PVC-insulated electrical conduit run melted near the junction point due to the excessive ambient temperature rise. I have preserved all damaged items and provided comprehensive photo documentation, and I fully allow inspection of the premises.
+Declarations:
+- The HOUSE is OWNED by the policyholder.
+- The insured location is used primarily for its intended RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage upon the incident.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items with photo documentation before permanent repairs.

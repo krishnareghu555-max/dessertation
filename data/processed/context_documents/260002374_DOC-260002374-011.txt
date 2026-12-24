@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002374
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Clay chimney pots and flue lining (House): Replacement item value  --> €7,500.00
+  * Softwood roof trusses (chimney breast area) (House): Replacement item value  --> €18,800.00
+  * Plasterboard ceiling partition (master bedroom) (House): Repair: materials €2,923.74, labor €5,131.31, disposal €1,444.95  --> €9,500.00
+  * Rendered masonry finish (rear gable wall) (House): Repair: materials €2,727.04, labor €5,751.06, disposal €921.90  --> €9,400.00
+  * Bituminous roofing membrane (House): Replacement item value  --> €7,500.00
+
+Assessed total: €52,700.00
+VAT 20%: €10,540.00
+Total assessed: €63,240.00

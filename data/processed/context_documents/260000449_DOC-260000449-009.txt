@@ -1,0 +1,47 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-49
+- Policy ID: PZ-PHI-000000050
+- Claim ID: 260000449
+- Date of loss: 2026-07-17
+- Date reported: 2026-07-18
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed video intercom units in the building
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage destroyed video intercom units in the building
+- Contact address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+- Contact phone: SYN-Phone+884 52 000052
+- Contact IBAN: VLT00 0000 0000 0000 0000 53
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2100
+- Dell XPS 8940 Desktop Tower Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Sony PlayStation 5 Slim Gaming Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €650
+- Commax DVI-811W Video Intercom Indoor Panel (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1100
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+[Claimant Information]
+I am SYN-Given-23 SYN-Family-49, the policyholder under policy number PZ-PHI-000000050. I am submitting claim number 260000449 regarding a loss event that occurred at my insured residence located at 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country. My contact telephone number is SYN-Phone+884 52 000052 and my banking details for settlement are IBAN VLT00 0000 0000 0000 0000 53.
+[Incident and Cause Details]
+The date of loss was Friday, July 17, 2026, during early evening hours. The property was fully occupied at the time of the incident. A severe summer thunderstorm developed in the area, characterized by frequent cloud-to-ground lightning strikes and heavy rainfall. The cause of loss is lightning overvoltage destroyed video intercom units in the building. This electrical surge entered the building’s wiring system and propagated through the internal electrical circuits, resulting in immediate and extensive damage to multiple electronic devices and household contents. I reported this loss on July 18, 2026.
+[Description of Damaged Items]
+I confirm the following specific items were damaged by the overvoltage event, located exactly as described:
+- In the living room, my Samsung QN90B 65-inch Neo QLED Smart Television was surge-damaged and destroyed. The internal power supply unit is completely blown, the motherboard is short-circuited by the voltage spike, and both screen and audio systems are inoperable with visible burn marks on the rear ports.
+- In the home office, my Dell XPS 8940 Desktop Tower Computer was short-circuited and destroyed. The mainboard is fried by the overvoltage surge with melted capacitors and GPU connectors, preventing any system boot-up.
+- In the master bedroom, my Sony PlayStation 5 Slim Gaming Console was fried and destroyed. The internal power brick is destroyed and the control boards are burnt by the electrical surge, emitting acrid smoke upon initial impact.
+- In the hallway closet, my TP-Link Archer AX73 Wi-Fi 6 Router was burnt and destroyed. The internal circuitry is burnt beyond repair and the plastic casing is charred due to sustained voltage overload.
+- On the interior wall beside the main entrance door, my Commax DVI-811W Video Intercom Indoor Panel was overvoltage-damaged and heavily damaged. The display matrix and speaker module are permanently disabled and the control board is fused shut.
+- General household contents located throughout the residence were moderately damaged by the overvoltage event.
+[Professional Assessment and Mitigation]
+Immediately after the power failure, I took mitigating action by disconnecting all affected equipment from the power supply to prevent further damage. I arranged for a professional technical assessment by a licensed building electrician. The electrician confirmed the damage pattern was consistent with an external grid surge originating from lightning. A neighbor also corroborated the exact timing of the thunderclaps matching the moment of power loss. I have preserved all damaged items and provided photographic documentation prior to any repairs.
+[Declarations]
+I hereby confirm the following declarations regarding this claim:
+- The damaged household contents and electronic devices are owned by me and the permanent household members residing at the insured address.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy prior to this loss.
+- Immediate mitigating action was taken to prevent further damage, including disconnecting affected equipment and securing the property.
+- I allow inspection of the damaged property and have preserved all damaged items and provided photographic documentation before permanent repairs.
+- This claim strictly covers physical damage to household contents and electronic devices as defined by the policy. No claims are made for software, stored data, drones, electric personal mobility devices, building structure, financial loss, or damage caused by plants. The loss occurred within the active policy coverage period applicable to this notification.

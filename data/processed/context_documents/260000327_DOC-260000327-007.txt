@@ -1,0 +1,13 @@
+Invoice No. F260000327
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - damaged Flat (Flat): Material €1,832.69, Labor €2,825.67, Disposal €341.64  ... €5,000.00
+
+Subtotal: €5,000.00
+VAT 20%: €1,000.00
+Total: €6,000.00

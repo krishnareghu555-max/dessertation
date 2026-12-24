@@ -1,0 +1,15 @@
+Invoice No. F260002996
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Textile furnishings and soft goods in living area (Household contents): Material €1,266.48, Labor €450.64, Disposal €95.10  ... €1,812.22
+  - Wooden interior furniture in slee quarters (Household contents): Material €1,156.35, Labor €393.56, Disposal €79.05  ... €1,628.96
+  - Personal effects and clothing (Household contents): Replacement item value  ... €1,841.20
+
+Subtotal: €5,282.38
+VAT 20%: €1,056.48
+Total: €6,338.86

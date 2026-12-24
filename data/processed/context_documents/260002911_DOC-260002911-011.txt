@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002911
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Southern perimeter floor joists (House): Repair: materials €2,985.36, labor €7,011.65, disposal €922.99  --> €10,920.00
+  * Eastern perimeter floor joists (House): Repair: materials €2,381.42, labor €4,943.84, disposal €2,543.32  --> €9,868.58
+  * Western perimeter floor joists (House): Repair: materials €1,433.05, labor €2,195.20, disposal €1,221.45  --> €4,849.70
+  * Foundation sill plate assembly (House): Repair: materials €1,793.20, labor €4,243.27, disposal €923.53  --> €6,960.00
+  * Subfloor structural decking (House): Repair: materials €1,967.04, labor €4,477.82, disposal €675.14  --> €7,120.00
+
+Assessed total: €39,718.28
+VAT 20%: €7,943.66
+Total assessed: €47,661.94

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001100
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Terracotta ridge roof tiles (House): Replacement item value  --> €19,500.00
+  * Red brick chimney stack (House): Repair: materials €1,907.70, labor €4,807.61, disposal €784.69  --> €7,500.00
+  * Softwood fascia board (House): Repair: materials €2,947.33, labor €3,327.14, disposal €1,225.53  --> €7,500.00
+  * Plaster ceiling lining (House): Repair: materials €2,116.45, labor €3,105.75, disposal €445.41  --> €5,667.61
+  * Cast iron downpipe section (House): Replacement item value  --> €7,200.00
+
+Assessed total: €47,367.61
+VAT 20%: €9,473.52
+Total assessed: €56,841.13

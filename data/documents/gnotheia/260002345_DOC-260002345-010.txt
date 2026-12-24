@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002345
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Reinforced concrete basement floor slab (House): Repair: materials €2,950.29, labor €6,644.93, disposal €1,324.78  --> €10,920.00
+  * Glazed ceramic floor tiling assembly (House): Replacement item value  --> €10,440.00
+  * Plasterboard partition wall lining (lower section) (House): Repair: materials €3,545.30, labor €4,707.10, disposal €647.60  --> €8,900.00
+  * Cast iron vertical soil stack pipe segment (House): Repair: materials €116.36, labor €176.43, disposal €57.21  --> €350.00
+  * Finished hardwood skirting board runs (House): Repair: materials €91.16, labor €136.09, disposal €54.75  --> €282.00
+
+Assessed total: €30,892.00
+VAT 20%: €6,178.40
+Total assessed: €37,070.40

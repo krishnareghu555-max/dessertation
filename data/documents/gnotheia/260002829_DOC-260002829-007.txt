@@ -1,0 +1,18 @@
+Invoice No. F260002829
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-08-11
+Due Date: 2026-08-25
+
+Items:
+  - Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - LG OLED55C1 55-inch OLED TV (Electronic devices): Replacement item value  ... €1,684.64
+  - Sony PlayStation 5 gaming console (Electronic devices): Replacement item value  ... €693.79
+  - Apple MacBook Air M2 notebook computer (Electronic devices): Replacement item value  ... €2,386.38
+  - TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Material €506.33, Labor €29.09, Disposal €29.58  ... €565.00
+  - Front-load washing hine (Household contents): Material €1,514.72, Labor €275.61, Disposal €111.02  ... €1,901.35
+
+Subtotal: €8,770.51
+VAT 20%: €1,754.10
+Total: €10,524.61

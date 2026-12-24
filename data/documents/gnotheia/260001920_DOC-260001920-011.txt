@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001920
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Entrance solid wood door frame (Flat): Replacement item value  --> €768.00
+  * Main bathroom painted MDF door frame (Flat): Replacement item value  --> €752.00
+  * Kitchen glazed aluminum door frame (Flat): Repair: materials €220.48, labor €403.86, disposal €71.66  --> €696.00
+  * Master bedroom oak veneer door frame (Flat): Repair: materials €256.80, labor €468.36, disposal €24.84  --> €750.00
+  * Guest room pine door frame (Flat): Repair: materials €262.87, labor €389.76, disposal €43.37  --> €696.00
+
+Assessed total: €3,662.00
+VAT 20%: €732.40
+Total assessed: €4,394.40

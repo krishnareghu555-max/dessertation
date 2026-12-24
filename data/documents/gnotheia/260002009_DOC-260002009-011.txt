@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002009
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * Main Electrical Distribution Panel Assembly (House): Replacement item value  --> €1,400.00
+  * Fixed Circuit Protection Breaker Bank (House): Replacement item value  --> €7,500.00
+  * Internal Copper Supply Wiring Run (House): Repair: materials €233.71, labor €474.88, disposal €41.41  --> €750.00
+  * Wall-Mounted Ceramic Power Outlet (House): Repair: materials €33.05, labor €60.32, disposal €16.63  --> €110.00
+
+Assessed total: €9,760.00
+VAT 20%: €1,952.00
+Total assessed: €11,712.00

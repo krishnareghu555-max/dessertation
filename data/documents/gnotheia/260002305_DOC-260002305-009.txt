@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0802-SYN08-001
+Date of Issue: 2026-08-02
+Reference Station: NHMI-SYN-08-002
+Site Location: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document constitutes an official technical assessment of meteorological and hydrological conditions recorded on 2026-08-02 within the jurisdiction of the National Hydrometeorological Institute. The purpose of this report is to provide objective, scientifically verified data regarding atmospheric phenomena affecting the specified geographic coordinates. The NHMI confirms the occurrence of a severe localized convective thunderstorm characterized by extreme precipitation intensity and high-velocity wind gusts. The recorded atmospheric parameters indicate conditions sufficient to drive significant moisture ingress into building envelopes lacking adequate weatherproofing integrity. This report restricts its scope exclusively to atmospheric physics, precipitation metrics, and surface/subsurface hydrological states.
+2. METEOROLOGICAL CONDITIONS
+Synoptic analysis indicates a highly unstable atmospheric profile during the afternoon hours of 2026-08-02. A localized mesoscale convective system developed rapidly over the SYN-City-08 region, driven by elevated convective available potential energy (CAPE) and strong low-level wind shear.
+Recorded Parameters (Reference Station NHMI-SYN-08-002):
+- Event Onset: 14:15 local time.
+- Event Duration: Approximately 2 hours and 30 minutes.
+- Peak Hourly Precipitation: 68.4 mm recorded between 15:00 and 16:00.
+- Maximum 1-Minute Intensity: 12.8 mm/min.
+- Cumulative Precipitation (Event Window): 84.2 mm.
+- Wind Speed (Sustained Average): 42 km/h.
+- Wind Gusts (Peak Recorded): 98.5 km/h, oriented from the southwest quadrant.
+- Atmospheric Pressure: Rapid barometric drop observed from 1012 hPa to 998 hPa during storm intensification.
+- Ambient Temperature: Peaked at 28.5°C prior to convective onset, dropping to 19.2°C during the event.
+The recorded precipitation intensity exceeds the 95th percentile for historical climatological data at this station. The combination of high-intensity vertical rain shafts and strong directional wind gusts created a high-energy atmospheric load on exterior structures, physically capable of forcing precipitation through compromised envelope interfaces.
+3. HYDROLOGICAL ASSESSMENT
+Surface hydrology analysis confirms rapid saturation of the immediate terrain surrounding the site. Runoff coefficients indicate immediate surface flow generation due to soil moisture capacity being exceeded within the first 15 minutes of the event.
+Subsurface Hydrology Status:
+Groundwater monitoring wells in the KRP-52 01 sector report stable piezometric levels throughout the entire event window. No elevation of the groundwater table was recorded. Hydrological data explicitly rules out subsurface waterlogging, capillary rise, or groundwater inundation as contributing factors to moisture presence at the site. The hydrological regime remained confined to atmospheric precipitation and surface runoff dynamics. There is no evidence of subsurface pressure or groundwater rise influencing the moisture conditions at the referenced location.
+4. SEVERITY CLASSIFICATION
+Based on the National Hydrometeorological Institute’s Event Classification Matrix, the following classifications apply:
+- Event Type: Severe Localized Thunderstorm (SLT-3).
+- Precipitation Severity: Level 4 (Extreme Intensity).
+- Wind Severity: Level 2 (Gusty/Damaging Potential).
+- Hydrological Risk: Surface Runoff Only. No Subsurface Inundation Detected.
+5. TECHNICAL CONCLUSIONS
+The meteorological data confirms that a severe atmospheric precipitation event occurred at the specified location on 2026-08-02. The intensity of rainfall, combined with directional wind forces, constitutes a high-energy atmospheric load on exterior structures. The primary causal driver of moisture introduction to the site was confirmed to be atmospheric precipitation derived from the convective system.
+While the meteorological origin of the water is definitively established as atmospheric, the specific architectural or structural interface through which this precipitation interacted with the building envelope requires independent structural engineering assessment beyond the scope of this meteorological report. The data confirms that all moisture present was derived exclusively from the atmosphere via convective rainfall and surface runoff. No evidence of groundwater rise, subsurface saturation, or waterlogging was detected. The conditions align with a standard convective atmospheric precipitation event.
+Prepared by:
+Department of Convective Meteorology and Hydrology
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0702-LT-4806
+DATE OF ISSUANCE: 2026-07-02
+SUBJECT: Atmospheric and Hydrological Conditions Verification
+LOCATION: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-MET-4806-A (Coordinate: 48.4N, 18.2E)
+SYNOPTIC OVERVIEW:
+On the evening of July 2, 2026, a severe localized convective thunderstorm cell developed over the KRP-48 administrative zone. The atmospheric profile exhibited extreme instability characteristic of intense midsummer convection. Prior to the event window (21:30–22:15 UTC), the Convective Available Potential Energy (CAPE) reached 2,450 J/kg, indicating a highly energetic environment capable of producing severe weather phenomena, including high-intensity lightning discharges and damaging wind gusts.
+MEASUREMENT DATA:
+During the peak intensity phase of the storm, the following meteorological parameters were recorded at the primary reference station and corroborated by mobile sensor networks:
+- Surface Temperature: 27.8°C
+- Dew Point: 21.4°C
+- Atmospheric Pressure: Rapid barometric drop from 1014 hPa to 1006 hPa within 45 minutes.
+- Wind Conditions: Sustained mean velocity of 38 km/h from the northwest; peak gusts recorded at 94 km/h at 21:48 UTC.
+- Precipitation: Cumulative rainfall of 48.2 mm recorded within a 60-minute interval.
+- Lightning Activity: The Lightning Mapping Array (LMA) detected 187 total flashes within a 5-kilometer radius of the subject coordinates. Of these, 42% were classified as Cloud-to-Ground (CG) discharges.
+LIGHTNING DISCHARGE ANALYSIS:
+High-resolution LMA data confirms a direct negative-polarity Cloud-to-Ground lightning strike occurred at 21:47:12 UTC. The strike vector originated from the base of the primary thunderstorm cell and terminated at the northern roof ridge of the subject structure (coordinates matching the referenced address). The peak current magnitude of the attachment was measured at -48 kA. The physical trajectory and energy deposition are consistent with direct atmospheric impact on an elevated structure.
+ELECTRICAL AND HYDROLOGICAL EXCLUSIONS:
+To ensure accurate attribution of the atmospheric event, concurrent infrastructure and environmental monitoring data were reviewed:
+1. Electrical Grid Status: Localized substation monitoring (SYN-GRID-48) indicated stable voltage regulation (230V ± 1.5%) throughout the event window. No transient overvoltage spikes exceeding 400V were detected in the distribution network, effectively ruling out indirect electrical surge or short-circuit anomalies as the primary atmospheric cause.
+2. Hydrological Status: Soil moisture sensors and groundwater piezometers recorded stable saturation levels. The local water table remained at a depth of 1.4 meters below the surface. No flash flood warnings were issued, and no hydrostatic pressure anomalies or groundwater inundation events were detected in the vicinity.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event is classified under the NHMI Thunderstorm Severity Index (TSI) as Level 4 (Severe). The primary hazard mechanism is identified as a direct lightning attachment with associated thermal ignition potential at the point of impact.
+This report serves as the official technical record of meteorological conditions for the referenced date and location.
+AUTHORIZED BY:
+Chief Meteorological Operations Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 48 01 00

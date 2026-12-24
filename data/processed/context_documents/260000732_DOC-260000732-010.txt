@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000732
+Assessor: SYN-Inspector-86706
+Address: 792 SYN-Street-86706, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 05 086705
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Grey fabric armchair (Household contents): Repair: materials €1,322.28, labor €503.49, disposal €261.47  --> €2,087.24
+  * Wool area rug (Household contents): Replacement item value  --> €308.00
+  * Solid wood sideboard (Household contents): Repair: materials €1,508.61, labor €245.84, disposal €97.62  --> €1,852.07
+  * Collection of hardcover books (Household contents): Repair: materials €96.01, labor €42.62, disposal €13.48  --> €152.11
+  * Cotton throw blankets (Household contents): Repair: materials €201.54, labor €91.26, disposal €7.20  --> €300.00
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €564.12, labor €643.65, disposal €270.87  --> €1,478.64
+
+Assessed total: €6,178.06
+VAT 20%: €1,235.61
+Total assessed: €7,413.67

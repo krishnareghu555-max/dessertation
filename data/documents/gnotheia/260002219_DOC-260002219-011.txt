@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002219
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-02-12
+
+Damage assessment:
+  * Three-seater grey fabric sofa (Household contents): Repair: materials €2,355.95, labor €793.02, disposal €351.40  --> €3,500.37
+  * Wooden oak-effect dining table (Household contents): Repair: materials €907.20, labor €180.32, disposal €334.56  --> €1,422.08
+  * Blue wool-blend area rug (Household contents): Replacement item value  --> €343.00
+  * Brown leather armchair (Household contents): Repair: materials €1,543.06, labor €384.84, disposal €109.60  --> €2,037.50
+  * White painted wooden bookshelf (Household contents): Repair: materials €1,055.71, labor €246.84, disposal €279.20  --> €1,581.75
+
+Assessed total: €8,884.70
+VAT 20%: €1,776.94
+Total assessed: €10,661.64

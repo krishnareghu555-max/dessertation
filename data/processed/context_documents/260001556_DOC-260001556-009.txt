@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-LTN-0726-09
+REPORT DATE: 2026-07-26
+EVENT DATE: 2026-07-26
+OBSERVATION PERIOD: 14:00 – 18:00 Local Time
+LOCATION: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+PRIMARY STATION ID: SYN-09-MET-042
+SEVERITY CLASSIFICATION: Class 3 – Severe Convective Storm with High-Energy Electrical Activity
+EXECUTIVE SUMMARY:
+On 26 July 2026, the National Hydrometeorological Institute (NHMI) recorded a severe localized convective storm event affecting the SYN-City-09 region. The meteorological conditions observed at Station SYN-09-MET-042 indicate a high-intensity thunderstorm system characterized by frequent cloud-to-ground lightning discharges, heavy precipitation, and rapid barometric fluctuations. These conditions are consistent with the generation of powerful transient electromagnetic pulses capable of impacting local electrical infrastructure.
+METEOROLOGICAL OBSERVATIONS:
+- Atmospheric Pressure: Minimum recorded pressure of 996.2 hPa at 16:15, indicating a deep convective core.
+- Wind Speed: Sustained winds of 28 km/h with peak gusts reaching 52 km/h between 16:00 and 16:45.
+- Precipitation: Total accumulation of 44.8 mm within a 60-minute window, with peak intensity of 18.5 mm per hour.
+- Lightning Activity: A total of 24 cloud-to-ground (CG) strikes detected within a 5-kilometer radius of the reporting location. Peak strike density reached 14 strikes per square kilometer during the event apex.
+- Temperature: Ambient temperature dropped from 27.5°C to 21.8°C concurrent with the storm front passage.
+HYDROLOGICAL CONTEXT:
+Prior soil moisture levels were recorded at 78% field capacity. The rapid precipitation rate exceeded the local infiltration threshold, resulting in elevated surface runoff potential and increased ground conductivity, which can amplify the dispersion radius of lightning-induced electrical transients.
+TECHNICAL ASSESSMENT:
+The recorded lightning density and strike frequency at Station SYN-09-MET-042 confirm the presence of a severe electrical storm. The proximity of cloud-to-ground discharges to the specified coordinates indicates a high probability of direct or induced electrical surges propagating through local power and communication networks. The atmospheric electrical field strength exceeded 4,500 V/m at peak intensity.
+CONCLUSION:
+The NHMI confirms that on 26 July 2026, severe thunderstorm conditions with intense localized lightning activity and heavy rainfall occurred at the specified location. The meteorological data supports the presence of high-energy electrical discharge events consistent with the reported timeframe.
+AUTHORIZED SIGNATURE:
+Dr. L. Novák
+Senior Meteorologist, Storm Analysis Division
+National Hydrometeorological Institute (NHMI)

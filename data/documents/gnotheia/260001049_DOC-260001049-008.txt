@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001049
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Exterior Load-Bearing Timber Stud Framing Wall (Rear) (Outbuilding): Replacement item value  --> €3,900.00
+  * Bitumen Asphalt Shingle Roof Deck Assembly (Outbuilding): Repair: materials €2,815.16, labor €4,176.92, disposal €507.92  --> €7,500.00
+  * Reinforced Concrete Foundation Slab Footing (Outbuilding): Repair: materials €1,054.13, labor €2,000.83, disposal €465.04  --> €3,520.00
+  * Vertical Vinyl Siding Cladding Panels (North Wall) (Outbuilding): Repair: materials €462.59, labor €769.45, disposal €167.96  --> €1,400.00
+  * Steel-Reinforced Double Access Door Frame Unit (Outbuilding): Replacement item value  --> €510.00
+
+Assessed total: €16,830.00
+VAT 20%: €3,366.00
+Total assessed: €20,196.00

@@ -1,0 +1,17 @@
+Invoice No. F260001843
+Supplier: SYN-Contractor-57088
+Address: 145 SYN-Street-57088, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 87 057087
+Issue Date: 2026-07-23
+Due Date: 2026-08-06
+
+Items:
+  - Main Electrical Distribution Board (Flat): Replacement item value  ... €1,500.00
+  - Kitchen Work Surface Wall Outlet Cluster (Flat): Material €38.06, Labor €55.84, Disposal €6.10  ... €100.00
+  - Bathroom Ceiling Lighting Wiring Junction Box (Flat): Material €288.77, Labor €437.55, Disposal €73.68  ... €800.00
+  - Living Room Floor Conduit Wiring Segment (Flat): Material €187.39, Labor €456.10, Disposal €156.51  ... €800.00
+  - Hallway Double-Gang Socket Panel (Flat): Material €22.74, Labor €50.57, Disposal €6.69  ... €80.00
+
+Subtotal: €3,280.00
+VAT 20%: €656.00
+Total: €3,936.00

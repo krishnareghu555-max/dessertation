@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001632
+Assessor: SYN-Inspector-86706
+Address: 792 SYN-Street-86706, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 05 086705
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Reinforced concrete basement retaining wall (House): Repair: materials €2,327.65, labor €5,097.48, disposal €1,374.87  --> €8,800.00
+  * Steel-reinforced concrete floor slab (House): Replacement item value  --> €10,560.00
+  * Exterior brick façade panel (House): Repair: materials €459.32, labor €692.00, disposal €248.68  --> €1,400.00
+  * Internal load-bearing timber stud wall (House): Repair: materials €2,847.41, labor €5,164.23, disposal €1,488.36  --> €9,500.00
+
+Assessed total: €30,260.00
+VAT 20%: €6,052.00
+Total assessed: €36,312.00

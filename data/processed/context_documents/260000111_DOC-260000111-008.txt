@@ -1,0 +1,51 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-11
+- Claim ID: 260000111
+- Date of loss: 2026-07-10
+- Date reported: 2026-07-12
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+- Contact phone: SYN-Phone+884 14 000014
+- Contact IBAN: VLT00 0000 0000 0000 0000 15
+Damaged items
+- Main l-clad electrical entrance panel assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Fixed wall-mounted secondary distribution board (House / Overvoltage): REPLACEMENT  Estimated cost: €900
+- Hardwired recessed lighting fixtures (House / Overvoltage): REPLACEMENT  Estimated cost: €7000
+- Double-gang flush-mount socket outlets (House / Overvoltage): REPAIR  Estimated cost: €90
+- Insulated copper supply cables running within ceiling void (House / Overvoltage): REPAIR  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+CLAIMANT INFORMATION
+Full Name: SYN-Given-11 SYN-Family-11
+Contact Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Contact Phone: SYN-Phone+884 14 000014
+Contact IBAN: VLT00 0000 0000 0000 0000 15
+INCIDENT DETAILS
+Date of Loss: 2026-07-10
+Date Reported: 2026-07-12
+Claim ID: 260000111
+Property Occupied: Yes
+DESCRIPTION OF LOSS
+On the afternoon of Friday, July 10, 2026, a severe summer thunderstorm with frequent lightning strikes and high winds struck the area surrounding my residence. During this storm, a powerful lightning-induced voltage surge entered the property at 14 SYN-Street-14 via the utility grid connection. This lightning overvoltage event directly damaged the main electrical entrance panel and the distribution board. The excessive voltage traveled through the fixed cabling infrastructure, causing immediate failure of connected electrical components. The loss is strictly limited to damage to the house and its fixed electrical infrastructure resulting from this overvoltage event. I do not currently have access to my policy documents and therefore do not know my policy number.
+DESCRIPTION OF DAMAGED ITEMS
+I am reporting damage to the following specific items located within the structure of the house:
+1. Main l-clad electrical entrance panel assembly: Located in the rear utility cupboard, this item is destroyed. The heavy-duty steel enclosure has suffered catastrophic failure due to the surge. The internal busbars are melted, and the contact points are fused together.
+2. Fixed wall-mounted secondary distribution board: Located in the kitchen corridor, this item is heavily damaged. The plastic housing is cracked and charred. Multiple circuit breakers are short-circuited, and the internal wiring is fried beyond repair.
+3. Hardwired recessed lighting fixtures: Located in the living room, four units are destroyed. These fixtures exhibit burnt internal drivers and shattered glass diffusers resulting from the electrical overload traveling through the fixed cabling.
+4. Double-gang flush-mount socket outlets: Located in the master bedroom walls, these built-in fixtures are heavily damaged. They display severe scorch marks on the terminal blocks and have melted internal contacts caused by the back-feed surge.
+5. Insulated copper supply cables: Located in the hallway ceiling void, sections of the permanent wiring connecting the hallway to the upper floor are moderately damaged. These cables show melted PVC insulation and exposed, carbonized copper strands due to thermal overload.
+MITIGATION AND ASSESSMENT
+Upon discovering the extent of the electrical failure, I immediately arranged for a professional assessment of the damage. A certified independent electrician was called to the site to evaluate the situation. They conducted a thorough inspection, including resistance testing, which confirmed that the damage originated from an external overvoltage event consistent with a lightning surge. I have ensured the property is secure and have preserved all damaged items for your assessment team to inspect.
+DECLARATIONS
+I confirm the following statements regarding this claim:
+- The building and business premises are owned by me as the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy prior to this loss.
+- Immediate mitigating action was taken to prevent further damage upon discovery of the loss.
+- I allow inspection of the property and have preserved damaged items and provided photo documentation before any permanent repairs are undertaken.

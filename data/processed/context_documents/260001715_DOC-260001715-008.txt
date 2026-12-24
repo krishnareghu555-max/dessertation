@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+REGIONAL METEOROLOGICAL SERVICE — SYN-08
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-25-SYN08-042
+DATE OF ISSUE: 2026-08-25
+EVENT DATE: 2026-08-25
+LOCATION: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+MONITORING STATION: NHMI Automated Weather Station (AWS) — ID: SYN08-CENTRAL-04
+STATION PROXIMITY: 4.2 km from reporting coordinates
+SUMMARY OF METEOROLOGICAL CONDITIONS:
+On 25 August 2026, between 14:15 and 17:30 local time, the reporting zone was impacted by a severe mesoscale convective system. The event was characterized by a rapidly intensifying thunderstorm cell producing localized high-velocity wind gusts and heavy precipitation rates. Meteorological data collected at the nearest certified monitoring station (ID: SYN08-CENTRAL-04) confirms the occurrence of extreme atmospheric conditions consistent with a severe summer thunderstorm event.
+RECORDING DATA AND MEASUREMENTS:
+- PEAK GUST WIND SPEED: 31.4 m/s (113.0 km/h) recorded at 15:42 UTC+2.
+- SUSTAINED WIND SPEED: 18.5 m/s (66.6 km/h) averaged over a 10-minute interval.
+- WIND DIRECTION: Predominantly WSW, shifting to NW during gust front passage.
+- PRECIPITATION INTENSITY: 28.5 mm accumulated within a 60-minute period (15:00–16:00).
+- ATMOSPHERIC PRESSURE: Rapid barometric fall of 4.2 hPa observed between 14:00 and 15:00.
+- TEMPERATURE: 28.4°C prior to storm onset; dropped to 19.1°C post-frontal passage.
+METEOROLOGICAL ANALYSIS:
+Radar imagery and surface observations indicate the development of a strong convective cell with significant vertical instability and low-level wind shear. The event exhibited characteristics of a microburst/gust front, generating localized wind speeds exceeding Beaufort Scale 10. These conditions exert substantial dynamic pressure on exposed vertical structures and building envelopes. The rapid pressure drop and high wind shear further contributed to turbulent airflow patterns across the reporting area. Hydrological monitoring indicates surface saturation risk due to high-intensity rainfall rates exceeding 15 mm/hr.
+SEVERITY CLASSIFICATION:
+SEVERE THUNDERSTORM — HIGH WIND RISK (CATEGORY 2)
+CONCLUSION:
+The recorded meteorological parameters confirm the presence of extreme wind conditions and heavy precipitation at the specified location and time. The observed peak wind speeds and gust factors are consistent with atmospheric conditions capable of inducing structural stress on elevated architectural elements.
+AUTHORIZED SIGNATURE:
+Dr. M. Kováč (Synthetic)
+Senior Meteorologist, NHMI Regional Office SYN-08
+OFFICIAL SEAL: NHMI-SYN08-AUTH

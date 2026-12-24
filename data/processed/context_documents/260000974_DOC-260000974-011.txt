@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000974
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €868.31, labor €415.13, disposal €126.77  --> €1,410.21
+  * Sony Bravia XR-65A95K 65-inch OLED TV (Electronic devices): Replacement item value  --> €2,858.48
+  * Samsung QN65Q80C 65-inch QLED TV due to power surge (Electronic devices): Replacement item value  --> €2,953.60
+  * Apple MacBook Pro (14-inch, M2 chip) (Electronic devices): Replacement item value  --> €2,673.60
+  * Xiaomi Mi Electric Scooter Pro 2 (Electronic devices): Repair: materials €1,378.63, labor €153.43, disposal €109.27  --> €1,641.33
+  * Sonos Arc Soundbar (Electronic devices): Replacement item value  --> €574.90
+
+Assessed total: €12,112.12
+VAT 20%: €2,422.42
+Total assessed: €14,534.54

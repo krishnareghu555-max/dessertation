@@ -1,0 +1,17 @@
+Invoice No. F260002379
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Clay roof tiles and ridge caps (House): Material €5,792.12, Labor €10,296.01, Disposal €3,911.87  ... €20,000.00
+  - Softwood roof rafters and purlins (House): Replacement item value  ... €20,000.00
+  - Red brick rear load-bearing wall (House): Material €3,292.57, Labor €5,697.71, Disposal €1,009.72  ... €10,000.00
+  - Timber fascia and soffit boards (House): Material €1,935.12, Labor €5,426.62, Disposal €638.26  ... €8,000.00
+  - Internal plaster and lath backing (House): Material €1,217.68, Labor €3,195.24, Disposal €444.19  ... €4,857.11
+
+Subtotal: €62,857.11
+VAT 20%: €12,571.42
+Total: €75,428.53

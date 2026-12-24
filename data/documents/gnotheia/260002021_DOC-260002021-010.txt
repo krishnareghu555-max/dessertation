@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0728-FL-SYN04
+Date of Issue: 2026-07-28
+Issuing Authority: Department of Hydrological Monitoring and Extreme Events
+SUBJECT: POST-EVENT METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT
+LOCATION OF INTEREST: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+EVENT DATE: 2026-07-28
+1. SYNOPTIC OVERVIEW
+On 2026-07-28, the administrative region of SYN-City-04 was subjected to a rapidly intensifying convective weather system. Synoptic analysis indicates the convergence of a moist, unstable air mass with localized thermal uplift, generating severe summer thunderstorm activity. The meteorological conditions were characterized by high vertical development of cumulonimbus clouds, resulting in concentrated, high-intensity precipitation during the late afternoon hours.
+2. METEOROLOGICAL MEASUREMENTS
+Primary quantitative data was retrieved from Automated Weather Station SYN-WS-04-A, located within a 2.5 km radius of the subject property. Calibration logs confirm all sensors were operational during the event window.
+- Peak Precipitation Intensity: 52 mm/hour recorded between 15:45 and 16:30 local time.
+- Cumulative Rainfall (Event Duration): 74 mm over a 4-hour period.
+- Wind Conditions: Maximum gusts reached 42 km/h, contributing to wind-driven rain patterns against exterior building facades and external thresholds.
+- Atmospheric Pressure: A rapid barometric drop of 5 hPa was recorded immediately preceding the onset of peak rainfall.
+- Radar Verification: Doppler weather radar confirms a high-reflectivity core consistent with heavy downpours directly over the KRP-64 01 zone.
+3. HYDROLOGICAL ASSESSMENT
+The intensity and duration of rainfall significantly exceeded the local surface infiltration capacity and the design parameters of the municipal drainage infrastructure. Pre-event soil moisture levels were moderate; however, the rapid precipitation rate led to immediate surface saturation. Hydrological modeling indicates that the generated surface runoff volume overwhelmed local catchment systems, resulting in transient flash flood conditions.
+The data confirms a direct causal link between the extreme convective rainfall and the subsequent accumulation of surface water. The flow regime was characterized by uncontrolled pluvial runoff, leading to the inundation of ground-level perimeters and the ingress of water through exterior access points. Monitoring data shows no evidence of groundwater uplift, artificial discharge events, or structural failure of pressurized water mains contributing to the observed water levels.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the National Flood Severity Index (NFSI), the event is classified as follows:
+- Severity Level: High (Category 4)
+- Hazard Type: Pluvial Flash Flooding (Surface Runoff)
+- Affected Zone: Ground-floor exterior perimeter and immediate access thresholds.
+CONCLUSION:
+The meteorological and hydrological records conclusively establish that on 2026-07-28, the subject location experienced a natural flash flood event driven by extreme convective rainfall. The observed surface water ingress was a direct physical consequence of documented precipitation intensity exceeding local drainage thresholds. The event parameters align with standard definitions of natural pluvial inundation, indicating a high potential for significant interior property saturation and structural moisture exposure.
+Dr. M. Novák
+Senior Hydrological Analyst
+National Hydrometeorological Institute

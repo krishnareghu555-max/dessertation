@@ -1,0 +1,59 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2025-12-14-SYN-06-WL
+DATE OF ISSUE: 2025-12-14
+STATION ID: NHMI-SYN-06 (SYN-City-06 Central)
+SUBJECT: Severe Snow Accumulation and Static Load Event Analysis
+1. GENERAL OBSERVATIONS
+The National Hydrometeorological Institute (NHMI) has compiled this technical assessment regarding the hydrometeorological conditions recorded on 2025-12-14. The data pertains specifically to the location coordinates corresponding to 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country.
+This report serves to quantify the atmospheric parameters, precipitation intensity, and resulting snow pack characteristics that occurred during the early morning hours of the specified date. The objective is to establish the physical reality of the weather event and the associated static load potential exerted on horizontal structures, specifically flat roofing systems, within the designated zone.
+2. METEOROLOGICAL PARAMETERS
+The following data was aggregated from the primary monitoring station (NHMI-SYN-06) and localized micro-climate sensors active during the event window (03:00 to 09:00 local time).
+A. Thermal Conditions
+The event occurred under a persistent cold air mass.
+- Average Air Temperature: -6.5°C
+- Temperature Range: -5.0°C to -8.2°C
+- Dew Point Temperature: -7.8°C
+- Surface Condition: Frozen; no thawing cycle detected prior to or during the accumulation phase.
+B. Precipitation Analysis
+The region experienced a prolonged period of heavy snowfall characterized by low-temperature crystal formation.
+- Total Precipitation (Water Equivalent): 88.0 mm
+- Precipitation Rate (Peak): 4.5 mm/hr
+- Accumulation Duration: Continuous for approximately 14 hours prior to the reporting time.
+C. Wind and Visibility
+Wind dynamics played a critical role in the distribution of snow mass.
+- Average Wind Speed: 18 km/h
+- Peak Gusts: 32 km/h
+- Wind Direction: North-Northwest (NNW)
+- Visibility: Reduced to <50 meters due to falling snow intensity.
+3. SNOW PACK CHARACTERISTICS AND LOAD CALCULATION
+To determine the potential for structural stress, the Institute analyzed the physical properties of the accumulated snow pack. The combination of high moisture content (wet snow) and wind-driven drift created conditions significantly exceeding standard seasonal averages.
+A. Density and Depth Measurement
+- Ground-Level Snow Depth: 27.5 cm
+- Estimated Density: 320 kg/m³ (Consistent with wet, heavy snow at -6°C)
+- Liquid Water Equivalent (LWE): 88 mm
+B. Structural Load Assessment (Flat Roof Scenario)
+Meteorological modeling indicates that flat horizontal surfaces are susceptible to wind drift, particularly when exposed to NNW winds as recorded. The Institute calculated the potential load on unheated flat roofs based on the observed wind direction and precipitation density.
+Calculation Methodology:
+1. Base Accumulation: 27.5 cm (Ground Level)
+2. Wind Drift Factor: Applied coefficient of 1.5x due to NNW gusts and flat surface exposure.
+3. Estimated Roof Depth: 41.25 cm (0.4125 m)
+Static Load Calculation:
+Load (kg/m²) = Depth (m) × Density (kg/m³)
+Load = 0.4125 m × 320 kg/m³
+Calculated Static Load = 132 kg/m² (approx. 1.3 kPa)
+4. SEVERITY CLASSIFICATION AND FINDINGS
+Based on the calculated static load of 132 kg/m² and the continuous nature of the precipitation, the NHMI classifies this event as:
+- EVENT TYPE: Heavy Snowfall with Wind Drift
+- SEVERITY CLASS: HIGH (Category III Snow Load Risk)
+- STRUCTURAL IMPACT POTENTIAL: ELEVATED
+The Institute confirms that the weather conditions on 2025-12-14 generated a snow accumulation with a static weight density sufficient to impose significant stress on residential flat roof structures. The calculated load of 132 kg/m² represents a substantial deviation from standard operational loads for light residential roofing.
+The persistence of freezing temperatures prevented any natural sublimation or melting, ensuring the full weight of the precipitation remained on the structure throughout the duration of the event. The combination of high-density wet snow and wind-induced drift creates a verified hydrometeorological cause for excessive vertical loading on horizontal building elements.
+5. CONCLUSION
+This official report certifies that a severe weather event involving heavy snowfall and wind drift occurred at the specified location on the date of the incident. The recorded meteorological data supports the presence of snow loads capable of inducing structural deflection and potential water ingress on flat roof systems due to membrane stress.
+This assessment is limited to meteorological and hydrological data. It does not constitute a structural engineering survey, nor does it evaluate the condition of the building prior to the event.
+AUTHORIZED SIGNATURE:
+Chief Meteorologist
+National Hydrometeorological Institute
+SYN-Country
+END OF REPORT

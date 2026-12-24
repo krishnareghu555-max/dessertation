@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-5
+- Policy ID: PZ-PBI-000000006
+- Claim ID: 260002605
+- Date of loss: 2026-08-02
+- Date reported: 2026-08-03
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through the washing machine waste pipe
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through the washing machine waste pipe
+- Contact address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+- Contact phone: SYN-Phone+884 08 000008
+- Contact IBAN: VLT00 0000 0000 0000 0000 09
+Damaged items
+- Ceramic tiled laundry room floor (House / Backflow waste): REPLACEMENT  Estimated cost: €7500
+- PVC main drainage stack branch (House / Backflow waste): REPAIR  Estimated cost: €5000
+- Plaster-rendered interior wall surface (House / Backflow waste): REPAIR  Estimated cost: €10000
+- Solid wood skirting boards (House / Backflow waste): REPLACEMENT  Estimated cost: €180
+- Mineral wool sub-floor insulation layer (House / Backflow waste): REPLACEMENT  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+Incident Description
+On the afternoon of Sunday, August 2, 2026, intense summer rainfall caused a municipal pressure surge, forcing raw sewage to back up through the washing machine waste pipe in my laundry room. This backflow severely damaged my house, saturating the ceramic floor, staining the plaster walls, warping the skirting boards, and compromising the drainage stack and sub-floor insulation.
+Declarations
+I confirm the building is owned by me and used for residential purposes. There have been no material increases in risk or change of use. I took immediate mitigating action to contain the water and move undamaged belongings. I allow inspection and have preserved the damaged items for assessment.

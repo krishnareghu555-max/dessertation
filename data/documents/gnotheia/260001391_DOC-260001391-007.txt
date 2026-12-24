@@ -1,0 +1,16 @@
+Invoice No. F260001391
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Mitsubishi Electric MSZ-FD25VA Split-System Indoor Unit Control Board (Electronic devices): Replacement item value  ... €1,881.50
+  - Samsung QN85B 55-inch Neo QLED Smart Television (Electronic devices): Material €1,282.23, Labor €102.43, Disposal €115.34  ... €1,500.00
+  - Apple MacBook Pro 14-inch M3 Space Black Laptop (Electronic devices): Replacement item value  ... €2,320.90
+  - TP-Link Deco X50 Tri-Band Gigabit Mesh WiFi System Node (Electronic devices): Replacement item value  ... €566.43
+
+Subtotal: €6,268.83
+VAT 20%: €1,253.77
+Total: €7,522.60

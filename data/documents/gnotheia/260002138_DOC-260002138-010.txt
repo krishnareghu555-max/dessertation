@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002138
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Galvanized steel chimney chase cover (House): Repair: materials €2,005.44, labor €4,885.53, disposal €789.03  --> €7,680.00
+  * PVC electrical conduit sleeve assembly (House): Replacement item value  --> €7,500.00
+  * Mineral wool thermal insulation batts (House): Replacement item value  --> €3,400.00
+  * Spruce wood attic ceiling joists (House): Repair: materials €2,516.66, labor €5,136.07, disposal €1,447.27  --> €9,100.00
+  * Aluminum attic ventilation flue guard (House): Repair: materials €470.20, labor €1,410.64, disposal €519.16  --> €2,400.00
+
+Assessed total: €30,080.00
+VAT 20%: €6,016.00
+Total assessed: €36,096.00

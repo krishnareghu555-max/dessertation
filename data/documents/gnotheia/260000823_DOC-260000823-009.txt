@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0728-SYN06-LT
+REPORT DATE: 2026-07-28
+SUBJECT: Meteorological Conditions Assessment
+LOCATION: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+EXECUTIVE SUMMARY:
+On 2026-07-28 during the late afternoon hours, the geographical area encompassing SYN-City-06 was subjected to a localized severe convective storm system. Atmospheric monitoring networks recorded rapid thermodynamic destabilization characterized by intense vertical development, significant electrical discharge activity, and destructive surface wind gusts. This report documents the specific meteorological parameters recorded during the event window relevant to the subject coordinates.
+OBSERVATIONAL DATA:
+Data retrieved from the nearest automated observation station (ID: NHMI-AWS-SYN06-04), located approximately 1.4 km from the subject address, recorded the following peak parameters between 14:15 and 16:30 local time:
+- AMBIENT TEMPERATURE: 28.4 °C at storm onset; dropped to 24.2 °C during peak convective activity.
+- WIND SPEED: Sustained speeds of 44 km/h with peak gusts reaching 82 km/h from the southwest quadrant.
+- PRECIPITATION INTENSITY: 38.6 mm accumulated within a 50-minute window, indicative of heavy downpour conditions.
+- ATMOSPHERIC PRESSURE: Barometric pressure fell sharply from 1014 hPa to 1003 hPa prior to storm initiation.
+- ELECTRICAL ACTIVITY: The regional lightning detection network registered 52 cloud-to-ground (CG) strikes within a 3-kilometer radius of the subject property between 15:05 and 15:50. Peak return stroke current amplitude estimates exceeded 35 kA for multiple discharges.
+SEVERITY CLASSIFICATION:
+Based on the observed wind gusts exceeding 75 km/h, rapid barometric pressure decline, and high-frequency cloud-to-ground lightning density, the event meets the operational criteria for a SEVERE THUNDERSTORM (Classification Code: ST-3) according to NHMI meteorological standards.
+METEOROLOGICAL IMPACT ASSESSMENT:
+The combination of high-amplitude cloud-to-ground lightning discharges and rapid atmospheric pressure fluctuations created conditions highly conducive to induced voltage transients in local electrical infrastructure. The recorded strike density and current amplitudes are consistent with physical mechanisms capable of generating significant overvoltage events in residential power distribution networks. The proximity of multiple high-current discharges to the subject coordinates confirms the presence of strong electromagnetic fields sufficient to induce transient surges in connected electronic systems.
+CONCLUSION:
+This report confirms that on 2026-07-28, severe convective weather conditions, including frequent cloud-to-ground lightning and destructive wind gusts, occurred at the specified location. These atmospheric parameters align with the physical mechanisms associated with electrical surges resulting from lightning-induced electromagnetic coupling.
+AUTHORIZED SIGNATURE:
+Dr. [Redacted], Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

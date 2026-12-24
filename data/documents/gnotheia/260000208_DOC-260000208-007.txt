@@ -1,0 +1,17 @@
+Invoice No. F260000208
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Double-glazed aluminum basement window unit (House): Replacement item value  ... €2,000.00
+  - Reinforced concrete foundation retaining wall (House): Material €2,410.97, Labor €5,792.88, Disposal €1,796.15  ... €10,000.00
+  - Cast concrete basement floor slab (House): Material €3,504.69, Labor €6,169.04, Disposal €2,326.27  ... €12,000.00
+  - Steel I-beam support column (House): Material €2,426.14, Labor €4,401.03, Disposal €1,172.83  ... €8,000.00
+  - Brick veneer facade section (House): Material €3,830.43, Labor €4,908.32, Disposal €1,261.25  ... €10,000.00
+
+Subtotal: €42,000.00
+VAT 20%: €8,400.00
+Total: €50,400.00

@@ -1,0 +1,16 @@
+Invoice No. F260000515
+Supplier: SYN-Contractor-66152
+Address: 218 SYN-Street-66152, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 51 066151
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Master bathroom ceramic wall tiling panel (Flat): Material €406.32, Labor €780.51, Disposal €313.17  ... €1,500.00
+  - Cementitious waterproof backer board (Flat): Material €1,375.73, Labor €2,701.30, Disposal €922.97  ... €5,000.00
+  - Adjacent corridor gypsum plasterboard lining (Flat): Material €1,670.69, Labor €2,595.50, Disposal €733.81  ... €5,000.00
+  - Hardwood composite skirting boards (Flat): Replacement item value  ... €200.00
+
+Subtotal: €11,700.00
+VAT 20%: €2,340.00
+Total: €14,040.00

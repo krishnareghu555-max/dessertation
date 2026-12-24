@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-07-31
+REFERENCE ID: NHMI-LTN-2026-0731-SYN03-001
+STATION IDENTIFIER: SYN-CITY-03-CONVECTIVE-01
+SUBJECT: METEOROLOGICAL VERIFICATION OF CONVECTIVE EVENT AND LIGHTNING DISCHARGE
+DESIGNATED LOCATION: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+1. EXECUTIVE SUMMARY
+On 31 July 2026, between 15:30 and 16:45 local time, the NHMI regional monitoring network recorded a severe convective weather system over the SYN-City-03 administrative district. The event was characterized by extreme atmospheric instability and a high-density frequency of cloud-to-ground lightning discharges. This report provides the technical meteorological data confirming the occurrence, intensity, and classification of the atmospheric discharge event at the designated geospatial coordinates.
+2. ATMOSPHERIC PARAMETERS AND STORM DYNAMICS
+Synoptic analysis indicates a classic peak-summer dry thunderstorm configuration. Pre-event sounding data recorded a Convective Available Potential Energy (CAPE) index exceeding 2,400 J/kg, indicating highly unstable atmospheric conditions conducive to rapid vertical development. The 0-6 km bulk wind shear was measured at 22 m/s, supporting organized storm cell rotation. Surface temperature reached 29.8°C with a dew point of 14.2°C, resulting in a low relative humidity environment (38%). Total precipitation accumulation within the subject 500-meter radius was negligible, measured at 1.4 mm over the event duration, confirming the classification of a dry thunderstorm with no hydrological inundation risk.
+3. LIGHTNING DETECTION NETWORK (LDN) DATA
+The NHMI Lightning Detection Network registered a total of 52 cloud-to-ground (CG) discharges within a 1-kilometer radius of the subject address during the peak activity window. Of these, 18 discharges occurred within a 200-meter perimeter. Crucially, LDN sensors detected a singular, high-intensity direct strike (Event ID: LTN-DIR-884-03) impacting the exact geospatial coordinates corresponding to the designated location. The peak return stroke current was measured at 84.5 kiloamperes (kA), with a positive polarity charge transfer. This current magnitude exceeds the standard threshold for direct impact ignition potential in localized sectors. No sustained electrical grid failure or prolonged voltage fluctuation was recorded by regional utility monitoring stations, isolating the primary energy transfer mechanism to direct atmospheric discharge rather than conducted surge propagation.
+4. SEVERITY CLASSIFICATION AND DETERMINATION
+Based on the recorded parameters, the event is classified under the NHMI Convective Hazard Scale as a "Severe Lightning Hazard" (Category 4). The meteorological data definitively confirms a direct lightning strike event at the subject coordinates. The absence of significant precipitation, groundwater rise, or prolonged power infrastructure failure rules out inundation, indirect surge, or environmental degradation as contributing causal factors. The recorded atmospheric discharge parameters are fully consistent with a direct impact mechanism.
+AUTHORIZED BY:
+DR. SYN-METEORO-01
+CHIEF METEOROLOGIST, REGIONAL CONVECTIVE DIVISION
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

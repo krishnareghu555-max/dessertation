@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-08-09-0058
+DATE OF ISSUE: 2026-08-09
+PREPARED BY: Division of Synoptic Meteorology and Hydrological Monitoring
+SUBJECT: Severe Convective Precipitation and Wind Event Analysis
+1. ADMINISTRATIVE AND LOCATIONAL DATA
+This official report documents the atmospheric and hydrological conditions recorded on 2026-08-09 in the immediate vicinity of the subject property located at 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country. Data acquisition was conducted via the NHMI automated synoptic network and calibrated ground stations. The purpose of this document is to provide a technical meteorological assessment of the event characteristics, including precipitation intensity, wind dynamics, and atmospheric pressure anomalies, to establish the environmental context of the reported incident.
+2. SYNOPTIC BACKGROUND AND EVENT CLASSIFICATION
+On the date of 2026-08-09, the regional meteorological environment was characterized by high convective instability. A localized severe thunderstorm cell developed during the afternoon hours, driven by elevated Convective Available Potential Energy (CAPE) values exceeding 1,800 J/kg. The synoptic setup involved a cold front interaction with a warm, moist air mass, resulting in rapid vertical cloud development and intense downdrafts. The event is classified under the National Meteorological Alert System as a SEVERE CONVECTIVE STORM (Level 3), indicating a high probability of damaging winds and intense precipitation.
+3. LOCALIZED MEASUREMENT DATA
+Primary meteorological data was recorded at the nearest calibrated monitoring facility, designated as STATION-ID: NHMI-SYN-08-KRP02-AERO, situated within a 2-kilometer radius of the subject location. The following measurements were logged during the peak intensity window between 14:15 and 15:45 local time:
+- Precipitation Accumulation: Total accumulated rainfall of 48.5 millimeters (mm) recorded over a 90-minute period.
+- Peak Rainfall Intensity: Maximum intensity reached 58.2 mm/hour at 14:42 local time.
+- Wind Speed: Sustained wind speeds averaged 42 km/h. Peak gust velocity recorded was 96.5 km/h at 14:38 local time.
+- Wind Direction: Predominantly from the Northwest (NW), shifting to West-Northwest (WNW) during peak gust events.
+- Atmospheric Pressure: A rapid barometric drop was observed, decreasing from 1013.2 hPa to 1004.1 hPa within 45 minutes.
+- Temperature: Ambient temperature dropped sharply from 27.8°C to 21.4°C following the passage of the storm core.
+- Relative Humidity: Reached near-saturation levels of 98% during the precipitation phase.
+4. HYDROLOGICAL IMPACT ASSESSMENT
+The hydrological analysis confirms that the primary vector of water movement was direct atmospheric precipitation. The extreme precipitation intensity significantly exceeded the local soil infiltration capacity, resulting in high surface runoff potential and elevated kinetic energy of falling raindrops. Radar reflectivity data indicates large-diameter raindrops (>3.5 mm) associated with severe convective cores, which possess sufficient kinetic energy to drive water through compromised building envelope penetrations and expansion joints.
+Crucially, the hydrological monitoring data explicitly excludes alternative water sources. There was no recorded rise in the local groundwater table. No fluvial flooding or river overflow was detected in the vicinity. Furthermore, there was no evidence of pluvial flooding (standing surface water accumulation) at the property level; the water ingress mechanism is consistent solely with wind-driven atmospheric precipitation and direct convective rainfall.
+5. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated data, the event is assigned the following official classifications:
+- METEOROLOGICAL ALERT LEVEL: SEVERE (LEVEL 3)
+- HAZARD CODE: CONV-STORM-WIND-RAIN
+- ATMOSPHERIC ORIGIN: CONFIRMED
+- HYDROLOGICAL VECTOR: Direct Convective Precipitation and Wind-Driven Rain
+CONCLUSION: The National Hydrometeorological Institute confirms that on 2026-08-09, the subject location was impacted by a severe summer thunderstorm characterized by intense rainfall and strong wind gusts. The recorded meteorological parameters, specifically the peak wind gust of 96.5 km/h and rainfall intensity of 58.2 mm/h, were sufficient to force atmospheric precipitation through building envelope vulnerabilities. The data definitively establishes the cause as acute atmospheric precipitation, while explicitly ruling out groundwater inundation, surface waterlogging, or internal plumbing failure as contributing factors.
+END OF REPORT
+AUTHORIZED SIGNATURE: Chief Meteorologist, NHMI Division of Synoptic Analysis
+DATE: 2026-08-09

@@ -1,0 +1,17 @@
+Invoice No. F260001635
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Integrated Heat Pump Electrical Control Board (House): Replacement item value  ... €8,000.00
+  - Fixed Heat Pump Fan Motor Assembly (House): Material €2,459.02, Labor €4,406.51, Disposal €1,134.47  ... €8,000.00
+  - Main Distribution Board Surge Protection Device (House): Replacement item value  ... €1,500.00
+  - Concealed Copper Power Cabling Run (House): Material €2,559.61, Labor €4,716.61, Disposal €723.78  ... €8,000.00
+  - Hardwired Heat Pump Connection Terminals (House): Material €2,631.22, Labor €4,051.90, Disposal €1,316.88  ... €8,000.00
+
+Subtotal: €33,500.00
+VAT 20%: €6,700.00
+Total: €40,200.00

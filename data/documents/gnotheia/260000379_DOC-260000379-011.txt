@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000379
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Fixed main electrical distribution board (House): Replacement item value  --> €1,400.00
+  * Timber stud partition wall section (House): Repair: materials €2,343.12, labor €5,003.03, disposal €1,653.85  --> €9,000.00
+  * Suspended plasterboard ceiling assembly (House): Repair: materials €2,152.73, labor €4,594.02, disposal €1,853.25  --> €8,600.00
+  * Embedded copper wiring conduit run (House): Replacement item value  --> €704.00
+  * Roof truss timber framework (House): Repair: materials €6,406.60, labor €10,605.69, disposal €2,487.71  --> €19,500.00
+
+Assessed total: €39,204.00
+VAT 20%: €7,840.80
+Total assessed: €47,044.80

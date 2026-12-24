@@ -1,0 +1,17 @@
+Invoice No. F260002785
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Solid oak dining chair (Household contents): Material €510.76, Labor €172.25, Disposal €47.73  ... €730.74
+  - Thick woven wool area rug (Household contents): Material €257.43, Labor €72.34, Disposal €20.23  ... €350.00
+  - Leather-bound encyclopedia set (Household contents): Material €113.47, Labor €21.03, Disposal €14.63  ... €149.13
+  - Cotton linen throw blanket (Household contents): Replacement item value  ... €350.00
+  - Hand-blown glass decorative bowl (Household contents): Material €71.12, Labor €13.25, Disposal €15.63  ... €100.00
+
+Subtotal: €1,679.87
+VAT 20%: €335.97
+Total: €2,015.84

@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-48
+- Policy ID: PZ-PHI-000000049
+- Claim ID: 260002048
+- Date of loss: 2026-07-30
+- Date reported: 2026-08-01
+- Risk: Waterleakage
+- Cause of loss: Water leak from insured apartment to neighbor below via GTPL liability
+- Loss summary: Damage to Household contents, Waterleakage expenses
+- Damage description: Water leak from insured apartment to neighbor below via GTPL liability
+- Contact address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+- Contact phone: SYN-Phone+884 51 000051
+- Contact IBAN: VLT00 0000 0000 0000 0000 52
+Damaged items
+- Hand-woven wool area rug (Household contents / Waterleakage): REPLACEMENT  Estimated cost: €400
+- Solid oak freestanding bookcase (Household contents / Waterleakage): REPAIR  Estimated cost: €1200
+- Heavy linen curtain set (Household contents / Waterleakage): REPAIR  Estimated cost: €500
+- Brown leather armchair (Household contents / Waterleakage): REPLACEMENT  Estimated cost: €1400
+Expense claims
+- Waterleakage expenses (Waterleakage expenses / Waterleakage): Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Mitigation: Stopped the source of the leak and contained the spreading water
+Claimant narrative
+Claimant: SYN-Given-22 SYN-Family-48 | Policy: PZ-PHI-000000049 | Claim: 260002048
+Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Contact: SYN-Phone+884 51 000051 | IBAN: VLT00 0000 0000 0000 0000 52
+Date of Loss: 2026-07-30
+Incident Description: On the afternoon of July 30, 2026, during warm summer weather, a sudden washing machine plumbing failure caused a water leak from my insured apartment to the neighbor below via GTPL liability. I immediately stopped the source and contained the spreading water.
+Damaged Items: The incident destroyed my hand-woven wool area rug in the living room and heavily warped my solid oak freestanding bookcase in the hallway. My heavy linen curtain set in the dining area was stained, and my brown leather armchair in the study was water-soaked and cracked.
+Declarations: I confirm the damaged household contents are owned by me. The insured location is used primarily for private residential purposes. There have been no material increases in risk, change of property use, or long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection and have preserved the damaged items with photo documentation.

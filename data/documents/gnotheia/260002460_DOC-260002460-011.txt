@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002460
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Solid Teak Dining Table (Household contents): Repair: materials €1,680.11, labor €677.54, disposal €192.35  --> €2,550.00
+  * Hand-Woven Wool Area Rug (Household contents): Repair: materials €262.35, labor €76.98, disposal €49.17  --> €388.50
+  * Ceramic Display Cabinet (Household contents): Replacement item value  --> €1,744.85
+  * Velvet Upholstered Armchair Pair (Household contents): Repair: materials €1,111.31, labor €524.70, disposal €236.87  --> €1,872.88
+  * Enamel Cast Iron Cookware Set (Household contents): Repair: materials €206.74, labor €51.38, disposal €40.56  --> €298.68
+
+Assessed total: €6,854.91
+VAT 20%: €1,370.98
+Total assessed: €8,225.89

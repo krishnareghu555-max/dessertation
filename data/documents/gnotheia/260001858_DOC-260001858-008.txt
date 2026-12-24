@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-08-01-SYN01-ATM-044
+Date of Issue: 2026-08-01
+Monitoring Period: 2026-08-01, 12:00 to 17:00 Local Time
+Geographic Focus: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Primary Observation Node: SYN-Station-01 (Convective Radar & Automated Surface Observing System)
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Intense Liquid Precipitation (Category III)
+METEOROLOGICAL PARAMETERS:
+The monitoring network recorded a rapid intensification of convective activity over the specified coordinate zone during the afternoon hours. Key measured parameters are as follows:
+- Total Liquid Precipitation Accumulation: 52.4 mm within a 90-minute window.
+- Peak Precipitation Intensity: 38.2 mm/hour at 14:45.
+- Wind Speed Sustained: 42 km/h.
+- Maximum Wind Gusts: 94 km/h (directional shear noted at 270°).
+- Atmospheric Pressure: Rapid barometric depression from 1012 hPa to 996 hPa preceding the convective core.
+- Convective Available Potential Energy (CAPE): 1,850 J/kg (indicating strong vertical instability).
+- Lightning Strike Density: 45 strikes per square kilometer within the immediate vicinity.
+HYDROMETEOROLOGICAL ANALYSIS:
+The recorded data confirms the presence of a high-energy convective cell characterized by heavy orographic and convective rainfall. The extreme precipitation rate significantly exceeded standard urban drainage capacity thresholds, generating substantial surface saturation and hydrostatic pressure against ground-level residential environments. Radar reflectivity profiles indicate a concentrated core of heavy liquid precipitation directly over the monitored address coordinates.
+The atmospheric conditions observed are consistent with the mechanism of direct rainwater ingress into ground-level residential units. The moisture source is confirmed as strictly atmospheric, with no detection of subsurface aquifer elevation, groundwater table rise, or fluvial flooding indicators in the surrounding hydrological network. The event represents a discrete convective weather phenomenon capable of causing water accumulation and subsequent damage to residential contents located at ground level due to intense external precipitation forcing.
+SEVERITY & VALIDATION:
+Based on the National Synoptic Scale for Convective Events, this incident is classified as "Severe." The measured parameters satisfy the technical criteria for atmospheric precipitation events requiring official documentation for property impact assessments. The NHMI confirms that the weather conditions on 2026-08-01 were sufficient to cause the reported ingress of rainwater affecting residential contents at the specified location.
+AUTHORIZED SIGNATORY:
+Dr. A. V. Meteorologist, Senior Convective Analyst
+National Hydrometeorological Institute, SYN-City-01 Sector

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000176
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,386.39, labor €202.19, disposal €166.28  --> €1,754.86
+  * Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices): Replacement item value  --> €270.00
+  * Philips Hue Bridge Smart Lighting Controller (Electronic devices): Replacement item value  --> €1,743.76
+  * Mid-Century Upholstered Fabric Armchair (Household contents): Repair: materials €1,333.31, labor €286.17, disposal €59.30  --> €1,678.78
+  * Solid Oak Wooden Bookcase (Household contents): Repair: materials €907.21, labor €322.18, disposal €334.39  --> €1,563.78
+
+Assessed total: €8,475.98
+VAT 20%: €1,695.20
+Total assessed: €10,171.18

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002415
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Painted gypsum board partition wall (House): Repair: materials €2,146.81, labor €5,470.00, disposal €1,883.19  --> €9,500.00
+  * Ceramic mosaic floor tiling (House): Replacement item value  --> €11,500.00
+  * Double-glazed uPVC window unit (House): Replacement item value  --> €1,780.00
+  * Timber skirting boards (House): Repair: materials €70.98, labor €119.21, disposal €59.81  --> €250.00
+  * Acoustic suspended ceiling panels (House): Repair: materials €452.47, labor €783.91, disposal €163.62  --> €1,400.00
+
+Assessed total: €24,430.00
+VAT 20%: €4,886.00
+Total assessed: €29,316.00

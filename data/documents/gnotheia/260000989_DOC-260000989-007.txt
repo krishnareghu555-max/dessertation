@@ -1,0 +1,16 @@
+Invoice No. F260000989
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Hand-carved mahogany sideboard (Household contents): Replacement item value  ... €1,742.72
+  - Sterling silver candelabra set (Household contents): Replacement item value  ... €7,492.02
+  - Persian-style wool area rug (Household contents): Replacement item value  ... €350.00
+  - Vintage leather-bound book collection (Household contents): Replacement item value  ... €9,392.62
+
+Subtotal: €18,977.36
+VAT 20%: €3,795.47
+Total: €22,772.83

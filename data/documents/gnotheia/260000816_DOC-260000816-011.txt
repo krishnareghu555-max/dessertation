@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000816
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-02-03
+
+Damage assessment:
+  * Corrugated steel roofing sheet assembly (Outbuilding): Replacement item value  --> €3,900.00
+  * Timber rafter system (Outbuilding): Repair: materials €1,370.18, labor €2,042.77, disposal €487.05  --> €3,900.00
+  * Exterior wall paneling (Outbuilding): Repair: materials €1,277.44, labor €1,819.42, disposal €623.14  --> €3,720.00
+  * Wooden support beam (Outbuilding): Repair: materials €1,193.06, labor €2,350.90, disposal €356.04  --> €3,900.00
+  * Ceiling frame (Outbuilding): Repair: materials €1,328.25, labor €1,763.46, disposal €808.29  --> €3,900.00
+
+Assessed total: €19,320.00
+VAT 20%: €3,864.00
+Total assessed: €23,184.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002396
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Plasterboard ceiling lining (Flat): Repair: materials €1,122.62, labor €3,686.41, disposal €890.97  --> €5,700.00
+  * Slate roof tiles (Flat): Replacement item value  --> €4,500.00
+  * Interior wall paintwork (Flat): Repair: materials €1,675.52, labor €3,138.20, disposal €686.28  --> €5,500.00
+  * Timber door frames (Flat): Repair: materials €136.41, labor €385.26, disposal €228.33  --> €750.00
+  * Built-in electrical trunking (Flat): Replacement item value  --> €4,500.00
+
+Assessed total: €20,950.00
+VAT 20%: €4,190.00
+Total assessed: €25,140.00

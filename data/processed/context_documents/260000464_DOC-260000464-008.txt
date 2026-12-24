@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT
+REPORT REF: NHMI-SYN-2026-0703-042
+DATE OF ISSUE: 2026-07-03
+EVENT DATE: 2026-07-03
+GEOGRAPHIC REFERENCE: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+MONITORING STATION: SYN-MET-07-042 (Primary Convective Sensor Array)
+EXECUTIVE CLASSIFICATION:
+EVENT TYPE: Severe Convective Precipitation / Wind-Driven Rain
+SEVERITY RATING: CATEGORY 3 (INTENSE/EXTREME)
+DURATION: Approximately 4.0 hours (18:15 – 22:15 Local Time)
+METEOROLOGICAL PARAMETERS:
+The monitoring array recorded a rapid intensification of localized convective cells during the evening hours. Key atmospheric measurements for the specified geographic coordinate are as follows:
+- TOTAL PRECIPITATION ACCUMULATION: 82.4 mm
+- PEAK INTENSITY RATE: 24.8 mm per hour (recorded at 19:42)
+- AVERAGE WIND SPEED: 38 km/h
+- MAXIMUM WIND GUSTS: 64 km/h (Direction: South-Westerly to Westerly)
+- ATMOSPHERIC PRESSURE: Rapid decline from 1004 hPa to 996 hPa over the event window
+- RELATIVE HUMIDITY: Sustained >88% saturation
+- AIR TEMPERATURE: 24°C to 26°C
+- CLOUD BASE HEIGHT: Low-level stratiform base transitioning to deep convective towers
+HYDROLOGICAL IMPACT ASSESSMENT:
+The recorded meteorological conditions indicate a high-energy precipitation event characterized by torrential rainfall combined with significant lateral wind vectors. This combination generates elevated hydraulic pressure against vertical structural surfaces. The convective lifecycle produced sustained rainfall rates exceeding standard drainage capacity thresholds for typical urban infrastructure.
+Analysis confirms that the precipitation mechanism was strictly atmospheric in origin, driven by convective instability and orographic lift, and is distinct from surface inundation, river overflow, or subsurface groundwater rise. The intensity and duration of the rainfall, coupled with wind-driven trajectories, create conditions conducive to rapid hygroscopic saturation of exposed masonry and porous building envelopes.
+In environments where continuous hydrophobic barriers are absent or discontinuous within vertical building interfaces, the measured lateral water pressure and saturation levels are sufficient to facilitate capillary ingress and lateral penetration of moisture through porous materials. The thermodynamic conditions favored rapid moisture migration inward, as the external vapor pressure differential exceeded the resistance of untreated masonry.
+CONCLUSION:
+The National Hydrometeorological Institute verifies that on 2026-07-03, the specified location experienced a Category 3 severe convective precipitation event. The measured atmospheric parameters are consistent with a high-risk scenario for lateral moisture penetration into vertical building elements lacking continuous hydrophobic protection. The event is classified as atmospheric precipitation damage potential, with no indicators of subsurface hydrological failure or groundwater inundation. The data supports the conclusion that the primary loss mechanism aligns with direct atmospheric water ingress under extreme convective conditions.
+END OF REPORT.

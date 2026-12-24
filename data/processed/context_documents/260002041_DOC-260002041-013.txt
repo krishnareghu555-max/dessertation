@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002041
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,328.62, labor €466.11, disposal €185.97  --> €1,980.70
+  * Samsung QN65Q80C 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €3,333.81
+  * Dell OptiPlex 7090 Micro Desktop Computer (Electronic devices): Repair: materials €1,793.82, labor €432.68, disposal €147.34  --> €2,373.84
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * LG WM4000HVA Front-Load Washer-Dryer Combination Appliance (Electronic devices): Repair: materials €941.78, labor €193.93, disposal €74.17  --> €1,209.88
+  * Whirlpool WMT841CS 80 cm Wide Counter-Depth French Door Refrigerator (Electronic devices): Repair: materials €682.47, labor €102.29, disposal €77.89  --> €862.65
+
+Assessed total: €10,343.87
+VAT 20%: €2,068.77
+Total assessed: €12,412.64

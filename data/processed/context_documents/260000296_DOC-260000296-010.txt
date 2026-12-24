@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000296
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Porcelain ceramic floor tiles (Flat): Repair: materials €2,336.89, labor €3,865.57, disposal €1,297.54  --> €7,500.00
+  * PVC vertical waste pipe assembly (Flat): Replacement item value  --> €267.00
+  * Moisture-resistant gypsum plasterboard lining (Flat): Repair: materials €1,394.40, labor €2,431.06, disposal €824.54  --> €4,650.00
+  * Engineered wood subfloor decking (Flat): Repair: materials €1,663.46, labor €2,444.15, disposal €542.39  --> €4,650.00
+  * Acrylic fixed splashback paneling (Flat): Repair: materials €978.29, labor €2,708.02, disposal €813.69  --> €4,500.00
+  * Vinyl composite skirting board trim (Flat): Repair: materials €57.54, labor €70.12, disposal €22.34  --> €150.00
+  * Steel-framed powder-coated ventilation grille (Flat): Repair: materials €379.81, labor €892.62, disposal €137.57  --> €1,410.00
+
+Assessed total: €23,127.00
+VAT 20%: €4,625.40
+Total assessed: €27,752.40

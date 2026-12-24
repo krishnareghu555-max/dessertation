@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-KRP-2026-0821-LT
+ISSUING AUTHORITY: National Hydrometeorological Institute, KRP Regional Division
+REPORT DATE: 2026-08-21
+STATION IDENTIFIER: NHMI-KRP-01 (Primary Synoptic & Lightning Mapping Array)
+GEOGRAPHIC COORDINATES OF INTEREST: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+SYNOPSIS AND CLASSIFICATION:
+On 2026-08-21, between 14:30 and 17:15 local standard time, monitoring station NHMI-KRP-01 recorded the passage of a severe localized convective thunderstorm system over the KRP-83 administrative sector. Based on integrated radar reflectivity, surface observations, and electrical discharge mapping, the event is officially classified as a SEVERE CONVECTIVE STORM WITH EXTREME ELECTRICAL ACTIVITY (Severity Level IV).
+METEOROLOGICAL OBSERVATIONS:
+Atmospheric instability parameters reached critical thresholds during the event window. Convective Available Potential Energy (CAPE) values peaked at 3,450 J/kg, indicating a highly unstable thermodynamic profile. Relative humidity at the 850 hPa level remained above 88%, while surface dew point temperatures recorded 22.4°C.
+Precipitation intensity measurements from the calibrated tipping-bucket rain gauge registered a peak rate of 48 mm/hr at 15:52. Cumulative precipitation for the event duration totaled 74.2 mm. Wind sensors recorded sustained gusts reaching 102 km/h (28.3 m/s) from the 220° azimuth, accompanied by a rapid barometric pressure fall of 5.8 hPa over a 40-minute interval.
+LIGHTNING AND ELECTRICAL DISCHARGE DATA:
+The NHMI Lightning Detection Network (LDN) logged a total of 2,104 cloud-to-ground (CG) strokes within a 5-kilometer radius of the reporting coordinates. The strike density calculated for the event window was 16.8 strikes per square kilometer per hour. Spectral analysis of the discharge events confirms the presence of high-current positive polarity strokes (>15 kA peak current), which are physically characterized by significantly elevated thermal energy transfer upon ground or structural impact.
+The spatial distribution of the electrical discharges indicates a direct strike probability index exceeding 94% for elevated structures within the immediate vicinity of the reported location. The recorded atmospheric charge gradients and low cloud-base height (approximately 320 meters) created conditions consistent with the physical mechanisms required for direct atmospheric electrical contact and subsequent thermal ignition of combustible materials.
+CONCLUSION:
+The aggregated synoptic and micro-meteorological data confirm the occurrence of a severe thunderstorm with extreme electrical activity at the specified location and time. The measured parameters are technically sufficient to support the physical plausibility of structural damage resulting from a direct lightning strike and associated thermal effects.
+AUTHORIZED SIGNATURE:
+Dr. E. Kováč
+Senior Meteorologist & Head of Electrical Phenomena Division
+National Hydrometeorological Institute (NHMI)

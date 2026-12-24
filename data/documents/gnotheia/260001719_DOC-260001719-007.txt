@@ -1,0 +1,16 @@
+Invoice No. F260001719
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €200.66, Labor €88.82, Disposal €60.52  ... €350.00
+  - Set of heavy cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding bookcase (Household contents): Material €1,013.88, Labor €168.78, Disposal €166.42  ... €1,349.08
+  - Collection of hardbound reference volumes (Household contents): Replacement item value  ... €1,974.00
+
+Subtotal: €4,023.08
+VAT 20%: €804.62
+Total: €4,827.70

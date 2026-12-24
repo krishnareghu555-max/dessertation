@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-69
+- Policy ID: PZ-PBI-000000070
+- Claim ID: 260002469
+- Date of loss: 2026-08-19
+- Date reported: 2026-08-22
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to House
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+- Contact phone: SYN-Phone+884 72 000072
+- Contact IBAN: VLT00 0000 0000 0000 0000 73
+Damaged items
+- Main Electrical Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Fixed Copper Wiring Conduit Run (House / Overvoltage): REPAIR  Estimated cost: €500
+- Built-in Heat Pump Control Panel (House / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Wall-Mounted Power Outlet Cluster (House / Overvoltage): REPAIR  Estimated cost: €100
+- Dedicated Fuse Box for Heating System (House / Overvoltage): REPAIR  Estimated cost: €9500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-17 SYN-Family-69, the policyholder associated with Policy ID PZ-PBI-000000070, submitting this claim for the House located at 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country. My primary contact number is SYN-Phone+884 72 000072. This submission relates to Claim ID 260002469 and documents the loss event that occurred on August 19, 2026.
+On that date, during a severe late-afternoon summer thunderstorm characterized by frequent cloud-to-ground lightning strikes, a lightning strike induced a high-voltage surge that traveled through the utility grid and penetrated the fixed electrical infrastructure of my residence. The lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor. This surge event caused extensive and immediate damage to the electrical systems integrated into the structure of the House. Specifically, the Main Electrical Distribution Board located in the ground-floor utility closet was destroyed, exhibiting melted miniature circuit breakers and deeply charred copper busbars due to intense arcing. The Fixed Copper Wiring Conduit Run along the north-facing interior wall was heavily damaged, with the PVC sheathing burned away to reveal fused and brittle copper conductors. Additionally, the Built-in Heat Pump Control Panel mounted in the exterior mechanical housing was completely fried, showing a carbonized printed circuit board and welded relays. The surge also short-circuited a Wall-Mounted Power Outlet Cluster in the living area, cracking the faceplate and discoloring the internal brass contacts, and heavily damaged the Dedicated Fuse Box for the Heating System in the garage adjacent to the boiler, where ceramic fuses blew and contactors became pitted and stuck.
+Following the incident, I took immediate action to mitigate further damage by disconnecting the affected equipment from the power supply and arranging for a professional assessment of the damage. The property remains occupied and structurally sound, though essential electrical components are currently offline.
+Declarations:
+- I declare that the House is legally owned by me as the policyholder.
+- I confirm that the insured location is used primarily for its intended residential purpose as specified in the policy.
+- I declare that there have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy prior to this loss.
+- I confirm that immediate mitigating action was taken to prevent further damage to the property.
+- I allow inspection of the premises and confirm that I have preserved the damaged items and provided comprehensive photo documentation prior to any permanent repairs.

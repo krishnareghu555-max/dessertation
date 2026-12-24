@@ -1,0 +1,17 @@
+Invoice No. F260000724
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Red clay pantile roofing assembly (Ridge Section) (House): Replacement item value  ... €8,000.00
+  - Painted softwood fascia board run (House): Material €2,334.05, Labor €4,302.57, Disposal €1,363.38  ... €8,000.00
+  - White uPVC double-glazed casement window unit (House): Replacement item value  ... €2,000.00
+  - Moisture-resistant plasterboard ceiling panel system (House): Material €576.84, Labor €727.02, Disposal €196.14  ... €1,500.00
+  - Solid oak external entrance door frame (House): Material €578.80, Labor €826.68, Disposal €94.52  ... €1,500.00
+
+Subtotal: €21,000.00
+VAT 20%: €4,200.00
+Total: €25,200.00

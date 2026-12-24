@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001850
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Grey linen-upholstered three-seater sofa (Household contents): Repair: materials €2,092.72, labor €486.87, disposal €561.28  --> €3,140.87
+  * Solid oak rectangular dining table (Household contents): Repair: materials €1,374.99, labor €248.80, disposal €313.67  --> €1,937.46
+  * Double bed frame with memory foam mattress (Household contents): Replacement item value  --> €2,357.57
+  * Wool-blend patterned hallway runner rug (Household contents): Repair: materials €231.65, labor €77.05, disposal €62.30  --> €371.00
+  * Cotton sateen double duvet cover set (Household contents): Repair: materials €562.38, labor €192.68, disposal €57.66  --> €812.72
+  * Open-back pine wood bookshelf unit (Household contents): Repair: materials €992.14, labor €267.73, disposal €74.79  --> €1,334.66
+
+Assessed total: €9,954.28
+VAT 20%: €1,990.86
+Total assessed: €11,945.14

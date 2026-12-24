@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-98
+- Claim ID: 260002798
+- Date of loss: 2026-08-27
+- Date reported: 2026-08-30
+- Risk: Earthquake
+- Cause of loss: Structural shaking causing items to fall and break
+- Loss summary: Damage to House
+- Damage description: Structural shaking causing items to fall and break
+- Contact address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+- Contact phone: SYN-Phone+884 01 000101
+- Contact IBAN: VLT00 0000 0000 0000 0001 02
+Damaged items
+- Load-bearing interior partition wall (House / Earthquake): REPAIR  Estimated cost: €8500
+- Ceramic tiled flooring slab (House / Earthquake): REPAIR  Estimated cost: €5500
+- Fixed wooden staircase stringer (House / Earthquake): REPAIR  Estimated cost: €6000
+- Built-in kitchen base cabinet carcass (House / Earthquake): REPLACEMENT  Estimated cost: €18000
+- Exterior rendered brickwork panel (House / Earthquake): REPAIR  Estimated cost: €900
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+Claimant Details: I am SYN-Given-20 SYN-Family-98, the owner and resident of the property located at 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country. My primary contact number is SYN-Phone+884 01 000101, and my designated banking details for claim settlement are VLT00 0000 0000 0000 0001 02.
+Date of Loss: The loss event occurred on 2026-08-27.
+Cause of Loss: The damage was directly caused by an earthquake event. The specific mechanism of loss was structural shaking causing items to fall and break, resulting in immediate and widespread damage to the fixed building components of the house.
+Description of Damage: The seismic activity caused significant structural compromise throughout the dwelling. In the hallway connecting the living room and bedrooms, the load-bearing interior partition wall sustained vertical hairline fractures running through both the plaster finish and the underlying stud framework. The main bathroom experienced heavy damage to the ceramic tiled flooring slab, where several tiles popped off the cement bed and cracked due to differential movement between the subfloor and surrounding walls. The main access staircase suffered structural separation when the fixed wooden staircase stringer sheared slightly at the connection point to the upper landing joist, creating a visible gap and instability in the stairwell. In the kitchen, the built-in base cabinet carcass attached to the north-facing wall detached completely from the wall studs and twisted, destroying the joinery and rendering the unit unusable. On the exterior front facade, the rendered brickwork panel sustained material loss as loose render fell away, exposing the underlying brick masonry accompanied by minor horizontal cracking in the mortar joints. An independent structural engineer has confirmed this damage pattern aligns with high-intensity seismic activity.
+Mitigation Actions: Immediately following the tremor, I made the area safe and secured the property to prevent secondary hazards. I moved undamaged belongings away from the affected zones and promptly arranged for a professional assessment of the structural damage.
+Policyholder Declarations: I declare that the building and premises are owned by me. The insured location is used primarily for its intended residential purpose as specified. There have been no material increases in risk, no changes to property use, and no periods of long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow full inspection of the property and confirm that I have preserved the damaged items and provided photographic documentation prior to any permanent repairs.

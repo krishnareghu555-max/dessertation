@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-13-SEV-02
+Date of Issuance: 2026-07-13
+Classification: Technical Meteorological Assessment
+1. EXECUTIVE SUMMARY
+This report documents the meteorological and hydrological conditions recorded by the National Hydrometeorological Institute (NHMI) monitoring network on July 13, 2026, affecting the geographic coordinates corresponding to 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country. Between 14:00 and 18:00 local time, the region experienced a severe convective thunderstorm characterized by intense precipitation, strong wind shear, and high-frequency cloud-to-ground lightning discharges. The data presented herein reflects official NHMI measurements from primary and secondary weather stations situated within a 10-kilometer radius of the referenced location.
+2. ATMOSPHERIC INSTABILITY AND STORM DEVELOPMENT
+Prior to the event, atmospheric profiling indicated elevated Convective Available Potential Energy (CAPE) values. At 12:00, surface-based CAPE readings at the nearest monitoring node (Station SYN-MET-02) reached 2,450 J/kg, indicating a highly unstable atmosphere conducive to strong vertical development. Lifted Index (LI) values dropped to -6.8, confirming significant buoyancy for rising air parcels.
+Doppler radar analysis (SYN-RAD-04) identified a mature supercell structure moving northeastward across the target zone. Peak radar reflectivity values recorded at the storm core exceeded 65 dBZ, indicative of heavy precipitation cores and potential hail formation. The storm’s mesocyclone exhibited rotation rates consistent with severe thunderstorm criteria, with inflow winds measured at 16 m/s from the southwest.
+3. LIGHTNING ACTIVITY ANALYSIS
+The NHMI Lightning Detection Network (LDN) logged a total of 184 electrical discharges within a 10-kilometer radius of the reference coordinates during the active phase of the storm (14:30–17:15). Of these, 72 were classified as cloud-to-ground (CG) strikes.
+Critical observations regarding electrical activity include:
+- Peak Strike Density: The highest concentration of activity occurred between 15:45 and 16:10, recording 28 CG strikes per square kilometer per hour.
+- Proximity Discharge: A high-energy positive-polarity cloud-to-ground strike was detected at 15:52:14, located approximately 850 meters from the reference coordinates. The estimated peak current for this discharge was 48 kiloamperes (kA).
+- Polarity Distribution: Approximately 15% of CG strikes exhibited positive polarity. Positive leaders are associated with higher energy transfer and a greater potential for inducing transient voltage surges in localized electrical distribution grids.
+- Return Stroke Frequency: Multiple return strokes were recorded for discharges within a 2-kilometer radius, indicating sustained channel conductivity and prolonged electromagnetic field exposure.
+4. WIND AND PRESSURE MEASUREMENTS
+Automated weather stations (SYN-MET-02 and SYN-MET-05) recorded significant fluctuations in wind speed and barometric pressure coinciding with the storm’s passage.
+- Wind Gusts: Maximum instantaneous wind gusts reached 29.4 m/s (Beaufort Scale 10) at 15:55. Sustained winds averaged 18.2 m/s during the peak convective period.
+- Pressure Fall: A rapid pressure drop of 14 hPa was recorded over a 20-minute interval (15:30–15:50), falling from 1012 hPa to 998 hPa. This sharp pressure gradient is characteristic of intense downdrafts and microburst activity.
+- Wind Direction Shift: A distinct wind shift from south-southeast to west-northwest was recorded at 16:05, marking the passage of the cold front associated with the convective system.
+5. HYDROLOGICAL AND PRECIPITATION DATA
+Rainfall accumulation was substantial and concentrated within a short timeframe.
+- Total Accumulation: 48.5 millimeters recorded at Station SYN-MET-02 over a 90-minute period.
+- Peak Intensity: Maximum rainfall intensity reached 22.4 mm/hour between 15:40 and 15:50.
+- Soil Saturation: Pre-event soil moisture levels were already elevated (78% capacity). The rapid precipitation rate caused the local soil saturation index to exceed 92%, leading to increased surface runoff. No riverine flooding was reported, but localized ponding was consistent with the observed intensity metrics.
+6. SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the recorded parameters, NHMI classifies this event under the following severity indices:
+- Storm Severity Index (SSI): Class 4 (Severe Convective Storm)
+- Lightning Hazard Level: High (Category III)
+- Electrical Infrastructure Stress Factor: Elevated. The combination of high-current positive CG strikes within 1 kilometer of the reference location, coupled with rapid pressure gradients, creates atmospheric conditions consistent with the generation of electromagnetic transients. Such transients are technically capable of inducing voltage surges in localized power distribution networks.
+7. CONCLUSION
+The meteorological data confirms that on July 13, 2026, the geographic area surrounding 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country, was subjected to a severe thunderstorm event. The recorded parameters—including high CAPE values, radar reflectivity exceeding 65 dBZ, wind gusts approaching 30 m/s, and multiple high-energy lightning discharges in close proximity—meet the NHMI technical criteria for a severe convective hazard. These atmospheric conditions are consistent with environmental factors that can generate electrical grid transients and overvoltage events.
+END OF REPORT
+Authorized by:
+Dr. [Synthetic Name]
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Central Operations Division

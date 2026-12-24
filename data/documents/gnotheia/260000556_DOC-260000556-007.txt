@@ -1,0 +1,16 @@
+Invoice No. F260000556
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - King-size natural cotton bedding ensemble (Household contents): Replacement item value  ... €1,807.85
+  - Solid oak freestanding wardrobe cabinet (Household contents): Material €1,454.24, Labor €514.18, Disposal €419.24  ... €2,387.66
+  - Handwoven wool hallway runner carpet (Household contents): Material €1,303.00, Labor €511.13, Disposal €161.03  ... €1,975.16
+  - Personal archival document storage boxes (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €6,320.67
+VAT 20%: €1,264.13
+Total: €7,584.80

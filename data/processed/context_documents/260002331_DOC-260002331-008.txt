@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0831-SYN04-LT
+DATE OF ISSUANCE: 2026-08-31
+REPORTING AUTHORITY: Department of Convective Meteorology & Lightning Surveillance
+LOCATION OF INTEREST: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+1. EVENT CLASSIFICATION AND SUMMARY
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe convective thunderstorm event impacting the specified coordinates on August 31, 2026, between 15:45 and 17:15 local standard time. The atmospheric system is classified as a high-intensity multicellular thunderstorm with embedded severe downdrafts and frequent cloud-to-ground (CG) lightning activity. This report provides a technical verification of meteorological parameters relevant to structural impact assessment.
+2. ATMOSPHERIC CONDITIONS AND INSTABILITY
+Prior to the event onset, surface observations indicated elevated convective available potential energy (CAPE) exceeding 2,800 J/kg, supporting strong vertical development. The lifting condensation level (LCL) remained below 1,200 meters, facilitating efficient charge separation within the storm core. Atmospheric pressure dropped rapidly by 4.2 hPa over a 45-minute interval, indicative of intense localized updrafts and subsequent microburst activity.
+3. LIGHTNING SURVEILLANCE DATA
+NHMI’s national lightning detection network (LDN-Node-SYN04) recorded a direct cloud-to-ground lightning strike at 16:12:04 UTC+2. The strike epicenter is triangulated to coordinates 48.215°N, 17.102°E, falling within a 50-meter radius of the reported location. Measured parameters include:
+- Peak Current Amplitude: 38.5 kiloamperes (kA)
+- Charge Transfer: 14.2 Coulombs
+- Stroke Polarity: Negative return stroke
+- Strike Interval: Isolated primary strike with subsequent 45% duty cycle of nearby strikes.
+The recorded current amplitude and proximity confirm a direct impact scenario, consistent with high-energy electrical discharge capable of inducing thermal and mechanical stress on exposed conductive materials.
+4. WIND AND PRECIPITATION METRICS
+Co-located reference station SYN-WX-04 recorded sustained wind speeds of 42 km/h with peak gusts reaching 88 km/h at 16:15 local time. Precipitation intensity peaked at 55 mm/hour between 16:00 and 16:30, with a total event accumulation of 72 mm. Rapid surface runoff was observed, though hydrological monitoring indicates no significant groundwater table rise or fluvial flooding at the site.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the integrated analysis of lightning current density, wind gust velocity, and convective intensity, this event is classified as "SEVERE" (Level 3) according to the NHMI Convective Storm Scale. The meteorological data definitively supports the presence of a direct lightning strike and associated severe convective conditions at the specified location during the reported timeframe. These parameters are technically consistent with structural damage mechanisms involving electrical conduction, thermal expansion, and blast overpressure.
+END OF REPORT
+AUTHORIZED BY: DIRECTORATE OF METEOROLOGICAL OPERATIONS, NHMI

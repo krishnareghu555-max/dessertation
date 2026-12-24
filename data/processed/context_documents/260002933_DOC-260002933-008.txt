@@ -1,0 +1,17 @@
+Invoice No. F260002933
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Polycarbonate entrance canopy sheeting (House): Replacement item value  ... €8,000.00
+  - Aluminum canopy support brackets (House): Material €2,230.15, Labor €4,361.68, Disposal €1,408.17  ... €8,000.00
+  - External wall rendering (House): Material €3,526.47, Labor €5,573.25, Disposal €900.28  ... €10,000.00
+  - Clay roof tiling (House): Material €4,509.64, Labor €11,389.86, Disposal €4,100.50  ... €20,000.00
+  - Front entrance door outer skin (House): Material €519.92, Labor €769.50, Disposal €210.58  ... €1,500.00
+
+Subtotal: €47,500.00
+VAT 20%: €9,500.00
+Total: €57,000.00

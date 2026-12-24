@@ -1,0 +1,17 @@
+Invoice No. F260001667
+Supplier: SYN-Contractor-98623
+Address: 721 SYN-Street-98623, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 22 098622
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Enamel-coated cast iron braising pan (Household contents): Material €158.37, Labor €57.65, Disposal €33.98  ... €250.00
+  - Set of heavy-wall stainless steel saucepans (Household contents): Replacement item value  ... €1,850.93
+  - Granite mortar and pestle grinding set (Household contents): Material €640.57, Labor €152.87, Disposal €98.71  ... €892.15
+  - Borosilicate glass measuring cup stack (Household contents): Replacement item value  ... €150.00
+  - Hardwood chop board trio (Household contents): Material €284.68, Labor €82.80, Disposal €26.26  ... €393.74
+
+Subtotal: €3,536.82
+VAT 20%: €707.36
+Total: €4,244.18

@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0709-SYN10-042
+Date of Issuance: 2026-07-09
+Event Timestamp: 2026-07-09, 15:45–17:30 Local Time
+Event Location: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Primary Monitoring Station: NHMI-AUTO-SYN10-042 (Surface Observatory)
+1. EXECUTIVE OVERVIEW
+On 2026-07-09, the meteorological network covering the SYN-City-10 administrative zone recorded the rapid development and passage of a high-intensity convective system. This report documents the atmospheric parameters, electrification metrics, and hydrological data associated with the event. The data confirms conditions consistent with severe localized thunderstorm activity, characterized by extreme precipitation rates, high-energy electrical discharges, and significant barometric fluctuations.
+2. SYNOPTIC AND LOCAL ATMOSPHERIC CONDITIONS
+Analysis of upper-air sounding data and Doppler radar reflectivity indicates a highly unstable atmospheric profile. The Convective Available Potential Energy (CAPE) index peaked at 2,950 Joules per kilogram (J/kg) prior to event onset. Low-level moisture convergence was pronounced, with a dew point temperature of 21°C and relative humidity exceeding 88% at surface level. These thermodynamic conditions facilitated the formation of a mature supercell structure with strong updraft velocities exceeding 30 meters per second.
+3. LIGHTNING AND ELECTRIFICATION DATA
+The National Lightning Detection Network (NLDN) logged a high density of cloud-to-ground (CG) discharges in the immediate vicinity of the event coordinates. Between 16:10 and 16:45, a total of 52 CG strikes were recorded within a 3-kilometer radius. Peak return stroke current intensity reached 92 kiloamperes (kA). Such high-amplitude discharges are thermodynamically capable of generating acute localized atmospheric shockwaves and rapid pressure transients.
+4. PRECIPITATION AND HYDROLOGICAL METRICS
+Surface rain gauges at Station NHMI-AUTO-SYN10-042 recorded extreme rainfall accumulation. The maximum one-hour total reached 74.2 millimeters. Peak intensity was measured at 58.5 millimeters per hour at 16:28. This rate significantly exceeds regional climatological norms for the date. The rapid volume of precipitation resulted in immediate surface saturation and localized ponding, creating conditions conducive to rapid water ingress through any compromised exterior building envelopes or structural openings.
+5. WIND AND BAROMETRIC PARAMETERS
+Mesocyclonic rotation and downdraft dynamics produced sustained winds averaging 55 km/h, with peak gusts reaching 102 km/h at 16:35. A rapid barometric pressure drop of 7.4 hectopascals (hPa) was recorded over a 25-minute interval, followed by a sharp rebound. These pressure differentials are consistent with the physical mechanisms required to induce structural stress on exterior glazing and building components.
+6. SEVERITY CLASSIFICATION
+Based on integrated parameters (lightning density > 45 strikes/5km²/hr, wind gusts > 100 km/h, and precipitation > 55 mm/hr), the event is formally classified under NHMI Protocol 4.2 as a SEVERE THUNDERSTORM WARNING (Level 3 – High Impact).
+7. TECHNICAL CONCLUSION
+The recorded meteorological and hydrological data confirm the presence of a severe convective event featuring high-energy electrification, extreme precipitation rates, and significant barometric volatility. These atmospheric conditions are technically consistent with the generation of localized shockwaves and rapid hydrological intrusion at the specified coordinates.
+Dr. M. Novák
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)

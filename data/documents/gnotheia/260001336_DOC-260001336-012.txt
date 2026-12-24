@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001336
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Clay ridge and hip tiles on the southern roof slope (House): Repair: materials €5,709.08, labor €10,522.92, disposal €3,268.00  --> €19,500.00
+  * Fiberglass reinforced plastic skylight unit above the central staircase (House): Replacement item value  --> €7,920.00
+  * Rendered exterior wall surface on the western elevation (House): Repair: materials €2,656.38, labor €4,801.09, disposal €2,042.53  --> €9,500.00
+  * Wooden fascia boards along the rear roofline (House): Repair: materials €1,698.23, labor €2,876.15, disposal €732.92  --> €5,307.30
+  * Copper guttering run on the eastern gable end (House): Repair: materials €1,324.66, labor €3,743.38, disposal €149.32  --> €5,217.36
+
+Assessed total: €47,444.66
+VAT 20%: €9,488.93
+Total assessed: €56,933.59

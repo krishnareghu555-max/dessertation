@@ -1,0 +1,17 @@
+Invoice No. F260002934
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Three-seater charcoal grey microfiber sofa (Household contents): Material €2,990.21, Labor €665.79, Disposal €292.32  ... €3,948.32
+  - Solid oak wooden dining side chair (Household contents): Replacement item value  ... €732.76
+  - Double-sized cream cotton quilted bedspread (Household contents): Material €401.90, Labor €131.31, Disposal €36.40  ... €569.61
+  - Hand-painted blue ceramic floor standing vase (Household contents): Replacement item value  ... €13,266.50
+  - Large hand-woven wool area rug (Household contents): Material €244.03, Labor €64.87, Disposal €41.10  ... €350.00
+
+Subtotal: €18,867.19
+VAT 20%: €3,773.44
+Total: €22,640.63

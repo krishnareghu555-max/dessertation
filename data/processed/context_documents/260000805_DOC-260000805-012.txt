@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000805
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Reinforced concrete foundation wall segment (Rear elevation) (House): Repair: materials €3,048.78, labor €5,357.86, disposal €1,093.36  --> €9,500.00
+  * Timber ground-floor joist assembly (Zone B) (House): Repair: materials €4,035.23, labor €7,100.05, disposal €364.72  --> €11,500.00
+  * Internal plasterboard partition lining (Utility corridor) (House): Replacement item value  --> €7,500.00
+  * Clay-tiled pitched roof fascia board (Rear slope) (House): Repair: materials €5,150.34, labor €10,504.51, disposal €2,745.15  --> €18,400.00
+  * Subfloor concrete screed layer (Kitchen annex) (House): Repair: materials €6,712.53, labor €11,335.97, disposal €1,451.50  --> €19,500.00
+
+Assessed total: €66,400.00
+VAT 20%: €13,280.00
+Total assessed: €79,680.00

@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-21
+Station ID: SYN-04-KRP-8842
+Event Reference Code: CONV-2026-0821-SEV-A
+Classification: Severe Local Convective Thunderstorm (SLCT) with Macro-Hail
+GEOGRAPHIC LOCATION:
+64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+EVENT SUMMARY AND ATMOSPHERIC CONDITIONS:
+On 2026-08-21, the national synoptic network recorded a high-intensity convective weather system impacting the designated coordinates during the late afternoon period. Prior to event onset, ambient surface temperature was measured at 28.4 degrees Celsius with relative humidity levels reaching 89%. Atmospheric instability parameters, specifically Convective Available Potential Energy (CAPE), exceeded 2,900 J/kg, indicating extreme potential for severe vertical development and hazardous precipitation.
+METEOROLOGICAL MEASUREMENTS:
+Automated surface observing systems and dual-polarization radar networks logged the following peak parameters during the primary intensity window (15:10 to 15:55 Local Time):
+- Maximum Sustained Wind Speed: 68 km/h
+- Peak Wind Gust: 104 km/h (Beaufort Scale 10), originating from a south-westerly quadrant.
+- Total Precipitation Accumulation: 46.2 mm within a 60-minute interval.
+- Maximum Hailstone Diameter: 42 mm (approximately 4 cm), classified under D3 severity criteria.
+- Barometric Pressure Anomaly: Rapid depression of 6.5 hPa over 45 minutes, consistent with intense downdraft and microburst activity.
+- Lightning Activity: 184 cloud-to-ground strikes detected within a 5-kilometer radius of the reporting station.
+IMPACT ASSESSMENT (METEOROLOGICAL/HYDROLOGICAL):
+The convective cell generated direct meteorological forcing upon the insured structure (Flat) located at the specified coordinates. The physical interaction involved high-kinetic-energy precipitation impacts and significant aerodynamic pressure differentials acting upon the exterior envelope. The hydrological response included rapid surface saturation and concentrated runoff generation exceeding local infiltration capacity.
+The recorded parameters confirm a singular, high-magnitude natural hazard event. Measurement data was validated against national synoptic calibration standards, with wind speed uncertainty margins within ±5% and hail classification adhering to the standardized D-scale protocol. No anthropogenic weather modification or industrial influence was detected in the atmospheric data stream.
+This report certifies the occurrence, timing, and physical magnitude of the meteorological event at the designated location.
+AUTHORIZED BY:
+Dr. J. K. Varga
+Senior Synoptic Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001261
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Replacement item value  --> €1,485.00
+  * Built-in Dishwasher Control Module and Base Assembly (Flat): Replacement item value  --> €4,850.00
+  * Under-counter Kitchen Power Outlet Cluster (Flat): Repair: materials €31.49, labor €51.05, disposal €4.46  --> €87.00
+  * Internal Copper Wiring Run (Circuit 4) (Flat): Repair: materials €247.09, labor €460.52, disposal €42.39  --> €750.00
+  * Wall-Mounted Double Socket Outlet (Living Room) (Flat): Repair: materials €17.08, labor €38.05, disposal €14.87  --> €70.00
+
+Assessed total: €7,242.00
+VAT 20%: €1,448.40
+Total assessed: €8,690.40

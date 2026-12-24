@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000541
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Clay Pantile Roofing Section (House): Replacement item value  --> €7,360.00
+  * Brick Chimney Stack (House): Repair: materials €2,508.44, labor €3,904.87, disposal €1,086.69  --> €7,500.00
+  * Galvanized Steel Valley Flashing (House): Replacement item value  --> €7,760.00
+  * Main Electrical Consumer Unit (House): Replacement item value  --> €1,400.00
+  * Plasterboard Suspended Ceiling Panel (House): Repair: materials €513.98, labor €731.73, disposal €59.29  --> €1,305.00
+
+Assessed total: €25,325.00
+VAT 20%: €5,065.00
+Total assessed: €30,390.00

@@ -1,0 +1,17 @@
+Invoice No. F260002068
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Samsung QN90C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,000.00
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  ... €699.48
+  - InstaView Door-in-Door Refrigerator (Household contents): Material €1,094.82, Labor €244.40, Disposal €75.36  ... €1,414.58
+  - Cotton area rug (Household contents): Material €244.80, Labor €72.98, Disposal €32.22  ... €350.00
+  - Porcelain floor tiles (Household contents): Material €411.52, Labor €151.65, Disposal €69.60  ... €632.77
+
+Subtotal: €6,096.83
+VAT 20%: €1,219.37
+Total: €7,316.20

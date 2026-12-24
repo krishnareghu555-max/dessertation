@@ -1,0 +1,17 @@
+Invoice No. F260001585
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Blue velvet living room armchair (Household contents): Material €1,187.79, Labor €478.11, Disposal €278.42  ... €1,944.32
+  - Solid oak study bookshelf unit (Household contents): Replacement item value  ... €1,492.70
+  - White cotton bedroom bedding set (Household contents): Material €553.80, Labor €159.81, Disposal €74.25  ... €787.86
+  - Wool hallway floor runner (Household contents): Material €1,423.95, Labor €334.13, Disposal €233.38  ... €1,991.46
+  - Collection of hardcover reference books (Household contents): Replacement item value  ... €142.12
+
+Subtotal: €6,358.46
+VAT 20%: €1,271.69
+Total: €7,630.15

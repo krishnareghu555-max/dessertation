@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-0821-SYN23
+Station Identification: SYN-MET-2301
+Geographic Reference: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Event Date: 2026-08-21
+Observation Window: 14:15 – 16:45 Local Standard Time
+SUMMARY OF METEOROLOGICAL CONDITIONS
+On the date specified, monitoring station SYN-MET-2301 recorded a severe convective thunderstorm event characterized by intense localized downdrafts, rapid barometric pressure fluctuations, and high-velocity wind gusts. Atmospheric instability indices exceeded regional thresholds, resulting in conditions classified under the National Severe Weather Scale as Level 3 (High Hazard). The event exhibited classic microburst characteristics with a sharp transition from updraft to violent downdraft phases.
+PRIMARY METEOROLOGICAL MEASUREMENTS
+Wind Dynamics:
+- Peak Gust Velocity: 112 km/h (recorded at 15:22 Local Time)
+- Sustained Wind Speed (10-minute average): 74 km/h
+- Wind Direction: South-Southwest (SSW), shifting abruptly to North-Northwest (NNW) during the downdraft phase
+- Gust Factor: 1.51, indicating highly turbulent flow patterns consistent with extreme localized loading
+Precipitation and Hydrometeorology:
+- Hourly Rainfall Intensity: 48 mm/h (peak intensity at 15:30)
+- Total Event Accumulation: 62 mm
+- Runoff Potential: Critical; surface saturation reached maximum capacity within 45 minutes of onset
+- Wind-Driven Rain Vector: Horizontal displacement of precipitation confirmed due to high gust velocities
+Hail Characteristics:
+- Maximum Hailstone Diameter: 38 mm
+- Fall Period: 15:10 – 15:40 Local Time
+- Impact Velocity Estimate: >90 m/s based on terminal velocity calculations for observed diameter
+- Density: Heavy, intermittent showers with high kinetic energy transfer
+ATMOSPHERIC PRESSURE ANALYSIS
+- Minimum Sea-Level Pressure: 998.2 hPa
+- Pressure Drop Rate: -3.8 hPa over a 15-minute interval (14:50–15:05)
+- Gradient Force: Steep isobaric gradient confirmed, contributing to rapid wind acceleration and pressure differential formation across vertical surfaces
+SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the aggregated data from Station SYN-MET-2301, the event meets the technical criteria for a Severe Convective Storm with Extreme Wind Loading Potential. The recorded peak gust velocity of 112 km/h, combined with the abrupt directional shift, high-intensity precipitation, and large hail, represents a significant deviation from normal climatological baselines for this region.
+The meteorological parameters confirm the presence of dynamic forces capable of exerting substantial pressure differentials on exposed structural surfaces. The rapid pressure drop and high-velocity gusts generated conditions consistent with severe mechanical stress on external building envelopes. This report serves as the official technical record of atmospheric conditions for the referenced location and date.
+Issued by:
+Department of Atmospheric Monitoring
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,38 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-69476
+Inspection Date: 2026-07-24
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Claimant: SYN-Given-21 SYN-Family-47
+EXECUTIVE SUMMARY
+A physical site inspection was conducted at the insured residence located at 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country, to assess damage reported following a severe weather event on 2026-07-16. The property was confirmed to be occupied at the time of the incident. The inspection focused on identifying physical evidence of damage to electronic devices and household contents resulting from the reported power surge event.
+INCIDENT CONTEXT AND WEATHER OBSERVATIONS
+According to the claimant and local weather data, the date of loss occurred during the late afternoon of 2026-07-16. Conditions were initially hot and humid before deteriorating rapidly into a severe localized summer thunderstorm. A direct cloud-to-ground lightning strike occurred approximately 50 meters from the insured residence. This strike induced a catastrophic power surge through the local utility grid, which subsequently traveled into the property through the main service entrance and internal wiring. A licensed residential electrician inspected the distribution board and outlets, confirming that external lightning-induced overvoltage was the sole cause of the electrical failures observed.
+DAMAGE ASSESSMENT: ELECTRONIC DEVICES
+The following specific items were identified, inspected, and documented for physical damage consistent with high-voltage overcurrent and thermal failure.
+Item 1: LG OLED55C1 55-inch OLED Smart Television
+Location: Living room entertainment center
+Condition: Surge-damaged, destroyed
+Assessment: The television was found in a non-functional state. Visual inspection revealed that the main logic board and HDMI input modules suffered complete thermal destruction due to the voltage spike. The screen is permanently black. Significant physical evidence includes visible scorch marks located around the rear panel vents, indicating intense internal heat generation consistent with a massive electrical surge.
+Item 2: Samsung Galaxy S24 Ultra Smartphone
+Location: Master bedroom bedside table
+Condition: Short-circuited, destroyed
+Assessment: The device was found on the bedside table, where it had been left charging at the time of the incident. Internal diagnostics and visual inspection confirm that the internal power management IC and battery circuit were short-circuited by the backfeed current. The unit has suffered immediate shutdown and permanent hardware failure, rendering it completely inoperable.
+Item 3: Dell XPS 15 (Model 9530) Notebook Computer
+Location: Home study desk
+Condition: Burnt-out, heavily damaged
+Assessment: Positioned on the desk in the home study, this notebook computer was connected to the wall outlet when the surge occurred. The transient overvoltage wave traveling through the outlet destroyed the motherboard and the USB-C charging ports. The unit is unable to power on, and the internal components show clear signs of being burnt-out.
+Item 4: Denon AVR-X2800H 7.2ch AV Receiver
+Location: Living room media cabinet
+Condition: Melted wiring, destroyed
+Assessment: The receiver was stored in dock mode within the media cabinet. The excessive amperage surge caused the AC adapter and internal power regulation circuitry to melt. The damage to the wiring is extensive, and the handheld system is destroyed beyond any possibility of repair.
+Item 5: Netgear Nighthawk RAXE300 Wi-Fi 6E Router
+Location: Hallway shelf
+Condition: Fried, destroyed
+Assessment: Mounted on the hallway shelf connecting to the main network drop, this router sustained total failure. The entire printed circuit board was fried by the incoming surge. This damage has eliminated wireless connectivity throughout the premises.
+DAMAGE ASSESSMENT: HOUSEHOLD CONTENTS
+General Household Contents
+Condition: Overvoltage-damaged, moderately damaged
+Assessment: Beyond the specific high-value electronic devices listed above, general household contents connected to the affected circuits showed signs of overvoltage damage. While the building structure remained largely unaffected, various appliances and contents exhibited moderate damage consistent with the electrical spike that traversed the home wiring.
+CONCLUSION
+The physical evidence observed at 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country, is consistent with the reported cause of loss: a power surge from nearby lightning destroying household appliances with electronic components. The damage pattern across the living room, master bedroom, home study, and hallway indicates a single event of high-voltage intrusion through the electrical grid. The inspection confirms that the listed electronic devices are destroyed or heavily damaged due to thermal and electrical failure.
+Report prepared by SYN-Inspector-69476.

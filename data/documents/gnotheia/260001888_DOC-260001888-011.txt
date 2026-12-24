@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001888
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * High-backed upholstered armchair (Household contents): Repair: materials €1,272.84, labor €354.76, disposal €289.04  --> €1,916.64
+  * Woven wool area rug (Household contents): Replacement item value  --> €381.50
+  * Solid wood freestanding bookshelf (Household contents): Repair: materials €1,281.30, labor €251.29, disposal €66.81  --> €1,599.40
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €142.11, labor €367.56, disposal €69.29  --> €578.96
+
+Assessed total: €4,476.50
+VAT 20%: €895.30
+Total assessed: €5,371.80

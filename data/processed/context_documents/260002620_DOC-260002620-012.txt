@@ -1,0 +1,14 @@
+Damage Calculation No. KS260002620
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Apple MacBook Pro 16-inch M3 Max (Electronic devices): Repair: materials €624.94, labor €42.73, disposal €77.94  --> €745.61
+  * Household contents (Household contents): Repair: materials €1,060.78, labor €391.20, disposal €293.22  --> €1,745.20
+
+Assessed total: €2,490.81
+VAT 20%: €498.16
+Total assessed: €2,988.97

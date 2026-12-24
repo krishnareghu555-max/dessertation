@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000037
+Assessor: SYN-Inspector-8702
+Address: 710 SYN-Street-8702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 01 008701
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Solid pine interior door panel (Flat): Replacement item value  --> €1,400.00
+  * Painted gypsum plaster wall surface (Flat): Replacement item value  --> €3,627.08
+  * Chrome-finished lever-style door handle assembly (Flat): Replacement item value  --> €704.00
+  * High-density laminate composite flooring (Flat): Replacement item value  --> €4,036.96
+  * Varnished hardwood skirting board (Flat): Replacement item value  --> €184.00
+
+Assessed total: €9,952.04
+VAT 20%: €1,990.41
+Total assessed: €11,942.45

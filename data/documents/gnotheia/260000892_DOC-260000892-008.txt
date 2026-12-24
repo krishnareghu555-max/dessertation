@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-92
+- Policy ID: PZ-PBI-000000093
+- Claim ID: 260000892
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-22
+- Risk: Earthquake
+- Cause of loss: Partial structural collapse from earthquake
+- Loss summary: Damage to House
+- Damage description: Partial structural collapse from earthquake
+- Contact address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+- Contact phone: SYN-Phone+884 95 000095
+- Contact IBAN: VLT00 0000 0000 0000 0000 96
+Damaged items
+- Load-bearing interior brick wall (House / Earthquake): REPAIR  Estimated cost: €7000
+- Primary timber roof truss system (House / Earthquake): REPLACEMENT  Estimated cost: €20500
+- External cement-rendered masonry facade paneling (House / Earthquake): REPLACEMENT  Estimated cost: €7500
+- Internal gypsum-board corridor partition wall (House / Earthquake): REPAIR  Estimated cost: €11000
+- Ceramic kitchen floor tile installation (House / Earthquake): REPLACEMENT  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+Incident Description
+On August 21, 2026, around 14:00, under clear summer skies, a severe earthquake caused partial structural collapse at my home, 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country. The tremors shattered the primary timber roof trusses in the attic and dislodged the external cement facade on the south wall. Inside, the load-bearing brick wall in the living room collapsed, the hallway partition buckled, and kitchen tiles fractured. I immediately secured the property and moved belongings to mitigate further damage.
+Declarations
+I confirm I own this residential House, there have been no material risk changes, and I took immediate mitigating action. I allow inspection and have preserved the damaged items.

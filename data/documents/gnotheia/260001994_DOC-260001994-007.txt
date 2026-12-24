@@ -1,0 +1,16 @@
+Invoice No. F260001994
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - South-facing rendered exterior wall panel (House): Material €584.25, Labor €816.26, Disposal €99.49  ... €1,500.00
+  - Primary uPVC front entrance door assembly (House): Material €542.51, Labor €782.24, Disposal €175.25  ... €1,500.00
+  - Aluminum-clad rear ventilation louvre unit (House): Material €703.88, Labor €1,081.99, Disposal €484.56  ... €2,270.43
+  - Timber-framed basement egress window surround (House): Material €462.00, Labor €1,033.08, Disposal €504.92  ... €2,000.00
+
+Subtotal: €7,270.43
+VAT 20%: €1,454.09
+Total: €8,724.52

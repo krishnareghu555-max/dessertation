@@ -1,0 +1,19 @@
+Invoice No. F260000858
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Household contents (Household contents): Material €1,531.42, Labor €325.73, Disposal €103.94  ... €1,961.09
+  - Samsung QN90B Neo QLED 65-inch Television (Electronic devices): Replacement item value  ... €3,390.00
+  - Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Material €1,667.26, Labor €275.61, Disposal €115.05  ... €2,057.92
+  - Philips Hue Bridge + Smart Lights (Electronic devices): Replacement item value  ... €1,902.34
+  - TP-Link Archer AX73 WiFi 6 Router (Electronic devices): Replacement item value  ... €577.66
+  - Sony PlayStation 5 Digital Edition Console (Electronic devices): Material €496.64, Labor €98.39, Disposal €96.50  ... €691.53
+  - Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices): Replacement item value  ... €563.81
+
+Subtotal: €11,144.35
+VAT 20%: €2,228.87
+Total: €13,373.22

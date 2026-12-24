@@ -1,0 +1,13 @@
+Invoice No. F260001954
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - workshop tools and materials (Household contents): Material €1,113.63, Labor €538.08, Disposal €224.43  ... €1,876.14
+
+Subtotal: €1,876.14
+VAT 20%: €375.23
+Total: €2,251.37

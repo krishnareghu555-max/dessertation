@@ -1,0 +1,16 @@
+Invoice No. F260001711
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Utility Room Load-Bearing Brick Wall (House): Material €2,141.04, Labor €6,032.97, Disposal €1,825.99  ... €10,000.00
+  - Reinforced Concrete Floor Slab (House): Replacement item value  ... €12,000.00
+  - Internal Drywall Partition System (House): Replacement item value  ... €8,000.00
+  - Exterior Timber Window Assembly (House): Material €507.26, Labor €1,190.45, Disposal €302.29  ... €2,000.00
+
+Subtotal: €32,000.00
+VAT 20%: €6,400.00
+Total: €38,400.00

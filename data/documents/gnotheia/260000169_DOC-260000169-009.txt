@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+REPORT REFERENCE: NHMI-2026-0118-SYN02-EXT
+DATE OF ISSUE: 2026-01-18
+OBSERVATION PERIOD: 2026-01-17 18:00 UTC to 2026-01-18 09:00 UTC
+GEOGRAPHIC COORDINATES: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-CITY-02-MET-04 (Regional Primary Observatory)
+EVENT CLASSIFICATION: SEVERE WINTER BLIZZARD / ABNORMAL SNOW ACCUMULATION
+HAZARD SEVERITY: LEVEL 4 (EXTREME) — NATIONAL SNOW LOAD SCALE
+METEOROLOGICAL SUMMARY:
+Between the specified observation hours, the designated geographic sector was subjected to a persistent, high-intensity mesoscale precipitation event characterized by heavy, wet snowfall and sustained high-velocity winds. Atmospheric analysis confirms a low-pressure system with a steep thermal gradient, resulting in near-freezing ambient temperatures conducive to high-density snowpack formation. No concurrent hydrological inundation, groundwater rise, or mixed-phase ice storm events were recorded at the specified coordinates.
+QUANTITATIVE MEASUREMENT DATA:
+- TOTAL PRECIPITATION (WATER EQUIVALENT): 148.3 mm
+- FRESH SNOW DEPTH ACCUMULATION: 192 cm
+- MEAN SNOW DENSITY: 1.38 g/cm³ (High-density/wet pack)
+- MAXIMUM WIND GUSTS: 104 km/h (Beaufort Scale Force 10)
+- AVERAGE TEMPERATURE: -1.2°C
+- CALCULATED SNOW LOAD PRESSURE: 4.1 kPa on horizontal unheated surfaces
+- SNOW-TO-LIQUID RATIO: 1:13.0 (Abnormally low, indicating high moisture content)
+TECHNICAL ASSESSMENT:
+The recorded precipitation intensity and snow density parameters represent a statistical anomaly exceeding the 1-in-50-year return period for the SYN-City-02 microclimate zone. The combination of elevated snow density and rapid accumulation rate generated an external vertical load pressure significantly surpassing standard regional design thresholds for auxiliary, unheated structures. Measurement calibration was verified against secondary stations SYN-CITY-02-MET-05 and SYN-CITY-02-MET-06, confirming data consistency across the affected sector.
+CONCLUSION:
+The NHMI confirms that the atmospheric conditions on 2026-01-18 constituted an extraordinary external snow load event. The quantified meteorological parameters are consistent with structural failure mechanisms driven exclusively by excessive snow weight and wind-driven accumulation. No adverse hydrological factors or localized micro-climate anomalies were detected that would alter the primary loading mechanism.
+AUTHORIZED SIGNATURE:
+Dr. L. V. K. — Senior Meteorologist, National Hydrometeorological Institute (NHMI)

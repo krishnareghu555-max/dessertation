@@ -1,0 +1,17 @@
+Invoice No. F260000631
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Antique hand-carved walnut writing desk (Household contents): Replacement item value  ... €13,845.52
+  - Sterling silver tea service set (Household contents): Replacement item value  ... €10,495.62
+  - Hand-woven Persian-style wool area rug (Household contents): Replacement item value  ... €350.00
+  - Brass-finished decorative wall sconces pair (Household contents): Replacement item value  ... €1,947.00
+  - Solid oak freestanding bookshelf unit (Household contents): Replacement item value  ... €1,413.13
+
+Subtotal: €28,051.27
+VAT 20%: €5,610.25
+Total: €33,661.52

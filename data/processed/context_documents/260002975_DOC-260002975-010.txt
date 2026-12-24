@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002975
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Load-bearing gypsum board partition wall (Flat): Repair: materials €2,147.54, labor €3,037.12, disposal €695.34  --> €5,880.00
+  * Plasterboard ceiling panels (Flat): Replacement item value  --> €1,400.00
+  * Fixed electrical conduit raceways (Flat): Replacement item value  --> €4,500.00
+  * Built-in kitchen base cabinet carcasses (Flat): Repair: materials €3,156.23, labor €8,299.77, disposal €1,894.00  --> €13,350.00
+  * Solid wood interior door frames (Flat): Repair: materials €269.05, labor €450.17, disposal €64.78  --> €784.00
+
+Assessed total: €25,914.00
+VAT 20%: €5,182.80
+Total assessed: €31,096.80

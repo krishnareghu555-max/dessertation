@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-25
+- Policy ID: PZ-PBI-000000026
+- Claim ID: 260001225
+- Date of loss: 2026-02-08
+- Date reported: 2026-02-09
+- Risk: Weight of snow or ice
+- Cause of loss: Ice and snow damaged fascia boards and soffits
+- Loss summary: Damage to House
+- Damage description: Ice and snow damaged fascia boards and soffits
+- Contact address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+- Contact phone: SYN-Phone+884 28 000028
+- Contact IBAN: VLT00 0000 0000 0000 0000 29
+Damaged items
+- Galvanized Steel Rain Gutter Section (House / Weight of snow or ice): REPLACEMENT  Estimated cost: €6000
+- Aluminum Composite Fascia Board Panels (House / Weight of snow or ice): REPAIR  Estimated cost: €1300
+- PVC Soffit Ventilation Panels (House / Weight of snow or ice): REPAIR  Estimated cost: €1200
+- Concrete Roof Tiling Units (House / Weight of snow or ice): REPLACEMENT  Estimated cost: €14500
+- Rendered External Wall Surface Area (House / Weight of snow or ice): REPAIR  Estimated cost: €7500
+- Softwood Roof Support Battens (House / Weight of snow or ice): REPAIR  Estimated cost: €10500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-25 SYN-Family-25, the policyholder for policy number PZ-PBI-000000026. I am submitting this claim, reference 260001225, regarding damage to my residential property located at 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country. My contact number is SYN-Phone+884 28 000028 and my bank account is VLT00 0000 0000 0000 0000 29. The loss occurred on the morning of Sunday, February 8, 2026, and I reported it on February 9, 2026.
+On the date of loss, the region experienced dense snowfall with temperatures fluctuating between -3°C and +1°C, leading to a rapid accumulation of heavy, wet snowpack on the horizontal architectural elements of the house. By early morning, the intense weight of this snow and ice imposed critical stress on the roof system. This acute meteorological load directly caused the ice and snow to damage the fascia boards and soffits, triggering a cascade of structural failures across the building envelope.
+The excessive weight first compromised the galvanized steel rain gutter sections along the north-east exterior elevation. Approximately four meters of perimeter guttering detached from its mounting brackets due to downward shear force from the compacted snowpack, with displaced segments impacting the exterior foundation wall. Simultaneously, the aluminum composite fascia board panels on the north-east facade suffered severe inward buckling and longitudinal cracking where the snow overhang exceeded the designed roof edge projection limits. The compressive stress transmitted from the overloaded roof deck also caused the PVC soffit ventilation panels beneath the eaves to fracture and delaminate, compromising their barrier function.
+As the roof structure shifted under the load, a cluster of concrete roof tiling units on the main roof slope was dislodged from its fixing hooks and shattered upon ground impact. The breach in the gutter and fascia assemblies allowed prolonged infiltration of meltwater, which saturated and softened the rendered external wall surface on the upper section of the north-east exterior wall. Behind the compromised tiling area, the underlying softwood roof support battens within the roof structure substrate became water-warped and splintered from the moisture exposure and abnormal deflection loads.
+I immediately arranged a professional assessment of the damage. An independent structural engineer confirmed that these component failures correlated strictly with acute overload parameters from the snow and ice, definitively excluding any contribution from dilapidation, rot, incorrect design, or neglected maintenance. The loss was purely the result of this unforeseen winter weather event acting upon serviceable building components.
+Declarations:
+- The BUILDING is OWNED by the policyholder.
+- The insured location is used primarily for its intended RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

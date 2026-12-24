@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000577
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Ceramic tiling and grout in utility room floor (House): Repair: materials €3,987.67, labor €4,908.03, disposal €1,664.30  --> €10,560.00
+  * Plaster finish on masonry walls (House): Repair: materials €2,774.78, labor €4,584.16, disposal €1,341.06  --> €8,700.00
+  * Main PVC waste stack pipe (House): Repair: materials €103.24, labor €168.59, disposal €78.17  --> €350.00
+  * Hardwood flooring in adjacent hallway (House): Repair: materials €2,757.40, labor €4,491.46, disposal €251.14  --> €7,500.00
+  * Painted drywall partition wall (House): Repair: materials €1,743.85, labor €3,700.24, disposal €225.72  --> €5,669.81
+
+Assessed total: €32,779.81
+VAT 20%: €6,555.96
+Total assessed: €39,335.77

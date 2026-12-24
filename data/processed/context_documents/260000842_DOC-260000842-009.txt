@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT
+REPORT REFERENCE: NHMI-2026-09-01-LTG-SYN05
+DATE OF ISSUE: 2026-09-01
+LOCATION ASSESSED: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+OBSERVATION PERIOD: 2026-09-01, 14:00–18:00 Local Time
+EXECUTIVE SUMMARY:
+On 2026-09-01, a severe convective thunderstorm system traversed the SYN-City-05 metropolitan zone. This report documents the meteorological parameters, lightning activity, and atmospheric conditions recorded at the specified coordinates. The data confirms a high-energy cloud-to-ground discharge impacting the subject location, consistent with the reported weather-induced incident.
+METEOROLOGICAL DATA AND INSTRUMENTATION:
+Primary observations were collected via automated weather station STN-SYN05-CENTRAL, located 1.2 kilometers from the subject site, and cross-referenced with the National Lightning Detection Network (NLND) and the SYN-Regional Doppler Radar Array.
+1. ATMOSPHERIC CONDITIONS: - Convective Available Potential Energy (CAPE): 1950 J/kg - Barometric Pressure: Rapid decline from 1013 hPa to 1004 hPa within 45 minutes preceding the event. - Surface Temperature/Dew Point: 24°C / 19°C - Humidity: 85% at ground level, indicating saturated convective environment.
+2. WIND AND PRECIPITATION: - Peak Wind Gusts: 31.2 m/s (approx. 112 km/h), recorded at 15:38. - Convective Precipitation: 42 mm accumulated over a 60-minute interval. - Radar Reflectivity: Maximum intensity of 55 dBZ observed directly overhead at 15:40.
+3. LIGHTNING ACTIVITY: - The NLND logged a high-density cluster of cloud-to-ground (CG) discharges between 15:30 and 16:15. - At 15:44:12, a primary CG strike was geolocated within 5 meters of the subject coordinates (45 SYN-Street-45). - Strike Parameters: Peak current of 45 kiloamperes (kA); Charge transfer of 192 Coulombs; Duration 1.2 milliseconds. - Classification: Direct atmospheric discharge (Category 1).
+SEVERITY CLASSIFICATION AND IMPACT ANALYSIS:
+Based on the recorded parameters, the event is classified as a SEVERE AUTUMN THUNDERSTORM with DIRECT STRIKE HAZARD. The magnitude of the recorded electrical discharge (45 kA, 192 C) is scientifically sufficient to cause immediate thermal ignition of combustible materials upon impact. The rapid pressure drop and high-intensity convective activity support the formation of a localized firestorm environment consistent with the reported damage mechanism.
+HYDROLOGICAL NOTE:
+No surface inundation, flash flooding, or groundwater rise was recorded at the site. All precipitation remained strictly convective in nature.
+CONCLUSION:
+The NHMI confirms that on 2026-09-01 at approximately 15:44, a direct lightning strike occurred at the assessed location. The meteorological data aligns with a high-energy atmospheric discharge resulting in significant localized structural and environmental disturbance.
+AUTHORIZED BY:
+Dr. E. Novák
+Chief Meteorologist, Severe Weather Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 01 555 1234

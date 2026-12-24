@@ -1,0 +1,17 @@
+Invoice No. F260000796
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Solid oak dining table (Household contents): Material €2,066.56, Labor €710.07, Disposal €130.49  ... €2,907.12
+  - Cotton quilted bedspread (Household contents): Material €410.82, Labor €133.11, Disposal €26.84  ... €570.77
+  - Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - LG OLED55C1 55-inch OLED television (Electronic devices): Replacement item value  ... €1,703.26
+  - Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Material €926.74, Labor €282.66, Disposal €58.59  ... €1,267.99
+
+Subtotal: €7,988.49
+VAT 20%: €1,597.70
+Total: €9,586.19

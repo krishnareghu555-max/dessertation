@@ -1,0 +1,18 @@
+Invoice No. F260002109
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Three-seater linen-upholstered sofa (Household contents): Replacement item value  ... €3,841.92
+  - Hand-woven wool area rug (Household contents): Material €237.62, Labor €58.46, Disposal €53.92  ... €350.00
+  - Set of four solid oak dining chairs (Household contents): Material €586.31, Labor €162.84, Disposal €48.28  ... €797.43
+  - Heavy cotton blackout curtains (Household contents): Material €246.00, Labor €76.07, Disposal €27.93  ... €350.00
+  - Collection of hardcover novels (Household contents): Material €91.37, Labor €22.46, Disposal €24.42  ... €138.25
+  - Ceramic decorative vase set (Household contents): Material €260.64, Labor €93.54, Disposal €62.06  ... €416.24
+
+Subtotal: €5,893.84
+VAT 20%: €1,178.77
+Total: €7,072.61

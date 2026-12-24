@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000271
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Clay brick exterior chimney stack (House): Repair: materials €1,852.56, labor €4,400.54, disposal €1,246.90  --> €7,500.00
+  * Cast iron chimney flue liner (House): Replacement item value  --> €7,120.00
+  * Timber roof truss members (House): Repair: materials €4,971.17, labor €8,749.75, disposal €3,879.08  --> €17,600.00
+  * Plaster and lath interior partition wall (House): Repair: materials €1,909.51, labor €4,303.88, disposal €1,381.72  --> €7,595.11
+  * Bituminous felt roofing membrane (House): Repair: materials €1,845.33, labor €4,544.49, disposal €970.18  --> €7,360.00
+
+Assessed total: €47,175.11
+VAT 20%: €9,435.02
+Total assessed: €56,610.13

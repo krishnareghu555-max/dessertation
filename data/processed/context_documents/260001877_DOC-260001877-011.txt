@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001877
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Front Entrance Double-Glazed Door Unit (House): Replacement item value  --> €1,400.00
+  * Living Room Floor-to-Ceiling Window Assembly (House): Repair: materials €792.84, labor €962.47, disposal €144.69  --> €1,900.00
+  * Master Bedroom External Brick Wall Section (House): Repair: materials €3,573.89, labor €5,194.53, disposal €912.80  --> €9,681.22
+  * Kitchen Ceiling Plasterboard Panel System (House): Repair: materials €492.68, labor €683.72, disposal €223.60  --> €1,400.00
+  * Rear Patio Sliding Glass Door Track Rail (House): Repair: materials €542.44, labor €687.83, disposal €149.73  --> €1,380.00
+  * Ground Floor Internal Load-Bearing Partition Wall (House): Repair: materials €4,048.92, labor €5,775.87, disposal €1,675.21  --> €11,500.00
+
+Assessed total: €27,261.22
+VAT 20%: €5,452.24
+Total assessed: €32,713.46

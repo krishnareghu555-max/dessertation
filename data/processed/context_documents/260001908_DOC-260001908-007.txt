@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-8 SYN-Family-8
+- Policy ID: PZ-PBI-000000009
+- Claim ID: 260001908
+- Date of loss: 2026-07-21
+- Date reported: 2026-07-22
+- Risk: Overvoltage
+- Cause of loss: Garage door motor unrepairable after overvoltage damage post-warranty
+- Loss summary: Damage to House
+- Damage description: Garage door motor unrepairable after overvoltage damage post-warranty
+- Contact address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+- Contact phone: SYN-Phone+884 11 000011
+- Contact IBAN: VLT00 0000 0000 0000 0000 12
+Damaged items
+- Heavy-duty integrated garage door operator motor assembly mounted to ceiling beams (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Primary electrical distribution board control relay module installed in utility room (House / Overvoltage): REPAIR  Estimated cost: €1000
+- Internal fixed copper wiring branch circuit running between the distribution board and the garage sector (House / Overvoltage): REPAIR  Estimated cost: €700
+- Wall-mounted residual current device (RCD) protective switch unit (House / Overvoltage): REPLACEMENT  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On July 21, 2026, a severe summer thunderstorm triggered a high-voltage surge that damaged my House located at 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country. The overvoltage event left the garage door motor unrepairable after overvoltage damage post-warranty. The surge also destroyed the primary electrical distribution board control relay, severely damaged the internal fixed copper wiring branch circuit to the garage, and melted the wall-mounted RCD protective switch. I immediately disconnected the affected systems and arranged a professional assessment.
+Declarations: I confirm I am the owner of the building and business premises, which are used for their intended residential purpose. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating actions were taken to prevent further damage. I allow full inspection and have preserved the damaged items for documentation.

@@ -1,0 +1,17 @@
+Invoice No. F260001794
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Three-seater fabric sofa (Household contents): Replacement item value  ... €3,803.54
+  - Solid wood coffee table (Household contents): Replacement item value  ... €2,761.72
+  - Cotton quilt set (Household contents): Material €385.78, Labor €67.06, Disposal €43.26  ... €496.10
+  - Ceramic floor lamp (Household contents): Replacement item value  ... €579.82
+  - Wicker lounge chair (Household contents): Material €600.67, Labor €89.65, Disposal €41.04  ... €731.36
+
+Subtotal: €8,372.54
+VAT 20%: €1,674.51
+Total: €10,047.05

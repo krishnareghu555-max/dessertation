@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002450
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Gypsum plasterboard wall paneling (Flat): Repair: materials €1,945.23, labor €2,885.00, disposal €669.77  --> €5,500.00
+  * Ceramic tile flooring (Flat): Replacement item value  --> €4,300.00
+  * Copper cold-water supply pipe (Flat): Replacement item value  --> €304.50
+  * Rigid PVC electrical conduit (Flat): Repair: materials €1,323.92, labor €2,221.55, disposal €954.53  --> €4,500.00
+  * Interior latex paint coating (Flat): Repair: materials €1,588.72, labor €2,136.71, disposal €174.57  --> €3,900.00
+
+Assessed total: €18,504.50
+VAT 20%: €3,700.90
+Total assessed: €22,205.40

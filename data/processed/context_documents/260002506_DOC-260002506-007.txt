@@ -1,0 +1,17 @@
+Invoice No. F260002506
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-03-04
+Due Date: 2026-03-18
+
+Items:
+  - Three-seater linen-upholstered sofa (Household contents): Material €2,271.28, Labor €1,026.73, Disposal €543.91  ... €3,841.92
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Hand-woven cotton jute area rug (Household contents): Material €251.52, Labor €80.41, Disposal €18.07  ... €350.00
+  - Merino wool knitwear garment bundle (Household contents): Material €508.43, Labor €132.27, Disposal €118.79  ... €759.49
+  - Rattan woven storage ottoman (Household contents): Material €378.00, Labor €95.75, Disposal €26.25  ... €500.00
+
+Subtotal: €8,434.18
+VAT 20%: €1,686.84
+Total: €10,121.02

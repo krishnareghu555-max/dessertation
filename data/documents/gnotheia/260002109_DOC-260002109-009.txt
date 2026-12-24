@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0727-SYN02-LN
+Date of Issuance: 2026-07-27
+SUBJECT: Meteorological Assessment of Severe Convective Activity and Electrical Discharge Event
+1. EVENT OVERVIEW
+On 2026-07-27, a high-intensity convective weather system developed over the KRP-80 region. This report documents the atmospheric parameters, electrical activity, and hydrological conditions recorded at the time of the incident affecting the specified geographic coordinates.
+2. LOCATION AND MONITORING STATION
+Primary Reference Station: NHMI-SYN02-01
+Geospatial Coordinates: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Observation Window: 14:00 – 18:30 Local Time (2026-07-27)
+3. METEOROLOGICAL MEASUREMENTS
+The following atmospheric data were recorded at the primary station during the event:
+- Atmospheric Pressure: Rapid barometric depression observed, declining from 1013.2 hPa to 998.5 hPa within 90 minutes, indicating strong low-pressure convective development.
+- Wind Velocity: Sustained winds reached 58 km/h, with peak gusts measured at 94 km/h at 16:15, consistent with downburst activity associated with mature cumulonimbus cells.
+- Precipitation: Intense convective rainfall accumulation of 28.4 mm recorded within a 45-minute interval. Rainfall intensity peaked at 3.2 mm/min.
+- Temperature & Humidity: Ambient temperature peaked at 31.2°C with a dew point of 24.5°C prior to storm initiation. Relative humidity exceeded 92% during peak precipitation. A rapid cooling trend reduced surface temperatures by 7.1°C within 20 minutes of storm passage.
+4. ELECTRICAL ACTIVITY AND SEVERITY CLASSIFICATION
+- Lightning Density: High-frequency cloud-to-ground (CG) discharge activity detected. Peak rate of 42 CG strikes per square kilometer per minute recorded between 16:00 and 16:45.
+- Discharge Characteristics: Electromagnetic field sensors registered a direct ground-contact discharge event proximate to the monitoring coordinates. The waveform analysis indicates a high-amplitude return stroke with a peak current exceeding 45 kiloamperes. The termination point and energy dissipation pattern confirm a primary leader channel striking surface structures directly. This validates a direct lightning strike event, physically distinct from induced voltage surges, electromagnetic interference from distant strikes, or secondary side-flash phenomena.
+- Severity Classification: SEVERE THUNDERSTORM WARNING – LEVEL 3 (EXTREME ELECTRICAL ACTIVITY).
+- Hydrological Status: Groundwater monitoring sensors at the KRP-80 01 site registered stable subsurface levels. No groundwater rise, hydrostatic pressure increase, or inundation events were recorded. Impact mechanisms are strictly limited to atmospheric electrical discharge and associated thermal combustion effects.
+5. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-07-27, the location at 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country was subjected to a severe thunderstorm characterized by extreme cloud-to-ground lightning activity. The recorded electrical discharge parameters validate a direct lightning strike as the primary meteorological cause impacting the site. This report serves as the official technical assessment of atmospheric conditions for the stated date and location.
+AUTHORIZED SIGNATURE
+Dr. E. V. Kolar
+Senior Meteorologist, National Hydrometeorological Institute (NHMI)
+SYN-Country

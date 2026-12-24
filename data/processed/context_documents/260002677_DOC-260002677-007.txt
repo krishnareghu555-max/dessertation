@@ -1,0 +1,17 @@
+Invoice No. F260002677
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Terracotta ridge roof tiles (House): Replacement item value  ... €20,000.00
+  - Reinforced brick chimney stack (House): Material €1,615.80, Labor €4,497.49, Disposal €1,886.71  ... €8,000.00
+  - Lead valley flashing assembly (House): Material €2,709.11, Labor €3,497.72, Disposal €1,793.17  ... €8,000.00
+  - Oak roof truss rafters (House): Material €5,951.08, Labor €11,027.87, Disposal €3,021.05  ... €20,000.00
+  - Cast iron external downpipe (House): Material €2,729.55, Labor €4,555.42, Disposal €715.03  ... €8,000.00
+
+Subtotal: €64,000.00
+VAT 20%: €12,800.00
+Total: €76,800.00

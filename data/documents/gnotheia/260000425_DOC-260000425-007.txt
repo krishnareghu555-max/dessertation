@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-25
+- Policy ID: PZ-PBI-000000026
+- Claim ID: 260000425
+- Date of loss: 2026-08-25
+- Date reported: 2026-08-27
+- Risk: Direct lightning strike
+- Cause of loss: Direct strike to the building causing fire
+- Loss summary: Damage to House
+- Damage description: Direct strike to the building causing fire
+- Contact address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+- Contact phone: SYN-Phone+884 28 000028
+- Contact IBAN: VLT00 0000 0000 0000 0000 29
+Damaged items
+- Clay plain roof tiles on rear slope (House / Direct lightning strike): REPLACEMENT  Estimated cost: €16000
+- Brick chimney stack and flue liner (House / Direct lightning strike): REPLACEMENT  Estimated cost: €7500
+- Softwood ceiling joists in attic void (House / Direct lightning strike): REPLACEMENT  Estimated cost: €7500
+- Internal plaster finish on first-floor landing (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- Rendered exterior wall surface on gable end (House / Direct lightning strike): REPAIR  Estimated cost: €3900
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-25 SYN-Family-25, submitting claim 260000425 under policy PZ-PBI-000000026 for my home at 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country. On August 25, 2026, a direct lightning strike hit the building, causing a fire. Impact shattered rear slope clay roof tiles and destroyed the brick chimney stack. Heat charred attic ceiling joists, while smoke blistered first-floor landing plaster. The temperature spike cracked the rear gable wall render. I disconnected affected equipment and arranged assessment.
+DECLARATIONS:
+- The BUILDING is OWNED by the policyholder.
+- The insured location is used primarily for its intended RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

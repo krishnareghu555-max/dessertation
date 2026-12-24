@@ -1,0 +1,17 @@
+Invoice No. F260000808
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Three-seater woven fabric sofa (Household contents): Material €2,366.23, Labor €820.79, Disposal €459.96  ... €3,646.98
+  - Large wool area rug (Household contents): Material €239.38, Labor €92.54, Disposal €18.08  ... €350.00
+  - Solid oak coffee table (Household contents): Material €803.83, Labor €335.59, Disposal €147.12  ... €1,286.54
+  - Collection of paperback and hardcover novels (Household contents): Replacement item value  ... €142.83
+  - Cotton bed linen and pillow set (Household contents): Material €135.13, Labor €39.53, Disposal €25.34  ... €200.00
+
+Subtotal: €5,626.35
+VAT 20%: €1,125.27
+Total: €6,751.62

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000452
+Assessor: SYN-Inspector-74689
+Address: 763 SYN-Street-74689, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 88 074688
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * Reinforced concrete load-bearing basement retaining wall (House): Repair: materials €1,871.35, labor €5,246.12, disposal €2,382.53  --> €9,500.00
+  * Timber-framed external basement access door assembly (House): Replacement item value  --> €1,400.00
+  * Structural steel I-beam supporting basement ceiling joists (House): Repair: materials €3,058.09, labor €5,450.83, disposal €991.08  --> €9,500.00
+  * Cast iron soil stack pipe attached to foundation (House): Repair: materials €105.26, labor €165.48, disposal €77.26  --> €348.00
+  * Double-glazed ground-floor sash window unit (House): Replacement item value  --> €1,900.00
+
+Assessed total: €22,648.00
+VAT 20%: €4,529.60
+Total assessed: €27,177.60

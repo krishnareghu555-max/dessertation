@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002848
+Assessor: SYN-Inspector-52848
+Address: 900 SYN-Street-52848, SYN-City-08, KRP-32 01, SYN-Country
+Property Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Phone: SYN-Phone+884 47 052847
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * 3-seater woven-fabric sofa (Household contents): Repair: materials €2,187.21, labor €962.68, disposal €303.28  --> €3,453.17
+  * Large wool-blend area rug (Household contents): Repair: materials €206.34, labor €90.09, disposal €32.57  --> €329.00
+  * Heavy cotton blackout curtains (Household contents): Repair: materials €197.34, labor €66.10, disposal €34.06  --> €297.50
+  * Solid wood dining table with six chairs (Household contents): Repair: materials €1,498.55, labor €288.19, disposal €164.61  --> €1,951.35
+  * Down-filled quilt set with linen casing (Household contents): Replacement item value  --> €527.16
+
+Assessed total: €6,558.18
+VAT 20%: €1,311.64
+Total assessed: €7,869.82

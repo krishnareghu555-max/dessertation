@@ -1,0 +1,17 @@
+Invoice No. F260001772
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Solid-core oak veneer front entry door assembly with multi-point locking system (Flat): Replacement item value  ... €800.00
+  - Thermally broken uPVC side garden window frame and sash unit (Flat): Material €263.15, Labor €792.52, Disposal €144.33  ... €1,200.00
+  - Double-glazed balcony access door with integrated fly screen (Flat): Replacement item value  ... €800.00
+  - Powder-coated steel hallway security door with reinforced rim lock (Flat): Material €222.04, Labor €509.65, Disposal €68.31  ... €800.00
+  - Fixed ventilation louvre assembly with insect mesh (Flat): Material €361.03, Labor €989.95, Disposal €149.02  ... €1,500.00
+
+Subtotal: €5,100.00
+VAT 20%: €1,020.00
+Total: €6,120.00

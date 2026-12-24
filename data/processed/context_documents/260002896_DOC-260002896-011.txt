@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002896
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * South elevation load-bearing brickwork wall section (House): Repair: materials €2,101.89, labor €5,809.99, disposal €1,588.12  --> €9,500.00
+  * Rear roof timber rafter and purlin assembly (House): Replacement item value  --> €17,800.00
+  * Ground floor double-glazed sash window unit (south) (House): Replacement item value  --> €1,900.00
+  * Exterior cement render finish on south gable (House): Repair: materials €2,342.22, labor €3,382.42, disposal €1,775.36  --> €7,500.00
+  * Timber side-access door frame and threshold (House): Repair: materials €360.22, labor €776.71, disposal €263.07  --> €1,400.00
+
+Assessed total: €38,100.00
+VAT 20%: €7,620.00
+Total assessed: €45,720.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002021
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Engineered oak parquet flooring section (Flat): Repair: materials €1,280.12, labor €2,599.16, disposal €1,020.72  --> €4,900.00
+  * MDF skirting boards along hallway (Flat): Replacement item value  --> €172.00
+  * Timber internal door frame assembly (Flat): Repair: materials €228.57, labor €383.95, disposal €137.48  --> €750.00
+  * Plasterboard partition wall lining (Flat): Repair: materials €1,474.80, labor €3,349.97, disposal €1,055.23  --> €5,880.00
+  * Ceramic wall tiling adhesive bed (Flat): Repair: materials €1,496.04, labor €3,068.17, disposal €1,015.79  --> €5,580.00
+
+Assessed total: €17,282.00
+VAT 20%: €3,456.40
+Total assessed: €20,738.40

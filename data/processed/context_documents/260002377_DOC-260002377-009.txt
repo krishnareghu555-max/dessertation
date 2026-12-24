@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-77
+- Policy ID: PZ-PHI-000000078
+- Claim ID: 260002377
+- Date of loss: 2026-08-07
+- Date reported: 2026-08-08
+- Risk: Overvoltage
+- Cause of loss: Utility grid malfunction caused a voltage spike that damaged electronics and appliances
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Utility grid malfunction caused a voltage spike that damaged electronics and appliances
+- Contact address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+- Contact phone: SYN-Phone+884 80 000080
+- Contact IBAN: VLT00 0000 0000 0000 0000 81
+Damaged items
+- LG OLED55C1 55-inch OLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Sony PlayStation 5 Disc Edition (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Apple MacBook Air M2 13-inch (Serial: C02X9KJH) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1400
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1100
+- TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+I, SYN-Given-25 SYN-Family-77 (Policy PZ-PHI-000000078, Claim 260002377), state that on the afternoon of Friday, 2026-08-07, at my residence at 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country, a utility grid malfunction caused a voltage spike that damaged electronics and appliances. Summer thunderstorms triggered the surge, destroying my TV in the living room, PlayStation 5 in the family lounge, MacBook Air in the home office, smartphone in the master bedroom, Wi-Fi router in the hallway, and household contents. I immediately arranged a professional assessment.
+Declarations: The damaged household contents are owned by me, the insured location is used primarily for private residential purposes, there have been no material increases in risk or changes in property use, immediate mitigating action was taken to prevent further damage, and I allow inspection while preserving the damaged items for documentation.

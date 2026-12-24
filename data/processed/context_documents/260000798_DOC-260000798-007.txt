@@ -1,0 +1,17 @@
+Invoice No. F260000798
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Grey Three-Seater Fabric Sofa (Household contents): Material €2,675.40, Labor €779.67, Disposal €341.25  ... €3,796.32
+  - Beige Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Dining Table (Household contents): Material €1,551.85, Labor €416.63, Disposal €101.55  ... €2,070.03
+  - Navy Blue Velvet Armchair (Household contents): Material €323.90, Labor €113.25, Disposal €24.92  ... €462.07
+  - White Ceramic Dinner Service (Household contents): Material €438.37, Labor €112.88, Disposal €28.62  ... €579.87
+
+Subtotal: €7,258.29
+VAT 20%: €1,451.66
+Total: €8,709.95

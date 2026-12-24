@@ -1,0 +1,5 @@
+Site Inspection Report
+Inspector: SYN-Inspector-72181
+Inspection Date: 2026-07-15
+Location: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+On July 9, 2026, a lightning strike induced severe overvoltage at the occupied residence located at 4 SYN-Street-4. Visual assessment confirms that lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor. Electrical infrastructure sustained catastrophic damage. The Main Incoming Copper Supply Cable at the exterior wall penetration shows melted insulation and severed strands. Inside the basement utility closet, the Primary Distribution Board Busbar Assembly is burnt and fused. The Dedicated Heating System Circuit Breaker in the basement panel is heavily damaged with a melted casing. The Fixed Heat Pump Control Interface Panel in the mechanical room exhibits total component failure and scorching. Mitigation involved disconnecting power.

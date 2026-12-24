@@ -1,0 +1,18 @@
+Invoice No. F260000812
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Solid oak rectangular dining table with six matching upholstered chairs (Household contents): Material €2,176.20, Labor €616.16, Disposal €152.45  ... €2,944.81
+  - Heavyweight cotton-padded duvet set with floral-patterned quilted coverlet (Household contents): Replacement item value  ... €488.72
+  - Hand-woven wicker storage chest with reinforced leather strap closures (Household contents): Replacement item value  ... €3,524.61
+  - Set of twelve hand-glazed ceramic display vases arranged on open shelving (Household contents): Replacement item value  ... €9,799.28
+  - Wool pile area rug with broad geometric border design (Household contents): Material €213.69, Labor €73.17, Disposal €63.14  ... €350.00
+  - High-back reading chair with tufted velvet upholstery and polished brass armrests (Household contents): Material €471.51, Labor €217.38, Disposal €39.27  ... €728.16
+
+Subtotal: €17,835.58
+VAT 20%: €3,567.12
+Total: €21,402.70

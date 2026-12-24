@@ -1,0 +1,33 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-96919
+Inspection Date: 2026-08-06
+Property Address:
+34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+Subject: Assessment of Damage to Electronic Devices and Household Contents
+Incident Overview:
+A physical inspection was conducted at the occupied residence located at 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country. The inspection was performed to assess damage resulting from a loss event dated August 3, 2026. At the time of the incident, the property was occupied. The loss coincided with a severe summer thunderstorm characterized by intense localized cloud-to-ground lightning discharges and heavy precipitation. A licensed master electrician assisted in the diagnostic inspection of the distribution board and wall sockets to evaluate the electrical system integrity.
+Damage Assessment:
+The following items were identified as damaged during the inspection. Each item is described below with its specific physical condition.
+1. Samsung QN65Q80B 65-inch Neo QLED Smart Television
+Location: Living room entertainment unit
+Condition: Destroyed
+Observation: The main processing board and power supply module were completely fried by the incoming voltage spike, rendering the unit dead-on-arrival with visible carbon tracking on the rear input panel.
+2. Sony WH-1000XM5 wireless noise-canceling headphones
+Location: Bedroom nightstand drawer
+Condition: Heavily damaged
+Observation: Found charging at the time of loss. The internal battery management system and audio amplifier circuits were short-circuited by the power fluctuation, causing immediate failure and slight melting of the USB-C port housing.
+3. Philips Hue Bridge v2 smart lighting controller
+Location: Hallway, mounted behind the router cabinet
+Condition: Destroyed
+Observation: The printed circuit board exhibits severe thermal damage and component blowout consistent with a high-amperage transient current passing through the Ethernet adapter connection.
+4. Hand-knotted wool area rug
+Location: Living room, positioned directly beneath the wall outlets
+Condition: Moderately damaged
+Observation: Distinct patches of melted and fused synthetic backing fibers were observed where electrical arcing discharged onto the textile surface.
+5. Solid walnut wooden dining table
+Location: Dining room, situated near the primary fuse box access point
+Condition: Lightly damaged
+Observation: The polished top surface bears three concentrated circular scorch marks resulting from conductive sparks jumping from a compromised ceiling fixture wire.
+Professional Conclusion:
+No structural damage to the building envelope was observed. Based on the physical evidence and the nature of the damage to the electronic control boards and household contents, the findings are consistent with probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed. The damage pattern indicates a high-voltage transient event entering the property via the utility grid.
+End of Report.

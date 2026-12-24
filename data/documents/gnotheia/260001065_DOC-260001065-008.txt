@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001065
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Load-bearing exterior brick wall section (northwest facade) (House): Repair: materials €3,176.23, labor €6,109.81, disposal €213.96  --> €9,500.00
+  * Reinforced concrete lintel beam (main entrance portal) (House): Repair: materials €2,193.59, labor €4,185.96, disposal €1,120.45  --> €7,500.00
+  * Structural plaster render coating (rear elevation) (House): Replacement item value  --> €7,500.00
+  * Brick chimney stack assembly (House): Repair: materials €2,703.15, labor €4,120.27, disposal €776.58  --> €7,600.00
+  * Perimeter foundation footing slab (northern edge) (House): Repair: materials €2,646.57, labor €4,066.43, disposal €787.00  --> €7,500.00
+
+Assessed total: €39,600.00
+VAT 20%: €7,920.00
+Total assessed: €47,520.00

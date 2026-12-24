@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001004
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Internal plasterboard wall panel (House): Replacement item value  --> €1,400.00
+  * Fixed copper electrical cabling run (House): Replacement item value  --> €7,040.00
+  * Timber stud framing assembly (House): Repair: materials €2,299.19, labor €3,703.31, disposal €877.50  --> €6,880.00
+  * Interior wall plaster finish (House): Repair: materials €2,350.68, labor €5,075.78, disposal €2,073.54  --> €9,500.00
+  * Wall-mounted socket outlet unit (House): Replacement item value  --> €90.00
+  * Ceiling cornice molding strip (House): Repair: materials €2,303.67, labor €5,155.40, disposal €2,047.52  --> €9,506.59
+
+Assessed total: €34,416.59
+VAT 20%: €6,883.32
+Total assessed: €41,299.91

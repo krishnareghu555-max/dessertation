@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002351
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Solid Oak Wardrobe (Household contents): Repair: materials €1,671.27, labor €336.29, disposal €87.14  --> €2,094.70
+  * Thick Woven Wool Area Rug (Household contents): Repair: materials €223.86, labor €71.32, disposal €16.32  --> €311.50
+  * Full-Grain Leather Armchair (Household contents): Repair: materials €1,146.08, labor €287.99, disposal €416.23  --> €1,850.30
+  * Cotton Percale Bedding Set (Household contents): Repair: materials €216.66, labor €53.17, disposal €29.51  --> €299.34
+  * Freestanding Wooden Bookcase (Household contents): Repair: materials €897.44, labor €363.38, disposal €320.86  --> €1,581.68
+
+Assessed total: €6,137.52
+VAT 20%: €1,227.50
+Total assessed: €7,365.02

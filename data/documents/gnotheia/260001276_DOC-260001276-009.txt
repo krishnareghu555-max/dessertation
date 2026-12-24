@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REF: NHMI-MET-2026-0804-SYN09
+DATE OF ISSUE: 2026-08-04
+SUBJECT: Severe Convective Storm Event Analysis
+OBSERVATION SECTOR: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+PRIMARY STATION ID: MET-SYN-09-KRP49-01
+EXECUTIVE SUMMARY:
+On 2026-08-04, the NHMI monitoring network detected a high-intensity localized convective storm system affecting the designated observation sector. This report details the verified atmospheric parameters and meteorological severity classification relevant to the event timeframe.
+METEOROLOGICAL OBSERVATIONS (14:00–17:00 LOCAL TIME):
+- Precipitation Accumulation: 44.8 mm total over a 90-minute window.
+- Peak Intensity: 62.4 mm/hour recorded at 15:14, indicating extreme convective rainfall rates.
+- Precipitation Type: Vertical atmospheric precipitation (heavy rain) associated with a mature cumulonimbus cell.
+- Wind Velocity: Sustained speeds of 48 km/h; maximum instantaneous gust of 104 km/h at 15:22.
+- Barometric Pressure: Rapid depressurization event, dropping 4.1 hPa within 60 minutes preceding peak intensity.
+- Thermodynamic Profile: Surface temperature 28°C; dew point 24°C; high convective available potential energy (CAPE > 1,800 J/kg).
+RADAR AND REMOTE SENSING DATA:
+Doppler radar analysis confirms a discrete supercell structure with a reflectivity maximum exceeding 65 dBZ directly over the coordinates of interest. The precipitation core exhibited rapid vertical development, confirming the atmospheric origin of the hydrological load.
+SEVERITY CLASSIFICATION:
+Event Classification: Severe Thunderstorm (Level 3)
+Risk Category: Atmospheric Precipitation Hazard
+Status: Confirmed Severe Weather Event
+TECHNICAL CONCLUSION:
+The recorded data confirms a severe atmospheric precipitation event characterized by extreme rainfall intensity and strong convective wind gusts. The meteorological parameters satisfy the criteria for a severe convective storm, establishing the presence of significant atmospheric hydrological loading during the reported period.
+AUTHORIZED SIGNATURE:
+Dr. L. Novák
+Senior Meteorologist, NHMI Regional Division SYN-09
+Contact: SYN-Phone+884 101 5500

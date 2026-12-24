@@ -1,0 +1,18 @@
+Invoice No. F260000969
+Supplier: SYN-Contractor-61095
+Address: 156 SYN-Street-61095, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 061094
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - 3-seater beige linen fabric sofa (Household contents): Material €1,276.71, Labor €279.56, Disposal €296.84  ... €1,853.11
+  - Large geometric-pattern area rug (Household contents): Replacement item value  ... €350.00
+  - Floor-length blackout curtains (Household contents): Material €258.52, Labor €44.73, Disposal €36.47  ... €339.72
+  - Samsung QN85A 55-inch 4K Neo QLED Smart TV (Electronic devices): Replacement item value  ... €1,799.44
+  - Denon AVR-X3800H AV Receiver (Electronic devices): Material €1,498.32, Labor €119.01, Disposal €204.83  ... €1,822.16
+  - Apple MacBook Air M2 13-inch laptop (Electronic devices): Material €1,796.12, Labor €580.59, Disposal €122.61  ... €2,499.32
+
+Subtotal: €8,663.75
+VAT 20%: €1,732.75
+Total: €10,396.50

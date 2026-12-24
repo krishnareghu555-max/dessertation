@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0803-SYN09-HAIL
+DATE OF ISSUE: 2026-08-03
+DATE OF EVENT: 2026-08-03
+TIME OF PEAK INTENSITY: 14:30 – 15:45 LOCAL TIME
+GEOGRAPHIC COORDINATES: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-MET-09-KRP19-ALPHA
+1. EVENT CLASSIFICATION AND SEVERITY INDEX
+The National Hydrometeorological Institute classifies the atmospheric disturbance occurring on 2026-08-03 over the SYN-City-09 municipal district as a Severe Convective Thunderstorm with Large Hail Production. Based on integrated dual-polarization radar data, ground-based anemometry, and precipitation gauging, the event is assigned a Severity Classification of NSCI Level 4 (High-Impact Convective Hail). This classification denotes a high probability of structural exposure and kinetic damage to contents due to the impact of solid hydrometeors.
+2. ATMOSPHERIC CONDITIONS AND MEASUREMENT DATA
+Analysis of synoptic and mesoscale data from Station SYN-MET-09-KRP19-ALPHA confirms the following meteorological parameters during the peak event window:
+- Surface Temperature: 31.5°C
+- Relative Humidity: 88% (Surface), 92% (Mid-Level Troposphere)
+- Atmospheric Pressure: 992.4 hPa (Rapidly falling trend observed prior to onset)
+- Convective Available Potential Energy (CAPE): 2,850 J/kg
+- Vertical Wind Shear: 35 knots (0–6 km layer)
+- Wind Field: Sustained winds at 42 km/h; Peak gust velocity recorded at 84 km/h (Direction: 270°)
+- Liquid Precipitation: 26.4 mm accumulated within a 60-minute interval
+- Solid Precipitation (Hail): Maximum recorded diameter of 44 mm (±2 mm tolerance). Radar reflectivity factors (Z) exceeded 65 dBZ, consistent with large hailstone growth cycles within strong updraft cores.
+3. STORM DYNAMICS AND IMPACT MECHANISM
+The event was driven by a localized supercell structure characterized by intense vertical wind shear and high moisture advection from the southern sector. Strong updraft velocities (estimated >25 m/s) suspended ice particles long enough to undergo repeated riming and accretion, resulting in the formation of dense, golf-ball-sized hailstones.
+Ground-truth correlation confirms that the hail fall radius fully encompassed the specified coordinates. The kinetic energy associated with hailstones of this magnitude, combined with peak gust velocities, is meteorologically sufficient to cause impact damage to exterior surfaces, glazing, and exposed household contents. The mechanism of damage is strictly convective and aerial; no hydrological indicators of surface water accumulation, groundwater rise, or pluvial inundation were recorded at this station. The event represents a pure atmospheric kinetic impact scenario.
+4. OFFICIAL DETERMINATION
+The National Hydrometeorological Institute certifies that on 2026-08-03, between 14:30 and 15:45 local time, a severe thunderstorm produced large hail (maximum diameter 44 mm) and damaging wind gusts (peak 84 km/h) at the location of 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country. The recorded meteorological parameters confirm a high-energy convective event capable of producing the reported physical impacts via direct hailfall and wind-driven debris. Environmental impact is assessed as significant.
+AUTHORIZED SIGNATORY:
+Dr. A. V. Kovalenko
+Senior Meteorologist, Convective Hazard Division
+National Hydrometeorological Institute (NHMI)

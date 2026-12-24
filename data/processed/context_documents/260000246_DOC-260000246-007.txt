@@ -1,0 +1,14 @@
+Invoice No. F260000246
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Hand-carved mahogany dining table (Household contents): Material €1,864.97, Labor €479.51, Disposal €494.04  ... €2,838.52
+  - Thick woven wool area rug (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €3,188.52
+VAT 20%: €637.70
+Total: €3,826.22

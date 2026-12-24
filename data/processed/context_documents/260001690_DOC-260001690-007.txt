@@ -1,0 +1,17 @@
+Invoice No. F260001690
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - High-back velvet armchair (Household contents): Replacement item value  ... €1,841.79
+  - Woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining side chair (Household contents): Replacement item value  ... €745.71
+  - Hand-blown glass decorative bowl (Household contents): Replacement item value  ... €100.00
+  - Cotton linen throw blanket (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €3,387.50
+VAT 20%: €677.50
+Total: €4,065.00

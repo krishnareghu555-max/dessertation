@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000245
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Basement Perimeter Retaining Wall Masonry (House): Repair: materials €3,099.18, labor €5,251.27, disposal €549.55  --> €8,900.00
+  * Solid Timber Subfloor Joist System (House): Repair: materials €3,085.86, labor €4,030.03, disposal €384.11  --> €7,500.00
+  * Exterior Brick Facade Mortar Joints (House): Repair: materials €2,125.67, labor €4,625.62, disposal €1,881.08  --> €8,632.37
+  * Internal Plaster-Coated Stud Walls (House): Repair: materials €3,780.39, labor €5,210.51, disposal €509.10  --> €9,500.00
+
+Assessed total: €34,532.37
+VAT 20%: €6,906.47
+Total assessed: €41,438.84

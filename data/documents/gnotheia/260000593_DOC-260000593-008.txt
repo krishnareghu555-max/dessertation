@@ -1,0 +1,18 @@
+Invoice No. F260000593
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED TV (Electronic devices): Replacement item value  ... €3,243.51
+  - Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Material €1,895.80, Labor €133.78, Disposal €111.96  ... €2,141.54
+  - Netgear Nighthawk RAXE500 Wi-Fi 6E Router (Electronic devices): Replacement item value  ... €596.75
+  - Sony PlayStation 5 Console (Electronic devices): Material €523.16, Labor €96.65, Disposal €61.40  ... €681.21
+  - Dark Grey Upholstered Fabric Armchair (Household contents): Material €1,112.65, Labor €464.23, Disposal €83.26  ... €1,660.14
+  - Wool Blend Area Rug (Household contents): Material €246.88, Labor €39.44, Disposal €63.68  ... €350.00
+
+Subtotal: €8,673.15
+VAT 20%: €1,734.63
+Total: €10,407.78

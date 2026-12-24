@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0723-SYN02-WDR
+Date of Issue: 2026-07-23
+SUBJECT: SEVERE CONVECTIVE STORM WITH HIGH-VELOCITY WIND-DRIVEN PRECIPITATION
+1. EVENT OVERVIEW AND LOCATION
+This report details the atmospheric conditions recorded during a severe summer thunderstorm event affecting the municipality of SYN-City-02. The primary observation zone corresponds to the coordinates associated with the address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country. Data acquisition occurred between 12:00 and 16:00 local time on 2026-07-23.
+2. MONITORING STATION AND INSTRUMENTATION
+Meteorological data was sourced from the NHMI Surface Observation Network, specifically Station ID: SYN-02-MET-A, located within the immediate topographical basin of the reported event. Instruments included calibrated cup anemometers, tipping-bucket rain gauges, barometric pressure sensors, and visibility transmissometers. All equipment underwent standard calibration verification prior to the reporting period.
+3. METEOROLOGICAL MEASUREMENTS
+During the peak intensity window (13:15–14:30 local time), the following parameters were recorded:
+- Wind Velocity: Sustained winds averaged 48 km/h, with peak gusts reaching 78 km/h. Gust directionality was highly variable, shifting rapidly between NW and NE quadrants, creating significant cross-wind turbulence.
+- Precipitation Intensity: Convective rainfall peaked at 34 mm/hour. Total accumulation over the two-hour event window reached 52 mm.
+- Atmospheric Pressure: A rapid pressure drop of 8 hPa was recorded over 45 minutes, indicative of a mature mesoscale convective system. Minimum pressure observed: 996 hPa.
+- Visibility: Reduced to less than 150 meters due to heavy rain bands and horizontal drift.
+- Temperature and Humidity: Ambient temperature decreased from 24°C to 18°C post-cell passage. Relative humidity reached near-saturation levels (98–100%) throughout the event.
+4. ATMOSPHERIC MECHANISM AND SEVERITY CLASSIFICATION
+The meteorological profile confirms a Level 4 (Severe) convective storm characterized by high-energy wind-driven rain. The combination of extreme wind gusts exceeding 70 km/h and intense precipitation rates generated significant horizontal displacement of raindrops. Atmospheric pressure differentials and wind shear created dynamic forces capable of driving precipitation against vertical planes and forcing moisture into proximate vertical surfaces. This specific meteorological mechanism—high-velocity wind vectors acting upon heavy rainfall—is consistent with conditions that cause forced atmospheric water ingress, distinct from gravitational drainage or subsurface hydrology.
+5. CONCLUSION
+The NHMI confirms that on 2026-07-23, the specified location was subjected to a severe thunderstorm with wind gusts exceeding 70 km/h and horizontal precipitation mechanics. The recorded atmospheric data substantiates the presence of high-intensity wind-driven rain capable of causing localized water ingress and subsequent moisture-related impacts. This report serves as a technical verification of the meteorological conditions present at the time of the event.
+Authorized Signature:
+Dr. M. Kováčik
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)

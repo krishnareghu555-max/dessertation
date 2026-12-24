@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001736
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,581.85, labor €215.11, disposal €183.74  --> €1,980.70
+  * Household contents (Household contents): Repair: materials €1,401.94, labor €476.60, disposal €102.16  --> €1,980.70
+  * Household contents (Household contents): Replacement item value  --> €1,980.70
+  * Household contents (Household contents): Repair: materials €470.89, labor €182.50, disposal €152.39  --> €805.78
+
+Assessed total: €6,747.88
+VAT 20%: €1,349.58
+Total assessed: €8,097.46

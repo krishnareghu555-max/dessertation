@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-3
+- Policy ID: PZ-PBI-000000004
+- Claim ID: 260001603
+- Date of loss: 2026-08-04
+- Date reported: 2026-08-07
+- Risk: Groundwater
+- Cause of loss: Groundwater accumulated in crawl space affecting the floor above
+- Loss summary: Damage to House
+- Damage description: Groundwater accumulated in crawl space affecting the floor above
+- Contact address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+- Contact phone: SYN-Phone+884 06 000006
+- Contact IBAN: VLT00 0000 0000 0000 0000 07
+Damaged items
+- Southern crawl space floor joists (spruce timber) (House / Groundwater): REPAIR  Estimated cost: €11000
+- Central subfloor plywood panels (18mm grade) (House / Groundwater): REPAIR  Estimated cost: €1000
+- Eastern foundation wall interior facing (House / Groundwater): REPAIR  Estimated cost: €12500
+- Northern floor joists (secondary support beams) (House / Groundwater): REPAIR  Estimated cost: €3600
+- Western floor decking boards (tongue-and-groove) (House / Groundwater): REPAIR  Estimated cost: €10000
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water
+Claimant narrative
+On August 4, 2026, prolonged summer rainfall caused groundwater to accumulate in the crawl space beneath my home at 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country, saturating the floor structure above. This event damaged the southern and northern floor joists, central subfloor panels, eastern foundation wall, and western floor decking. I immediately moved belongings to a dry area and began removing the standing water. I confirm I own the building, use it for residential purposes, and there have been no material increases in risk, changes of use, or long-term unoccupancy. I allow inspection and have preserved the damaged items for assessment. The loss is solely due to this groundwater accumulation.

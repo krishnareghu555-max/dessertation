@@ -1,0 +1,49 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-10
+- Claim ID: 260000410
+- Date of loss: 2026-08-04
+- Date reported: 2026-08-06
+- Risk: Flood
+- Cause of loss: Recurrent flooding from same source affecting the property
+- Loss summary: Damage to House
+- Damage description: Recurrent flooding from same source affecting the property
+- Contact address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+- Contact phone: SYN-Phone+884 13 000013
+- Contact IBAN: VLT00 0000 0000 0000 0000 14
+Damaged items
+- South-facing basement concrete foundation retaining wall (House / Flood): REPAIR  Estimated cost: €11000
+- Ground floor suspended timber floor joists (living room zone) (House / Flood): REPAIR  Estimated cost: €12000
+- Internal load-bearing masonry partition wall (central hallway) (House / Flood): REPAIR  Estimated cost: €7500
+- Exterior rear elevation brickwork pointing and mortar joints (House / Flood): REPAIR  Estimated cost: €5500
+- Basement ceiling slab underside plaster finish (House / Flood): REPAIR  Estimated cost: €5000
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Started drying out the affected area
+Claimant narrative
+CLAIMANT DETAILS
+Full Name: SYN-Given-10 SYN-Family-10
+Contact Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Contact Phone: SYN-Phone+884 13 000013
+Contact IBAN: VLT00 0000 0000 0000 0000 14
+CLAIM INFORMATION
+Claim ID: 260000410
+Policy ID: Unknown (Policy documents not currently available)
+Date of Loss: 2026-08-04
+Date Reported: 2026-08-06
+Risk Category: Flood
+INCIDENT NARRATIVE
+On the afternoon of Tuesday, August 4, 2026, my property suffered significant damage caused by recurrent flooding from the same source affecting the property. During a period of intense summer weather, heavy convective thunderstorms produced extreme localized rainfall. This caused the nearby watercourse to overflow again, breaching the property’s perimeter defenses despite previous repair attempts. The resulting hydrostatic pressure forced water ingress through foundation cracks and floor penetrations, inundating both the basement and the ground floor.
+Upon discovering the water, I immediately took mitigating action by starting to remove the standing water and beginning to dry out the affected areas to prevent further deterioration. The flood event has caused substantial structural damage to the house. The south-facing basement concrete foundation retaining wall is heavily damaged, exhibiting water saturation and spalling. The ground floor suspended timber floor joists in the living room zone are swollen and waterlogged, compromising their structural integrity. Furthermore, the internal load-bearing masonry partition wall in the central hallway shows severe mortar erosion and delamination. The exterior rear elevation brickwork pointing has been eroded and dislodged by the turbulent floodwaters, and the basement ceiling slab underside plaster finish is delaminating and detaching due to the moisture.
+DAMAGED SUBJECTS
+1. South-facing basement concrete foundation retaining wall (Location: Basement)
+2. Ground floor suspended timber floor joists (Location: Living Room)
+3. Internal load-bearing masonry partition wall (Location: Central Hallway)
+4. Exterior rear elevation brickwork pointing and mortar joints (Location: Exterior)
+5. Basement ceiling slab underside plaster finish (Location: Basement)
+DECLARATIONS
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

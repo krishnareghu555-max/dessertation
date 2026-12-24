@@ -1,0 +1,18 @@
+Invoice No. F260002228
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Household contents (Household contents): Material €1,287.39, Labor €273.87, Disposal €399.83  ... €1,961.09
+  - LG OLED55C1 55-inch Smart Television (Electronic devices): Replacement item value  ... €1,730.42
+  - Dell XPS 15 9520 Laptop Computer (Electronic devices): Replacement item value  ... €2,441.95
+  - Sony PlayStation 5 Disc Edition Console (Electronic devices): Material €559.21, Labor €81.01, Disposal €39.48  ... €679.70
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,256.91
+  - Apple MacBook Pro 16-inch M2 Max Notebook (Electronic devices): Material €220.40, Labor €48.02, Disposal €15.33  ... €283.75
+
+Subtotal: €8,353.82
+VAT 20%: €1,670.76
+Total: €10,024.58

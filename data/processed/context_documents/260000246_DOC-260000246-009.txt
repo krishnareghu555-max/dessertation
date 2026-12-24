@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0718-SYN09-LGT
+Date of Issue: 2026-07-18
+Reporting Station: SYN-City-09 Primary Observing Station (ID: SYN-09-PRIM)
+Geographic Coordinates: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Direct Cloud-to-Ground Lightning Activity
+METEOROLOGICAL OBSERVATIONS:
+On 2026-07-18, between 14:30 and 17:00 Local Time, the SYN-City-09 region experienced a rapidly intensifying convective system. Atmospheric instability indices reached critical levels, with Convective Available Potential Energy (CAPE) peaking at 3,850 J/kg. Surface observations recorded a maximum sustained wind speed of 72 km/h, with peak gusts reaching 98 km/h (Beaufort Scale Force 9).
+Precipitation measurements indicated extreme intensity, with a 1-hour accumulation of 42.5 mm recorded at the primary station. The hydrological runoff potential was classified as High due to the rapid saturation rate of the local catchment area.
+LIGHTNING ACTIVITY ANALYSIS:
+The NHMI Ground-Based Lightning Detection Network registered a total of 124 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reporting location between 15:45 and 16:45 Local Time. At 16:22 Local Time, a direct CG discharge was logged with a peak current of -18 kA, striking within 50 meters of the specified geographic coordinates. The electrical parameters and strike density are consistent with a high-energy direct lightning event capable of inducing significant electromagnetic surges and localized thermal effects.
+SEVERITY ASSESSMENT:
+Based on the recorded wind gusts, precipitation intensity, and direct lightning strike confirmation, this event is classified as Level 3 on the National Severe Weather Scale (NSWS). This classification denotes hazardous atmospheric conditions with a high probability of environmental impact, including water infiltration through building envelopes and electrical/thermal stress to interior environments.
+CONCLUSION:
+The National Hydrometeorological Institute officially confirms that a severe thunderstorm event characterized by direct lightning activity, extreme wind gusts, and heavy precipitation occurred at the specified location on 2026-07-18. The documented meteorological parameters align with the environmental conditions reported for this date.
+Authorized Signature:
+Dr. M. Kováč
+Chief Meteorologist, National Hydrometeorological Institute (NHMI)

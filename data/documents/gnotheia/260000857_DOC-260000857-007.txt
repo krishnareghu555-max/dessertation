@@ -1,0 +1,17 @@
+Invoice No. F260000857
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Interior load-bearing brick partition wall separating living room and hallway (House): Material €3,637.24, Labor €5,374.82, Disposal €987.94  ... €10,000.00
+  - Reinforced concrete floor slab supporting first-floor landing area (House): Material €4,360.75, Labor €6,095.55, Disposal €1,543.70  ... €12,000.00
+  - Exterior rendered façade panel on northern elevation above ground floor windows (House): Replacement item value  ... €1,500.00
+  - Internal timber staircase stringer and tread assembly connecting ground to upper floor (House): Material €4,682.46, Labor €5,609.55, Disposal €1,707.99  ... €12,000.00
+  - Basement retaining wall segment along eastern perimeter boundary (House): Material €2,779.79, Labor €5,297.20, Disposal €1,923.01  ... €10,000.00
+
+Subtotal: €45,500.00
+VAT 20%: €9,100.00
+Total: €54,600.00

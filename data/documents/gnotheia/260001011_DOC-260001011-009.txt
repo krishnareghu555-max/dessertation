@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001011
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Aluminum-framed sliding balcony door assembly (House): Replacement item value  --> €1,400.00
+  * Solid-core interior hallway safety door (House): Replacement item value  --> €1,425.00
+  * Exterior ground-floor kitchen window glazing unit (House): Replacement item value  --> €1,840.00
+  * Load-bearing gypsum partition wall near entryway (House): Replacement item value  --> €6,950.82
+
+Assessed total: €11,615.82
+VAT 20%: €2,323.16
+Total assessed: €13,938.98

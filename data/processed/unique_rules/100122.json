@@ -1,0 +1,56 @@
+{
+  "rule_id": "100122",
+  "text": "It is prohibited that the flood and inundation risks cover damage caused by desiccation or rot (rotting) of the insured property.",
+  "associations": [
+    {
+      "document_id": "260000237_rule_100122",
+      "claim_id": "260000237",
+      "polycontext_id": "614",
+      "policy_id": "PZ-PBI-000000038",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100122",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000640_rule_100122",
+      "claim_id": "260000640",
+      "polycontext_id": "1273",
+      "policy_id": "PZ-PBI-000000041",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100122",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002546_rule_100122",
+      "claim_id": "260002546",
+      "polycontext_id": "1504",
+      "policy_id": "PZ-PBI-000000047",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100122",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002725_rule_100122",
+      "claim_id": "260002725",
+      "polycontext_id": "714",
+      "policy_id": "PZ-PBI-000000026",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100122",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002833_rule_100122",
+      "claim_id": "260002833",
+      "polycontext_id": "945",
+      "policy_id": "PZ-PBI-000000034",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100122",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  ]
+}

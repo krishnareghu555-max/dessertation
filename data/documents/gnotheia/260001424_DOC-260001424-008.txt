@@ -1,0 +1,17 @@
+Invoice No. F260001424
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Large hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid mahogany coffee table (Household contents): Replacement item value  ... €2,842.53
+  - Set of embroidered linen throw pillows (Household contents): Replacement item value  ... €200.00
+  - Decorative ceramic floor vase (Household contents): Replacement item value  ... €4,800.95
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €128.55, Labor €146.50, Disposal €24.95  ... €300.00
+
+Subtotal: €8,493.48
+VAT 20%: €1,698.70
+Total: €10,192.18

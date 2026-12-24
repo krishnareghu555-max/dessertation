@@ -1,0 +1,17 @@
+Invoice No. F260002671
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Solid oak front door panel (House): Material €578.20, Labor €703.39, Disposal €218.41  ... €1,500.00
+  - Double-glazed uPVC ground floor window unit (House): Replacement item value  ... €2,000.00
+  - Rendered brick exterior wall surface (House): Material €1,679.15, Labor €2,717.07, Disposal €1,239.76  ... €5,635.98
+  - Aluminum rainwater downpipe section (House): Material €2,166.59, Labor €4,619.49, Disposal €1,213.92  ... €8,000.00
+  - Steel garage roller shutter guide rail (House): Material €2,582.34, Labor €4,487.72, Disposal €929.94  ... €8,000.00
+
+Subtotal: €25,135.98
+VAT 20%: €5,027.20
+Total: €30,163.18

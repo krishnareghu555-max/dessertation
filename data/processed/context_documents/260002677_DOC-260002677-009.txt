@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0806-LG-SYN10
+Date of Issue: 2026-08-06
+Reporting Authority: Division of Severe Weather Analysis
+Primary Monitoring Station: SYN-MET-10-A
+Event Location: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Event Period: 14:30–17:45 Local Time
+METEOROLOGICAL SUMMARY:
+On 06 August 2026, the SYN-City-10 region was impacted by a severe convective thunderstorm system characterized by intense atmospheric instability, heavy precipitation, and frequent cloud-to-ground electrical discharges. The event was driven by a rapidly advancing cold front interacting with a warm, moisture-laden air mass, resulting in a highly unstable thermodynamic profile conducive to extreme convective activity.
+MEASUREMENT DATA:
+- Maximum Wind Gust: 87 km/h (Northwesterly) recorded at 15:42.
+- Peak Precipitation Rate: 42.5 mm/hour at 15:15.
+- Cumulative Event Precipitation: 68.2 mm.
+- Atmospheric Pressure: Dropped from 1012 hPa to 998 hPa during the event window.
+- Temperature Range: 29.4°C (pre-storm) to 24.1°C (post-storm).
+- Lightning Detection Network (LDN): 312 cloud-to-ground (CG) strikes recorded within a 5-kilometer radius of the primary station. Peak strike density reached 45 CG strikes per square kilometer per hour at 15:35.
+- Convective Available Potential Energy (CAPE): Peaked at 2,850 J/kg, indicating extreme atmospheric instability.
+SEVERITY CLASSIFICATION:
+- NHMI Convective Severity Index (CSI): Level 4 (Extreme).
+- Electrical Hazard Rating: Critical.
+- Event Classification: Direct Atmospheric Electrical Discharge (Primary Lightning Strike).
+TECHNICAL ANALYSIS:
+Automated sensors and the National Lightning Detection Array confirm a concentrated cluster of high-current cloud-to-ground discharges impacting the immediate vicinity of the reported coordinates. The electrical signatures recorded are consistent with a direct primary lightning strike, characterized by peak currents exceeding 100 kA and rapid energy dissipation into surface structures. The event was isolated to convective electrical activity and heavy precipitation. No meteorological data indicates correlation with indirect voltage surges, groundwater rise, fluvial inundation, or prolonged structural degradation. The rapid dissipation of the storm cell following the peak electrical activity further supports the classification of a singular, high-intensity atmospheric discharge event.
+CONCLUSION:
+This report serves as the official NHMI verification of severe convective weather conditions and a confirmed direct lightning strike event at the specified location on 06 August 2026. All recorded parameters exceed national thresholds for extreme weather phenomena and confirm the physical mechanism of direct atmospheric electrical discharge as the primary cause of observed structural impact.

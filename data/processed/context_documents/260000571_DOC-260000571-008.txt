@@ -1,0 +1,17 @@
+Invoice No. F260000571
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - External Heat Pump Electrical Control Box (House): Replacement item value  ... €8,000.00
+  - Main Electrical Distribution Board (House): Material €386.58, Labor €878.32, Disposal €235.10  ... €1,500.00
+  - Dedicated Armored Cable Run to Heat Pump (House): Replacement item value  ... €8,000.00
+  - Surge Protection Device (SPD) Module (House): Replacement item value  ... €8,000.00
+  - Exterior Fixed Socket Outlet (House): Replacement item value  ... €100.00
+
+Subtotal: €25,600.00
+VAT 20%: €5,120.00
+Total: €30,720.00

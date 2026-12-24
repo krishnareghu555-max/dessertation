@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-08-2026-08-08
+Issue Date: 2026-08-08
+Issuing Authority: National Hydrometeorological Institute, Central Monitoring Division
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Localized Flash Flooding
+PRIMARY STATION ID: SYN-MET-KRP-82-08 (High-Resolution Surface Node)
+SECONDARY REFERENCE: SYN-DRAIN-KRP-82-01 (Municipal Overflow Monitor)
+LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+EXECUTIVE SUMMARY:
+On 2026-08-08, the NHMI monitoring network recorded a high-intensity summer convective weather system affecting the KRP-82 01 administrative sector. The event is officially classified as a Category 3 Localized Flash Flood based on precipitation intensity metrics, drainage infrastructure response, and subsequent surface water accumulation data.
+METEOROLOGICAL CHRONOLOGY AND MEASUREMENTS:
+The event initiated at 20:15 local time with rapid cloud development and a sharp barometric pressure drop of 5 hPa within 30 minutes. Between 20:45 and 22:30, the region experienced torrential rainfall associated with severe thunderstorm dynamics.
+- Precipitation Intensity: Peak instantaneous rate of 58 mm/hour recorded at 21:10.
+- Cumulative Rainfall: 142 mm measured over the 3-hour active event window at the primary station.
+- Wind Conditions: Sustained winds averaging 30 km/h with peak gusts reaching 92 km/h from the southwestern quadrant, consistent with downburst phenomena.
+- Thermal Profile: Ambient temperature at onset was 28.4°C, dropping rapidly to 21.8°C during peak convective activity.
+HYDROLOGICAL IMPACT ANALYSIS:
+Surface hydrology sensors and drainage monitoring stations indicate immediate saturation of soil permeability capacity following the initial rainfall burst. The municipal drainage infrastructure at the KRP-82 01 sector experienced critical hydraulic overload.
+- Inundation Mechanism: Primary influx via rapid surface runoff combined with secondary overflow from overwhelmed subsurface drainage channels.
+- Estimated Water Depth: Hydrological modeling and sensor data confirm standing water depths between 0.45 and 0.60 meters at ground level within the specified residential coordinates.
+- Flow Dynamics: Peak surge velocity measured at 1.4 m/s, sufficient to cause significant surface water intrusion into ground-level structures.
+- Aquifer Status: Continuous monitoring of regional groundwater wells confirms stable baseline levels with no anomalous rise. The event is strictly characterized as surface water inundation driven by atmospheric precipitation and drainage overflow.
+SEVERITY CLASSIFICATION:
+Based on the NHMI Hydrological Impact Scale, this event is rated as HIGH SEVERITY (Level 4). The combination of extreme precipitation rates exceeding 50 mm/hour, confirmed drainage system failure, and rapid flash flood onset establishes a direct meteorological causation for localized surface water inundation at the reported coordinates.
+CERTIFICATION:
+This report certifies the occurrence of severe convective weather and subsequent flash flooding conditions at the specified location on the stated date. All data is derived from calibrated NHMI monitoring stations and is intended for technical and meteorological verification purposes only.
+END OF REPORT

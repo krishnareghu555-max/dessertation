@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-08-30 | Event Date: 2026-08-30
+Location: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Monitoring Station: SYN-STN-07-55
+Severity Classification: Severe Convective Storm (Category 3) with High Electrical Activity.
+Meteorological Summary: Automated monitoring systems recorded a severe summer thunderstorm event characterized by intense convective instability. Peak wind gusts reached 95 km/h between 15:30 and 16:45 local time. Hourly precipitation totaled 28 mm. Lightning detection networks registered a density of 45 cloud-to-ground strikes per square kilometer within a 5-kilometer radius of the reported coordinates. Barometric pressure exhibited a rapid fall of 4 hPa in 15 minutes, confirming strong updraft dynamics.
+Technical Assessment: Observed parameters indicate extreme localized electrical activity. The recorded strike density and convective intensity are meteorologically consistent with the generation of high-magnitude transient electromagnetic pulses in the immediate vicinity.
+END OF REPORT

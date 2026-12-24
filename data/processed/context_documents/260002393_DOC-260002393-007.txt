@@ -1,0 +1,17 @@
+Invoice No. F260002393
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Asphalt roofing sheeting (Outbuilding): Replacement item value  ... €4,000.00
+  - Timber load-bearing wall stud (Outbuilding): Material €858.10, Labor €1,856.00, Disposal €905.62  ... €3,619.72
+  - Cement-rendered masonry block (Outbuilding): Material €1,165.17, Labor €2,143.31, Disposal €411.16  ... €3,719.64
+  - Treated pine floor joist (Outbuilding): Material €1,778.27, Labor €2,540.17, Disposal €681.56  ... €5,000.00
+  - Galvanized steel guttering run (Outbuilding): Material €1,264.20, Labor €1,948.60, Disposal €787.20  ... €4,000.00
+
+Subtotal: €20,339.36
+VAT 20%: €4,067.87
+Total: €24,407.23

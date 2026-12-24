@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002900
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Porcelain stoneware floor tiling in utility room (House): Repair: materials €4,145.95, labor €6,644.27, disposal €709.78  --> €11,500.00
+  * Internal PVC waste drainage pipeline segment (House): Replacement item value  --> €7,520.00
+  * Moisture-resistant gypsum wallboard panels (House): Repair: materials €397.81, labor €791.78, disposal €190.41  --> €1,380.00
+  * Structural timber subfloor joists (House): Repair: materials €1,798.47, labor €3,889.74, disposal €1,811.79  --> €7,500.00
+
+Assessed total: €27,900.00
+VAT 20%: €5,580.00
+Total assessed: €33,480.00

@@ -1,0 +1,16 @@
+Invoice No. F260002543
+Supplier: SYN-Contractor-57088
+Address: 145 SYN-Street-57088, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 87 057087
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Braided cotton bath mat (Household contents): Replacement item value  ... €78.23
+  - Solid wood kitchen step stool (Household contents): Material €595.38, Labor €160.77, Disposal €43.85  ... €800.00
+  - Woven wicker laundry basket (Household contents): Material €138.26, Labor €32.92, Disposal €28.82  ... €200.00
+  - Packaged linen tea towels (Household contents): Material €72.38, Labor €17.42, Disposal €10.20  ... €100.00
+
+Subtotal: €1,178.23
+VAT 20%: €235.65
+Total: €1,413.88

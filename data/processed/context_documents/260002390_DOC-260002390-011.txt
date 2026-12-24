@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002390
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,453.41, labor €319.44, disposal €207.85  --> €1,980.70
+  * Samsung QN90B 65-inch Class Neo QLED 4K Smart Television (Model: QA65QN90BATXXH) (Electronic devices): Replacement item value  --> €2,811.81
+  * Apple MacBook Pro 14-inch Laptop (Model: MRX13LL/A, M2 Pro Chip) (Electronic devices): Replacement item value  --> €2,329.32
+  * Sony PlayStation 5 Standard Edition Console (Model: CFI-1215B01) (Electronic devices): Repair: materials €450.07, labor €111.24, disposal €21.36  --> €582.67
+  * TP-Link Archer AX73 Wi-Fi 6 Wireless Router (Model: V3.0) (Electronic devices): Repair: materials €504.01, labor €92.29, disposal €62.03  --> €658.33
+
+Assessed total: €8,362.83
+VAT 20%: €1,672.57
+Total assessed: €10,035.40

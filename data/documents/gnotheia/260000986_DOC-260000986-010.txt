@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000986
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Bathroom Ceramic Tile Flooring (Flat): Repair: materials €1,219.69, labor €2,930.78, disposal €349.53  --> €4,500.00
+  * Kitchen Vinyl Composite Flooring (Flat): Replacement item value  --> €13,950.00
+  * Internal PVC Soil Stack Pipe Section (Flat): Replacement item value  --> €250.00
+  * Hallway Plaster Wall Finish (Flat): Repair: materials €1,295.28, labor €3,118.49, disposal €1,046.23  --> €5,460.00
+  * Cast Iron Bathtub Surround Panel (Flat): Repair: materials €384.40, labor €753.01, disposal €262.59  --> €1,400.00
+
+Assessed total: €25,560.00
+VAT 20%: €5,112.00
+Total assessed: €30,672.00

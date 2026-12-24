@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001160
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Painted wood baseboard along hallway (Flat): Repair: materials €1,518.55, labor €2,020.39, disposal €961.06  --> €4,500.00
+  * Internal drywall partition facing elevator shaft (Flat): Repair: materials €1,350.60, labor €2,675.19, disposal €474.21  --> €4,500.00
+  * Laminate flooring section near hallway entrance (Flat): Repair: materials €1,467.96, labor €2,269.68, disposal €747.21  --> €4,484.85
+  * Lower interior wall paint and plaster finish (Flat): Repair: materials €1,791.76, labor €3,455.27, disposal €572.97  --> €5,820.00
+
+Assessed total: €19,304.85
+VAT 20%: €3,860.97
+Total assessed: €23,165.82

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001030
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Glazed ceramic tile flooring assembly (House): Repair: materials €2,438.31, labor €3,721.00, disposal €1,760.69  --> €7,920.00
+  * Cast iron main soil stack pipe section (House): Repair: materials €115.22, labor €180.09, disposal €54.69  --> €350.00
+  * Water-resistant gypsum plasterboard wall finish (House): Repair: materials €2,963.98, labor €4,319.67, disposal €1,316.35  --> €8,600.00
+  * Structural sub-floor plywood paneling (House): Repair: materials €1,755.34, labor €3,111.56, disposal €710.34  --> €5,577.24
+  * Vitreous china sanitary waste fitting connection (House): Repair: materials €250.65, labor €427.28, disposal €72.07  --> €750.00
+
+Assessed total: €23,197.24
+VAT 20%: €4,639.45
+Total assessed: €27,836.69

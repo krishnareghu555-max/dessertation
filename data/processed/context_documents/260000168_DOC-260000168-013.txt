@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000168
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Main Electrical Distribution Board Assembly (House): Replacement item value  --> €1,485.00
+  * Primary Copper Service Entrance Cable (House): Repair: materials €1,523.18, labor €4,812.57, disposal €1,164.25  --> €7,500.00
+  * Fixed Internal Wiring Conduit System (Kitchen Circuit) (House): Replacement item value  --> €728.00
+  * Hardwired Wall Outlet Receptacle Units (Set of 5) (House): Replacement item value  --> €110.00
+  * Ground Fault Protection Relay Module (House): Replacement item value  --> €6,960.00
+
+Assessed total: €16,783.00
+VAT 20%: €3,356.60
+Total assessed: €20,139.60

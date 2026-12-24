@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0506-HL-089
+DATE OF ISSUE: 2026-05-06
+REPORTING AUTHORITY: Central Meteorological Observatory, SYN-City-05 Regional Division
+1. EVENT OVERVIEW AND LOCATION PARAMETERS
+This report documents the meteorological conditions associated with a severe convective hailstorm event recorded on 2026-05-06. The primary observation zone corresponds to the geographic coordinates encompassing 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country. Data collection was conducted via the fixed synoptic station network (Station ID: SYN-WS-05-CENTRAL) supplemented by dual-polarization weather radar (Radar Node: SYN-RAD-04) and automated surface observing systems (ASOS).
+2. ATMOSPHERIC CONDITIONS AND STORM DYNAMICS
+Prior to event onset, the regional atmosphere exhibited high instability indices. Surface-based Convective Available Potential Energy (CAPE) reached 1,850 J/kg, with a lifted index of -9.5, indicating a highly favorable environment for strong thunderstorm development. Vertical wind shear between 0-6 km altitude was measured at 28 m/s, supporting organized supercell structure.
+The convective system initiated over the western quadrant of SYN-City-05 at approximately 13:15 local time. Radar reflectivity values (Z) rapidly intensified, peaking at 72 dBZ within the core updraft region. This reflectivity signature is consistent with heavy precipitation and large hydrometeors. The storm exhibited a classic hook echo morphology, confirming mesocyclone rotation with a maximum estimated rotation rate of 0.012 s^-1.
+3. PRIMARY METEOROLOGICAL MEASUREMENTS
+At the time of peak intensity (14:08 local time), the following parameters were recorded at the primary monitoring station and validated by mobile mesonet unit M-03:
+- Wind Velocity: Sustained winds of 42 km/h with gusts reaching 61 km/h. Instantaneous peak gust recorded at 64 km/h.
+- Precipitation Intensity: Convective rainfall rate of 85 mm/hour over a 15-minute interval. Total accumulated precipitation at the site: 48 mm.
+- Hail Characteristics: Maximum hailstone diameter recorded: 36 mm. Hail fall density classified as "Heavy" (NHMI Hail Index > 4.5). Impact energy calculations indicate significant kinetic energy transfer upon surface contact.
+- Temperature: Rapid thermodynamic shift from 24.5°C to 15.2°C within 22 minutes due to evaporative cooling and downdraft outflow.
+- Atmospheric Pressure: Sharp pressure tendency observed, with a drop of 5.2 hPa in 15 minutes preceding the peak wind gusts.
+4. SEVERITY CLASSIFICATION AND OFFICIAL DESIGNATION
+Based on the integrated analysis of wind gusts, hail diameter, and radar reflectivity, this event has been officially classified under the NHMI Severe Weather Scale (NHSWS) as Level 4: Major Convective Hazard. The spatial extent of the hail core covered an elliptical area of approximately 1.8 km by 0.6 km, directly intersecting the reported location coordinates.
+5. CONCLUSION
+The meteorological data confirms that on 2026-05-06, between 13:45 and 14:30 local time, the specified location experienced a severe localized hailstorm accompanied by damaging wind gusts. The recorded parameters exceed the national threshold for severe convective weather events. These atmospheric conditions are consistent with the potential for significant surface impact and structural stress on exposed objects within the affected zone.
+END OF REPORT
+AUTHORIZED SIGNATURE: Dr. E. Varga, Chief Meteorologist, NHMI SYN-City-05 Division

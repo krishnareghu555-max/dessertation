@@ -1,0 +1,17 @@
+Invoice No. F260002075
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Tufted velvet accent armchair (Household contents): Material €1,125.73, Labor €463.68, Disposal €337.82  ... €1,927.23
+  - Wool blend hallway runner carpet (Household contents): Material €1,560.76, Labor €322.52, Disposal €372.00  ... €2,255.28
+  - Solid oak freestanding sideboard (Household contents): Material €1,277.31, Labor €359.91, Disposal €154.52  ... €1,791.74
+  - Egyptian cotton king-size bedding set (Household contents): Replacement item value  ... €733.18
+  - Hardbound literature book collection (Household contents): Material €108.41, Labor €33.39, Disposal €7.07  ... €148.87
+
+Subtotal: €6,856.30
+VAT 20%: €1,371.26
+Total: €8,227.56

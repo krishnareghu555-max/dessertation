@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000510
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Reinforced Concrete Basement Exterior Wall (House): Repair: materials €3,444.87, labor €5,305.56, disposal €749.57  --> €9,500.00
+  * Solid Oak Engineered Hardwood Flooring (House): Replacement item value  --> €7,440.00
+  * Interior Plasterboard Partition Wall (House): Repair: materials €3,450.36, labor €5,476.75, disposal €972.89  --> €9,900.00
+  * Timber Subfloor Joists (House): Repair: materials €1,538.72, labor €4,669.35, disposal €991.93  --> €7,200.00
+  * External Cement Render Finish (House): Repair: materials €2,433.59, labor €4,717.16, disposal €349.25  --> €7,500.00
+
+Assessed total: €41,540.00
+VAT 20%: €8,308.00
+Total assessed: €49,848.00

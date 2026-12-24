@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001716
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Southern load-bearing brick wall (House): Repair: materials €3,451.54, labor €5,577.76, disposal €470.70  --> €9,500.00
+  * Ground-floor UPVC patio door assembly (House): Replacement item value  --> €1,400.00
+  * Asphalt composite roof shingles (House): Repair: materials €4,758.29, labor €7,136.79, disposal €1,549.39  --> €13,444.47
+  * Steel-reinforced main entry door frame (House): Repair: materials €364.57, labor €822.49, disposal €222.94  --> €1,410.00
+
+Assessed total: €25,754.47
+VAT 20%: €5,150.89
+Total assessed: €30,905.36

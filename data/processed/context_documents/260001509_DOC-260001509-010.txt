@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001509
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Solid pine shelving unit with open compartments (Household contents): Repair: materials €579.87, labor €86.84, disposal €161.03  --> €827.74
+  * Woven natural fiber area rug (Household contents): Replacement item value  --> €381.50
+  * Stack of hardcover literary volumes (Household contents): Replacement item value  --> €2,111.37
+  * Ceramic decorative urns (Household contents): Repair: materials €896.09, labor €342.47, disposal €26.39  --> €1,264.95
+  * Rolled linen drapery panels (Household contents): Repair: materials €1,415.29, labor €546.80, disposal €72.44  --> €2,034.53
+
+Assessed total: €6,620.09
+VAT 20%: €1,324.02
+Total assessed: €7,944.11

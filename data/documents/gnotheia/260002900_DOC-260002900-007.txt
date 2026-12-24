@@ -1,0 +1,16 @@
+Invoice No. F260002900
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Porcelain stoneware floor tiling in utility room (House): Material €4,273.17, Labor €6,898.13, Disposal €828.70  ... €12,000.00
+  - Internal PVC waste drainage pipeline segment (House): Replacement item value  ... €8,000.00
+  - Moisture-resistant gypsum wallboard panels (House): Material €447.77, Labor €869.83, Disposal €182.40  ... €1,500.00
+  - Structural timber subfloor joists (House): Material €2,181.63, Labor €4,315.76, Disposal €1,502.61  ... €8,000.00
+
+Subtotal: €29,500.00
+VAT 20%: €5,900.00
+Total: €35,400.00

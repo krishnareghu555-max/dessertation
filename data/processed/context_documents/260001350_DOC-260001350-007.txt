@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-08-16-SYN03-SEV
+DATE OF ISSUE: 2026-08-16
+LOCATION: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+MONITORING STATION ID: SYN-03-PRIMARY
+REPORT SUMMARY:
+On August 16, 2026, during the late afternoon period, the National Hydrometeorological Institute recorded a severe convective weather event affecting the specified coordinates. Atmospheric monitoring at Station SYN-03-PRIMARY documented a rapidly intensifying thunderstorm cell characterized by high convective available potential energy (CAPE) exceeding 2,800 J/kg and significant atmospheric instability.
+METEOROLOGICAL MEASUREMENTS:
+- Peak Wind Gust: 118 km/h (Northwest quadrant)
+- Sustained Wind Speed: 72 km/h (Duration: 42 minutes)
+- Precipitation Intensity: 44 mm/hour (Peak rate)
+- Total Accumulation: 68 mm over a 90-minute interval
+- Barometric Pressure Drop: 4.2 hPa within 15 minutes
+- Visibility: Reduced to < 200 meters during peak intensity
+EVENT CLASSIFICATION & ASSESSMENT:
+The recorded parameters correspond to a Severe Thunderstorm classification (Level 3) according to national meteorological standards. The peak wind gust velocity of 118 km/h significantly exceeds the regional threshold for vegetation displacement and structural wind loading. Under these conditions, the aerodynamic forces acting upon mature trees and exposed vegetation were sufficient to induce root failure or trunk fracture, resulting in a high probability of falling object hazards.
+The rapid barometric decline and intense precipitation further contributed to saturated soil conditions, reducing root anchorage stability. This technical assessment confirms that the prevailing meteorological environment was capable of generating the reported falling tree incident and associated impact forces at the designated location. This report is limited strictly to the verification of atmospheric conditions, wind dynamics, and precipitation data relevant to the event timeline. No non-meteorological infrastructure impacts or secondary effects are within the scope of this technical evaluation.
+SEVERITY CLASSIFICATION: SEVERE (CONVECTIVE WIND HAZARD)
+AUTHORIZED BY: Chief Meteorologist, NHMI Regional Division
+END OF REPORT

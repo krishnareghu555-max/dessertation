@@ -1,0 +1,18 @@
+Invoice No. F260001850
+Supplier: SYN-Contractor-99310
+Address: 409 SYN-Street-99310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 099309
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Grey linen-upholstered three-seater sofa (Household contents): Material €2,478.56, Labor €614.67, Disposal €601.91  ... €3,695.14
+  - Solid oak rectangular dining table (Household contents): Material €1,313.98, Labor €285.23, Disposal €228.58  ... €1,827.79
+  - Double bed frame with memory foam mattress (Household contents): Replacement item value  ... €2,405.68
+  - Wool-blend patterned hallway runner rug (Household contents): Material €222.23, Labor €80.48, Disposal €47.29  ... €350.00
+  - Cotton sateen double duvet cover set (Household contents): Material €551.07, Labor €199.63, Disposal €38.35  ... €789.05
+  - Open-back pine wood bookshelf unit (Household contents): Material €1,037.89, Labor €230.08, Disposal €151.88  ... €1,419.85
+
+Subtotal: €10,487.51
+VAT 20%: €2,097.50
+Total: €12,585.01

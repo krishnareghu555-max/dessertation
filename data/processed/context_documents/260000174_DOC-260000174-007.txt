@@ -1,0 +1,16 @@
+Invoice No. F260000174
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Hand-stitched brown leather three-seater sofa (Household contents): Replacement item value  ... €3,700.18
+  - Solid oak eight-drawer wardrobe (Household contents): Replacement item value  ... €2,472.87
+  - Wool-blend geometric-pattern area rug (Household contents): Replacement item value  ... €350.00
+  - Brass-finished freestanding coat rack (Household contents): Replacement item value  ... €250.00
+
+Subtotal: €6,773.05
+VAT 20%: €1,354.61
+Total: €8,127.66

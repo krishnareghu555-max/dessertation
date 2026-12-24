@@ -1,0 +1,16 @@
+Invoice No. F260000935
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Upholstered fabric armchair (Household contents): Replacement item value  ... €1,995.78
+  - Solid wood shelving unit (Household contents): Material €542.75, Labor €178.96, Disposal €35.70  ... €757.41
+  - Woven cotton area rug (Household contents): Material €266.53, Labor €62.75, Disposal €20.72  ... €350.00
+  - Cardboard archival storage boxes (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €3,253.19
+VAT 20%: €650.64
+Total: €3,903.83

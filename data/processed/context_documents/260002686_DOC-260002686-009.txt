@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI-REP-2026-0807-SYN09
+DATE OF ISSUE: 2026-08-07
+EVENT LOCALIZATION: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-AUTO-STN-SYN09-04
+EVENT CLASSIFICATION: Severe Localized Convective Thunderstorm with Torrential Precipitation
+METEOROLOGICAL SUMMARY:
+On 7 August 2026, between 14:30 and 17:45 Local Standard Time (LST), a rapidly intensifying mesoscale convective system impacted the SYN-City-09 metropolitan zone. Synoptic analysis indicates a stationary frontal boundary interacting with elevated low-level moisture advection, creating highly unstable atmospheric conditions. The resulting convective available potential energy (CAPE) exceeded 2,400 J/kg, facilitating the development of a compact, high-intensity thunderstorm cell. Dual-polarization radar data from the regional network corroborated ground-based observations, identifying a concentrated precipitation core with reflectivity values exceeding 55 dBZ moving southeastward at approximately 18 km/h.
+QUANTITATIVE MEASUREMENTS:
+Automated gauging at Station NHMI-AUTO-STN-SYN09-04, situated within a 1.2 km radius of the event location, recorded the following validated parameters during the active event window:
+- Maximum 1-Hour Precipitation Accumulation: 49.8 mm
+- Peak 10-Minute Rainfall Intensity: 31.2 mm/hour
+- Total Event Accumulation (14:00–19:00 LST): 94.3 mm
+- Daily Total Precipitation: 98.7 mm
+- Maximum Sustained Wind Speed: 42 km/h
+- Maximum Wind Gust: 76 km/h (Direction: 225°)
+- Minimum Surface Atmospheric Pressure: 997.8 hPa
+- Maximum Ambient Air Temperature: 29.8°C
+HYDROLOGICAL ASSESSMENT:
+The recorded precipitation intensity significantly exceeded the standard urban drainage design threshold for the locality by a factor of approximately 2.6. The rapid accumulation rate generated immediate surface runoff and temporary ponding across the catchment area. This transient hydrological load resulted in elevated external water levels and increased hydrostatic pressure against vertical building surfaces. The physical dynamics observed are consistent with envelope-driven water ingress pathways, where external precipitation forces overcome the resistance of perimeter sealing systems and drainage components.
+SEVERITY CLASSIFICATION:
+Based on the NHMI Convective Hazard Index (CHI), this event is classified as CHI-4 (Extreme Localized Impact). The atmospheric record indicates that the structural loading from atmospheric precipitation is attributable to a singular convective event. No secondary fluvial flooding, groundwater rise, or prolonged saturation mechanisms were detected within the immediate vicinity during the observation period.
+CONCLUSION:
+The documented meteorological and hydrological parameters substantiate the occurrence of a severe thunderstorm characterized by torrential rainfall at the specified coordinates on the stated date. The intensity, duration, and spatial concentration of the precipitation are physically consistent with conditions capable of inducing rapid water ingress through building envelope vulnerabilities. This report reflects solely the technical observations of the National Hydrometeorological Institute.

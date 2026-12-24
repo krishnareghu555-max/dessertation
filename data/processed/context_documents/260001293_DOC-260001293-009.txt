@@ -1,0 +1,15 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0703-SYN06
+Date: 2026-07-03
+Station ID: SYN-SYN-CITY-06 (Code: 680106)
+Location: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with Macro-Hail
+Meteorological Measurements:
+- Maximum Hailstone Diameter: 45 mm
+- Peak Wind Gust: 88 km/h
+- Hourly Precipitation Accumulation: 32 mm
+- Barometric Pressure Drop: 12 hPa (rapid onset)
+Severity Assessment: Category 4 (High Kinetic Impact)
+Summary: Automated weather stations and radar reflectivity data confirm a severe afternoon thunderstorm at the specified coordinates. The event produced large hailstones exceeding 40 mm in diameter and strong convective winds. These parameters constitute a high-energy meteorological anomaly capable of significant localized physical impact.
+End of Report.

@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-25
+- Policy ID: PZ-PBI-000000026
+- Claim ID: 260002125
+- Date of loss: 2026-07-21
+- Date reported: 2026-08-04
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to Flat
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+- Contact phone: SYN-Phone+884 28 000028
+- Contact IBAN: VLT00 0000 0000 0000 0000 29
+Damaged items
+- Main Electrical Distribution Panel (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Fixed Two-Core Copper Wiring Run (Flat / Overvoltage): REPAIR  Estimated cost: €650
+- Built-In Double Socket Outlet Assembly (Flat / Overvoltage): REPLACEMENT  Estimated cost: €90
+- Residual Current Circuit Breaker Module (Flat / Overvoltage): REPLACEMENT  Estimated cost: €3400
+- Fixed Ceiling Rose Junction Box (Flat / Overvoltage): REPAIR  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+On the evening of Tuesday, July 21, 2026, lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously at my residence, 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country. The resulting overvoltage damaged fixed building components. The main electrical distribution panel and residual current circuit breaker module in the utility cupboard were destroyed. Fixed two-core copper wiring in the living room wall melted, and the built-in double socket outlet assembly in the kitchen short-circuited. A fixed ceiling rose junction box in the hallway was also burnt. I immediately disconnected the affected equipment from power. As the legal owner, I confirm this property is used for residential purposes with no material increase in risk or change of use.

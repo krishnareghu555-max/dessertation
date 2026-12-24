@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000239
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Bathroom Ceramic Floor Tiling System (Flat): Repair: materials €2,066.38, labor €4,186.67, disposal €1,186.95  --> €7,440.00
+  * PVC Shower Waste Drainage Assembly (Flat): Replacement item value  --> €1,100.00
+  * Moisture-Resistant Wall Plasterboard Panels (Flat): Repair: materials €376.18, labor €654.64, disposal €259.18  --> €1,290.00
+  * Painted Timber Door Frame Surround (Flat): Repair: materials €196.51, labor €399.08, disposal €154.41  --> €750.00
+
+Assessed total: €10,580.00
+VAT 20%: €2,116.00
+Total assessed: €12,696.00

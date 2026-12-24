@@ -1,0 +1,18 @@
+Invoice No. F260002912
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid oak dining table with six chairs (Household contents): Replacement item value  ... €2,891.67
+  - Heavy wool area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered fabric armchair (Household contents): Material €1,487.13, Labor €362.11, Disposal €146.54  ... €1,995.78
+  - Set of ceramic decorative vases (Household contents): Replacement item value  ... €6,358.40
+  - Cotton linen curtains (Household contents): Material €257.68, Labor €72.58, Disposal €19.74  ... €350.00
+  - Debris removal expenses (Debris removal expenses): Service: Material €126.91, Labor €256.26, Disposal €102.96  ... €486.13
+
+Subtotal: €12,431.98
+VAT 20%: €2,486.40
+Total: €14,918.38

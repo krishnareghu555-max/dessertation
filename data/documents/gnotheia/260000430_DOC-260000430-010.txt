@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000430
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €844.78, labor €153.91, disposal €117.88  --> €1,116.57
+  * Samsung QN55Q80B 55-inch Neo QLED TV (Electronic devices): Replacement item value  --> €1,622.22
+  * Sony PlayStation 5 Disc Edition Console (Electronic devices): Replacement item value  --> €645.72
+  * LG 27GP850-B 27-inch Nano IPS Gaming Monitor (Electronic devices): Repair: materials €710.28, labor €138.21, disposal €42.99  --> €891.48
+  * Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Replacement item value  --> €538.04
+  * Apple Watch Series 8 GPS 45mm Aluminum Silver Sport Band (Electronic devices): Repair: materials €844.86, labor €286.05, disposal €94.45  --> €1,225.36
+
+Assessed total: €6,039.39
+VAT 20%: €1,207.88
+Total assessed: €7,247.27

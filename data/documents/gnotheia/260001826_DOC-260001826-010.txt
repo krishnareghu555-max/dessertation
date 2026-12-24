@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001826
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Household contents - Basement personal storage (Household contents): Replacement item value  --> €1,707.15
+  * Household contents - Carpeting and rugs (Household contents): Repair: materials €250.92, labor €95.64, disposal €41.94  --> €388.50
+  * Household contents - Upholstered furniture (Household contents): Repair: materials €1,333.88, labor €303.32, disposal €142.68  --> €1,779.88
+  * Household contents - Textiles and linen (Household contents): Repair: materials €534.12, labor €214.77, disposal €27.11  --> €776.00
+  * Household contents - Decorative items (Household contents): Repair: materials €459.76, labor €168.62, disposal €67.68  --> €696.06
+
+Assessed total: €5,347.59
+VAT 20%: €1,069.52
+Total assessed: €6,417.11

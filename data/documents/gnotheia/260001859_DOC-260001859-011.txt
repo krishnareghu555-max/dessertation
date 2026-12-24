@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001859
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Clay pantile roofing assembly – rear southern slope (House): Replacement item value  --> €7,500.00
+  * Load-bearing red brick exterior wall section – upper rear elevation (House): Repair: materials €2,710.66, labor €6,149.39, disposal €1,039.95  --> €9,900.00
+  * Timber king post roof truss structure – rear attic void (House): Repair: materials €6,233.93, labor €9,209.36, disposal €2,726.06  --> €18,169.35
+  * Gypsum plasterboard ceiling partition panel – master bedroom (House): Repair: materials €425.92, labor €774.62, disposal €89.46  --> €1,290.00
+  * Double-glazed uPVC casement window unit – rear first-floor facade (House): Repair: materials €607.85, labor €1,199.71, disposal €92.44  --> €1,900.00
+  * Galvanised steel rainwater downpipe channel – rear external wall (House): Repair: materials €3,406.71, labor €5,950.24, disposal €143.05  --> €9,500.00
+
+Assessed total: €48,259.35
+VAT 20%: €9,651.87
+Total assessed: €57,911.22

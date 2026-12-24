@@ -1,0 +1,17 @@
+Invoice No. F260001678
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - ASUS RT-AX88U Pro Wi-Fi 6 Router (Electronic devices): Replacement item value  ... €583.18
+  - Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Replacement item value  ... €1,994.35
+  - Samsung QN90B 65-inch Neo QLED Television (Electronic devices): Material €2,601.13, Labor €225.63, Disposal €173.24  ... €3,000.00
+  - Miele Complete C3 Cat&Dog Vacuum (Electronic devices): Replacement item value  ... €795.84
+  - iQ700 HM874G00C Microwave Oven (Household contents): Material €1,480.80, Labor €272.39, Disposal €176.26  ... €1,929.45
+
+Subtotal: €8,302.82
+VAT 20%: €1,660.56
+Total: €9,963.38

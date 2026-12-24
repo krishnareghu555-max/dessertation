@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-71
+- Policy ID: PZ-PBI-000000072
+- Claim ID: 260000771
+- Date of loss: 2026-07-30
+- Date reported: 2026-07-31
+- Risk: Direct lightning strike
+- Cause of loss: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Loss summary: Damage to House
+- Damage description: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Contact address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+- Contact phone: SYN-Phone+884 74 000074
+- Contact IBAN: VLT00 0000 0000 0000 0000 75
+Damaged items
+- Terracotta Clay Roof Tiles (House / Direct lightning strike): REPLACEMENT  Estimated cost: €17500
+- Softwood Roof Truss Beams (House / Direct lightning strike): REPAIR  Estimated cost: €16500
+- Plasterboard Ceiling Panels (House / Direct lightning strike): REPAIR  Estimated cost: €1100
+- Copper Ridge Flashing (House / Direct lightning strike): REPLACEMENT  Estimated cost: €6500
+- Brick Chimney Masonry (House / Direct lightning strike): REPAIR  Estimated cost: €4600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+On July 30, 2026, a direct lightning strike hit my home at 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country. The strike ignited a fire in the roof structure that spread to the upper floor, shattering terracotta tiles, burning attic softwood beams, melting copper flashing, cracking the exterior brick chimney, and smoke-damaging the master bedroom plasterboard ceiling. I immediately disconnected power, secured the site, and arranged an assessment.
+Declarations: I own this residential property. There has been no material increase in risk, change of use, or unoccupancy. Immediate mitigating action was taken. I allow inspection and have preserved the damaged items for documentation.
+Contact: SYN-Phone+884 74 000074 | IBAN: VLT00 0000 0000 0000 0000 75

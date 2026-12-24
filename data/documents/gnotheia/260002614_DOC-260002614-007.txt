@@ -1,0 +1,17 @@
+Invoice No. F260002614
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Hand-woven wool area rug with traditional medallion pattern (Household contents): Material €215.18, Labor €84.02, Disposal €50.80  ... €350.00
+  - Solid oak rectangular coffee table with natural grain finish (Household contents): Material €1,231.77, Labor €191.96, Disposal €337.62  ... €1,761.35
+  - White-painted wooden five-shelf bookcase with brass trim (Household contents): Material €801.01, Labor €263.72, Disposal €56.84  ... €1,121.57
+  - Premium Egyptian cotton sateen bedding set (Household contents): Material €431.73, Labor €65.69, Disposal €46.62  ... €544.04
+  - Leather-bound archival storage boxes containing family photographs (Household contents): Material €95.39, Labor €36.30, Disposal €18.31  ... €150.00
+
+Subtotal: €3,926.96
+VAT 20%: €785.39
+Total: €4,712.35

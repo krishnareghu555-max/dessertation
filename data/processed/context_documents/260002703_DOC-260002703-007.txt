@@ -1,0 +1,17 @@
+Invoice No. F260002703
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Solid oak dining table (Household contents): Material €2,213.66, Labor €341.87, Disposal €427.24  ... €2,982.77
+  - Beige linen curtains (Household contents): Material €231.20, Labor €92.40, Disposal €26.40  ... €350.00
+  - Wool hallway runner (Household contents): Replacement item value  ... €1,956.53
+  - Leather upholstered armchair (Household contents): Material €1,413.17, Labor €414.57, Disposal €108.52  ... €1,936.26
+  - Pine wooden bookcase (Household contents): Material €1,069.33, Labor €214.78, Disposal €79.82  ... €1,363.93
+
+Subtotal: €8,589.49
+VAT 20%: €1,717.90
+Total: €10,307.39

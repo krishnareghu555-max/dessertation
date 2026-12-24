@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-26
+- Policy ID: PZ-PBI-000000027
+- Claim ID: 260002726
+- Date of loss: 2026-08-23
+- Date reported: 2026-08-30
+- Risk: Direct lightning strike
+- Cause of loss: Lightning struck the chimney causing a fire that spread to adjacent rooms
+- Loss summary: Damage to House
+- Damage description: Lightning struck the chimney causing a fire that spread to adjacent rooms
+- Contact address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+- Contact phone: SYN-Phone+884 29 000029
+- Contact IBAN: VLT00 0000 0000 0000 0000 30
+Damaged items
+- External Chimney Brickwork Stack (House / Direct lightning strike): REPLACEMENT  Estimated cost: €6000
+- Internal Clay Flue Liner (House / Direct lightning strike): REPAIR  Estimated cost: €5000
+- Roof Covering Slate Tiles (House / Direct lightning strike): REPAIR  Estimated cost: €20000
+- Timber Ceiling Joists (House / Direct lightning strike): REPAIR  Estimated cost: €11000
+- Upper Floor Partition Wall Plaster (House / Direct lightning strike): REPAIR  Estimated cost: €2000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+On August 23, 2026, during a severe summer thunderstorm, lightning struck my chimney at 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country, causing a fire that spread to adjacent rooms. The external brickwork stack was shattered, the internal clay flue liner cracked, and slate roof tiles burned. Charred timber ceiling joists in the attic and heat-damaged plaster on the master bedroom partition wall also resulted from the blaze. The property was occupied, and I immediately disconnected power, secured the site, and arranged a professional assessment.
+Declarations:
+I confirm the building is owned by me and used solely for residential purposes. There has been no material increase in risk, change of use, or long-term vacancy. Immediate mitigating actions were taken to prevent further damage. I allow inspection and have preserved damaged items for documentation.

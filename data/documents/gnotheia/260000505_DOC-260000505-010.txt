@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000505
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Gypsum plasterboard partition wall (House): Repair: materials €3,275.29, labor €5,333.08, disposal €891.63  --> €9,500.00
+  * Engineered timber flooring boards (House): Repair: materials €2,433.31, labor €3,457.16, disposal €1,709.53  --> €7,600.00
+  * Solid oak interior door frame (House): Repair: materials €464.99, labor €694.76, disposal €190.25  --> €1,350.00
+  * Plaster ceiling cornice molding (House): Replacement item value  --> €9,500.00
+  * Load-bearing masonry wall section (House): Repair: materials €2,181.00, labor €6,658.84, disposal €960.16  --> €9,800.00
+
+Assessed total: €37,750.00
+VAT 20%: €7,550.00
+Total assessed: €45,300.00

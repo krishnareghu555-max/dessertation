@@ -1,0 +1,17 @@
+Invoice No. F260002173
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-07-17
+Due Date: 2026-07-31
+
+Items:
+  - Solid oak executive writing desk (Household contents): Material €957.52, Labor €350.88, Disposal €59.98  ... €1,368.38
+  - Hand-blown ceramic floor vase (Household contents): Replacement item value  ... €7,655.87
+  - Wool blend area rug (Household contents): Material €201.90, Labor €88.19, Disposal €59.91  ... €350.00
+  - Wooden bookshelf unit (Household contents): Material €972.61, Labor €294.51, Disposal €206.89  ... €1,474.01
+  - Glass-fronted display cabinet (Household contents): Material €70.51, Labor €21.49, Disposal €8.00  ... €100.00
+
+Subtotal: €10,948.26
+VAT 20%: €2,189.65
+Total: €13,137.91

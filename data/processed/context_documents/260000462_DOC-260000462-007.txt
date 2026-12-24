@@ -1,0 +1,18 @@
+Invoice No. F260000462
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Solid wood composite security front door (Flat): Replacement item value  ... €800.00
+  - Reinforced uPVC door frame (Flat): Replacement item value  ... €800.00
+  - Stainless steel door handle set (Flat): Replacement item value  ... €800.00
+  - Heavy-duty stainless steel door hinges (Flat): Replacement item value  ... €800.00
+  - Thermal weather-sealing gasket strip (Flat): Replacement item value  ... €5,000.00
+  - Steel letterbox flap assembly (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €13,200.00
+VAT 20%: €2,640.00
+Total: €15,840.00

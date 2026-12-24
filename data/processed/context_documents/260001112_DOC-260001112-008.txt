@@ -1,0 +1,31 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-73383
+Inspection Date: 2026-07-17
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+SUBJECT: Physical Assessment of Damage Following Overvoltage Event
+EXECUTIVE SUMMARY:
+This report documents the physical condition of the residential property located at 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country. The inspection was conducted on 2026-07-17 to assess damage resulting from the incident reported on 2026-07-09. The property is confirmed as an occupied residential dwelling. The investigation focuses on the fixed building infrastructure and electrical systems.
+CAUSE OF LOSS ANALYSIS:
+Based on the physical evidence observed, the damage is consistent with a high-voltage surge entering the property via the utility grid. The cause of loss is identified as a nearby lightning strike damaged the main electrical entrance panel and distribution board. This event occurred during a severe summer thunderstorm.
+DETAILED DAMAGE ASSESSMENT:
+1. External Service Cutout Box:
+Location: Exterior Front Wall.
+Observation: This unit serves as the primary interface for incoming power. The protective polycarbonate cover is completely shattered, with fragments scattered on the ground below. The internal terminal connections exhibit heavy charring and melting. The metal casing shows signs of thermal discoloration.
+Condition: Heavily Damaged.
+2. Main Electrical Distribution Board:
+Location: Hallway Utility Cupboard.
+Observation: The cupboard door was found open during inspection. While the external steel enclosure of the board remains intact, the internal components are severely compromised. The busbars and fuse slots are fused together into a solid mass due to extreme thermal stress. There is a distinct odor of burnt insulation.
+Condition: Destroyed.
+3. Fixed Internal Ring Circuit Wiring:
+Location: Living Room Walls.
+Observation: The fixed copper cabling installed behind the plasterwork in the living area has failed. In sections where the wiring is accessible or where plaster has cracked due to heat, the insulation layers are stripped away. The conductors are visibly short-circuited and fused, indicating excessive current flow compromised the building's internal wiring network.
+Condition: Destroyed.
+4. Wall-Mounted Double-Gang Socket Outlets:
+Location: Kitchen and Living Room.
+Observation: Fixed building fixtures distributed across the ground floor show clear signs of electrical arcing. The plastic faceplates are blistered, deformed, and discolored. Internal inspection reveals that the contact points are welded shut, rendering the outlets unsafe for use.
+Condition: Moderately Damaged.
+BUILDING STRUCTURE ASSESSMENT:
+The physical shell of the house, including the roof, load-bearing walls, and foundation, remains structurally sound. There is no evidence of fire spreading beyond the electrical components. The damage is isolated to the fixed electrical installation and the immediate building fixtures affected by the surge.
+CONCLUSION:
+The physical evidence confirms the reported incident. The damage is extensive regarding the electrical infrastructure but contained within the building envelope. Photographic documentation has been recorded for all items listed above.
+END OF REPORT

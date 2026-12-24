@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002328
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Kitchen ceiling plasterboard panel (House): Repair: materials €365.27, labor €869.67, disposal €160.06  --> €1,395.00
+  * Internal load-bearing brickwork chimney breast (House): Repair: materials €1,676.76, labor €4,361.71, disposal €1,461.53  --> €7,500.00
+  * Fixed copper electrical cabling run (House): Replacement item value  --> €7,040.00
+  * Solid timber door frame assembly (House): Repair: materials €330.71, labor €783.09, disposal €206.20  --> €1,320.00
+  * Internal drywall partition wall (House): Repair: materials €2,679.14, labor €6,102.25, disposal €718.61  --> €9,500.00
+
+Assessed total: €26,755.00
+VAT 20%: €5,351.00
+Total assessed: €32,106.00

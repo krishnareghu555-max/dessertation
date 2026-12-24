@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001715
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Upper Chimney Stack Masonry (House): Replacement item value  --> €7,500.00
+  * Clay Roof Tiles (House): Replacement item value  --> €19,500.00
+  * Lead Chimney Flashing (House): Repair: materials €3,241.40, labor €3,753.42, disposal €685.18  --> €7,680.00
+  * Internal Gypsum Ceiling Panel (House): Repair: materials €370.54, labor €858.73, disposal €150.73  --> €1,380.00
+  * External Brick Facade (House): Repair: materials €1,819.28, labor €4,784.89, disposal €515.83  --> €7,120.00
+
+Assessed total: €43,180.00
+VAT 20%: €8,636.00
+Total assessed: €51,816.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002785
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Solid oak dining chair (Household contents): Repair: materials €474.64, labor €159.25, disposal €45.70  --> €679.59
+  * Thick woven wool area rug (Household contents): Repair: materials €227.97, labor €60.96, disposal €22.57  --> €311.50
+  * Leather-bound encyclopedia set (Household contents): Repair: materials €107.53, labor €22.88, disposal €9.77  --> €140.18
+  * Cotton linen throw blanket (Household contents): Replacement item value  --> €297.50
+  * Hand-blown glass decorative bowl (Household contents): Repair: materials €62.95, labor €12.75, disposal €12.30  --> €88.00
+
+Assessed total: €1,516.77
+VAT 20%: €303.35
+Total assessed: €1,820.12

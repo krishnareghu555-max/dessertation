@@ -1,0 +1,17 @@
+Invoice No. F260002065
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Fixed tempered glass splashback panel (House): Replacement item value  ... €1,500.00
+  - Stainless steel splashback retaining brackets (House): Material €2,270.32, Labor €4,403.62, Disposal €1,326.06  ... €8,000.00
+  - Painted drywall backing section (House): Material €2,403.98, Labor €4,594.66, Disposal €1,001.36  ... €8,000.00
+  - Timber floor skirting board (House): Material €1,662.13, Labor €3,245.95, Disposal €1,225.06  ... €6,133.14
+  - Silicone adhesive sealing strip (House): Material €2,773.60, Labor €3,549.08, Disposal €1,677.32  ... €8,000.00
+
+Subtotal: €31,633.14
+VAT 20%: €6,326.63
+Total: €37,959.77

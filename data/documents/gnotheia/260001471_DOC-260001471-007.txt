@@ -1,0 +1,17 @@
+Invoice No. F260001471
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Solid oak under-sink storage chest (Household contents): Material €1,320.73, Labor €195.93, Disposal €291.99  ... €1,808.65
+  - Heavy-duty cotton canvas laundry basket (Household contents): Material €145.42, Labor €37.04, Disposal €17.54  ... €200.00
+  - Wooden two-step folding helper stool (Household contents): Replacement item value  ... €781.36
+  - Braided natural jute floor runner (Household contents): Replacement item value  ... €1,930.72
+  - Cardboard carton containing seasonal textile linens (Household contents): Replacement item value  ... €1,913.65
+
+Subtotal: €6,634.38
+VAT 20%: €1,326.88
+Total: €7,961.26

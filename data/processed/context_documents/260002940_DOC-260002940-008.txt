@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-40
+- Policy ID: PZ-PBI-000000041
+- Claim ID: 260002940
+- Date of loss: 2026-08-29
+- Date reported: 2026-08-30
+- Risk: Explosion
+- Cause of loss: Fine wood dust in a basement workshop exploded when power tools were activated
+- Loss summary: Damage to House
+- Damage description: Fine wood dust in a basement workshop exploded when power tools were activated
+- Contact address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+- Contact phone: SYN-Phone+884 43 000043
+- Contact IBAN: VLT00 0000 0000 0000 0000 44
+Damaged items
+- Basement load-bearing masonry wall (House / Explosion): REPAIR  Estimated cost: €5500
+- Reinforced concrete basement floor slab (House / Explosion): REPLACEMENT  Estimated cost: €12500
+- Timber-framed sash window (House / Explosion): REPLACEMENT  Estimated cost: €2500
+- Steel-reinforced internal staircase stringer (House / Explosion): REPLACEMENT  Estimated cost: €8000
+- Roof truss assembly (House / Explosion): REPAIR  Estimated cost: €13000
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+On the afternoon of 29 August 2026 at my home, 43 SYN-Street-43, SYN-City-03, fine wood dust in my basement workshop exploded when power tools were activated. The blast wave heavily damaged the basement load-bearing masonry wall and destroyed the reinforced concrete floor slab. The overpressure shattered a timber-framed sash window in the hallway, sheared the steel-reinforced internal staircase stringer, and warped the roof truss assembly above. I immediately secured the property, moved undamaged belongings, and arranged a professional assessment. As the owner of this residential building, I confirm there have been no material increases in risk and allow full inspection of the damaged areas.

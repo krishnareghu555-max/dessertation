@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002762
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Cast-iron soil stack joint in basement corridor (House): Replacement item value  --> €7,040.00
+  * Plasterboard partition lining behind kitchen sink area (House): Repair: materials €6,249.75, labor €9,961.95, disposal €1,788.30  --> €18,000.00
+  * Timber skirting board run along hallway adjacent to burst pipe (House): Repair: materials €89.89, labor €203.63, disposal €58.48  --> €352.00
+  * Ceramic tile bedding layer on utility room floor (House): Repair: materials €3,180.21, labor €6,166.05, disposal €2,173.74  --> €11,520.00
+  * PVC vent pipe elbow near roof ridge (House): Repair: materials €850.54, labor €1,235.82, disposal €333.51  --> €2,419.87
+
+Assessed total: €39,331.87
+VAT 20%: €7,866.37
+Total assessed: €47,198.24

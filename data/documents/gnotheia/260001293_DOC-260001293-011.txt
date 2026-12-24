@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001293
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-07-13
+
+Damage assessment:
+  * Samsung QN85C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €3,424.27
+  * Apple MacBook Pro 16-inch M3 Max Laptop (Electronic devices): Replacement item value  --> €2,135.00
+  * Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices): Repair: materials €227.85, labor €22.20, disposal €19.95  --> €270.00
+  * LG OLED55A3 55-inch OLED Television (Electronic devices): Repair: materials €1,418.43, labor €197.76, disposal €225.12  --> €1,841.31
+  * Apple Watch Series 9 GPS Cellular 45mm (Electronic devices): Repair: materials €836.87, labor €136.12, disposal €63.69  --> €1,036.68
+
+Assessed total: €8,707.26
+VAT 20%: €1,741.45
+Total assessed: €10,448.71

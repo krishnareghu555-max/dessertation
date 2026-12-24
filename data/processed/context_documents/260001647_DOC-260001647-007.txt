@@ -1,0 +1,17 @@
+Invoice No. F260001647
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid pine multi-tier storage rack (Household contents): Material €206.88, Labor €29.39, Disposal €13.73  ... €250.00
+  - Set of heavyweight cotton bed linens (Household contents): Replacement item value  ... €568.85
+  - Leather-bound archival document box (Household contents): Material €96.09, Labor €32.96, Disposal €20.95  ... €150.00
+  - Teak wood folding lounge chair (Household contents): Material €630.96, Labor €98.10, Disposal €43.56  ... €772.62
+
+Subtotal: €2,091.47
+VAT 20%: €418.29
+Total: €2,509.76

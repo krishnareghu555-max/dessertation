@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000081
+Assessor: SYN-Inspector-13947
+Address: 960 SYN-Street-13947, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 46 013946
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Clay ridge roof tiles (Flat): Replacement item value  --> €4,750.00
+  * Refractory chimney bricks (Flat): Repair: materials €1,677.66, labor €2,759.87, disposal €362.47  --> €4,800.00
+  * Gypsum plasterboard ceiling (Flat): Repair: materials €1,794.41, labor €3,027.61, disposal €517.98  --> €5,340.00
+  * Main consumer unit (fuse box) (Flat): Replacement item value  --> €1,320.00
+  * External lime render facade (Flat): Repair: materials €369.66, labor €897.80, disposal €214.17  --> €1,481.63
+
+Assessed total: €17,691.63
+VAT 20%: €3,538.33
+Total assessed: €21,229.96

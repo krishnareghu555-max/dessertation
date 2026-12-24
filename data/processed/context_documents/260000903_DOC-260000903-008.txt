@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-3
+- Policy ID: PZ-PHI-000000004
+- Claim ID: 260000903
+- Date of loss: 2026-08-29
+- Date reported: 2026-09-01
+- Risk: Waterleakage
+- Cause of loss: Mechanical water filter burst under water pressure causing pressurized spray that saturated the lower floor
+- Loss summary: Damage to Household contents, Waterleakage expenses
+- Damage description: Mechanical water filter burst under water pressure causing pressurized spray that saturated the lower floor
+- Contact address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+- Contact phone: SYN-Phone+884 06 000006
+- Contact IBAN: VLT00 0000 0000 0000 0000 07
+Damaged items
+- Solid wooden dining table with six chairs (Household contents / Waterleakage): REPAIR  Estimated cost: €3400
+- Wool-woven rectangular area rug (Household contents / Waterleakage): REPLACEMENT  Estimated cost: €250
+- Fabric-upholstered armchair with wooden legs (Household contents / Waterleakage): REPAIR  Estimated cost: €1500
+- Set of ceramic decorative vases (Household contents / Waterleakage): REPAIR  Estimated cost: €2000
+- Cotton-thread bed sheet and pillowcase set (Household contents / Waterleakage): REPLACEMENT  Estimated cost: €150
+Expense claims
+- Waterleakage expenses (Waterleakage expenses / Waterleakage): Estimated cost: €1700
+Incident details
+- Property occupied: True
+- Mitigation: Stopped the source of the leak and contained the spreading water; Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+On Saturday, August 29, 2026, a mechanical water filter burst under water pressure causing pressurized spray that saturated the lower floor of my home at 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country. This sudden summer leak heavily damaged my dining table and chairs in the dining room, destroyed a wool rug in the living room and bed linens in the master bedroom, and damaged ceramic vases in the living room plus an armchair in the hallway. I immediately stopped the leak, contained the water, moved safe items, and started drying. Declarations: I confirm these contents are owned by me, this is my private residence with no increased risk, and I allow full inspection while preserving all damaged items.

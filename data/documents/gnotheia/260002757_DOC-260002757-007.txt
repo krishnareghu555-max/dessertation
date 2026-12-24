@@ -1,0 +1,17 @@
+Invoice No. F260002757
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-03-16
+Due Date: 2026-03-30
+
+Items:
+  - EPDM Rubber Roofing Membrane Section (House): Material €2,297.87, Labor €4,814.56, Disposal €887.57  ... €8,000.00
+  - Rigid Polyisocyanurate Roof Insulation Panels (House): Replacement item value  ... €1,500.00
+  - Interior Plasterboard Ceiling Lining (House): Material €3,135.49, Labor €6,240.84, Disposal €623.67  ... €10,000.00
+  - Softwood Timber Ceiling Joists (House): Material €2,823.28, Labor €4,926.23, Disposal €2,250.49  ... €10,000.00
+  - Galvanized Steel Rain Gutter Segment (House): Material €2,299.66, Labor €3,949.89, Disposal €1,750.45  ... €8,000.00
+
+Subtotal: €37,500.00
+VAT 20%: €7,500.00
+Total: €45,000.00

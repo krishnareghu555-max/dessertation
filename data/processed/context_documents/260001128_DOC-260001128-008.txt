@@ -1,0 +1,22 @@
+Inspector: SYN-Inspector-60036
+Inspection Date: 2026-09-07
+Location: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+SITE INSPECTION REPORT
+INCIDENT OVERVIEW
+Inspection conducted regarding loss event dated 2026-08-28. Late afternoon occurrence. Severe summer thunderstorm active at time of loss. Intense cloud-to-ground lightning strikes recorded. Strike located approximately fifty meters from insured residence. Massive external power surge triggered through local utility grid. Resulting overvoltage event instantaneously fried critical internal circuitry across multiple electronic devices situated throughout occupied home. Cause of loss determined as: Power surge from nearby lightning destroyed household appliances with electronic components. Property occupied at time of incident. Residential home in active use.
+ELECTRICAL SYSTEM REVIEW
+Distribution panel inspected. External surge origin confirmed. Independent licensed electrician present. Internal wiring faults ruled out. No evidence of prior maintenance issues or pre-existing defects.
+LIVING ROOM ASSESSMENT
+Sony Bravia XR X90K 55-inch Full Array LED Smart TV. Located in living room. Condition: Destroyed. Main power supply board completely destroyed by surge. T-Con panel destroyed. Screen permanently black. Visible scorch marks around rear input ports. Surge-fried components evident. Unit inoperative.
+Samsung QN65Q80C 65-inch QLED TV. Found in living room entertainment center. Condition: Heavily damaged. Internal power regulation module blew out instantly upon impact. Permanent hardware failure. Distinct burning odor emanating from ventilation slots. Surge-damaged internal circuitry.
+Yamaha RX-V4A 7.2-Channel AV Receiver. Positioned behind television stand in living room. Condition: Heavily damaged. Amplifier transistors fused shut by surge. HDMI interface board fused. Melted wiring observed. All audio output and connectivity functions eliminated.
+HOME OFFICE ASSESSMENT
+HP Pavilion Desktop PC 15-eh1xxx. Situated in home office. Condition: Destroyed. Motherboard suffered catastrophic short-circuiting from voltage spike. System completely inoperable. Melted capacitors observed inside chassis. Short-circuited components visible.
+MASTER BEDROOM ASSESSMENT
+Apple MacBook Air M2 13-inch Laptop. Charging in master bedroom when strike occurred. Condition: Destroyed. Logic board experienced immediate thermal destruction due to excessive current flow. Burned components evident. Device prevented from powering on. Peripherals not recognized.
+GENERAL RESIDENCE ASSESSMENT
+Household contents. Condition: Moderately damaged. Overvoltage-damaged items identified throughout residence. Control boards on various appliances affected. Damage consistent with surge event.
+MITIGATION AND STATUS
+Affected equipment disconnected from power supply. No further damage progression observed. Property remains occupied. Evidence of removal absent for non-damaged items. Empty spaces noted only where items removed for testing.
+CONCLUSION
+Physical damage consistent with reported cause. Power surge from nearby lightning destroyed household appliances with electronic components. Damage severity ranges from heavily damaged to destroyed.

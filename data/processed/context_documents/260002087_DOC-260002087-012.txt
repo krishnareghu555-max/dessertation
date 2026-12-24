@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002087
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Red Clay Roof Tiles (House): Replacement item value  --> €17,000.00
+  * Brick Chimney Stack (House): Repair: materials €2,399.32, labor €4,126.58, disposal €974.10  --> €7,500.00
+  * Softwood Attic Rafters (House): Replacement item value  --> €7,500.00
+  * Internal Gypsum Plaster Walls (House): Repair: materials €3,428.17, labor €5,486.87, disposal €584.96  --> €9,500.00
+  * Timber Fascia Boards (House): Repair: materials €2,186.69, labor €4,398.19, disposal €535.12  --> €7,120.00
+
+Assessed total: €48,620.00
+VAT 20%: €9,724.00
+Total assessed: €58,344.00

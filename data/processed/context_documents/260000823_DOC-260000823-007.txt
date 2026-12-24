@@ -1,0 +1,18 @@
+Invoice No. F260000823
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - LG OLED55C3 55-inch 4K Smart TV (Electronic devices): Replacement item value  ... €1,716.56
+  - Apple MacBook Pro 14-inch M3 Pro (Electronic devices): Material €1,277.94, Labor €343.08, Disposal €82.11  ... €1,703.13
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  ... €699.48
+  - TP-Link Archer AXE75 Wi-Fi 6E Router (Electronic devices): Replacement item value  ... €556.68
+  - Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Material €465.31, Labor €74.29, Disposal €26.76  ... €566.36
+  - home entertainment and computing (Household contents): Material €1,316.62, Labor €559.56, Disposal €107.41  ... €1,983.59
+
+Subtotal: €7,225.80
+VAT 20%: €1,445.16
+Total: €8,670.96

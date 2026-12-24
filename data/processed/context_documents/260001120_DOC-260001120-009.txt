@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001120
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Beige linen fabric armchair (Household contents): Repair: materials €1,149.25, labor €437.42, disposal €73.29  --> €1,659.96
+  * Solid oak wooden bookcase (Household contents): Repair: materials €1,164.63, labor €247.92, disposal €177.02  --> €1,589.57
+  * Handwoven wool area rug (Household contents): Replacement item value  --> €311.50
+  * Cotton voile window curtains (Household contents): Repair: materials €290.03, labor €62.74, disposal €42.73  --> €395.50
+  * Ceramic decorative floor vase (Household contents): Repair: materials €480.02, labor €97.04, disposal €55.87  --> €632.93
+
+Assessed total: €4,589.46
+VAT 20%: €917.89
+Total assessed: €5,507.35

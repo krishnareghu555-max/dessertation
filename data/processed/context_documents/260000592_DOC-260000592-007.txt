@@ -1,0 +1,17 @@
+Invoice No. F260000592
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Three-Seater Grey Linen Sofa (Household contents): Replacement item value  ... €3,863.96
+  - Hand-Woven Persian Style Wool Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Dining Table (Household contents): Material €2,167.97, Labor €541.06, Disposal €273.74  ... €2,982.77
+  - Glass Top Sideboard Cabinet (Household contents): Replacement item value  ... €100.00
+  - Cotton-Linen Blend Duvet Set (Household contents): Material €308.17, Labor €93.44, Disposal €59.76  ... €461.37
+
+Subtotal: €7,758.10
+VAT 20%: €1,551.62
+Total: €9,309.72

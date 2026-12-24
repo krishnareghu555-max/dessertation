@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0816-LTN-08-KRP
+REPORT DATE: 2026-08-16
+SUBJECT: CONVECTIVE STORM ACTIVITY AND LIGHTNING DENSITY ASSESSMENT
+EVENT LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-WS-08-KRP (Regional Synoptic Array)
+COORDINATES: 48.14°N, 17.91°E
+EXECUTIVE SUMMARY:
+On 16 August 2026, the NHMI convective monitoring network recorded a severe, localized summer thunderstorm cell impacting the KRP-82 administrative sector. The event occurred primarily between 15:00 and 17:30 local time (late afternoon), characterized by intense convective instability, rapid barometric pressure decline, and high-frequency cloud-to-ground (CG) lightning discharges. This report details the verified atmospheric parameters and classifies the meteorological severity for the specified coordinates.
+MEASUREMENT DATA:
+- LIGHTNING ACTIVITY: Peak strike density reached 142 CG strikes per square kilometer within a 30-minute window centered at 16:15. Maximum recorded current amplitude: 185 kA. The spatial distribution indicates a concentrated core directly overlapping the reported location.
+- PRECIPITATION: Intense rainfall rates peaked at 48 mm/hr. Cumulative precipitation for the event duration totaled 62 mm, consistent with severe convective outflow.
+- WIND: Downburst-associated gusts reached 112 km/h at station level.
+- ATMOSPHERIC PRESSURE: Minimum sea-level pressure dropped to 998.2 hPa, indicating strong low-pressure forcing.
+- ELECTRICAL GRID INTERACTION: The high-density lightning field generated significant electromagnetic transients across the regional low-voltage distribution network. Measured field intensities exceed national thresholds for induced overvoltage propagation in connected electrical systems.
+SEVERITY CLASSIFICATION:
+- EVENT TYPE: SEVERE LOCALIZED SUMMER THUNDERSTORM
+- WARNING LEVEL: SEVERE THUNDERSTORM WARNING LEVEL 3 (STW-3)
+- RISK CATEGORY: HIGH IMPACT ELECTROMAGNETIC STRESS & STRUCTURAL LOAD
+- VALIDATION: Data cross-referenced with regional Doppler radar (SYN-RADAR-KRP-01) and ground-based lightning mapping array (LMA-SYN-08). All sensor readings are within calibrated operational parameters.
+CONCLUSION:
+The meteorological conditions on 16 August 2026 confirm the occurrence of a severe convective storm with parameters significantly exceeding standard thresholds. The recorded lightning density, current amplitudes, and electromagnetic field intensity are scientifically consistent with the induction of lethal overvoltage surges in residential electrical infrastructure. This report serves as the official technical verification of atmospheric conditions for the specified location and timeframe.
+DR. ELIŠKA NOVÁKOVÁ
+SENIOR METEOROLOGIST, CONVECTIVE STORM DIVISION
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE, SYN-COUNTRY

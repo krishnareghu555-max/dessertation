@@ -1,0 +1,15 @@
+Invoice No. F260002386
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - furnishings and textiles (Household contents): Material €1,206.72, Labor €418.28, Disposal €94.57  ... €1,719.57
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €397.92, Labor €449.54, Disposal €156.84  ... €1,004.30
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €390.90, Labor €805.90, Disposal €298.62  ... €1,495.42
+
+Subtotal: €4,219.29
+VAT 20%: €843.86
+Total: €5,063.15

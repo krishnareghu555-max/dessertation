@@ -1,0 +1,182 @@
+[
+  {
+    "chunk_id": "260000001_DOC-260000001-001_chunk_1",
+    "text": "To the Claims Department,\nI am writing to formally report a serious incident of robbery that occurred at my home. My name is SYN-Given-1 SYN-Family-1, and I am the policyholder for this property. I do not currently have my policy documents available, so I am unable to provide the specific policy number at this time.\nThe incident took place on the evening of Tuesday, 2026-08-25. We reside at the property as our living space, located at 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country. It was a warm and humid summer evening with clear skies. Around late evening, multiple intruders forced their way into our house by breaking open a basement window. They entered aggressively and threatened us with physical force while searching through the premises. It was a frightening ordeal, and seeing our home violated in this manner has been deeply unsettling.\nThe damage to our household contents",
+    "source_document": "260000001_DOC-260000001-001.txt",
+    "chunk_index": 0,
+    "total_chunks": 4,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-001",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "first_notice_of_loss",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-001_chunk_2",
+    "text": "e premises. It was a frightening ordeal, and seeing our home violated in this manner has been deeply unsettling.\nThe damage to our household contents was extensive as they ransacked the rooms looking for valuables. In the living room, they cut and tore our hand-tufted wool area rug before removing it entirely. Nearby, they smashed an upholstered armchair situated near the fireplace, slashing the cushions and breaking the frame. Moving into the master bedroom, they forced open the drawers containing our cotton bed linen set, ripping the linens apart in their search. The set is now torn and moderately damaged.\nIn the kitchen, the intruders kicked open the cupboard doors, which caused our ceramic cookware set to shatter on the floor, leaving the vessels broken and destroyed. Finally, in the dining room, they pulled the drawers of our solid wood sideboard out completely and jammed them,",
+    "source_document": "260000001_DOC-260000001-001.txt",
+    "chunk_index": 1,
+    "total_chunks": 4,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-001",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "first_notice_of_loss",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-001_chunk_3",
+    "text": "ng the vessels broken and destroyed. Finally, in the dining room, they pulled the drawers of our solid wood sideboard out completely and jammed them, causing structural damage to the joinery. That piece is now broken and heavily damaged. All of these items belong to us and were part of our normal household setup.\nA neighbor residing in the adjacent unit later corroborated the event, confirming they heard shouting and heavy movement consistent with a struggle occurring inside. As soon as the intruders fled and we were safe, I took immediate action and reported the robbery to the police. We have not been away for long periods, and there have been no changes to how we use the property; it has remained our established household residence throughout.\nI have preserved all the damaged items exactly as they were left, along with the surrounding areas which remain undisturbed. I have also taken",
+    "source_document": "260000001_DOC-260000001-001.txt",
+    "chunk_index": 2,
+    "total_chunks": 4,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-001",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "first_notice_of_loss",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-001_chunk_4",
+    "text": "ghout.\nI have preserved all the damaged items exactly as they were left, along with the surrounding areas which remain undisturbed. I have also taken photographs of the damage for documentation. We allow you or your appointed adjuster to inspect the property and the damaged items at your earliest convenience. Please let me know what further information you require from me to proceed.\nI can be reached at SYN-Phone+884 04 000004. I look forward to your prompt response and guidance on next steps.",
+    "source_document": "260000001_DOC-260000001-001.txt",
+    "chunk_index": 3,
+    "total_chunks": 4,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-001",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "first_notice_of_loss",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-002_chunk_1",
+    "text": "This photo, taken at discovery, shows a wide eye-level overview of multiple interior spaces including the living room, master bedroom, kitchen, and dining room. In the living room, a large rectangular void on the floor marks the absence of the hand-tufted wool area rug. Nearby, an upholstered armchair is heavily damaged, displaying slashed fabric cushions and a broken frame. Within the master bedroom area, an open drawer contains torn cotton bed linen scattered across the interior surface. In the kitchen, shattered ceramic cookware fragments are visible on the floor beneath an open upper cabinet. In the dining room, a solid wood sideboard exhibits heavy structural damage, with several drawers pulled out and jammed, exposing broken joinery. Natural daylight illuminates the disarray across the connected rooms, highlighting the extent of damage to the specified household contents.",
+    "source_document": "260000001_DOC-260000001-002.txt",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-002",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "photo_evidence",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-003_chunk_1",
+    "text": "This photo, taken during cleanup, shows a disordered interior space containing multiple damaged household items and removal evidence. The floor area where a large rug was previously positioned appears bare, revealing underlying surface scuffs and displacement marks. An upholstered armchair exhibits heavy structural failure, with deep slashes through the fabric and a visibly broken frame. Scattered nearby, a set of cotton bed linens lies in disarray, marked by numerous tears and frayed textile edges. Shattered ceramic cookware pieces are strewn across the floor, consisting of fragmented shards and broken vessel sections. A solid wood sideboard stands with drawers forcibly pulled outward and misaligned, creating visible stress fractures along the joinery. Partial debris piles indicate active remediation. A nearby door frame displays distinct pry marks and splintered wood around the latch",
+    "source_document": "260000001_DOC-260000001-003.txt",
+    "chunk_index": 0,
+    "total_chunks": 2,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-003",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "photo_evidence",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-003_chunk_2",
+    "text": "g the joinery. Partial debris piles indicate active remediation. A nearby door frame displays distinct pry marks and splintered wood around the latch mechanism. The environment appears dry.",
+    "source_document": "260000001_DOC-260000001-003.txt",
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-003",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "photo_evidence",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-004_chunk_1",
+    "text": "This photo, taken during cleanup, shows a medium-distance, eye-level view of an interior space adjacent to an entry point. The floor area previously covered by the hand-tufted wool area rug is now clear, revealing the underlying surface. An upholstered armchair nearby exhibits heavy damage, with slashed fabric cushions and a broken frame structure. Torn sections of a cotton bed linen set are scattered on the floor, displaying moderate damage across the textile surfaces. Shattered fragments of a ceramic cookware set lie distributed across the ground, indicating destruction. A solid wood sideboard stands with multiple drawers pulled outward and jammed, showing heavy damage to the joinery. Displaced debris and household items are visible on the floor, reflecting ongoing remediation conditions within the room.",
+    "source_document": "260000001_DOC-260000001-004.txt",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-004",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "photo_evidence",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-005_chunk_1",
+    "text": "This photo, taken at discovery, shows a disordered interior scene containing several damaged items consistent with a robbery. An upholstered armchair appears smashed and heavily damaged, with slashed fabric and a broken frame. Scattered nearby, a cotton bed linen set is torn and moderately damaged. A ceramic cookware set lies broken and destroyed, with shattered vessels resting on the floor. A solid wood sideboard stands broken and heavily damaged, its drawers pulled out and jammed, exposing compromised joinery. An empty section of flooring marks where a hand-tufted wool area rug was previously located, showing clear evidence of removal. The visible walls and floor surfaces function solely as neutral spatial context. Ambient lighting reflects dry summer conditions.",
+    "source_document": "260000001_DOC-260000001-005.txt",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-005",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "photo_evidence",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  },
+  {
+    "chunk_id": "260000001_DOC-260000001-006_chunk_1",
+    "text": "This photo, taken during cleanup, shows a close eye-level view of a heavily disturbed interior space containing multiple damaged household items. A large rectangular section of the floor is completely bare, marking the exact location where a hand-tufted wool area rug was previously placed before being removed. Nearby, an upholstered armchair rests in a smashed state; its fabric is deeply slashed, the internal frame is fractured, and torn cushioning spills onto the floor. Scattered across the surface are numerous sharp shards from a ceramic cookware set, completely shattered into small fragments. Adjacent to the cookware, a solid wood sideboard stands with several drawers forcibly pulled out and jammed, exposing broken joinery and warped internal tracks. A pile of cotton bed linen lies crumpled on the floor, displaying moderate tearing and frayed edges. Debris from the destroyed items is",
+    "source_document": "260000001_DOC-260000001-006.txt",
+    "chunk_index": 0,
+    "total_chunks": 2,
+    "source_type": "context_document",
+    "metadata": {
+      "document_id": "DOC-260000001-006",
+      "claim_id": "260000001",
+      "polycontext_id": "1996",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "context_document",
+      "document_type": "photo_evidence",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  }
+]

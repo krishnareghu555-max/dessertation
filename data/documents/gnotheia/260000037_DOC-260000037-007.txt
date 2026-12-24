@@ -1,0 +1,17 @@
+Invoice No. F260000037
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Solid pine interior door panel (Flat): Replacement item value  ... €1,500.00
+  - Painted gypsum plaster wall surface (Flat): Replacement item value  ... €3,181.65
+  - Chrome-finished lever-style door handle assembly (Flat): Replacement item value  ... €800.00
+  - High-density laminate composite flooring (Flat): Replacement item value  ... €3,669.96
+  - Varnished hardwood skirting board (Flat): Replacement item value  ... €200.00
+
+Subtotal: €9,351.61
+VAT 20%: €1,870.32
+Total: €11,221.93

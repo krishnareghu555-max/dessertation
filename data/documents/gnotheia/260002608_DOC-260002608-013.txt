@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002608
+Assessor: SYN-Inspector-87993
+Address: 81 SYN-Street-87993, SYN-City-03, KRP-47 01, SYN-Country
+Property Address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 92 087992
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Terracotta clay roof tiles (House): Replacement item value  --> €18,800.00
+  * Painted softwood fascia board (House): Repair: materials €2,255.37, labor €3,443.72, disposal €1,800.91  --> €7,500.00
+  * Plasterboard ceiling panel (House): Repair: materials €365.23, labor €957.22, disposal €77.55  --> €1,400.00
+  * White uPVC casement window (House): Replacement item value  --> €1,700.00
+  * Cast iron guttering section (House): Repair: materials €2,636.17, labor €3,878.33, disposal €1,245.50  --> €7,760.00
+
+Assessed total: €37,160.00
+VAT 20%: €7,432.00
+Total assessed: €44,592.00

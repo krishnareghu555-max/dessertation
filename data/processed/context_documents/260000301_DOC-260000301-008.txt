@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-1
+- Policy ID: PZ-PBI-000000002
+- Claim ID: 260000301
+- Date of loss: 2026-08-24
+- Date reported: 2026-08-25
+- Risk: Groundwater
+- Cause of loss: Groundwater seeping through below-ground walls
+- Loss summary: Damage to Flat
+- Damage description: Groundwater seeping through below-ground walls
+- Contact address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+- Contact phone: SYN-Phone+884 04 000004
+- Contact IBAN: VLT00 0000 0000 0000 0000 05
+Damaged items
+- Load-bearing reinforced concrete basement retaining wall panel (South elevation) (Flat / Groundwater): REPAIR  Estimated cost: €1600
+- Cement-based interior wall plaster system (Lower hallway) (Flat / Groundwater): REPAIR  Estimated cost: €5000
+- Structural concrete foundation ring beam segment (Flat / Groundwater): REPAIR  Estimated cost: €3300
+- Timber-framed basement service access doorway (Flat / Groundwater): REPAIR  Estimated cost: €4800
+- Gypsum board internal partition cladding (Flat / Groundwater): REPAIR  Estimated cost: €3800
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water
+Claimant narrative
+Incident Overview:
+My name is SYN-Given-1 SYN-Family-1, and I am submitting this claim regarding my property located at 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country. On Monday, August 24, 2026, in the early morning, I discovered significant water intrusion affecting the lower levels of my flat. Recent weather conditions involved a warm summer atmosphere with intermittent regional rainfall, which temporarily elevated the local groundwater table. Following an inspection by a certified building surveyor, it was confirmed that the loss was caused by groundwater seeping through below-ground walls due to pressure from saturated external soil, explicitly ruling out flooding or maintenance failures.
+Damage Description:
+The water intrusion has caused visible damage to several key areas within the flat’s structure and interior finishes. In the basement corridor along the south elevation, the lower section of the concrete retaining wall panel is heavily water-damaged, showing severe moisture penetration, salt deposits, and flaking concrete surfaces. In the lower hallway, the interior wall plaster has suffered widespread bubbling, softening, and separation from the wall surface over a large area. Along the foundation perimeter, the concrete ring beam segment displays dark staining and surface scaling near the joints. At the basement service entrance, the timber door frame has warped and swollen significantly, accompanied by fungal discoloration from the damp environment. Finally, in the utility room, the internal gypsum partition walls are sagging with deep water stains near the exterior wall junction due to continuous moisture transmission.
+Mitigation Actions:
+Upon discovering the water intrusion, I immediately took steps to limit further damage. I moved all stored belongings to a dry location and began actively removing the standing water from the affected areas.
+Declarations:
+I confirm that the BUILDING and BUSINESS PREMISES are OWNED by me as the policyholder. The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy. There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy. IMMEDIATE MITIGATING ACTION was taken to prevent further damage upon discovery. The policyholder ALLOWS INSPECTION and has preserved damaged items while providing photo documentation before permanent repairs. My contact details for this claim are phone number SYN-Phone+884 04 000004 and IBAN VLT00 0000 0000 0000 0000 05.

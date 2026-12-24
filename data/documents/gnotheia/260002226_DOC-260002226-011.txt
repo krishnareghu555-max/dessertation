@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002226
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Painted gypsum plasterboard ceiling panel (House): Repair: materials €423.44, labor €768.76, disposal €207.80  --> €1,400.00
+  * Internal rendered masonry wall surface (House): Repair: materials €3,047.70, labor €4,303.45, disposal €2,148.85  --> €9,500.00
+  * Surface-mounted PVC electrical wiring conduit (House): Repair: materials €212.74, labor €442.00, disposal €95.26  --> €750.00
+  * Galvanized steel ventilation duct support bracket (House): Repair: materials €727.86, labor €1,455.65, disposal €141.49  --> €2,325.00
+  * Softwood timber skirting board (House): Repair: materials €75.93, labor €137.61, disposal €36.46  --> €250.00
+
+Assessed total: €14,225.00
+VAT 20%: €2,845.00
+Total assessed: €17,070.00

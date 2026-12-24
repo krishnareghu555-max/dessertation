@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0109-41
+STATION ID: OBS-STN-SYN01-41
+REPORT DATE: 2026-01-09
+EVENT DATE: 2026-01-09
+LOCATION: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report provides the official meteorological and hydrological assessment of the atmospheric conditions recorded at the specified location on 2026-01-09. The data confirms a severe snow accumulation event characterized by rapid precipitation rates, high-density snowpack, and sustained sub-zero temperatures, resulting in critical structural loading on horizontal architectural surfaces.
+2. METEOROLOGICAL CONDITIONS
+Atmospheric monitoring at Station OBS-STN-SYN01-41 recorded the following parameters during the event window (04:00–07:00 hours):
+- Air Temperature: Sustained decline to a minimum of -6.0°C at 05:15 hours.
+- Precipitation Type: Persistent, heavy snowfall with high liquid water content.
+- Accumulation Rate: Measured at 16.5 cm per hour between 04:30 and 06:00 hours.
+- Snow Density: Field samples indicate a wet-snow density of 340–380 kg/m³, significantly exceeding standard dry-snow thresholds.
+- Wind Conditions: Light easterly flow averaging 7 km/h, sufficient to promote localized snow drift on north-facing rooflines but insufficient to cause wind-driven structural failure.
+- Atmospheric Pressure: Barometric reading of 996 hPa, indicating an active low-pressure system driving the precipitation.
+- Relative Humidity: Near saturation at 98%.
+3. HYDROLOGICAL ASSESSMENT
+Ground-level hydrological monitoring confirmed zero runoff and no rise in the water table. There was no evidence of surface flooding, groundwater inundation, or hydrological ingress into the structure. The event is strictly classified as a solid-precipitation loading hazard.
+4. SEVERITY CLASSIFICATION AND LOAD ANALYSIS
+Based on the recorded precipitation depth and snow density, the calculated static snow load reached 2.6 kN/m² by 05:30 hours.
+- Severity Classification: LEVEL 3 – SEVERE SNOW ACCUMULATION HAZARD.
+- Mechanism Confirmation: The meteorological data confirms that the structural failure was directly caused by the extreme weight of accumulated snow and subsequent ice formation on horizontal surfaces. The recorded conditions align with the physical parameters required for snow-load-induced mechanical failure of external drainage components and roofline fixtures.
+5. CONCLUSION
+The National Hydrometeorological Institute certifies that the weather conditions on 2026-01-09 at the subject location constituted an extreme snow accumulation event. The recorded temperature, precipitation rate, and snow density directly generated the critical load responsible for the observed structural detachment. No anomalous wind, flood, or hydrological factors contributed to the event.
+END OF REPORT

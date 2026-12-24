@@ -1,0 +1,12 @@
+National Hydrometeorological Institute (NHMI) — Official Meteorological Event Report
+Report ID: NHMI-2026-0713-LTN-01 | Station ID: SYN-MET-01
+Date: 2026-07-13 | Observation Window: 15:30–17:00 Local Time
+Location: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Summary: A severe convective thunderstorm with intense electrical activity impacted the sector. Rapid atmospheric pressure changes and high instability triggered frequent cloud-to-ground discharges.
+Measurements:
+- Peak Wind Gust: 82 km/h
+- Hourly Precipitation: 34.5 mm
+- Lightning Strike Density: 142 strikes/km²/h
+- Pressure Drop: 4.2 hPa within 20 minutes
+Severity Classification: Extreme (Level 4) — High Potential for Electrical System Overvoltage.
+Conclusion: Observed meteorological parameters confirm a high-energy lightning environment consistent with reported infrastructure impacts at the specified coordinates.

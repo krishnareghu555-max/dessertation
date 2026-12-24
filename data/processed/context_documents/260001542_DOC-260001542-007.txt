@@ -1,0 +1,17 @@
+Invoice No. F260001542
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - uPVC Front Door Assembly (House): Replacement item value  ... €1,500.00
+  - Double-Glazed Side Window Unit (House): Replacement item value  ... €2,000.00
+  - Exterior Rendered Wall Section (House): Material €3,185.18, Labor €4,825.11, Disposal €1,989.71  ... €10,000.00
+  - Timber Garage Door Panel (House): Material €455.04, Labor €847.60, Disposal €197.36  ... €1,500.00
+  - External Security Light Fixture Housing (House): Replacement item value  ... €8,000.00
+
+Subtotal: €23,000.00
+VAT 20%: €4,600.00
+Total: €27,600.00

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-10-SYN06-MET
+STATION IDENTIFIER: NHMI-WS-SYN06-08 (Primary Convective Monitoring Node)
+DATE OF ISSUE: 2026-08-10
+REPORTING PERIOD: 14:00 – 16:30 LOCAL TIME
+LOCATION OF OBSERVATION:
+16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+SYNOPSIS:
+On 10 August 2026, a severe localized summer thunderstorm cell developed and tracked directly over the specified coordinates. The event was characterized by extreme convective instability, driven by the rapid uplift of warm, moist air interacting with a stationary cold front boundary. Automated meteorological instrumentation at Station NHMI-WS-SYN06-08 recorded parameters exceeding standard severe storm thresholds during the afternoon hours.
+METEOROLOGICAL MEASUREMENT DATA:
+- Maximum Hailstone Diameter: 5.0 cm (recorded via optical disdrometer and verified by ground sampling).
+- Peak 1-Minute Wind Gust: 29.2 m/s (105 km/h), direction 275° (West).
+- Hourly Precipitation Accumulation: 44.8 mm.
+- Peak Rainfall Intensity: 41.0 mm/hour.
+- Barometric Pressure Drop: 14 hPa within a 30-minute window preceding peak hail intensity.
+- Ambient Air Temperature: Rapid decline from 27°C to 13°C during the hail phase.
+SEVERITY CLASSIFICATION:
+Class 4 – Extreme Localized Convective Event (Hail/Wind Dominant)
+HYDROLOGICAL ASSESSMENT:
+Intense convective rainfall generated significant surface runoff and temporary ponding on impermeable external surfaces. Hydrological sensors confirm that soil saturation levels remained within normal seasonal parameters. Crucially, monitoring data verifies zero contribution from subsurface sources; there was no rise in the local water table and no occurrence of groundwater inundation or seepage at the site. The hydrological impact is strictly limited to atmospheric precipitation and surface flow dynamics.
+TECHNICAL CORRELATION:
+The recorded maximum hailstone diameter of 5.0 cm, combined with the associated terminal velocity and kinetic energy, is meteorologically consistent with the physical mechanism required to cause fracture, shattering, and impact damage to standard building envelope materials and fixed external structures at the referenced location. The data confirms a direct atmospheric causal link for the reported structural impacts.
+AUTHORIZED SIGNATURE:
+Chief Meteorologist, NHMI Regional Division SYN06

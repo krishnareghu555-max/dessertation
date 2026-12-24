@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000161
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Rendered Brick External Wall Section (Flat): Repair: materials €1,345.46, labor €3,238.27, disposal €916.27  --> €5,500.00
+  * Timber Casement Window Assembly (Flat): Replacement item value  --> €1,044.00
+  * Ceramic Tiled Flooring Slab (Flat): Repair: materials €978.42, labor €2,956.87, disposal €564.71  --> €4,500.00
+  * Plasterboard Internal Partition Wall (Flat): Repair: materials €1,889.89, labor €2,524.75, disposal €1,085.36  --> €5,500.00
+  * Steel Security Door Frame (Flat): Repair: materials €212.51, labor €492.93, disposal €86.56  --> €792.00
+
+Assessed total: €17,336.00
+VAT 20%: €3,467.20
+Total assessed: €20,803.20

@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Date: 2026-07-18
+Event Date: 2026-07-18
+Location: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Monitoring Station ID: SYN-CITY08-RAINFALL-04
+Report Reference: NHMI-MET-2026-0718-089
+EXECUTIVE SUMMARY:
+On 18 July 2026, between 18:15 and 20:45 local time, the regional monitoring network detected a localized severe convective storm system over the SYN-City-08 administrative district. The event was characterized by extreme atmospheric instability, rapid convective development, and intense precipitation rates exceeding local drainage design thresholds.
+METEOROLOGICAL MEASUREMENTS:
+Automated gauge Station SYN-CITY08-RAINFALL-04, located 1.4 km from the reported coordinates, recorded cumulative precipitation of 92.3 mm over a 125-minute duration. Peak intensity reached 48.6 mm/hour at 19:32. Concurrent anemometer data indicated sustained winds of 45 km/h with gusts up to 88 km/h, contributing to wind-driven rain dispersion and localized hydrostatic pressure anomalies. Barometric pressure exhibited a rapid drop from 1014 hPa to 996 hPa during the onset phase, consistent with severe thermodynamic instability.
+HYDROLOGICAL ASSESSMENT:
+The recorded precipitation intensity significantly exceeded the soil infiltration capacity and municipal surface water management parameters for the KRP-82 region. Hydrological modeling confirms rapid catchment saturation, resulting in overland flow and temporary surface water accumulation exceeding 180 mm in low-lying topographical zones surrounding the reported address. The event generated a sharp hydrograph peak indicative of flash flood conditions, with rapid surface runoff directly impacting ground-level environments. The observed hydrological parameters confirm that the volume and velocity of surface water were sufficient to cause inundation of ground-level areas and potential ingress into open or unsealed structural interfaces.
+SEVERITY CLASSIFICATION:
+Based on the recorded precipitation totals, peak intensity, and resultant surface water accumulation, this event is classified under NHMI Severity Category IV (Extreme Localized Inundation Risk). The meteorological and hydrological data provide independent technical verification that the environmental conditions present on 18 July 2026 were consistent with severe flash flooding and surface water inundation at the specified location.
+Authorized by:
+Dr. A. Novák, Senior Hydrologist
+Department of Convective Storm Analysis
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002312
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €2,977.08
+  * Apple MacBook Pro 14-inch Laptop (M3 Chip) (Electronic devices): Replacement item value  --> €2,178.35
+  * Mid-century style velvet upholstered armchair (Household contents): Repair: materials €1,109.04, labor €453.61, disposal €85.08  --> €1,647.73
+  * Solid oak rectangular dining table (Household contents): Repair: materials €815.30, labor €135.74, disposal €229.44  --> €1,180.48
+
+Assessed total: €7,983.64
+VAT 20%: €1,596.73
+Total assessed: €9,580.37

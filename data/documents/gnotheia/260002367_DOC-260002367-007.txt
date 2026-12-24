@@ -1,0 +1,18 @@
+Invoice No. F260002367
+Supplier: SYN-Contractor-98623
+Address: 721 SYN-Street-98623, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 22 098622
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Main bathroom porcelain-ceramic tiled floor surface (House): Replacement item value  ... €12,000.00
+  - Kitchen wall-mounted cold-water supply pipe (House): Material €135.86, Labor €316.18, Disposal €47.96  ... €500.00
+  - Ground-floor hallway engineered hardwood flooring (House): Replacement item value  ... €12,000.00
+  - Basement ceiling gypsum board panels (House): Material €474.19, Labor €807.18, Disposal €218.63  ... €1,500.00
+  - Utility room floor drainage outlet grate (House): Material €32.02, Labor €72.41, Disposal €15.57  ... €120.00
+  - External foundation wall lower brickwork section (House): Material €1,323.75, Labor €2,980.19, Disposal €418.42  ... €4,722.36
+
+Subtotal: €30,842.36
+VAT 20%: €6,168.47
+Total: €37,010.83

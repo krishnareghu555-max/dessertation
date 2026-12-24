@@ -1,0 +1,17 @@
+Invoice No. F260002774
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Hand-blown glass decorative vase (Household contents): Material €69.30, Labor €25.67, Disposal €5.03  ... €100.00
+  - Framed landscape art print (Household contents): Replacement item value  ... €1,905.32
+  - Woven wool floor cushion (Household contents): Material €146.97, Labor €65.38, Disposal €37.65  ... €250.00
+  - Ceramic decorative serving bowl (Household contents): Material €80.64, Labor €10.75, Disposal €8.61  ... €100.00
+  - Cotton linen throw blanket (Household contents): Material €270.22, Labor €61.21, Disposal €18.57  ... €350.00
+
+Subtotal: €2,705.32
+VAT 20%: €541.06
+Total: €3,246.38

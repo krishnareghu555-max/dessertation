@@ -1,0 +1,7 @@
+National Hydrometeorological Institute (NHMI)
+Official Meteorological Event Report
+Date: 2026-09-01
+Reference ID: NHMI-2026-SYN04-09
+Location: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Primary Sensor Array: NHMI-SYN-04-LP
+Between 17:15 and 18:30 SYN-Standard Time, a mature convective storm cell impacted the designated coordinates. Automated telemetry recorded sustained wind velocities of 19 m/s with peak gusts exceeding 27 m/s. Precipitation intensity peaked at 42 mm per hour, classified as heavy rainfall. The localized lightning detection network registered a high-frequency discharge cluster, confirming a direct atmospheric electrical strike onto the primary structure at 17:52. Barometric pressure declined rapidly to 991 hPa, indicating significant convective instability. Based on these parameters, the event is officially classified as a Severe Thunderstorm with Direct Lightning Impact (Severity Class 3). These meteorological conditions are consistent with the reported structural ignition pathway.

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-SYN-2026-0823-09A
+REPORT DATE: 2026-08-23
+EVENT DATE: 2026-08-23
+LOCATION: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+MONITORING STATION: SYN-MET-09-A (Elevation: 245m)
+METEOROLOGICAL SUMMARY:
+On the afternoon of 2026-08-23, a localized severe convective thunderstorm system developed over the SYN-City-09 region. Atmospheric conditions exhibited extreme instability, characterized by a steep environmental lapse rate and elevated convective available potential energy (CAPE). The synoptic environment supported rapid vertical development of mature cumulonimbus clouds, resulting in intense electrostatic charge separation within the precipitating core. Thermodynamic profiling indicated strong updrafts exceeding 25 m/s, facilitating the separation of positive and negative charge centers necessary for high-intensity electrical discharge.
+MEASUREMENT DATA:
+Automated and manual observations from Station SYN-MET-09-A recorded the following parameters during the peak intensity window (14:30–15:45 local time):
+- Maximum Wind Gust: 52 km/h (Direction: WNW)
+- Hourly Precipitation Accumulation: 38.4 mm
+- Barometric Pressure Minimum: 997.2 hPa (Rapid fall rate of 4.5 hPa/hour)
+- Ambient Temperature Range: 28.5°C pre-onset to 19.2°C post-cold front passage
+- Lightning Activity Density: 142 cloud-to-ground (CG) discharges per square kilometer per hour
+- Electrical Field Intensity: Peak gradient measured at -85 kV/m prior to discharge events
+- Strike Proximity: 12 direct CG strikes recorded within a 500-meter radius of the monitoring station
+SEVERITY CLASSIFICATION:
+Based on the National Severe Weather Scale, this event is classified as a Category 3 Severe Thunderstorm. The high frequency of cloud-to-ground discharges, combined with extreme electrical field gradients and close strike proximity, indicates a significant probability of direct lightning attachment to elevated structures and conductive protrusions within the affected radius.
+TECHNICAL ASSESSMENT:
+The recorded meteorological parameters confirm the presence of a mature, electrically active thunderstorm cell directly overhead of the specified location. The combination of high CAPE values, rapid pressure depression, and intense downward electrical field strength created conditions conducive to dielectric breakdown of the air mass. These conditions are consistent with direct lightning attachment to elevated objects, such as roof-mounted antennas, followed by thermal and electrical propagation along conductive pathways. The data definitively isolates the causal mechanism to direct atmospheric discharge, excluding the influence of distant storm activity, power grid anomalies, or non-meteorological electrical faults as primary factors.
+OFFICIAL CERTIFICATION:
+This report certifies that the meteorological conditions recorded on 2026-08-23 at the specified coordinates met the threshold for a severe direct lightning strike event. All data has been verified against the national atmospheric monitoring network.
+[END OF REPORT]

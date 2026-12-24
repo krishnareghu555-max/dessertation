@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000047
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Double-layer gypsum plasterboard ceiling panel (House): Repair: materials €335.06, labor €934.02, disposal €170.92  --> €1,440.00
+  * Internal rendered masonry wall surface (House): Repair: materials €2,644.79, labor €3,946.18, disposal €1,684.30  --> €8,275.27
+  * Treated softwood roof rafter assembly (House): Repair: materials €2,608.10, labor €3,296.17, disposal €1,438.11  --> €7,342.38
+  * Mineral wool thermal insulation batts (House): Replacement item value  --> €3,400.00
+  * Gypsum board interior partition wall (House): Repair: materials €2,583.09, labor €5,580.98, disposal €335.93  --> €8,500.00
+
+Assessed total: €28,957.65
+VAT 20%: €5,791.53
+Total assessed: €34,749.18

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002757
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-03-11
+
+Damage assessment:
+  * EPDM Rubber Roofing Membrane Section (House): Repair: materials €2,355.81, labor €4,626.25, disposal €517.94  --> €7,500.00
+  * Rigid Polyisocyanurate Roof Insulation Panels (House): Replacement item value  --> €1,400.00
+  * Interior Plasterboard Ceiling Lining (House): Repair: materials €2,689.99, labor €5,770.69, disposal €1,039.32  --> €9,500.00
+  * Softwood Timber Ceiling Joists (House): Repair: materials €2,519.86, labor €4,506.60, disposal €2,273.54  --> €9,300.00
+  * Galvanized Steel Rain Gutter Segment (House): Repair: materials €1,977.56, labor €3,466.28, disposal €1,676.16  --> €7,120.00
+
+Assessed total: €34,820.00
+VAT 20%: €6,964.00
+Total assessed: €41,784.00

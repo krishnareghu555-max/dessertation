@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000911
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Primary Saturation of Eligible Household contents (Household contents): Repair: materials €1,421.54, labor €339.09, disposal €297.69  --> €2,058.32
+  * Secondary Impact on Remaining Household contents (Household contents): Repair: materials €592.39, labor €160.34, disposal €117.25  --> €869.98
+  * Emergency Source Localization and Initial Remediation (Waterleakage expenses): Service: materials €710.47, labor €863.40, disposal €164.76  --> €1,738.63
+
+Assessed total: €4,666.93
+VAT 20%: €933.39
+Total assessed: €5,600.32

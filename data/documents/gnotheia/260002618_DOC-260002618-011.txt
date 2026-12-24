@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002618
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Reinforced steel security door to heating room (House): Replacement item value  --> €1,395.00
+  * Load-bearing exterior brick wall section (House): Repair: materials €3,495.42, labor €4,744.22, disposal €1,260.36  --> €9,500.00
+  * Cast iron central heating distribution manifold (House): Replacement item value  --> €990.00
+  * Ceramic tiling substrate flooring (House): Replacement item value  --> €7,500.00
+  * Suspended gypsum board ceiling panel (House): Repair: materials €445.56, labor €708.25, disposal €226.19  --> €1,380.00
+
+Assessed total: €20,765.00
+VAT 20%: €4,153.00
+Total assessed: €24,918.00

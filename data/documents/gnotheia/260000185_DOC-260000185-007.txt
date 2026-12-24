@@ -1,0 +1,16 @@
+Invoice No. F260000185
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Carved mahogany secretary desk (Household contents): Replacement item value  ... €1,443.41
+  - Wool hand-knotted area rug (Household contents): Replacement item value  ... €350.00
+  - Crystal glass chandelier (Household contents): Replacement item value  ... €100.00
+  - Polished brass candlesticks (Household contents): Replacement item value  ... €282.28
+
+Subtotal: €2,175.69
+VAT 20%: €435.14
+Total: €2,610.83

@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-97
+- Policy ID: PZ-PBI-000000098
+- Claim ID: 260002097
+- Date of loss: 2026-08-16
+- Date reported: 2026-08-17
+- Risk: Storm
+- Cause of loss: Storm wind tore off a roof hatch or access cover
+- Loss summary: Damage to House
+- Damage description: Storm wind tore off a roof hatch or access cover
+- Contact address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+- Contact phone: SYN-Phone+884 00 000100
+- Contact IBAN: VLT00 0000 0000 0000 0001 01
+Damaged items
+- Aluminum-framed roof access hatch assembly (House / Storm): REPLACEMENT  Estimated cost: €13000
+- Polycarbonate safety glazing panel (House / Storm): REPLACEMENT  Estimated cost: €900
+- Moisture-resistant gypsum board ceiling sheet (House / Storm): REPAIR  Estimated cost: €8000
+- Painted pine tongue-and-groove boarding (House / Storm): REPAIR  Estimated cost: €7500
+- Bitumen roofing felt underlayment (House / Storm): REPAIR  Estimated cost: €8000
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage
+Claimant narrative
+My name is SYN-Given-19 SYN-Family-97, residing at 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country. On Sunday, August 16, 2026, a severe summer thunderstorm produced wind gusts that tore off my roof hatch and access cover. The storm destroyed the aluminum-framed hatch assembly and shattered the polycarbonate safety glazing panel on the roof exterior, while displacing the bitumen roofing felt underlayment. This breach allowed rain to flood the attic stairwell, heavily damaging the moisture-resistant gypsum board ceiling sheet and warping the painted pine tongue-and-groove boarding on the interior stairwell walls. I immediately covered the opening to mitigate further weather damage.
+Declarations: I confirm the building is owned by me and used for residential purposes, with no material increase in risk or unoccupancy. Immediate mitigating action was taken, and I allow inspection of the preserved damaged items.

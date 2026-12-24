@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-03
+Reference ID: NHMI-SYN-2026-0703-005
+Geospatial Reference: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with Direct Cloud-to-Ground Discharge
+Observation Period: 13:00 – 18:00 Local Standard Time (LST), 2026-07-03
+METEOROLOGICAL SUMMARY
+On 2026-07-03, the regional synoptic environment was characterized by a rapidly intensifying mesoscale convective system moving across the SYN-City-05 administrative zone. Atmospheric instability indices (CAPE) exceeded 3,500 J/kg, creating conditions highly favorable for severe thunderstorm development. Automated meteorological station SYN-MET-05-01, located within 1.2 km of the referenced coordinates, recorded continuous convective activity during the late afternoon hours.
+OBSERVATIONAL DATA
+Key parameters recorded between 15:30 and 16:45 LST:
+- Peak Gust Wind Speed: 98 km/h (localized microburst gusts exceeding 105 km/h)
+- Maximum Precipitation Intensity: 42 mm/hour (cumulative 6-hour total: 85 mm)
+- Atmospheric Pressure Drop: 12 hPa over a 45-minute interval
+- Lightning Activity: High-density cloud-to-ground (CG) discharge pattern detected. A total of 147 CG strikes were logged within a 5 km radius of the reference coordinates.
+- Strike Classification: Electromagnetic field sensors confirmed multiple direct ground contacts. A primary high-current discharge (estimated peak current >150 kA) was registered at the exact geospatial coordinates of the reported site at 16:12:04 LST.
+SEVERITY CLASSIFICATION & PHENOMENOLOGICAL CONFIRMATION
+Based on the recorded parameters, the event is classified under NHMI Severity Scale Level 4 (Severe Thunderstorm with Direct Impact). The atmospheric data confirms a direct lightning strike mechanism. Electrical potential breakdown occurred directly from the storm base to the ground surface at the referenced location. Localized electrical monitoring indicates no indirect surge propagation via external power grids; the primary energy transfer was a direct atmospheric discharge.
+HYDROLOGICAL ASSESSMENT
+Hydrological monitoring stations in the SYN-City-05 drainage basin reported rapid surface runoff due to intense precipitation. Groundwater levels remained stable within normal seasonal parameters. No subsurface water table rise, flooding, or inundation events were recorded. The hydrological data explicitly excludes groundwater-related damage mechanisms.
+CERTIFICATION
+The National Hydrometeorological Institute certifies that on 2026-07-03, a severe convective thunderstorm produced a direct cloud-to-ground lightning strike at the coordinates corresponding to 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country. The event parameters align strictly with a direct atmospheric electrical discharge, distinct from indirect surge phenomena, electrical faults, or hydrological inundation.
+Authorized Signature:
+Dr. SYN-Name-01
+Chief Meteorologist, Regional Division SYN-05
+National Hydrometeorological Institute

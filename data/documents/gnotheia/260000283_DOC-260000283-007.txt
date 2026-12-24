@@ -1,0 +1,17 @@
+Invoice No. F260000283
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Natural jute fiber hallway runner (Household contents): Material €1,382.77, Labor €365.57, Disposal €181.59  ... €1,929.93
+  - Solid pine wooden sideboard cabinet (Household contents): Material €1,047.20, Labor €394.95, Disposal €268.07  ... €1,710.22
+  - Cotton percale sheet and pillowcase set (Household contents): Material €138.49, Labor €51.54, Disposal €9.97  ... €200.00
+  - Hand-woven wool area rug (Household contents): Material €224.82, Labor €67.55, Disposal €57.63  ... €350.00
+  - Decorative ceramic vase set (Household contents): Material €855.84, Labor €236.83, Disposal €226.65  ... €1,319.32
+
+Subtotal: €5,509.47
+VAT 20%: €1,101.89
+Total: €6,611.36

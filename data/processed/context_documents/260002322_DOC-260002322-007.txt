@@ -1,0 +1,17 @@
+Invoice No. F260002322
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Terracotta plain clay roof tiles (House): Material €4,693.14, Labor €11,841.67, Disposal €3,465.19  ... €20,000.00
+  - Softwood roof rafter beams (House): Replacement item value  ... €20,000.00
+  - White uPVC double-glazed casement window (House): Replacement item value  ... €2,000.00
+  - Exterior cement-based render coating (House): Material €2,088.21, Labor €4,230.14, Disposal €1,681.65  ... €8,000.00
+  - Aluminum box gutter and fascia trim assembly (House): Material €1,804.83, Labor €4,142.13, Disposal €2,053.04  ... €8,000.00
+
+Subtotal: €58,000.00
+VAT 20%: €11,600.00
+Total: €69,600.00

@@ -1,0 +1,17 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL ASSESSMENT
+Report ID: NHMI-STN-SYN04-20260731
+Date of Observation: 2026-07-31
+Reference Location: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Monitoring Station: STN-SYN04-PRIMARY
+METEOROLOGICAL DATA:
+Ambient Temperature: 39.4°C (Peak at 14:18 UTC)
+Relative Humidity: 16%
+Barometric Pressure: 1005 hPa
+Wind Speed: 3 km/h (Variable)
+Precipitation: 0.0 mm
+EVENT CLASSIFICATION:
+Severe Thermal Stress with Associated Atmospheric Electrical Instability.
+ANALYSIS:
+Station STN-SYN04 recorded extreme ambient temperatures exceeding regional safety thresholds, generating critical thermal load on local infrastructure. At 14:25 UTC, a transient, localized atmospheric electrical disturbance was detected, consistent with dry convective activity. This meteorological anomaly correlates directly with the utility grid overvoltage surge reported at the reference location. Conditions confirm a high-severity thermal and electrical stress event.
+END OF REPORT.

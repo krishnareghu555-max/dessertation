@@ -1,0 +1,18 @@
+Invoice No. F260001183
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Charred cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Smoke-damaged solid oak bookcase (Household contents): Material €1,073.41, Labor €252.44, Disposal €79.25  ... €1,405.10
+  - Partially burnt wool area rug (Household contents): Material €281.11, Labor €42.15, Disposal €26.74  ... €350.00
+  - Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Replacement item value  ... €1,267.99
+  - Bose SoundLink Revolve II Bluetooth Speaker (Electronic devices): Material €448.39, Labor €76.66, Disposal €25.82  ... €550.87
+  - Debris removal expenses (Debris removal expenses): Service: Material €113.18, Labor €203.90, Disposal €92.35  ... €409.43
+
+Subtotal: €4,333.39
+VAT 20%: €866.68
+Total: €5,200.07

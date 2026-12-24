@@ -1,0 +1,18 @@
+Invoice No. F260001744
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - PVC condensate drainage pipe section (House): Replacement item value  ... €400.00
+  - Gypsum drywall partition panel behind boiler (House): Material €395.60, Labor €1,000.32, Disposal €104.08  ... €1,500.00
+  - Engineered wood flooring planks near boiler base (House): Material €2,885.19, Labor €3,874.72, Disposal €1,240.09  ... €8,000.00
+  - Masonry interior wall plaster finish (House): Material €2,268.74, Labor €4,756.39, Disposal €551.78  ... €7,576.91
+  - Steel boiler housing casing (House): Material €1,777.91, Labor €5,127.44, Disposal €1,094.65  ... €8,000.00
+  - Wooden baseboard molding along utility perimeter (House): Material €1,648.18, Labor €3,322.98, Disposal €841.03  ... €5,812.19
+
+Subtotal: €31,289.10
+VAT 20%: €6,257.82
+Total: €37,546.92

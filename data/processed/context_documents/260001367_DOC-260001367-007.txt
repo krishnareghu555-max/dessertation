@@ -1,0 +1,8 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-07-14
+Station ID: NHMI-SYN-10-CG
+Location: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Event Classification: Severe Localized Thunderstorm with Direct Cloud-to-Ground Discharge
+Atmospheric Conditions: At 15:42 local time, the monitoring station recorded a rapid barometric pressure drop of 4.2 hPa within 12 minutes. Peak wind gusts reached 88 km/h from the southwest. Accumulated precipitation totaled 34.5 mm over a 45-minute interval. Lightning detection networks logged 142 cloud-to-ground strikes within a 5-kilometer radius, with one high-current discharge exceeding 15 kA confirmed directly overhead at the specified coordinates. Convective Available Potential Energy (CAPE) exceeded 2,800 J/kg. This meteorological profile confirms an intense supercell environment capable of delivering direct lightning impacts.
+End of Report.

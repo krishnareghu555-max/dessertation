@@ -1,0 +1,17 @@
+Invoice No. F260000582
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Triple-pane insulated window assembly (Kitchen North Wall) (Flat): Replacement item value  ... €1,200.00
+  - Reinforced concrete load-bearing wall segment (Kitchen-Living Partition) (Flat): Material €1,416.57, Labor €3,431.12, Disposal €1,152.31  ... €6,000.00
+  - Exterior solid-core entrance door jamb assembly (Flat): Material €233.58, Labor €427.94, Disposal €138.48  ... €800.00
+  - Suspended acoustic tile ceiling grid (Adjacent Corridor) (Flat): Replacement item value  ... €6,000.00
+  - Ceramic mosaic tiling substrate (Kitchen Floor Epicenter Zone) (Flat): Material €2,397.47, Labor €4,222.20, Disposal €1,380.33  ... €8,000.00
+
+Subtotal: €22,000.00
+VAT 20%: €4,400.00
+Total: €26,400.00

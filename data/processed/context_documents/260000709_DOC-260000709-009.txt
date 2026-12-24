@@ -1,0 +1,35 @@
+FIRE BRIGADE INCIDENT RESPONSE REPORT
+REPORT ID: FB-2026-0829-012
+DATE OF INCIDENT: 2026-08-29
+INCIDENT LOCATION:
+12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+RESPONSE TIMELINE:
+Call Received: 19:12
+Unit Dispatch: 19:14
+Scene Arrival: 19:24
+Fire Extinguished: 20:05
+Scene Cleared: 20:45
+PERSONNEL AND APPARATUS:
+- Engine Company 4 (Primary Attack)
+- Fire Officer 1 (Incident Commander)
+- Hazardous Materials Technician (Standby)
+- Equipment Deployed: Thermal Imaging Camera (TIC), 1.5-inch attack hose line, portable ventilation fans, standard water/foam extinguishing agents.
+INCIDENT DESCRIPTION:
+Upon arrival, crews observed dense smoke venting from interior wall cavities and windows of the residence. Initial size-up indicated a concealed fire seat within the living room wall structure. Thermal imaging confirmed a localized high-temperature anomaly behind drywall panels, consistent with an electrical fault within the building’s fixed wiring system. The fire had generated significant heat and smoke, which migrated into the occupied living space. No structural compromise to load-bearing elements was observed.
+ACTIONS TAKEN:
+1. Incident Command established; initial radio traffic confirmed smoke and potential electrical fire.
+2. Interior attack initiated using a charged 1.5-inch hose line. Water application focused on the heated wall cavity to suppress smoldering combustion.
+3. Positive pressure ventilation deployed to clear toxic smoke from the interior environment.
+4. Secondary search conducted; no additional fire seats located.
+5. Power supply to the affected circuit isolated by utility personnel upon request.
+6. Scene secured; occupants advised of potential electrical hazards and recommended immediate professional assessment of the fixed installation.
+DAMAGE OBSERVATIONS:
+- Structural: Charred insulation and compromised drywall panels at the wall cavity origin point; minor smoke staining on adjacent surfaces.
+- Contents: Significant heat and smoke exposure to household items and electronic devices within the living room. Notable damage observed to a large-screen television, mobile communication device, upholstered seating, and lighting fixtures. Damage pattern consistent with thermal and particulate exposure from the concealed wall fire.
+CAUSE INDICATION:
+Preliminary investigation indicates an electrical short-circuit within the fixed building cabling as the probable ignition source. Further technical assessment by a certified electrician is recommended.
+OFFICIAL NOTATION:
+This document serves as the primary official record of emergency service intervention and incident response at the scene. All observations are based on physical evidence and operational response data.
+REPORTING OFFICER:
+Fire Officer 1, Engine Company 4
+SYN-Fire Department, SYN-City-02 District

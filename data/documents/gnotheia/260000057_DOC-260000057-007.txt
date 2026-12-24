@@ -1,0 +1,17 @@
+Invoice No. F260000057
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Plasterboard partition wall (House): Material €2,732.50, Labor €5,712.88, Disposal €1,554.62  ... €10,000.00
+  - Reinforced concrete floor slab (House): Replacement item value  ... €12,000.00
+  - Timber-framed interior door (House): Material €508.70, Labor €836.19, Disposal €155.11  ... €1,500.00
+  - Copper hot-water riser pipe (House): Replacement item value  ... €400.00
+  - Rendered exterior brick façade (House): Material €2,893.00, Labor €3,566.11, Disposal €1,540.89  ... €8,000.00
+
+Subtotal: €31,900.00
+VAT 20%: €6,380.00
+Total: €38,280.00

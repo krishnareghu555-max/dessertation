@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000554
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Double-glazed uPVC ground-floor window unit (House): Replacement item value  --> €1,900.00
+  * Reinforced steel security grille (House): Replacement item value  --> €7,500.00
+  * Solid-oak main entrance door frame (House): Replacement item value  --> €1,320.00
+  * External brickwork section (House): Replacement item value  --> €4,222.90
+  * Fiberglass storm door panel (House): Replacement item value  --> €1,485.00
+
+Assessed total: €16,427.90
+VAT 20%: €3,285.58
+Total assessed: €19,713.48

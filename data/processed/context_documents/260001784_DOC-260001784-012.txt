@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001784
+Assessor: SYN-Inspector-16263
+Address: 279 SYN-Street-16263, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 62 016262
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Rear brick chimney stack (House): Replacement item value  --> €7,840.00
+  * North slope slate roof tiles (House): Replacement item value  --> €17,200.00
+  * Softwood attic floor joists (House): Repair: materials €4,029.58, labor €6,167.12, disposal €1,303.30  --> €11,500.00
+  * Hallway gypsum plaster lining (House): Repair: materials €1,557.79, labor €2,717.72, disposal €450.37  --> €4,725.88
+
+Assessed total: €41,265.88
+VAT 20%: €8,253.18
+Total assessed: €49,519.06

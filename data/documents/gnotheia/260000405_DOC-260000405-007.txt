@@ -1,0 +1,16 @@
+Invoice No. F260000405
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Three-seater linen-upholstered armchair (Household contents): Replacement item value  ... €1,897.09
+  - Solid oak dining table with six matching chairs (Household contents): Material €2,008.47, Labor €624.32, Disposal €276.11  ... €2,908.90
+  - Cotton-blend woven area rug (Household contents): Replacement item value  ... €350.00
+  - Wooden open-frame bookshelf unit (Household contents): Material €976.77, Labor €338.48, Disposal €171.61  ... €1,486.86
+
+Subtotal: €6,642.85
+VAT 20%: €1,328.57
+Total: €7,971.42

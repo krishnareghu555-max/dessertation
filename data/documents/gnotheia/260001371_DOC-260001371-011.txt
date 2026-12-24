@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001371
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Manganese-dust coated clay roof tiles (House): Replacement item value  --> €17,800.00
+  * Bituminous roofing underlayment (House): Repair: materials €2,238.57, labor €4,221.55, disposal €819.88  --> €7,280.00
+  * Moisture-resistant plasterboard ceiling lining (House): Replacement item value  --> €9,500.00
+  * Interior emulsion painted wall surfaces (House): Repair: materials €1,752.19, labor €5,735.27, disposal €1,012.54  --> €8,500.00
+  * Engineered wood flooring planks (House): Repair: materials €2,442.37, labor €3,957.55, disposal €1,040.08  --> €7,440.00
+
+Assessed total: €50,520.00
+VAT 20%: €10,104.00
+Total assessed: €60,624.00

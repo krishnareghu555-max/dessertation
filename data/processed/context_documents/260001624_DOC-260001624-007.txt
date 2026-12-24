@@ -1,0 +1,18 @@
+Invoice No. F260001624
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Solid wood entertainment center (Household contents): Material €1,388.47, Labor €288.97, Disposal €236.21  ... €1,913.65
+  - Wool blend area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic garden statue (Household contents): Replacement item value  ... €11,320.72
+  - Leather recliner chair (Household contents): Material €1,521.47, Labor €253.12, Disposal €207.94  ... €1,982.53
+  - Cotton winter duvet (Household contents): Replacement item value  ... €463.57
+  - Debris removal expenses (Debris removal expenses): Service: Material €120.44, Labor €153.00, Disposal €51.76  ... €325.20
+
+Subtotal: €16,355.67
+VAT 20%: €3,271.13
+Total: €19,626.80

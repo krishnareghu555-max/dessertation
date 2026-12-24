@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002068
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Samsung QN90C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,760.00
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * InstaView Door-in-Door Refrigerator (Household contents): Repair: materials €1,032.42, labor €241.74, disposal €55.55  --> €1,329.71
+  * Cotton area rug (Household contents): Repair: materials €243.53, labor €75.36, disposal €27.61  --> €346.50
+  * Porcelain floor tiles (Household contents): Repair: materials €416.94, labor €156.00, disposal €66.16  --> €639.10
+
+Assessed total: €5,833.49
+VAT 20%: €1,166.70
+Total assessed: €7,000.19

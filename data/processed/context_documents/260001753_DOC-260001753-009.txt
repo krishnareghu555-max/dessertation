@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001753
+Assessor: SYN-Inspector-714
+Address: 714 SYN-Street-714, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 13 000713
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Roof ventilation cowl unit (House): Repair: materials €6,243.43, labor €9,637.95, disposal €1,918.62  --> €17,800.00
+  * Chimney rain cap assembly (House): Replacement item value  --> €7,600.00
+  * Aluminum roof flashing strip around vent (House): Repair: materials €6,480.87, labor €10,355.06, disposal €2,664.07  --> €19,500.00
+  * Clay roof tile section on northwest slope (House): Repair: materials €5,529.40, labor €10,529.57, disposal €2,941.03  --> €19,000.00
+  * Steel gutter section along north wall (House): Repair: materials €3,204.29, labor €6,143.66, disposal €552.05  --> €9,900.00
+
+Assessed total: €73,800.00
+VAT 20%: €14,760.00
+Total assessed: €88,560.00

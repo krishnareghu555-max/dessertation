@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-6
+- Policy ID: PZ-PHI-000000007
+- Claim ID: 260000406
+- Date of loss: 2026-07-21
+- Date reported: 2026-07-23
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+- Contact phone: SYN-Phone+884 09 000009
+- Contact IBAN: VLT00 0000 0000 0000 0000 10
+Damaged items
+- Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2500
+- Sony PlayStation 5 Disc Edition Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €650
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPAIR  Estimated cost: €500
+- HP Pavilion 15 Notebook Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- Woven synthetic area rug (Household contents / Overvoltage): REPAIR  Estimated cost: €350
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I, SYN-Given-6 SYN-Family-6, report a loss on July 21, 2026, at 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country. During a severe summer thunderstorm, lightning overvoltage damaged the main electrical entrance panel and distribution board. The resulting surge destroyed my Samsung TV in the living room, PlayStation 5 in the master bedroom, TP-Link router in the hallway, HP laptop in the study, and scorched a rug in the living room. I immediately disconnected all equipment and arranged a professional assessment. I confirm these items are my private property, the residence is used solely for private residential purposes, there were no material risk increases or long-term vacancies, and I allow full inspection while preserving the damaged items.

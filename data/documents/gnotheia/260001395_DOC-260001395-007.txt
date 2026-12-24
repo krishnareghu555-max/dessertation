@@ -1,0 +1,41 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-95
+- Claim ID: 260001395
+- Date of loss: 2026-08-19
+- Date reported: 2026-08-21
+- Risk: Backflow waste
+- Cause of loss: Sewage backflow was prevented by a valve but the system was damaged by pressure
+- Loss summary: Damage to House
+- Damage description: Sewage backflow was prevented by a valve but the system was damaged by pressure
+- Contact address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+- Contact phone: SYN-Phone+884 98 000098
+- Contact IBAN: VLT00 0000 0000 0000 0000 99
+Damaged items
+- Cast iron main soil stack pipe segment (House / Backflow waste): REPLACEMENT  Estimated cost: €220
+- PVC secondary drainage branch line (House / Backflow waste): REPAIR  Estimated cost: €6000
+- Basement reinforced concrete floor slab surface (House / Backflow waste): REPAIR  Estimated cost: €12500
+- Masonry wall plaster finish (lower section) (House / Backflow waste): REPAIR  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Contained the backed-up water and started cleaning
+Claimant narrative
+Claimant Information
+My name is SYN-Given-17 SYN-Family-95. I am submitting this claim under ID 260001395. My current contact address is 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country. I can be reached by phone at SYN-Phone+884 98 000098. For payment purposes, my IBAN is VLT00 0000 0000 0000 0000 99.
+Incident Details
+The loss occurred on the afternoon of Wednesday, August 19, 2026. On this day, a severe summer thunderstorm caused rapid saturation of the municipal sewer network. This triggered a high-pressure backflow event at my property. I reported the incident on August 21, 2026. The specific cause of the loss is that sewage backflow was prevented by a valve but the system was damaged by pressure. While the backflow prevention valve successfully stopped sewage from flooding the upper residential levels, the sudden hydraulic resistance caused a pressure surge that structurally compromised the basement plumbing infrastructure.
+Description of Damage
+The damage is confined to the basement utility room and involves building components.
+First, the cast iron main soil stack pipe segment in the basement utility corridor directly behind the kitchen wall is fractured and water-damaged. It suffered a longitudinal fracture due to excessive internal hydraulic pressure.
+Second, the PVC secondary drainage branch line connecting the washing machine outlet to the main stack is cracked and disconnected. The joint sheared off and the pipe body cracked due to the mechanical shockwave from the main stack failure.
+Third, the basement reinforced concrete floor slab surface in the utility room is stained and chemically damaged. The concrete became saturated with sewage effluent escaping from the broken joints.
+Fourth, the masonry wall plaster finish on the lower section of the north wall in the basement utility room is water-damaged and delaminated. Moisture from the leaking pipe penetrated the brickwork, causing the plaster to bubble.
+Mitigation Actions
+I contained the backed-up water and started cleaning the area immediately to prevent further damage.
+Declarations
+I confirm the following statements are true:
+- The building and business premises are owned by me.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection of the property and have preserved the damaged items and provided photo documentation before permanent repairs.

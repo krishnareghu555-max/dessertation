@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000429
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Red clay plain roof tile (House): Replacement item value  --> €19,500.00
+  * Painted softwood fascia board (House): Repair: materials €2,232.79, labor €3,847.05, disposal €1,420.16  --> €7,500.00
+  * White UPVC rainwater gutter system (House): Repair: materials €1,689.17, labor €3,710.59, disposal €1,640.24  --> €7,040.00
+  * Solid oak external front door (House): Repair: materials €354.18, labor €656.37, disposal €324.45  --> €1,335.00
+  * Timber window sill (House): Repair: materials €386.03, labor €990.29, disposal €403.68  --> €1,780.00
+
+Assessed total: €37,155.00
+VAT 20%: €7,431.00
+Total assessed: €44,586.00

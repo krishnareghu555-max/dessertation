@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002178
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Solid Oak Bookcase (Household contents): Repair: materials €888.61, labor €372.64, disposal €179.31  --> €1,440.56
+  * Beige Linen Armchair (Household contents): Replacement item value  --> €1,692.90
+  * Hand-Woven Wool Rug (Household contents): Repair: materials €248.20, labor €93.46, disposal €29.34  --> €371.00
+  * Pine Wood Desk (Household contents): Repair: materials €996.98, labor €146.08, disposal €346.25  --> €1,489.31
+  * Cotton Bedding Set (Household contents): Repair: materials €539.02, labor €78.83, disposal €94.82  --> €712.67
+
+Assessed total: €5,706.44
+VAT 20%: €1,141.29
+Total assessed: €6,847.73

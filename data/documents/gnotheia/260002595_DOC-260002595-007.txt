@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-SYN-2026-0827-08A
+DATE OF ISSUE: 2026-08-27
+TO: RELEVANT ASSESSMENT AUTHORITIES
+SUBJECT: TECHNICAL VERIFICATION OF SEVERE CONVECTIVE WEATHER EVENT — 2026-08-27
+1. EVENT PARAMETERS AND LOCATION
+This report certifies the meteorological and hydrological conditions recorded during a severe convective weather event impacting the KRP-82 sector on 2026-08-27. Primary monitoring data was aggregated from Automated Synoptic Station SYN-STN-0827, located within a 2.5 km radius of the reference coordinates corresponding to 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country.
+2. ATMOSPHERIC CONDITIONS AND TIMELINE
+Between 14:00 and 17:30 local standard time, a rapidly intensifying multicellular thunderstorm complex traversed the region. The event was characterized by strong vertical instability, elevated convective available potential energy (CAPE > 2,500 J/kg), and significant wind shear in the lower troposphere. Surface pressure exhibited a rapid decline from 1013 hPa to 1005 hPa during the peak phase of the storm system.
+3. WIND MEASUREMENTS
+Surface anemometry recorded sustained wind speeds averaging 42 km/h during the event window. Peak gust velocity reached 74 km/h at 15:48 local time. These gusts were associated with downburst microscale dynamics typical of severe summer thunderstorms. Wind direction shifted abruptly from southeasterly to northwesterly during the gust front passage.
+4. PRECIPITATION AND HAIL DATA
+Convective rainfall intensity peaked at 68 mm per hour, with a total accumulated precipitation of 52.4 mm over the three-hour monitoring period. A high-intensity hail phase occurred between 15:30 and 16:15. Optical disdrometer analysis and manual verification confirmed maximum hailstone diameters of 50 mm. The hailstones exhibited high density and irregular spheroidal morphology, consistent with prolonged suspension within strong updrafts prior to terminal descent.
+5. SEVERITY CLASSIFICATION
+Based on the combined parameters of peak gust velocity (>70 km/h), hail diameter (>40 mm), and rapid pressure fluctuation, this event is classified as a SEVERE THUNDERSTORM (Level 3) according to the NHMI Convective Hazard Scale. The measured kinetic energy transfer from hail impact and dynamic wind loading exceeds standard thresholds for potential structural and fixture damage to exposed building envelopes and outdoor installations.
+6. HYDROLOGICAL NOTES
+Short-duration high-intensity precipitation generated localized surface runoff and temporary ponding in low-lying areas. No sustained riverine flooding or groundwater saturation events were recorded in the immediate vicinity.
+CERTIFICATION
+The undersigned officer of the National Hydrometeorological Institute certifies that the data presented herein is accurate and derived from calibrated primary meteorological instruments. These conditions confirm the presence of a severe weather event capable of producing the reported mechanical impacts.
+AUTHORIZED SIGNATORY
+Dr. SYN-MET-08
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)

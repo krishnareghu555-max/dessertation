@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002907
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Primary oak roof ridge beam (House): Replacement item value  --> €18,200.00
+  * Upper hall gypsum plasterboard ceiling sheet (House): Repair: materials €2,996.85, labor €5,060.58, disposal €1,442.57  --> €9,500.00
+  * Rear chimney brickwork and mortar joints (House): Repair: materials €2,018.30, labor €3,993.74, disposal €1,487.96  --> €7,500.00
+  * Western eaves softwood fascia board strip (House): Repair: materials €2,594.69, labor €3,636.91, disposal €1,448.40  --> €7,680.00
+  * Mineral wool loft insulation batts (House): Replacement item value  --> €2,975.00
+
+Assessed total: €45,855.00
+VAT 20%: €9,171.00
+Total assessed: €55,026.00

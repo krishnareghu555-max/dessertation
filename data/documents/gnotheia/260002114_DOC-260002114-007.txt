@@ -1,0 +1,18 @@
+Invoice No. F260002114
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Load-bearing reinforced concrete basement wall section (House): Material €2,779.22, Labor €6,189.31, Disposal €1,031.47  ... €10,000.00
+  - Heavy-gauge steel security window assembly (House): Replacement item value  ... €2,000.00
+  - Primary timber-framed external entrance door (House): Material €460.95, Labor €822.58, Disposal €216.47  ... €1,500.00
+  - Ground floor gypsum plaster ceiling grid system (House): Replacement item value  ... €12,000.00
+  - Structural steel support column (House): Material €1,932.73, Labor €5,244.86, Disposal €822.41  ... €8,000.00
+  - Pre-cast concrete floor slab segment (House): Material €3,235.67, Labor €5,858.94, Disposal €2,905.39  ... €12,000.00
+
+Subtotal: €45,500.00
+VAT 20%: €9,100.00
+Total: €54,600.00

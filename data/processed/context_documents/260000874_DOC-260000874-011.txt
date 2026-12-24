@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000874
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Timber-framed party wall partition (House): Repair: materials €2,177.12, labor €5,587.07, disposal €2,035.81  --> €9,800.00
+  * External rendered masonry facade (House): Repair: materials €2,964.18, labor €6,005.00, disposal €1,030.82  --> €10,000.00
+  * UPVC casement window assembly (House): Replacement item value  --> €1,900.00
+  * Plasterboard ceiling lining (House): Repair: materials €2,158.21, labor €6,289.10, disposal €1,052.69  --> €9,500.00
+  * Roof truss framework (Outbuilding): Replacement item value  --> €7,500.00
+
+Assessed total: €38,700.00
+VAT 20%: €7,740.00
+Total assessed: €46,440.00

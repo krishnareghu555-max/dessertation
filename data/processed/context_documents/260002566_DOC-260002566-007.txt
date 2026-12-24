@@ -1,0 +1,17 @@
+Invoice No. F260002566
+Supplier: SYN-Contractor-28245
+Address: 273 SYN-Street-28245, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 44 028244
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Internal plasterboard partition wall separating utility room from corridor (House): Material €2,485.97, Labor €5,677.81, Disposal €1,836.22  ... €10,000.00
+  - Engineered oak wood flooring planks in the hallway (House): Material €1,824.13, Labor €5,604.97, Disposal €570.90  ... €8,000.00
+  - uPVC double-glazed casement window unit (House): Replacement item value  ... €2,000.00
+  - Galvanized steel cold-water distribution pipe (House): Replacement item value  ... €400.00
+  - Suspended gypsum fiberboard ceiling panel (House): Material €370.16, Labor €813.19, Disposal €316.65  ... €1,500.00
+
+Subtotal: €21,900.00
+VAT 20%: €4,380.00
+Total: €26,280.00

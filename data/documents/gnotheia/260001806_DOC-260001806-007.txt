@@ -1,0 +1,15 @@
+Invoice No. F260001806
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Secured Personal Effects - Interior Safe (Household contents): Replacement item value  ... €1,930.72
+  - Private Movable Assets - Master Suite (Household contents): Replacement item value  ... €1,941.84
+  - Reception Room Furnishings (Household contents): Replacement item value  ... €1,956.75
+
+Subtotal: €5,829.31
+VAT 20%: €1,165.86
+Total: €6,995.17

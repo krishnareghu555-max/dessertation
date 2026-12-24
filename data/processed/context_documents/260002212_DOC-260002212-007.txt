@@ -1,0 +1,17 @@
+Invoice No. F260002212
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Plastered ceiling surface above kitchen cooking zone (House): Material €3,634.42, Labor €5,108.18, Disposal €1,257.40  ... €10,000.00
+  - Dry-lined interior wall panel adjacent to chimney stack (House): Material €415.64, Labor €811.83, Disposal €272.53  ... €1,500.00
+  - Fixed electrical wiring trunking embedded in kitchen partition wall (House): Replacement item value  ... €800.00
+  - Brickwork chimney breast facade inside kitchen (House): Material €1,278.43, Labor €2,573.39, Disposal €273.80  ... €4,125.62
+  - Thermal insulation batts behind rear kitchen wall cavity (House): Material €3,576.79, Labor €4,202.89, Disposal €2,220.32  ... €10,000.00
+
+Subtotal: €26,425.62
+VAT 20%: €5,285.12
+Total: €31,710.74

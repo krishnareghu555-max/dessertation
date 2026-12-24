@@ -1,0 +1,17 @@
+Invoice No. F260000567
+Supplier: SYN-Contractor-98623
+Address: 721 SYN-Street-98623, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 22 098622
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Solid Oak Bookcase Unit (Household contents): Material €1,010.47, Labor €327.13, Disposal €71.44  ... €1,409.04
+  - Woven Rattan Storage Chest (Household contents): Replacement item value  ... €2,000.00
+  - Cotton Linen Blanket Set (Household contents): Material €240.85, Labor €92.96, Disposal €16.19  ... €350.00
+  - Fabric Upholstered Armchair (Household contents): Material €1,364.08, Labor €353.71, Disposal €156.83  ... €1,874.62
+  - Set of Four Wooden Dining Chairs (Household contents): Material €479.14, Labor €138.03, Disposal €106.39  ... €723.56
+
+Subtotal: €6,357.22
+VAT 20%: €1,271.44
+Total: €7,628.66

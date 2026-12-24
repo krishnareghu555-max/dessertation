@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-ATM-2026-0826-SYN04
+Date of Issuance: 2026-08-26
+Reporting Authority: Division of Convective Systems & Atmospheric Physics
+Reference Station ID: SYN-STN-04-KRP14 (Primary Atmospheric Monitoring Node)
+SUBJECT: Severe Convective Precipitation Event Analysis
+LOCATION: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+EVENT DATE/TIME: 2026-08-26, 14:30 – 17:15 Local Standard Time (LST)
+1. EVENT CLASSIFICATION AND SEVERITY INDEX
+The atmospheric conditions recorded on the specified date and geographic coordinates are officially classified as a Severe Convective Thunderstorm (SCS) with High-Intensity Precipitation. According to the National Hydrometeorological Severity Scale (NHSS), this event registered at Level 4 (Extreme Localized Forcing). The primary meteorological driver was identified as rapid upward vertical motion coupled with high moisture advection, resulting in significant liquid water accumulation and kinetic energy transfer against surface structures.
+2. METEOROLOGICAL OBSERVATIONS AND MEASUREMENTS
+Data collected from Reference Station SYN-STN-04-KRP14 and corroborated by local radar reflectivity indicate the following parameters during the active phase of the event:
+- Total Precipitation Accumulation: 48.2 millimeters within a 120-minute window.
+- Peak Precipitation Intensity: 19.5 millimeters per 10-minute interval (recorded at 15:45 LST).
+- Wind Velocity: Sustained winds of 45 km/h with peak gusts reaching 92 km/h from the southwest quadrant.
+- Atmospheric Pressure: Rapid barometric depression of -4.2 hPa over 60 minutes, indicating strong convective instability.
+- Temperature: Ambient air temperature ranged from 26°C to 29°C prior to frontal passage, with a rapid cooling gradient post-event.
+- Electrical Activity: 142 cloud-to-ground and intra-cloud lightning strikes detected within a 5-kilometer radius of the subject location.
+3. HYDROLOGICAL FORCING AND ATMOSPHERIC MECHANISM
+The recorded wind velocity and precipitation intensity generated a significant positive static pressure differential against vertical architectural openings. Meteorological modeling confirms that wind-driven rain, combined with the high kinetic energy of falling hydrometeors, was sufficient to overcome standard passive drainage thresholds in unshielded vertical shafts. The atmospheric forcing mechanism is definitively categorized as direct atmospheric precipitation ingress. No subsurface hydrological anomalies, groundwater table rise, fluvial overflow, or soil saturation events were detected in the immediate vicinity. The event represents a localized atmospheric forcing phenomenon consistent with severe convective weather patterns.
+4. OFFICIAL DETERMINATION
+The National Hydrometeorological Institute certifies that the atmospheric conditions on 2026-08-26 at the referenced coordinates constitute a severe convective event characterized by high-intensity precipitation and wind-driven hydrological forcing. The physical parameters recorded confirm that atmospheric precipitation was the primary and exclusive meteorological agent capable of inducing the reported ingress mechanism.
+END OF REPORT
+Authorized Signature: Dr. A. SYN-Name, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

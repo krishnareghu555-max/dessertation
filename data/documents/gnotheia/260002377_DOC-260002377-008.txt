@@ -1,0 +1,18 @@
+Invoice No. F260002377
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  ... €1,744.00
+  - Sony PlayStation 5 Disc Edition (Electronic devices): Replacement item value  ... €656.21
+  - Apple MacBook Air M2 13-inch (Serial: C02X9KJH) (Electronic devices): Material €1,597.58, Labor €229.19, Disposal €96.04  ... €1,922.81
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €1,300.77, Labor €80.55, Disposal €158.03  ... €1,539.35
+  - TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices): Replacement item value  ... €579.02
+  - Household contents (Household contents): Material €615.42, Labor €212.59, Disposal €91.98  ... €919.99
+
+Subtotal: €7,361.38
+VAT 20%: €1,472.28
+Total: €8,833.66

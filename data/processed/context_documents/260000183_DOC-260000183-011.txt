@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000183
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-03-20
+
+Damage assessment:
+  * Treated pine porch roof truss assembly (House): Repair: materials €6,398.03, labor €12,272.76, disposal €829.21  --> €19,500.00
+  * Reinforced concrete porch support column (House): Repair: materials €2,036.37, labor €3,992.26, disposal €1,471.37  --> €7,500.00
+  * Fiber cement exterior siding panel (House): Repair: materials €403.76, labor €795.44, disposal €75.80  --> €1,275.00
+  * Aluminum roof fascia board (House): Repair: materials €3,535.03, labor €11,076.61, disposal €4,888.36  --> €19,500.00
+  * Gypsum plasterboard ceiling sheet (House): Repair: materials €2,209.08, labor €5,262.08, disposal €1,428.84  --> €8,900.00
+
+Assessed total: €56,675.00
+VAT 20%: €11,335.00
+Total assessed: €68,010.00

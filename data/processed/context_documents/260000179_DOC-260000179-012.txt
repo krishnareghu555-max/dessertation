@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000179
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * External load-bearing masonry wall section (House): Replacement item value  --> €9,500.00
+  * Interior gypsum board partition walls (House): Replacement item value  --> €9,400.00
+  * Timber floor joist assembly (House): Repair: materials €3,744.91, labor €5,697.24, disposal €1,957.85  --> €11,400.00
+  * Main building gas supply pipe (House): Replacement item value  --> €380.00
+  * Exterior double-glazed window unit (House): Replacement item value  --> €1,760.00
+  * Suspended ceiling grid system (House): Repair: materials €2,577.65, labor €5,627.39, disposal €1,294.96  --> €9,500.00
+  * Solid wood entrance door and frame (House): Repair: materials €339.66, labor €740.81, disposal €319.53  --> €1,400.00
+
+Assessed total: €43,340.00
+VAT 20%: €8,668.00
+Total assessed: €52,008.00

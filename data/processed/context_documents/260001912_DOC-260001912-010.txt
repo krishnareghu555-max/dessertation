@@ -1,0 +1,13 @@
+Damage Calculation No. KS260001912
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Elevator (Flat): Repair: materials €1,386.53, labor €2,150.82, disposal €712.65  --> €4,250.00
+
+Assessed total: €4,250.00
+VAT 20%: €850.00
+Total assessed: €5,100.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001844
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Dark Grey Woven Fabric Sofa (Household contents): Repair: materials €2,118.68, labor €821.80, disposal €654.74  --> €3,595.22
+  * Solid Oak Dining Table Set (Household contents): Repair: materials €1,116.29, labor €309.25, disposal €99.39  --> €1,524.93
+  * Hand-Woven Wool Area Rug (Household contents): Replacement item value  --> €388.50
+  * Beige Linen Window Drapes (Household contents): Repair: materials €341.32, labor €107.43, disposal €11.01  --> €459.76
+  * Upholstered Reading Armchair (Household contents): Repair: materials €1,225.83, labor €299.69, disposal €223.16  --> €1,748.68
+
+Assessed total: €7,717.09
+VAT 20%: €1,543.42
+Total assessed: €9,260.51

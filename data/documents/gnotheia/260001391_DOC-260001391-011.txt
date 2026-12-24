@@ -1,0 +1,11 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-6323
+Inspection Date: 2026-08-12
+Location: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+I conducted a physical site inspection of the residential property to evaluate damage resulting from the severe weather event on 2026-08-05. The property is currently occupied and maintained as a private residence. The investigation focused on the physical condition of electronic devices and the electrical infrastructure following the reported storm.
+The findings indicate that lightning overvoltage destroyed the air conditioning control board in a multi-split system. This specific failure point acted as the primary entry vector for a high-voltage surge that propagated through the home’s wiring, causing collateral damage to multiple connected electronic assets.
+In the living room, I examined the Mitsubishi Electric MSZ-FD25VA Split-System Indoor Unit. The main logic and relay control board located inside the wall-mounted head unit is destroyed. Visual inspection confirms the board is completely fried, exhibiting carbonized traces and blown capacitors consistent with a direct voltage spike.
+In the master bedroom, the Samsung QN85B 55-inch Neo QLED Smart Television is heavily damaged. Although the display screen is physically intact, the internal power supply module and T-Con board are short-circuited and permanently fused. The unit is non-functional and will not power on.
+In the home office, the Apple MacBook Pro 14-inch M3 laptop is destroyed. The motherboard and USB-C charging ports are fried, showing clear signs of internal melting caused by the electrical surge while the device was connected to a power strip.
+In the hallway, the TP-Link Deco X50 Tri-Band Gigabit Mesh WiFi System Node is destroyed. The unit displays physical scorch marks around the Ethernet port area and emits a strong odor of burnt plastic, confirming the destruction of internal power regulation circuits.
+The physical evidence across all inspected rooms is consistent with a single external lightning strike event causing widespread overvoltage damage. The extent of hardware destruction represents a significant financial impact requiring full replacement of the affected units.

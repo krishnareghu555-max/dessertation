@@ -1,0 +1,17 @@
+Invoice No. F260001293
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-07-16
+Due Date: 2026-07-30
+
+Items:
+  - Samsung QN85C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,494.15
+  - Apple MacBook Pro 16-inch M3 Max Laptop (Electronic devices): Replacement item value  ... €2,295.70
+  - Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices): Material €254.19, Labor €30.66, Disposal €15.15  ... €300.00
+  - LG OLED55A3 55-inch OLED Television (Electronic devices): Material €1,369.99, Labor €164.31, Disposal €253.38  ... €1,787.68
+  - Apple Watch Series 9 GPS Cellular 45mm (Electronic devices): Material €784.74, Labor €139.02, Disposal €45.10  ... €968.86
+
+Subtotal: €8,846.39
+VAT 20%: €1,769.28
+Total: €10,615.67

@@ -1,0 +1,17 @@
+Invoice No. F260002422
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Samsung QN90C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €1,645.33
+  - Sony PlayStation 5 Slim Digital Edition Console (Electronic devices): Replacement item value  ... €679.41
+  - Apple MacBook Pro 14-inch M3 Pro Laptop (Electronic devices): Material €548.18, Labor €122.81, Disposal €32.55  ... €703.54
+  - Bose QuietComfort 45 Wireless Headphones (Electronic devices): Material €329.73, Labor €74.70, Disposal €31.72  ... €436.15
+  - LG OLED55C2 55-inch OLED Television (Electronic devices): Material €1,402.28, Labor €219.11, Disposal €88.59  ... €1,709.98
+
+Subtotal: €5,174.41
+VAT 20%: €1,034.88
+Total: €6,209.29

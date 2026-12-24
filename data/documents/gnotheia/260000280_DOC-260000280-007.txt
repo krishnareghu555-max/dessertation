@@ -1,0 +1,17 @@
+Invoice No. F260000280
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Charcoal grey upholstered armchair (Household contents): Material €1,143.59, Labor €495.02, Disposal €188.97  ... €1,827.58
+  - Solid oak rectangular dining table (Household contents): Material €825.61, Labor €241.75, Disposal €129.17  ... €1,196.53
+  - Natural wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - White cotton percale bedding ensemble (Household contents): Material €455.03, Labor €103.42, Disposal €83.97  ... €642.42
+  - Light pine multi-shelf bookcase (Household contents): Material €996.47, Labor €303.20, Disposal €120.76  ... €1,420.43
+
+Subtotal: €5,436.96
+VAT 20%: €1,087.39
+Total: €6,524.35

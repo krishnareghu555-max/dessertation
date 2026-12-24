@@ -1,0 +1,45 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL REPORT
+Report Reference: NHMI-2026-07-20-SYN08-FL
+Date of Issuance: 2026-07-20
+Subject: Severe Convective Storm and Flash Flood Event Analysis
+Location of Assessment: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This technical report documents the atmospheric and hydrological conditions recorded on 2026-07-20 in the vicinity of the specified assessment site. Data from the National Meteorological Network confirms the occurrence of a severe convective thunderstorm characterized by extreme precipitation rates and rapid hydrological response, resulting in a localized flash flood event. This document serves as an independent verification of the environmental conditions that precipitated the structural stress observed at the coordinates.
+2. METEOROLOGICAL CONDITIONS
+Atmospheric instability was identified early on the evening of 2026-07-20. Doppler radar systems monitored the development of a supercell thunderstorm complex moving across the KRP-92 region. The meteorological profile indicates a classic severe storm setup involving strong updrafts, rapid condensation, and heavy precipitation loading.
+Station ID: MET-SYN08-PRIMARY (Located 2.4 km NE of assessment site)
+Observation Period: 18:00 – 23:00 Local Time
+Key Measurements:
+- Barometric Pressure: A rapid pressure trough was detected, with a drop of 5.8 hPa recorded within a 90-minute window (19:15 to 20:45), indicating intense convective activity and storm intensification.
+- Wind Velocity: Sustained winds averaged 45 km/h, with peak gusts reaching 92 km/h at 20:12. These wind speeds contributed to surface turbulence and driving rain angles, exacerbating the impact of precipitation on exposed structures.
+- Precipitation Intensity: The primary precipitation event occurred between 19:30 and 21:45. The station recorded a cumulative total of 74.5 mm of rainfall. The peak intensity was measured at 52.0 mm per hour between 20:00 and 21:00.
+- Relative Humidity: Saturation levels (100%) were maintained throughout the event duration.
+Meteorological Analysis:
+The precipitation intensity significantly exceeded the local infiltration capacity of the soil and the design capacity of the municipal drainage infrastructure. The rapid accumulation of rainfall created immediate surface sheet flow, preventing water absorption and directing high volumes of runoff toward low-lying topographical sectors.
+3. HYDROLOGICAL RESPONSE
+The intense surface runoff rapidly impacted the local hydrological network. The speed of the water level rise is a critical factor in classifying the event type.
+Station ID: HYD-SYN08-RIVER-04 (Upstream gauge, approx. 400m from assessment site)
+Key Measurements:
+- Water Level Rise: The gauge recorded a vertical rise of 2.6 meters within a 120-minute period following the peak precipitation.
+- Flow Rate: Discharge volumes exceeded the channel capacity, resulting in overbank flow (flooding) at 20:45.
+- Velocity: Water velocity in the main channel reached 3.5 m/s, carrying significant sediment and debris load.
+Hydrological Analysis:
+The data confirms a "Flash Flood" classification. The rapidity of the water level rise (2.6 meters in 2 hours) distinguishes this event from slow-rising groundwater or tidal inundation. The mechanism of inundation at the assessment site was primarily driven by the combination of direct surface runoff and the overflow of the adjacent watercourse due to the excessive discharge volume.
+4. LOCAL IMPACT ASSESSMENT
+Field observations and hydrological modeling for the specific coordinates (28 SYN-Street-28) indicate the following environmental impacts:
+- Maximum Water Depth: Estimated at 1.4 meters at the base of the affected outbuilding structure.
+- Duration of Inundation: Water levels remained above the foundation threshold for approximately 4 hours.
+- Mechanism of Structural Stress: The rapid ingress of floodwater generated significant hydrostatic pressure differentials between the exterior and interior of the enclosed outbuilding. This pressure is the primary physical force responsible for the observed structural compromise of foundation walls and the failure of the building envelope.
+- Environmental Conditions: The environment remained fully saturated. No evidence of desiccation, drying, or rot-induced degradation was present in the hydrological record. The damage mechanism is strictly attributable to the kinetic energy and hydrostatic load of the floodwater.
+5. CLASSIFICATION AND CONCLUSION
+Based on the meteorological and hydrological data, the event is classified as follows:
+- Event Type: Severe Convective Thunderstorm with Associated Flash Flooding.
+- Severity Level: HIGH (Code Red Warning issued by NHMI).
+- Causal Mechanism: Pluvial (rainfall-induced) and Fluvial (river overflow) flooding.
+The data conclusively demonstrates that the physical conditions at the assessment site were dominated by rapid, high-volume water accumulation consistent with a flood event. The hydrological parameters confirm that the structural stress was caused by external water pressure and inundation, ruling out internal mechanical failure or environmental drying processes.
+Report Prepared By:
+Dr. [Synthetic Name], Senior Hydrologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 001 0000
+End of Report.

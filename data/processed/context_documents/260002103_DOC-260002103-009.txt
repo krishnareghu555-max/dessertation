@@ -1,0 +1,13 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-06
+Event Date: 2026-07-06
+Reference Location: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Primary Monitoring Station: NHMI-LTN-006
+METEOROLOGICAL OBSERVATIONS:
+Between 15:30 and 17:45 local time, the reference area was impacted by a severe convective thunderstorm. Station NHMI-LTN-006 recorded sustained winds of 12 m/s with peak gusts reaching 24 m/s from the southwest. Total precipitation accumulation measured 42 mm over a two-hour period. Atmospheric electrical activity was extreme, with 18 confirmed cloud-to-ground lightning strikes detected within a 5-kilometer radius of the station. Peak strike current exceeded 45 kA.
+SEVERITY CLASSIFICATION:
+Event Rating: HIGH
+Hazard Category: Severe Thunderstorm with Intense Lightning Activity
+Grid Impact Note: Proximity of direct strikes confirms high potential for induced voltage surges.
+END OF REPORT

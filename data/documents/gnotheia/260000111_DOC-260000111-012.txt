@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000111
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Main l-clad electrical entrance panel assembly (House): Replacement item value  --> €1,400.00
+  * Fixed wall-mounted secondary distribution board (House): Replacement item value  --> €1,425.00
+  * Hardwired recessed lighting fixtures (House): Replacement item value  --> €7,920.00
+  * Double-gang flush-mount socket outlets (House): Repair: materials €25.83, labor €39.04, disposal €22.13  --> €87.00
+  * Insulated copper supply cables running within ceiling void (House): Repair: materials €2,635.04, labor €5,094.39, disposal €1,770.57  --> €9,500.00
+
+Assessed total: €20,332.00
+VAT 20%: €4,066.40
+Total assessed: €24,398.40

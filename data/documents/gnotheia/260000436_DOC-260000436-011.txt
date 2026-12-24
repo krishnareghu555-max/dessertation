@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000436
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Samsung QN65Q80B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,739.38
+  * Apple MacBook Pro 14-inch M2 Pro Laptop (Electronic devices): Repair: materials €1,356.47, labor €162.27, disposal €143.99  --> €1,662.73
+  * Bose SoundLink Revolve II Bluetooth Speaker (Electronic devices): Replacement item value  --> €561.89
+  * Sony PlayStation 5 Digital Edition Console (Electronic devices): Repair: materials €544.28, labor €31.93, disposal €53.08  --> €629.29
+  * ASUS ROG Strix G15CE Desktop Computer (Electronic devices): Repair: materials €489.14, labor €132.54, disposal €34.35  --> €656.03
+
+Assessed total: €6,249.32
+VAT 20%: €1,249.86
+Total assessed: €7,499.18

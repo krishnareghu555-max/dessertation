@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001094
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Internal tempered glass shelf of wall-mounted bathroom vanity (Flat): Replacement item value  --> €5,700.00
+  * Lower hinged glass door panel of bathroom vanity (Flat): Repair: materials €317.16, labor €782.09, disposal €300.75  --> €1,400.00
+  * Frameless glass splashback behind washbasin (Flat): Repair: materials €145.08, labor €355.82, disposal €49.10  --> €550.00
+  * Ceramic tiled flooring beneath vanity unit (Flat): Repair: materials €897.09, labor €1,776.97, disposal €362.30  --> €3,036.36
+  * Wall-mounted l towel rail bracket (Flat): Repair: materials €613.48, labor €984.17, disposal €330.70  --> €1,928.35
+
+Assessed total: €12,614.71
+VAT 20%: €2,522.94
+Total assessed: €15,137.65

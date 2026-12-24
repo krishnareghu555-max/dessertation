@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-LTN-SYN09-0712
+REPORTED LOCATION: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-STA-SYN09-01 (Synoptic & Lightning Detection Node)
+DATE OF EVENT: 2026-07-12
+REPORT ISSUE DATE: 2026-07-12
+SEVERITY CLASSIFICATION: CLASS IV – SEVERE CONVECTIVE THUNDERSTORM WITH HIGH-INTENSITY ELECTRICAL DISCHARGE
+EVENT TYPE: MACROSCALE ATMOSPHERIC INSTABILITY RESULTING IN DIRECT SURFACE IMPACT
+EXECUTIVE METEOROLOGICAL ASSESSMENT:
+During the afternoon hours (13:45–16:30 Local Time), the NHMI monitoring network recorded a rapidly intensifying convective system moving across the SYN-City-09 basin. The atmospheric profile exhibited extreme vertical instability, characterized by a Convective Available Potential Energy (CAPE) index exceeding 3,200 J/kg and a Lifted Index (LI) of -14.5. These parameters indicate a highly unstable environment conducive to severe electrical activity and localized structural impact.
+LIGHTNING DETECTION NETWORK (LDN) DATA:
+At approximately 14:52 Local Time, the NHMI-STA-SYN09-01 lightning mapping array registered a high-amplitude cloud-to-ground (CG) discharge at coordinates corresponding to the reported location. The peak current amplitude was measured at 84.5 kA (±5%), with a return stroke duration of 1.2 ms. The discharge vector analysis confirms a direct surface impact trajectory. The recorded current magnitude exceeds the NHMI threshold for significant thermal energy transfer and localized ignition potential at ground level.
+WIND AND PRECIPITATION METRICS:
+Concurrent with the electrical discharge, the primary synoptic station recorded sustained winds of 68 km/h with peak gusts reaching 92 km/h from the southwest. Precipitation intensity peaked at 42.5 mm/hour between 14:40 and 15:10. Barometric pressure dropped rapidly from 1012 hPa to 998 hPa within a 45-minute window, consistent with the passage of a mature severe thunderstorm cell.
+TECHNICAL CONCLUSION:
+The recorded parameters satisfy NHMI criteria for a severe convective storm with direct electrical impact. The high peak current amplitude and direct strike vector confirm the presence of sufficient thermal and mechanical energy to induce localized physical effects at the specified coordinates. Atmospheric conditions were highly conducive to intense lightning activity, with no recorded anomalies suggesting indirect discharge, non-convective weather phenomena, or external meteorological interference.
+This report certifies the meteorological conditions present at the specified coordinates and timestamp. Further analysis of structural impact or event classification falls outside the technical scope of the National Hydrometeorological Institute.
+AUTHORIZED BY: DR. E. KRAJČÍK, CHIEF METEOROLOGIST
+DEPARTMENT OF ATMOSPHERIC PHYSICS & LIGHTNING RESEARCH
+NHMI CENTRAL OFFICE, SYN-COUNTRY

@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT
+Report Reference: NHMI-2026-0823-SYN02-A
+Date of Issuance: 2026-08-23
+EVENT LOCATION REFERENCE:
+22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Convective Thunderstorm with Extreme Hailfall and Destructive Wind Gusts
+MONITORING STATION DATA:
+Primary Reference Station: NHMI-SYN02-MET (Proximity: <2.5 km from reference coordinates)
+Observation Window: 13:15 – 15:45 SYN-Local Time (Peak intensity recorded between 14:22 – 14:44)
+METEOROLOGICAL PARAMETERS:
+- Maximum Instantaneous Wind Gust: 104 km/h (Direction: 315° NW)
+- Sustained Surface Wind Speed: 68–76 km/h
+- Total Precipitation Accumulation (2-hour period): 52.3 mm
+- Peak Precipitation Intensity: 34 mm/hour
+- Surface Barometric Pressure Drop: -4.8 hPa within 50 minutes
+- Lightning Activity: 21 cloud-to-ground strikes recorded within a 1 km radius of the station
+HAIL CHARACTERISTICS:
+- Maximum Measured Diameter: 49 mm (±2 mm tolerance)
+- Hailstone Structure: Dense, concentric ice layering indicating prolonged suspension in intense updrafts exceeding 28 m/s vertical velocity.
+- Hail Fall Duration: Approximately 24 minutes
+- Spatial Distribution: Highly localized convective corridor, approximately 1.4 km in width, translating northeast at 26 km/h.
+RADAR AND ATMOSPHERIC ANALYSIS:
+Dual-polarization weather radar data confirmed a mature supercell structure with a pronounced mesocyclone. High differential reflectivity (Zdr) values and significant correlation coefficient attenuation were observed, consistent with large hail aloft and rapid melting layers. Environmental Convective Available Potential Energy (CAPE) peaked at 2,950 J/kg. Strong vertical wind shear (0–6 km: 48 knots) supported the organized rotation necessary for the production of exceptionally large hailstones.
+SEVERITY CLASSIFICATION:
+NHMI Convective Severity Index (CSI): 4.9 (Extreme)
+Hail Impact Potential: Critical. Hailstones exceeding 45 mm in diameter possess sufficient kinetic energy to cause severe mechanical deformation and structural failure to unshielded exterior architectural elements and building envelopes.
+OFFICIAL METEOROLOGICAL VERIFICATION:
+The atmospheric conditions documented on 2026-08-23 represent a high-energy, rapidly intensifying convective event. The recorded parameters confirm the presence of destructive hail and wind gusts within the specified geographic zone. This report serves as the definitive technical assessment of the meteorological conditions associated with the event.
+END OF REPORT

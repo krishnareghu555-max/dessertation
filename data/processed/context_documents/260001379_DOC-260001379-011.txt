@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001379
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Main Slope Clay Roof Tiling (House): Replacement item value  --> €18,600.00
+  * South Facing External Render (House): Repair: materials €1,699.34, labor €3,925.38, disposal €1,875.28  --> €7,500.00
+  * Dormer Window Glazing Unit (House): Replacement item value  --> €1,800.00
+  * Secondary Roof Underlayment (House): Repair: materials €5,772.62, labor €10,298.76, disposal €1,728.62  --> €17,800.00
+
+Assessed total: €45,700.00
+VAT 20%: €9,140.00
+Total assessed: €54,840.00

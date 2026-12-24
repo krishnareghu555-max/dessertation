@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002224
+Assessor: SYN-Inspector-17740
+Address: 757 SYN-Street-17740, SYN-City-10, KRP-76 01, SYN-Country
+Property Address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 39 017739
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Rear reinforced concrete foundation wall (House): Repair: materials €3,013.78, labor €5,125.86, disposal €760.36  --> €8,900.00
+  * Eastern exterior masonry load-bearing wall (House): Repair: materials €3,265.77, labor €5,979.10, disposal €255.13  --> €9,500.00
+  * Basement concrete floor slab (House): Repair: materials €1,163.42, labor €2,211.28, disposal €479.65  --> €3,854.35
+  * Exterior timber-framed sliding patio door frame (House): Repair: materials €271.53, labor €905.76, disposal €142.71  --> €1,320.00
+  * Rear roof fascia board (House): Repair: materials €3,640.78, labor €4,747.62, disposal €1,395.15  --> €9,783.55
+
+Assessed total: €33,357.90
+VAT 20%: €6,671.58
+Total assessed: €40,029.48

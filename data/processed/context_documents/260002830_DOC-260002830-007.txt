@@ -1,0 +1,16 @@
+Invoice No. F260002830
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-03-11
+Due Date: 2026-03-25
+
+Items:
+  - Tempered Glass Skylight Unit (House): Replacement item value  ... €8,000.00
+  - Wooden Roof Truss Beam (House): Material €5,008.99, Labor €12,425.15, Disposal €2,565.86  ... €20,000.00
+  - Plasterboard Ceiling Panel (House): Material €436.68, Labor €902.78, Disposal €160.54  ... €1,500.00
+  - Roof Sheathing Plywood (House): Material €4,381.83, Labor €10,759.43, Disposal €4,858.74  ... €20,000.00
+
+Subtotal: €49,500.00
+VAT 20%: €9,900.00
+Total: €59,400.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001686
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Repair: materials €1,580.14, labor €186.56, disposal €64.50  --> €1,831.20
+  * Apple MacBook Pro 14-inch M3 Laptop Computer (Electronic devices): Replacement item value  --> €2,158.02
+  * Sony PlayStation 5 Gaming Console (Electronic devices): Replacement item value  --> €707.67
+  * Apple MacBook Pro 16-inch M3 Max control boards (Electronic devices): Replacement item value  --> €2,098.22
+
+Assessed total: €8,549.97
+VAT 20%: €1,709.99
+Total assessed: €10,259.96

@@ -1,0 +1,17 @@
+Invoice No. F260002664
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - High-back linen upholstered armchair (Household contents): Material €1,404.40, Labor €233.62, Disposal €247.93  ... €1,885.95
+  - Solid oak dining side chair (Household contents): Material €442.37, Labor €166.64, Disposal €136.70  ... €745.71
+  - Wool-blend hallway runner rug (Household contents): Material €252.78, Labor €54.37, Disposal €42.85  ... €350.00
+  - Hand-glazed ceramic floor vase (Household contents): Replacement item value  ... €9,408.36
+  - Canvas laundry storage hamper (Household contents): Material €159.29, Labor €28.48, Disposal €12.23  ... €200.00
+
+Subtotal: €12,590.02
+VAT 20%: €2,518.00
+Total: €15,108.02

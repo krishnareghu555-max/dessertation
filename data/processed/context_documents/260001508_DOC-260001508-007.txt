@@ -1,0 +1,17 @@
+Invoice No. F260001508
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Plasterboard ceiling panels (Flat): Replacement item value  ... €1,500.00
+  - Engineered wood floorboards (Flat): Material €1,084.73, Labor €3,033.67, Disposal €881.60  ... €5,000.00
+  - Interior drywall partition (Flat): Replacement item value  ... €5,000.00
+  - uPVC window units (Flat): Replacement item value  ... €1,200.00
+  - Fixed kitchen cabinetry base (Flat): Replacement item value  ... €15,000.00
+
+Subtotal: €27,700.00
+VAT 20%: €5,540.00
+Total: €33,240.00

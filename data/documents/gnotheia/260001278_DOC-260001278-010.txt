@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001278
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Cassette ceiling panels in first-floor corridor (House): Replacement item value  --> €1,275.00
+  * Timber fire-rated exit door assembly in stairwell (House): Repair: materials €426.27, labor €651.56, disposal €272.17  --> €1,350.00
+  * Plasterboard wall lining on ground-floor landing (House): Repair: materials €3,831.70, labor €7,241.58, disposal €686.72  --> €11,760.00
+  * Oak-effect vinyl flooring in basement storage room (House): Repair: materials €2,123.16, labor €3,629.61, disposal €1,527.23  --> €7,280.00
+  * Timber skirting board run along second-floor hallway (House): Repair: materials €3,630.41, labor €7,818.14, disposal €311.45  --> €11,760.00
+
+Assessed total: €33,425.00
+VAT 20%: €6,685.00
+Total assessed: €40,110.00

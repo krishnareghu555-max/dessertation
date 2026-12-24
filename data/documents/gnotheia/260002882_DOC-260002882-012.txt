@@ -1,0 +1,17 @@
+Invoice No. F260002882
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Large three-seater fabric sofa (Household contents): Material €2,504.47, Labor €767.62, Disposal €216.24  ... €3,488.33
+  - Wooden sideboard cabinet (Household contents): Material €1,230.23, Labor €454.43, Disposal €87.13  ... €1,771.79
+  - Thick woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Emergency plumber call-out service (Waterleakage expenses): Service: Material €519.47, Labor €808.16, Disposal €209.11  ... €1,536.74
+  - Professional water extraction service (Cleaning and drying property expenses): Service: Material €205.00, Labor €509.18, Disposal €313.94  ... €1,028.12
+
+Subtotal: €8,174.98
+VAT 20%: €1,635.00
+Total: €9,809.98

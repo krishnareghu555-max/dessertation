@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002915
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Rectangular tempered glass dining table (Household contents): Replacement item value  --> €89.00
+  * Solid oak sideboard (Household contents): Repair: materials €1,089.82, labor €196.03, disposal €135.98  --> €1,421.83
+  * Woven wool area rug (Household contents): Repair: materials €261.91, labor €46.66, disposal €72.93  --> €381.50
+  * Upholstered fabric armchair (Household contents): Repair: materials €333.87, labor €70.91, disposal €2.84  --> €407.62
+
+Assessed total: €2,299.95
+VAT 20%: €459.99
+Total assessed: €2,759.94

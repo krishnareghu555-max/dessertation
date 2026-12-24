@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0804-SYN03
+Date of Issue: 2026-08-04
+Classification: Public / Technical Assessment
+SUBJECT: Severe Convective Storm and Lightning Activity Analysis
+LOCATION: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+EVENT PERIOD: 2026-08-04, 14:00 – 18:30 Local Time
+1. EVENT OVERVIEW
+This document records the hydrometeorological conditions associated with a severe convective weather system affecting the SYN-City-03 administrative district on 04 August 2026. The event manifested as a rapidly intensifying supercell thunderstorm characterized by extreme electrical discharge density, heavy precipitation, and strong convective winds. All data presented are derived from certified NHMI ground stations, automated weather networks, and the national lightning detection array.
+2. STATION MEASUREMENTS AND OBSERVATIONS
+Primary atmospheric data were collected at NHMI Surface Station SYN03-LAT (Coordinates: 48.12°N, 17.85°E), situated approximately 1.2 km from the subject coordinates. Between 15:30 and 16:45, the station registered the following parameters:
+- Precipitation: 48.7 mm accumulated over a 60-minute interval. Peak intensity reached 22.4 mm per 10 minutes at 16:15.
+- Wind Speed: Sustained winds of 65 km/h with peak gusts reaching 118 km/h at 16:12.
+- Atmospheric Pressure: Rapid barometric fall of 6.2 hPa within 45 minutes, indicating a mature low-pressure mesocyclone.
+- Temperature: Ambient temperature decreased from 29.8°C to 21.4°C during the storm core passage.
+- Visibility: Reduced to less than 400 meters due to heavy rain and localized hail.
+3. ELECTRICAL ACTIVITY AND SEVERITY CLASSIFICATION
+The NHMI Lightning Detection Network (LDN) recorded exceptional electrical activity concurrent with the surface parameters. A total of 512 cloud-to-ground (CG) strikes were logged within a 10-kilometer radius of the subject location between 15:00 and 17:00. Peak strike density occurred at 16:28, with 48 CG strikes per minute. Multiple high-amplitude discharges were detected within 500 meters of the reporting coordinates, with a maximum recorded return stroke current of 85 kA.
+Based on the Integrated Severity Index (ISI) combining wind velocity, precipitation rate, and electrical discharge density, this event is officially classified as:
+- SEVERE THUNDERSTORM (Level 4)
+- EXTREME LIGHTNING HAZARD
+4. TECHNICAL NOTE ON ATMOSPHERIC ELECTRICAL PHENOMENA
+The recorded electromagnetic parameters are consistent with the generation of steep-fronted transient voltage surges in low-voltage distribution networks. The proximity of high-current cloud-to-ground discharges to utility infrastructure creates significant electromagnetic induction. Such meteorological conditions represent a documented physical mechanism for the propagation of overvoltage transients into connected residential circuits, potentially resulting in simultaneous electrical equipment failure.
+This assessment is based exclusively on certified hydrometeorological observations and complies with ISO 9001 quality standards for environmental monitoring.
+Authorized Signature:
+Dr. L. Kováč
+Senior Meteorologist, Storm Analysis Division
+National Hydrometeorological Institute

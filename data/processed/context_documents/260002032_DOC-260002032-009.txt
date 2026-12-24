@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0805-SYN05-ATM
+DATE OF ISSUE: 2026-08-05
+REPORTING PERIOD: 2026-08-05 13:00 – 18:00 LOCAL TIME
+REFERENCE LOCATION: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+1. EVENT CLASSIFICATION AND SUMMARY
+On the afternoon of 2026-08-05, a severe, highly localized convective thunderstorm system developed rapidly over the SYN-City-05 administrative district. The meteorological event is officially classified under the National Hazard Scale as a "Severe Convective Storm – Level 3 (Orange Alert)." The primary characteristics included intense short-duration precipitation, strong gusty winds, and a marked barometric pressure drop. The event duration at the reference location was approximately 90 minutes, with peak intensity occurring between 14:45 and 15:30.
+2. METEOROLOGICAL MEASUREMENTS AND STATION DATA
+Data recorded by the primary automated monitoring station (Station ID: NHMI-SYN05-CORE, elevation: 142m) located within 2.5 km of the reference coordinates confirms the following parameters:
+- Precipitation Intensity: Peak rainfall rate reached 52 mm per hour. Total accumulated precipitation at the station was 74 mm over the 5-hour observation window.
+- Wind Conditions: Sustained winds averaged 45 km/h. Maximum recorded gusts reached 98 km/h (Direction: NW), corresponding to Force 9 on the Beaufort scale.
+- Atmospheric Pressure: A rapid pressure fall of 9 hPa was recorded within a 20-minute interval, indicative of strong convective updrafts.
+- Temperature: Ambient temperature dropped from 29.5°C to 18.2°C during the storm passage.
+- Radar Confirmation: NHMI Doppler radar data verified a localized precipitation core with a maximum reflectivity value of 55 dBZ directly overhead the reference sector.
+3. HYDROLOGICAL AND ENVIRONMENTAL CONTEXT
+The National Hydrometeorological Institute’s hydrological monitoring network (HGN-SYN05) confirms that all water accumulation at ground level was of direct atmospheric origin. There was no recorded rise in the regional groundwater table, nor was there any evidence of fluvial flooding, river overflow, subsurface water intrusion, or waterlogging in the immediate vicinity of the reference location. Surface runoff was characterized by rapid drainage due to the high-intensity nature of the rainfall.
+The combination of high-intensity vertical rainfall and strong horizontal wind gusts created meteorological conditions conducive to wind-driven rain penetration. These parameters are consistent with the physical mechanism of external water ingress through compromised building envelopes or roof structures exposed to severe convective weather.
+4. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-05, the reference location was subjected to a severe atmospheric precipitation event with wind gusts exceeding 90 km/h and rainfall intensities surpassing 50 mm/h. The event was strictly of atmospheric origin, with no contributing factors from groundwater rise, floodplain inundation, or subsurface water movement. These conditions represent a recognized severe weather hazard capable of causing external water ingress to structures.
+AUTHORIZED SIGNATURE:
+Dr. J. Kovač
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

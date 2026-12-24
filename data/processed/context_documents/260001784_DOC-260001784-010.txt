@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0719-SYN07
+Date of Issue: 2026-07-19
+Station Identifier: STN-SYN07-01 (Primary Regional Monitor)
+SUBJECT: Atmospheric Conditions and Electrical Discharge Assessment
+LOCATION: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+OBSERVATION PERIOD: 2026-07-19, 12:00–16:00 Local Time
+This document provides the objective hydrometeorological data recorded by the National Monitoring Network in relation to the severe convective event occurring on the date specified above. The analysis is based on calibrated instruments at station STN-SYN07-01 and corroborating regional lightning detection arrays.
+SYNOPTIC OVERVIEW AND LOCAL CONDITIONS:
+During the afternoon observation window, the region experienced a rapidly developing severe thunderstorm complex. Synoptic charts indicate a strong low-pressure trough moving across the sector, generating significant atmospheric instability. Surface temperature readings peaked at 29.8°C, while the dew point remained elevated at 27.1°C, resulting in a minimal dew point depression of less than 3°C. These parameters indicate extremely high moisture content within the lower troposphere, a critical precursor to intense convective activity. Convective Available Potential Energy (CAPE) values exceeded 2,600 J/kg, confirming the atmosphere was highly unstable and capable of sustaining powerful updrafts.
+PRECIPITATION AND WIND MEASUREMENTS:
+The station recorded a severe rainfall event with a cumulative total of 54.7 mm within a 90-minute period (13:45–15:15). Peak precipitation intensity reached 31 mm per hour. Concurrent wind telemetry logged sustained speeds of 48 km/h, with gusts exceeding 98 km/h from a north-westerly quadrant. Vertical wind shear between 0–6 km altitude was measured at 25 m/s, supporting the organization of long-lived supercell structures. Based on these metrics, the event is classified under Severity Class IV (Severe Thunderstorm) per national hydrometeorological standards.
+ELECTRICAL ACTIVITY ASSESSMENT:
+Lightning mapping network data detected significant atmospheric discharge activity between 14:10 and 14:50. A total of 52 cloud-to-ground (CG) lightning strokes were logged within a 5-kilometer radius of the referenced coordinates. Peak current amplitudes for individual discharges exceeded 40 kA, consistent with high-energy direct atmospheric strikes. No anomalous geomagnetic fluctuations or non-meteorological electrical disturbances were detected in the atmospheric data stream. The recorded parameters are consistent with the meteorological profile required for direct lightning strike classification, confirming the presence of extreme electrical hazard conditions during the specified timeframe.
+This assessment concludes the technical weather evaluation. Data integrity has been verified against redundant sensor arrays.
+Signed:
+Dr. L. M. Horvath
+Senior Hydrometeorologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 100 0000

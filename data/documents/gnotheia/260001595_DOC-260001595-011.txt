@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001595
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Basement North Retaining Wall (House): Repair: materials €1,664.55, labor €5,864.82, disposal €1,870.63  --> €9,400.00
+  * Ground Floor Concrete Slab (House): Repair: materials €2,800.63, labor €6,440.79, disposal €1,558.58  --> €10,800.00
+  * Exterior Foundation Drainage Network (House): Replacement item value  --> €7,500.00
+  * Internal Basement Wall Rendering (House): Repair: materials €3,232.23, labor €4,861.01, disposal €506.76  --> €8,600.00
+  * Basement Fixed Window Frames (House): Repair: materials €644.91, labor €969.59, disposal €285.50  --> €1,900.00
+
+Assessed total: €38,200.00
+VAT 20%: €7,640.00
+Total assessed: €45,840.00

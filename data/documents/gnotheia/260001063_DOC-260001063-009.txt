@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001063
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Water-saturated gypsum plasterboard ceiling sheet (House): Repair: materials €2,323.18, labor €5,374.05, disposal €1,902.77  --> €9,600.00
+  * Damp softwood roof rafter at valley intersection (House): Repair: materials €3,064.02, labor €7,708.53, disposal €3,176.54  --> €13,949.09
+  * Stained and peeling emulsion paint finish on interior partition wall (House): Repair: materials €684.33, labor €1,806.59, disposal €224.94  --> €2,715.86
+  * Warped engineered wood flooring plank (House): Repair: materials €2,594.27, labor €4,502.23, disposal €403.50  --> €7,500.00
+  * Compromised asphalt shingle tile section along roof valley (House): Replacement item value  --> €18,200.00
+
+Assessed total: €51,964.95
+VAT 20%: €10,392.99
+Total assessed: €62,357.94

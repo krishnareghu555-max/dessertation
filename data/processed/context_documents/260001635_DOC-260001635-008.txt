@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-35
+- Policy ID: PZ-PBI-000000036
+- Claim ID: 260001635
+- Date of loss: 2026-07-24
+- Date reported: 2026-07-26
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to House
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+- Contact phone: SYN-Phone+884 38 000038
+- Contact IBAN: VLT00 0000 0000 0000 0000 39
+Damaged items
+- Integrated Heat Pump Electrical Control Board (House / Overvoltage): REPLACEMENT  Estimated cost: €8000
+- Fixed Heat Pump Fan Motor Assembly (House / Overvoltage): REPAIR  Estimated cost: €9000
+- Main Distribution Board Surge Protection Device (House / Overvoltage): REPLACEMENT  Estimated cost: €900
+- Concealed Copper Power Cabling Run (House / Overvoltage): REPAIR  Estimated cost: €8500
+- Hardwired Heat Pump Connection Terminals (House / Overvoltage): REPAIR  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-9 SYN-Family-35, and I am submitting this claim under policy number PZ-PBI-000000036, reference claim ID 260001635, for damage that occurred at my home located at 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country. The loss took place on Friday, July 24, 2026, during a severe summer thunderstorm that brought heavy rain and frequent lightning strikes across our area in the late afternoon. Our house was fully occupied at the time, and we were inside when we heard a loud crack of thunder followed almost immediately by the sound of electrical arcing coming from the utility room and the hallway.
+The cause of this loss was a lightning-induced overvoltage that traveled through the local power lines and surged directly into our home’s fixed electrical installation, destroying the heat pump EEV regulator and fan motor. When I went to inspect the system, I found that the integrated electrical control board inside the utility room had been completely fried by the surge, with visible scorch marks and melted circuitry. Outside, the permanently mounted fan motor assembly attached to the heat pump casing had short-circuited and seized up entirely due to the overload.
+Inside the hallway electrical closet, the surge protection device built into our main distribution board had blown and fused solid after absorbing the initial impact of the lightning strike. The intense electrical arc also traveled through the concealed copper power cabling run inside the wall cavities between the utility room and the hallway, melting the insulation and corroding the conductors. Finally, the hardwired connection terminals in the utility room that secure the electrical feed to the heat pump were heavily charred, with the metal contacts welded together from the excessive current. While the heat pump housing itself remains physically in place, the internal components are no longer functional, and the electrical connections leading to it are compromised.
+As soon as I realized the electrical systems were compromised, I took immediate action by disconnecting the affected equipment from the main power supply to prevent any further damage or risk of fire. I have left all damaged components exactly as they are for inspection and have taken clear photographs of the control board, the fan motor, the distribution panel, the wall cavities where the wiring was exposed, and the connection terminals. A certified building electrician has already visited the property and confirmed through diagnostic testing that the damage pattern is consistent with a lightning-induced overvoltage event entering through the fixed building wiring.
+Declarations:
+I confirm the following regarding this claim: The building and premises are owned by me as the policyholder. The insured location is used primarily for its intended residential purpose as specified in the policy. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow full inspection of the property and have preserved all damaged items and provided photographic documentation.
+I can be reached at any time at SYN-Phone+884 38 000038, and my banking details for settlement are VLT00 0000 0000 0000 0000 39. I trust this narrative accurately reflects the lightning-induced overvoltage event and the resulting structural and electrical damage to my home. I look forward to your review and guidance on the next steps for restoration.

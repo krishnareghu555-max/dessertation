@@ -1,0 +1,17 @@
+Invoice No. F260001518
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - 12mm Tempered Glass Rooflight Pane (House): Replacement item value  ... €8,000.00
+  - Galvanized Steel Rooflight Frame (House): Material €3,422.38, Labor €3,982.38, Disposal €595.24  ... €8,000.00
+  - Plasterboard Ceiling Sheet (House): Material €2,905.69, Labor €6,385.50, Disposal €708.81  ... €10,000.00
+  - Timber Ceiling Joist (House): Material €2,081.87, Labor €4,029.00, Disposal €1,798.86  ... €7,909.73
+  - Decorative Plaster Cornice (House): Material €1,963.56, Labor €4,624.32, Disposal €1,412.12  ... €8,000.00
+
+Subtotal: €41,909.73
+VAT 20%: €8,381.95
+Total: €50,291.68

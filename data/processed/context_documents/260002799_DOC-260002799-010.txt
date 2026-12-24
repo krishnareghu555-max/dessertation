@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002799
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Clay Ridge Roof Tiles (House): Replacement item value  --> €19,000.00
+  * Red Brick Chimney Stack (House): Repair: materials €2,256.58, labor €4,228.95, disposal €1,014.47  --> €7,500.00
+  * Oak Ceiling Joists (House): Replacement item value  --> €9,500.00
+  * Gypsum Plaster Interior Wall Lining (House): Repair: materials €2,966.15, labor €4,937.51, disposal €1,696.34  --> €9,600.00
+  * Copper Electrical Service Cabling (House): Repair: materials €2,381.57, labor €4,184.80, disposal €1,273.63  --> €7,840.00
+
+Assessed total: €53,440.00
+VAT 20%: €10,688.00
+Total assessed: €64,128.00

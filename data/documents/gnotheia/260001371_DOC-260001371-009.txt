@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0728-SYN04-WIND
+Date of Issue: 2026-07-28
+Reference Location: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report provides the official technical assessment of atmospheric and hydrological conditions recorded on 2026-07-28 in the vicinity of the specified reference location. Data confirms the occurrence of a severe localized convective thunderstorm system. The recorded wind and precipitation parameters exceed the national thresholds established for storm classification and are consistent with the physical mechanisms required for wind-induced structural dislodgement and water infiltration.
+2. STATION IDENTIFICATION AND MEASUREMENT PROTOCOL
+Primary meteorological data was sourced from Automated Weather Station NHMI-SYN04-A1, situated within the northern sector of SYN-City-04. In accordance with NHMI observational standards, when localized anemometry is not available at the exact point of impact, data from the nearest calibrated reference station is utilized as the definitive proxy. This methodology ensures accurate representation of the synoptic and mesoscale conditions affecting the broader locality.
+3. RECORDING PARAMETERS (14:00–16:30 LOCAL TIME)
+- Peak Wind Gust: 118 km/h (Southwesterly quadrant)
+- Sustained Wind Speed (10-minute average): 74 km/h
+- Maximum Rainfall Intensity: 52 mm/hour
+- Total Accumulated Precipitation: 41 mm
+- Barometric Pressure Decline: -8 hPa over a 45-minute interval
+4. SEVERITY CLASSIFICATION
+Based on the peak gust velocity exceeding 100 km/h and the rapid barometric pressure drop indicative of strong updrafts, the event is classified as a Severe Convective Thunderstorm with Embedded Wind Storm conditions (Category 2). The recorded wind speeds are statistically significant and surpass the established threshold for structural wind-load stress on standard residential roofing profiles.
+5. HYDROLOGICAL AND CAUSAL ASSESSMENT
+The precipitation profile indicates a high-intensity, short-duration rainfall event characteristic of mature cumulonimbus cells. Hydrological analysis confirms the water ingress mechanism was driven exclusively by atmospheric precipitation and wind-driven rain penetration. There is no evidence of subsurface water table elevation, aquifer pressure, or groundwater upwelling contributing to the reported conditions. The hydrological risk is strictly limited to surface runoff and direct precipitation infiltration, explicitly ruling out groundwater inundation as a causative factor.
+6. CONCLUSION
+The meteorological record for 2026-07-28 substantiates the presence of extreme wind and rainfall parameters at the time of the reported incident. The measured conditions align with the physical mechanisms required to cause wind-induced structural dislodgement and subsequent water infiltration. This report serves as the official technical verification of the atmospheric event.
+Dr. E. Varga, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

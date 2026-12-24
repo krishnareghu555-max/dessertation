@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000966
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Fixed copper branch circuit wiring running along kitchen wall studs (Flat): Replacement item value  --> €750.00
+  * Wall-mounted multi-gang power outlet assembly serving built-in appliances (Flat): Repair: materials €30.22, labor €46.06, disposal €13.72  --> €90.00
+  * Main electrical distribution board enclosure and internal busbar terminals (Flat): Replacement item value  --> €1,395.00
+  * Built-in dishwasher fixed control interface panel mounted beneath countertop (Flat): Replacement item value  --> €1,365.00
+  * Surge arrestor module installed inside the primary electrical panel (Flat): Replacement item value  --> €1,365.00
+
+Assessed total: €4,965.00
+VAT 20%: €993.00
+Total assessed: €5,958.00

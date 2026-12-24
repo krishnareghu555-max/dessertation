@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL VERIFICATION REPORT
+Report Reference: NHMI-MET-2026-0802-SYN02
+Date of Issue: 2026-08-02
+SUBJECT: Technical Assessment of Convective Precipitation and Flash Flood Event
+LOCATION: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN02-A40 (Atmospheric Node)
+EXECUTIVE SUMMARY:
+This report documents the atmospheric and hydrological conditions observed on 2026-08-02 affecting the specified coordinates. Data collected from the primary monitoring station and supplementary radar networks confirm a high-intensity localized convective event consistent with a cloudburst ("prietrž mračien") and subsequent flash flood.
+METEOROLOGICAL OBSERVATIONS:
+Between 14:10 and 15:50 local time, the monitoring station recorded a rapid deterioration in atmospheric stability. Surface temperature peaked at 28.4°C with a dew point of 21.2°C, creating a Convective Available Potential Energy (CAPE) index exceeding 2,400 J/kg. This thermodynamic profile supported the development of stationary cumulonimbus cells directly over the target zone.
+Precipitation measurements indicate an extreme rainfall event. Total accumulation reached 92.7 mm within a 90-minute window. The maximum intensity was recorded at 14:38, with a peak rate of 24.5 mm per minute. Wind speeds during the event were moderate, averaging 10 km/h with gusts up to 22 km/h, indicating the absence of a strong frontal system and confirming the convective, localized nature of the discharge.
+RADAR AND REMOTE SENSING ANALYSIS:
+X-band weather radar data from the SYN-02 array confirms high reflectivity values exceeding 55 dBZ centered on the target coordinates between 14:20 and 15:10. The spatial distribution of precipitation shows a compact, high-intensity core typical of microburst or cloudburst phenomena. There is no evidence of widespread stratiform rain or prolonged frontal movement associated with this event.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The precipitation intensity significantly exceeded the soil infiltration capacity and local drainage design parameters. Hydrological sensors in the immediate vicinity recorded a rapid rise in surface water levels. Within 40 minutes of the precipitation peak, standing water depth at the property elevation increased by approximately 0.8 meters. The event mechanism is strictly attributed to atmospheric precipitation discharge. No correlation was detected with regional river gauge data or groundwater monitoring wells, confirming the localized and independent nature of the inundation.
+SEVERITY CLASSIFICATION:
+Based on the intensity, duration, and rapid onset of the event, the National Hydrometeorological Institute classifies this incident as an EXTREME (Level IV) localized flash flood event.
+This report is issued for technical verification purposes based solely on atmospheric and hydrological data.
+Authorized Signature:
+Dr. L. V. Kováčik, Senior Hydrologist
+National Hydrometeorological Institute (NHMI)

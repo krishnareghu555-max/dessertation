@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001916
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €861.18, labor €213.45, disposal €100.07  --> €1,174.70
+  * Samsung QN90B 65-Inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 14-Inch M3 Pro Laptop (Electronic devices): Repair: materials €1,861.98, labor €485.41, disposal €199.02  --> €2,546.41
+  * Sony PlayStation 5 Digital Edition Console (Electronic devices): Replacement item value  --> €629.29
+  * ASUS ROG Strix GT-AC5300 Wireless Router (Electronic devices): Replacement item value  --> €522.79
+  * Epson EcoTank ET-4760 Multifunction Printer (Electronic devices): Repair: materials €455.30, labor €97.80, disposal €100.85  --> €653.95
+
+Assessed total: €8,374.34
+VAT 20%: €1,674.87
+Total assessed: €10,049.21

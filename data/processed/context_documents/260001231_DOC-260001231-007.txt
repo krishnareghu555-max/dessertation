@@ -1,0 +1,17 @@
+Invoice No. F260001231
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Mid-century solid oak coffee table (Household contents): Material €1,025.53, Labor €176.30, Disposal €254.06  ... €1,455.89
+  - Hand-woven natural jute area rug (Household contents): Material €237.87, Labor €62.35, Disposal €49.78  ... €350.00
+  - Upholstered navy velvet accent chair (Household contents): Material €588.26, Labor €118.35, Disposal €84.03  ... €790.64
+  - Glazed ceramic decorative bowl (Household contents): Material €76.90, Labor €17.03, Disposal €6.07  ... €100.00
+  - Solid pine display cabinet (Household contents): Material €337.60, Labor €96.50, Disposal €82.06  ... €516.16
+
+Subtotal: €3,212.69
+VAT 20%: €642.54
+Total: €3,855.23

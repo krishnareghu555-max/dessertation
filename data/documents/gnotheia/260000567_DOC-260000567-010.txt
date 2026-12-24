@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000567
+Assessor: SYN-Inspector-8318
+Address: 326 SYN-Street-8318, SYN-City-08, KRP-22 01, SYN-Country
+Property Address: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Phone: SYN-Phone+884 17 008317
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Solid Oak Bookcase Unit (Household contents): Repair: materials €1,102.40, labor €383.43, disposal €35.93  --> €1,521.76
+  * Woven Rattan Storage Chest (Household contents): Replacement item value  --> €1,920.00
+  * Cotton Linen Blanket Set (Household contents): Repair: materials €205.54, labor €80.94, disposal €11.02  --> €297.50
+  * Fabric Upholstered Armchair (Household contents): Repair: materials €1,347.07, labor €377.24, disposal €112.82  --> €1,837.13
+  * Set of Four Wooden Dining Chairs (Household contents): Repair: materials €403.91, labor €109.28, disposal €101.84  --> €615.03
+
+Assessed total: €6,191.42
+VAT 20%: €1,238.28
+Total assessed: €7,429.70

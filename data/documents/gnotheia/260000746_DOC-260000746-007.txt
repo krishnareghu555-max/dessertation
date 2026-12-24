@@ -1,0 +1,18 @@
+Invoice No. F260000746
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Three-seater woven fabric sofa (Household contents): Material €2,882.54, Labor €727.19, Disposal €192.03  ... €3,801.76
+  - Solid oak coffee table (Household contents): Material €1,172.97, Labor €271.27, Disposal €90.76  ... €1,535.00
+  - Heavy cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Wool hallway runner rug (Household contents): Material €238.93, Labor €91.51, Disposal €19.56  ... €350.00
+  - Leather recliner armchair (Household contents): Material €1,434.28, Labor €361.91, Disposal €96.10  ... €1,892.29
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €803.01, Labor €1,063.17, Disposal €132.09  ... €1,998.27
+
+Subtotal: €9,927.32
+VAT 20%: €1,985.46
+Total: €11,912.78

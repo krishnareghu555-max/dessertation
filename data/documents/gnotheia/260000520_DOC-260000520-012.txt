@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000520
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Main Consumer Unit Distribution Board (House): Replacement item value  --> €1,400.00
+  * Fixed Ring-Final Circuit Wiring (Kitchen) (House): Repair: materials €153.12, labor €478.99, disposal €71.89  --> €704.00
+  * Built-in Double Wall Outlet Units (House): Replacement item value  --> €108.00
+  * Internal Earthing Conductor Assembly (House): Replacement item value  --> €7,500.00
+
+Assessed total: €9,712.00
+VAT 20%: €1,942.40
+Total assessed: €11,654.40

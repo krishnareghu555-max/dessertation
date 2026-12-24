@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-79
+- Policy ID: PZ-PBI-000000080
+- Claim ID: 260000579
+- Date of loss: 2026-08-08
+- Date reported: 2026-08-10
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to Flat
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+- Contact phone: SYN-Phone+884 82 000082
+- Contact IBAN: VLT00 0000 0000 0000 0000 83
+Damaged items
+- Main Consumer Unit Distribution Board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Fixed Copper Wiring Runs (Kitchen Circuit) (Flat / Overvoltage): REPAIR  Estimated cost: €900
+- Recessed Double Socket Outlet Assemblies (Living Room) (Flat / Overvoltage): REPLACEMENT  Estimated cost: €70
+- Fixed Ceiling Light Junction Boxes (Flat / Overvoltage): REPAIR  Estimated cost: €6000
+- Internal Earthing Conductor Strip (Flat / Overvoltage): REPLACEMENT  Estimated cost: €3000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On Saturday, August 8, 2026, during a severe summer thunderstorm with frequent lightning, our residential flat at 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country suffered immediate overvoltage damage. Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously. The surge melted the main consumer unit distribution board and internal earthing conductor strip within the hallway cupboard, while short-circuiting the fixed copper wiring runs inside the kitchen wall cavities. It also scorched the recessed double socket outlet assemblies in the living room and damaged the fixed ceiling light junction boxes in the bedroom. We immediately disconnected the affected equipment from power and arranged a professional assessment. As the legal owners, we confirm the property is used solely for residential purposes, and this claim covers only the flat’s fixed building infrastructure.

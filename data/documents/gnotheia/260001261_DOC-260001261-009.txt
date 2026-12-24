@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI/MET/2026/07/14-004
+REPORT DATE: 2026-07-14
+LOCATION OF INTEREST:
+64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+MONITORING STATION:
+SYN-STN-004-KRP (Primary Regional Node)
+EVENT CLASSIFICATION:
+Severe Thunderstorm with High-Frequency Cloud-to-Ground Lightning (Category 4)
+METEOROLOGICAL OBSERVATIONS:
+Period of Analysis: 14:00 – 18:30 Local Standard Time
+Peak Intensity Window: 15:15 – 16:45
+- Precipitation: Cumulative total of 52.4 mm recorded at station SYN-STN-004-KRP during the event window. Peak one-minute intensity reached 18.7 mm/min at 15:58.
+- Wind Velocity: Sustained average of 45 km/h. Maximum gust recorded at 94.3 km/h at 15:52, associated with the downdraft of the primary thunderstorm cell.
+- Lightning Activity: A total of 142 electrical discharges were detected within a 10-kilometer radius of the reporting coordinates. Of these, 126 (88.7%) were classified as cloud-to-ground (CG) strikes. Peak lightning density reached 38 CG strikes per square kilometer per hour at 16:10.
+- Atmospheric Parameters: Surface temperature 28.4°C; dew point 21.2°C; convective available potential energy (CAPE) exceeded 2,400 J/kg, indicating extreme atmospheric instability. Vertical wind shear was moderate to strong, supporting organized storm development.
+TECHNICAL ASSESSMENT:
+The synoptic environment on 2026-07-14 was characterized by the rapid interaction of a cold frontal boundary with a highly unstable warm air mass. This configuration generated a mature multicellular thunderstorm complex directly impacting the KRP-44 region.
+Electrical field monitoring at station SYN-STN-004-KRP registered peak vertical electric field intensities exceeding 45 kV/m at ground level between 15:45 and 16:30. These measurements indicate a highly active electrical environment. The recorded frequency of cloud-to-ground discharges and the magnitude of the local electric field are technically consistent with atmospheric conditions capable of generating high-voltage transients in terrestrial electrical networks via direct strike proximity or induced grid coupling.
+SEVERITY CLASSIFICATION:
+LEVEL 4 (SEVERE)
+National threshold for electrical storm activity exceeded. High probability of infrastructure impact due to lightning surge and overvoltage conditions.
+OFFICIAL CONCLUSION:
+The National Hydrometeorological Institute confirms that on 2026-07-14, the geographic coordinates corresponding to 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country were subjected to a severe thunderstorm event. Observed parameters, including heavy precipitation exceeding 50 mm, wind gusts surpassing 90 km/h, and high-density cloud-to-ground lightning activity, meet the national criteria for a Category 4 electrical storm. The meteorological conditions present during the late afternoon window are consistent with the generation of significant electrical surges affecting local infrastructure.
+AUTHORIZATION:
+Dr. A. Kováč
+Chief Meteorologist
+NHMI Regional Directorate KRP-44
+Contact: SYN-Phone+884 440 100 00

@@ -1,0 +1,17 @@
+Invoice No. F260002340
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Grey linen-upholstered club chair (Household contents): Material €562.48, Labor €88.64, Disposal €107.15  ... €758.27
+  - Wool-blend geometric pattern floor rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak open-bookcase shelf (Household contents): Material €735.68, Labor €179.03, Disposal €59.89  ... €974.60
+  - Heavy cotton blackout drapes (Household contents): Material €260.93, Labor €66.39, Disposal €53.76  ... €381.08
+  - Collection of leather-bound literary volumes (Household contents): Replacement item value  ... €1,904.32
+
+Subtotal: €4,368.27
+VAT 20%: €873.65
+Total: €5,241.92

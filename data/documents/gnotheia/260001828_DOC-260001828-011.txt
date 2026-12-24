@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001828
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Internal suspended plasterboard ceiling (House): Replacement item value  --> €9,400.00
+  * Softwood load-bearing roof truss (House): Repair: materials €6,482.94, labor €9,096.23, disposal €2,620.83  --> €18,200.00
+  * Interior partition wall finish (House): Repair: materials €3,057.34, labor €5,201.91, disposal €1,240.75  --> €9,500.00
+  * Solid wood skirting board molding (House): Repair: materials €69.59, labor €169.37, disposal €49.04  --> €288.00
+
+Assessed total: €37,388.00
+VAT 20%: €7,477.60
+Total assessed: €44,865.60

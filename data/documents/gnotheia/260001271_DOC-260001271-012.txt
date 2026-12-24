@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001271
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Polycarbonate entrance canopy glazing panel (House): Replacement item value  --> €1,350.00
+  * Powder-coated aluminum canopy support frame (House): Repair: materials €2,570.01, labor €4,127.82, disposal €802.17  --> €7,500.00
+  * Stainless steel canopy wall-mounting brackets (House): Repair: materials €3,165.39, labor €4,499.31, disposal €1,435.30  --> €9,100.00
+  * Rendered exterior wall section beneath canopy (House): Repair: materials €2,646.88, labor €5,212.75, disposal €1,640.37  --> €9,500.00
+  * Entryway ceiling plasterboard panel (House): Replacement item value  --> €1,275.00
+  * Timber door architrave trim surrounding main entrance (House): Repair: materials €470.37, labor €678.41, disposal €201.22  --> €1,350.00
+
+Assessed total: €30,075.00
+VAT 20%: €6,015.00
+Total assessed: €36,090.00

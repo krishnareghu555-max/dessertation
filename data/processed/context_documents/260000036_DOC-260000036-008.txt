@@ -1,0 +1,18 @@
+Invoice No. F260000036
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Dark brown leather recliner armchair (Household contents): Replacement item value  ... €1,966.59
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining table (Household contents): Replacement item value  ... €1,379.74
+  - Silver-plated tea service set (Household contents): Replacement item value  ... €1,849.54
+  - Cashmere throw blanket (Household contents): Replacement item value  ... €350.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €466.11, Labor €701.70, Disposal €332.19  ... €1,500.00
+
+Subtotal: €7,395.87
+VAT 20%: €1,479.17
+Total: €8,875.04

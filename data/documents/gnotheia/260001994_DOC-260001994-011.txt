@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001994
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * South-facing rendered exterior wall panel (House): Repair: materials €566.88, labor €777.96, disposal €55.16  --> €1,400.00
+  * Primary uPVC front entrance door assembly (House): Repair: materials €521.39, labor €736.37, disposal €122.24  --> €1,380.00
+  * Aluminum-clad rear ventilation louvre unit (House): Repair: materials €747.26, labor €1,109.42, disposal €391.05  --> €2,247.73
+  * Timber-framed basement egress window surround (House): Repair: materials €456.80, labor €992.68, disposal €450.52  --> €1,900.00
+
+Assessed total: €6,927.73
+VAT 20%: €1,385.55
+Total assessed: €8,313.28

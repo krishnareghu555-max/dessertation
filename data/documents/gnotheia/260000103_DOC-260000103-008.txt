@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-3
+- Claim ID: 260000103
+- Date of loss: 2026-08-12
+- Date reported: 2026-08-13
+- Risk: Direct lightning strike
+- Cause of loss: Lightning strike damaged roof-mounted solar panels and connected inverter
+- Loss summary: Damage to household items devices
+- Damage description: Lightning strike damaged roof-mounted solar panels and connected inverter
+- Contact address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+- Contact phone: SYN-Phone+884 06 000006
+- Contact IBAN: VLT00 0000 0000 0000 0000 07
+Damaged items
+- Sony Bravia KD-65X90K 65-inch 4K Smart LED TV (Electronic devices / Direct lightning strike): REPLACEMENT  Estimated cost: €550
+- Apple MacBook Pro 14-inch M3 Pro Laptop (Electronic devices / Direct lightning strike): REPAIR  Estimated cost: €1346
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Direct lightning strike): REPLACEMENT  Estimated cost: €1100
+- Bose SoundLink Flex Bluetooth Speaker (Electronic devices / Direct lightning strike): REPLACEMENT  Estimated cost: €350
+- PlayStation 5 Slim CUH-2000 Series Console (Electronic devices / Direct lightning strike): REPLACEMENT  Estimated cost: €400
+- Nespresso Vertuo Next Coffee Machine charging module (Electronic devices / Direct lightning strike): REPAIR  Estimated cost: €750
+- Canon EOS R50 Mirrorless Camera control electronics (Electronic devices / Direct lightning strike): REPLACEMENT  Estimated cost: €1400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+Personal Information and Contact Details
+My name is SYN-Given-3 SYN-Family-3, and I am the policyholder submitting this claim for the incident that occurred at my residence. My claim reference number is 260000103. I regret to inform you that I do not currently have access to my policy documents and therefore cannot provide my policy number at this time. My contact address is 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country. You may reach me via telephone at SYN-Phone+884 06 000006. For any reimbursement or payment related to this claim, please utilize my IBAN: VLT00 0000 0000 0000 0000 07.
+Description of the Loss Event
+The loss event occurred on the afternoon of Wednesday, August 12, 2026. At that time, a severe localized summer thunderstorm was affecting the area, characterized by intense lightning activity and heavy rainfall. During this storm, a direct lightning strike impacted the roof-mounted solar panel array installed on my property. This strike caused immediate and catastrophic damage to the roof-mounted solar panels and the connected inverter. The high-voltage electrical surge traveled from the solar array back through the DC cabling into the home’s inverter and subsequently propagated into the AC distribution system throughout the house. I reported the loss on August 13, 2026. Upon discovering the electrical failure, I immediately took mitigating action by disconnecting all affected electronic equipment from power to prevent further damage. A certified residential electrician later confirmed that the surge path originated directly from the strike on the solar array.
+Damaged Items and Locations
+The electrical surge resulted in damage to several electronic devices located throughout the home. In the living room, my Sony Bravia KD-65X90K 65-inch 4K Smart LED TV suffered a surge-fried control board and is destroyed. Also in the living room, my PlayStation 5 Slim console experienced a surge-destroyed power supply and motherboard, resulting in total failure. In my home office, my Apple MacBook Pro 14-inch laptop sustained a short-circuited power delivery system and is heavily damaged. In the master bedroom, my Samsung Galaxy S24 Ultra smartphone had its charging circuitry fried and is destroyed. In the kitchen, my Bose SoundLink Flex Bluetooth speaker suffered overvoltage damage to the amplifier and is moderately damaged. In the guest bedroom, the charging module of my Nespresso Vertuo Next Coffee Machine short-circuited and is heavily damaged; I acknowledge that I failed to provide the original purchase receipt or warranty card to prove the device was less than three years old. Finally, in the den, my Canon EOS R50 Mirrorless Camera had its control electronics burned out and is destroyed. None of these damages involve claims for software, stored data, or external physical impact unrelated to the electrical surge.
+Declarations and Compliance
+I hereby declare that all damaged household contents listed above are owned by me or permanent members of my household. The insured location at 6 SYN-Street-6 is used primarily for private residential purposes. There have been no material increases in risk, no change in the property's use, and no periods of long-term unoccupancy leading up to this event. Immediate mitigating actions were taken to isolate the equipment. I fully allow inspection of the property and the damaged items, and I have preserved the devices and provided photo documentation prior to any permanent repairs.

@@ -1,0 +1,17 @@
+Invoice No. F260000141
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Woven floor textile (Household contents): Replacement item value  ... €1,848.35
+  - Solid wood storage unit (Household contents): Replacement item value  ... €1,994.24
+  - Cotton bedding ensemble (Household contents): Replacement item value  ... €1,960.90
+  - Earthenware display item (Household contents): Replacement item value  ... €1,930.53
+  - lighting accessory (Household contents): Replacement item value  ... €1,334.54
+
+Subtotal: €9,068.56
+VAT 20%: €1,813.71
+Total: €10,882.27

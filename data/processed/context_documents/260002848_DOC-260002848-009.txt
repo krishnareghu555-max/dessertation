@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-17
+Event Date: 2026-08-17
+Reference ID: NHMI-MET-2026-08-17-SYN01
+Monitoring Station: NHMI-SYN01-ATM (Primary Surface Observatory)
+Location: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+TECHNICAL ASSESSMENT OF ATMOSPHERIC CONDITIONS
+This document presents an objective technical analysis of meteorological parameters recorded by NHMI automated surface observing networks, lightning mapping arrays, and Doppler radar systems for the specified coordinates on the event date. All data points are verified against national calibration standards and are restricted strictly to atmospheric and hydrological measurements.
+PRE-CONVECTIVE ENVIRONMENT
+During the morning and early afternoon hours, the region experienced rapid thermodynamic destabilization. Surface air temperature reached a maximum of 31.4°C at 15:45 local time. Relative humidity remained elevated at 81%, while surface pressure stabilized at 1008 hPa. Convective Available Potential Energy (CAPE) values exceeded 3,200 J/kg, indicating a highly unstable atmospheric profile conducive to severe vertical development and intense convective activity.
+STORM EVOLUTION AND MEASUREMENTS
+At approximately 16:20 local time, a mature supercell thunderstorm structure entered the monitoring zone. Radar reflectivity data indicated intense precipitation cores exceeding 55 dBZ directly over the subject location. Between 16:30 and 17:00, sustained wind speeds averaged 22 m/s, with peak gusts recorded at 41 m/s. Total accumulated precipitation at the nearest calibrated gauge was 48.3 mm within a 40-minute interval. Visibility dropped below 800 meters due to heavy convective rainfall and associated hydrometeors.
+LIGHTNING ACTIVITY ANALYSIS
+The NHMI lightning detection network registered a significant concentration of cloud-to-ground (CG) discharges centered on the reported coordinates. Peak stroke density reached 21 strikes per square kilometer per hour between 16:40 and 16:50 local time. Geolocation data confirms a direct high-amplitude discharge event at 16:45:18 local time. The recorded stroke parameters indicate a peak current magnitude exceeding 115 kA, consistent with direct thermal ignition potential. The discharge vector was classified as a primary cloud-to-ground strike with no secondary induced surge anomalies detected in the regional grid monitoring sector.
+SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified as a SEVERE CONVECTIVE THUNDERSTORM with DIRECT LIGHTNING IMPACT. The combination of extreme CAPE, high radar reflectivity, and confirmed high-current CG discharge corroborates the presence of a direct meteorological ignition source at the specified location and time.
+CERTIFICATION
+This report is issued as an official technical record of atmospheric conditions by the National Hydrometeorological Institute. Data is derived exclusively from calibrated meteorological instruments and does not constitute an assessment of structural integrity or property valuation.

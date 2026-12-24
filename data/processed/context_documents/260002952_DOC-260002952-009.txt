@@ -1,0 +1,17 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+Report Reference: NHMI-ATM-2026-07-07-05
+Date of Issue: 2026-07-07
+1. EVENT IDENTIFICATION
+Date and Time of Meteorological Event: 2026-07-07, 12:00 to 16:00 Local Standard Time
+Geographic Reference Point: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN05-A1 (Distance from site: 1.4 km)
+2. METEOROLOGICAL OBSERVATIONS
+During the specified timeframe, Station NHMI-SYN05-A1 recorded a sustained precipitation event characterized by convective stratiform cloud cover. Total accumulated precipitation measured 19.8 millimeters over a four-hour period. Peak rainfall intensity reached 7.4 millimeters per hour at 13:45. Concurrent wind data indicated a prevailing westerly flow (275°) with sustained speeds of 22 kilometers per hour and gusts up to 38 kilometers per hour. These parameters created a wind-driven rain vector directed toward eastern and southeastern building facades. Atmospheric pressure remained stable at 1009 hPa, and relative humidity averaged 96% throughout the event window.
+3. HYDROLOGICAL ASSESSMENT
+Hydrological monitoring at the local catchment level confirms the exclusive presence of atmospheric precipitation as the active hydrological mechanism. Groundwater levels at the nearest monitoring well (GW-SYN05-B2) showed no measurable fluctuation, remaining stable at 1.2 meters below surface level. Surface runoff was minimal and contained within existing drainage infrastructure. There was no evidence of surface water accumulation, inundation, or subsurface waterlogging at the referenced geographic coordinates. The hydrological regime remained within normal seasonal parameters, excluding any flood or groundwater rise mechanisms.
+4. SEVERITY CLASSIFICATION AND CAUSALITY DETERMINATION
+Based on the recorded parameters, this event is classified as a Moderate Intensity Precipitation Event (Category M-3) under NHMI operational guidelines. The meteorological data confirms that the physical conditions were sufficient to induce rainwater infiltration into building envelopes lacking continuous damp-proof courses or adequate weather-resistant barriers. The causal mechanism is strictly attributed to direct atmospheric precipitation and wind-driven rain. Groundwater rise, surface flooding, and waterlogging were definitively absent. This assessment verifies compliance with atmospheric risk classification criteria, confirming the loss mechanism aligns solely with direct atmospheric precipitation impact.
+5. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute certifies that on 2026-07-07, the meteorological and hydrological conditions at 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country, constituted a valid atmospheric precipitation event capable of causing the reported structural water ingress. No conflicting hydrological risks were present.
+END OF REPORT

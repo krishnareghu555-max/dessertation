@@ -1,0 +1,17 @@
+Invoice No. F260001906
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Gypsum-board cassette ceiling panel assembly (Flat): Replacement item value  ... €1,500.00
+  - Internal partition wall plaster finish (Flat): Material €1,499.45, Labor €3,138.41, Disposal €1,362.14  ... €6,000.00
+  - Fixed ceramic floor tiling installation (Flat): Material €1,939.96, Labor €4,541.93, Disposal €1,518.11  ... €8,000.00
+  - Solid timber skirting board lining (Flat): Material €76.13, Labor €109.66, Disposal €14.21  ... €200.00
+  - Internal PVC sanitary drainage pipe segment (Flat): Replacement item value  ... €300.00
+
+Subtotal: €16,000.00
+VAT 20%: €3,200.00
+Total: €19,200.00

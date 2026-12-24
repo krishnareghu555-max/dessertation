@@ -1,0 +1,17 @@
+Invoice No. F260002936
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Solid oak five-seater dining table (Household contents): Material €1,856.39, Labor €360.25, Disposal €537.79  ... €2,754.43
+  - Woven cotton hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered linen three-seat armchair (Household contents): Replacement item value  ... €1,995.78
+  - Hand-painted ceramic decorative vase set (Household contents): Material €3,196.70, Labor €513.04, Disposal €421.12  ... €4,130.86
+  - Wooden open-shelf bookcase containing personal hardcovers (Household contents): Material €929.26, Labor €287.38, Disposal €155.03  ... €1,371.67
+
+Subtotal: €10,602.74
+VAT 20%: €2,120.55
+Total: €12,723.29

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000774
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,105.01, labor €486.51, disposal €178.07  --> €1,769.59
+  * LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,831.20
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,449.38, labor €95.72, disposal €209.76  --> €1,754.86
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Repair: materials €177.22, labor €24.81, disposal €47.97  --> €250.00
+  * Apple MacBook Pro 16-inch M3 Max (Electronic devices): Replacement item value  --> €2,598.88
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €426.32, labor €729.87, disposal €250.64  --> €1,406.83
+
+Assessed total: €9,611.36
+VAT 20%: €1,922.27
+Total assessed: €11,533.63

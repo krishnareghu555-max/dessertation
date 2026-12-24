@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0724-SYN09-KRP
+Date of Issue: 2026-07-24
+Reporting Period: 2026-07-24, 15:00 – 18:30 Local Time
+Location of Interest: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report documents the atmospheric conditions, localized meteorological measurements, and severity classifications recorded by the National Hydrometeorological Institute (NHMI) monitoring networks for the specified coordinates and time frame. On 24 July 2026, the region surrounding SYN-City-09 experienced a severe convective storm event characterized by extreme electrical activity, high-velocity wind gusts, and intense precipitation. The synoptic environment supported the development of long-lived supercell structures capable of producing catastrophic atmospheric discharges.
+2. SYNOPTIC AND ATMOSPHERIC CONDITIONS
+The storm event was driven by a deep mid-latitude trough moving across the western sector of SYN-Country, interacting with a warm, moisture-rich air mass originating from the southeast. This dynamic configuration generated highly unstable atmospheric conditions. Surface-based Convective Available Potential Energy (CAPE) values peaked at 3,200 J/kg within the target grid sector. Vertical wind shear between 0 and 6 kilometers reached 48 knots, providing the necessary kinematic environment for organized, rotating updrafts. The rapid development of this convective system resulted in significant barometric fluctuations and intense localized downbursts.
+3. LOCALIZED STATION MEASUREMENTS
+Data extracted from the nearest calibrated NHMI ground station (Station ID: SYN-STN-09-KRP), located approximately 1.2 km from the reporting coordinates, recorded the following peak parameters during the event window:
+- Peak Gust Wind Speed: 118 km/h (measured at 10-meter standard anemometer height)
+- Sustained Wind Speed: 74 km/h
+- Precipitation Intensity: 42.5 mm/hour (maximum 5-minute accumulation: 16.8 mm)
+- Atmospheric Pressure: Rapid fall of 5.2 hPa over a 40-minute interval, indicating strong mesocyclonic inflow and downdraft intensity.
+- Temperature: Pre-storm ambient temperature of 33.1°C; post-storm downdraft cooling to 20.4°C within 25 minutes.
+- Relative Humidity: Spiked to 96% during peak convective activity.
+4. LIGHTNING AND ELECTRICAL DISCHARGE ANALYSIS
+The National Lightning Detection Network (NLDN) recorded extreme electrical activity within a 5-kilometer radius of the target coordinates. A total of 156 cloud-to-ground (CG) strikes were logged during the reporting period. Peak strike density reached 22 strikes per square kilometer per hour. Multiple high-current discharges were detected with amperage readings exceeding 95 kA. Several strikes were mapped at distances less than 400 meters from the reporting location, creating a high-risk electromagnetic environment. These parameters indicate a substantial probability of direct overvoltage transients and electromagnetic pulse (EMP) induction entering grounded electrical distribution infrastructure.
+5. RADAR AND REMOTE SENSING DATA
+Doppler weather radar scans from the SYN-City-09 site indicated maximum reflectivity values (Z) exceeding 65 dBZ directly over the reporting sector. Velocity data confirmed strong rotational signatures consistent with embedded tornado-scale vortices. The radar profile showed a well-defined overshooting top extending 4 kilometers above the equilibrium level, confirming extreme updraft strength and severe storm classification.
+6. SEVERITY CLASSIFICATION AND RISK INDEXING
+Based on the aggregated meteorological data, the NHMI assigns the following official severity ratings to this event:
+- Thunderstorm Severity Index (TSI): Level 5 (Extreme)
+- Lightning Risk Category: L-5 (Catastrophic Electrical Hazard)
+- Wind Hazard Classification: Severe Gusts (Category 3)
+- Hydrological Impact: High-intensity surface runoff; localized flash flooding potential observed in low-lying topography.
+7. TECHNICAL CONCLUSION
+The recorded meteorological parameters confirm the occurrence of an extreme convective storm event characterized by severe electrical instability, high-amplitude lightning discharges, and damaging wind gusts. The combination of close-proximity cloud-to-ground strikes, high current amperage, and rapid atmospheric pressure fluctuations is consistent with external meteorological forcing capable of inducing catastrophic electrical surges in residential power systems. The data supports the presence of a severe natural weather hazard at the time and location of the reported incident.
+Authorized by:
+Dr. E. V. Novák
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Office SYN-City-09
+Contact: SYN-Phone+884 09 100 200
+Office Hours: 08:00 – 16:00 Local Time

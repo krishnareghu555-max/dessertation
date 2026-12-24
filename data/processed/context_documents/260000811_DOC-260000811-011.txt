@@ -1,0 +1,15 @@
+Invoice No. F260000811
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Water-saturated general household furnishings (Household contents): Material €1,365.62, Labor €376.71, Disposal €100.26  ... €1,842.59
+  - Affected textile-based personal effects (Household contents): Material €1,052.03, Labor €305.24, Disposal €163.97  ... €1,521.24
+  - Items requiring professional moisture removal (Cleaning and drying property expenses): Service: Material €35.86, Labor €84.49, Disposal €29.93  ... €150.28
+
+Subtotal: €3,514.11
+VAT 20%: €702.82
+Total: €4,216.93

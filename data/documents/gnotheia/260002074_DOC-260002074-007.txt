@@ -1,0 +1,17 @@
+Invoice No. F260002074
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €1,904.65, Labor €348.98, Disposal €253.35  ... €2,506.98
+  - Hand-woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered linen reading chair (Household contents): Material €546.83, Labor €144.27, Disposal €62.96  ... €754.06
+  - Set of four ceramic decorative vases (Household contents): Replacement item value  ... €10,671.00
+  - Tall pine wooden bookcase (Household contents): Material €574.73, Labor €181.97, Disposal €43.30  ... €800.00
+
+Subtotal: €15,082.04
+VAT 20%: €3,016.41
+Total: €18,098.45

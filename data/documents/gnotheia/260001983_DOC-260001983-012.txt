@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001983
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Clay plain roof tiles (rear slope) (House): Repair: materials €6,950.20, labor €10,589.42, disposal €1,960.38  --> €19,500.00
+  * uPVC double-glazed window unit (living room) (House): Replacement item value  --> €1,900.00
+  * Aluminum guttering and fascia system (House): Repair: materials €1,597.90, labor €4,890.92, disposal €1,191.18  --> €7,680.00
+  * Composite front door panel (House): Repair: materials €231.03, labor €777.61, disposal €311.36  --> €1,320.00
+  * Rendered brick facade (south wall) (House): Repair: materials €1,686.90, labor €2,614.82, disposal €596.31  --> €4,898.03
+  * Vertical downpipe sections (House): Repair: materials €2,970.45, labor €3,526.22, disposal €543.33  --> €7,040.00
+
+Assessed total: €42,338.03
+VAT 20%: €8,467.61
+Total assessed: €50,805.64

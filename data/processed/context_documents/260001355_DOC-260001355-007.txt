@@ -1,0 +1,17 @@
+Invoice No. F260001355
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Hand-knotted wool area rug (Household contents): Material €220.53, Labor €81.29, Disposal €48.18  ... €350.00
+  - Solid oak coffee table (Household contents): Material €675.02, Labor €295.88, Disposal €132.74  ... €1,103.64
+  - Cotton linen drapes (Household contents): Replacement item value  ... €483.58
+  - Personal photograph albums (Household contents): Material €116.71, Labor €19.73, Disposal €9.16  ... €145.60
+  - Velvet upholstered armchair (Household contents): Replacement item value  ... €1,874.82
+
+Subtotal: €3,957.64
+VAT 20%: €791.53
+Total: €4,749.17

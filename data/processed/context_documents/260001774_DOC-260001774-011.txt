@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001774
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Tempered Polycarbonate Skylight Panel (House): Replacement item value  --> €1,400.00
+  * Aluminum Roof Ridge Flashing Strip (House): Repair: materials €4,621.47, labor €11,308.58, disposal €3,569.95  --> €19,500.00
+  * Moisture-Resistant Plasterboard Ceiling Sheet (House): Repair: materials €2,972.63, labor €5,806.33, disposal €921.04  --> €9,700.00
+  * Softwood Roof Rafter Beam (House): Repair: materials €2,032.86, labor €3,210.42, disposal €765.94  --> €6,009.22
+
+Assessed total: €36,609.22
+VAT 20%: €7,321.84
+Total assessed: €43,931.06

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000117
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Utility room ceramic tile flooring (House): Repair: materials €1,581.14, labor €4,148.50, disposal €1,770.36  --> €7,500.00
+  * PVC waste drainage pipe assembly (House): Replacement item value  --> €350.00
+  * Plasterboard wall partition (House): Repair: materials €3,482.41, labor €5,164.48, disposal €853.11  --> €9,500.00
+  * Built-in utility cabinetry carcass (House): Replacement item value  --> €7,500.00
+  * Subfloor timber joists (House): Repair: materials €2,030.03, labor €4,319.53, disposal €1,150.44  --> €7,500.00
+
+Assessed total: €32,350.00
+VAT 20%: €6,470.00
+Total assessed: €38,820.00

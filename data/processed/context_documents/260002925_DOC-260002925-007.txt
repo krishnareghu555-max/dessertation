@@ -1,0 +1,18 @@
+Invoice No. F260002925
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Large translucent plastic storage container with secure lid (Household contents): Material €1,423.64, Labor €443.39, Disposal €102.40  ... €1,969.43
+  - Free-standing wooden utility shelving unit (Household contents): Material €488.39, Labor €128.35, Disposal €118.75  ... €735.49
+  - Stack of brown cardboard document boxes (Household contents): Replacement item value  ... €150.00
+  - Heavy-duty black rubber floor mat (Household contents): Material €169.11, Labor €33.38, Disposal €47.51  ... €250.00
+  - Fabric laundry hamper with linen inserts (Household contents): Material €149.15, Labor €34.26, Disposal €16.59  ... €200.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €467.76, Labor €976.97, Disposal €419.93  ... €1,864.66
+
+Subtotal: €5,169.58
+VAT 20%: €1,033.92
+Total: €6,203.50

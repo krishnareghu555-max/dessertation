@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000289
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Solid oak dining chair (Household contents): Repair: materials €486.34, labor €108.91, disposal €84.34  --> €679.59
+  * Woven jute area rug (Household contents): Repair: materials €215.19, labor €48.13, disposal €48.18  --> €311.50
+  * Cotton linen kitchen curtain panel (Household contents): Replacement item value  --> €399.00
+  * Bamboo chop block (Household contents): Repair: materials €1,314.12, labor €337.57, disposal €247.16  --> €1,898.85
+  * Wooden storage stool (Household contents): Repair: materials €338.29, labor €36.59, disposal €46.27  --> €421.15
+
+Assessed total: €3,710.09
+VAT 20%: €742.02
+Total assessed: €4,452.11

@@ -1,0 +1,17 @@
+Invoice No. F260002776
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Engineered Oak Hardwood Flooring (House): Material €2,667.43, Labor €4,402.42, Disposal €930.15  ... €8,000.00
+  - Type X Gypsum Drywall Panels (House): Replacement item value  ... €1,500.00
+  - Exterior Grade Door Threshold Sealant (House): Material €526.91, Labor €807.25, Disposal €165.84  ... €1,500.00
+  - Ceramic Floor Tile Grout Joints (House): Material €1,785.84, Labor €2,813.39, Disposal €1,227.90  ... €5,827.13
+  - Interior Latex Paint Finish (House): Material €1,435.41, Labor €3,049.85, Disposal €1,514.74  ... €6,000.00
+
+Subtotal: €22,827.13
+VAT 20%: €4,565.43
+Total: €27,392.56

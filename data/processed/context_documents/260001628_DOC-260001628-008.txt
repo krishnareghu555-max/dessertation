@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-28
+- Policy ID: PZ-PHI-000000029
+- Claim ID: 260001628
+- Date of loss: 2026-07-30
+- Date reported: 2026-07-30
+- Risk: Atmospheric precipitation
+- Cause of loss: Wind-driven rain leaking around roof window in attic apartment
+- Loss summary: Damage to Household contents
+- Damage description: Wind-driven rain leaking around roof window in attic apartment
+- Contact address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+- Contact phone: SYN-Phone+884 31 000031
+- Contact IBAN: VLT00 0000 0000 0000 0000 32
+Damaged items
+- Household contents - Living area upholstered seating (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €1200
+- Household contents - Bedroom woven floor coverings (Household contents / Atmospheric precipitation): REPLACEMENT  Estimated cost: €1100
+- Household contents - Master bedroom textile linens (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €1400
+- Household contents - Study area wooden storage units (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €1800
+- Household contents - Wardrobe clothing and personal effects (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €350
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+On July 30, 2026, a severe summer thunderstorm caused wind-driven rain to leak around my attic apartment’s roof window at 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country. The water heavily saturated my living area upholstered seating, destroyed my bedroom woven floor coverings, and dampened my master bedroom textile linens. My study area wooden storage units warped, and my wardrobe clothing and personal effects became water-stained. I immediately relocated undamaged items and started drying the area.
+Declarations:
+- The damaged household contents are owned by me.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, change of property use, or long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved the damaged items for assessment.

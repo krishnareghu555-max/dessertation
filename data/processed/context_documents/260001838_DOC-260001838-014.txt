@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001838
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,171.74, labor €371.34, disposal €437.62  --> €1,980.70
+  * LG OLED65C2 65-inch 4K UHD Smart Television (Electronic devices): Replacement item value  --> €3,354.36
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * Apple MacBook Pro 16-inch Laptop (Model A2780) (Electronic devices): Repair: materials €1,145.50, labor €387.67, disposal €72.16  --> €1,605.33
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €288.71, labor €487.20, disposal €221.57  --> €997.48
+
+Assessed total: €8,520.86
+VAT 20%: €1,704.17
+Total assessed: €10,225.03

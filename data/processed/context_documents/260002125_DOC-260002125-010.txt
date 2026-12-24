@@ -1,0 +1,13 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-SYN-08-2026-0721
+Date: 2026-07-21
+Reporting Station: SYN-WS-08-EVE
+Location: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+METEOROLOGICAL OBSERVATIONS:
+Automated monitoring networks recorded a severe convective storm system during evening hours. Peak sustained winds reached 72 km/h with gusts exceeding 95 km/h. Total precipitation measured 38 mm within a 60-minute interval. The national lightning detection array logged 162 distinct cloud-to-ground discharges within a 5-kilometer radius of the subject coordinates between 18:45 and 20:30 local time.
+SEVERITY CLASSIFICATION:
+Category IV Severe Thunderstorm — High Electrical Intensity.
+TECHNICAL ASSESSMENT:
+The recorded density of electromagnetic discharges and rapid atmospheric potential gradient changes confirm extreme localized electrical activity. These conditions are physically consistent with inducing significant transient overvoltage events in connected terrestrial utility infrastructure.
+END OF REPORT.

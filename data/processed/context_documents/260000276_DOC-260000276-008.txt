@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0830-4909-LT-SEV
+DATE OF ISSUE: 2026-08-30
+CLASSIFICATION: PUBLIC TECHNICAL RECORD
+SUBJECT: SEVERE CONVECTIVE STORM AND LIGHTNING ACTIVITY ASSESSMENT
+REPORTING PERIOD: 2026-08-30, 13:00 – 19:00 LOCAL TIME
+GEOGRAPHIC SCOPE: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-REF-KRP49-09 (Synoptic Grade)
+SECONDARY REFERENCE: NHMI-AUX-SYN09-LDN (Lightning Detection Node)
+1. EXECUTIVE SUMMARY
+On 2026-08-30, the meteorological region encompassing SYN-City-09 was subjected to a severe mesoscale convective system characterized by intense electrical discharge, high-velocity wind gusts, and rapid barometric fluctuations. This report provides a technical analysis of the atmospheric conditions, localized measurements, and radar data recorded by NHMI reference stations in proximity to the specified coordinates. The data confirms the presence of a high-energy thunderstorm cell with parameters sufficient to induce significant transient voltage surges in localized low-voltage electrical distribution networks.
+2. SYNOPTIC OVERVIEW AND ATMOSPHERIC INSTABILITY
+Prior to the event onset, synoptic conditions indicated a highly unstable atmospheric profile. Surface observations at 12:00 recorded a temperature of 31.2°C with a dew point of 22.8°C, resulting in a lifted condensation level (LCL) of 850 meters. Thermodynamic profiling revealed a Convective Available Potential Energy (CAPE) value exceeding 2,950 J/kg, indicating a strong buoyancy force conducive to deep convection. A mid-level dry air intrusion and elevated wind shear (0–6 km vector difference > 35 knots) provided the necessary organizational structure for a long-lived, intense storm cell.
+3. LOCALIZED METEOROLOGICAL MEASUREMENTS
+Between 14:30 and 17:15, the primary monitoring station NHMI-REF-KRP49-09, located 3.2 kilometers from the subject coordinates, recorded the following peak parameters:
+• PRECIPITATION: Cumulative rainfall totaled 44.8 mm. Peak intensity reached 41.5 mm per hour at 15:52. This precipitation rate significantly exceeds the standard infiltration capacity of urban soil and drainage infrastructure, confirming a heavy downpour event.
+• WIND FIELD: Doppler anemometry detected a rapid intensification of the horizontal wind field associated with a gust front. Sustained winds averaged 48 km/h, with a maximum recorded gust of 116 km/h at 15:49. This velocity corresponds to a localized downburst phenomenon typical of severe mature thunderstorms.
+• BAROMETRIC PRESSURE: A sharp pressure trough was observed, with a rapid fall of 4.8 hPa within a 25-minute window preceding the peak lightning activity. This rapid tendency is indicative of the intense updraft/downdraft dynamics of the storm core.
+4. LIGHTNING ACTIVITY AND ELECTRICAL HAZARD PARAMETERS
+The critical parameter for this event was the density and proximity of electrical discharges. The NHMI Lightning Detection Network (LDN) logged a peak flash density of 68 cloud-to-ground (CG) and intra-cloud (IC) flashes per square kilometer per hour within a 5-kilometer radius of the reporting location.
+At 15:54, a high-current cloud-to-ground strike was triangulated at GPS coordinates corresponding to a distance of approximately 920 meters from the subject property. The stroke current was estimated at 42 kiloamperes (kA). Such high-current discharges generate a powerful electromagnetic pulse (EMP) that couples with nearby conductive structures, including overhead and underground utility lines. The proximity of this strike, combined with the high flash density, creates a definitive meteorological basis for the occurrence of conductive surges and induced overvoltages exceeding standard grid protection thresholds.
+5. RADAR AND REMOTE SENSING ANALYSIS
+C-band radar reflectivity data (NHMI-RAD-KRP) showed a distinct hook echo and a core of extreme reflectivity values exceeding 55 dBZ directly overlying the subject region between 15:40 and 16:10. This indicates the presence of large hail and heavy precipitation particles within the updraft. The vertical integration of liquid water (VIL) peaked at 65 kg/m², confirming the immense mass and energy of the convective column. These radar signatures are consistent with a severe storm capable of generating widespread electrical disturbances.
+6. CORRELATION TO ELECTRICAL TRANSIENTS
+Based on established atmospheric physics and grid interaction models, the recorded meteorological parameters support the mechanism of lightning-induced overvoltage. The combination of a near-miss high-current strike (42 kA) and the dense electrical environment (>60 flashes/km²/h) generates transient voltage spikes that propagate through the local distribution transformer and into the residential electrical panel. Standard surge protection devices may be overwhelmed by the magnitude of the electromagnetic induction and direct conductive coupling described herein.
+7. SEVERITY CLASSIFICATION AND CONCLUSION
+In accordance with the National Severe Weather Scale (NSWS), this event is classified as LEVEL 4 (SEVERE). Criteria met:
+• Lightning Density: > 50 flashes/km²/h
+• Wind Gusts: > 100 km/h
+• Precipitation Intensity: > 30 mm/hour
+CONCLUSION:
+The NHMI confirms that on 2026-08-30, a severe thunderstorm with intense lightning activity and high-energy electrical discharges occurred at the specified location. The recorded atmospheric instability, lightning proximity, and electromagnetic parameters provide a scientifically valid basis for the presence of high-voltage transients and overvoltage conditions affecting sensitive electronic and electrical systems within the vicinity. The environmental conditions are fully consistent with the reported damage mechanism.
+AUTHORIZED BY:
+Dr. K. V. Novák
+Chief Meteorologist, Regional Division KRP
+National Hydrometeorological Institute (NHMI)
+OFFICIAL SEAL AFFIXED

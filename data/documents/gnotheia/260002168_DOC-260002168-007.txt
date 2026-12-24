@@ -1,0 +1,17 @@
+Invoice No. F260002168
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED TV (Electronic devices): Replacement item value  ... €3,187.60
+  - Sony PlayStation 5 Slim Disc Edition (Electronic devices): Replacement item value  ... €649.19
+  - Apple MacBook Pro 14-inch M3 Max Laptop (Electronic devices): Replacement item value  ... €2,396.72
+  - LG WM4000HWA Front Load Washer (Electronic devices): Material €904.11, Labor €191.51, Disposal €105.71  ... €1,201.33
+  - TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  ... €565.00
+
+Subtotal: €7,999.84
+VAT 20%: €1,599.97
+Total: €9,599.81

@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-84
+- Claim ID: 260001584
+- Date of loss: 2026-08-30
+- Date reported: 2026-09-02
+- Risk: Vandalism
+- Cause of loss: Door to the building kicked and damaged in an attempted break-in
+- Loss summary: Damage to Household contents, Lock cylinder replacement expenses
+- Damage description: Door to the building kicked and damaged in an attempted break-in
+- Contact address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+- Contact phone: SYN-Phone+884 87 000087
+- Contact IBAN: VLT00 0000 0000 0000 0000 88
+Damaged items
+- Upholstered armchair (Household contents / Vandalism): REPAIR  Estimated cost: €2000
+- Woven area rug (Household contents / Vandalism): REPAIR  Estimated cost: €192
+- Wooden display cabinet (Household contents / Vandalism): REPLACEMENT  Estimated cost: €1400
+- Ceramic table lamp (Household contents / Vandalism): REPLACEMENT  Estimated cost: €450
+- Cotton throw blankets (Household contents / Vandalism): REPAIR  Estimated cost: €350
+Expense claims
+- Lock cylinder replacement expenses (Lock cylinder replacement expenses / Vandalism): Estimated cost: €160
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Secured the damaged surfaces against weather; Reported the vandalism to the police
+Claimant narrative
+On August 30, 2026, during a warm, humid summer evening, I experienced vandalism at my residence. Intruders gained access by forcing the basement window, resulting in the door to the building kicked and damaged in an attempted break-in. While searching, they maliciously damaged household contents: they slashed an upholstered armchair and crushed a ceramic lamp in the living room, stained the hallway rug, shattered a dining room display cabinet, and tore spray-painted blankets in the bedroom. I immediately secured the damaged surfaces against the weather and reported the incident to the police. I declare these items are my owned household contents at this private residence, no material risk changes occurred, immediate mitigation was taken, and I allow full inspection.

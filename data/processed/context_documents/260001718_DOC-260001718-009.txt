@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0805-KRP43-SYN01
+Primary Station ID: SYN-MET-01-KRP43
+Observation Date: 2026-08-05
+Geographic Focus: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Convective Storm with Rapid Surface Inundation
+Severity Index: Category III (High Intensity / Flash Flood Potential)
+METEOROLOGICAL DATA SUMMARY:
+Automated monitoring nodes within the KRP-43 grid detected a rapid intensification of convective activity beginning at 03:42 local time on 2026-08-05. The event was characterized by a stationary high-precipitation cell moving across the SYN-City-01 sector, generating extreme localized rainfall rates.
+Recorded Measurements at Station SYN-MET-01-KRP43:
+- Cumulative Precipitation (03:42–05:15): 58.4 mm
+- Peak Precipitation Intensity: 14.2 mm/min (recorded at 04:18)
+- Maximum Wind Gusts: 19.5 m/s from 240°
+- Atmospheric Pressure: Sharp decline to 998.2 hPa preceding onset
+HYDROLOGICAL ASSESSMENT:
+Hydrological sensors and surface flow models indicate that the recorded precipitation volume significantly exceeded local surface infiltration capacity and municipal drainage thresholds. This resulted in the rapid generation of overland flow and temporary ponding in low-lying areas surrounding the monitored coordinates.
+Regional groundwater monitoring stations (SYN-GW-01, SYN-GW-04) recorded stable water table levels with no anomalous rise or saturation detected during the observation window. The inundation mechanism is classified strictly as surface water runoff and flash flooding, with no contribution from subsurface groundwater emergence, pipe rupture, or biological degradation processes.
+The meteorological onset timestamp of 03:42 on 2026-08-05 establishes the definitive start of the hydrological event for temporal verification. The rapid accumulation of surface water aligns with standard parameters for convective flash flooding affecting ground-level structures.
+AUTHORIZATION:
+Dr. Elena Voss, Chief Hydrologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country Central Monitoring Division

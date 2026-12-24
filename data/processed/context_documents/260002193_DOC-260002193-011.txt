@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002193
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Load-bearing brick partition wall (Utility Room) (House): Replacement item value  --> €9,800.00
+  * Timber floor joist assembly (Kitchen/Utility boundary) (House): Replacement item value  --> €10,800.00
+  * Plasterboard ceiling lining system (Hallway) (House): Repair: materials €2,225.73, labor €5,029.11, disposal €1,645.16  --> €8,900.00
+  * Fixed steel gas supply pipe (Utility Room) (House): Replacement item value  --> €340.00
+  * Solid wood interior door frame (Utility Room entrance) (House): Repair: materials €475.90, labor €796.03, disposal €128.07  --> €1,400.00
+
+Assessed total: €31,240.00
+VAT 20%: €6,248.00
+Total assessed: €37,488.00

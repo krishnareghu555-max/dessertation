@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT DATE: 2026-08-02
+REPORT REFERENCE: NHMI-2026-0802-SYN07-ATM-01
+MONITORING STATION: SYN-MET-07-A (Primary Convective Array)
+GEOGRAPHIC LOCATION: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+EVENT CLASSIFICATION: Severe Summer Convective Thunderstorm with Torrential Atmospheric Precipitation
+SEVERITY INDEX: Level 4 (High Impact Convective Event)
+METEOROLOGICAL DATA SUMMARY:
+Between 13:15 and 15:45 local time on 2026-08-02, monitoring station SYN-MET-07-A recorded a rapidly intensifying convective weather system characterized by extreme vertical moisture transport and high-velocity wind shear. The atmospheric instability parameters and recorded telemetry are documented as follows:
+- Total Accumulated Precipitation: 48.6 millimeters (mm) over a 150-minute observation window.
+- Peak Intensity Rate: 22.4 mm per hour, sustained continuously for 35 minutes.
+- Maximum Wind Gusts: 26.8 meters per second (m/s) originating from the southwest quadrant, with sustained winds averaging 14.2 m/s.
+- Barometric Pressure: Rapid decline from 1012.5 hPa to a minimum of 994.2 hPa during the storm core passage, indicating strong low-pressure dynamics.
+- Relative Humidity: Sustained saturation levels between 96% and 99% throughout the event duration.
+- Radar Reflectivity: Peak returns of 58 dBZ, indicating heavy rain cores and dense hydrometeor concentration.
+- Convective Available Potential Energy (CAPE): 2,450 J/kg, confirming high atmospheric instability conducive to severe thunderstorm development.
+- Lightning Activity: 142 cloud-to-ground strikes detected within a 5-kilometer radius of the monitoring array.
+- Ambient Air Temperature: 25.4°C; Dew Point: 24.1°C.
+HYDROLOGICAL ANALYSIS:
+The recorded atmospheric data confirms a high-volume, short-duration precipitation event. Hydrological modeling indicates that the precipitation intensity significantly exceeded local surface infiltration capacity, resulting in immediate surface runoff and elevated hydrostatic pressure differentials between the exterior storm environment and adjacent structures.
+The meteorological profile strictly aligns with the physical criteria defining a primary atmospheric precipitation event. The data explicitly excludes mechanisms associated with subsurface hydrological rise, lateral groundwater seepage, or riverine inundation. The recorded parameters verify that the loss mechanism is attributable solely to convective storm activity and vertical atmospheric water transport. The absence of rising water tables or subsurface saturation confirms the event does not meet the technical definition of a groundwater inundation event.
+OFFICIAL VERIFICATION:
+Based on the verified telemetry from station SYN-MET-07-A, the National Hydrometeorological Institute certifies that a severe convective thunderstorm with torrential rainfall occurred at the specified location on the reported date. The atmospheric conditions fully satisfy the technical requirements for classification as an atmospheric precipitation event.
+END OF REPORT

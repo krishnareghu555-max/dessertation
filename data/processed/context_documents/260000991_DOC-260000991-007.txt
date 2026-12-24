@@ -1,0 +1,18 @@
+Invoice No. F260000991
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Brass key ring set with multiple keys (Household contents): Replacement item value  ... €1,843.98
+  - Envelope containing personal identification documents (Household contents): Replacement item value  ... €1,836.04
+  - Large woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Leather shoulder bag (Household contents): Replacement item value  ... €1,862.24
+  - Set of ceramic dinner plates (Household contents): Replacement item value  ... €150.00
+  - Main entrance door lock cylinder (Lock cylinder replacement expenses): Service: Material €219.71, Labor €247.56, Disposal €91.26  ... €558.53
+
+Subtotal: €6,600.79
+VAT 20%: €1,320.16
+Total: €7,920.95

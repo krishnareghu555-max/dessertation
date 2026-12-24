@@ -1,0 +1,17 @@
+Invoice No. F260001971
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Set of six solid oak dining chairs with woven cane backs (Household contents): Replacement item value  ... €759.52
+  - Large hand-woven wool area rug with geometric border design (Household contents): Replacement item value  ... €350.00
+  - Antique brass standing floor lamp with heavy linen shade (Household contents): Replacement item value  ... €596.43
+  - Two heavyweight cashmere throw blankets in cream color (Household contents): Replacement item value  ... €350.00
+  - Carved teakwood sideboard cabinet (Household contents): Replacement item value  ... €1,706.26
+
+Subtotal: €3,762.21
+VAT 20%: €752.44
+Total: €4,514.65

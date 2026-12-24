@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001233
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-03-02
+
+Damage assessment:
+  * Solid Timber Exterior Door Panel (House): Repair: materials €434.63, labor €789.10, disposal €186.27  --> €1,410.00
+  * Primary Door Jamb Assembly (House): Repair: materials €392.74, labor €896.73, disposal €110.53  --> €1,400.00
+  * Composite Threshold Strip (House): Repair: materials €2,411.13, labor €3,747.88, disposal €1,040.99  --> €7,200.00
+  * Internal Plaster Wall Finish Adjacent to Door (House): Repair: materials €364.70, labor €771.45, disposal €263.85  --> €1,400.00
+  * Cast Iron Guttering Section Near Entrance (House): Replacement item value  --> €7,040.00
+
+Assessed total: €18,450.00
+VAT 20%: €3,690.00
+Total assessed: €22,140.00

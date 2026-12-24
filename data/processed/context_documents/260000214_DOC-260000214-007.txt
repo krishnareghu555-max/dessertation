@@ -1,0 +1,17 @@
+Invoice No. F260000214
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Three-seater fabric sofa in charcoal grey (Household contents): Material €1,626.12, Labor €596.26, Disposal €277.62  ... €2,500.00
+  - Solid oak dining table with six chairs (Household contents): Material €396.42, Labor €148.40, Disposal €107.26  ... €652.08
+  - Set of four cotton duvet covers and pillowcases (Household contents): Replacement item value  ... €465.60
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Samsung Galaxy Book Pro 14-inch Notebook Computer (Electronic devices): Material €1,352.30, Labor €193.43, Disposal €78.98  ... €1,624.71
+
+Subtotal: €6,945.65
+VAT 20%: €1,389.13
+Total: €8,334.78

@@ -1,0 +1,17 @@
+Invoice No. F260000973
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Reinforced concrete perimeter retaining wall (north elevation) (House): Material €3,775.11, Labor €4,674.82, Disposal €1,550.07  ... €10,000.00
+  - Basal waterproof membrane and protection screed (House): Replacement item value  ... €8,000.00
+  - Cast iron rainwater discharge conduit (west façade) (House): Replacement item value  ... €8,000.00
+  - Structural steel lintel beam over vehicular access aperture (House): Material €2,129.34, Labor €4,512.22, Disposal €1,358.44  ... €8,000.00
+  - Terracotta ridge tiling segment (carport roof plane) (House): Replacement item value  ... €13,563.67
+
+Subtotal: €47,563.67
+VAT 20%: €9,512.73
+Total: €57,076.40

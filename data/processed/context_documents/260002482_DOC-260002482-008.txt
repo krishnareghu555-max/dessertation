@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-82
+- Policy ID: PZ-PHI-000000083
+- Claim ID: 260002482
+- Date of loss: 2026-09-03
+- Date reported: 2026-09-05
+- Risk: Direct lightning strike
+- Cause of loss: Lightning struck a roof-mounted antenna destroying connected equipment inside
+- Loss summary: Damage to Household contents
+- Damage description: Lightning struck a roof-mounted antenna destroying connected equipment inside
+- Contact address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+- Contact phone: SYN-Phone+884 85 000085
+- Contact IBAN: VLT00 0000 0000 0000 0000 86
+Damaged items
+- Upholstered three-seater fabric sofa (Household contents / Direct lightning strike): REPLACEMENT  Estimated cost: €3200
+- Woven wool floor covering (Household contents / Direct lightning strike): REPAIR  Estimated cost: €1700
+- Solid wood storage cabinet (Household contents / Direct lightning strike): REPAIR  Estimated cost: €2200
+- Cotton window drapes (Household contents / Direct lightning strike): REPAIR  Estimated cost: €350
+- Wooden writing desk (Household contents / Direct lightning strike): REPAIR  Estimated cost: €800
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Secured the property against further damage
+Claimant narrative
+On September 3, 2026, a direct lightning strike hit the roof-mounted antenna at my home, 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country. This strike destroyed the connected equipment inside and triggered an electrical arc behind the living room wall, causing a localized fire. The blaze burned my upholstered three-seater fabric sofa and scorched the woven wool floor covering beneath it. Intense heat charred my solid wood storage cabinet against the opposite wall. Smoke migrated to the master bedroom, damaging the cotton window drapes, while radiant heat heavily damaged my wooden writing desk in the home office. I immediately disconnected the affected equipment from power and secured the property. These are my personal household contents kept for private residential use. I allow inspection and have preserved all damaged items for assessment.

@@ -1,0 +1,18 @@
+Invoice No. F260002978
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Tan leather satchel (Household contents): Replacement item value  ... €1,939.46
+  - Charcoal grey wool-blend overcoat (Household contents): Replacement item value  ... €1,362.39
+  - Navy blue nylon windbreaker (Household contents): Replacement item value  ... €1,803.68
+  - Silver llic foldable umbrella (Household contents): Replacement item value  ... €1,919.21
+  - Beige canvas tote bag (Household contents): Replacement item value  ... €180.00
+  - Black leather wallet (Household contents): Replacement item value  ... €378.44
+
+Subtotal: €7,583.18
+VAT 20%: €1,516.64
+Total: €9,099.82

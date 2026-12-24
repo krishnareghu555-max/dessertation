@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000211
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Samsung QN85B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €3,525.08
+  * Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices): Repair: materials €218.28, labor €23.36, disposal €28.36  --> €270.00
+  * LG Gram 16Z90Q Ultrabook Laptop (Electronic devices): Replacement item value  --> €2,725.16
+  * Apple iPad Air M2 11-inch out (Electronic devices): Replacement item value  --> €1,104.89
+  * Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Repair: materials €358.25, labor €50.45, disposal €56.53  --> €465.23
+
+Assessed total: €8,090.36
+VAT 20%: €1,618.07
+Total assessed: €9,708.43

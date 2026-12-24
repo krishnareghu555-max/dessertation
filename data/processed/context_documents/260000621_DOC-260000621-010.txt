@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000621
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Rear load-bearing masonry wall (House): Repair: materials €3,759.31, labor €4,900.34, disposal €840.35  --> €9,500.00
+  * Perimeter foundation footing (House): Repair: materials €2,473.03, labor €4,431.06, disposal €595.91  --> €7,500.00
+  * Timber-framed casement window assembly (House): Replacement item value  --> €1,760.00
+  * Internal plasterboard partition walls (House): Repair: materials €2,891.29, labor €5,450.22, disposal €858.49  --> €9,200.00
+
+Assessed total: €27,960.00
+VAT 20%: €5,592.00
+Total assessed: €33,552.00

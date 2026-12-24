@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002114
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Load-bearing reinforced concrete basement wall section (House): Repair: materials €2,443.77, labor €5,917.83, disposal €1,438.40  --> €9,800.00
+  * Heavy-gauge steel security window assembly (House): Replacement item value  --> €1,720.00
+  * Primary timber-framed external entrance door (House): Repair: materials €390.98, labor €742.16, disposal €266.86  --> €1,400.00
+  * Ground floor gypsum plaster ceiling grid system (House): Replacement item value  --> €11,500.00
+  * Structural steel support column (House): Repair: materials €1,767.30, labor €4,896.79, disposal €835.91  --> €7,500.00
+  * Pre-cast concrete floor slab segment (House): Repair: materials €3,505.10, labor €5,939.98, disposal €2,194.92  --> €11,640.00
+
+Assessed total: €43,560.00
+VAT 20%: €8,712.00
+Total assessed: €52,272.00

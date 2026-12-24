@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001324
+Assessor: SYN-Inspector-17740
+Address: 757 SYN-Street-17740, SYN-City-10, KRP-76 01, SYN-Country
+Property Address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 39 017739
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Ceramic porcelain floor tiling assembly (House): Repair: materials €3,248.23, labor €6,891.35, disposal €1,740.42  --> €11,880.00
+  * Laminate composite flooring installation (House): Replacement item value  --> €7,920.00
+  * Gypsum drywall partition panels (House): Repair: materials €409.42, labor €747.53, disposal €243.05  --> €1,400.00
+  * PVC main soil stack pipe (House): Replacement item value  --> €360.00
+  * Steel-framed sash window units (House): Repair: materials €533.28, labor €988.04, disposal €378.68  --> €1,900.00
+  * Cast iron toilet fixture assembly (House): Repair: materials €293.90, labor €641.31, disposal €164.79  --> €1,100.00
+
+Assessed total: €24,560.00
+VAT 20%: €4,912.00
+Total assessed: €29,472.00

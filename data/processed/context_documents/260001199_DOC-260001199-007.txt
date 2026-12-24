@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0817-SYN02-CONV
+Date of Issue: 2026-08-17
+Observation Location: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+EXECUTIVE SUMMARY
+This technical document certifies the atmospheric and hydrological parameters recorded during a localized severe convective storm event on 2026-08-17. The National Hydrometeorological Institute (NHMI) has analyzed data from primary monitoring stations to validate the meteorological conditions associated with the reported incident involving windborne debris and falling vegetation.
+METEOROLOGICAL OBSERVATIONS
+Primary Monitoring Station: SYN-STN-02-KRP (Regional Reference Network)
+Event Window: 14:15 – 15:45 Local Time
+Wind Parameters:
+- Sustained Speed: 42 km/h
+- Peak Gust Velocity: 96 km/h (Force 10 Beaufort)
+- Gust Frequency: 14 distinct gusts exceeding 80 km/h recorded within a 90-minute interval.
+Precipitation Data:
+- Accumulated Rainfall: 38.5 mm
+- Peak Intensity: 16.2 mm/hour
+- Soil Saturation Index: Critical threshold reached within 45 minutes of onset.
+Atmospheric Conditions:
+- Barometric Pressure: Rapid decline of 3.8 hPa over 25 minutes.
+- Temperature: 27°C pre-storm, dropping to 21°C post-convective activity.
+- Lightning Activity: 12 cloud-to-ground strikes detected within a 3-kilometer radius.
+SEVERITY CLASSIFICATION
+Official Designation: SEVERE THUNDERSTORM – CATEGORY III (High-Impact / Debris Hazard)
+Hazard Assessment: The combination of extreme wind shear and rapid soil saturation created critical instability for mature vegetation. The recorded peak gusts of 96 km/h exceed the physiological load tolerance for large deciduous branches.
+METEOROLOGICAL IMPACT CORRELATION
+The certified atmospheric conditions confirm a high-probability environment for the detachment and ballistic displacement of heavy natural objects. The wind velocity and direction vectors were sufficient to sever large branches and propel them directly onto adjacent zones. These conditions align strictly with the reported mechanism of damage to household contents via falling trees and natural debris. The NHMI certifies that the meteorological forces present were capable of generating the described physical impacts.
+CERTIFICATION
+The National Hydrometeorological Institute confirms the accuracy of the recorded data. This report serves as the definitive technical record of the weather parameters for the specified event and location.
+End of Report.

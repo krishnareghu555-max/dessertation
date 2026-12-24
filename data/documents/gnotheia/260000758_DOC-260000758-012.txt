@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000758
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Main electrical distribution panel (House): Replacement item value  --> €1,275.00
+  * Double-gang wall socket outlet (House): Repair: materials €19.42, labor €55.03, disposal €13.55  --> €88.00
+  * Copper ring-main wiring cable (House): Repair: materials €249.12, labor €408.64, disposal €54.24  --> €712.00
+  * Light switch plate assembly (House): Repair: materials €30.15, labor €46.43, disposal €10.42  --> €87.00
+  * Junction box cover plate (House): Repair: materials €1,601.40, labor €2,459.79, disposal €912.23  --> €4,973.42
+
+Assessed total: €7,135.42
+VAT 20%: €1,427.08
+Total assessed: €8,562.50

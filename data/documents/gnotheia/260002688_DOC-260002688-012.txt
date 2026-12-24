@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002688
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Load-bearing timber wall studs (Outbuilding): Replacement item value  --> €3,900.00
+  * Asphalt roofing shingles (Outbuilding): Replacement item value  --> €3,900.00
+  * Galvanized steel support brackets (Outbuilding): Repair: materials €1,149.78, labor €1,954.07, disposal €376.15  --> €3,480.00
+  * Plywood exterior sheathing panels (Outbuilding): Replacement item value  --> €1,400.00
+
+Assessed total: €12,680.00
+VAT 20%: €2,536.00
+Total assessed: €15,216.00

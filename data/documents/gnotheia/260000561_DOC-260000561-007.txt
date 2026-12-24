@@ -1,0 +1,15 @@
+Invoice No. F260000561
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Basement Concrete Floor Slab (House): Material €4,129.80, Labor €6,984.35, Disposal €885.85  ... €12,000.00
+  - North Facing Load-Bearing Foundation Wall (House): Material €3,624.81, Labor €5,504.73, Disposal €870.46  ... €10,000.00
+  - Ground Floor Internal Partition Wall Finishings (House): Material €3,985.34, Labor €5,371.41, Disposal €2,643.25  ... €12,000.00
+
+Subtotal: €34,000.00
+VAT 20%: €6,800.00
+Total: €40,800.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002786
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Plasterboard ceiling panel assembly in master bedroom (House): Repair: materials €404.76, labor €682.57, disposal €312.67  --> €1,400.00
+  * Interior gypsum board wall surface with paint finish (House): Repair: materials €3,140.77, labor €4,525.67, disposal €1,033.56  --> €8,700.00
+  * Engineered timber floor planks (House): Repair: materials €3,507.58, labor €6,217.30, disposal €715.12  --> €10,440.00
+  * External brickwork mortar joints (rear elevation) (House): Repair: materials €2,354.69, labor €3,493.68, disposal €1,751.63  --> €7,600.00
+  * Painted plaster skirting boards (House): Repair: materials €2,761.05, labor €3,462.11, disposal €345.43  --> €6,568.59
+  * Internal wooden door frame trim (House): Repair: materials €351.68, labor €805.97, disposal €117.35  --> €1,275.00
+
+Assessed total: €35,983.59
+VAT 20%: €7,196.72
+Total assessed: €43,180.31

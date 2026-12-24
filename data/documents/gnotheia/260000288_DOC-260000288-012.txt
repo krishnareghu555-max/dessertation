@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000288
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Ground-Floor Reinforced Concrete Slab (House): Repair: materials €3,486.93, labor €5,658.01, disposal €1,415.06  --> €10,560.00
+  * Exterior Load-Bearing Masonry Walls (House): Repair: materials €2,951.28, labor €5,704.33, disposal €844.39  --> €9,500.00
+  * Internal Gypsum Partition Walls (House): Replacement item value  --> €9,500.00
+  * Perimeter Foundation Waterproofing Membrane (House): Repair: materials €2,782.50, labor €4,149.73, disposal €507.77  --> €7,440.00
+  * Timber-Framed Roof Support Beams (House): Repair: materials €7,028.44, labor €9,793.41, disposal €2,678.15  --> €19,500.00
+
+Assessed total: €56,500.00
+VAT 20%: €11,300.00
+Total assessed: €67,800.00

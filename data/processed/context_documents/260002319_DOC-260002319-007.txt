@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2025-12-17
+Reference ID: NHMI-SYN-2025-12-17-002
+Station ID: SYN-MET-02 (SYN-City-02 Regional Node)
+SUBJECT: Meteorological Assessment of Structural Load Event
+LOCATION: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+EXECUTIVE SUMMARY:
+On December 17, 2025, the National Hydrometeorological Institute (NHMI) recorded a severe winter weather event affecting the SYN-City-02 district. During the late afternoon period (14:00–18:00 CET), the region experienced intense precipitation and sustained sub-zero temperatures. The atmospheric profile indicated a high-density snow event with rapid vertical accumulation, creating critical loading conditions on residential structures.
+METEOROLOGICAL DATA RECORD:
+The following parameters were logged by Station SYN-MET-02, located within the immediate vicinity of the subject property:
+1. Temperature Profile: - Mean Air Temperature: -7.4°C - Minimum Surface Temperature: -9.0°C - Freezing Level: Maintained below 500 meters throughout the event.
+2. Precipitation Metrics: - Peak Intensity: 14.2 mm/hour (Liquid Equivalent) - Total Accumulation (4-hour window): 42.0 mm (Liquid Equivalent) - Estimated Snow Depth: 45–55 cm on horizontal surfaces.
+3. Environmental Conditions: - Snow Density: High-density wet snow (approx. 380 kg/m³). - Wind Speed: Light breeze averaging 7 km/h, conducive to vertical accumulation and minimal drift dispersion.
+STRUCTURAL LOAD ANALYSIS:
+Based on the recorded precipitation volume and snow density, the calculated static load on the balcony and roof assembly exceeded 450 kg/m². This value surpasses the standard engineering safety thresholds for the specific balcony configuration. The excessive weight of snow or ice generated a structural failure in the balcony framework, resulting in a partial collapse.
+IMPACT ASSESSMENT:
+The meteorological event directly caused the structural failure, leading to the displacement of snow mass and meltwater into the interior of the residence. This physical intrusion compromised the integrity of the household contents located within the affected rooms. The damage mechanism is strictly attributed to the weight of snow or ice.
+CONCLUSION AND CLASSIFICATION:
+NHMI confirms that the primary causal factor for the reported structural failure and subsequent environmental impact on household contents was the acute weight of snow or ice. There is no evidence of groundwater rise, surface flooding, or hydrological anomalies contributing to the loss. The event does not constitute a flood risk or inundation event.
+Severity Classification: SEVERE (Category 4 Winter Storm)
+Primary Peril: Weight of Snow / Ice Load
+Authorized Signature:
+Dr. E. Synova
+Chief Meteorologist, NHMI
+SYN-Country Hydrometeorological Division

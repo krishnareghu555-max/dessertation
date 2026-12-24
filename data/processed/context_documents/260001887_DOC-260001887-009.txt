@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT DATE: 2026-08-09
+REPORT REFERENCE: NHMI-SYN10-042/2026-08
+STATION IDENTIFIER: NHMI-AUTO-SYN10-042
+OBSERVATION SITE: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+1. SYNOPSIS AND EVENT CLASSIFICATION
+On 2026-08-09, between 13:10 and 14:50 local time, the observation site was impacted by a severe, fast-moving convective thunderstorm cell. The event is classified under the National Convective Scale as Level 4 (Extreme), characterized by intense localized precipitation, strong wind shear, and significant electrical activity. Synoptic analysis indicates a cold front interaction with an unstable maritime air mass, triggering rapid vertical development and heavy downpour.
+2. QUANTITATIVE METEOROLOGICAL DATA
+Automated weather station NHMI-AUTO-SYN10-042 recorded the following parameters during the event window:
+- Total Precipitation: 58.7 mm accumulated over 100 minutes.
+- Peak Precipitation Intensity: 105 mm/hour recorded at 13:42.
+- Wind Speed: Sustained average of 22 m/s; maximum instantaneous gust of 36 m/s from the southwest (230° azimuth).
+- Atmospheric Pressure: Barometric depression of 6.4 hPa within 40 minutes, indicating strong updraft dynamics.
+- Lightning Activity: 156 cloud-to-ground strikes detected within a 5-kilometer radius of the site.
+- Visibility: Dropped below 200 meters during peak intensity due to heavy rain and wind-driven spray.
+3. HYDROLOGICAL AND SURFACE WATER ASSESSMENT
+Hydrological monitoring confirms the event was driven exclusively by atmospheric water input.
+- Surface Saturation: Immediate saturation of soil and impervious surfaces occurred due to precipitation rates exceeding infiltration capacity.
+- Groundwater/Piezometric Levels: Monitoring wells registered stable water tables at -3.9 meters below surface. No upward hydraulic pressure, seepage, or water table rise was detected.
+- Subsurface Conditions: Soil moisture deficit pre-event was 18%. Post-event saturation remained confined to the upper 15 centimeters of the soil profile.
+- Flood Indicators: No riverine flooding, backflow, or subsurface inundation occurred. The hydrological regime confirms the absence of waterlogging or groundwater-driven damage mechanisms.
+4. OFFICIAL DETERMINATION
+The data conclusively identifies the event as a high-severity atmospheric precipitation incident. All recorded parameters align with direct rainfall impact and wind-driven surface runoff. Hydrological baselines confirm zero contribution from groundwater rise, internal waterlogging, or external floodwaters. The recorded intensity and duration are consistent with structural stress on external building envelopes and drainage systems.
+END OF REPORT
+National Hydrometeorological Institute (NHMI)
+Office of Technical Meteorology and Hydrology

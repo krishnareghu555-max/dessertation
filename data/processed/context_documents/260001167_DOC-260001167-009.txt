@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001167
+Assessor: SYN-Inspector-8318
+Address: 326 SYN-Street-8318, SYN-City-08, KRP-22 01, SYN-Country
+Property Address: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Phone: SYN-Phone+884 17 008317
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Reinforced concrete basement floor slab (House): Repair: materials €4,147.07, labor €5,819.69, disposal €953.24  --> €10,920.00
+  * Load-bearing masonry foundation wall (south elevation) (House): Replacement item value  --> €9,300.00
+  * Cast iron soil drainage stack (House): Replacement item value  --> €7,040.00
+  * Double-glazed steel-framed basement window assembly (House): Replacement item value  --> €1,900.00
+  * Treated plywood structural subfloor (House): Repair: materials €2,945.23, labor €4,174.57, disposal €380.20  --> €7,500.00
+
+Assessed total: €36,660.00
+VAT 20%: €7,332.00
+Total assessed: €43,992.00

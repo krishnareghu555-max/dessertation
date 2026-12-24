@@ -1,0 +1,17 @@
+Invoice No. F260000749
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Heavy-gauge steel door hinge set (main entrance) (House): Replacement item value  ... €1,500.00
+  - External cast-iron security bolt latch (side service door) (House): Replacement item value  ... €1,500.00
+  - Solid brass exterior door handle rosette set (garden exit) (House): Replacement item value  ... €1,500.00
+  - Copper-clad downpipe mounting bracket assembly (north elevation) (House): Replacement item value  ... €8,000.00
+  - Timber casement window sash cord mechanism (living area) (House): Replacement item value  ... €2,000.00
+
+Subtotal: €14,500.00
+VAT 20%: €2,900.00
+Total: €17,400.00

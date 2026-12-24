@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-64
+- Policy ID: PZ-PHI-000000065
+- Claim ID: 260002764
+- Date of loss: 2026-09-01
+- Date reported: 2026-09-04
+- Risk: Overvoltage
+- Cause of loss: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics
+- Contact address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+- Contact phone: SYN-Phone+884 67 000067
+- Contact IBAN: VLT00 0000 0000 0000 0000 68
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3200
+- Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- Apple MacBook Pro 14-inch M3 Pro Laptop Computer (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1400
+- Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Bose Smart Soundbar 900 Home Theater System (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+- Logitech MX Keys Advanced Wireless Illuminated Keyboard (Electronic devices / Overvoltage): REPAIR  Estimated cost: €500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+[CLAIMANT AND EVENT DETAILS]
+I am SYN-Given-12 SYN-Family-64, the policyholder for account PZ-PHI-000000065, submitting claim 260002764 regarding a loss that occurred at my primary residence located at 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country. The incident took place on September 1, 2026, during a severe autumn thunderstorm characterized by heavy rainfall and frequent cloud-to-ground lightning discharges. In the late afternoon, a direct lightning strike near the local substation caused a high-voltage surge that propagated through the municipal grid. The authoritative cause of this loss is that a lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics. This external overvoltage event bypassed my home’s standard protections and instantly compromised multiple electronic devices connected to the affected circuits.
+[DESCRIPTION OF DAMAGED ITEMS]
+The surge traveled through my home’s wiring and network lines, destroying specific household electronics in their respective locations. In the living room, the voltage spike entering through the mains and HDMI ports completely fried the internal power supplies and logic boards of my Samsung QN90B 65-inch TV, my Sony PlayStation 5 gaming console, and the amplifier circuitry of my Bose Smart Soundbar 900. In the hallway network cabinet, the surge traveling through the Ethernet drop line destroyed the control board and switching matrix of my Yamaha RX-V6A AV Receiver. Finally, in my home office, the overvoltage short-circuited the charging port and battery management system of my Apple MacBook Pro 14-inch laptop and caused component failure in my connected Logitech MX Keys wireless keyboard. All listed items were rendered completely inoperable by this single grid-side event.
+[MITIGATION AND PROFESSIONAL ASSESSMENT]
+Upon discovering the electrical failure, I immediately took mitigating action by disconnecting all affected equipment from power to prevent further cascading damage. I promptly arranged for a certified residential electrician to inspect the premises. The professional assessment confirmed that the surge originated externally via the utility grid and verified that there were no internal wiring faults or modifications responsible for the damage.
+[DECLARATIONS]
+I hereby confirm the following statements regarding this claim: The damaged household contents are OWNED by the policyholder and permanent household members. The insured location is used primarily for PRIVATE RESIDENTIAL purposes. There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy. IMMEDIATE MITIGATING ACTION was taken to prevent further damage. The policyholder ALLOWS INSPECTION by the insurer and has preserved all damaged items and provided photo documentation prior to any permanent repairs.

@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-2026-07-13-LGT-042-SYN
+Date of Issue: 2026-07-13
+1. EVENT IDENTIFICATION
+Date of Observation: 2026-07-13
+Time Window: 14:30 – 17:15 Local Time
+Location: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Monitoring Station: SYN-STN-04-KRP24 (Primary Regional Node)
+2. METEOROLOGICAL SUMMARY
+During the late afternoon hours of 2026-07-13, the regional monitoring network recorded a severe localized convective storm system moving across the KRP-24 administrative zone. The event exhibited characteristics of a high-energy supercell, including rapid updraft development, significant barometric pressure depression, and intense electrical activity. Atmospheric instability indices exceeded critical thresholds, creating conditions highly conducive to frequent cloud-to-ground lightning discharges and transient voltage surges within local low-voltage infrastructure.
+3. RECORDING DATA AND MEASUREMENTS
+The following parameters were logged by automated sensors at Station SYN-STN-04-KRP24 during the peak intensity phase (15:45–16:30):
+- Precipitation: 48.2 mm accumulated over 45 minutes; peak intensity reached 24 mm/hour.
+- Wind Gusts: Maximum recorded gust of 87 km/h from the southwest quadrant.
+- Lightning Activity: 156 cloud-to-ground (CG) strikes detected within a 5-kilometer radius of the reporting coordinates; 12 strikes registered within a 500-meter radius.
+- Atmospheric Pressure: Rapid drop from 1012 hPa to 996 hPa over a 40-minute period.
+- Temperature: Decrease from 29.4°C to 18.1°C, indicating strong downdraft activity.
+4. SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the recorded parameters, this event is classified under the National Severe Weather Scale as Category IV: Severe Thunderstorm with High Electrical Hazard. The density of cloud-to-ground discharges and the rapid pressure fluctuations confirm a high probability of induced electromagnetic transients. These atmospheric conditions are technically consistent with external overvoltage events capable of damaging sensitive electronic components and control boards connected to the local power grid.
+5. OFFICIAL STATEMENT
+The National Hydrometeorological Institute certifies that the weather conditions described above were present at the specified location and time. This report serves as an official technical record of the meteorological event for verification purposes.
+Authorized Signature:
+Dr. L. Kováč
+Senior Meteorologist, Regional Division KRP-24
+National Hydrometeorological Institute (NHMI), SYN-Country

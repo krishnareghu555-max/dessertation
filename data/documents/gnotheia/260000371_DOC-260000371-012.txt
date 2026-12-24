@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000371
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,400.97, labor €328.50, disposal €251.23  --> €1,980.70
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Dell XPS 15 9520 Laptop Computer (Electronic devices): Repair: materials €1,708.63, labor €370.28, disposal €92.98  --> €2,171.89
+  * Sony PlayStation 5 Slim Gaming Console (Electronic devices): Replacement item value  --> €727.35
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * Apple MacBook Air M2 Notebook Computer (Electronic devices): Repair: materials €1,781.79, labor €359.61, disposal €45.25  --> €2,186.65
+
+Assessed total: €10,286.25
+VAT 20%: €2,057.25
+Total assessed: €12,343.50

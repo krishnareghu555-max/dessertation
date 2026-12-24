@@ -1,0 +1,17 @@
+Invoice No. F260000385
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Three-seater beige linen sofa (Household contents): Material €2,413.19, Labor €899.43, Disposal €449.12  ... €3,761.74
+  - Large patterned wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak wood dining table (Household contents): Material €1,927.02, Labor €572.48, Disposal €288.22  ... €2,787.72
+  - Floor-length heavy cotton curtains (Household contents): Material €259.07, Labor €71.01, Disposal €19.92  ... €350.00
+  - Wooden hallway console table (Household contents): Material €1,743.98, Labor €561.29, Disposal €117.41  ... €2,422.68
+
+Subtotal: €9,672.14
+VAT 20%: €1,934.43
+Total: €11,606.57

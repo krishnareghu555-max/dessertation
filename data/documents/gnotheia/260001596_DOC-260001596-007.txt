@@ -1,0 +1,16 @@
+Invoice No. F260001596
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Basement reinforced concrete floor slab (House): Material €3,518.08, Labor €6,070.18, Disposal €2,411.74  ... €12,000.00
+  - Ground-floor interior partition drywall panels (House): Material €450.13, Labor €712.21, Disposal €337.66  ... €1,500.00
+  - Exterior grade-one timber cladding boards (House): Material €2,878.89, Labor €4,108.75, Disposal €1,012.36  ... €8,000.00
+  - Cellar ventilation ductwork assembly (House): Replacement item value  ... €2,500.00
+
+Subtotal: €24,000.00
+VAT 20%: €4,800.00
+Total: €28,800.00

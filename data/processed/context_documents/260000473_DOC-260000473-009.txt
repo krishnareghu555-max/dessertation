@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-WEA-2026-0808-SYN06
+Date of Issuance: 2026-08-08
+Subject: Verification of Severe Convective Weather Event
+LOCATION OF INTEREST:
+76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) hereby confirms the occurrence of a severe meteorological event at the coordinates corresponding to the address listed above. On the date of August 8, 2026, during the afternoon hours, the local microclimate experienced conditions classified as a Severe Thunderstorm with Large Hail and High-Wind Gusts. This report details the quantitative atmospheric measurements recorded by the nearest certified monitoring station, providing the technical basis for the environmental conditions present at the time of the incident.
+METEOROLOGICAL OBSERVATIONS AND STATION DATA:
+Primary Data Source: Automated Synoptic Station SYN-WS-0892 (Distance from site: 1.8 km).
+Observation Period: 12:00 to 17:00 Local Time.
+1. Hail Characteristics:
+The station’s impact sensor and visual logs confirm the presence of significant hailfall. Maximum hailstone diameter recorded was 48 millimeters. The hail density was sufficient to generate significant kinetic impact energy upon contact with solid surfaces. The duration of active hailfall lasted approximately 18 minutes. Such dimensions are consistent with high-intensity updrafts within mature cumulonimbus clouds.
+2. Wind Velocity and Direction:
+Sustained wind speeds averaged 45 km/h during the peak of the storm. However, peak gusts reached 112 km/h, originating from the southwest quadrant. These gusts exceeded the local threshold for severe wind warnings. The turbulent nature of the airflow suggests a high probability of airborne debris and direct physical force exerted on exposed surfaces.
+3. Precipitation and Hydrology:
+Total rainfall accumulation for the event was recorded at 38 millimeters. The peak intensity rate reached 32 mm per hour. This high-intensity precipitation resulted in rapid surface runoff and temporary standing water accumulation on impervious surfaces. The hydrological conditions indicate a risk of water ingress into areas with compromised seals or drainage systems.
+ATMOSPHERIC DYNAMICS:
+The event was driven by high Convective Available Potential Energy (CAPE), with values exceeding 2,500 J/kg prior to storm initiation. A sharp drop in barometric pressure was recorded, falling from 1,012 hPa to 998 hPa within a two-hour window, indicating a deep low-pressure system associated with the thunderstorm cell.
+TECHNICAL CONCLUSION:
+Based on the certified data from Station SYN-WS-0892, the meteorological conditions on August 8, 2026, were severe and capable of causing physical damage to objects exposed to the elements. The combination of 48mm hailstones and 112 km/h wind gusts creates a high-impact environment. These parameters are consistent with the mechanism required to cause damage to household contents located in semi-exposed areas, such as balconies, or through impact with structural openings. The data confirms that the weather event was a natural, localized, and extreme phenomenon.
+END OF REPORT
+Authorized by: Division of Severe Weather Analysis, NHMI

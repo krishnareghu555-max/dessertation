@@ -1,0 +1,18 @@
+Invoice No. F260001993
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Ten-piece forged steel combination wrench set (Household contents): Replacement item value  ... €200.00
+  - Brass master key ring with vehicle and residence keys (Household contents): Replacement item value  ... €1,975.39
+  - Heavy-duty cast iron adjustable bench vise (Household contents): Replacement item value  ... €1,815.59
+  - Leather-bound hardcover personal journal (Household contents): Replacement item value  ... €145.16
+  - Steel claw hammer and flat- pry bar set (Household contents): Replacement item value  ... €150.00
+  - Reinforced polyethylene storage container (Household contents): Replacement item value  ... €1,848.74
+
+Subtotal: €6,134.88
+VAT 20%: €1,226.98
+Total: €7,361.86

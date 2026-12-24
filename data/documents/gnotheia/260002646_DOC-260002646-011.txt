@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002646
+Assessor: SYN-Inspector-46864
+Address: 910 SYN-Street-46864, SYN-City-04, KRP-44 01, SYN-Country
+Property Address: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Phone: SYN-Phone+884 63 046863
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Reinforced Concrete Basement Foundation Wall (Rear Section) (House): Repair: materials €2,490.14, labor €5,344.19, disposal €1,665.67  --> €9,500.00
+  * Ground Floor Concrete Slab (Rear Adjacent Area) (House): Repair: materials €2,474.92, labor €7,358.03, disposal €1,327.05  --> €11,160.00
+  * Load-Bearing Brickwork and Render (Rear Façade) (House): Repair: materials €2,212.96, labor €3,355.00, disposal €2,032.04  --> €7,600.00
+  * Interior Gypsum Board Partitioning (Cellar Entrance Corridor) (House): Replacement item value  --> €7,500.00
+  * External Rainwater Downpipes and Gutters (Rear Quadrant) (House): Replacement item value  --> €7,500.00
+
+Assessed total: €43,260.00
+VAT 20%: €8,652.00
+Total assessed: €51,912.00

@@ -1,0 +1,17 @@
+Invoice No. F260002339
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Red clay roof tiles (House): Replacement item value  ... €20,000.00
+  - Softwood roof trusses (House): Material €6,901.32, Labor €8,619.95, Disposal €4,478.73  ... €20,000.00
+  - Brick chimney stack (House): Material €1,865.68, Labor €4,490.72, Disposal €1,643.60  ... €8,000.00
+  - Plaster ceiling finish (House): Material €2,942.48, Labor €5,827.29, Disposal €1,230.23  ... €10,000.00
+  - Hardwood parquet flooring (House): Material €2,318.81, Labor €4,450.81, Disposal €1,230.38  ... €8,000.00
+
+Subtotal: €66,000.00
+VAT 20%: €13,200.00
+Total: €79,200.00

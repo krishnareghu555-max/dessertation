@@ -1,0 +1,52 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-38
+- Policy ID: PZ-PBI-000000039
+- Claim ID: 260001338
+- Date of loss: 2026-07-05
+- Date reported: 2026-07-07
+- Risk: Backflow waste
+- Cause of loss: Sewage overflow from manhole in garden damaged nearby items
+- Loss summary: Damage to House
+- Damage description: Sewage overflow from manhole in garden damaged nearby items
+- Contact address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+- Contact phone: SYN-Phone+884 41 000041
+- Contact IBAN: VLT00 0000 0000 0000 0000 42
+Damaged items
+- Engineered Oak Flooring Planks (House / Backflow waste): REPAIR  Estimated cost: €8000
+- Moisture-Resistant Plasterboard Wall Panels (House / Backflow waste): REPLACEMENT  Estimated cost: €1600
+- Cast Iron Soil Stack Connector (House / Backflow waste): REPLACEMENT  Estimated cost: €6500
+- Ceramic Floor Tile Adhesive Bedding (House / Backflow waste): REPAIR  Estimated cost: €5000
+- Painted Timber Skirting Boards (House / Backflow waste): REPAIR  Estimated cost: €250
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains
+Claimant narrative
+CLAIMANT INFORMATION
+Full Name: SYN-Given-12 SYN-Family-38
+Policy ID: PZ-PBI-000000039
+Claim ID: 260001338
+Contact Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Contact Phone: SYN-Phone+884 41 000041
+Contact IBAN: VLT00 0000 0000 0000 0000 42
+LOSS DETAILS
+Date of Loss: 2026-07-05
+Date Reported: 2026-07-07
+Risk Category: Backflow waste
+Cause of Loss: Sewage overflow from manhole in garden damaged nearby items
+Loss Summary: Damage to House
+Damaged Description: Sewage overflow from manhole in garden damaged nearby items
+INCIDENT DESCRIPTION
+On Sunday, 5 July 2026, during the late afternoon, high summer heat combined with intense localized thunderstorms and heavy rainfall overwhelmed the urban drainage capacity in my area. This extreme weather event caused a municipal sewer system overload. Consequently, contaminated wastewater was forced to backflow through the manhole located in my garden. The pressurized sewage ruptured the connection to my home’s internal drainage stack and breached the ground-floor utility room seals. This rapid ingress flooded adjacent areas of the house with contaminated effluent. I immediately stopped using the affected drains to mitigate further backflow. An emergency plumbing engineer later confirmed the reverse flow pressure failure at the manhole interface as the direct cause.
+DAMAGED ITEMS
+Engineered Oak Flooring Planks (Ground Floor Hallway / Kitchen): The fixed structural flooring installed across this area became severely warped, swollen, and saturated with sewage effluent following the rapid water ingress.
+Moisture-Resistant Plasterboard Wall Panels (Kitchen Side Wall): The interior wall lining forming the partition between the utility room and kitchen was extensively stained, softened, and structurally compromised by prolonged exposure to sewage moisture and chemical contaminants.
+Cast Iron Soil Stack Connector (Utility Room): This permanent vertical drainage pipe component suffered mechanical failure. The joint seal failed under the reverse hydraulic pressure from the blocked manhole, destroying the section and necessitating full replacement.
+Ceramic Floor Tile Adhesive Bedding (Ground Floor Bathroom): The fixing mortar substrate beneath the bathroom tiling was degraded and loosened by the sewage water, requiring complete removal of the tiles and re-bedding of the surface.
+Painted Timber Skirting Boards (Hallway): The fixed architectural trim running along the lower perimeter of the hallway walls became swollen and delaminated due to direct contact with standing contaminated water.
+DECLARATIONS
+- The BUILDING and PREMISES are OWNED by me as the policyholder.
+- The insured location is used primarily for its intended RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage by stopping use of the affected drains upon discovery.
+- I ALLOW INSPECTION of the property and have preserved all damaged items while providing photo documentation prior to any permanent repairs.

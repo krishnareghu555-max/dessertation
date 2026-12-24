@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-49
+- Policy ID: PZ-PBI-000000050
+- Claim ID: 260002649
+- Date of loss: 2026-09-01
+- Date reported: 2026-09-02
+- Risk: Landslide, rockfall
+- Cause of loss: Debris from hillside entered the ground-floor flat
+- Loss summary: Damage to Flat
+- Damage description: Debris from hillside entered the ground-floor flat
+- Contact address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+- Contact phone: SYN-Phone+884 52 000052
+- Contact IBAN: VLT00 0000 0000 0000 0000 53
+Damaged items
+- Rear load-bearing masonry wall (Flat / Landslide, rockfall): REPAIR  Estimated cost: €5500
+- Internal plasterboard partition wall (Flat / Landslide, rockfall): REPLACEMENT  Estimated cost: €6000
+- Ceramic tiled floor surface (Flat / Landslide, rockfall): REPLACEMENT  Estimated cost: €7000
+- Aluminum-framed window assembly (Flat / Landslide, rockfall): REPLACEMENT  Estimated cost: €850
+- Solid wood door frame (Flat / Landslide, rockfall): REPAIR  Estimated cost: €900
+Incident details
+- Property occupied: True
+- Mitigation: Secured the area against further rockfall; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+On Tuesday evening, September 1, 2026, debris from the hillside entered my ground-floor flat at 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country. Persistent heavy autumn rainfall triggered the landslide, causing severe structural damage. In the living room, the rear load-bearing masonry wall cracked vertically and the aluminum-framed window was smashed. The sliding soil collapsed the internal plasterboard partition in the hallway and shattered the ceramic tiled floor in the kitchen. The solid wood door frame in the entrance hallway was splintered by the shifting structure.
+Declarations:
+I confirm I own this residential property with no material increase in risk or change of use. Immediate mitigating action was taken to secure the area and move belongings. I allow inspection and have preserved the damaged items.

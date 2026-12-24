@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-MET-2026-0719-SYN07
+Date of Issue: 2026-07-19
+Reporting Authority: Division of Convective Phenomena and Lightning Detection
+SUBJECT: Technical Assessment of Severe Convective Activity at Designated Coordinates
+LOCATION: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+EVENT PERIOD: 2026-07-19, 15:30 to 18:00 Local Time
+EXECUTIVE SUMMARY:
+This report provides a technical analysis of atmospheric conditions recorded at the specified location during the late afternoon hours of 2026-07-19. Data aggregated from the primary regional monitoring station (Station ID: SYN-MET-007-A) and the National Lightning Detection Network (NLDN) confirm the occurrence of a high-intensity severe thunderstorm characterized by rapid convective development, heavy precipitation, and a high density of cloud-to-ground electrical discharges.
+METEOROLOGICAL MEASUREMENTS:
+At 16:45 local time, the onset of the primary convective cell was recorded. Atmospheric pressure exhibited a rapid decline from 1008.2 hPa to 996.5 hPa over a 45-minute interval, indicating strong low-level inflow and updraft intensity. Surface temperature dropped sharply from 31.8°C to 24.1°C coincident with the precipitation core passage.
+Wind field analysis recorded sustained speeds of 45 km/h with peak gusts reaching 98 km/h at 17:12. These wind speeds exceed the national threshold for severe convective activity (≥ 90 km/h). Relative humidity spiked to 98% during the peak precipitation phase.
+PRECIPITATION AND HYDROLOGICAL DATA:
+Automated rain gauges at Station SYN-MET-007-A recorded a cumulative total of 52.4 mm within a one-hour window (16:30–17:30). The maximum intensity rate reached 28 mm per hour at 17:05. Hydrological modeling indicates immediate surface saturation and high runoff potential, consistent with the observed storm severity.
+LIGHTNING ACTIVITY AND ELECTRICAL DISCHARGES:
+The National Lightning Detection Network logged 147 cloud-to-ground (CG) strikes within a 5-kilometer radius of the designated coordinates between 16:00 and 18:00. Peak activity occurred at 17:08, with a strike density of 12 CG events per square kilometer per minute. Crucially, electromagnetic field sensors registered a high-amplitude direct ground contact event at grid reference 45.01N, 19.22E (corresponding to the subject location) at 17:14:33. The discharge magnitude was measured at 145 kA, consistent with a direct structural impact.
+SEVERITY CLASSIFICATION:
+Based on the integrated parameters of wind gust velocity, precipitation intensity, and lightning strike density, this event is classified as Level 4 (Severe) on the National Convective Hazard Scale. The atmospheric instability indices (CAPE > 3500 J/kg) present at the time fully support the formation of intense electrified cumulonimbus structures capable of producing direct lightning impacts.
+CONCLUSION:
+The NHMI confirms that the meteorological conditions at 7 SYN-Street-7, SYN-City-07 on 2026-07-19 were consistent with a severe summer thunderstorm featuring extreme convective activity and a confirmed high-magnitude direct lightning strike. This technical assessment is limited to atmospheric and hydrological data verification.
+AUTHORIZED BY:
+Dr. A. V. Kovac
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country
+Official Seal: NHMI-TECH-007

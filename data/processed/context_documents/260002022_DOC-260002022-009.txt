@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002022
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Leather sectional sofa (Household contents): Repair: materials €2,314.93, labor €816.37, disposal €445.13  --> €3,576.43
+  * Thick woven area rug (Household contents): Repair: materials €320.20, labor €34.60, disposal €44.20  --> €399.00
+  * Heavy velvet drapes (Household contents): Replacement item value  --> €489.60
+  * Wooden coffee table (Household contents): Repair: materials €297.08, labor €126.98, disposal €41.25  --> €465.31
+  * Bed linen set (Household contents): Repair: materials €567.44, labor €99.88, disposal €99.34  --> €766.66
+
+Assessed total: €5,697.00
+VAT 20%: €1,139.40
+Total assessed: €6,836.40

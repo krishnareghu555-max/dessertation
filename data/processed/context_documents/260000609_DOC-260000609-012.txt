@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000609
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,249.59, labor €477.77, disposal €253.34  --> €1,980.70
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Replacement item value  --> €250.00
+  * Apple MacBook Pro 16-inch M3 (Electronic devices): Repair: materials €1,913.11, labor €144.94, disposal €157.11  --> €2,215.16
+  * Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Replacement item value  --> €538.04
+  * Samsung Galaxy Tab S9 FE Android Tablet (Electronic devices): Repair: materials €686.91, labor €55.92, disposal €177.95  --> €920.78
+
+Assessed total: €5,904.68
+VAT 20%: €1,180.94
+Total assessed: €7,085.62

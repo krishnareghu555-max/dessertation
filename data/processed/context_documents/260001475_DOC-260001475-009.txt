@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-LTC-2026-0721-SYN08
+Date of Issuance: 2026-07-21
+SUBJECT: Convective Storm Activity and Lightning Discharge Assessment
+1. EVENT CLASSIFICATION AND TEMPORAL PARAMETERS
+On 2026-07-21, the National Hydrometeorological Institute (NHMI) recorded a severe localized convective thunderstorm event over the administrative region of SYN-City-08. The meteorological window of interest spans 14:30 to 17:45 local standard time. Atmospheric instability indices exceeded critical thresholds, indicating a high probability of intense convective development and electrical discharge activity.
+2. REFERENCE LOCATION AND STATION DATA
+Primary observational data was aggregated from automated weather station SYN-STN-08A (Grid Reference: 48.9N, 17.2E), located within a 3-kilometer radius of the subject coordinates: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country. All measurements cited herein are derived from calibrated instrumentation maintained by the NHMI.
+3. METEOROLOGICAL MEASUREMENTS AND ATMOSPHERIC CONDITIONS
+During the peak intensity phase (15:15–16:30), the following parameters were recorded:
+- Maximum Sustained Wind Speed: 24 m/s
+- Peak Gust Velocity: 31 m/s (North-Northwest quadrant)
+- One-Hour Precipitation Total: 48.5 mm
+- Barometric Pressure: Rapid depression of 4.2 hPa observed within a 20-minute interval.
+- Convective Available Potential Energy (CAPE): 2,850 J/kg, indicating strong vertical buoyancy.
+- Lightning Activity: High-frequency cloud-to-ground (CG) discharge density recorded. Proximity sensors detected 142 flashes within a 5-kilometer radius of the reference location during the active phase.
+4. PHENOMENOLOGICAL ANALYSIS
+Radar reflectivity and lightning mapping array data confirm the presence of a mature supercell structure directly over the subject coordinates at approximately 15:45. The electrical potential gradient within the storm cell reached critical breakdown levels, resulting in a confirmed direct cloud-to-ground lightning discharge event. Lightning mapping array triangulation confirms the strike origin point within the storm's primary charge center, validating the direct nature of the discharge relative to ground-level coordinates. The spatial and temporal correlation of the discharge aligns precisely with the reported incident timeframe.
+5. SEVERITY CLASSIFICATION
+Based on the recorded wind gusts, precipitation intensity, and lightning density, this event is classified under the NHMI Severe Weather Scale as Category 3 (High Impact Convective Event). The atmospheric conditions present were fully consistent with the generation of direct lightning strikes capable of initiating thermal events at ground level.
+6. CONCLUSION
+The NHMI certifies that on 2026-07-21, severe convective storm conditions prevailed at the reference location. Meteorological data confirms a direct lightning discharge event occurred at the specified coordinates during the period of maximum storm intensity. No secondary hydrological hazards, such as groundwater inundation or flash flooding, were recorded at the site. This assessment serves as the definitive meteorological record for the specified event parameters.
+END OF REPORT
+National Hydrometeorological Institute (NHMI)
+SYN-Phone+884 100 0000

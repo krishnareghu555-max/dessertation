@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000809
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Samsung QN90B Neo QLED 55-inch Television (Electronic devices): Replacement item value  --> €1,819.47
+  * Apple MacBook Pro 14-inch M2 Pro Laptop (Electronic devices): Replacement item value  --> €2,106.05
+  * Sony PlayStation 5 Slim Gaming Console (Electronic devices): Repair: materials €565.20, labor €154.08, disposal €8.07  --> €727.35
+  * ASUS ROG Rapture GT-AX11Pro Wireless Router (Electronic devices): Replacement item value  --> €506.91
+  * Amazon Echo Show 15 Smart Display (Electronic devices): Replacement item value  --> €2,077.71
+
+Assessed total: €7,237.49
+VAT 20%: €1,447.50
+Total assessed: €8,684.99

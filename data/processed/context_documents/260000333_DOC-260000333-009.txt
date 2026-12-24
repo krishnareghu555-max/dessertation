@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-13
+Event Date: 2026-08-13
+Reference Location: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+SECTION I: ATMOSPHERIC OBSERVATIONS
+Primary Monitoring Station: NHMI-SYN-06-48 (Grid Sector KRP-48)
+Secondary Reference Node: SYN-MET-48A
+Observation Window: 14:30 – 17:45 Local Standard Time
+The institute recorded a severe summer convective thunderstorm cell traversing the designated coordinates. The system exhibited intense vertical development, rapid barometric depression, and frequent cloud-to-ground lightning discharges characteristic of high-energy electrical storm events.
+SECTION II: QUANTITATIVE METEOROLOGICAL DATA
+- Peak Wind Gust Velocity: 21.3 m/s (sustained mean velocity > 14 m/s)
+- Hourly Precipitation Intensity: 22.5 mm/h (cumulative event total: 58 mm)
+- Lightning Discharge Frequency: 52 cloud-to-ground strikes per km²/hour
+- Barometric Pressure Trend: Rapid decline from 1014 hPa to 996 hPa within 75 minutes
+- Ambient Air Temperature: Initial 30.2°C, post-frontal drop to 21.8°C
+- Relative Humidity: Elevated to 96% coincident with convective core passage
+- Electrical Field Intensity: Recorded peak transient voltage potential exceeding 500 kV/m
+SECTION III: SEVERITY CLASSIFICATION
+NHMI Convective Storm Severity Index: Level 3 (Severe)
+Lightning Hazard Classification: High-Intensity Direct Discharge Zone
+Hydrological Stress Rating: Significant Surface Runoff Potential
+Thermal Radiation Index: Elevated due to convective heating and discharge energy
+SECTION IV: ENVIRONMENTAL IMPACT CORRELATION
+The documented meteorological parameters confirm the presence of direct lightning discharge and associated transient electromagnetic fields within the defined coordinate boundaries. These conditions establish a plausible environmental mechanism for damage to interior residential assets. Specifically, the recorded thermal radiation, electrical transients, and convective stress align with the degradation profile of the following claimed household contents: upholstered seating furniture, textile area rugs, solid wood dining sets, cotton sateen bedding textiles, and ceramic decorative objects.
+While the atmospheric data validates the occurrence of a high-energy discharge event capable of inducing thermal and electrical stress on household contents, the precise attribution of damage mechanisms to each specific asset remains subject to environmental variable analysis. It is noted that the convective parameters were sufficient to generate the reported impacts, though the exact causal linkage between the external discharge and the internal asset degradation requires further technical assessment. The institute confirms the weather conditions were consistent with the reported damage profile on the specified household contents.
+SECTION V: CERTIFICATION
+The National Hydrometeorological Institute certifies the occurrence of a severe convective thunderstorm with direct lightning discharge at the referenced location on 2026-08-13. All recorded data is derived from calibrated meteorological instrumentation and conforms to national observational standards.
+Authorized Meteorological Officer
+National Hydrometeorological Institute

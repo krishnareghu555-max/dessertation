@@ -1,0 +1,17 @@
+Invoice No. F260001529
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid oak dining chair (Household contents): Material €563.64, Labor €103.08, Disposal €64.02  ... €730.74
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Siemens iQ700 Integrated Cooker Hood Control Module (Electronic devices): Replacement item value  ... €1,980.58
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - LG OLED55C1 55-inch Smart Television (Electronic devices): Material €1,444.77, Labor €84.42, Disposal €201.23  ... €1,730.42
+
+Subtotal: €6,331.09
+VAT 20%: €1,266.22
+Total: €7,597.31

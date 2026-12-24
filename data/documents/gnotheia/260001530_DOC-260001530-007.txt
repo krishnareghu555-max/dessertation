@@ -1,0 +1,17 @@
+Invoice No. F260001530
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Reinforced concrete basement floor slab (House): Material €3,317.40, Labor €6,951.63, Disposal €1,730.97  ... €12,000.00
+  - Load-bearing masonry foundation wall (House): Material €2,962.78, Labor €5,155.93, Disposal €1,881.29  ... €10,000.00
+  - Solid timber subfloor joist assembly (House): Material €3,001.91, Labor €3,617.66, Disposal €1,380.43  ... €8,000.00
+  - Plaster-coated interior partition wall (House): Material €2,577.51, Labor €6,536.34, Disposal €886.15  ... €10,000.00
+  - Timber-framed exterior ground-floor window reveal (House): Material €853.72, Labor €977.27, Disposal €169.01  ... €2,000.00
+
+Subtotal: €42,000.00
+VAT 20%: €8,400.00
+Total: €50,400.00

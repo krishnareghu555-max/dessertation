@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000692
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Solid oak exterior back door (House): Replacement item value  --> €1,400.00
+  * Steel reinforced door hinges (House): Replacement item value  --> €1,400.00
+  * Timber door frame (House): Replacement item value  --> €1,400.00
+  * External brickwork plaster finish (House): Replacement item value  --> €5,155.47
+  * Garden perimeter fencing panel (House): Replacement item value  --> €1,400.00
+
+Assessed total: €10,755.47
+VAT 20%: €2,151.09
+Total assessed: €12,906.56

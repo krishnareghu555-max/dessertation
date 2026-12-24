@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000299
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-03-19
+
+Damage assessment:
+  * Exterior reinforced brick masonry wall section (House): Repair: materials €3,619.87, labor €4,643.95, disposal €1,436.18  --> €9,700.00
+  * Glulam timber roof rafter assembly (House): Replacement item value  --> €19,500.00
+  * Gypsum plasterboard ceiling lining panels (House): Repair: materials €425.60, labor €817.43, disposal €46.97  --> €1,290.00
+  * Thermally broken aluminum casement window unit (House): Repair: materials €591.93, labor €1,177.07, disposal €191.00  --> €1,960.00
+  * Treated softwood floor joist array (House): Repair: materials €1,463.67, labor €3,795.87, disposal €1,134.01  --> €6,393.55
+
+Assessed total: €38,843.55
+VAT 20%: €7,768.71
+Total assessed: €46,612.26

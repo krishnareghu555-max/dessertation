@@ -1,0 +1,19 @@
+Invoice No. F260001659
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Three-seater beige linen sofa (Household contents): Material €2,676.18, Labor €715.34, Disposal €370.22  ... €3,761.74
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Hand-woven wool area rug (Household contents): Material €237.37, Labor €68.89, Disposal €43.74  ... €350.00
+  - Heavy velvet bedroom drapes (Household contents): Material €301.10, Labor €108.48, Disposal €45.49  ... €455.07
+  - Leather document portfolio (Household contents): Material €193.58, Labor €56.31, Disposal €49.11  ... €299.00
+  - Ceramic floor vase (Household contents): Replacement item value  ... €11,739.33
+  - Debris removal expenses (Debris removal expenses): Service: Material €165.23, Labor €232.16, Disposal €102.61  ... €500.00
+
+Subtotal: €20,087.91
+VAT 20%: €4,017.58
+Total: €24,105.49

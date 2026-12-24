@@ -1,0 +1,17 @@
+Invoice No. F260002862
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Upholstered fabric armchair (Household contents): Replacement item value  ... €1,995.78
+  - Decorative ceramic floor vase (Household contents): Replacement item value  ... €10,772.86
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Brass wall-mounted mirror (Household contents): Replacement item value  ... €770.36
+
+Subtotal: €16,871.77
+VAT 20%: €3,374.35
+Total: €20,246.12

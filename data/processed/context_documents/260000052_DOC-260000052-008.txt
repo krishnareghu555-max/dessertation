@@ -1,0 +1,51 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-52
+- Policy ID: PZ-PHI-000000053
+- Claim ID: 260000052
+- Date of loss: 2026-07-19
+- Date reported: 2026-07-21
+- Risk: Robbery
+- Cause of loss: Robbery upon returning home with the policyholder confronted at the front door
+- Loss summary: Damage to Household contents
+- Damage description: Robbery upon returning home with the policyholder confronted at the front door
+- Contact address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+- Contact phone: SYN-Phone+884 55 000055
+- Contact IBAN: VLT00 0000 0000 0000 0000 56
+Damaged items
+- Solid oak dining table (Household contents / Robbery): REPLACEMENT  Estimated cost: €2000
+- Thick wool pile area rug (Household contents / Robbery): REPLACEMENT  Estimated cost: €250
+- Set of hand-blown decorative glass vases (Household contents / Robbery): REPLACEMENT  Estimated cost: €70
+- Leather upholstered reading chair (Household contents / Robbery): REPLACEMENT  Estimated cost: €550
+- Collection of wool winter coats (Household contents / Robbery): REPLACEMENT  Estimated cost: €1100
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Compiled a list of the missing belongings
+Claimant narrative
+Online Claim Submission
+Claimant Details
+Name: SYN-Given-26 SYN-Family-52
+Policy ID: PZ-PHI-000000053
+Claim ID: 260000052
+Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 55 000055
+IBAN: VLT00 0000 0000 0000 0000 56
+Incident Facts
+Date: 2026-07-19
+Cause: Robbery upon returning home with the policyholder confronted at the front door.
+Entry: Forced basement window.
+Weather: Warm summer evening.
+Damaged Contents
+- Dining table (dining room): Scratched/dented.
+- Wool rug (hallway): Cut/torn.
+- Glass vases (hallway): Shattered.
+- Leather chair (study): Ripped/warped.
+- Wool coats (hall closet): Stolen.
+Declarations
+- Contents owned by policyholder.
+- Private residential use confirmed.
+- No material risk increase.
+- Immediate mitigation taken.
+- Inspection allowed; items preserved.

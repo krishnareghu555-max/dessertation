@@ -1,0 +1,17 @@
+Invoice No. F260002940
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Basement load-bearing masonry wall (House): Material €3,629.35, Labor €4,998.40, Disposal €1,372.25  ... €10,000.00
+  - Reinforced concrete basement floor slab (House): Replacement item value  ... €12,000.00
+  - Timber-framed sash window (House): Replacement item value  ... €2,000.00
+  - Steel-reinforced internal staircase stringer (House): Replacement item value  ... €8,000.00
+  - Roof truss assembly (House): Material €6,992.92, Labor €11,695.78, Disposal €1,311.30  ... €20,000.00
+
+Subtotal: €52,000.00
+VAT 20%: €10,400.00
+Total: €62,400.00

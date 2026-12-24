@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000536
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Samsung QN90C 65-Inch Neo QLED 4K Smart TV (Electronic devices): Replacement item value  --> €3,465.77
+  * Apple MacBook Pro 16-inch M3 Max Laptop (Electronic devices): Replacement item value  --> €2,135.00
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  --> €739.99
+  * Bose QuietComfort 45 Over-Ear Wireless Headphones (Electronic devices): Replacement item value  --> €282.00
+  * Upholstered Fabric Accent Chair (Household contents): Repair: materials €585.85, labor €130.95, disposal €135.78  --> €852.58
+  * Woven Wool Area Rug (Household contents): Repair: materials €223.57, labor €67.59, disposal €90.34  --> €381.50
+
+Assessed total: €7,856.84
+VAT 20%: €1,571.37
+Total assessed: €9,428.21

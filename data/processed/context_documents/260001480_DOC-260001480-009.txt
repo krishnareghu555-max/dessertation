@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0707-SYN03-WLD
+REPORT DATE: 2026-07-07
+LOCATION: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+1. EVENT CLASSIFICATION
+Severe Local Convective Thunderstorm with Extreme Wind Gusts and High Electrical Activity.
+Hazard Level: Category 3 (Critical Wind Load / Structural Impact Risk)
+2. MONITORING STATION AND DATA SOURCE
+Primary Data Source: Regional Automated Weather Station SYN-MET-03-KRP
+Secondary Verification: Doppler Radar Network Node KRP-77-Alpha
+Observation Period: 2026-07-07, 14:15 to 17:45 Local Standard Time
+3. METEOROLOGICAL PARAMETERS
+Wind Analysis:
+- Peak Gust Velocity: 118.4 km/h (North-Northwest quadrant)
+- Sustained Wind Speed: 44.2 km/h
+- Wind Shear Index: High (vertical shear > 20 knots between surface and 3km altitude)
+- Gust Duration: Sustained extreme gusts exceeding 80 km/h recorded for 42 consecutive minutes.
+Precipitation and Surface Hydrology:
+- Maximum 1-Hour Accumulation: 48.5 mm
+- Total Event Accumulation: 62.3 mm
+- Soil Moisture Status: Rapid saturation detected; rainfall intensity exceeded natural infiltration capacity, resulting in high volumetric water content in the upper soil profile.
+Atmospheric Electrical Activity:
+- Cloud-to-Ground Flashes: 142 strikes recorded within a 5km radius of the designated location.
+- Peak Current Density: 35 kA (indicative of high-energy electrical discharge).
+Pressure and Thermodynamics:
+- Barometric Pressure: Rapid decline of 4.2 hPa within a 90-minute window preceding peak wind gusts.
+- Temperature: 28.5°C at onset, dropping to 22.1°C during the cold pool downdraft phase.
+- Relative Humidity: 94% at storm initiation.
+4. TECHNICAL ASSESSMENT AND CORRELATION
+The recorded parameters indicate a mature supercell thunderstorm structure characterized by intense microburst downdrafts and strong low-level jet streams. The peak wind velocity of 118.4 km/h significantly exceeds the standard aerodynamic resistance threshold for mature deciduous vegetation, particularly under saturated ground conditions.
+Concurrent heavy precipitation (48.5 mm/hour) resulted in immediate soil saturation, critically reducing root anchorage friction and increasing the effective mass of the vegetation canopy. The combination of extreme dynamic wind loading and compromised soil stability created atmospheric conditions highly conducive to the structural failure and collapse of mature tree specimens.
+5. OFFICIAL DETERMINATION
+Based on the verified data from Station SYN-MET-03-KRP and regional radar analysis, the National Hydrometeorological Institute confirms that severe meteorological conditions consistent with extreme wind hazard and convective storm activity were present at the designated location on 2026-07-07 between 14:15 and 17:45. The observed atmospheric parameters are scientifically consistent with the mechanical collapse of large vegetation due to wind-induced structural stress.
+AUTHORIZED SIGNATURE:
+Dr. J. Kováč
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,17 @@
+Invoice No. F260001276
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - High-backed beige fabric armchair (Household contents): Material €1,168.93, Labor €389.10, Disposal €275.70  ... €1,833.73
+  - Solid oak wooden dining table (Household contents): Material €1,448.82, Labor €422.73, Disposal €95.00  ... €1,966.55
+  - White cotton linen duvet cover (Household contents): Material €308.57, Labor €98.36, Disposal €51.99  ... €458.92
+  - Blue wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of ceramic dinner plates (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €4,759.20
+VAT 20%: €951.84
+Total: €5,711.04

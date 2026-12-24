@@ -1,0 +1,18 @@
+Invoice No. F260002845
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Household contents (Household contents): Material €1,381.12, Labor €465.48, Disposal €114.49  ... €1,961.09
+  - LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  ... €1,744.00
+  - Samsung Galaxy S24 Ultra 256GB Smartphone (Electronic devices): Replacement item value  ... €1,583.74
+  - Apple MacBook Pro 14-inch M3 Notebook Computer (Electronic devices): Replacement item value  ... €2,411.55
+  - TP-Link Deco XE75 Mesh WiFi System and thermally deformed (Electronic devices): Replacement item value  ... €550.30
+  - JBL Charge 5 Portable Bluetooth Speaker (Electronic devices): Material €420.53, Labor €101.06, Disposal €25.57  ... €547.16
+
+Subtotal: €8,797.84
+VAT 20%: €1,759.57
+Total: €10,557.41

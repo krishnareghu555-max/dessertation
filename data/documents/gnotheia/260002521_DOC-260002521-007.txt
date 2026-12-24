@@ -1,0 +1,17 @@
+Invoice No. F260002521
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Plastered masonry wall surface adjacent to boiler unit (House): Material €2,415.67, Labor €5,872.33, Disposal €1,712.00  ... €10,000.00
+  - Moisture-resistant gypsum board ceiling partition (House): Material €2,761.93, Labor €5,436.01, Disposal €1,802.06  ... €10,000.00
+  - Ceramic tile flooring substrate and grout matrix (House): Material €2,685.71, Labor €4,402.41, Disposal €911.88  ... €8,000.00
+  - Solid timber skirting board run (House): Material €99.48, Labor €135.85, Disposal €64.67  ... €300.00
+  - Mineral wool cavity insulation batts (House): Replacement item value  ... €3,500.00
+
+Subtotal: €31,800.00
+VAT 20%: €6,360.00
+Total: €38,160.00

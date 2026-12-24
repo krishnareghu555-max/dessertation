@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT ASSESSMENT
+REPORT REF: NHMI-2026-0730-SYN10-76
+Report Date: 2026-07-30
+Event Date: 2026-07-30
+Reporting Station: SYN-10-AUTO-76 (Automated Synoptic Network)
+Station Location: SYN-City-10, Grid Sector 76
+Subject Property Reference: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+Event Classification: Severe Localized Convective Thunderstorm
+EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby issues this technical assessment regarding the atmospheric and hydrological conditions recorded in the SYN-City-10 metropolitan zone on July 30, 2026. This report isolates meteorological data relevant to the subject coordinate and provides a scientific evaluation of the precipitation intensity, wind dynamics, and associated surface runoff potential during the reported event window.
+METEOROLOGICAL PARAMETERS
+Between 14:00 and 18:00 local time, a rapidly developing mesoscale convective system impacted the region. The primary phase of the event occurred during the late afternoon hours, characterized by intense vertical instability, high moisture advection, and rapid thermal cooling. Automated station SYN-10-AUTO-76 recorded the following peak parameters during the event window:
+- Precipitation: Cumulative total of 72.4 millimeters over a 4-hour period. Peak intensity reached 145 millimeters per hour between 15:45 and 16:15.
+- Wind Velocity: Sustained winds averaged 38 kilometers per hour from the southwest. Maximum gusts peaked at 92 kilometers per hour at 16:08.
+- Atmospheric Pressure: A rapid barometric depression was recorded, with pressure dropping from 1014 hPa to a minimum of 994 hPa, indicating strong low-pressure dynamics conducive to convective uplift.
+- Temperature & Humidity: Ambient temperature peaked at 29.5°C prior to the storm onset. Relative humidity reached near-saturation levels (98%) during the precipitation phase.
+HYDROLOGICAL AND SURFACE RUNOFF ANALYSIS
+The recorded precipitation intensity significantly exceeded the standard infiltration capacity of urbanized surfaces within the SYN-City-10 grid sector. The hydrological model indicates that rainfall rates surpassing 100 mm/hr generate immediate surface runoff and rapid accumulation on impermeable structures.
+During the peak intensity window, the volume of precipitation falling on elevated exterior surfaces (terraces, balconies, and flat roofs) would exceed the outflow capacity of standard drainage systems by a factor of three to four. This hydraulic surplus creates a temporary positive pressure gradient, forcing water to seek the lowest available elevation. Under these conditions, water is physically compelled to migrate laterally across exterior boundaries.
+Furthermore, the recorded wind gusts of up to 92 km/h introduce a significant horizontal kinetic energy component, resulting in wind-driven rain. This aerodynamic force can penetrate standard vertical barriers and contribute to lateral water migration across thresholds, even in the absence of structural failure. The combination of extreme vertical precipitation flux, rapid surface pooling, and strong convective winds establishes a high-probability environment for water accumulation on exterior structures and subsequent overflow past exterior door thresholds.
+SEVERITY CLASSIFICATION
+Based on the National Severe Weather Scale (NSWS), this event is classified as Level 3: Severe Convective Storm. This classification is assigned when peak hourly precipitation exceeds 80 mm, wind gusts surpass 70 km/h, and rapid barometric depression is observed. The event meets all three criteria for this severity tier.
+CONCLUSION
+The meteorological data confirms that on July 30, 2026, the subject location was subjected to an extreme, short-duration convective weather event. The atmospheric parameters—specifically the peak precipitation intensity of 145 mm/hr and maximum wind gusts of 92 km/h—established a high-probability environment for rapid surface water accumulation, drainage system overload, and wind-driven water ingress at exterior building interfaces. This report serves as the official technical record of the atmospheric conditions for the specified date and location.
+Dr. M. Kováč
+Senior Lead Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

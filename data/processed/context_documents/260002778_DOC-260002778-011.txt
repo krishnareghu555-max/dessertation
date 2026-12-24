@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002778
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Internal Plasterboard Partition Wall Section Adjacent to Utility Penetration (Flat): Repair: materials €1,472.57, labor €3,122.92, disposal €904.51  --> €5,500.00
+  * Suspended Gypsum Board Ceiling Segment Above Kitchen Corridor (Flat): Repair: materials €1,747.80, labor €2,563.49, disposal €1,388.71  --> €5,700.00
+  * External Brickwork Mortar Bed Surrounding Vertical Drainage Sleeve (Flat): Repair: materials €865.64, labor €3,134.42, disposal €499.94  --> €4,500.00
+  * Vertical Copper Waste Pipe Segment Within Internal Wall Chase (Flat): Repair: materials €1,912.47, labor €2,985.95, disposal €561.58  --> €5,460.00
+  * Interior Decorative Paint Finish on Affected Wall Plane (Flat): Replacement item value  --> €5,500.00
+
+Assessed total: €26,660.00
+VAT 20%: €5,332.00
+Total assessed: €31,992.00

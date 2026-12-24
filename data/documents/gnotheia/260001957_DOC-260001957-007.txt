@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE ID: NHMI-20260807-LG-1042
+STATION ID: SYN-CITY10-MET-07
+REPORT DATE: 2026-08-07
+SUBJECT: SEVERE CONVECTIVE ACTIVITY AND DIRECT ATMOSPHERIC DISCHARGE ANALYSIS
+LOCATION: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+EVENT WINDOW: 2026-08-07, 15:00 – 17:30 Local Time
+1. METEOROLOGICAL CONDITIONS
+On the afternoon of 2026-08-07, the regional monitoring network detected the rapid development of a severe multicell thunderstorm complex over the SYN-City-10 basin. Thermodynamic profiling indicated elevated convective available potential energy (CAPE) values exceeding 2,950 J/kg, combined with low-level moisture convergence and strong vertical wind shear (>18 m/s). These parameters established a highly unstable atmosphere conducive to intense updrafts and significant charge separation within the precipitating cloud mass.
+2. OBSERVED MEASUREMENTS
+Automated weather stations and mobile lightning detection arrays recorded the following peak parameters within a 3-kilometer radius of the subject coordinates:
+- Wind Gusts: Peak sustained gusts reached 34.2 m/s (123 km/h) from the south-southwest quadrant.
+- Precipitation: Maximum rainfall intensity peaked at 52 mm/hour, with a total accumulation of 48 mm over the event window.
+- Lightning Activity: The Lightning Detection Network (LDN) registered 187 cloud-to-ground (CG) discharges. Electric field mill sensors recorded peak surface field intensities of -22 kV/m prior to discharge events.
+- Radar Reflectivity: Doppler radar imagery indicated a strong echo core with reflectivity values exceeding 65 dBZ, confirming heavy precipitation and large hail potential.
+3. DIRECT DISCHARGE LOCALIZATION
+High-resolution strike mapping confirms a high-amplitude direct atmospheric discharge localized to the rear gable sector of the subject property at 16:42 local time. The recorded current amplitude exceeded 140 kA, with a positive polarity return stroke. This discharge generated substantial localized kinetic and thermal energy transfer to the ground-level structure, consistent with the physical mechanisms of a direct lightning impact event.
+4. SEVERITY CLASSIFICATION
+Based on the recorded atmospheric parameters and discharge characteristics, this event is classified as:
+SEVERE THUNDERSTORM WITH EXTREME LIGHTNING HAZARD — CATEGORY IV (CONVECTIVE)
+The meteorological data confirms the presence of conditions sufficient to produce structural impact via high-voltage atmospheric discharge at the specified location and time.
+AUTHORIZED BY:
+DR. A. NOVAK, CHIEF METEOROLOGIST
+NHMI REGIONAL DIVISION SYN-CITY-10
+OFFICIAL SEAL AFFIXED

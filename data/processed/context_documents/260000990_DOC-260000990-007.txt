@@ -1,0 +1,16 @@
+Invoice No. F260000990
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Tempered safety glass panel forming upper balcony balustrade barrier (Flat): Replacement item value  ... €1,500.00
+  - Reinforced concrete exterior load-bearing wall section facing street elevation (Flat): Material €1,519.46, Labor €3,429.65, Disposal €1,050.89  ... €6,000.00
+  - Porcelain stoneware ceramic tiling covering primary balcony floor surface (Flat): Material €2,165.99, Labor €5,154.84, Disposal €679.17  ... €8,000.00
+  - Galvanized steel support bracket anchoring main vertical handrail post (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €20,500.00
+VAT 20%: €4,100.00
+Total: €24,600.00

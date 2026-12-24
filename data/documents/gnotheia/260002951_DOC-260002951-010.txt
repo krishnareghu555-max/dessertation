@@ -1,0 +1,12 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-07
+Reference: NHMI-2026-0707-LT
+Location: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Primary Monitoring Station: SYN-STS-04-74
+Atmospheric Analysis:
+On the evening of 2026-07-07, a severe convective thunderstorm cell impacted the designated sector. Automated synoptic records confirm sustained surface winds of 84 km/h with peak instantaneous gusts reaching 126 km/h. Total accumulated precipitation measured 44.2 mm within a 90-minute interval. The national lightning detection network logged 203 cloud-to-ground discharges within a 5-kilometer radius of the reporting coordinates, with a maximum strike density of 48 events per square kilometer. Rapid barometric pressure decline to 991.8 hPa was recorded.
+Severity Classification:
+Event Class: Severe Thunderstorm with High-Impact Lightning Activity.
+Risk Level: 4/5 (Extreme Electrical Discharge Hazard).
+Meteorological parameters confirm conditions sufficient to induce catastrophic overvoltage surges within localized distribution networks via direct and induced lightning coupling.

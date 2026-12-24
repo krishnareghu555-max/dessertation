@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002541
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * External PVC Communications Conduit (House): Repair: materials €2,190.30, labor €4,382.24, disposal €787.46  --> €7,360.00
+  * Galvanized Steel Cable Management Tray (House): Repair: materials €1,592.43, labor €4,605.83, disposal €1,321.74  --> €7,520.00
+  * Outdoor Polycarbonate Junction Box (House): Replacement item value  --> €7,760.00
+  * Cast Iron Window Security Grille (House): Repair: materials €530.98, labor €1,064.99, disposal €364.03  --> €1,960.00
+  * Aluminum External Service Duct (House): Replacement item value  --> €6,800.00
+
+Assessed total: €31,400.00
+VAT 20%: €6,280.00
+Total assessed: €37,680.00

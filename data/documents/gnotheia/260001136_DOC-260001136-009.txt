@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001136
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Grey linen upholstered armchair (Household contents): Repair: materials €1,203.86, labor €461.23, disposal €287.82  --> €1,952.91
+  * Wool-blend rectangular area rug (Household contents): Replacement item value  --> €360.50
+  * Solid oak coffee table (Household contents): Repair: materials €759.12, labor €176.26, disposal €166.27  --> €1,101.65
+  * Cotton voile window drapes (Household contents): Repair: materials €184.00, labor €27.69, disposal €51.11  --> €262.80
+  * Stack of hardcover reference books (Household contents): Repair: materials €95.99, labor €29.70, disposal €23.80  --> €149.49
+
+Assessed total: €3,827.35
+VAT 20%: €765.47
+Total assessed: €4,592.82

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001126
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-07-28
+
+Damage assessment:
+  * Southwest-facing clay roof tiling section (House): Replacement item value  --> €19,500.00
+  * Attic cedar ceiling boarding (House): Repair: materials €2,267.29, labor €4,756.70, disposal €2,476.01  --> €9,500.00
+  * Master bedroom plasterboard ceiling (House): Replacement item value  --> €8,800.00
+  * Hallway timber floor joists (House): Repair: materials €3,025.58, labor €5,566.95, disposal €2,327.47  --> €10,920.00
+  * Corridor interior wall plaster finish (House): Repair: materials €1,706.08, labor €2,895.56, disposal €678.49  --> €5,280.13
+
+Assessed total: €54,000.13
+VAT 20%: €10,800.03
+Total assessed: €64,800.16

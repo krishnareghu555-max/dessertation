@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0727-SYN05
+REPORT DATE: 2026-07-27
+EVENT DATE: 2026-07-27
+LOCATION: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+1. EXECUTIVE SUMMARY
+On 27 July 2026, the National Hydrometeorological Institute recorded a severe convective weather system affecting the SYN-City-05 administrative district. The event was characterized by intense localized precipitation, rapid barometric pressure drops, and high-velocity wind gusts consistent with a severe summer thunderstorm. This report provides the technical meteorological and hydrological data relevant to the specified location and timeframe.
+2. METEOROLOGICAL OBSERVATIONS
+Primary data were collected via the nearest certified ground monitoring station, Station ID: SYN-STN-005, located within the KRP-31 grid sector. Due to the highly localized nature of convective cells, supplementary data were cross-referenced with regional radar reflectivity and upper-air sounding models to ensure precision for the specific coordinate of 5 SYN-Street-5.
+Recorded parameters for the period between 14:00 and 18:00 local time on 2026-07-27:
+- Peak Wind Speed (Sustained): 42 km/h
+- Maximum Wind Gust Velocity: 78 km/h (Recorded at 16:42)
+- Wind Direction: South-Westerly, shifting rapidly to North-North-West during cell passage
+- Total Precipitation (Event Duration): 34 mm
+- Maximum Intensity: 18 mm/hour (Peak at 16:35)
+- Atmospheric Pressure: Dropped from 1013 hPa to 1004 hPa over a 45-minute interval
+- Temperature: 29°C falling to 22°C post-cell passage
+3. SEVERITY CLASSIFICATION
+Based on the recorded peak gust velocity of 78 km/h and the associated convective intensity, this event is classified under the NHMI Scale as a "Severe Thunderstorm with High Wind Hazard" (Category 3). The measured gusts significantly exceed standard structural wind-loading thresholds for residential exterior cladding. Such velocities generate substantial aerodynamic uplift forces, creating conditions where mechanical displacement of roofing elements is physically probable.
+4. HYDROLOGICAL ASSESSMENT
+Hydrological monitoring confirms that surface water accumulation at the specified location was solely attributable to atmospheric precipitation and subsequent convective runoff. Groundwater level sensors in the SYN-City-05 aquifer network registered no anomalous rise; the water table remained stable at baseline seasonal levels. Consequently, any water ingress observed within structures is meteorologically linked to direct rainfall and wind-driven precipitation, explicitly excluding subterranean flow or groundwater inundation as a causal factor.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that a severe meteorological event occurred on 27 July 2026 at the location of 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country. The recorded peak wind gusts of 78 km/h and intense convective precipitation correspond with established meteorological thresholds for structural wind hazard and rapid water ingress. These findings represent the official technical weather record for the stated date and coordinates.
+AUTHORIZED SIGNATURE:
+Dr. A. SYN-Name
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)

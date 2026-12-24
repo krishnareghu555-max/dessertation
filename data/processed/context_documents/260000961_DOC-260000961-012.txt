@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000961
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Heavyweight Cotton Waffle-Weave Kitchen Towel Set (Household contents): Replacement item value  --> €210.10
+  * Solid Oak Upholstered Dining Side Chair (Household contents): Repair: materials €497.13, labor €194.43, disposal €87.83  --> €779.39
+  * Samsung Galaxy S24 Ultra 5G Smartphone (Electronic devices): Repair: materials €1,154.70, labor €152.21, disposal €229.45  --> €1,536.36
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Replacement item value  --> €250.00
+  * LG OLED55C1 55-Inch 4K OLED Television (Electronic devices): Repair: materials €1,345.24, labor €335.07, disposal €67.10  --> €1,747.41
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €160.95, labor €9.92, disposal €20.30  --> €191.17
+
+Assessed total: €4,714.43
+VAT 20%: €942.89
+Total assessed: €5,657.32

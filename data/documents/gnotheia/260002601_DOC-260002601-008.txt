@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-19
+Reference ID: NHMI-SYN-2026-0719-04
+Monitored Coordinates: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Primary Reporting Station: NHMI-SYN-04-19 (Surface Observation Node)
+Event Classification: Severe Convective Thunderstorm with High-Velocity Wind Gusts and Intense Electrical Activity
+METEOROLOGICAL OBSERVATIONS
+Between 14:30 and 17:45 local time on 2026-07-19, the monitored sector experienced a rapidly intensifying mesoscale convective system. Atmospheric profiling indicated elevated convective available potential energy (CAPE) exceeding 2,900 J/kg, creating a highly unstable vertical profile conducive to severe convective development. Boundary layer moisture content was saturated, with surface dew point temperatures recorded at 21°C, supporting vigorous updraft dynamics.
+Surface anemometry at the primary node recorded peak wind gust velocities of 96 km/h from the west-northwest quadrant. Sustained wind speeds averaged 44 km/h during the convective peak. These velocity thresholds satisfy the NHMI criteria for a Level 3 severe convective wind event. The rapid acceleration of horizontal airflow generated significant localized dynamic loading across the monitored terrain. Low-level wind shear was measured at 18 knots, contributing to the organization of the convective core.
+Precipitation intensity peaked at 31.2 mm per hour. Cumulative rainfall over the four-hour observation window totaled 74 mm. Doppler radar reflectivity data confirmed a highly organized convective core with maximum intensities exceeding 58 dBZ. The precipitation regime was characterized by intermittent high-intensity bursts interspersed with moderate stratiform rain. Hydrological modeling indicates that the precipitation rate exceeded local infiltration capacity, resulting in rapid surface runoff generation.
+Electrical activity monitoring detected 158 cloud-to-ground and intra-cloud discharges within a 5-kilometer radius of the monitored coordinates between 15:15 and 16:50. Peak current amplitude for individual return strokes exceeded 38 kA. The high spatial density of electrical discharges coincided temporally with the maximum precipitation and wind gust intervals, confirming a mature, electrically active storm cell.
+ATMOSPHERIC & PHYSICAL CONTEXT
+Barometric pressure at the station level decreased to 996 hPa during the convective peak. The combination of high-intensity precipitation, rapid surface saturation, and extreme wind shear created conditions sufficient to generate substantial mechanical stress on exposed natural vegetation and overhead utility networks. The recorded meteorological parameters—specifically wind gusts exceeding 90 km/h and high-frequency electrical discharges—are physically consistent with mechanisms capable of fracturing mature arboreal limbs and disrupting overhead conductive pathways.
+SEVERITY CLASSIFICATION & CONCLUSION
+Based on aggregated surface, radar, and lightning detection data, the event is formally classified as a Severe Convective Storm (Level 3) under the NHMI national scale. The documented parameters confirm a high-impact meteorological anomaly for the specified date and coordinates. This report serves as the definitive technical record of the atmospheric conditions prevailing at the time of the recorded event.
+Authorized Signature:
+Dr. E. Varga
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

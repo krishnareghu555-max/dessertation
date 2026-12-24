@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Document Reference: NHMI-SYN-2026-072308-LT
+Report Date: 2026-07-23
+Issuing Authority: NHMI Regional Division SYN-08
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM WITH INTENSIVE LIGHTNING ACTIVITY
+REPORTED LOCATION: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN-08-MET
+EXECUTIVE SUMMARY:
+This report certifies the meteorological conditions recorded on 2026-07-23 between 21:00 and 23:00 hours local time at the coordinates corresponding to the reported address. Automated weather stations, lightning mapping arrays, and Doppler radar systems confirmed a high-intensity convective storm system directly impacting the specified zone.
+METEOROLOGICAL DATA RECORDS:
+- Peak Wind Gusts: 112 km/h (Direction: Northeast)
+- Hourly Precipitation Rate: 48 mm / hr
+- Atmospheric Pressure Minimum: 991.4 hPa
+- Barometric Fluctuation Rate: 1.8 hPa per minute (indicative of severe convective instability)
+- Lightning Flash Density: 520 flashes per km² per hour
+- Cloud-to-Ground (CG) Strike Count: 31 strikes logged within a 1.5 km radius of the reference coordinates.
+- Electrical Field Intensity: > 15 kV/m at ground level during peak discharge intervals.
+ATMOSPHERIC ANALYSIS:
+Synoptic analysis indicates a highly unstable atmospheric profile characterized by elevated Convective Available Potential Energy (CAPE > 2800 J/kg) and strong vertical wind shear. These conditions facilitated the development of a mature supercell thunderstorm. The recorded barometric depression and rapid pressure fluctuations correlate with intense updraft/downdraft cycles. The lightning mapping array detected a concentrated cluster of positive and negative polarity discharges. The high frequency of cloud-to-ground strikes generated substantial electromagnetic transients within the local low-voltage power distribution network. Such atmospheric electrical activity is scientifically established to induce transient overvoltage surges capable of compromising sensitive electronic components and residential electrical infrastructure.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event is classified under NHMI Standard Protocol as:
+- Storm Severity: EXTREME (Category IV)
+- Lightning Risk Level: CRITICAL
+- Infrastructure Impact Potential: HIGH (Grid Surge/Overvoltage)
+CERTIFICATION:
+The National Hydrometeorological Institute hereby certifies that the recorded meteorological data for 2026-07-23 at the specified location confirms the presence of a severe thunderstorm with intensive lightning activity. The documented atmospheric parameters provide definitive scientific corroboration for external electrical surges originating from the utility grid due to storm-induced discharges.
+AUTHORIZED SIGNATORY:
+Dr. M. Novak
+Chief Meteorologist
+NHMI Regional Division SYN-08
+Official Seal Affixed

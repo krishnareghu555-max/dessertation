@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-17-SYN07
+REPORT DATE: 2026-08-17
+EVENT DATE: 2026-08-17
+LOCATION: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+MONITORING STATION: SYN-STN-07-KRP (Primary Regional Sensor Array)
+1. METEOROLOGICAL EVENT SUMMARY
+On 2026-08-17, between 14:30 and 16:15 local time, a severe, localized convective thunderstorm developed over the SYN-City-07 metropolitan zone. The event was characterized by rapid vertical cloud development, intense precipitation rates, and gusty wind shear associated with a passing cold front. The storm cell exhibited classic mesoscale convective properties, producing heavy downpours concentrated within a 5-kilometer radius of the reporting coordinates.
+2. INSTRUMENTAL MEASUREMENT DATA
+Automated sensors at Station SYN-STN-07-KRP recorded the following peak parameters during the event window:
+- Total Precipitation Accumulation: 48.5 millimeters (mm) within 105 minutes.
+- Peak Precipitation Intensity: 32.0 millimeters per hour (mm/h) recorded at 15:12.
+- Wind Speed: Sustained average of 45 km/h; maximum gust velocity of 88 km/h at 15:18.
+- Barometric Pressure: Rapid decline of 6.2 hPa preceding the precipitation onset, stabilizing post-front.
+- Ambient Temperature: Dropped from 29.4°C to 21.1°C during the convective phase.
+3. HYDROLOGICAL IMPACT ASSESSMENT
+The recorded precipitation intensity exceeded the localized surface drainage capacity, resulting in significant temporary surface water accumulation along building perimeters. Hydrological analysis confirms that the water ingress pathway at the specified location originated exclusively from atmospheric precipitation runoff. Surface water levels rose sufficiently to overcome the exterior balcony door threshold seal, allowing hydrostatic pressure to drive water into the immediate interior environment.
+Crucially, regional piezometer data indicates that groundwater levels remained stable and well below critical saturation thresholds throughout the event window. There is no evidence of subsurface water rise, spring activation, or municipal sewer backup contributing to the ingress. The damage mechanism is strictly attributable to direct atmospheric precipitation and subsequent surface runoff.
+4. SEVERITY CLASSIFICATION
+Based on the NHMI Convective Storm Impact Scale, this event is classified as Level 4: High-Intensity Localized Precipitation with Structural Water Ingress Potential.
+The recorded meteorological and hydrological parameters provide conclusive technical verification that the loss event was directly caused by severe atmospheric precipitation.
+AUTHORIZED SIGNATURE:
+Dr. J. Kováč
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

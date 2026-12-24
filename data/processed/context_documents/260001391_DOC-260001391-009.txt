@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0805-LT
+Date of Issue: 2026-08-05
+SUBJECT: Severe Convective Thunderstorm with Intense Electrical Activity
+LOCATION: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+REFERENCE MONITORING STATION: SYN-MET-04A (Automated Synoptic Network)
+EVENT PERIOD: 2026-08-05, 14:30 to 17:15 Local Time
+SEVERITY CLASSIFICATION: Severe Thunderstorm (Level 3 / High-Impact Convective Event)
+METEOROLOGICAL SUMMARY:
+On the date specified, automated synoptic networks and regional radar systems recorded the formation and rapid intensification of a severe localized summer thunderstorm directly over the referenced geographic coordinates. The convective system exhibited strong vertical development, intense updrafts, and a high frequency of intra-cloud and cloud-to-ground (CG) electrical discharges. The storm cell was accompanied by heavy precipitation and localized wind gusts associated with cold-pool outflow boundaries. Atmospheric conditions were highly unstable, characterized by rapid pressure drops and elevated electrical potential gradients conducive to high-energy transient discharges.
+MEASURED PARAMETERS:
+Precipitation: Total accumulation of 54.2 mm over a 90-minute interval. Peak intensity reached 15.8 mm per minute at 15:45 local time.
+Wind Speed: Sustained winds of 42 km/h with peak gusts recorded at 108 km/h at 16:10.
+Lightning Activity: Automated lightning detection systems registered 238 cloud-to-ground strikes within a 5-kilometer radius of the monitoring station during the event window. Peak strike density exceeded 52 strikes per square kilometer per hour.
+Barometric Pressure: Rapid depression observed, falling from 1015 hPa to 994 hPa within 45 minutes, indicating strong low-pressure convective dynamics.
+Temperature: Drop of 9 degrees Celsius recorded within the storm's cold pool, from 29°C to 20°C.
+TECHNICAL ASSESSMENT:
+The recorded atmospheric parameters confirm a severe meteorological event characterized by extreme electrical activity and rapid thermodynamic changes. The density and proximity of cloud-to-ground lightning strikes, combined with the rapid barometric depression, indicate conditions highly conducive to high-voltage atmospheric transients affecting localized surface infrastructure. Data integrity has been verified against regional radar, automated sensor networks, and manual observer logs.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that a severe thunderstorm with intense lightning activity and heavy precipitation occurred at the specified location and time. These recorded parameters align with the official criteria for a high-impact convective weather event.
+AUTHORIZED SIGNATURE:
+Chief Meteorologist
+NHMI Regional Office SYN-04
+2026-08-05

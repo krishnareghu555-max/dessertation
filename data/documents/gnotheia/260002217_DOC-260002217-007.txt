@@ -1,0 +1,17 @@
+Invoice No. F260002217
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Painted gypsum board kitchen ceiling panel set (Flat): Material €469.35, Labor €747.38, Disposal €283.27  ... €1,500.00
+  - Timber-framed living room window assembly with glazing beads (Flat): Material €335.76, Labor €613.41, Disposal €250.83  ... €1,200.00
+  - Emulsion-painted drywall bedroom wall partition (Flat): Material €1,544.96, Labor €2,970.59, Disposal €1,484.45  ... €6,000.00
+  - Solid-core oak internal hallway door with ironmongery (Flat): Material €213.46, Labor €434.09, Disposal €152.45  ... €800.00
+  - Cast-iron bathroom extractor fan housing and duct collar (Flat): Material €318.29, Labor €573.74, Disposal €107.97  ... €1,000.00
+
+Subtotal: €10,500.00
+VAT 20%: €2,100.00
+Total: €12,600.00

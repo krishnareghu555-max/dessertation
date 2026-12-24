@@ -1,0 +1,17 @@
+Invoice No. F260000406
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  ... €3,346.84
+  - Sony PlayStation 5 Disc Edition Console (Electronic devices): Replacement item value  ... €679.70
+  - TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Material €401.46, Labor €108.19, Disposal €55.35  ... €565.00
+  - HP Pavilion 15 Notebook Computer (Electronic devices): Replacement item value  ... €2,492.80
+  - Woven synthetic area rug (Household contents): Material €222.29, Labor €89.46, Disposal €38.25  ... €350.00
+
+Subtotal: €7,434.34
+VAT 20%: €1,486.87
+Total: €8,921.21

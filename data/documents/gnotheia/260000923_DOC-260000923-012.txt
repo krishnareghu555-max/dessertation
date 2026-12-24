@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000923
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 14-inch (M3 Max) (Electronic devices): Repair: materials €2,065.97, labor €342.61, disposal €85.51  --> €2,494.09
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * ASUS ROG Strix B650-A Gaming Motherboard System (Desktop PC) (Electronic devices): Replacement item value  --> €2,020.34
+  * Denon AVR-X3800H AV Receiver (Electronic devices): Replacement item value  --> €1,949.71
+
+Assessed total: €10,069.52
+VAT 20%: €2,013.90
+Total assessed: €12,083.42

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002469
+Assessor: SYN-Inspector-66688
+Address: 754 SYN-Street-66688, SYN-City-08, KRP-12 01, SYN-Country
+Property Address: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+Phone: SYN-Phone+884 87 066687
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * Fixed Copper Wiring Conduit Run (House): Repair: materials €271.10, labor €374.74, disposal €104.16  --> €750.00
+  * Built-in Heat Pump Control Panel (House): Replacement item value  --> €1,400.00
+  * Wall-Mounted Power Outlet Cluster (House): Repair: materials €38.78, labor €50.84, disposal €19.58  --> €109.20
+  * Dedicated Fuse Box for Heating System (House): Repair: materials €2,189.73, labor €4,223.35, disposal €1,086.92  --> €7,500.00
+
+Assessed total: €11,244.20
+VAT 20%: €2,248.84
+Total assessed: €13,493.04

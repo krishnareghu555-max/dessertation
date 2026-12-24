@@ -1,0 +1,17 @@
+Invoice No. F260001807
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-07-24
+Due Date: 2026-08-07
+
+Items:
+  - Cast iron septic inlet pipe (rear basement connection) (House): Replacement item value  ... €400.00
+  - Reinforced concrete foundation retaining wall (north-rear elevation) (House): Material €3,658.91, Labor €5,065.83, Disposal €1,275.26  ... €10,000.00
+  - Slab-on-grade basement floor (rear western quadrant) (House): Material €3,611.05, Labor €6,524.81, Disposal €1,864.14  ... €12,000.00
+  - Load-bearing brick masonry pier (rear porch corner) (House): Material €2,121.51, Labor €4,997.76, Disposal €880.73  ... €8,000.00
+  - Structural steel lintel (rear basement window well frame) (House): Material €570.70, Labor €1,009.76, Disposal €419.54  ... €2,000.00
+
+Subtotal: €32,400.00
+VAT 20%: €6,480.00
+Total: €38,880.00

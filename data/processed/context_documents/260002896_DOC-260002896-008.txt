@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-96
+- Policy ID: PZ-PBI-000000097
+- Claim ID: 260002896
+- Date of loss: 2026-07-30
+- Date reported: 2026-07-31
+- Risk: Falling trees, poles and other objects
+- Cause of loss: Falling tree brought down power lines to the property causing surge and outage
+- Loss summary: Damage to House
+- Damage description: Falling tree brought down power lines to the property causing surge and outage
+- Contact address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+- Contact phone: SYN-Phone+884 99 000099
+- Contact IBAN: VLT00 0000 0000 0000 0001 00
+Damaged items
+- South elevation load-bearing brickwork wall section (House / Falling trees, poles and other objects): REPAIR  Estimated cost: €5500
+- Rear roof timber rafter and purlin assembly (House / Falling trees, poles and other objects): REPLACEMENT  Estimated cost: €16500
+- Ground floor double-glazed sash window unit (south) (House / Falling trees, poles and other objects): REPLACEMENT  Estimated cost: €1400
+- Exterior cement render finish on south gable (House / Falling trees, poles and other objects): REPAIR  Estimated cost: €6000
+- Timber side-access door frame and threshold (House / Falling trees, poles and other objects): REPAIR  Estimated cost: €1700
+Incident details
+- Property occupied: True
+- Mitigation: Cleared the fallen object from the affected area; Secured the area against further falling debris; Arranged professional assessment of the damage
+Claimant narrative
+On July 30, 2026, a severe summer thunderstorm uprooted a large tree at my residence, 99 SYN-Street-99, which collapsed onto the property and brought down power lines, causing a surge and outage. The impact heavily damaged the south elevation brickwork, crushed the rear roof timbers, shattered the south ground-floor window, spalled the south gable render, and warped the side-access door frame. I immediately cleared the debris, secured the site, and arranged a professional assessment. I declare that I own this residential property, there have been no maintenance failures or material changes in risk, and I allow inspection while preserving the damaged items for assessment.

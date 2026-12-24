@@ -1,0 +1,17 @@
+Invoice No. F260001964
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Reinforced concrete load-bearing wall section (rear elevation) (House): Material €3,287.81, Labor €4,874.40, Disposal €1,837.79  ... €10,000.00
+  - Timber-framed double-glazed window assembly (living room facade) (House): Replacement item value  ... €2,000.00
+  - Gypsum board suspended ceiling grid system (central living area) (House): Material €3,417.25, Labor €4,784.70, Disposal €1,798.05  ... €10,000.00
+  - Fixed internal partition wall (brick veneer) (House): Material €2,477.40, Labor €6,299.69, Disposal €1,119.00  ... €9,896.09
+  - Exterior terracotta roof tile row (adjacent to slide zone) (House): Replacement item value  ... €20,000.00
+
+Subtotal: €51,896.09
+VAT 20%: €10,379.22
+Total: €62,275.31

@@ -1,0 +1,17 @@
+Invoice No. F260002599
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Material €504.04, Labor €159.98, Disposal €35.46  ... €699.48
+  - Apple MacBook Pro 14-inch M3 (Electronic devices): Replacement item value  ... €2,434.75
+  - Bose SoundLink Revolve II Bluetooth Speaker (Electronic devices): Material €393.85, Labor €129.44, Disposal €27.58  ... €550.87
+  - Stainless steel countertop microwave oven (Household contents): Replacement item value  ... €1,978.72
+
+Subtotal: €8,936.46
+VAT 20%: €1,787.29
+Total: €10,723.75

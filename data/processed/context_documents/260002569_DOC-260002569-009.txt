@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-MET-2026-0729-SYN02-LT
+DATE OF REPORT: 2026-07-29
+EVENT DATE: 2026-07-29
+REPORTING STATION: NHMI Monitoring Array SYN-002-LT
+IMPACT LOCATION: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+METEOROLOGICAL SUMMARY:
+On 2026-07-29, between 16:00 and 17:30 Local Standard Time (LST), the reporting station recorded a severe, highly localized convective storm system. Synoptic analysis indicates a mature supercell structure with elevated convective available potential energy (CAPE) exceeding 2,800 J/kg. The atmospheric profile was characterized by extreme instability, high moisture content, and a steep lapse rate conducive to intense electrical discharge.
+MEASUREMENT DATA:
+- Peak Wind Gust: 34 m/s (North-Northwest quadrant)
+- One-Hour Precipitation Total: 42 mm
+- Maximum Rainfall Intensity: 38 mm/hour
+- Relative Humidity: 94% (saturation level at time of impact)
+- Barometric Pressure: 996 hPa (noting a rapid drop of 14 hPa within 90 minutes)
+- Ambient Temperature: 27°C (pre-storm), dropping to 19°C post-impact
+- Lightning Detection Network (LDN): 18 discrete strikes registered within a 1 km radius of the impact coordinates.
+- Strike Peak Current: 42 kA (downward leader configuration)
+- Strike Classification: Direct impact to ground-level structure (Type D-1)
+TECHNICAL ANALYSIS:
+Upper-atmospheric profiling and ground-based lightning locators confirm a direct downward lightning discharge at 16:42 LST. The electromagnetic signature recorded by the NHMI LDN array matches the physical parameters of a direct strike, with a return stroke duration and current amplitude consistent with localized thermal ignition potential. The high relative humidity and rapid pressure fall indicate a severe convective environment. No secondary hydrological anomalies (e.g., flash flooding or surface runoff accumulation) were detected at the specific impact coordinates. The event aligns strictly with the defined meteorological criteria for a severe thunderstorm featuring a verified direct lightning impact mechanism.
+SEVERITY CLASSIFICATION:
+CLASS A: SEVERE CONVECTIVE STORM – DIRECT LIGHTNING IMPACT VERIFIED.
+AUTHORIZED SIGNATORY:
+Dr. J. Novák (Synthetic), Senior Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country

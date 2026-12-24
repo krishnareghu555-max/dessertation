@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000346
+Assessor: SYN-Inspector-46864
+Address: 910 SYN-Street-46864, SYN-City-04, KRP-44 01, SYN-Country
+Property Address: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Phone: SYN-Phone+884 63 046863
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Solid Oak Dining Table (Household contents): Repair: materials €2,245.11, labor €457.00, disposal €302.88  --> €3,004.99
+  * Hand-Woven Jute Area Rug (Household contents): Replacement item value  --> €308.00
+  * Natural Linen Kitchen Curtains (Household contents): Repair: materials €257.56, labor €86.61, disposal €51.33  --> €395.50
+  * Bamboo Countertop Spice Rack (Household contents): Repair: materials €138.65, labor €54.10, disposal €27.25  --> €220.00
+  * Merino Wool Throw Blanket (Household contents): Repair: materials €255.81, labor €72.04, disposal €4.65  --> €332.50
+
+Assessed total: €4,260.99
+VAT 20%: €852.20
+Total assessed: €5,113.19

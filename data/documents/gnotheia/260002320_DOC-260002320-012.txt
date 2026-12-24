@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002320
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * North-facing exterior load-bearing brick wall (House): Repair: materials €2,385.09, labor €5,359.09, disposal €1,755.82  --> €9,500.00
+  * Timber framed gable roof structure over main entrance (House): Repair: materials €5,259.45, labor €9,331.20, disposal €3,009.35  --> €17,600.00
+  * Fixed aluminum-framed double-glazed window unit (House): Replacement item value  --> €1,900.00
+  * Galvanized steel corrugated roll-up garage door (Outbuilding): Repair: materials €166.32, labor €346.80, disposal €32.88  --> €546.00
+  * Vertical timber cladding panels (eastern elevation) (Outbuilding): Repair: materials €372.32, labor €750.93, disposal €211.75  --> €1,335.00
+
+Assessed total: €30,881.00
+VAT 20%: €6,176.20
+Total assessed: €37,057.20

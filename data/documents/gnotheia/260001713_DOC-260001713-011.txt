@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001713
+Assessor: SYN-Inspector-60323
+Address: 383 SYN-Street-60323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Phone: SYN-Phone+884 22 060322
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Molded Thermoplastic Wall Socket Outlet Assembly (House): Replacement item value  --> €90.00
+  * Main Electrical Distribution Board Terminal Block (House): Repair: materials €483.89, labor €834.37, disposal €91.74  --> €1,410.00
+  * Ceiling-Mounted Lighting Circuit Junction Box (House): Replacement item value  --> €9,500.00
+  * Mechanical Toggle Switch Housing Unit (House): Repair: materials €23.39, labor €57.98, disposal €13.63  --> €95.00
+
+Assessed total: €11,095.00
+VAT 20%: €2,219.00
+Total assessed: €13,314.00

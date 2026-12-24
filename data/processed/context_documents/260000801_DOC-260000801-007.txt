@@ -1,0 +1,18 @@
+Invoice No. F260000801
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Apple iPad Air M2 11-inch (Electronic devices): Replacement item value  ... €1,147.58
+  - Samsung QN90C Neo QLED 65-Inch Smart Television (Electronic devices): Replacement item value  ... €3,266.20
+  - Sony PlayStation 5 Slim Disc Edition Console (Electronic devices): Replacement item value  ... €697.04
+  - Dell XPS 8950 Desktop Personal Computer (Electronic devices): Replacement item value  ... €2,295.25
+  - ASUS ROG Rapture GT-AXE16000 Tri-Band WiFi Router (Electronic devices): Material €429.42, Labor €97.75, Disposal €24.84  ... €552.01
+  - LG OLED C3 Series 55-Inch Wall-Mounted Display (Electronic devices): Material €1,052.32, Labor €128.20, Disposal €71.00  ... €1,251.52
+
+Subtotal: €9,209.60
+VAT 20%: €1,841.92
+Total: €11,051.52

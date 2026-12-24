@@ -1,0 +1,17 @@
+Invoice No. F260001243
+Supplier: SYN-Contractor-57088
+Address: 145 SYN-Street-57088, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 87 057087
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,044.76
+  - Wool woven area rug (Household contents): Replacement item value  ... €350.00
+  - Porcelain decorative vase (Household contents): Replacement item value  ... €13,636.95
+  - Cotton percale duvet cover set (Household contents): Replacement item value  ... €753.82
+  - Lock cylinder replacement (Lock cylinder replacement expenses): Service: Material €323.19, Labor €298.67, Disposal €116.21  ... €738.07
+
+Subtotal: €17,523.60
+VAT 20%: €3,504.72
+Total: €21,028.32

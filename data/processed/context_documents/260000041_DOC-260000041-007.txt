@@ -1,0 +1,17 @@
+Invoice No. F260000041
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Painted MDF skirting board section (Flat): Material €56.12, Labor €102.46, Disposal €41.42  ... €200.00
+  - Plasterboard wall partition panel (Flat): Material €543.35, Labor €778.72, Disposal €177.93  ... €1,500.00
+  - Composite wood floor planks (Flat): Material €2,114.31, Labor €4,089.70, Disposal €1,795.99  ... €8,000.00
+  - Internal radiator inlet pipe fitting (Flat): Replacement item value  ... €300.00
+  - Timber door frame assembly (Flat): Material €227.88, Labor €414.82, Disposal €157.30  ... €800.00
+
+Subtotal: €10,800.00
+VAT 20%: €2,160.00
+Total: €12,960.00

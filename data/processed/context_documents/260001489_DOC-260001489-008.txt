@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-08-SYN02-LGHT
+Date of Issue: 2026-07-08
+Reporting Station: NHMI-SYN02-ATMOS
+Location of Event: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with Direct Cloud-to-Ground Lightning Discharge
+SUMMARY OF METEOROLOGICAL CONDITIONS:
+On 2026-07-08, between 14:15 and 16:30 local time, the NHMI monitoring network recorded the passage of a mature severe convective thunderstorm cell directly over the specified coordinates. The synoptic environment was characterized by high convective available potential energy (CAPE > 3,500 J/kg) and elevated low-level moisture, creating conditions conducive to intense atmospheric electrification and rapid vertical development within the storm structure. Doppler radar data indicated maximum reflectivity values of 62 dBZ at the storm core, confirming a highly organized and energetic precipitation system.
+OBSERVED MEASUREMENTS:
+- Precipitation: Cumulative rainfall of 48.7 mm was recorded during the event window, with peak intensity reaching 18.4 mm per minute at 15:12.
+- Wind: Sustained winds of 32 km/h with peak gusts of 88 km/h from the southwest, associated with the storm’s leading gust front.
+- Atmospheric Pressure: A rapid barometric pressure drop of 5.2 hPa was noted within a 20-minute period preceding peak lightning activity.
+- Lightning Activity: The NHMI lightning detection network registered a total of 142 cloud-to-ground (CG) discharges within a 10-kilometer radius of the event coordinates during the event period. Notably, at 15:24, a single high-current CG discharge (estimated peak current > 30 kA) was geolocated directly at the event coordinates (92 SYN-Street-92). Discharge path analysis confirms a direct vertical termination from the thundercloud base to the ground surface at this specific location.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, this event meets the National Meteorological Standard for a "Severe Thunderstorm" (Level 3), defined by wind gusts exceeding 80 km/h, heavy rainfall rates, and confirmed direct cloud-to-ground lightning strikes. The atmospheric conditions and discharge trajectory confirm a direct lightning strike mechanism impacting the ground surface at the reported location. No secondary weather-induced hydrological hazards (e.g., flash flooding or debris flow) were recorded at this specific coordinate during the event window.
+CERTIFICATION:
+This report contains verified meteorological and lightning detection data from official NHMI monitoring stations. The data confirms the presence of a severe thunderstorm with a direct lightning termination at the specified address on the reported date.

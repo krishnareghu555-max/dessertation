@@ -1,0 +1,18 @@
+Invoice No. F260002388
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Suspended plasterboard ceiling system in kitchen (House): Replacement item value  ... €10,000.00
+  - Load-bearing brickwork partition in utility room (House): Material €2,630.15, Labor €4,573.11, Disposal €796.74  ... €8,000.00
+  - Internal stud partition walls separating living areas (House): Replacement item value  ... €10,000.00
+  - Subfloor hardwood joist framework in hallway (House): Material €1,673.61, Labor €4,838.58, Disposal €1,487.81  ... €8,000.00
+  - Roof truss timber supports adjacent to chimney breast (House): Material €5,170.06, Labor €7,297.58, Disposal €2,453.59  ... €14,921.23
+  - Primary gas supply copper pipe run along exterior façade (House): Replacement item value  ... €600.00
+
+Subtotal: €51,521.23
+VAT 20%: €10,304.25
+Total: €61,825.48

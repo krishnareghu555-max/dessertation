@@ -1,0 +1,17 @@
+Invoice No. F260001838
+Supplier: SYN-Contractor-10053
+Address: 63 SYN-Street-10053, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 010052
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Household contents (Household contents): Material €1,186.35, Labor €419.82, Disposal €354.92  ... €1,961.09
+  - LG OLED65C2 65-inch 4K UHD Smart Television (Electronic devices): Replacement item value  ... €3,494.12
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  ... €677.90
+  - Apple MacBook Pro 16-inch Laptop (Model A2780) (Electronic devices): Material €1,212.75, Labor €366.62, Disposal €146.79  ... €1,726.16
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €315.80, Labor €515.34, Disposal €197.19  ... €1,028.33
+
+Subtotal: €8,887.60
+VAT 20%: €1,777.52
+Total: €10,665.12

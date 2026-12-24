@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000722
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-01-30
+
+Damage assessment:
+  * Heavy upholstered wingback armchair (Household contents): Repair: materials €1,022.12, labor €336.00, disposal €249.31  --> €1,607.43
+  * Large hand-woven wool area rug (Household contents): Repair: materials €204.22, labor €45.75, disposal €75.53  --> €325.50
+  * Solid wooden dining side chair (Household contents): Replacement item value  --> €662.61
+  * Thick cotton quilted bedspread (Household contents): Repair: materials €370.09, labor €47.31, disposal €62.63  --> €480.03
+
+Assessed total: €3,075.57
+VAT 20%: €615.11
+Total assessed: €3,690.68

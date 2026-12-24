@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000034
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Triple-glazed aluminum French window unit (House): Replacement item value  --> €1,740.00
+  * Exterior aluminum window frame assembly (House): Repair: materials €400.07, labor €1,013.49, disposal €486.44  --> €1,900.00
+  * Hardwood external wall cladding panel (House): Repair: materials €396.98, labor €855.43, disposal €147.59  --> €1,400.00
+  * Timber roof fascia board (House): Repair: materials €5,731.02, labor €9,034.11, disposal €2,234.87  --> €17,000.00
+  * Structural silicone sealing strip (House): Replacement item value  --> €7,600.00
+
+Assessed total: €29,640.00
+VAT 20%: €5,928.00
+Total assessed: €35,568.00

@@ -1,0 +1,17 @@
+Invoice No. F260000317
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Velvet-upholstered wingback armchair (Household contents): Replacement item value  ... €1,951.23
+  - Sterling silver tea service set (Household contents): Replacement item value  ... €11,670.96
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Crystal glass decanter set (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €16,998.90
+VAT 20%: €3,399.78
+Total: €20,398.68

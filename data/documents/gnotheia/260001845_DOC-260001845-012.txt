@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001845
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Clay pantile roofing sections (House): Repair: materials €2,614.07, labor €4,551.58, disposal €594.35  --> €7,760.00
+  * Painted timber fascia boarding (House): Replacement item value  --> €7,840.00
+  * uPVC double-glazed rear window unit (House): Replacement item value  --> €1,900.00
+  * Aluminum sectional guttering run (House): Repair: materials €1,152.70, labor €4,109.96, disposal €1,697.34  --> €6,960.00
+  * Insulated composite front door panel (House): Repair: materials €309.97, labor €949.70, disposal €140.33  --> €1,400.00
+
+Assessed total: €25,860.00
+VAT 20%: €5,172.00
+Total assessed: €31,032.00

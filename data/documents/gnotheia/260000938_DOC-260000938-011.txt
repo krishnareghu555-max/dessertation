@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000938
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-01-02
+
+Damage assessment:
+  * Solid oak front entrance door with iron hardware (House): Repair: materials €411.93, labor €755.81, disposal €152.26  --> €1,320.00
+  * Terracotta clay roof tiles (south-facing slope) (House): Repair: materials €5,000.18, labor €7,259.75, disposal €1,016.50  --> €13,276.43
+  * Galvanized steel principal gutter run (southern façade) (House): Repair: materials €2,035.12, labor €3,564.00, disposal €1,360.88  --> €6,960.00
+  * Plasterboard ceiling lining with decorative cornice (entrance hall) (House): Repair: materials €3,079.23, labor €5,296.60, disposal €1,124.17  --> €9,500.00
+  * Pressure-treated softwood fascia boards (eastern elevation) (House): Repair: materials €1,574.87, labor €3,908.71, disposal €1,773.78  --> €7,257.36
+
+Assessed total: €38,313.79
+VAT 20%: €7,662.76
+Total assessed: €45,976.55

@@ -1,0 +1,39 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-27
+- Policy ID: PZ-PHI-000000028
+- Claim ID: 260000227
+- Date of loss: 2026-08-13
+- Date reported: 2026-08-15
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+- Contact phone: SYN-Phone+884 30 000030
+- Contact IBAN: VLT00 0000 0000 0000 0000 31
+Damaged items
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1000
+- Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €600
+- Apple MacBook Pro 16-inch Laptop (M3) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3100
+- Bose QuietComfort Ultra Headphones (Electronic devices / Overvoltage): REPAIR  Estimated cost: €200
+- Hand-woven wool area rug (Household contents / Overvoltage): REPAIR  Estimated cost: €350
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Claimant Details
+I am SYN-Given-1 SYN-Family-27, the holder of policy PZ-PHI-000000028. I am submitting this claim for damage to my property located at 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country. My contact telephone number is SYN-Phone+884 30 000030 and my bank account is VLT00 0000 0000 0000 0000 31.
+Incident Description
+On the afternoon of 2026-08-13, a severe summer thunderstorm occurred in the area. A lightning strike hit approximately 200 meters from my residence, generating a powerful voltage surge that entered the local utility grid and traveled into my home’s electrical system. This lightning overvoltage damaged the main electrical entrance panel and distribution board instantly upon impact.
+Damaged Items
+The destructive surge traveled through my wiring, destroying several electronic devices and damaging household contents. In my living room, the high voltage traveled through the HDMI cabling, causing my LG OLED television to be surge-damaged with a completely blacked-out display and a fused internal control board. The electrical arc also jumped from a shorted outlet onto the floor, leaving a distinct circular scorch pattern on my hand-woven wool area rug. In my home office, reverse current entered through the active Ethernet connection, melting the power supply and motherboard of my Sony PlayStation 5. My Apple MacBook Pro in the bedroom was fried as the lethal overvoltage pulse conducted through the USB-C charger directly into the chassis. Finally, in the hallway, my Bose headphones were moderately damaged with burn marks and a ruptured battery.
+Mitigation
+I arranged for a professional assessment by a certified electrician to confirm the overvoltage origin via residual current measurements and to prevent further damage.
+Declarations
+I confirm the following statements regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

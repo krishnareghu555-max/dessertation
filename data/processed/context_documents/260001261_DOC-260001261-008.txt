@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-61
+- Policy ID: PZ-PBI-000000062
+- Claim ID: 260001261
+- Date of loss: 2026-07-14
+- Date reported: 2026-07-14
+- Risk: Overvoltage
+- Cause of loss: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Loss summary: Damage to Flat
+- Damage description: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Contact address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+- Contact phone: SYN-Phone+884 64 000064
+- Contact IBAN: VLT00 0000 0000 0000 0000 65
+Damaged items
+- Main Electrical Distribution Board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Built-in Dishwasher Control Module and Base Assembly (Flat / Overvoltage): REPLACEMENT  Estimated cost: €6000
+- Under-counter Kitchen Power Outlet Cluster (Flat / Overvoltage): REPAIR  Estimated cost: €70
+- Internal Copper Wiring Run (Circuit 4) (Flat / Overvoltage): REPAIR  Estimated cost: €450
+- Wall-Mounted Double Socket Outlet (Living Room) (Flat / Overvoltage): REPAIR  Estimated cost: €80
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-9 SYN-Family-61, and I am submitting this claim under policy PZ-PBI-000000062, claim reference 260001261, regarding an overvoltage incident at my residence located at 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country. The loss occurred on Tuesday, July 14, 2026, and was reported immediately on the same day.
+On that late afternoon, an intense summer thunderstorm with frequent cloud-to-ground lightning strikes and heavy rainfall affected the region. While the flat was occupied, a powerful voltage spike transmitted through the local utility network entered our electrical system. The resultant overvoltage event caused catastrophic failure of our fixed electrical infrastructure. The primary impact was on the main electrical distribution board housed in the hallway utility cupboard, which was surge-damaged and destroyed. I observed visibly melted copper busbars, deformed molded-case circuit breakers, and severe arcing burns across the terminal blocks.
+The surge propagated into the kitchen, where the built-in dishwasher control module and base assembly were completely fried and destroyed. The printed circuit board showed extensive charring and delamination, and the motor windings were short-circuited and brittle, rendering the control interface permanently non-responsive. Behind the kitchen sink cabinet, the under-counter power outlet cluster short-circuited; the contact terminals fused together, the polymer housing cracked and discolored from intense heat, and connected cable ends showed localized melting. Additionally, the internal copper wiring run for Circuit 4 concealed within the kitchen partition walls suffered heavy damage. The PVC insulation blistered and became friable, exposing oxidized copper strands from the overheating. In the living room, the wall-mounted double socket on the north-facing wall sustained burn marks, with a warped faceplate and welded brass contacts that are now unsafe.
+A licensed electrician, J. Novak, conducted on-site thermal and continuity testing, confirming clear overvoltage signatures. While technical opinions vary between an external grid lightning surge and potential aggravation from aged earthing, the direct result remains consistent. The specific cause of loss for this claim is the dishwasher base board and motor destroyed by overvoltage after warranty, alongside the associated damage to the flat’s fixed electrical systems. Immediately upon noticing the failure, I took mitigating action by disconnecting the affected equipment from power to prevent further damage.
+Declarations:
+- The building and premises are owned by me, the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage by disconnecting affected equipment.
+- I allow inspection of the property and have preserved the damaged items and provided photo documentation prior to any permanent repairs.

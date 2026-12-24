@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-49
+- Policy ID: PZ-PBI-000000050
+- Claim ID: 260001949
+- Date of loss: 2026-07-10
+- Date reported: 2026-07-13
+- Risk: Direct lightning strike
+- Cause of loss: Lightning struck the chimney causing a fire that spread to adjacent rooms
+- Loss summary: Damage to House
+- Damage description: Lightning struck the chimney causing a fire that spread to adjacent rooms
+- Contact address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+- Contact phone: SYN-Phone+884 52 000052
+- Contact IBAN: VLT00 0000 0000 0000 0000 53
+Damaged items
+- Exterior Brick Chimney Stack (House / Direct lightning strike): REPLACEMENT  Estimated cost: €7000
+- Clay Roof Tiles (House / Direct lightning strike): REPAIR  Estimated cost: €16000
+- Timber Ceiling Joists (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+- Internal Plaster Partition Wall (House / Direct lightning strike): REPAIR  Estimated cost: €12000
+- Cast Iron Soil Pipe (House / Direct lightning strike): REPAIR  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+Claimant: SYN-Given-23 SYN-Family-49 | Policy: PZ-PBI-000000050 | Claim: 260001949
+Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country | Contact: SYN-Phone+884 52 000052 | IBAN: VLT00 0000 0000 0000 0000 53
+Date of Loss: 2026-07-10, afternoon.
+Cause: Lightning struck the chimney causing a fire that spread to adjacent rooms.
+Damage: The strike shattered the exterior brick chimney stack and fractured adjacent clay roof tiles. The resulting fire burned timber ceiling joists in the attic above the kitchen and scorched an internal plaster partition wall in the utility room. A nearby cast iron soil pipe melted.
+Mitigation: I disconnected equipment from power, secured the property, and arranged professional assessment.
+Declarations:
+- The BUILDING is OWNED by me.
+- The insured location is used primarily for its intended RESIDENTIAL purpose.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- I ALLOW INSPECTION and have preserved damaged items / provided photo documentation before permanent repairs.

@@ -1,0 +1,17 @@
+Invoice No. F260001348
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED TV (Electronic devices): Replacement item value  ... €3,003.60
+  - Dell XPS 15 9520 Laptop (Electronic devices): Replacement item value  ... €2,308.97
+  - Sony PlayStation 5 Console (Electronic devices): Material €507.62, Labor €139.08, Disposal €34.51  ... €681.21
+  - Front-load washing hine (Household contents): Replacement item value  ... €1,901.35
+  - Double-door refrigerator (Household contents): Material €935.24, Labor €345.27, Disposal €111.57  ... €1,392.08
+
+Subtotal: €9,287.21
+VAT 20%: €1,857.44
+Total: €11,144.65

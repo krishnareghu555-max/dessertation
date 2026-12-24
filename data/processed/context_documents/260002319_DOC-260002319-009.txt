@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002319
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2025-12-25
+
+Damage assessment:
+  * Solid oak rectangular dining table (Household contents): Repair: materials €1,957.37, labor €577.96, disposal €114.67  --> €2,650.00
+  * Hand-knotted wool hallway runner (Household contents): Replacement item value  --> €7,321.82
+  * Upholstered linen reading chair (Household contents): Replacement item value  --> €859.63
+  * Ceramic glazed floor vase (Household contents): Replacement item value  --> €9,407.51
+  * Pine wooden storage chest (Household contents): Repair: materials €1,114.07, labor €262.72, disposal €297.09  --> €1,673.88
+
+Assessed total: €21,912.84
+VAT 20%: €4,382.57
+Total assessed: €26,295.41

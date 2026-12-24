@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001145
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Interior plasterboard partition wall between kitchen and hallway (Flat): Replacement item value  --> €5,520.00
+  * Solid-core hardwood entrance door with threshold (Flat): Replacement item value  --> €776.00
+  * Suspended acoustic ceiling assembly in central corridor (Flat): Repair: materials €2,036.66, labor €2,918.51, disposal €144.83  --> €5,100.00
+  * Fixed parquet flooring substructure and finish layers (Flat): Replacement item value  --> €4,500.00
+  * Built-in bathroom cabinetry framework anchored to walls (Flat): Repair: materials €1,208.83, labor €3,277.33, disposal €1,033.84  --> €5,520.00
+
+Assessed total: €21,416.00
+VAT 20%: €4,283.20
+Total assessed: €25,699.20

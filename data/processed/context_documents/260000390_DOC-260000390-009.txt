@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0727-SYN03-LT-04
+Issue Date: 2026-07-27
+Monitoring Station ID: SYN-MET-03-KRP47
+Subject Location: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+1. EVENT OVERVIEW
+On the evening of 27 July 2026, the NHMI regional synoptic network identified the rapid development of a severe convective thunderstorm cell over the SYN-City-03 administrative district. The weather system exhibited characteristics of a high-intensity localized storm, marked by extreme atmospheric instability, rapid convective cooling, and intense electrical activity. This report provides a technical assessment of the meteorological parameters recorded at the time of the incident.
+2. METEOROLOGICAL MEASUREMENTS
+Automated surface observing systems and Doppler radar stations within the KRP-47 sector logged the following peak parameters between 18:30 and 20:00 local time:
+- Wind Velocity: Sustained gusts reached 88 km/h, with transient microburst readings peaking at 102 km/h.
+- Precipitation: Intense rainfall accumulation of 54 mm was recorded within a 45-minute period, exceeding the regional 90th percentile threshold for July.
+- Atmospheric Pressure: A sharp barometric depression was observed, with pressure falling from 1012 hPa to 996 hPa prior to storm onset.
+- Temperature: Ambient temperature dropped by 6.5 degrees Celsius during the convective phase.
+3. ELECTRICAL DISCHARGE ANALYSIS
+The NHMI lightning detection grid registered a highly concentrated cluster of cloud-to-ground (CG) discharges centered precisely on the subject coordinates. Radar reflectivity data indicated a mature supercell structure with a pronounced updraft exceeding 45 meters per second. A total of 18 high-energy CG strikes were logged within a 500-meter radius during the peak activity window. One primary discharge, estimated at a peak current exceeding 115 kiloamperes with a duration of 1.2 milliseconds, was directly registered at the property location. The ionization density and electromagnetic pulse magnitude associated with this discharge significantly exceeded the standard regional safety thresholds for structural electrical integrity.
+4. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the integrated analysis of wind shear vectors, precipitation intensity, and electrical discharge density, the event is formally classified as Severity Category IV (Extreme Localized Impact). The atmospheric conditions recorded were consistent with the physical mechanisms required to generate direct high-voltage electrical penetration, electromagnetic surges, and secondary thermal events within enclosed structures. The hydrological data indicates significant surface saturation and runoff potential due to the rapid precipitation rate relative to soil permeability. This technical assessment confirms the occurrence of a severe meteorological event involving direct high-energy lightning activity at the specified location on the stated date. Data is certified for official technical reference.
+Authorized Signature:
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

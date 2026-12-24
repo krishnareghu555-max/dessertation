@@ -1,0 +1,18 @@
+Invoice No. F260001701
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Solid oak dining chair (Household contents): Material €461.27, Labor €167.95, Disposal €101.52  ... €730.74
+  - Woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered velvet ottoman (Household contents): Material €378.10, Labor €50.44, Disposal €71.46  ... €500.00
+  - Wooden bedside cabinet (Household contents): Material €1,283.81, Labor €402.31, Disposal €257.70  ... €1,943.82
+  - Glass display cabinet (Household contents): Material €59.76, Labor €28.10, Disposal €12.14  ... €100.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €426.53, Labor €487.39, Disposal €236.03  ... €1,149.95
+
+Subtotal: €4,774.51
+VAT 20%: €954.90
+Total: €5,729.41

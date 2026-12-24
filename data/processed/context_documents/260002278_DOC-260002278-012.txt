@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002278
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * South-Facing Cement Render Plaster (House): Repair: materials €2,836.28, labor €4,248.44, disposal €835.28  --> €7,920.00
+  * Terracotta Roof Tile Assembly (House): Repair: materials €3,791.60, labor €8,691.58, disposal €4,020.73  --> €16,503.91
+  * Aluminum Fascia Board Panels (House): Repair: materials €493.77, labor €745.13, disposal €161.10  --> €1,400.00
+  * PVC Rainwater Downpipes (House): Repair: materials €2,573.65, labor €4,027.58, disposal €898.77  --> €7,500.00
+
+Assessed total: €33,323.91
+VAT 20%: €6,664.78
+Total assessed: €39,988.69

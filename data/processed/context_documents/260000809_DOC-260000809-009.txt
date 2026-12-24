@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0809-LTN-02
+Date of Issue: 2026-08-09
+SUBJECT: Severe Convective Storm and Electrical Activity Assessment
+LOCATION: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+MONITORING STATION: SYN-STN-8002 (Primary Regional Node)
+On the evening of August 9, 2026, the NHMI regional monitoring network recorded the rapid development of a severe convective weather system over the KRP-80 administrative sector. The system exhibited characteristics of a mature multicell thunderstorm, characterized by intense vertical air movement and significant electrostatic charge separation within the cumulonimbus structure. Thermodynamic profiles indicated a surface temperature of 28°C with a dew point of 21°C, yielding a high convective available potential energy (CAPE) value of 1,850 J/kg prior to storm initiation.
+Between 19:30 and 21:15 local time, Station SYN-STN-8002 logged peak sustained wind speeds of 78 km/h, with instantaneous gusts reaching 95 km/h. Precipitation intensity peaked at 42 mm per hour, contributing to a total hourly accumulation of 38.5 mm. Barometric pressure exhibited a sharp decline, dropping from 994 hPa to 987 hPa within a 45-minute window, indicative of strong low-level convergence. Doppler radar imagery confirmed a strong rotation signature and reflectivity values exceeding 55 dBZ at the storm core.
+The primary meteorological hazard was extreme electrical activity. The lightning detection array recorded 53 cloud-to-ground (CG) strikes within a 5-kilometer radius of the subject coordinates during the peak activity window. Peak return stroke current was measured at 115 kiloamperes (kA). The high density of strikes and associated electromagnetic field fluctuations generated significant transient voltage potentials across local ground infrastructure.
+Based on the recorded parameters, the event is classified as a Severe Thunderstorm (Category III) with a Critical Electrical Hazard Index. The atmospheric conditions were consistent with the generation of high-magnitude power surges capable of inducing overvoltage in connected domestic electrical systems. This report confirms the presence of severe meteorological phenomena consistent with the reported date and location. No further hydrological anomalies or flood risks were observed at this site.
+Issued by: Department of Synoptic Meteorology
+National Hydrometeorological Institute, SYN-Country
+Official Seal: [NHMI-SYN-8002]

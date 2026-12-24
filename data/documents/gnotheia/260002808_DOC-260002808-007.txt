@@ -1,0 +1,17 @@
+Invoice No. F260002808
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - upholstered three-seat sofa (Household contents): Material €2,945.16, Labor €680.12, Disposal €215.50  ... €3,840.78
+  - hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - solid oak dining table (Household contents): Material €778.86, Labor €269.10, Disposal €61.10  ... €1,109.06
+  - set of ceramic dinner plates (Household contents): Replacement item value  ... €150.00
+  - cotton quilted bedspread (Household contents): Material €430.92, Labor €56.90, Disposal €82.95  ... €570.77
+
+Subtotal: €6,020.61
+VAT 20%: €1,204.12
+Total: €7,224.73

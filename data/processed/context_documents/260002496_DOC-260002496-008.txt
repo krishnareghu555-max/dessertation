@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0821-SYN09-LDG
+Date of Issue: 2026-08-21
+Reference Location: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Monitoring Station: NHMI-SYN-09-21
+EVENT OVERVIEW
+On the evening of August 21, 2026, the NHMI regional monitoring network detected a severe convective storm system impacting the designated reference coordinates. The event was characterized by intense electrical activity, rapid barometric fluctuations, and high-intensity precipitation. This report provides an objective technical assessment of the meteorological conditions recorded at the time of the incident.
+METEOROLOGICAL MEASUREMENTS
+Time Window: 19:30 – 21:45 Local Time
+Atmospheric Pressure:
+A significant pressure gradient was recorded prior to peak convective activity. The station logged a minimum pressure of 998.1 hPa at 20:12. The pressure drop of 3.2 hPa within an 8-minute interval indicates strong vertical air movement and thermodynamic instability consistent with a mature supercell structure.
+Temperature and Humidity:
+Ambient temperature ranged from 23°C to 25°C. A rapid cooling rate of 5°C was observed between 20:15 and 20:30, corresponding with the arrival of the cold pool downdraft. Relative humidity peaked at 98% during the precipitation phase.
+Wind Conditions:
+Sustained wind speeds reached 42 km/h. Peak gusts were measured at 84 km/h at 20:24, originating from a south-southwesterly direction before shifting to the north-northeast. These wind speeds exceed the threshold for severe convective wind events.
+Precipitation:
+Total accumulated rainfall at the reference station was 41.2 mm over a 50-minute duration. Peak intensity reached 24 mm per hour at 20:26, classified as heavy convective downpour.
+Lightning Activity:
+The NHMI Lightning Detection Network (LDN) recorded a high density of Cloud-to-Ground (CG) discharges within a 2-kilometer radius of the reference coordinates. A total of 52 CG strikes were logged during the event window.
+Critical Strike Data:
+At 20:18, the LDN registered a primary discharge event directly impacting the immediate vicinity of the reference location. This strike was identified as a positive Cloud-to-Ground (+CG) stroke with a recorded peak current of 44 kiloamperes (kA). Positive polarity strikes are characterized by higher energy transfer and are less frequent than negative strokes. The waveform analysis of this discharge confirms a direct ground termination pattern.
+Additional high-energy strikes (peak currents between 18 kA and 32 kA) were recorded within a 50-meter radius between 20:19 and 20:22. The spatial clustering and high peak current values are indicative of a direct lightning strike event.
+SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified as a SEVERE THUNDERSTORM (Category 3) according to the NHMI Convective Storm Scale. Key indicators supporting this classification include:
+- Peak wind gusts exceeding 75 km/h.
+- High-frequency Cloud-to-Ground lightning activity (>45 strikes within 1 hour).
+- Presence of high-peak-current (>40 kA) direct discharges.
+- Rapid barometric pressure drop (>3 hPa within 10 minutes).
+TECHNICAL ASSESSMENT
+The meteorological data confirms the presence of an intense, localized convective cell producing severe electrical and mechanical atmospheric forces at the time of the reported incident. The recorded lightning parameters—specifically the high peak current, positive polarity, and direct ground termination—are consistent with the physical characteristics of a direct lightning strike event. The associated wind and precipitation data corroborate the severe nature of the storm system.
+This report serves as the official NHMI record of meteorological conditions. The data provides objective evidence of a severe thunderstorm event featuring direct high-intensity lightning discharges at the specified coordinates.
+Issued by: NHMI Regional Monitoring Division
+Contact: SYN-Phone+884 09 123 456
+Data Verification Reference: SYN-Bank-01

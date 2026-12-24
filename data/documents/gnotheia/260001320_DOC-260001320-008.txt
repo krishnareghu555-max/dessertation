@@ -1,0 +1,16 @@
+Invoice No. F260001320
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-07-22
+Due Date: 2026-08-05
+
+Items:
+  - Type L copper water supply pipe assembly (House): Replacement item value  ... €500.00
+  - Reinforced steel main entry door lockset and hinge set (House): Replacement item value  ... €1,500.00
+  - Galvanized rigid l electrical conduit sections (House): Replacement item value  ... €8,000.00
+  - Pressure-treated dimensional lumber stockpile (House): Replacement item value  ... €8,000.00
+
+Subtotal: €18,000.00
+VAT 20%: €3,600.00
+Total: €21,600.00

@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-09
+Reference ID: NHMI/WEA/2026/0709-SYN03-LTNG
+Subject Location: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+1. EVENT SUMMARY
+On July 9, 2026, between 14:30 and 17:45 local time, a severe convective weather system impacted the SYN-City-03 metropolitan area and surrounding administrative districts. The system was characterized by rapid vertical cumulonimbus development, producing heavy precipitation, strong gusty winds, and frequent high-intensity cloud-to-ground (CG) lightning discharges. The storm cell exhibited classic supercellular traits with significant electrical charge separation.
+2. OBSERVATIONAL DATA
+Primary meteorological data was recorded at Station ID: SYN-STA-03-A (Coordinates: 48.12N, 17.85E), located approximately 2.4 km from the subject location. Supplementary data was triangulated via regional lightning mapping arrays.
+Recorded Parameters:
+- Maximum Gust Wind Speed: 98 km/h (peak recorded at 15:42)
+- Total Precipitation (3-hour accumulation): 42.5 mm
+- Minimum Barometric Pressure: 998.2 hPa
+- Lightning Strike Density: 1,240 CG strikes recorded within a 5 km radius during the event peak (15:15–16:30)
+- Peak Return Stroke Current: Estimated at 45 kA for the nearest strike cluster
+- Atmospheric Electric Field Intensity: Exceeded 15 kV/m at ground level during peak activity
+3. SEVERITY CLASSIFICATION
+The National Warning Service issued a Level 3 Severe Thunderstorm Warning for the KRP-47 administrative district at 14:15. Based on recorded parameters, the event is classified as a High-Impact Convective Storm with Extreme Electrical Activity.
+4. METEOROLOGICAL IMPACT ASSESSMENT
+The recorded lightning density and atmospheric electric field intensity are scientifically consistent with the induction of high-voltage transients in terrestrial electrical distribution networks. The proximity of multiple high-current CG strikes to the subject location correlates with the generation of electromagnetic pulses capable of propagating through low-voltage consumer circuits. The rapid pressure drop and intense convective energy further confirm an unstable atmospheric environment conducive to widespread electrical infrastructure disruption.
+This report confirms the occurrence of a severe meteorological event on the specified date and location. The recorded parameters validate the presence of extreme atmospheric electrical activity sufficient to cause power surges in connected electrical systems.
+Dr. M. Novák
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)

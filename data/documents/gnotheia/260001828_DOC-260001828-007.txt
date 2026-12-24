@@ -1,0 +1,16 @@
+Invoice No. F260001828
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Internal suspended plasterboard ceiling (House): Replacement item value  ... €10,000.00
+  - Softwood load-bearing roof truss (House): Material €7,540.05, Labor €10,319.03, Disposal €2,140.92  ... €20,000.00
+  - Interior partition wall finish (House): Material €3,207.98, Labor €5,468.85, Disposal €1,323.17  ... €10,000.00
+  - Solid wood skirting board molding (House): Material €72.30, Labor €176.33, Disposal €51.37  ... €300.00
+
+Subtotal: €40,300.00
+VAT 20%: €8,060.00
+Total: €48,360.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001244
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Ground Floor Concrete Slab (Flat): Repair: materials €2,327.81, labor €3,904.93, disposal €967.26  --> €7,200.00
+  * Interior Load-Bearing Brick Walls (Flat): Repair: materials €1,398.12, labor €2,604.07, disposal €1,157.81  --> €5,160.00
+  * Fixed Timber Skirting Boards (Flat): Replacement item value  --> €150.00
+  * External Window Frames and Sills (Flat): Repair: materials €216.69, labor €625.85, disposal €257.46  --> €1,100.00
+  * Main Entrance Door Frame (Flat): Repair: materials €240.06, labor €422.67, disposal €57.27  --> €720.00
+
+Assessed total: €14,330.00
+VAT 20%: €2,866.00
+Total assessed: €17,196.00

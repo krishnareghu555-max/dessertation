@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-77
+- Policy ID: PZ-PBI-000000078
+- Claim ID: 260000577
+- Date of loss: 2026-08-01
+- Date reported: 2026-08-02
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through utility room drains
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through utility room drains
+- Contact address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+- Contact phone: SYN-Phone+884 80 000080
+- Contact IBAN: VLT00 0000 0000 0000 0000 81
+Damaged items
+- Ceramic tiling and grout in utility room floor (House / Backflow waste): REPAIR  Estimated cost: €6600
+- Plaster finish on masonry walls (House / Backflow waste): REPAIR  Estimated cost: €10000
+- Main PVC waste stack pipe (House / Backflow waste): REPAIR  Estimated cost: €600
+- Hardwood flooring in adjacent hallway (House / Backflow waste): REPAIR  Estimated cost: €6000
+- Painted drywall partition wall (House / Backflow waste): REPAIR  Estimated cost: €5000
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+My name is SYN-Given-25 SYN-Family-77, and I am submitting this claim under Policy ID PZ-PBI-000000078 and Claim ID 260000577 regarding damage to my residence located at 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country. The loss event occurred on August 1, 2026. That evening, our area was struck by a severe summer thunderstorm accompanied by torrential rainfall and high humidity. This intense precipitation caused the municipal sewer system to become critically overloaded, which forced raw sewage to backflow through our property’s main drainage line. The primary entry point was the floor drain in the utility room, where sewage effluent flowed upwards into the building. I want to emphasize that this was a sudden external backflow event driven by the storm, not a result of any internal blockage or lack of maintenance.
+Upon discovering the sewage rising from the utility room floor, I immediately stopped using the affected drains to halt further inflow. The backflow caused significant structural and building damage. In the utility room, the ceramic floor tiles and grout became completely saturated with the effluent, resulting in deep staining and compromised adhesion that will require full removal. The rising sewage levels also affected the lower sections of the utility room masonry walls, where the plaster finish absorbed moisture and contaminants, causing discoloration and surface softening. Additionally, the excessive hydraulic pressure from the sudden reverse flow placed severe stress on the main PVC waste stack pipe located behind the utility room wall, resulting in mechanical stress fractures.
+The damage extended beyond the utility room boundaries. Seepage from the breach migrated under the threshold into the adjacent hallway, causing localized warping and swelling of the solid oak hardwood flooring. The interior painted drywall partition wall separating the storage closet from the utility room also became dampened from the ambient humidity and minor splashing, necessitating patching and repainting. A licensed plumber inspected the site and confirmed that the external municipal sewer overload was the direct cause of this backflow waste damage.
+As soon as the incident was identified, I took immediate mitigating action. I contained the backed-up water, began cleaning the affected areas, and moved all undamaged belongings away from the utility room and hallway to protect them from further harm. I have preserved the damaged building elements and provided photographic documentation for your review. For any follow-up correspondence or payment processing, you may reach me at SYN-Phone+884 80 000080, and my banking details are IBAN VLT00 0000 0000 0000 0000 81.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

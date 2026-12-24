@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000280
+Assessor: SYN-Inspector-11490
+Address: 501 SYN-Street-11490, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 89 011489
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Charcoal grey upholstered armchair (Household contents): Repair: materials €1,295.81, labor €566.29, disposal €203.07  --> €2,065.17
+  * Solid oak rectangular dining table (Household contents): Repair: materials €881.11, labor €271.60, disposal €115.61  --> €1,268.32
+  * Natural wool hallway runner rug (Household contents): Replacement item value  --> €336.00
+  * White cotton percale bedding ensemble (Household contents): Repair: materials €428.88, labor €112.57, disposal €56.00  --> €597.45
+  * Light pine multi-shelf bookcase (Household contents): Repair: materials €1,081.65, labor €295.39, disposal €185.43  --> €1,562.47
+
+Assessed total: €5,829.41
+VAT 20%: €1,165.88
+Total assessed: €6,995.29

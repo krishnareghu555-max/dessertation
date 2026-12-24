@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000747
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Reinforced concrete load-bearing basement wall (House): Repair: materials €2,767.56, labor €5,312.84, disposal €1,519.60  --> €9,600.00
+  * Timber staircase stringers and risers (House): Replacement item value  --> €7,500.00
+  * Aluminum-framed double-glazed window units (House): Replacement item value  --> €1,900.00
+  * Internal plasterboard partition walls (House): Repair: materials €3,032.73, labor €4,767.16, disposal €1,400.11  --> €9,200.00
+  * Asphalt tiled roofing surface (House): Repair: materials €919.89, labor €1,818.07, disposal €772.99  --> €3,510.95
+
+Assessed total: €31,710.95
+VAT 20%: €6,342.19
+Total assessed: €38,053.14

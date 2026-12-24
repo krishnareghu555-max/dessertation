@@ -1,0 +1,18 @@
+Invoice No. F260002817
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Upholstered fabric seating arrangement (Household contents): Material €1,351.54, Labor €220.30, Disposal €291.00  ... €1,862.84
+  - Solid wood storage cabinet (Household contents): Material €695.20, Labor €187.63, Disposal €122.92  ... €1,005.75
+  - Cotton textile linens and bedding sets (Household contents): Replacement item value  ... €743.91
+  - Woven floor covering rugs (Household contents): Material €241.44, Labor €88.54, Disposal €20.02  ... €350.00
+  - Paper document archives and personal records (Household contents): Material €1,241.00, Labor €296.26, Disposal €292.98  ... €1,830.24
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €293.88, Labor €558.36, Disposal €270.78  ... €1,123.02
+
+Subtotal: €6,915.76
+VAT 20%: €1,383.15
+Total: €8,298.91

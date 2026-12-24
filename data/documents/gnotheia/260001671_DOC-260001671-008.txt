@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-0726-SYN04-ATM
+Date of Issue: 2026-07-26
+1. EVENT IDENTIFICATION AND LOCATION
+This technical document records the atmospheric and hydrological parameters associated with a severe convective weather event.
+Observation Coordinates: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Primary Monitoring Station ID: SYN-MET-04-ALPHA
+Event Classification: Severe Localized Thunderstorm with Extreme Convective Precipitation
+2. TEMPORAL PARAMETERS
+Event Onset: 2026-07-26, 12:15 Local Standard Time (+884)
+Peak Intensity Window: 12:45 to 13:15 Local Standard Time
+Total Duration: Approximately 90 minutes
+3. METEOROLOGICAL MEASUREMENTS
+Data acquired via calibrated synoptic sensors and tipping-bucket rain gauges at Station SYN-MET-04-ALPHA confirm the following quantitative parameters:
+- Total Precipitation Accumulation: 58.4 millimeters recorded over the event duration.
+- Peak Rainfall Intensity: Maximum instantaneous rate reached 72.0 millimeters per hour during the 12:50–13:00 interval.
+- Sustained Convective Rate: Heavy downpour exceeding 40 mm/hr maintained continuously for 35 minutes.
+- Wind Velocity: Mean speed recorded at 32 km/h; peak gusts measured at 88 km/h originating from the southwest quadrant.
+- Barometric Pressure: Rapid pressure fall observed, decreasing from 1013.2 hPa to 1008.5 hPa within the initial 20-minute onset period.
+- Temperature Profile: Ambient surface temperature declined from 28.4°C to 22.1°C concurrent with precipitation onset.
+4. HYDROLOGICAL ASSESSMENT
+The recorded precipitation intensity significantly exceeded regional urban drainage design thresholds. Hydrological analysis indicates that a rainfall rate of 72 mm/hr generates immediate surface saturation and rapid volumetric runoff. Under these conditions, localized drainage infrastructure typically experiences hydraulic overload, resulting in elevated water levels and potential overflow mechanisms within contiguous drainage channels and elevated structures. The event characteristics align with high-magnitude convective storms producing extreme short-duration rainfall loads.
+5. SEVERITY CLASSIFICATION
+In accordance with the National Hydrometeorological Scale, this event is classified as Category III – Severe Convective Storm. Parameters indicate a high-impact atmospheric precipitation event with significant hydrological loading potential.
+OFFICIAL METEOROLOGICAL CERTIFICATION
+Dr. L. V. Novak, Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-City-04 Division
+Contact: SYN-Phone+884 100 5500
+Status: Official Technical Assessment for External Reference

@@ -1,0 +1,17 @@
+Invoice No. F260001204
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Large hand-blown blue glass decorative vase (Household contents): Replacement item value  ... €100.00
+  - Portable black glass-ceramic cooktop surface unit (Household contents): Material €166.80, Labor €61.54, Disposal €18.41  ... €246.75
+  - Set of four crystal-clear stemmed wine glasses (Household contents): Replacement item value  ... €100.00
+  - Solid oak round salad bowl (Household contents): Material €59.50, Labor €24.38, Disposal €16.12  ... €100.00
+  - Heavy-duty woven cotton kitchen mat (Household contents): Material €246.69, Labor €87.03, Disposal €16.28  ... €350.00
+
+Subtotal: €896.75
+VAT 20%: €179.35
+Total: €1,076.10

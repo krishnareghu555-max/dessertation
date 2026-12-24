@@ -1,0 +1,18 @@
+Invoice No. F260002102
+Supplier: SYN-Contractor-66679
+Address: 745 SYN-Street-66679, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 78 066678
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Reinforced concrete load-bearing rear wall segment (House): Material €3,525.89, Labor €5,298.77, Disposal €1,175.34  ... €10,000.00
+  - Perimeter strip foundation slab (southwest quadrant) (House): Material €2,589.53, Labor €3,773.54, Disposal €1,636.93  ... €8,000.00
+  - Timber-framed glazed patio door assembly (House): Replacement item value  ... €1,500.00
+  - Plasterboard internal partition wall (utility corridor) (House): Material €3,409.79, Labor €5,171.30, Disposal €1,418.91  ... €10,000.00
+  - Cast iron drainage downpipe cluster (House): Material €2,753.16, Labor €4,178.59, Disposal €1,068.25  ... €8,000.00
+  - Brick veneer cladding panel (House): Material €401.81, Labor €867.85, Disposal €230.34  ... €1,500.00
+
+Subtotal: €39,000.00
+VAT 20%: €7,800.00
+Total: €46,800.00

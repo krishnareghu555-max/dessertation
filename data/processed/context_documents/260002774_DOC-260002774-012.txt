@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002774
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Hand-blown glass decorative vase (Household contents): Repair: materials €61.02, labor €19.84, disposal €9.14  --> €90.00
+  * Framed landscape art print (Household contents): Replacement item value  --> €1,943.43
+  * Woven wool floor cushion (Household contents): Repair: materials €125.98, labor €55.49, disposal €33.53  --> €215.00
+  * Ceramic decorative serving bowl (Household contents): Repair: materials €72.13, labor €7.61, disposal €10.26  --> €90.00
+  * Cotton linen throw blanket (Household contents): Repair: materials €232.86, labor €63.53, disposal €1.11  --> €297.50
+
+Assessed total: €2,635.93
+VAT 20%: €527.19
+Total assessed: €3,163.12

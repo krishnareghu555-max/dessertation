@@ -1,0 +1,17 @@
+Invoice No. F260001873
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Utility Room Gypsum Plasterboard Walls (House): Replacement item value  ... €10,000.00
+  - Internal Load-Bearing Steel Beam (House): Material €2,379.47, Labor €4,238.37, Disposal €1,382.16  ... €8,000.00
+  - Hardwood Parquet Flooring (House): Replacement item value  ... €8,000.00
+  - Double-Glazed Utility Window Unit (House): Replacement item value  ... €2,000.00
+  - Copper Central Heating Pipework (House): Replacement item value  ... €8,000.00
+
+Subtotal: €36,000.00
+VAT 20%: €7,200.00
+Total: €43,200.00

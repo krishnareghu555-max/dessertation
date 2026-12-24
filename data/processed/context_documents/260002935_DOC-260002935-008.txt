@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-35
+- Policy ID: PZ-PHI-000000036
+- Claim ID: 260002935
+- Date of loss: 2026-07-12
+- Date reported: 2026-07-15
+- Risk: Robbery
+- Cause of loss: Robbery where the policyholder was forced to open a home safe
+- Loss summary: Damage to Household contents
+- Damage description: Robbery where the policyholder was forced to open a home safe
+- Contact address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+- Contact phone: SYN-Phone+884 38 000038
+- Contact IBAN: VLT00 0000 0000 0000 0000 39
+Damaged items
+- Stack of Euro banknotes (Household contents / Robbery): REPLACEMENT  Estimated cost: €12500
+- Solid gold pendant necklace (Household contents / Robbery): REPLACEMENT  Estimated cost: €6000
+- Silver mechanical wristwatch (Household contents / Robbery): REPLACEMENT  Estimated cost: €9000
+- Black leather bifold wallet (Household contents / Robbery): REPLACEMENT  Estimated cost: €199
+- Folder of personal identity documents (Household contents / Robbery): REPLACEMENT  Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: balcony door
+- Mitigation: Sought medical attention for the injuries sustained; Reported the robbery to the police; Compiled a list of the missing belongings
+Claimant narrative
+On Sunday, July 12, 2026, at approximately 23:15, I was inside my residence at 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country. An intruder gained access by forcing the balcony door open during a clear summer night with temperatures near 22 degrees Celsius. Under explicit threats of physical violence, they compelled me to open my home safe and stole my household contents. I immediately sought medical attention for injuries sustained during the confrontation and reported the robbery to the police. I have compiled a full list of the missing household contents and preserved all evidence. I confirm these items were privately owned, stored in my primary residence, and that I have taken all necessary mitigating actions.

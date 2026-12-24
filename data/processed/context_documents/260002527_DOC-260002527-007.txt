@@ -1,0 +1,17 @@
+Invoice No. F260002527
+Supplier: SYN-Contractor-33802
+Address: 835 SYN-Street-33802, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 01 033801
+Issue Date: 2026-03-13
+Due Date: 2026-03-27
+
+Items:
+  - Polycarbonate Terrace Canopy Glazing System (House): Replacement item value  ... €8,000.00
+  - Extruded Aluminum Canopy Support Framework (House): Material €1,772.90, Labor €4,538.99, Disposal €1,688.11  ... €8,000.00
+  - Bituminous Waterproofing Membrane (House): Material €2,278.28, Labor €4,081.88, Disposal €1,639.84  ... €8,000.00
+  - External Load-Bearing Brick Facade (House): Material €1,443.81, Labor €4,481.68, Disposal €764.30  ... €6,689.79
+  - Galvanized Steel Fascia Fixings (House): Replacement item value  ... €8,000.00
+
+Subtotal: €38,689.79
+VAT 20%: €7,737.96
+Total: €46,427.75

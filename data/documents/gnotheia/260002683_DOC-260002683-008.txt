@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0827-LTS-06
+Station ID: SYN-STN-06-98-ATM
+Date of Issue: 2026-08-27
+SUBJECT: Atmospheric Conditions and Electrical Discharge Assessment
+LOCATION: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+1. EVENT OVERVIEW
+On the evening of 2026-08-27, between 18:45 and 19:30 local time, a severe isolated convective thunderstorm cell formed and tracked through the KRP-98 administrative sector. The meteorological data collected by the NHMI regional monitoring network confirms the occurrence of intense atmospheric electrical activity and strong convective winds at the referenced coordinates.
+2. MEASUREMENT DATA
+The following parameters were recorded by calibrated instruments within the immediate vicinity of the subject property:
+- Wind Speed: Peak gusts reached 28.4 meters per second (approximately 102 km/h), consistent with severe convective downdrafts.
+- Precipitation Intensity: Heavy rainfall was recorded at a rate of 42 millimeters per hour during the peak phase of the storm.
+- Atmospheric Electrical Activity: The automated lightning detection grid (LDM-SYN) registered a high-intensity cloud-to-ground (CG) discharge event. The strike was located within a 120-meter radius of the property centroid. The recorded peak current amplitude was -45 kiloamperes, indicating a substantial transfer of thermal and kinetic energy.
+- Barometric Pressure: A rapid pressure drop of 4.2 hectopascals was observed preceding the storm onset.
+- Temperature: Ambient temperature decreased by 7.3 degrees Celsius post-event due to cold pool advection.
+3. SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified as a SEVERE THUNDERSTORM (Category III) under NHMI operational standards. The electrical discharge parameters satisfy the criteria for a direct lightning strike with high thermal potential.
+4. TECHNICAL CONCLUSION
+The meteorological records confirm that a direct lightning strike occurred in close proximity to the specified location during the reported timeframe. The magnitude of the electrical discharge is physically consistent with the generation of extreme localized heat, capable of inducing thermal shock and structural deformation on conductive building materials. The atmospheric conditions align with the reported physical damage mechanisms involving external building elements.
+AUTHORIZED BY:
+DR. M. NOVAK
+SENIOR ATMOSPHERIC PHYSICIST
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

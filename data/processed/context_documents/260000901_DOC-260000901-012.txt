@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000901
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Primary Electrical Distribution Board Assembly (House): Replacement item value  --> €1,305.00
+  * Fixed Internal Copper Wiring Circuits (House): Repair: materials €214.11, labor €452.40, disposal €83.49  --> €750.00
+  * Built-in Appliance Control Conduit System (House): Repair: materials €2,659.85, labor €4,640.69, disposal €619.46  --> €7,920.00
+  * Grounding Rod Termination Assembly (House): Repair: materials €1,297.23, labor €2,832.91, disposal €825.35  --> €4,955.49
+  * Secondary Circuit Breaker Enclosure (House): Repair: materials €2,614.24, labor €3,923.76, disposal €962.00  --> €7,500.00
+
+Assessed total: €22,430.49
+VAT 20%: €4,486.10
+Total assessed: €26,916.59

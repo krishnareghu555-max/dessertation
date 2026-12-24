@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002442
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Built-In Electric Induction Cooktop (Glass Ceramic) (Household contents): Replacement item value  --> €315.76
+  * Set of Stainless Steel Knives with Wooden Block (Household contents): Repair: materials €829.70, labor €265.92, disposal €78.88  --> €1,174.50
+  * Samsung NK40J3010BS Range Hood (Electronic devices): Replacement item value  --> €1,934.59
+  * Panasonic NN-GT655SB Microwave Oven (Electronic devices): Repair: materials €1,251.99, labor €220.60, disposal €147.41  --> €1,620.00
+
+Assessed total: €5,044.85
+VAT 20%: €1,008.97
+Total assessed: €6,053.82

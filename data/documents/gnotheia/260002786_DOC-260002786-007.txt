@@ -1,0 +1,18 @@
+Invoice No. F260002786
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Plasterboard ceiling panel assembly in master bedroom (House): Material €457.61, Labor €748.58, Disposal €293.81  ... €1,500.00
+  - Interior gypsum board wall surface with paint finish (House): Material €3,471.33, Labor €5,097.73, Disposal €1,430.94  ... €10,000.00
+  - Engineered timber floor planks (House): Material €3,651.42, Labor €6,914.69, Disposal €1,433.89  ... €12,000.00
+  - External brickwork mortar joints (rear elevation) (House): Material €2,734.11, Labor €3,877.57, Disposal €1,388.32  ... €8,000.00
+  - Painted plaster skirting boards (House): Material €2,431.22, Labor €3,124.55, Disposal €641.01  ... €6,196.78
+  - Internal wooden door frame trim (House): Material €413.13, Labor €947.89, Disposal €138.98  ... €1,500.00
+
+Subtotal: €39,196.78
+VAT 20%: €7,839.36
+Total: €47,036.14

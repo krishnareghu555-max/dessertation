@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-09-03-SYN-04-L
+Date of Issue: 2026-09-03
+Reporting Authority: Department of Atmospheric Sciences and Hazard Analysis
+SUBJECT: METEOROLOGICAL ANALYSIS OF SEVERE THUNDERSTORM ACTIVITY
+LOCATION OF INTEREST: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+DATE OF EVENT: 2026-09-03
+1. EXECUTIVE SUMMARY
+This document constitutes an official technical assessment of atmospheric conditions recorded on September 3, 2026, within the administrative boundaries of SYN-City-04. The purpose of this report is to verify the presence and intensity of severe weather phenomena, specifically convective thunderstorms and lightning activity, relevant to the reported incident at the specified coordinates. Based on data collected from the National Synoptic Network, the NHMI confirms that the location experienced a severe localized thunderstorm characterized by high-intensity lightning discharge and rapid precipitation accumulation during the late afternoon hours.
+2. ATMOSPHERIC THERMODYNAMICS AND STABILITY
+On the date of the event, the regional atmospheric profile exhibited significant thermodynamic instability, a prerequisite for severe convective development. Synoptic analysis indicates the interaction of a warm, moisture-laden air mass moving northward from the southern quadrant with a cooler, drier air layer aloft. This configuration resulted in steep mid-level lapse rates exceeding 8°C per kilometer.
+The Convective Available Potential Energy (CAPE) index, measured via the nearest automated sounding station, peaked at 3,200 Joules per kilogram (J/kg) between 15:00 and 16:00 Local Time. A CAPE value of this magnitude is indicative of strong buoyancy and supports the vertical development of deep convection, commonly associated with severe thunderstorms. Furthermore, low-level wind shear was present but moderate, contributing to the organization of the storm cell without inducing extreme rotational characteristics typical of tornadic events.
+3. STATION OBSERVATIONS AND MEASUREMENT DATA
+Primary meteorological data for this event was retrieved from Automated Synoptic Station `SYN-STN-04-L`, located approximately 1.4 kilometers from the site of interest. The station operates in compliance with World Meteorological Organization (WMO) standards for data accuracy. The following parameters were recorded during the critical window of the event (15:30 to 18:00 Local Time): **Temperature:** Ambient temperature dropped from 26°C to 19°C following the arrival of the cold pool outflow. **Atmospheric Pressure:** A rapid barometric fall of 5 hPa was recorded over a 30-minute period immediately preceding the storm onset, consistent with the approach of a severe convective cell. **Wind Speed:** Peak gusts were recorded at 24 meters per second (m/s). While significant, wind speeds remained below the threshold typically associated with structural wind load failures.
+4. LIGHTNING AND ELECTRICAL ACTIVITY ANALYSIS
+The primary risk factor identified in this event is direct lightning strike activity. The NHMI Lightning Detection Network (LDN) recorded a localized surge in electrical activity centered on the coordinates of the reported incident. **Strike Frequency:** Between 16:15 and 16:45 Local Time, the LDN logged a density of 42 cloud-to-ground (CG) strikes per square kilometer within the immediate vicinity of the location. **Peak Current Amplitude:** A specific strike event was detected with a peak current amplitude of 68 kiloamperes (kA). This magnitude is well within the range of high-energy direct strikes capable of causing immediate physical disruption and thermal damage. **Classification:** The event is classified as a Severe Electrical Discharge Event. The data confirms the occurrence of a direct strike with sufficient energy transfer to impact local assets.
+5. PRECIPITATION AND HYDROLOGICAL IMPACT
+Concurrent with the lightning activity, the station recorded intense convective rainfall. **Accumulation:** Total precipitation accumulation reached 38 millimeters over a 45-minute period. **Intensity:** Peak rainfall intensity was measured at 32 millimeters per hour. **Hydrological Note:** The rapid rate of precipitation is consistent with the "heavy localized rainfall" profile of severe thunderstorms. While this intensity can lead to water intrusion through compromised building envelopes, the event does not meet the hydrological criteria for regional flash flooding or riverine inundation. The water accumulation is strictly localized to the immediate catchment area of the storm cell.
+6. FINAL DETERMINATION
+Based on the comprehensive analysis of thermodynamic profiles, station observations, and lightning detection data, the National Hydrometeorological Institute concludes the following:
+1. On September 3, 2026, the location at 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country, was subjected to a severe localized thunderstorm.
+2. The meteorological data confirms the occurrence of a direct lightning strike event with high peak current amplitude (approx. 68 kA) in the immediate vicinity of the site.
+3. The recorded parameters of intense lightning activity and rapid, heavy precipitation are scientifically consistent with the reported mechanism of damage to household contents via direct impact and subsequent water intrusion.
+4. The event is classified as a natural meteorological hazard.
+This report serves as the official technical record of the weather conditions prevailing at the time of the incident.
+Signed,
+Dr. A. Novák
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-95
+- Policy ID: PZ-PBI-000000096
+- Claim ID: 260001595
+- Date of loss: 2026-07-08
+- Date reported: 2026-07-10
+- Risk: Groundwater
+- Cause of loss: Hydrostatic pressure from groundwater caused wall cracks
+- Loss summary: Damage to House
+- Damage description: Hydrostatic pressure from groundwater caused wall cracks
+- Contact address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+- Contact phone: SYN-Phone+884 98 000098
+- Contact IBAN: VLT00 0000 0000 0000 0000 99
+Damaged items
+- Basement North Retaining Wall (House / Groundwater): REPAIR  Estimated cost: €10000
+- Ground Floor Concrete Slab (House / Groundwater): REPAIR  Estimated cost: €7500
+- Exterior Foundation Drainage Network (House / Groundwater): REPLACEMENT  Estimated cost: €4800
+- Internal Basement Wall Rendering (House / Groundwater): REPAIR  Estimated cost: €7500
+- Basement Fixed Window Frames (House / Groundwater): REPAIR  Estimated cost: €2000
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+I, SYN-Given-17 SYN-Family-95, report claim 260001595 under policy PZ-PBI-000000096 for my residence at 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country. On Wednesday, 8 July 2026, heavy summer rainfall saturated the soil, resulting in hydrostatic pressure from groundwater caused wall cracks throughout the building. The basement north retaining wall is heavily cracked and bowing, the ground floor concrete slab is heaving, the exterior foundation drainage network is crushed, internal basement wall rendering is peeling, and fixed window frames are warped. I immediately began removing standing water and airing out the affected rooms. Contact: SYN-Phone+884 98 000098, IBAN VLT00 0000 0000 0000 0000 99.
+Declarations: I confirm the building is owned by me, used solely as a private residence, with no material increase in risk or long-term unoccupancy. Immediate mitigating action was taken. I allow full inspection and have preserved all damaged items.

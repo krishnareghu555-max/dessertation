@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002055
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Partition wall separating storage room (Flat): Repair: materials €1,661.90, labor €2,657.85, disposal €1,380.25  --> €5,700.00
+  * Hallway suspended ceiling tiles (Flat): Repair: materials €2,088.84, labor €2,939.57, disposal €371.59  --> €5,400.00
+  * Solid wood door frame of storage room (Flat): Repair: materials €254.50, labor €362.29, disposal €133.21  --> €750.00
+  * Painted wooden skirting boards in hallway (Flat): Repair: materials €50.88, labor €101.49, disposal €41.63  --> €194.00
+  * Fixed copper electrical conduit trunking (Flat): Replacement item value  --> €4,800.00
+
+Assessed total: €16,844.00
+VAT 20%: €3,368.80
+Total assessed: €20,212.80

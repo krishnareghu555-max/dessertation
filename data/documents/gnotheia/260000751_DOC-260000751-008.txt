@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI/2026/02/16-WES-04
+DATE OF ISSUE: 2026-02-16
+MONITORING STATION: NHMI-SYN-04-01 (Primary Synoptic Site)
+GEOGRAPHIC COORDINATES: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document presents the official meteorological and hydrological analysis of the severe winter weather event recorded on 2026-02-16 in the KRP-74 01 administrative zone. Data collection was conducted via the NHMI-SYN-04-01 automated surface observing system, supplemented by Doppler radar telemetry and upper-air sounding profiles. The event is classified as a Severe Winter Storm with Blizzard Criteria, characterized by high-intensity precipitation, dense snow accumulation, and destructive wind gusts. The atmospheric conditions generated significant static and dynamic snow loads, along with wind-driven transport mechanisms capable of forcing precipitation through structural apertures.
+2. SYNOPTIC METEOROLOGICAL CONDITIONS
+During the late evening hours of 2026-02-16, the region was influenced by a rapidly deepening low-pressure system centered approximately 450 kilometers northwest of the monitoring zone. A strong cold-core trough advected polar maritime air masses southward, colliding with a residual warm front boundary. This interaction established a steep thermal gradient, resulting in intense convective and stratiform precipitation activity. Barometric pressure at the surface station dropped from 1008 hPa at 18:00 to 992 hPa at 21:30, indicating a pressure gradient force sufficient to drive high-velocity surface winds.
+3. ATMOSPHERIC PARAMETERS AND MEASUREMENTS
+The following meteorological parameters were recorded at the NHMI-SYN-04-01 station during the critical period (19:00–23:00):
+- Air Temperature: Surface temperatures ranged from -2.4°C to -7.1°C. The freezing level (0°C isotherm) was maintained at an altitude of approximately 850 meters above ground level throughout the event.
+- Wind Velocity and Direction: Sustained mean wind speeds averaged 44 km/h. Peak gusts reached 82 km/h between 20:15 and 21:50. Wind direction was predominantly North-Northwest (NNW), with transient shifts to West-Northwest (WNW). Vertical wind shear was significant, with wind speeds increasing by 18% at 50-meter altitude, contributing to turbulent eddy formation near ground-level structures.
+- Precipitation Intensity: Hourly precipitation rates peaked at 7.2 cm of snow depth equivalent. Total liquid water equivalent (LWE) accumulation for the event period exceeded 38 mm.
+- Visibility: Horizontal visibility degraded to less than 150 meters during peak intensity due to blowing snow and reduced contrast, meeting the formal definition of a blizzard.
+4. SNOWPACK CHARACTERISTICS AND HYDROLOGICAL ANALYSIS
+Meteorological analysis of the precipitation morphology indicates the formation of large, aggregated snowflakes due to the shallow sub-freezing layer. Upon deposition, the new snow exhibited high density characteristics typical of wet-snow events.
+- Snow Density: Measured bulk density of fresh accumulation averaged 340 kg/m³.
+- Accumulation Depth: Total snow depth at the monitoring station reached 52 cm by 23:00.
+- Snow Load Estimation: Based on the measured density and depth profiles, the estimated static snow load on horizontal surfaces (roofs, ledges) reached approximately 1.75 kN/m². This value significantly exceeds the baseline design load for routine seasonal weather in the SYN-City-04 region.
+- Drift Formation Potential: The combination of high-density snow and sustained wind gusts exceeding 40 km/h created a high-energy saltation environment. Aerodynamic modeling confirms that wind-driven snow transport was actively occurring, with snow particles being lifted, transported, and deposited against vertical surfaces, particularly on the windward and leeward faces of buildings.
+5. ENVIRONMENTAL IMPACT AND PHYSICAL MECHANISMS
+The prevailing NNW wind vector aligned directly with the northern and western elevations of structures within the KRP-74 01 zone. This alignment created a high-pressure zone on the windward side and a suction effect on the leeward side, generating substantial differential pressure across the building envelope.
+The high density of the wet snow, combined with aerodynamic forces, resulted in the mechanical forcing of snow mass into existing micro-fractures, joints, and apertures within the structural envelope. Furthermore, the thermodynamic profile suggests that while ambient temperatures remained sub-zero, localized heat transfer and solar radiation likely initiated minor melt-refreeze cycles. These cycles increased the adhesive properties of the snowpack and facilitated water infiltration through compromised barriers, leading to secondary moisture damage within interior spaces.
+6. OFFICIAL SEVERITY CLASSIFICATION
+Based on the recorded data, the NHMI classifies this event under the following official codes:
+- Event Type: Severe Winter Storm / Blizzard (Code: SW-3)
+- Snow Load Hazard Level: HIGH (Exceeds 1.5 kN/m²)
+- Wind Hazard Level: MODERATE-HIGH (Gusts > 75 km/h)
+- Infiltration Risk: ELEVATED due to wind-driven precipitation and high snow density.
+7. CONCLUSION
+The meteorological conditions recorded on 2026-02-16 constitute an extreme weather event. The physical mechanisms observed—specifically high-intensity wet snow accumulation, destructive wind gusts, wind-driven snow drift formation, and subsequent water infiltration—are fully consistent with the environmental impact reported for the subject location. The data confirms that the event generated forces capable of causing structural loading and envelope breach consistent with the weight of snow or ice and associated wind effects.
+AUTHORIZED SIGNATURE:
+Dr. M. V. Novák
+Lead Meteorologist & Hydrologist
+National Hydrometeorological Institute (NHMI)
+Regional Division SYN-04
+END OF REPORT

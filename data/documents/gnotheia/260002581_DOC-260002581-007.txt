@@ -1,0 +1,17 @@
+Invoice No. F260002581
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Solid oak linen storage cabinet (Household contents): Replacement item value  ... €1,811.82
+  - Woven jute area rug (Household contents): Material €259.90, Labor €69.86, Disposal €20.24  ... €350.00
+  - Upholstered three-seater fabric sofa (Household contents): Material €2,609.28, Labor €504.14, Disposal €662.38  ... €3,775.80
+  - Collection of hardcover printed volumes (Household contents): Replacement item value  ... €1,825.52
+  - Cotton duvet and pillowcase ensemble (Household contents): Material €281.57, Labor €121.65, Disposal €66.37  ... €469.59
+
+Subtotal: €8,232.73
+VAT 20%: €1,646.55
+Total: €9,879.28

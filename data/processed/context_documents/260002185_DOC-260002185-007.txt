@@ -1,0 +1,17 @@
+Invoice No. F260002185
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - East-facing Living Room Plastered Wall Surface (House): Material €3,287.14, Labor €6,064.57, Disposal €648.29  ... €10,000.00
+  - Over Suspended Gypsum Board Ceiling Panels (House): Replacement item value  ... €1,500.00
+  - Engineered Hardwood Flooring Strips - Southeast Quadrant (House): Material €1,943.57, Labor €5,254.02, Disposal €802.41  ... €8,000.00
+  - uPVC Double-Glazed Window Frame - West Elevation (House): Material €644.60, Labor €1,063.70, Disposal €291.70  ... €2,000.00
+  - Internal Solid Timber Door Architrave - Hallway Connection (House): Material €357.19, Labor €996.97, Disposal €145.84  ... €1,500.00
+
+Subtotal: €23,000.00
+VAT 20%: €4,600.00
+Total: €27,600.00

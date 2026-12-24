@@ -1,0 +1,18 @@
+Invoice No. F260002179
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Three-cushion linen-upholstered armchair (Household contents): Material €168.57, Labor €41.60, Disposal €39.83  ... €250.00
+  - Solid oak extendable dining table (Household contents): Material €1,874.49, Labor €460.59, Disposal €151.25  ... €2,486.33
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Decorative glazed ceramic floor vase (Household contents): Replacement item value  ... €8,783.78
+  - Heavy cotton blackout window curtains (Household contents): Material €254.76, Labor €54.17, Disposal €41.07  ... €350.00
+  - Brass-framed glass display cabinet (Household contents): Material €69.37, Labor €12.21, Disposal €18.42  ... €100.00
+
+Subtotal: €12,320.11
+VAT 20%: €2,464.02
+Total: €14,784.13

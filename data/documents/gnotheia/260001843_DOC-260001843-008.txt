@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-43
+- Policy ID: PZ-PBI-500000044
+- Claim ID: 260001843
+- Date of loss: 2026-07-11
+- Date reported: 2026-07-11
+- Risk: Overvoltage
+- Cause of loss: Power surge destroyed household appliances with electronic components
+- Loss summary: Damage to Flat
+- Damage description: Power surge destroyed household appliances with electronic components
+- Contact address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+- Contact phone: SYN-Phone+884 46 000046
+- Contact IBAN: VLT00 0000 0000 0000 0000 47
+Damaged items
+- Main Electrical Distribution Board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Kitchen Work Surface Wall Outlet Cluster (Flat / Overvoltage): REPAIR  Estimated cost: €70
+- Bathroom Ceiling Lighting Wiring Junction Box (Flat / Overvoltage): REPAIR  Estimated cost: €500
+- Living Room Floor Conduit Wiring Segment (Flat / Overvoltage): REPAIR  Estimated cost: €700
+- Hallway Double-Gang Socket Panel (Flat / Overvoltage): REPAIR  Estimated cost: €80
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am submitting this claim regarding policy PZ-PBI-500000044 and claim reference 260001843 for severe damage sustained by my Flat located at 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country. On the evening of July 11, 2026, the area was struck by a severe summer thunderstorm with intense lightning activity that directly impacted the local utility power lines. This weather event triggered a critical grid malfunction that drove a destructive high-voltage power surge into the fixed electrical infrastructure of my residence. The surge completely overwhelmed the property’s electrical safeguards, causing widespread destruction to the building’s wiring and electrical components throughout the Flat.
+The damage is strictly structural and confined to the Flat’s internal electrical systems. In the utility cupboard near the entrance hall, the Main Electrical Distribution Board was short-circuited and destroyed; the internal fuse links are blown, and the contact terminals exhibit significant charring consistent with a high-voltage transient event. In the kitchen, the wall outlet cluster situated beneath the countertop is heavily damaged, with warped plastic housing and internal brass contacts fused together by the back-fed surge current. The bathroom’s ceiling lighting wiring junction box, accessed through the suspended ceiling panel, shows melted cable insulation with exposed, scorched copper conductors from thermal shock. Furthermore, in the living room, the floor conduit wiring segment running beneath the floorboards adjacent to the window wall is fried, with its outer sheathing cracked and degraded from heat exposure. Finally, the double-gang socket panel mounted on the upper hallway wall displays burn marks, a discolored faceplate, and corroded terminal screws resulting from arcing heat.
+Upon discovering the incident, I immediately disconnected the affected equipment from the power source and arranged for a professional assessment by a licensed building electrician, who confirmed the overvoltage origin. I declare that the Flat is owned by me and used primarily for residential purposes, with no material increases in risk, change of property use, or periods of long-term unoccupancy. Immediate mitigating actions were taken to prevent further damage. I authorize full inspection of the premises and have preserved the damaged items along with photographic evidence, ensuring no permanent repairs have been made yet. This claim involves no intentional damage, maintenance failures, or common building areas. For processing, my contact phone is SYN-Phone+884 46 000046 and my IBAN is VLT00 0000 0000 0000 0000 47.

@@ -1,0 +1,17 @@
+Invoice No. F260001272
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Three-seater upholstered fabric sofa (Household contents): Material €1,665.98, Labor €606.78, Disposal €401.15  ... €2,673.91
+  - Solid wood rectangular dining table (Household contents): Replacement item value  ... €2,894.00
+  - Heavy cotton woven bedspread (Household contents): Replacement item value  ... €581.50
+  - Tempered glass coffee table (Household contents): Replacement item value  ... €100.00
+  - Large wicker storage chest (Household contents): Material €1,279.40, Labor €571.94, Disposal €99.23  ... €1,950.57
+
+Subtotal: €8,199.98
+VAT 20%: €1,640.00
+Total: €9,839.98

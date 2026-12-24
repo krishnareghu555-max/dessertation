@@ -1,0 +1,16 @@
+Invoice No. F260001740
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - White cotton terry cloth bath towel (Household contents): Replacement item value  ... €100.00
+  - Grey woven seagrass bath mat (Household contents): Material €58.02, Labor €12.13, Disposal €7.52  ... €77.67
+  - Natural rattan storage basket (Household contents): Material €143.85, Labor €32.19, Disposal €23.96  ... €200.00
+  - Set of three beige linen hand towels (Household contents): Material €73.55, Labor €19.14, Disposal €7.31  ... €100.00
+
+Subtotal: €477.67
+VAT 20%: €95.53
+Total: €573.20

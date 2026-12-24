@@ -1,0 +1,17 @@
+Invoice No. F260002564
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Teak wood outdoor dining table (Household contents): Replacement item value  ... €2,941.60
+  - Rattan wicker garden chair set (Household contents): Material €525.99, Labor €206.51, Disposal €34.43  ... €766.93
+  - Wooden garden storage bench (Household contents): Material €1,339.41, Labor €197.09, Disposal €89.95  ... €1,626.45
+  - Ceramic decorative urns (Household contents): Replacement item value  ... €6,388.85
+  - Synthetic resin sun lounger (Household contents): Material €1,571.56, Labor €205.88, Disposal €126.68  ... €1,904.12
+
+Subtotal: €13,627.95
+VAT 20%: €2,725.59
+Total: €16,353.54

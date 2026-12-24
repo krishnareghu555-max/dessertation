@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001631
+Assessor: SYN-Inspector-96919
+Address: 16 SYN-Street-96919, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 18 096918
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Household contents in Master Bedroom (Household contents): Repair: materials €1,634.09, labor €343.96, disposal €116.92  --> €2,094.97
+  * Household contents in Hallway Area (Household contents): Repair: materials €321.85, labor €79.38, disposal €13.46  --> €414.69
+  * Household contents in Dining Space (Household contents): Repair: materials €1,277.76, labor €564.93, disposal €124.85  --> €1,967.54
+
+Assessed total: €4,477.20
+VAT 20%: €895.44
+Total assessed: €5,372.64

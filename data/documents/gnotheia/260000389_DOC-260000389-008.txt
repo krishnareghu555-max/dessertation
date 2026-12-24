@@ -1,0 +1,17 @@
+Invoice No. F260000389
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Aluminum-framed double-glazed ground-floor window (House): Replacement item value  ... €2,000.00
+  - Interior solid-core wooden hallway door (House): Replacement item value  ... €1,500.00
+  - Recessed built-in wall safe cabinet enclosure (House): Replacement item value  ... €10,000.00
+  - Finished plaster wall surface surrounding safe installation (House): Replacement item value  ... €8,000.00
+  - Engineered wood flooring planks (House): Replacement item value  ... €8,000.00
+
+Subtotal: €29,500.00
+VAT 20%: €5,900.00
+Total: €35,400.00

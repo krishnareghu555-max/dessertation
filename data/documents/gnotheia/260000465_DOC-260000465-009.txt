@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Document Reference: NHMI-2026-0711-CONV-KRP72-001
+Date of Issue: 2026-07-11
+Classification: PUBLIC TECHNICAL RECORD
+SUBJECT: SEVERE CONVECTIVE STORM EVENT – KRP-72 ADMINISTRATIVE ZONE
+REFERENCE COORDINATES: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+1. EVENT IDENTIFICATION AND TEMPORAL PARAMETERS
+This report documents the atmospheric and hydrological conditions recorded by the National Hydrometeorological Institute (NHMI) monitoring network on July 11, 2026. The event in question is classified as a Severe Mesoscale Convective System (MCS) impacting the KRP-72 region. Primary observational data corresponds to the timeframe between 13:15 and 16:45 local standard time (LST). The reference location for this technical assessment is the grid sector encompassing 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country.
+2. SYNOPTIC METEOROLOGICAL CONTEXT
+Prior to the event onset, synoptic analysis indicated a strong mid-level trough moving eastward across SYN-Country, interacting with a warm, moist air mass advected from the southern low-pressure systems. Atmospheric instability parameters were elevated throughout the afternoon. Surface-based Convective Available Potential Energy (CAPE) values exceeded 2,800 J/kg at 14:00 LST, indicating a high potential for vigorous vertical development of cumulonimbus clouds. Vertical wind shear between 0-6 km altitude was measured at 25 m/s, providing the necessary environmental support for organized convective cells capable of producing damaging wind fields and heavy precipitation.
+3. IN-SITU MEASUREMENT DATA
+Primary meteorological data was collected via the automated surface observing station designated SYN-CITY-08-MAIN (Station ID: 884-008-01), located approximately 1.2 kilometers from the reference coordinates. Secondary validation data was provided by the KRP-72-NORTH monitoring node (Station ID: 884-072-03).
+Wind Parameters:
+Between 14:20 and 15:10 LST, sustained wind speeds increased rapidly from 15 km/h to 58 km/h. The peak gust velocity was recorded at 94 km/h at 14:42 LST, originating from a south-westerly direction before shifting abruptly to west-north-west. This wind regime exceeds the NHMI threshold for "Severe Wind Event" classification. Such gust velocities are technically consistent with the mechanical stress required to compromise mature vegetation and overhead utility infrastructure.
+Precipitation and Hydrological Metrics:
+The event produced intense convective rainfall. The hourly accumulation between 14:00 and 15:00 LST reached 48.6 mm. The maximum intensity spike was recorded at 62.4 mm/hr at 14:35 LST. Total event precipitation at the reference station was 71.2 mm. Soil moisture sensors indicated pre-event saturation levels at 82% of field capacity, significantly increasing surface runoff potential. While localized ponding was observed in low-lying topographical depressions, no riverine flooding or groundwater inundation events were recorded in the immediate vicinity.
+Lightning Activity:
+The NHMI Lightning Detection Network (LDN) registered 184 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reference coordinates during the event window. The peak discharge density occurred between 14:30 and 15:00 LST. Multiple strikes were recorded within 300 meters of the reference street grid. The high frequency of CG discharges correlates with the potential for induced electromagnetic transients in localized electrical distribution networks.
+Atmospheric Pressure and Temperature:
+A rapid pressure fall was recorded preceding the storm front, dropping from 1011 hPa to 996 hPa over a 45-minute period. Ambient temperature decreased sharply from 29.4°C to 21.1°C due to the downdraft associated with the convective core.
+4. RADAR AND REMOTE SENSING ANALYSIS
+NHMI X-band and C-band radar composites confirmed the presence of a supercellular structure moving at approximately 35 km/h towards the northeast. Maximum reflectivity values (Zmax) reached 68 dBZ over the KRP-72 zone, indicative of large hail potential and extremely heavy precipitation cores. Doppler velocity data confirmed a strong rear-inflow notch, consistent with the damaging wind gusts recorded at surface stations.
+5. SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT
+Based on the integrated data from surface stations, lightning networks, and radar systems, the NHMI applies the following technical classifications to the July 11, 2026 event:
+- Wind Hazard: Category 3 (Destructive Potential) – Sustained winds >50 km/h with gusts >80 km/h.
+- Precipitation Hazard: Category 2 (High Intensity) – Hourly rates exceeding 40 mm.
+- Electrical Hazard: High Density Lightning Event – >100 CG strikes per 10 km².
+- Overall Event Rating: SEVERE CONVECTIVE STORM (Red Alert Level).
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on July 11, 2026, a severe convective storm event occurred at the referenced coordinates. The recorded meteorological parameters—specifically peak wind gusts of 94 km/h, intense convective rainfall, and high-density lightning activity—substantiate environmental conditions capable of causing significant structural stress, vegetation failure, and utility infrastructure disruption. This report serves as the official technical record of atmospheric conditions for the specified date, location, and timeframe.
+Authorized by:
+Dr. M. Novák
+Chief Meteorologist, Convective Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 100 000000
+Official Seal: NHMI-TECH-2026-V

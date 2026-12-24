@@ -1,0 +1,15 @@
+Invoice No. F260002973
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Interior upholstery assemblies (Household contents): Material €1,358.85, Labor €399.55, Disposal €93.72  ... €1,852.12
+  - Woven textile floor coverings (Household contents): Replacement item value  ... €1,811.42
+  - Folded linen storage sets (Household contents): Material €702.89, Labor €153.06, Disposal €44.57  ... €900.52
+
+Subtotal: €4,564.06
+VAT 20%: €912.81
+Total: €5,476.87

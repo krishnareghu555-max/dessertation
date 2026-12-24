@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-24 SYN-Family-24
+- Policy ID: PZ-PHI-000000025
+- Claim ID: 260000524
+- Date of loss: 2026-08-31
+- Date reported: 2026-09-02
+- Risk: Groundwater
+- Cause of loss: Groundwater rose through the floor slab
+- Loss summary: Damage to Household contents
+- Damage description: Groundwater rose through the floor slab
+- Contact address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+- Contact phone: SYN-Phone+884 27 000027
+- Contact IBAN: VLT00 0000 0000 0000 0000 28
+Damaged items
+- Hand-woven wool area rug (Household contents / Groundwater): REPAIR  Estimated cost: €400
+- Solid oak dining chair set (Household contents / Groundwater): REPAIR  Estimated cost: €800
+- Cotton sateen bedding ensemble (Household contents / Groundwater): REPLACEMENT  Estimated cost: €1800
+- Leather-bound hardcover book collection (Household contents / Groundwater): REPAIR  Estimated cost: €120
+- Ceramic decorative vase set (Household contents / Groundwater): REPAIR  Estimated cost: €505
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+Incident: I, SYN-Given-24 SYN-Family-24, report that on August 31, 2026, groundwater rose through the floor slab at my residence, 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country, causing damage to household contents under policy PZ-PHI-000000025.
+Mitigation: I took immediate action by removing standing water and airing out the affected rooms.
+Declarations: I confirm the damaged household contents are owned by me for private residential use. There were no material increases in risk, changes in property use, or long-term unoccupancy. I allow inspection and have preserved the damaged items and photos.

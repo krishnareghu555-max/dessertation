@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000823
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * LG OLED55C3 55-inch 4K Smart TV (Electronic devices): Replacement item value  --> €1,905.38
+  * Apple MacBook Pro 14-inch M3 Pro (Electronic devices): Repair: materials €1,297.76, labor €294.15, disposal €162.31  --> €1,754.22
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * TP-Link Archer AXE75 Wi-Fi 6E Router (Electronic devices): Replacement item value  --> €473.18
+  * Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Repair: materials €445.97, labor €92.07, disposal €0.00  --> €538.04
+  * home entertainment and computing (Household contents): Repair: materials €1,296.43, labor €584.01, disposal €43.64  --> €1,924.08
+
+Assessed total: €7,353.08
+VAT 20%: €1,470.62
+Total assessed: €8,823.70

@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-07-04
+REFERENCE: NHMI/WEA/2026/0704/SYN02/04
+SUBJECT: Atmospheric Conditions Assessment — Severe Convective Storm Event
+MONITORING LOCATION: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+PRIMARY SYNOPSIS STATION: NHMI-SYN-02-42 (Regional Mesonet Node)
+EXECUTIVE SUMMARY:
+On the date specified, the National Hydrometeorological Institute’s regional synoptic network recorded a rapidly intensifying mesoscale convective system affecting the designated coordinates. The event was characterized by extreme atmospheric instability, high convective available potential energy (CAPE), and strong vertical wind shear, resulting in a severe localized convective storm. All recorded parameters exceed standard climatological baselines for the reporting period.
+DETAILED METEOROLOGICAL PARAMETERS:
+- EVENT DURATION: 14:15 – 17:45 Local Standard Time
+- TOTAL ACCUMULATED PRECIPITATION: 68.4 mm
+- PEAK ONE-HOUR RAINFALL INTENSITY: 52.1 mm/hr
+- PEAK FIVE-MINUTE RAINFALL RATE: 14.8 mm
+- PEAK GUST WIND SPEED: 26.4 m/s (95.0 km/h)
+- SUSTAINED WIND SPEED: 18.2 m/s
+- ATMOSPHERIC PRESSURE MINIMUM: 998.4 hPa (drop of 5.8 hPa over 60 minutes)
+- LIGHTNING ACTIVITY DENSITY: 22.6 cloud-to-ground strikes per km² per hour
+- RADAR REFLECTIVITY PEAK (Zmax): 68 dBZ
+- THERMODYNAMIC INDICES: CAPE 2,450 J/kg; Lifted Index -9.2; K-Index 34.5
+TECHNICAL ASSESSMENT:
+The atmospheric profile prior to the event indicated a highly unstable airmass with significant moisture advection in the lower troposphere. Vertical wind shear values exceeded 25 knots between the surface and 6 kilometers altitude, supporting the organization of deep convective cells. The rapid pressure fall and peak reflectivity values are consistent with strong updraft dynamics and efficient hydrometeor production. The recorded precipitation intensity represents a statistically significant anomaly, corresponding to a recurrence interval exceeding a ten-year return period for localized convective events in this geographic sector.
+SEVERITY CLASSIFICATION:
+Based on the integrated parameters of rainfall intensity, wind gust velocity, and thermodynamic instability, this event is officially classified by the NHMI as a SEVERE LOCALIZED CONVECTIVE STORM (SLCS-3). The meteorological conditions confirm a high-energy atmospheric disturbance capable of generating substantial terrestrial hydrological responses consistent with the observed precipitation volume and wind loading.
+CERTIFICATION:
+This document serves as the official technical record of atmospheric conditions for the specified location and time. All data has been validated against primary synoptic instrumentation and regional radar networks. This report is limited strictly to meteorological and hydrological observations.
+AUTHORIZED SIGNATORY:
+Dr. E. V. Kolar
+Chief Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

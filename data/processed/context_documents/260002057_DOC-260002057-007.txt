@@ -1,0 +1,17 @@
+Invoice No. F260002057
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €1,706.18, Labor €368.68, Disposal €448.92  ... €2,523.78
+  - Upholstered linen wingback armchair (Household contents): Replacement item value  ... €1,944.70
+  - Heavyweight cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Set of hand-painted ceramic display vases (Household contents): Replacement item value  ... €9,330.51
+  - Thick woven wool area rug (Household contents): Material €247.94, Labor €48.94, Disposal €53.12  ... €350.00
+
+Subtotal: €14,498.99
+VAT 20%: €2,899.80
+Total: €17,398.79

@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-14-LGT-09
+DATE OF ISSUE: 2026-07-14
+SUBJECT: Meteorological Conditions Assessment – Convective Thunderstorm Event
+LOCATION OF INTEREST: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+1. EVENT OVERVIEW
+On 14 July 2026, during the late afternoon period (15:00–18:00 local time), the regional synoptic network recorded a severe localized convective thunderstorm system affecting the KRP-09 administrative zone. The primary meteorological hazard associated with this event was intense electrical activity, characterized by a high frequency of cloud-to-ground (CG) lightning discharges. The National Hydrometeorological Institute confirms that atmospheric conditions during this window were consistent with a high-risk electrical hazard zone.
+2. PRIMARY STATION MEASUREMENTS
+Data extracted from the nearest calibrated monitoring station (Station ID: SYN-STN-009, Elevation: 245m ASL) during the peak intensity window (16:15–16:45):
+- Ambient Temperature: 32.4 °C (elevated midsummer baseline)
+- Relative Humidity: 68%
+- Wind Gusts: Peak velocity of 58 km/h from the southwest quadrant
+- Precipitation Accumulation: 18.2 mm over a 30-minute interval
+- Lightning Activity: 42 confirmed cloud-to-ground strikes recorded within a 5km radius
+- Atmospheric Pressure: 1008 hPa (notable falling trend observed 2 hours pre-onset)
+3. ATMOSPHERIC ANALYSIS
+Thermodynamic profiling indicates the event was driven by elevated convective available potential energy (CAPE > 2,500 J/kg) combined with strong low-level moisture convergence. Radar reflectivity data showed rapid vertical development of cumulonimbus towers exceeding 10,000 meters, creating significant charge separation within the mature storm cell. The resulting electrical discharge pattern exhibited high spatial density, confirming a direct strike risk environment. No tornado signatures or significant hydrological flooding thresholds were detected; the event was classified strictly as a severe convective electrical hazard.
+4. SEVERITY CLASSIFICATION
+Based on the National Storm Severity Index (NSSI), this event is officially classified as follows:
+- Lightning Hazard: SEVERE (Class 3)
+- Convective Intensity: HIGH
+- Wind Hazard: MODERATE
+5. OFFICIAL CONCLUSION
+The National Hydrometeorological Institute verifies that the meteorological parameters recorded on 14 July 2026 support the occurrence of a severe convective thunderstorm with frequent cloud-to-ground lightning discharges in the vicinity of the specified coordinates. The documented atmospheric instability and electrical activity are consistent with the conditions required for direct lightning impact events. This report serves as an official technical verification of the weather data for the stated date and location.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Meteorologist-09
+Senior Atmospheric Physicist
+National Hydrometeorological Institute
+Contact: SYN-Phone+884 09 11223344

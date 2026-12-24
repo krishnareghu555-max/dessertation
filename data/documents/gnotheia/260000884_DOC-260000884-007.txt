@@ -1,0 +1,17 @@
+Invoice No. F260000884
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - 4-seater upholstered fabric sectional sofa (Household contents): Material €2,679.31, Labor €777.18, Disposal €428.37  ... €3,884.86
+  - Wool area rug measuring 8x10 feet (Household contents): Replacement item value  ... €150.00
+  - Wooden freestanding bookshelf unit (Household contents): Material €977.56, Labor €332.98, Disposal €142.01  ... €1,452.55
+  - Cotton blend bedding set (Household contents): Material €351.14, Labor €118.54, Disposal €69.79  ... €539.47
+  - Leather recliner chair (Household contents): Material €1,240.31, Labor €473.97, Disposal €268.25  ... €1,982.53
+
+Subtotal: €8,009.41
+VAT 20%: €1,601.88
+Total: €9,611.29

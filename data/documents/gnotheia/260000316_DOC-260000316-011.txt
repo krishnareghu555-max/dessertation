@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000316
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Fixed-frame uPVC window glazing unit (House): Replacement item value  --> €1,900.00
+  * Side-lit entrance door insulated glass panel (House): Repair: materials €386.08, labor €763.11, disposal €170.81  --> €1,320.00
+  * Casement window outer pane (House): Repair: materials €530.71, labor €959.69, disposal €209.60  --> €1,700.00
+  * Rear elevation tempered glass window (House): Replacement item value  --> €1,720.00
+  * Roof-mounted glazed ventilation unit (House): Repair: materials €2,019.36, labor €3,111.35, disposal €610.62  --> €5,741.33
+
+Assessed total: €12,381.33
+VAT 20%: €2,476.27
+Total assessed: €14,857.60

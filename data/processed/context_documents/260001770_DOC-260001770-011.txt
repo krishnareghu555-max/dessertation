@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001770
+Assessor: SYN-Inspector-92896
+Address: 988 SYN-Street-92896, SYN-City-06, KRP-68 01, SYN-Country
+Property Address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 95 092895
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Upper Brick Chimney Stack (House): Replacement item value  --> €7,760.00
+  * Clay Roof Tiles (North Ridge) (House): Repair: materials €5,332.17, labor €10,321.27, disposal €3,846.56  --> €19,500.00
+  * Spruce Attic Ceiling Joists (House): Repair: materials €2,504.84, labor €5,529.06, disposal €1,466.10  --> €9,500.00
+  * Plaster Partition Wall (East Attic) (House): Repair: materials €3,073.96, labor €5,608.75, disposal €517.29  --> €9,200.00
+  * Copper Chimney Flashing Seal (House): Replacement item value  --> €7,500.00
+
+Assessed total: €53,460.00
+VAT 20%: €10,692.00
+Total assessed: €64,152.00

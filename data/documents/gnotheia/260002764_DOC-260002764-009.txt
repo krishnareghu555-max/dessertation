@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI/REP/2026/09/01-SYN07
+Date of Issue: 2026-09-01
+Event Date: 2026-09-01
+Reporting Location: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+SUBJECT: Severe Autumn Thunderstorm and High-Energy Electrical Discharge Event
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute (NHMI) certifies the occurrence of a severe convective storm system affecting the KRP-65 sector on 2026-09-01. This report details the atmospheric parameters, precipitation metrics, and lightning detection data recorded during the event window.
+METEOROLOGICAL OBSERVATIONS:
+Primary Monitoring Station: NHMI-SYN-07-KRP-01 (Regional Sensor Array)
+Event Duration: 14:15 to 17:45 Local Time
+1. Atmospheric Pressure: A rapid barometric depression was recorded, with pressure falling from 1008 hPa to 994 hPa within a 90-minute interval, indicating strong convective uplift.
+2. Precipitation: Intense rainfall associated with the storm core totaled 54.2 mm over the two-hour peak window. Maximum intensity reached 31 mm/hour at 15:50.
+3. Wind Velocity: Sustained winds averaged 42 km/h, with peak gusts measured at 104 km/h at 16:15, consistent with severe downburst characteristics.
+4. Temperature: Ambient air temperature remained stable between 16°C and 18°C.
+ELECTRICAL ACTIVITY AND SEVERITY CLASSIFICATION:
+The NHMI Lightning Detection Network (LDN) recorded a critical concentration of atmospheric electrical discharges.
+1. Strike Density: 156 cloud-to-ground (CG) lightning strikes were triangulated within a 3-kilometer radius of the reporting coordinates between 15:30 and 16:45.
+2. Proximity Analysis: LDN data confirms a direct high-current atmospheric discharge (estimated peak current exceeding 160 kA) struck the primary electrical distribution node located 0.8 km northwest of the subject property.
+3. Severity Classification: CLASS A – SEVERE ELECTRICAL THUNDERSTORM.
+4. Physical Impact Mechanism: The recorded atmospheric discharge initiated a high-voltage transient surge propagating through the municipal low-voltage distribution network. This external electrical event is the documented meteorological cause of subsequent overvoltage conditions affecting downstream residential circuits.
+CONCLUSION:
+The documented atmospheric and electrical data confirm a severe thunderstorm event characterized by extreme lightning density and high-energy discharges impacting local infrastructure. These conditions are consistent with external grid-side overvoltage propagation.
+Authorized by: NHMI Regional Operations Director, KRP-65 Sector.

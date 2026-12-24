@@ -1,0 +1,16 @@
+Invoice No. F260002886
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Primary Electrical Distribution Board (House): Replacement item value  ... €1,500.00
+  - Fixed Copper Supply Cable Run (House): Material €2,446.94, Labor €4,919.06, Disposal €634.00  ... €8,000.00
+  - Built-in Wall Socket Assemblies (House): Material €32.25, Labor €51.15, Disposal €16.60  ... €100.00
+  - External Power Entry Conduit (House): Material €1,948.80, Labor €5,054.57, Disposal €996.63  ... €8,000.00
+
+Subtotal: €17,600.00
+VAT 20%: €3,520.00
+Total: €21,120.00

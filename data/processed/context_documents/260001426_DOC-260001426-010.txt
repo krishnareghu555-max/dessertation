@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001426
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Copper-insulated mains electrical supply cables (House): Repair: materials €2,654.48, labor €5,086.31, disposal €179.21  --> €7,920.00
+  * Fixed plastic electrical distribution board (House): Replacement item value  --> €1,425.00
+  * Gypsum plasterboard interior wall lining (House): Repair: materials €2,203.14, labor €5,135.37, disposal €1,761.49  --> €9,100.00
+  * Hardwood floorboards (House): Repair: materials €2,478.67, labor €3,300.40, disposal €1,242.48  --> €7,021.55
+  * Ceiling-mounted light fixture housing (House): Repair: materials €1,803.04, labor €6,069.30, disposal €1,627.66  --> €9,500.00
+
+Assessed total: €34,966.55
+VAT 20%: €6,993.31
+Total assessed: €41,959.86

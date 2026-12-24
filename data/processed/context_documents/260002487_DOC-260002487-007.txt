@@ -1,0 +1,18 @@
+Invoice No. F260002487
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining chair (Household contents): Material €457.67, Labor €179.85, Disposal €93.22  ... €730.74
+  - Fabric-upholstered armchair (Household contents): Material €1,187.82, Labor €424.49, Disposal €210.47  ... €1,822.78
+  - Glass-topped wooden coffee table (Household contents): Replacement item value  ... €100.00
+  - Cardboard archival document box (Household contents): Replacement item value  ... €150.00
+  - Ceramic decorative vase set (Household contents): Material €620.24, Labor €248.39, Disposal €43.56  ... €912.19
+
+Subtotal: €4,065.71
+VAT 20%: €813.14
+Total: €4,878.85

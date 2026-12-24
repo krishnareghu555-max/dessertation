@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001223
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-07-28
+
+Damage assessment:
+  * Tempered Glass Exterior Skylight Pane (House): Replacement item value  --> €7,440.00
+  * Aluminum Skylight Window Frame (House): Repair: materials €401.92, labor €990.68, disposal €507.40  --> €1,900.00
+  * Suspended Plasterboard Ceiling Panels (House): Repair: materials €297.60, labor €835.05, disposal €292.35  --> €1,425.00
+  * Internal Wall Surface Finishes (House): Repair: materials €2,838.13, labor €4,416.43, disposal €2,245.44  --> €9,500.00
+
+Assessed total: €20,265.00
+VAT 20%: €4,053.00
+Total assessed: €24,318.00

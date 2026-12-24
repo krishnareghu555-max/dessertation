@@ -1,0 +1,17 @@
+Invoice No. F260000703
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - LG OLED55C2LA 55-inch 4K Smart TV (Electronic devices): Replacement item value  ... €1,709.28
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  ... €699.48
+  - Apple MacBook Air M2 Laptop (Electronic devices): Material €647.42, Labor €135.34, Disposal €39.39  ... €822.15
+  - Samsung Galaxy S23 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,459.55
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €585.83, Labor €38.49, Disposal €48.58  ... €672.90
+
+Subtotal: €5,363.36
+VAT 20%: €1,072.67
+Total: €6,436.03

@@ -1,0 +1,17 @@
+Invoice No. F260001540
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Primary roof truss assembly (spruce wood) (House): Material €6,857.23, Labor €10,309.70, Disposal €2,833.07  ... €20,000.00
+  - Gypsum plasterboard ceiling lining (House): Material €2,923.16, Labor €4,817.67, Disposal €2,259.17  ... €10,000.00
+  - Internal load-bearing masonry partition (House): Material €1,449.16, Labor €3,220.87, Disposal €1,033.49  ... €5,703.52
+  - Solid oak interior door casing (House): Replacement item value  ... €1,500.00
+  - Built-in copper waste pipe run (House): Material €114.92, Labor €214.87, Disposal €70.21  ... €400.00
+
+Subtotal: €37,603.52
+VAT 20%: €7,520.70
+Total: €45,124.22

@@ -1,0 +1,38 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-24 SYN-Family-50
+- Policy ID: PZ-PHI-000000051
+- Claim ID: 260000750
+- Date of loss: 2026-08-18
+- Date reported: 2026-08-19
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+- Contact phone: SYN-Phone+884 53 000053
+- Contact IBAN: VLT00 0000 0000 0000 0000 54
+Damaged items
+- LG OLED55C3 55-inch Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- TP-Link Deco XE75 Mesh WiFi System (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €350
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPAIR  Estimated cost: €850
+- Apple MacBook Air M3 Laptop Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Sony WH-1000XM5 Wireless Noise-Canceling Headphones (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €170
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Incident Overview
+I, SYN-Given-24 SYN-Family-50, holding policy PZ-PHI-000000051 (coverage period January 1, 2026 to December 31, 2026), am submitting this claim for loss ID 260000750 regarding damage sustained at my residence on August 18, 2026. On that Tuesday, during the late afternoon transitioning into early evening, our area was struck by a severe summer thunderstorm characterized by intense localized lightning and heavy rainfall. A direct lightning strike occurred approximately two hundred meters from my home, which triggered a catastrophic voltage surge through the local utility grid. This external grid malfunction propagated through the property’s electrical wiring. The primary electrical impact was that Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor. This initial destruction created a backfeed current and high-voltage spike that traveled through the home’s circuits, physically destroying multiple connected electronic devices across several rooms.
+Description of Damaged Property
+The surge immediately affected equipment throughout the house. In the living room entertainment center, my LG OLED55C3 55-inch Smart Television suffered total hardware failure; the main power supply and T-Con boards fused completely, leaving visible charring on the rear input ports. Also in the living room, stored on a bookshelf, my Sony WH-1000XM5 Wireless Noise-Canceling Headphones were destroyed when their charging cradle PCB melted and sent a destructive surge directly into the headset’s internal audio and Bluetooth modules. Moving to the master bedroom, the TP-Link Deco XE75 Mesh WiFi System short-circuited instantly, with its internal motherboard and HDMI output circuitry rendered non-functional by the grid malfunction. In the kitchen, my Samsung Galaxy S24 Ultra Smartphone was resting on the island countertop connected to a wall charger; the surge fried the battery management IC and logic board, causing the lithium-ion cell to swell. Finally, in the home office, my Apple MacBook Air M3 Laptop positioned on the desk experienced vaporized motherboard trace lines and a disabled SSD controller due to the overvoltage transmitted through its USB-C power adapter. All damage represents pure hardware destruction with no gradual wear or software issues.
+Mitigation and Verification
+Upon noticing the equipment failures, I took immediate mitigating action by disconnecting all affected devices from the power supply to prevent further escalation. I subsequently arranged for a professional assessment by a licensed independent electrician. The inspector confirmed the distribution board damage was caused by external grid surge propagation, explicitly ruling out internal gradual degradation, animal intrusion, or other causes.
+Declarations
+I hereby confirm the following regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.
+My contact details for this claim are: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country; phone SYN-Phone+884 53 000053; and bank account VLT00 0000 0000 0000 0000 54.

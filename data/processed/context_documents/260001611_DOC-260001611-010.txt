@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001611
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * 600x600mm gypsum-fiber cassette ceiling panel (Flat): Repair: materials €346.98, labor €758.02, disposal €295.00  --> €1,400.00
+  * galvanized steel T-bar ceiling grid section (Flat): Repair: materials €1,750.71, labor €3,117.05, disposal €472.24  --> €5,340.00
+  * mineral wool acoustic cassette ceiling insert (Flat): Replacement item value  --> €5,340.00
+  * aluminum perimeter cornice for cassette ceiling (Flat): Repair: materials €1,331.79, labor €2,398.79, disposal €1,369.42  --> €5,100.00
+
+Assessed total: €17,180.00
+VAT 20%: €3,436.00
+Total assessed: €20,616.00

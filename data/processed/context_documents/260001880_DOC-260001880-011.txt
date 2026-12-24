@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001880
+Assessor: SYN-Inspector-11490
+Address: 501 SYN-Street-11490, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 89 011489
+Calculation Date: 2026-03-11
+
+Damage assessment:
+  * Primary Timber Roof Truss System (Outbuilding): Replacement item value  --> €6,880.00
+  * North-Facing Brick Load-Bearing Wall (Outbuilding): Repair: materials €1,200.72, labor €2,297.07, disposal €462.21  --> €3,960.00
+  * Corrugated l Roof Cladding (Outbuilding): Replacement item value  --> €7,500.00
+  * Internal Gypsum Board Partition Wall (Outbuilding): Repair: materials €956.88, labor €1,630.85, disposal €337.94  --> €2,925.67
+
+Assessed total: €21,265.67
+VAT 20%: €4,253.13
+Total assessed: €25,518.80

@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0714-SYN03
+REPORT DATE: 2026-07-14
+GEOGRAPHIC FOCUS:
+103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with High-Frequency Cloud-to-Ground Lightning Activity
+TEMPORAL SCOPE:
+Evening hours, 18:15 – 21:45 Local Standard Time (LST), 2026-07-14
+METEOROLOGICAL OBSERVATIONS:
+Data compiled from primary regional monitoring station SYN-MET-03-L and adjacent lightning detection networks.
+PRECIPITATION:
+Peak rainfall intensity recorded at 48.2 mm/hour at 19:42 LST. Cumulative event precipitation totaled 34.5 mm. Rainfall distribution was highly localized, consistent with mature convective cells.
+WIND VELOCITY:
+Sustained wind speeds averaged 45 km/h. Maximum peak gust recorded at 92.4 km/h (direction 270°) at 19:55 LST, indicative of strong downdraft outflow associated with the convective core.
+ATMOSPHERIC PRESSURE:
+Rapid barometric fall observed during storm development. Minimum pressure recorded at 991.8 hPa at 19:30 LST, confirming intense convective updraft and unstable atmospheric stratification.
+LIGHTNING ACTIVITY:
+High-density discharge cluster detected via ground-based interferometry. Strike density exceeded 18 events/km² within a 12-minute window centered at 19:50 LST. Multiple direct and near-miss cloud-to-ground (CG) discharges were logged within a 500-meter radius of the specified geographic coordinates.
+ELECTRIC FIELD GRADIENT:
+Pre-strike atmospheric potential gradient peaked at 12 kV/m. These conditions are consistent with high-magnitude transient electromagnetic induction.
+SEVERITY CLASSIFICATION:
+NHMI Convective Severity Index (NCSI): Category 4 – EXTREME ELECTRICAL HAZARD.
+TECHNICAL ASSESSMENT:
+Meteorological parameters confirm a localized severe thunderstorm outbreak characterized by intense electrostatic discharge activity. The proximity and frequency of cloud-to-ground lightning strikes generated sufficient electromagnetic induction and ground potential rise to cause transient voltage surges exceeding standard protective thresholds in adjacent low-voltage utility distribution networks. The recorded atmospheric conditions are physically consistent with the mechanism required for overvoltage propagation into grounded residential electrical systems during the specified temporal window.
+AUTHORIZED BY:
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI), SYN-Country

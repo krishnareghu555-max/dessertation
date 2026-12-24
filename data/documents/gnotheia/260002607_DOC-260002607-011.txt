@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002607
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * White ceramic dual-gang socket outlet assembly (Flat): Replacement item value  --> €79.20
+  * PVC-insulated copper conductor cable run (Flat): Repair: materials €1,812.24, labor €2,386.15, disposal €301.61  --> €4,500.00
+  * Painted drywall section surrounding junction box (Flat): Repair: materials €1,514.42, labor €2,895.59, disposal €289.99  --> €4,700.00
+  * Steel casing of main consumer unit (Flat): Repair: materials €434.48, labor €655.37, disposal €310.15  --> €1,400.00
+  * Fixed aluminum electrical trunking (Flat): Repair: materials €1,145.98, labor €2,687.95, disposal €262.18  --> €4,096.11
+
+Assessed total: €14,775.31
+VAT 20%: €2,955.06
+Total assessed: €17,730.37

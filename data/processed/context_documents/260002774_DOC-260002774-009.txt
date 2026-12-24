@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT — LOCALIZED HAIL AND THUNDERSTORM
+REPORT REFERENCE: NHMI-SYN-007-HAIL-2026-08-05
+MONITORING STATION ID: OBS-SYN-07-A
+REPORT DATE: 05 August 2026
+LOCATION: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+EVENT PERIOD: 13:15 – 14:45 Local Time
+SEVERITY CLASSIFICATION: Severe Localized Convective Storm (SLCS) — Macro-Hail Event (Class III)
+METEOROLOGICAL SUMMARY:
+On 05 August 2026, the National Hydrometeorological Institute (NHMI) recorded a high-intensity, rapidly developing convective system centered over the reporting coordinates. Thermodynamic profiling indicated a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg, with a low-level shear vector of 22 m/s, creating optimal conditions for organized supercell development and sustained hail growth.
+QUANTITATIVE MEASUREMENTS (STATION OBS-SYN-07-A):
+- Peak Precipitation Intensity: 54 mm/hour
+- 1-Hour Accumulated Rainfall: 41 mm
+- Maximum Hailstone Diameter: 52 mm (±2 mm)
+- Mean Hailstone Diameter: 38 mm
+- Peak Wind Gusts: 91 km/h (Direction: 245°)
+- Surface Pressure Minimum: 994.2 hPa (Rapid fall of 5.8 hPa in 20 minutes)
+- Lightning Strike Density: 187 cloud-to-ground events within a 2 km radius
+- Radar Reflectivity Peak: 74 dBZ
+HAIL FORMATION AND IMPACT ANALYSIS:
+Doppler radar and ground-based optical sensors confirmed strong updraft velocities exceeding 30 m/s within the precipitation core. These conditions sustained ice particle cycling, resulting in the formation of macro-hailstones with a terminal velocity estimated between 60–68 m/s. The hail core remained quasi-stationary over the reporting location for approximately 28 minutes.
+Kinetic energy calculations for a 52 mm hailstone (mass ~75 g) indicate an impact force exceeding 180 Joules. This energy threshold is scientifically consistent with the fracturing of brittle materials, deformation of soft textiles, and structural compromise of exposed objects at ground level and window-sill elevation. The vertical and near-vertical hail trajectory aligns with damage patterns observed on items positioned on open or partially open window apertures.
+HYDROLOGICAL AND SECONDARY RISK ASSESSMENT:
+Groundwater levels at monitoring well SYN-GW-07 showed no anomalous rise. Surface runoff was confined to localized drainage channels with no evidence of fluvial flooding or inundation. The damage mechanism is strictly attributable to direct hail impact and associated convective wind gusts.
+CONCLUSION:
+The recorded meteorological parameters confirm a severe, localized hail event. The intensity, duration, and physical characteristics of the precipitation are fully consistent with the reported damage mechanisms affecting household contents at the specified location.
+AUTHORIZED SIGNATURE:
+Dr. L. Kováč
+Senior Meteorologist, Regional Division SYN-07
+National Hydrometeorological Institute (NHMI), SYN-Country
+Contact: SYN-Phone+884 07 123456

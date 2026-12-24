@@ -1,0 +1,18 @@
+Invoice No. F260000903
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Solid wooden dining table with six chairs (Household contents): Material €1,775.11, Labor €527.83, Disposal €414.11  ... €2,717.05
+  - Wool-woven rectangular area rug (Household contents): Replacement item value  ... €350.00
+  - Fabric-upholstered armchair with wooden legs (Household contents): Material €1,339.51, Labor €422.76, Disposal €173.79  ... €1,936.06
+  - Set of ceramic decorative vases (Household contents): Material €1,566.42, Labor €437.93, Disposal €111.90  ... €2,116.25
+  - Cotton-thread bed sheet and pillowcase set (Household contents): Replacement item value  ... €200.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €552.41, Labor €1,156.66, Disposal €167.86  ... €1,876.93
+
+Subtotal: €9,196.29
+VAT 20%: €1,839.26
+Total: €11,035.55

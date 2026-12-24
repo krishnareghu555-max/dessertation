@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001843
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Replacement item value  --> €1,485.00
+  * Kitchen Work Surface Wall Outlet Cluster (Flat): Repair: materials €29.71, labor €45.58, disposal €9.71  --> €85.00
+  * Bathroom Ceiling Lighting Wiring Junction Box (Flat): Repair: materials €245.62, labor €372.03, disposal €62.35  --> €680.00
+  * Living Room Floor Conduit Wiring Segment (Flat): Repair: materials €161.17, labor €437.87, disposal €192.96  --> €792.00
+  * Hallway Double-Gang Socket Panel (Flat): Repair: materials €19.32, labor €43.76, disposal €6.52  --> €69.60
+
+Assessed total: €3,111.60
+VAT 20%: €622.32
+Total assessed: €3,733.92

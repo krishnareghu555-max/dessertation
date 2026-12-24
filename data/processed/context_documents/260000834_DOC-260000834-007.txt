@@ -1,0 +1,18 @@
+Invoice No. F260000834
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Large-format white ceramic floor tiles (Flat): Replacement item value  ... €8,000.00
+  - Plastered interior wall surfaces (Flat): Material €1,596.87, Labor €3,297.74, Disposal €1,105.39  ... €6,000.00
+  - Tempered glass shower screen panel (Flat): Replacement item value  ... €1,500.00
+  - Gypsum board suspended ceiling (Flat): Replacement item value  ... €6,000.00
+  - Solid wood internal door and frame (Flat): Replacement item value  ... €800.00
+  - Porcelain wall-hung washbasin fixture (Flat): Replacement item value  ... €6,000.00
+
+Subtotal: €28,300.00
+VAT 20%: €5,660.00
+Total: €33,960.00

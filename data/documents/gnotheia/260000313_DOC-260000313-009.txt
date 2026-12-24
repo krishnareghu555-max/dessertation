@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0105-SYN06
+Monitoring Station ID: SYN-WX-06-KRP08-AUTO
+Date of Issuance: 2026-01-05
+Event Date: 2026-01-05
+Geographic Location: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+SUBJECT: SEVERE WINTER STORM AND SNOW LOAD ACCUMULATION EVENT
+1. EXECUTIVE METEOROLOGICAL SUMMARY
+On 2026-01-05, the regional monitoring network recorded a severe winter storm affecting the specified geographic zone. The event was characterized by persistent, high-intensity wet snowfall under sustained sub-zero thermal conditions. Atmospheric analysis confirms the formation of a high-mass, high-density snowpack on horizontal surfaces, culminating in a gravitational dislodgement event. This report provides the technical meteorological parameters validating the environmental conditions present at the time of the incident.
+2. OBSERVED METEOROLOGICAL PARAMETERS
+Data collected from Station SYN-WX-06-KRP08-AUTO and validated via regional radar reflectivity indicate the following:
+Thermal Profile: Ambient air temperatures ranged from -8.0 degrees Celsius to -2.0 degrees Celsius throughout the 24-hour period. The precipitation phase occurred primarily between 11:00 and 16:00 local time, with surface temperatures hovering near the freezing threshold (-1.5 degrees Celsius to -0.5 degrees Celsius), facilitating the formation of wet, adhesive snow.
+Precipitation Intensity and Accumulation: Total liquid water equivalent (LWE) precipitation reached 58.4 millimeters over the 24-hour window. Peak precipitation intensity was recorded at 10.2 millimeters per hour between 13:15 and 14:45. This rate significantly exceeded the standard threshold for rapid roof load accumulation.
+Snowpack Characteristics: Due to near-freezing temperatures during the fall phase, the resulting snowpack exhibited high bulk density, measured at approximately 340 kilograms per cubic meter. The Liquid Water Content (LWC) of the snowpack was elevated at 19 percent, indicating a heavy, cohesive mass with high shear strength until gravitational limits were exceeded.
+Wind Conditions: Surface winds remained light to moderate, averaging 14 kilometers per hour with gusts up to 22 kilometers per hour. Wind shear was insufficient to cause aerodynamic uplift; the failure mechanism is strictly attributed to static dead load.
+Hydrological Status: Groundwater levels remained stable at baseline seasonal averages. No subsurface pressure anomalies or flooding events were detected. The event is classified as a surface accumulation and gravitational collapse phenomenon.
+3. SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the National Winter Storm Scale, this event is classified as Level 4: High-Impact Snow Accumulation. The rapid accumulation of dense, wet snow created a critical dead load on elevated structures. At approximately 14:30 local time, the combined weight of the snowpack and ice layers exceeded the frictional retention capacity of the roofing surfaces, resulting in a sudden structural release of mass.
+CONCLUSION
+The meteorological and hydrological data definitively confirm that the environmental conditions on 2026-01-05 were consistent with a severe winter storm capable of producing the observed snow load failure. The damage mechanism is fully attributable to the weight of accumulated snow and ice, with no contributing factors from groundwater rise or anomalous hydrological activity.
+Authorized by:
+Dr. V. Kovač
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

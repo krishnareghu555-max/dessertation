@@ -1,0 +1,17 @@
+Invoice No. F260002460
+Supplier: SYN-Contractor-2786
+Address: 788 SYN-Street-2786, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 002785
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Solid Teak Dining Table (Household contents): Material €1,663.06, Labor €698.47, Disposal €138.47  ... €2,500.00
+  - Hand-Woven Wool Area Rug (Household contents): Material €239.67, Labor €77.55, Disposal €32.78  ... €350.00
+  - Ceramic Display Cabinet (Household contents): Replacement item value  ... €1,917.42
+  - Velvet Upholstered Armchair Pair (Household contents): Material €1,125.60, Labor €520.56, Disposal €264.94  ... €1,911.10
+  - Enamel Cast Iron Cookware Set (Household contents): Material €182.03, Labor €42.97, Disposal €39.32  ... €264.32
+
+Subtotal: €6,942.84
+VAT 20%: €1,388.57
+Total: €8,331.41

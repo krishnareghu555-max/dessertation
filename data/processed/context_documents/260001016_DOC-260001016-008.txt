@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001016
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Grey linen three-seat sofa (Household contents): Repair: materials €2,644.04, labor €850.01, disposal €70.35  --> €3,564.40
+  * Solid oak double-door wardrobe (Household contents): Repair: materials €1,371.84, labor €588.48, disposal €272.73  --> €2,233.05
+  * High-pile wool hallway runner carpet (Household contents): Replacement item value  --> €2,968.44
+  * Extendable teak dining table with six chairs (Household contents): Repair: materials €1,441.71, labor €276.96, disposal €172.66  --> €1,891.33
+
+Assessed total: €10,657.22
+VAT 20%: €2,131.44
+Total assessed: €12,788.66

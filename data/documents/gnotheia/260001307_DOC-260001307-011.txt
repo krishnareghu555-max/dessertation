@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001307
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * ceramic mosaic floor tiling system (Flat): Repair: materials €1,728.86, labor €4,534.09, disposal €937.05  --> €7,200.00
+  * painted gypsum board partition wall (Flat): Repair: materials €1,643.88, labor €3,147.89, disposal €708.23  --> €5,500.00
+  * fixed frameless glass shower enclosure panel (Flat): Replacement item value  --> €1,400.00
+  * built-in vanity unit with integrated porcelain basin (Flat): Repair: materials €165.06, labor €281.52, disposal €103.42  --> €550.00
+  * ceiling plasterboard panel assembly (Flat): Repair: materials €449.02, labor €833.81, disposal €142.17  --> €1,425.00
+
+Assessed total: €16,075.00
+VAT 20%: €3,215.00
+Total assessed: €19,290.00

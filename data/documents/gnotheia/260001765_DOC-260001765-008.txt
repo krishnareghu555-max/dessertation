@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-65
+- Policy ID: PZ-PHI-000000066
+- Claim ID: 260001765
+- Date of loss: 2026-08-14
+- Date reported: 2026-08-15
+- Risk: Overvoltage
+- Cause of loss: Power surge from nearby lightning destroyed household appliances with electronic components
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Power surge from nearby lightning destroyed household appliances with electronic components
+- Contact address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+- Contact phone: SYN-Phone+884 68 000068
+- Contact IBAN: VLT00 0000 0000 0000 0000 69
+Damaged items
+- Samsung QN90B 65-inch Neo QLED 4K Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3500
+- Apple MacBook Pro 14-inch (M2 Pro Chip) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2100
+- Sony PlayStation 5 Digital Edition Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €700
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Apple Watch Series 8 GPS 45mm (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3100
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I, SYN-Given-13 SYN-Family-65, report a loss on August 14, 2026, at my residence, 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country. A severe summer thunderstorm caused a power surge from nearby lightning that destroyed my electronics. Specifically, my Samsung TV and PlayStation 5 in the living room, MacBook Pro in the home office, router in the hallway, and Apple Watch in the master bedroom were destroyed. Household contents were also damaged. I immediately disconnected the equipment and arranged a professional assessment.
+Declarations: I confirm the damaged household contents are owned by me. The insured location is used primarily for private residential purposes. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection and have preserved the damaged items and provided photo documentation.

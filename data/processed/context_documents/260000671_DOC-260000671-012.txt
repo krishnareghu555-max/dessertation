@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000671
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Kitchen Ring Circuit Wiring (Flat): Replacement item value  --> €750.00
+  * Main Distribution Board (Flat): Repair: materials €376.97, labor €745.41, disposal €277.62  --> €1,400.00
+  * Wall-Mounted Socket Outlet (Flat): Replacement item value  --> €70.00
+  * Embedded Electrical Conduit (Flat): Repair: materials €1,356.56, labor €2,336.24, disposal €1,107.20  --> €4,800.00
+  * Junction Box Assembly (Flat): Repair: materials €923.98, labor €2,584.93, disposal €991.09  --> €4,500.00
+
+Assessed total: €11,520.00
+VAT 20%: €2,304.00
+Total assessed: €13,824.00

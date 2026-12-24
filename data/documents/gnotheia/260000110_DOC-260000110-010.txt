@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000110
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Tempered glass basement window pane (House): Replacement item value  --> €1,820.00
+  * Hardwood basement window frame (House): Replacement item value  --> €1,900.00
+  * Solid core front entrance door (House): Replacement item value  --> €1,350.00
+  * Plaster interior load-bearing wall section (House): Replacement item value  --> €4,829.98
+  * Vinyl composite exterior siding panel (House): Replacement item value  --> €1,455.00
+
+Assessed total: €11,354.98
+VAT 20%: €2,271.00
+Total assessed: €13,625.98

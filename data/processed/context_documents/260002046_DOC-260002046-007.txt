@@ -1,0 +1,16 @@
+Invoice No. F260002046
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Navy blue velvet armchair (Household contents): Material €1,433.53, Labor €251.67, Disposal €242.03  ... €1,927.23
+  - Hand-knotted wool area rug (Household contents): Material €207.42, Labor €85.54, Disposal €57.04  ... €350.00
+  - Glazed ceramic floor vase (Household contents): Replacement item value  ... €11,423.98
+  - Oak wooden bookcase (Household contents): Material €460.87, Labor €119.34, Disposal €79.39  ... €659.60
+
+Subtotal: €14,360.81
+VAT 20%: €2,872.16
+Total: €17,232.97

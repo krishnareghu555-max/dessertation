@@ -1,0 +1,17 @@
+Invoice No. F260002112
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - Engineered oak parquet flooring (Flat): Material €1,344.90, Labor €3,027.84, Disposal €627.26  ... €5,000.00
+  - Commercial-grade waterproof vinyl flooring (Flat): Material €1,531.37, Labor €2,431.24, Disposal €1,037.39  ... €5,000.00
+  - Solid pine timber door frame assembly (Flat): Replacement item value  ... €800.00
+  - Painted MDF composite door frame (Flat): Material €218.29, Labor €418.35, Disposal €163.36  ... €800.00
+  - Cementitious subfloor screed (Flat): Material €1,445.52, Labor €2,368.92, Disposal €1,185.56  ... €5,000.00
+
+Subtotal: €16,600.00
+VAT 20%: €3,320.00
+Total: €19,920.00

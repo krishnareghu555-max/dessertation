@@ -1,0 +1,17 @@
+Invoice No. F260000438
+Supplier: SYN-Contractor-10053
+Address: 63 SYN-Street-10053, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 010052
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Three-seater charcoal microfiber sofa (Household contents): Material €1,460.56, Labor €550.57, Disposal €231.39  ... €2,242.52
+  - Solid oak rectangular coffee table (Household contents): Material €2,071.12, Labor €396.56, Disposal €469.27  ... €2,936.95
+  - Hand-tufted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Heavy cotton velvet drapes (Household contents): Material €340.09, Labor €103.01, Disposal €40.48  ... €483.58
+  - Laminate veneer wall-mounted shelving unit (Household contents): Material €488.71, Labor €153.29, Disposal €118.92  ... €760.92
+
+Subtotal: €6,773.97
+VAT 20%: €1,354.79
+Total: €8,128.76

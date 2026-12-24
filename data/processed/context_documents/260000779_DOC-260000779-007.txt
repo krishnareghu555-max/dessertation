@@ -1,0 +1,17 @@
+Invoice No. F260000779
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Primary Copper Service Entrance Conductors (House): Material €2,009.92, Labor €4,704.38, Disposal €1,285.70  ... €8,000.00
+  - Interior Gypsum Board Partition Wall (House): Material €3,258.75, Labor €5,174.80, Disposal €1,566.45  ... €10,000.00
+  - Steel-Mounted Distribution Board Enclosure (House): Replacement item value  ... €1,500.00
+  - Painted Timber Floor Skirting Moldings (House): Material €1,830.27, Labor €3,200.23, Disposal €1,374.63  ... €6,405.13
+  - Plastered Ceiling Underlay (House): Material €2,425.91, Labor €5,304.21, Disposal €2,269.88  ... €10,000.00
+
+Subtotal: €35,905.13
+VAT 20%: €7,181.03
+Total: €43,086.16

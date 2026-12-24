@@ -1,0 +1,17 @@
+Invoice No. F260002399
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Three-seater charcoal grey fabric sofa (Household contents): Replacement item value  ... €3,639.76
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Hand-woven cream wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of four padded linen dining chairs (Household contents): Replacement item value  ... €726.60
+  - Ceramic blue-glazed decorative vase (Household contents): Replacement item value  ... €8,394.00
+
+Subtotal: €16,037.07
+VAT 20%: €3,207.41
+Total: €19,244.48

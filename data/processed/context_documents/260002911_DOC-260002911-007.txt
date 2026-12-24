@@ -1,0 +1,17 @@
+Invoice No. F260002911
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Southern perimeter floor joists (House): Material €3,409.55, Labor €7,768.62, Disposal €821.83  ... €12,000.00
+  - Eastern perimeter floor joists (House): Material €2,688.82, Labor €5,563.47, Disposal €2,836.00  ... €11,088.29
+  - Western perimeter floor joists (House): Material €1,376.95, Labor €2,035.70, Disposal €917.44  ... €4,330.09
+  - Foundation sill plate assembly (House): Material €2,332.52, Labor €5,020.01, Disposal €647.47  ... €8,000.00
+  - Subfloor structural decking (House): Material €2,247.09, Labor €5,050.19, Disposal €702.72  ... €8,000.00
+
+Subtotal: €43,418.38
+VAT 20%: €8,683.68
+Total: €52,102.06

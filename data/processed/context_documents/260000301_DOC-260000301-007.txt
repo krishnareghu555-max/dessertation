@@ -1,0 +1,17 @@
+Invoice No. F260000301
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Load-bearing reinforced concrete basement retaining wall panel (South elevation) (Flat): Material €443.46, Labor €829.97, Disposal €226.57  ... €1,500.00
+  - Cement-based interior wall plaster system (Lower hallway) (Flat): Material €1,766.09, Labor €3,268.77, Disposal €965.14  ... €6,000.00
+  - Structural concrete foundation ring beam segment (Flat): Material €1,611.51, Labor €2,974.57, Disposal €413.92  ... €5,000.00
+  - Timber-framed basement service access doorway (Flat): Material €1,666.33, Labor €2,692.63, Disposal €641.04  ... €5,000.00
+  - Gypsum board internal partition cladding (Flat): Material €1,288.35, Labor €2,587.30, Disposal €1,124.35  ... €5,000.00
+
+Subtotal: €22,500.00
+VAT 20%: €4,500.00
+Total: €27,000.00

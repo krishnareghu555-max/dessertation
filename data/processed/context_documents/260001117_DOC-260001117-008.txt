@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-28-TH-042
+DATE OF ISSUE: 2026-08-28
+REPORTING PERIOD: 2026-08-28 17:00 – 21:00 LOCAL TIME
+1. EVENT CLASSIFICATION AND GEOGRAPHIC SCOPE
+The National Hydrometeorological Institute confirms the occurrence of a severe convective weather system affecting the specified coordinates. The event is officially classified under the national severe weather scale as a HIGH-INTENSITY SUMMER THUNDERSTORM WITH EMBEDDED ELECTRICAL ACTIVITY (CLASS IV). Primary observational data were aggregated from the reference monitoring station situated in proximity to the designated location: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country. The associated meteorological station identifier for this report is NHMI-MET-SYN10-042.
+2. ATMOSPHERIC OBSERVATIONS AND QUANTITATIVE MEASUREMENTS
+During the reporting window, specifically between 18:30 and 20:15 local time, the monitoring station registered extreme atmospheric instability consistent with mature cumulonimbus development. The following quantitative parameters were logged and verified:
+- Precipitation Accumulation: Total rainfall reached 54.2 millimeters within a 90-minute interval. Peak precipitation intensity exceeded 31.0 millimeters per hour between 19:00 and 19:45, indicating heavy convective downpour.
+- Wind Velocity: Sustained surface winds averaged 13.2 meters per second. Maximum gusts were recorded at 27.5 meters per second, oriented from the southwest quadrant.
+- Atmospheric Pressure: A rapid barometric depression was observed, with surface pressure dropping from 1013.4 hPa to 1004.5 hPa over a 45-minute interval, confirming strong updraft dynamics and low-level convergence.
+- Thermodynamic State: Ambient temperature decreased from 24.8°C to 18.0°C following the convective core passage. Relative humidity peaked at 99% during the precipitation phase.
+3. ELECTRICAL ACTIVITY AND LIGHTNING DENSITY
+The convective system exhibited significant electrostatic discharge activity. The NHMI lightning detection network recorded a total of 152 cloud-to-ground (CG) and intra-cloud (IC) strikes within a 5-kilometer radius of the reference station during the event window. The peak strike density occurred at 19:22 local time, with 14 strikes detected within a 6-minute interval. The high frequency of cloud-to-ground discharges confirms intense vertical charge separation within the storm cell, creating atmospheric conditions capable of inducing electromagnetic transients in local infrastructure.
+4. REMOTE SENSING AND RADAR ANALYSIS
+NHMI Doppler radar stations confirmed the presence of a supercell structure passing approximately 3 kilometers northeast of the monitoring site. Reflectivity values peaked at 64 dBZ, indicating heavy precipitation cores and large hail potential. The velocity mosaic displayed a mesocyclonic rotation signature with inbound/outbound shear exceeding 25 m/s, corroborating the severe wind and turbulence potential observed at ground level.
+5. HYDROMETEOROLOGICAL IMPACT ASSESSMENT
+Rapid precipitation rates resulted in immediate surface saturation and localized runoff generation. Soil moisture sensors indicated a transition from field capacity to saturation within 40 minutes of onset. Surface water accumulation was documented in urban drainage zones, though no major fluvial flooding thresholds were exceeded in the immediate micro-catchment.
+6. CONCLUSION AND TECHNICAL VERIFICATION
+The NHMI verifies that on 2026-08-28, the specified geographic area was subjected to a severe thunderstorm event characterized by high-intensity precipitation, strong wind gusts, and dense electrical activity. The recorded meteorological parameters align with standard profiles for severe convective storms capable of generating atmospheric overvoltage effects and transient electrical disturbances. This report serves as the official technical record of the atmospheric conditions present at the time of the observation.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002419
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Reinforced Concrete Rear Foundation Wall (House): Repair: materials €1,987.32, labor €5,225.69, disposal €2,286.99  --> €9,500.00
+  * Reinforced Concrete Basement Window Wells (House): Replacement item value  --> €1,900.00
+  * Tempered Glass Basement Window Panes (House): Replacement item value  --> €1,920.00
+  * Concrete Basement Floor Slab (House): Repair: materials €2,277.30, labor €5,654.00, disposal €2,628.70  --> €10,560.00
+  * Galvanized Steel Exterior Drainage Pipe (House): Replacement item value  --> €364.00
+
+Assessed total: €24,244.00
+VAT 20%: €4,848.80
+Total assessed: €29,092.80

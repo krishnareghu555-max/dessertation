@@ -1,0 +1,17 @@
+Invoice No. F260002533
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Solid oak back entrance door panel (House): Replacement item value  ... €1,500.00
+  - External doorframe timber surround (House): Replacement item value  ... €8,000.00
+  - Interior corridor connecting door handle set (House): Replacement item value  ... €1,500.00
+  - Primary garage roller door locking bar assembly (Outbuilding): Replacement item value  ... €600.00
+  - Garage side-wall ventilation window glazing (Outbuilding): Replacement item value  ... €800.00
+
+Subtotal: €12,400.00
+VAT 20%: €2,480.00
+Total: €14,880.00

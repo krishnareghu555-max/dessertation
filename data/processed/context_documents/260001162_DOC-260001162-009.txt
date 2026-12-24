@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001162
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Household contents - Living Area Textiles and Soft Goods (Household contents): Replacement item value  --> €2,159.61
+  * Household contents - Bedroom Personal Effects and Clothing (Household contents): Replacement item value  --> €1,745.59
+  * Household contents - Kitchen Utensils and Storage Items (Household contents): Replacement item value  --> €395.50
+  * Lock cylinder replacement expenses - Main Entrance Cylinder (Lock cylinder replacement expenses): Service: materials €294.25, labor €435.85, disposal €31.08  --> €761.18
+
+Assessed total: €5,061.88
+VAT 20%: €1,012.38
+Total assessed: €6,074.26

@@ -1,0 +1,18 @@
+Invoice No. F260002665
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid oak double bed frame with upholstered board (Household contents): Material €1,865.54, Labor €463.82, Disposal €129.84  ... €2,459.20
+  - Woven cotton area rug measuring three by five meters (Household contents): Replacement item value  ... €767.85
+  - Teak wood dining chair set consisting of four units (Household contents): Material €508.89, Labor €141.65, Disposal €97.75  ... €748.29
+  - Upholstered velvet armchair in charcoal grey (Household contents): Replacement item value  ... €1,994.82
+  - Linen storage trunk with brass hardware (Household contents): Material €413.14, Labor €97.87, Disposal €88.42  ... €599.43
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €199.41, Labor €564.89, Disposal €217.57  ... €981.87
+
+Subtotal: €7,551.46
+VAT 20%: €1,510.29
+Total: €9,061.75

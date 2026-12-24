@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-02-25
+Reference ID: NHMI-SYN-2026-0225-001
+Reporting Location: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+EVENT CLASSIFICATION:
+Event Type: Severe Winter Storm with Accumulating Snow and Freezing Precipitation
+Severity Classification: Level 3 (Severe Blizzard Conditions)
+Primary Monitoring Station: SYN-STN-10 (SYN-City-10 Central)
+METEOROLOGICAL OBSERVATIONS:
+Observation Period: 2026-02-25 18:00 to 23:59 Local Time
+Atmospheric Parameters:
+- Temperature: Minimum -8.2°C, Maximum -4.1°C, Average -6.0°C
+- Wind Speed: Sustained 55 km/h, Gusts up to 82 km/h (Direction: North-Northwest)
+- Visibility: Reduced to <200 meters due to blowing snow
+- Atmospheric Pressure: 1012 hPa (Steady)
+- Precipitation Type: Heavy Snow with intermittent Freezing Drizzle
+SNOW AND ICE ACCUMULATION DATA:
+- 24-Hour Snow Depth Accumulation: 42 cm
+- Snow Density: 380 kg/m³ (High moisture content; wet, heavy accumulation)
+- Estimated Surface Snow Load: ~160 kg/m²
+- Ice Formation Index: High. Meteorological conditions confirmed rapid melt-refreeze cycling on exterior surfaces.
+HYDROMETEOROLOGICAL ANALYSIS:
+The recorded data confirms a period of intense precipitation characterized by heavy, wet snow accumulation. While ambient air temperatures remained consistently below freezing (averaging -6.0°C), localized thermal differentials on exterior structural elements created transient surface temperatures exceeding 0°C. This thermal gradient, combined with the high density of the precipitating snow, initiated rapid melting upon contact with window perimeters and exterior framing.
+Subsequent re-exposure to sub-zero ambient air and strong northerly winds caused immediate refreezing of the meltwater. This process formed dense, impermeable ice barriers around window frames. The weight of the accumulated snow and the resulting ice accretion exerted significant mechanical and hydrostatic pressure on exterior junctions. During the late evening hours, a secondary melt phase occurred, generating liquid runoff that was impeded by the established ice formations. This obstruction forced water ingress through micro-fractures in exterior sealing systems, leading to interior water intrusion.
+CONCLUSION:
+The NHMI confirms that the severe winter storm conditions on 2026-02-25 created the physical environment for the reported event. The combination of heavy wet snow load and freeze-thaw cycling directly caused ice accretion and subsequent water ingress at the reporting location. No groundwater rise, riverine flooding, or subsurface saturation events were recorded in the vicinity during the observation period. The meteorological data aligns with damage mechanisms associated with the weight of snow or ice.
+Authorized Signature:
+Director of Meteorological Services
+National Hydrometeorological Institute
+SYN-Country

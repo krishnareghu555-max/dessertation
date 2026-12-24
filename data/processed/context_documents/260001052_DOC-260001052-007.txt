@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT
+Report Reference: NHMI-2026-0720-SYN05-CONV
+Station Identifier: SYN-WS-05-A (Primary Regional Monitoring Node)
+Date of Issue: 2026-07-20
+Observation Period: 12:00 – 18:00 Local Time
+Subject: Severe Convective Weather Event Analysis
+Geographic Coordinates: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Executive Summary:
+On the afternoon of July 20, 2026, the NHMI regional monitoring network recorded a high-intensity convective weather system directly impacting the specified geographic coordinates. This assessment details the atmospheric parameters, precipitation metrics, and hydrological conditions observed during the event window. The data confirms a severe meteorological anomaly characterized by rapid thermodynamic instability and extreme precipitation rates.
+Meteorological Observations:
+Between 13:45 and 15:30, the primary monitoring station recorded a sharp decline in barometric pressure, dropping from 1016 hPa to a minimum of 1004 hPa, indicating the passage of a mature convective cell. Ambient temperatures remained elevated at 28°C with a dew point of 22°C, creating a steep lapse rate conducive to vigorous vertical development.
+Precipitation Analysis:
+The event featured extreme rainfall intensity. Automated rain gauges recorded a peak hourly accumulation of 52 mm between 14:00 and 15:00. Cumulative rainfall over the three-hour observation window totaled 78 mm. Dual-polarization weather radar data confirmed a high-reflectivity core exceeding 58 dBZ moving across the region at 35 km/h. The precipitation structure was consistent with warm-rain processes transitioning into mixed-phase convection aloft, resulting in heavy, continuous downpour.
+Wind Dynamics:
+Concurrent with the precipitation peak, sustained wind speeds reached 55 km/h from the southwest quadrant. Peak gusts were recorded at 94 km/h at 14:22. These wind vectors created significant dynamic pressure against vertical surfaces, contributing to wind-driven rain phenomena. The combination of high rainfall intensity and strong gust fronts exceeded standard atmospheric loading thresholds for regional infrastructure.
+Hydrological Assessment:
+Prior to the event, soil moisture indices indicated near-saturation levels, significantly reducing ground infiltration capacity. The intensity of the rainfall generated rapid surface runoff volumes that exceeded local drainage design parameters. Hydrological modeling of the event suggests a high probability of transient water accumulation and hydrostatic pressure buildup against exterior building envelopes. The observed meteorological conditions are sufficient to drive water infiltration through structural interfaces exposed to direct atmospheric vectors, including roof surfaces and vertical glazing elements.
+Severity Classification:
+Based on the exceedance of regional precipitation and wind gust thresholds, the NHMI classifies this event as a SEVERE CONVECTIVE STORM (Category 3). The atmospheric energy release and hydrological loading observed on this date represent a significant weather hazard consistent with the physical parameters required for substantial external water ingress.
+Authorized Signature:
+Dr. E. Kováčik
+Head of Regional Meteorology
+National Hydrometeorological Institute (NHMI)
+SYN-City-05 Division

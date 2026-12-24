@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000085
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Ground-floor uPVC window frame assembly (Living Room elevation) (House): Repair: materials €693.03, labor €1,083.38, disposal €143.59  --> €1,920.00
+  * Exterior front entrance door casing and jamb (House): Repair: materials €420.49, labor €772.50, disposal €217.01  --> €1,410.00
+  * North-facing cement-rendered brickwork panel (Kitchen elevation) (House): Repair: materials €386.81, labor €856.07, disposal €152.12  --> €1,395.00
+  * South-east aluminum fascia board and gutter support brackets (House): Repair: materials €845.98, labor €1,330.38, disposal €296.12  --> €2,472.48
+  * Rear utility access door steel security shutter housing (House): Repair: materials €477.38, labor €659.11, disposal €303.51  --> €1,440.00
+
+Assessed total: €8,637.48
+VAT 20%: €1,727.50
+Total assessed: €10,364.98

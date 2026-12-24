@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-94
+- Claim ID: 260002894
+- Date of loss: 2026-07-23
+- Date reported: 2026-07-24
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+- Contact phone: SYN-Phone+884 97 000097
+- Contact IBAN: VLT00 0000 0000 0000 0000 98
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2400
+- Dell XPS 15 9520 Laptop Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- ASUS ROG Strix G16 Gaming Notebook (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1500
+- TP-Link Archer AX73 Dual-Band Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Solid oak rectangular dining table (Household contents / Overvoltage): REPAIR  Estimated cost: €1600
+- Heavyweight cotton blackout curtains (Household contents / Overvoltage): REPAIR  Estimated cost: €200
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am submitting this claim regarding loss event number 260002894 for damage that occurred at my residence on Thursday, July 23, 2026. At the time of the incident, I was at home during a severe summer thunderstorm characterized by intense cloud-to-ground lightning and high ambient temperatures. Around late afternoon, a powerful lightning strike triggered a catastrophic electrical surge that traveled through the utility grid. This event resulted in lightning overvoltage damaging the main electrical entrance panel and distribution board at my property. The failure of this central electrical entry point instantly propagated high-voltage spikes through the connected circuits throughout the dwelling, severely damaging several of my personal electronic devices and household contents.
+Immediately upon noticing smoke and electrical faults, I took action to mitigate further loss by disconnecting all affected equipment from power sources. I have since arranged for a professional assessment of the damage. The surge caused extensive destruction across multiple rooms. In the living room, my wall-mounted Samsung QN90B 65-inch Neo QLED Smart Television suffered catastrophic internal failure; the main processing board and display driver are completely fused, leaving the screen black with a distinct burnt odor. In the home office, my Dell XPS 15 9520 Laptop Computer, which was plugged into a desk outlet, had its power supply module explode internally, short-circuiting the motherboard and rendering it permanently inoperable.
+The damage continued into the bedroom, where my ASUS ROG Strix G16 Gaming Notebook resting on the desk sustained irreversible damage to its graphics processing unit and logic board. In the hallway closet, the TP-Link Archer AX73 Dual-Band Wi-Fi 6 Router experienced immediate thermal runaway; the exterior plastic casing is warped and melted, with carbonized internal circuitry. Additionally, household contents were impacted. In the dining room, my solid oak rectangular dining table, positioned beneath a wall-mounted power strip, was struck by electrical arcing that left three deep, charred burn marks on the surface. Finally, in the master bedroom, my heavyweight cotton blackout curtains hanging near a compromised outlet were singed and heat-damaged by stray sparks, resulting in visible charring along the lower hem.
+For your records, my contact details are as follows: SYN-Given-16 SYN-Family-94, residing at 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country. You can reach me at SYN-Phone+884 97 000097. Please direct any settlement payments to my account ending in IBAN VLT00 0000 0000 0000 0000 98. I currently do not have access to my policy documents and cannot provide the policy number at this time.
+Declarations:
+- The damaged household contents and electronic devices are fully owned by me as the policyholder and permanent household member.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no changes to the property’s use, and no periods of long-term unoccupancy.
+- Immediate mitigating action was taken to disconnect power and prevent further damage.
+- I explicitly allow inspection of the property and damaged items, which have been preserved and documented with photographs pending repair or replacement.

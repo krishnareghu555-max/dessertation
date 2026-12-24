@@ -1,0 +1,13 @@
+Invoice No. F260000924
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Balcony insulation (Flat): Material €810.45, Labor €1,054.31, Disposal €135.24  ... €2,000.00
+
+Subtotal: €2,000.00
+VAT 20%: €400.00
+Total: €2,400.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000727
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Reinforced concrete load-bearing partition wall separating living area and hallway (House): Repair: materials €2,850.83, labor €5,131.21, disposal €1,517.96  --> €9,500.00
+  * Perimeter reinforced concrete foundation strip beneath north exterior wall (House): Repair: materials €2,382.72, labor €4,584.91, disposal €2,532.37  --> €9,500.00
+  * External brick masonry facade section on south elevation (House): Repair: materials €1,911.59, labor €4,969.96, disposal €2,418.45  --> €9,300.00
+  * Solid wood front entry door frame and threshold assembly (House): Repair: materials €401.42, labor €689.03, disposal €309.55  --> €1,400.00
+  * Gypsum board suspended ceiling grid system in main corridor (House): Repair: materials €3,253.20, labor €5,639.58, disposal €707.22  --> €9,600.00
+  * Copper central heating supply pipe run along ground floor interior wall (House): Repair: materials €3,703.31, labor €7,311.79, disposal €864.90  --> €11,880.00
+
+Assessed total: €51,180.00
+VAT 20%: €10,236.00
+Total assessed: €61,416.00

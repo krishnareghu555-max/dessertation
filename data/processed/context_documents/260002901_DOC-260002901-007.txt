@@ -1,0 +1,18 @@
+Invoice No. F260002901
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-02-17
+Due Date: 2026-03-03
+
+Items:
+  - Three-seater velvet fabric sofa (Household contents): Material €2,140.52, Labor €905.04, Disposal €454.44  ... €3,500.00
+  - Solid oak dining table (Household contents): Material €1,087.77, Labor €337.53, Disposal €250.80  ... €1,676.10
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton quilted comforter set (Household contents): Material €343.98, Labor €77.70, Disposal €65.25  ... €486.93
+  - Collection of paperback novels (Household contents): Replacement item value  ... €147.00
+  - Leather upholstered armchair (Household contents): Material €1,298.50, Labor €197.37, Disposal €90.87  ... €1,586.74
+
+Subtotal: €7,746.77
+VAT 20%: €1,549.35
+Total: €9,296.12

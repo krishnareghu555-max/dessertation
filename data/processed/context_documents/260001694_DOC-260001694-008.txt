@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-94
+- Policy ID: PZ-PBI-000000095
+- Claim ID: 260001694
+- Date of loss: 2026-07-14
+- Date reported: 2026-07-16
+- Risk: Fire
+- Cause of loss: Faulty central heating boiler caused a fire in the utility room
+- Loss summary: Damage to House
+- Damage description: Faulty central heating boiler caused a fire in the utility room
+- Contact address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+- Contact phone: SYN-Phone+884 97 000097
+- Contact IBAN: VLT00 0000 0000 0000 0000 98
+Damaged items
+- Utility Room Plasterboard Wall Partition System (House / Fire): REPLACEMENT  Estimated cost: €10000
+- Engineered Hardwood Floor Decking (House / Fire): REPAIR  Estimated cost: €14000
+- Copper Water Supply Pipe Network (House / Fire): REPAIR  Estimated cost: €400
+- Painted Timber Door Frame Assembly (House / Fire): REPAIR  Estimated cost: €900
+- Electrical Wiring Conduit Infrastructure (House / Fire): REPLACEMENT  Estimated cost: €800
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+Policyholder: SYN-Given-16 SYN-Family-94
+Policy ID: PZ-PBI-000000095 | Claim ID: 260001694
+Dates: Loss 2026-07-14 | Reported 2026-07-16
+Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Incident Narrative: On July 14, 2026, a faulty central heating boiler caused a fire in my utility room. The blaze burned the plasterboard walls, warped the engineered hardwood floor, and partially melted ceiling copper pipes. Smoke heavily damaged the timber door frame, while electrical conduits collapsed from the heat. I extinguished the fire and secured the property immediately.
+Declarations: I confirm I own the residential building, report no material risk increase or change of use, took immediate mitigating action, and allow inspection while preserving damaged items with photos.

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002732
+Assessor: SYN-Inspector-86706
+Address: 792 SYN-Street-86706, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 05 086705
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Reinforced concrete foundation retaining wall (lower segment) (Flat): Repair: materials €1,793.10, labor €2,929.87, disposal €1,037.03  --> €5,760.00
+  * Ground-level reinforced concrete floor slab (Flat): Repair: materials €2,764.57, labor €3,857.99, disposal €877.44  --> €7,500.00
+  * Interior gypsum plasterboard lining system (Flat): Replacement item value  --> €4,500.00
+  * Fixed ceramic tile cladding (Flat): Repair: materials €1,031.44, labor €2,243.67, disposal €1,224.89  --> €4,500.00
+  * Engineered wood flooring planks (Flat): Replacement item value  --> €4,650.00
+  * Solid oak skirting board assembly (Flat): Repair: materials €39.18, labor €81.57, disposal €29.25  --> €150.00
+
+Assessed total: €27,060.00
+VAT 20%: €5,412.00
+Total assessed: €32,472.00

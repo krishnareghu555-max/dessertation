@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000026
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Navy blue linen-upholstered armchair (Household contents): Repair: materials €1,331.08, labor €425.69, disposal €167.17  --> €1,923.94
+  * Wool pile area rug with geometric border (Household contents): Replacement item value  --> €332.50
+  * Solid oak finished side table (Household contents): Repair: materials €1,299.86, labor €376.96, disposal €174.75  --> €1,851.57
+  * Heavy cotton blackout drapes (Household contents): Repair: materials €368.25, labor €133.44, disposal €37.12  --> €538.81
+  * Cardboard storage box containing personal correspondence (Household contents): Replacement item value  --> €140.00
+  * Plumbing access and isolation labor costs (Waterleakage expenses): Service: materials €273.85, labor €339.34, disposal €136.02  --> €749.21
+
+Assessed total: €5,536.03
+VAT 20%: €1,107.21
+Total assessed: €6,643.24

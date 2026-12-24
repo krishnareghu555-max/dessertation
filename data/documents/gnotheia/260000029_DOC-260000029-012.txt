@@ -1,0 +1,18 @@
+Invoice No. F260000029
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Charcoal Grey Fabric 3-Seater Sofa (Household contents): Material €2,592.38, Labor €589.22, Disposal €702.88  ... €3,884.48
+  - Hand-Woven Wool Area Rug (Household contents): Material €276.48, Labor €53.09, Disposal €20.43  ... €350.00
+  - Solid Oak Dining Table (Household contents): Material €291.42, Labor €38.18, Disposal €33.74  ... €363.34
+  - Cotton Bedding Ensemble (Household contents): Replacement item value  ... €1,960.90
+  - Ceramic Dinnerware Set (Household contents): Material €381.13, Labor €130.71, Disposal €41.88  ... €553.72
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €352.88, Labor €774.35, Disposal €322.08  ... €1,449.31
+
+Subtotal: €8,561.75
+VAT 20%: €1,712.35
+Total: €10,274.10

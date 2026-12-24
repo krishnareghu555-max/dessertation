@@ -1,0 +1,17 @@
+Invoice No. F260001413
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Solid Oak Freestanding Kitchen Island Cabinet (Household contents): Material €631.86, Labor €117.93, Disposal €50.21  ... €800.00
+  - Set of Six Hand-Painted Ceramic Dinner Plates (Household contents): Replacement item value  ... €150.00
+  - Heavyweight Cotton Weave Kitchen Window Curtain Panels (Household contents): Material €274.60, Labor €54.36, Disposal €21.04  ... €350.00
+  - Siemens iQ300 ER253FZC1 Built-In Extractor Fan Controller Unit (Electronic devices): Replacement item value  ... €1,838.42
+  - Sony ICF-SW7600D Portable AM/FM Shortwave Radio (Electronic devices): Material €1,550.12, Labor €256.37, Disposal €172.31  ... €1,978.80
+
+Subtotal: €5,117.22
+VAT 20%: €1,023.44
+Total: €6,140.66

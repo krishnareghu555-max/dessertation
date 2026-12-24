@@ -1,0 +1,15 @@
+Invoice No. F260002169
+Supplier: SYN-Contractor-61095
+Address: 156 SYN-Street-61095, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 061094
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Heavy cotton duvet set (Household contents): Replacement item value  ... €453.94
+  - Upholstered velvet armchair (Household contents): Replacement item value  ... €1,953.73
+
+Subtotal: €5,390.44
+VAT 20%: €1,078.09
+Total: €6,468.53

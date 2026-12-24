@@ -1,0 +1,19 @@
+Invoice No. F260001254
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Dark green velvet armchair (Household contents): Material €1,336.22, Labor €231.92, Disposal €294.58  ... €1,862.72
+  - Solid oak dining table (Household contents): Material €1,286.55, Labor €349.28, Disposal €318.74  ... €1,954.57
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of decorative ceramic vases (Household contents): Replacement item value  ... €14,030.92
+  - White cotton duvet cover set (Household contents): Replacement item value  ... €733.03
+  - Tempered glass coffee table (Household contents): Material €73.84, Labor €12.96, Disposal €13.20  ... €100.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €351.40, Labor €699.30, Disposal €187.22  ... €1,237.92
+
+Subtotal: €20,269.16
+VAT 20%: €4,053.83
+Total: €24,322.99

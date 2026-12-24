@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001199
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Woven textile area rug (Household contents): Repair: materials €226.99, labor €74.95, disposal €23.56  --> €325.50
+  * Cotton bedding ensemble (Household contents): Replacement item value  --> €2,191.59
+  * Hardcover literature collection (Household contents): Repair: materials €1,080.19, labor €332.35, disposal €128.68  --> €1,541.22
+  * Solid wood storage trunk (Household contents): Repair: materials €336.27, labor €113.50, disposal €41.82  --> €491.59
+
+Assessed total: €4,549.90
+VAT 20%: €909.98
+Total assessed: €5,459.88

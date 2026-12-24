@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002874
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Hallway Gypsum Board Partition Section (Flat): Replacement item value  --> €4,550.00
+  * Interior Wooden Stud Framing Segment (Flat): Replacement item value  --> €4,500.00
+  * Solid Oak Flooring Strip Run (Flat): Replacement item value  --> €4,500.00
+  * Plaster Skirting Board Length (Flat): Replacement item value  --> €3,975.78
+
+Assessed total: €17,525.78
+VAT 20%: €3,505.16
+Total assessed: €21,030.94

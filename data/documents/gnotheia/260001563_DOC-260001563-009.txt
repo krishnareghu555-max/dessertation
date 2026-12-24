@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT ID: NHMI-MET-2026-0719-06
+DATE OF ISSUE: 2026-07-19
+SUBJECT: Atmospheric Precipitation and Hydrological Impact Assessment
+LOCATION OF INTEREST: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+EXECUTIVE SUMMARY
+This technical report documents the meteorological and hydrological conditions recorded at the specified coordinates on 2026-07-19. Data has been compiled from NHMI-certified monitoring stations within a five-kilometer radius of the subject location. The analysis confirms the occurrence of a high-intensity convective weather system characterized by severe localized precipitation and rapid surface water accumulation.
+METEOROLOGICAL OBSERVATIONS
+Primary monitoring station SYN-06-A, located 1.2 km northeast of the subject coordinates, recorded the following parameters during the event window of 14:00 to 16:30 CET:
+- Cumulative Precipitation: 48.5 mm
+- Peak Precipitation Intensity: 41.2 mm/hour (recorded at 15:18 CET)
+- Maximum Sustained Wind Speed: 22 m/s (southwesterly direction)
+- Peak Wind Gusts: 33 m/s
+- Barometric Pressure Drop: Rapid decrease from 1014 hPa to 996 hPa within 45 minutes, indicating significant convective instability.
+- Lightning Activity: 156 cloud-to-ground strikes detected within a 3 km radius between 14:30 and 15:45 CET.
+The precipitation profile exhibits the classic signature of a severe localized thunderstorm (SLT), with a sharp onset and high volumetric output exceeding the 90th percentile for the region during the month of July.
+HYDROLOGICAL IMPACT ASSESSMENT
+The recorded precipitation intensity significantly exceeded the standard infiltration capacity of the local urban surface and the design threshold of municipal drainage infrastructure. Hydrological modeling confirms that the rapid accumulation of surface water was driven exclusively by the high-volume atmospheric input. Runoff coefficients indicate substantial sheet flow accumulation in low-lying communal zones and structural access points.
+Crucially, groundwater monitoring networks and riverine gauging stations in the vicinity recorded no anomalous rises. Subsurface aquifer levels remained stable, and no fluvial flooding was detected. The hydrological evidence isolates the water source strictly to direct atmospheric precipitation and subsequent surface runoff. There is no indication of groundwater upwelling, subsurface pipe anomalies, or riverine overflow contributing to the observed surface water accumulation.
+SEVERITY CLASSIFICATION
+Based on the NHMI Convective Storm Severity Scale (CSSS), this event is classified as Category 3 (High Intensity). This classification denotes severe convective activity capable of causing significant surface water accumulation and localized hydrological stress on urban infrastructure due to precipitation rates exceeding standard drainage capacity.
+CONCLUSION
+The meteorological record definitively establishes that the hydrological conditions at the subject location on 2026-07-19 were the direct result of a severe atmospheric precipitation event. The data confirms a discrete convective thunderstorm with rainfall intensities sufficient to overwhelm standard surface drainage, resulting in the observed water accumulation patterns.
+AUTHORIZATION
+Dr. M. Novák
+Senior Hydro-Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+Central Operations Division

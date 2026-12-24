@@ -1,0 +1,23 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-85
+- Policy ID: PZ-PBI-000000086
+- Claim ID: 260001485
+- Date of loss: 2026-08-24
+- Date reported: 2026-08-27
+- Risk: Storm
+- Cause of loss: Wind-driven rain penetrated around window frames and doors
+- Loss summary: Damage to Flat
+- Damage description: Wind-driven rain penetrated around window frames and doors
+- Contact address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+- Contact phone: SYN-Phone+884 88 000088
+- Contact IBAN: VLT00 0000 0000 0000 0000 89
+Damaged items
+- uPVC double-glazed window frame assembly (Flat / Storm): REPAIR  Estimated cost: €1100
+- Interior gypsum plasterboard wall lining (Flat / Storm): REPAIR  Estimated cost: €4800
+- Solid timber door frame casing (Flat / Storm): REPAIR  Estimated cost: €440
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage; Secured the property against further damage
+Claimant narrative
+On August 24, 2026, wind-driven rain from a severe summer thunderstorm penetrated around the window frames and doors of my Flat at 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country. The water heavily damaged the uPVC window frame assembly in the living room and soaked the interior plasterboard wall lining in the kitchen, while the solid timber door frame casing in the hallway warped. I immediately covered the damaged areas and secured the property. I confirm the Flat is owned by me and used as my primary residence, there have been no changes in risk or occupancy, and I allow inspection of the damaged items.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000268
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Natural slate roof tiles (House): Replacement item value  --> €19,500.00
+  * Red brick chimney stack (House): Repair: materials €1,922.57, labor €4,029.35, disposal €1,548.08  --> €7,500.00
+  * Primary timber roof trusses (House): Repair: materials €5,278.97, labor €10,022.71, disposal €4,098.32  --> €19,400.00
+  * Rendered brick exterior wall panel (House): Repair: materials €457.17, labor €730.84, disposal €116.99  --> €1,305.00
+  * Cast iron rainwater downpipe (House): Replacement item value  --> €7,040.00
+
+Assessed total: €54,745.00
+VAT 20%: €10,949.00
+Total assessed: €65,694.00

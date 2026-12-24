@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+REPORT REFERENCE: NHMI-WX-2026-0810-LGT
+DATE OF ISSUE: 2026-08-10
+REPORTING PERIOD: 2026-08-10 12:00 to 20:00 Local Time
+LOCATION OF INTEREST:
+81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+MONITORING STATION:
+Primary Station: NHMI-STN-0042 (SYN-City-01 Central)
+Secondary Reference: NHMI-RAD-01 (Regional Doppler Array)
+EVENT SUMMARY:
+On 2026-08-10, the NHMI recorded a severe localized convective storm system impacting the reporting coordinates. The event was characterized by rapid atmospheric instability, intense electrical discharge, and heavy precipitation rates consistent with a high-impact thunderstorm.
+METEOROLOGICAL MEASUREMENTS:
+Data recorded at Station NHMI-STN-0042 during the peak intensity window (16:20 – 16:45):
+1. WIND METRICS: - Sustained Wind Speed: 42 km/h (North-Northwest). - Peak Gust Velocity: 98 km/h recorded at 16:32. - Gust Duration: Transient bursts exceeding 70 km/h persisted for approximately 12 minutes.
+2. PRECIPITATION DATA: - Total Accumulation: 44 mm within a 60-minute window. - Peak Intensity: 38 mm/hour recorded between 16:25 and 16:35. - Hydrological Note: Surface runoff was observed; however, no groundwater rise, flooding, or inundation risk was detected at the monitoring station.
+3. LIGHTNING ACTIVITY (CRITICAL PARAMETER): - Total Discharges: 185 strikes detected within a 5km radius of the reporting location. - Cloud-to-Ground (CG) Strikes: 62 confirmed direct strikes. - Peak Current Intensity: A strike with an estimated peak current of 150 kA was registered at 16:33, located approximately 1.2 km from the subject coordinates. - Electrical Field: Rapid fluctuations in the local electrostatic field were recorded prior to the main discharge phase.
+SEVERITY CLASSIFICATION:
+Based on the National Severe Weather Scale, this event is classified as LEVEL 4 (SEVERE THUNDERSTORM WITH ELECTRICAL HAZARD).
+TECHNICAL ASSESSMENT:
+Atmospheric conditions on this date presented high Convective Available Potential Energy (CAPE) exceeding 2,800 J/kg. The rapid vertical development of cumulonimbus clouds generated significant charge separation, resulting in the high-density lightning cluster described above.
+The proximity of high-current lightning strikes (specifically the 150 kA event) to the reporting coordinates of 81 SYN-Street-81 confirms the presence of a strong electromagnetic pulse (EMP) and transient voltage potential. These meteorological conditions are scientifically sufficient to induce catastrophic overvoltage surges within grounded electrical distribution networks and connected low-voltage systems.
+CONCLUSION:
+The NHMI confirms that the weather conditions on 2026-08-10 at the specified location constitute a severe natural weather hazard characterized by intense lightning and electrical instability.
+AUTHORIZED SIGNATURE:
+Dr. V. Kováč
+Senior Meteorologist, Division of Atmospheric Physics
+National Hydrometeorological Institute (NHMI)

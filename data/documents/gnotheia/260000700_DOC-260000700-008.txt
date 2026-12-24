@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000700
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Reinforced concrete basement retaining wall segment (House): Repair: materials €3,121.05, labor €4,566.65, disposal €1,812.30  --> €9,500.00
+  * Exterior brickwork veneer panel (House): Repair: materials €415.67, labor €624.05, disposal €235.28  --> €1,275.00
+  * Internal gypsum board partition sheet (House): Repair: materials €1,856.47, labor €4,045.20, disposal €1,058.33  --> €6,960.00
+  * Cast iron soil stack pipe (House): Repair: materials €70.48, labor €195.59, disposal €83.93  --> €350.00
+  * Timber-framed external entrance door assembly (House): Repair: materials €348.46, labor €823.16, disposal €228.38  --> €1,400.00
+
+Assessed total: €19,485.00
+VAT 20%: €3,897.00
+Total assessed: €23,382.00

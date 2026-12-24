@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000444
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Primary Structural Timber Frame (House): Replacement item value  --> €7,920.00
+  * Exterior Load-Bearing Brickwork (House): Repair: materials €2,032.78, labor €3,627.02, disposal €1,840.20  --> €7,500.00
+  * Roof Decking Sheathing (House): Replacement item value  --> €19,500.00
+  * Fixed Internal Partition Walls (House): Replacement item value  --> €8,800.00
+  * Embedded Building Electrical Conduits (House): Replacement item value  --> €7,120.00
+
+Assessed total: €50,840.00
+VAT 20%: €10,168.00
+Total assessed: €61,008.00

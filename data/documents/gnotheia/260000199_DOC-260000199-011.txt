@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000199
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Reinforced aluminum roof access hatch assembly (House): Replacement item value  --> €17,400.00
+  * Softwood timber roof truss framework (House): Repair: materials €4,681.31, labor €10,232.10, disposal €4,586.59  --> €19,500.00
+  * Gypsum plasterboard ceiling paneling (House): Repair: materials €2,562.41, labor €4,642.34, disposal €2,295.25  --> €9,500.00
+  * Internal painted wooden door casing (House): Repair: materials €557.69, labor €680.21, disposal €247.10  --> €1,485.00
+  * Bituminous waterproofing underlayment (House): Repair: materials €1,805.52, labor €4,328.53, disposal €1,365.95  --> €7,500.00
+
+Assessed total: €55,385.00
+VAT 20%: €11,077.00
+Total assessed: €66,462.00

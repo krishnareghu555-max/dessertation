@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001257
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Dark green upholstered armchair (Household contents): Repair: materials €1,358.11, labor €486.46, disposal €11.12  --> €1,855.69
+  * Solid oak dining table (Household contents): Repair: materials €594.64, labor €180.72, disposal €156.80  --> €932.16
+  * Grey cotton duvet cover and pillowcase set (Household contents): Repair: materials €159.03, labor €43.19, disposal €35.25  --> €237.47
+  * Brown leather recliner chair (Household contents): Replacement item value  --> €1,880.52
+  * Woven wool hallway runner rug (Household contents): Repair: materials €242.13, labor €70.32, disposal €55.05  --> €367.50
+
+Assessed total: €5,273.34
+VAT 20%: €1,054.67
+Total assessed: €6,328.01

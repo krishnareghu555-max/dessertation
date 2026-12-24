@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000626
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Basement reinforced concrete floor slab (House): Repair: materials €2,815.57, labor €6,741.38, disposal €763.05  --> €10,320.00
+  * External load-bearing brickwork wall (ground floor) (House): Repair: materials €2,917.21, labor €4,876.28, disposal €2,371.15  --> €10,164.64
+  * Interior lime plaster lining (hallway walls) (House): Replacement item value  --> €9,500.00
+  * Softwood floor joists (rear ground floor) (House): Repair: materials €3,982.45, labor €6,828.97, disposal €948.58  --> €11,760.00
+  * Fixed ceramic tile flooring (kitchen) (House): Repair: materials €588.85, labor €1,088.41, disposal €583.21  --> €2,260.47
+
+Assessed total: €44,005.11
+VAT 20%: €8,801.02
+Total assessed: €52,806.13

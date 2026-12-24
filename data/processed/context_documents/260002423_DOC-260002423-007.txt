@@ -1,0 +1,16 @@
+Invoice No. F260002423
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Solid oak rectangular dining table with four upholstered side chairs (Household contents): Material €2,087.20, Labor €645.24, Disposal €161.56  ... €2,894.00
+  - Grey velvet three-cushion sofa (Household contents): Replacement item value  ... €250.00
+  - Hand-woven wool area rug with geometric border pattern (Household contents): Material €227.44, Labor €91.43, Disposal €31.13  ... €350.00
+  - Ceramic stoneware dinner service set comprising twelve place settings (Household contents): Replacement item value  ... €583.41
+
+Subtotal: €4,077.41
+VAT 20%: €815.48
+Total: €4,892.89

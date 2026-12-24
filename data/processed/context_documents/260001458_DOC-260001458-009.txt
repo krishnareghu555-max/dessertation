@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT
+Station ID: NHMI-SYN01-KRP23-LOCAL
+Report Date: 2026-08-22
+Location: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with Extreme Hail and Intense Precipitation
+SEVERITY INDEX: Category IV (Extreme Localized Impact)
+SYNOPSIS:
+On 2026-08-22, the National Hydrometeorological Institute (NHMI) recorded a localized severe convective storm cell directly impacting the coordinates corresponding to 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country. The meteorological event occurred during the late afternoon hours, specifically between 15:45 and 17:15 local standard time. Synoptic analysis confirms the rapid development of a highly unstable atmospheric column characterized by strong vertical wind shear and elevated convective available potential energy (CAPE). These conditions facilitated the formation of intense updrafts, resulting in the generation of large hailstones and a rapid, concentrated precipitation event.
+METEOROLOGICAL MEASUREMENTS:
+Automated surface observation networks and mobile radar profiling at Station ID NHMI-SYN01-KRP23-LOCAL documented the following quantitative parameters during the peak intensity phase of the storm:
+- Maximum Hail Diameter: 5.8 cm (confirmed at ground level)
+- Peak Gust Wind Speed: 98 km/h (with sustained gusts exceeding 75 km/h for a duration of 45 minutes)
+- Hourly Precipitation Rate: 42 mm/hour
+- Total Accumulated Precipitation: 68 mm within a 90-minute window
+- Barometric Pressure Drop: Rapid fall of 8.2 hPa preceding the onset of peak intensity
+- Ambient Temperature: 24°C at onset, dropping to 16°C during the downburst phase
+IMPACT CORRELATION ASSESSMENT:
+The recorded meteorological parameters indicate an extreme localized weather event with significant kinetic energy transfer and rapid moisture loading. The combination of large-diameter hail exceeding five centimeters and high-velocity precipitation creates environmental conditions consistent with direct physical impact and immediate saturation of exposed movable assets. The intensity of the documented precipitation rate and hail density confirms a high probability of immediate environmental exposure affecting household contents situated within the defined impact zone. The data supports the occurrence of a severe weather anomaly capable of causing the described level of particulate impact and moisture infiltration to personal property, independent of structural or exterior building variables.
+CONCLUSION:
+This official report certifies that on 2026-08-22, a severe thunderstorm event with extreme hail and precipitation metrics occurred at the specified location. The documented atmospheric conditions align with the reported environmental exposure parameters for household contents.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák, Senior Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country

@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001485
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * uPVC double-glazed window frame assembly (Flat): Repair: materials €341.45, labor €532.18, disposal €242.37  --> €1,116.00
+  * Interior gypsum plasterboard wall lining (Flat): Repair: materials €1,354.10, labor €3,098.03, disposal €1,067.87  --> €5,520.00
+  * Solid timber door frame casing (Flat): Repair: materials €156.89, labor €475.02, disposal €118.09  --> €750.00
+
+Assessed total: €7,386.00
+VAT 20%: €1,477.20
+Total assessed: €8,863.20

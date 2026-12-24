@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001163
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * External load-bearing brick wall plaster finish (House): Repair: materials €2,943.65, labor €5,164.58, disposal €1,391.77  --> €9,500.00
+  * Internal partition wall gypsum board lining (House): Repair: materials €2,216.84, labor €4,744.75, disposal €2,538.41  --> €9,500.00
+  * Solid wood floorboards (House): Repair: materials €2,401.28, labor €3,974.08, disposal €1,384.64  --> €7,760.00
+  * Suspended ceiling plasterboard panel (House): Repair: materials €531.84, labor €738.66, disposal €109.50  --> €1,380.00
+  * Softwood window reveal casing (House): Repair: materials €518.59, labor €966.24, disposal €415.17  --> €1,900.00
+
+Assessed total: €30,040.00
+VAT 20%: €6,008.00
+Total assessed: €36,048.00

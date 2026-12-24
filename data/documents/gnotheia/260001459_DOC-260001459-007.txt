@@ -1,0 +1,17 @@
+Invoice No. F260001459
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Freestanding solid pine kitchen island counter (Household contents): Material €642.74, Labor €90.05, Disposal €67.21  ... €800.00
+  - Hand-woven natural fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic stoneware dinner service set (Household contents): Replacement item value  ... €548.03
+  - Upholstered fabric accent armchair (Household contents): Material €972.43, Labor €297.81, Disposal €267.96  ... €1,538.20
+  - Wooden freestanding pantry cupboard (Household contents): Material €607.10, Labor €83.55, Disposal €121.31  ... €811.96
+
+Subtotal: €4,048.19
+VAT 20%: €809.64
+Total: €4,857.83

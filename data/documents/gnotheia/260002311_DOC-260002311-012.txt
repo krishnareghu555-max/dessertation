@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002311
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Internal hallway parquet flooring (House): Repair: materials €1,763.27, labor €4,072.32, disposal €1,764.41  --> €7,600.00
+  * Bathroom ceramic wall tiling (House): Repair: materials €2,665.14, labor €4,820.18, disposal €1,814.68  --> €9,300.00
+  * Plasterboard partition walls (House): Repair: materials €2,895.56, labor €5,266.34, disposal €338.10  --> €8,500.00
+  * Kitchen built-in cabinetry framework (House): Replacement item value  --> €19,200.00
+  * Composite exterior back door frame (House): Repair: materials €507.67, labor €792.20, disposal €100.13  --> €1,400.00
+
+Assessed total: €46,000.00
+VAT 20%: €9,200.00
+Total assessed: €55,200.00

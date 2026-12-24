@@ -1,0 +1,17 @@
+Invoice No. F260001375
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Floor-length navy blue velvet drapes (Household contents): Replacement item value  ... €496.74
+  - Solid oak four-shelf bookcase (Household contents): Material €891.78, Labor €437.26, Disposal €125.70  ... €1,454.74
+  - Woven natural fiber area rug (Household contents): Material €262.01, Labor €68.70, Disposal €19.29  ... €350.00
+  - Genuine leather armchair (Household contents): Material €1,472.61, Labor €227.51, Disposal €153.96  ... €1,854.08
+  - Cotton linen bedding set (Household contents): Replacement item value  ... €760.19
+
+Subtotal: €4,915.75
+VAT 20%: €983.15
+Total: €5,898.90

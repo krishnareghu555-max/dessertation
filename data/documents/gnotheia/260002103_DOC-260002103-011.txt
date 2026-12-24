@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002103
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Ceramic Table Lamp with Linen Shade (Household contents): Repair: materials €371.90, labor €78.97, disposal €33.43  --> €484.30
+  * Wooden Mantel Clock (Household contents): Repair: materials €239.79, labor €98.76, disposal €53.93  --> €392.48
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Dell XPS 15 9530 Laptop Computer (Electronic devices): Repair: materials €1,308.12, labor €263.63, disposal €294.73  --> €1,866.48
+  * TP-Link Archer AX73 Wi-Fi Router (Electronic devices): Replacement item value  --> €503.16
+
+Assessed total: €4,711.22
+VAT 20%: €942.24
+Total assessed: €5,653.46

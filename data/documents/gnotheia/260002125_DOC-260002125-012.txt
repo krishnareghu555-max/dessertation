@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002125
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Main Electrical Distribution Panel (Flat): Replacement item value  --> €1,275.00
+  * Fixed Two-Core Copper Wiring Run (Flat): Repair: materials €148.76, labor €444.48, disposal €156.76  --> €750.00
+  * Built-In Double Socket Outlet Assembly (Flat): Replacement item value  --> €70.00
+  * Residual Current Circuit Breaker Module (Flat): Replacement item value  --> €4,250.00
+  * Fixed Ceiling Rose Junction Box (Flat): Repair: materials €1,259.27, labor €2,792.18, disposal €1,448.55  --> €5,500.00
+
+Assessed total: €11,845.00
+VAT 20%: €2,369.00
+Total assessed: €14,214.00

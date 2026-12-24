@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000751
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-02-27
+
+Damage assessment:
+  * North-facing load-bearing wall interior plaster finish (House): Repair: materials €2,775.16, labor €4,889.55, disposal €835.29  --> €8,500.00
+  * Roof sheathing board (Section B) (House): Repair: materials €6,616.71, labor €9,757.95, disposal €3,125.34  --> €19,500.00
+  * South elevation exterior window frame sealant (House): Replacement item value  --> €1,900.00
+  * Primary ceiling joist assembly (House): Repair: materials €2,278.88, labor €3,097.52, disposal €1,103.00  --> €6,479.40
+  * North gable end external brickwork pointing (House): Repair: materials €1,560.82, labor €4,015.84, disposal €1,623.34  --> €7,200.00
+
+Assessed total: €43,579.40
+VAT 20%: €8,715.88
+Total assessed: €52,295.28

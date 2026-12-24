@@ -1,0 +1,14 @@
+Invoice No. F260000614
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Household contents (Household contents): Material €1,263.50, Labor €391.63, Disposal €278.66  ... €1,933.79
+  - Sony PlayStation 5 CFI-1215B (Electronic devices): Material €552.60, Labor €110.99, Disposal €31.31  ... €694.90
+
+Subtotal: €2,628.69
+VAT 20%: €525.74
+Total: €3,154.43

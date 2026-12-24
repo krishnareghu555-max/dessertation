@@ -1,0 +1,23 @@
+Site Inspection Report
+Inspector Name: SYN-Inspector-75692
+Inspection Date: 2026-08-21
+Location: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Summary of Inspection:
+I conducted a physical site inspection of the residential property located at 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country to assess damage resulting from an incident on 2026-08-14. The property was confirmed to be occupied at the time of the loss. During the inspection, I observed significant damage to electronic devices and household contents consistent with a high-voltage transient event.
+Cause of Loss:
+The physical evidence indicates the cause of loss is a power surge from a nearby strike damaging electronics. The surge entered the home’s electrical distribution system during a severe summer thunderstorm and traveled through the internal wiring to connected devices.
+Detailed Damage Assessment:
+Living Room:
+In the living room, I inspected the Samsung QN90B 65-inch Neo QLED TV. The unit is destroyed. The main power supply board is completely blown, and the screen displays permanent vertical burn lines extending from the bottom edge. Located next to the television is the Sony PlayStation 5 Digital Edition. This console is also destroyed. The internal power supply unit has exploded, melting the surrounding components.
+Home Office:
+In the home office, the Apple MacBook Pro 16-inch M3 Max was found charging on the desk. The device is destroyed. The motherboard was fried instantly upon impact of the surge, rendering the device dead on arrival.
+Master Bedroom:
+The ASUS ROG Strix G15 Gaming Laptop was found plugged into a wall outlet in the master bedroom. This item is heavily damaged. The graphics processing unit (GPU) has burnt out, and there is evidence of smoke emission prior to shutdown.
+Hallway:
+Mounted in the hallway cabinet is the Netgear Nighthawk X10 Wi-Fi 6 Router. This device is destroyed. The entire circuit board is scorched black, and the plastic casing around the power port is melted.
+Kitchen:
+On the kitchen counter, the Bose SoundLink Flex Bluetooth Speaker was found. This item is moderately damaged. The internal battery management system was destroyed by the back-feed current, resulting in a short circuit.
+General Household Contents:
+Throughout the residence, specifically within the home entertainment and computing zones, I observed broader impacts on the household contents. These items are categorized as moderately damaged. The physical signs indicate overvoltage damage affecting various components and wiring associated with these systems.
+Conclusion:
+The inspection confirms extensive physical damage to the listed electronic devices caused by the power surge. The damage is consistent with the reported weather event and electrical failure mechanism.

@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-03-SYN09
+Date of Issuance: 2026-08-03
+Subject: Atmospheric Parameter Documentation for 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+EXECUTIVE SUMMARY:
+This report documents the meteorological and hydrological conditions recorded on 2026-08-03 in the vicinity of the specified coordinates. Data aggregation from ground-based monitoring stations and Doppler radar networks confirms the occurrence of a severe convective thunderstorm system characterized by extreme electrical activity, high-intensity precipitation, and destructive wind gusts. The atmospheric parameters align with a mature cumulonimbus development typical of late-summer instability.
+SYNOPSIS AND CLASSIFICATION:
+Event Classification: SEVERE CONVECTIVE THUNDERSTORM WITH DIRECT ATMOSPHERIC DISCHARGE
+Severity Index: HIGH (Category 3)
+Primary Risk Factors: Cloud-to-Ground Lightning, Extreme Wind Gusts, Intense Rainfall
+METEOROLOGICAL DATA LOG:
+Monitoring Station ID: SYN-WS-09-03 (Elevation: 215 m ASL)
+Reference Time: 16:30 – 17:15 Local Standard Time (LST)
+Peak Impact Timestamp: 16:45 LST
+1. PRECIPITATION:
+- Hourly Intensity: Exceeded 25.0 mm/hour between 16:40 and 16:55 LST.
+- Accumulation: Total precipitation measured at 48.2 mm over the two-hour observation window.
+- Radar Reflectivity: Peak Z-factor values reached 55 dBZ, indicating heavy convective rainfall and potential hail formation within the updraft core.
+2. WIND METRICS:
+- Sustained Speed: 45 km/h (South-Southwest sector).
+- Peak Gust Velocity: 85 km/h recorded at 16:42 LST.
+- Beaufort Scale Equivalent: Force 8 (Gale).
+- Turbulence Index: High vertical wind shear detected, contributing to localized downburst conditions.
+3. ELECTRICAL ACTIVITY:
+- Discharge Frequency: 42 cloud-to-ground (CG) flashes recorded within a 5-kilometer radius of the subject coordinates during the peak hour.
+- Strike Density: Elevated positive and negative polarity return strokes detected.
+- Atmospheric Potential Gradient: Sharp transient spikes recorded immediately preceding the 16:45 LST timestamp, consistent with a direct atmospheric discharge event.
+HYDROLOGICAL OBSERVATIONS:
+Rapid surface runoff generation was documented due to antecedent soil moisture saturation combined with the high-intensity rainfall rate. Localized flash flooding potential was elevated in low-lying topographical sections adjacent to the monitoring grid.
+TECHNICAL CONCLUSION:
+The aggregated data from Station SYN-WS-09-03 and regional radar networks confirms that on 2026-08-03 at approximately 16:45 LST, the specified location was subjected to a high-energy convective event. The recorded parameters—specifically the peak wind gust of 85 km/h, rainfall intensity exceeding 25 mm/hour, and high-frequency cloud-to-ground lightning activity—establish the presence of severe atmospheric conditions. These meteorological factors are technically consistent with the reported environmental impact at the referenced coordinates.
+AUTHORIZED SIGNATORY:
+Dr. A. Novák
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01, SYN-Country

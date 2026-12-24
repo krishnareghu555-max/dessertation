@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001896
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * South-Facing Exterior Render Section (House): Repair: materials €1,890.29, labor €3,466.34, disposal €1,603.37  --> €6,960.00
+  * North-West Composite Cladding Panel (House): Replacement item value  --> €1,440.00
+  * Main Roof Valley Gutter Assembly (House): Repair: materials €6,599.22, labor €10,345.40, disposal €2,555.38  --> €19,500.00
+  * East Facade Brickwork Mortar Joints (House): Repair: materials €937.05, labor €1,516.76, disposal €473.71  --> €2,927.52
+  * Rear Attic Skylight Sealant Perimeter (House): Repair: materials €2,259.67, labor €3,748.57, disposal €1,431.76  --> €7,440.00
+
+Assessed total: €38,267.52
+VAT 20%: €7,653.50
+Total assessed: €45,921.02

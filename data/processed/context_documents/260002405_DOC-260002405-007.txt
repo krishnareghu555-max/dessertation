@@ -1,0 +1,17 @@
+Invoice No. F260002405
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Solid pine dining table (Household contents): Material €1,833.53, Labor €631.88, Disposal €485.05  ... €2,950.46
+  - Thick wool pile area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered linen reading chair (Household contents): Material €495.62, Labor €168.77, Disposal €89.67  ... €754.06
+  - Hardwood freestanding bookcase (Household contents): Material €945.14, Labor €315.32, Disposal €207.27  ... €1,467.73
+  - Cotton sateen bedding ensemble (Household contents): Material €401.56, Labor €64.35, Disposal €85.33  ... €551.24
+
+Subtotal: €6,073.49
+VAT 20%: €1,214.70
+Total: €7,288.19

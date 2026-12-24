@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-18-SYN02-REV1
+Date of Issue: 2026-08-18
+LOCATION OF INTEREST:
+32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+REFERENCE STATION:
+SYN-MET-02 (Primary Synoptic Observatory for SYN-City-02)
+EVENT CLASSIFICATION:
+Severe Summer Convective Thunderstorm
+Severity Level: HIGH IMPACT / STORM FORCE
+METEOROLOGICAL OBSERVATIONS (14:00 – 19:00 LOCAL TIME):
+At approximately 16:30 local time, the reference station recorded the onset of a severe convective cell moving across the region. The following parameters were logged during the peak intensity period (16:45 – 17:15):
+- Sustained Wind Speed: 82 km/h (measured at standard 10-meter anemometer height)
+- Peak Gust Velocity: 115 km/h
+- Wind Direction: South-West, shifting rapidly to North-West
+- Hourly Precipitation: 28 mm (intense convective rainfall rate)
+- Atmospheric Pressure: Rapid fall of 4.2 hPa preceding the event onset
+- Lightning Activity: 12 cloud-to-ground strikes detected within a 5 km radius of the reported location
+HYDROLOGICAL AND ATMOSPHERIC ASSESSMENT:
+The event was characterized by strong convective downdrafts and high-velocity horizontal wind shear. The sustained wind speeds recorded exceeded the threshold typically associated with structural loading on external building fixtures. The intense precipitation rate resulted in rapid surface saturation and localized runoff, though no groundwater rise or prolonged inundation was observed. The meteorological profile indicates a classic severe thunderstorm structure with microburst potential.
+OFFICIAL DETERMINATION:
+Based on the calibrated data from station SYN-MET-02 and corroborating radar imagery, the National Hydrometeorological Institute confirms that a severe convective storm event occurred at the specified coordinates on 2026-08-18. The recorded wind speeds and convective intensity are physically consistent with the mechanism required to dislodge external fixtures and compromise roof cladding integrity. The event meets the meteorological criteria for a high-impact storm hazard.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Researcher
+Senior Meteorologist, NHMI Operations Center
+National Hydrometeorological Institute

@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-24 SYN-Family-76
+- Policy ID: PZ-PHI-500000077
+- Claim ID: 260000276
+- Date of loss: 2026-08-30
+- Date reported: 2026-08-31
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+- Contact phone: SYN-Phone+884 79 000079
+- Contact IBAN: VLT00 0000 0000 0000 0000 80
+Damaged items
+- LG OLED55C3 55-inch Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1900
+- Apple MacBook Air M3 Laptop Computer (Electronic devices / Overvoltage): REPAIR  Estimated cost: €3000
+- TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €650
+- Sony WH-1000XM5 Wireless Noise-Canceling Headphones (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €165
+- Samsung Galaxy Tab S9 FE Android Tablet (Electronic devices / Overvoltage): REPAIR  Estimated cost: €196
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-24 SYN-Family-76, and I am submitting this claim under policy number PZ-PHI-500000077, referenced as claim 260000276. I reside at 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country, and can be reached at SYN-Phone+884 79 000079. For settlement purposes, please use my VLT00 0000 0000 0000 0000 80 banking account. This claim concerns a loss event that occurred on Sunday, August 30, 2026, which I reported on August 31, 2026.
+During the late afternoon of that Sunday, a severe summer thunderstorm with intense lightning activity developed over our region. A direct lightning strike near the residential property triggered a high-voltage surge through the local utility grid that entered my home’s electrical distribution system. The primary mechanism of the loss was that a lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor, causing the household voltage to spike uncontrollably and physically damaging several standalone electronic devices throughout the dwelling. I want to clearly describe the condition and exact location of each affected item. In the living room, my LG OLED55C3 55-inch Smart Television was surge-damaged and destroyed; the internal power regulation board and HDMI interface circuitry were completely fried, rendering the display permanently black. On the desk in my home office, my Apple MacBook Air M3 laptop short-circuited heavily, with the motherboard suffering catastrophic damage that disabled all input and output functionality. On a shelf in the hallway, my TP-Link Archer AX73 dual-band Wi-Fi router was destroyed with visible burn marks on the external power adapter and internal switching components. In the bedroom, my Sony WH-1000XM5 wireless noise-canceling headphones were fried while resting on the dresser and plugged into a USB charger, destroying the battery management circuit and audio drivers. Finally, on the kitchen countertop, my Samsung Galaxy Tab S9 FE tablet was lightly damaged when the charging integrated circuit and display backlight drivers were scorched by the grid malfunction.
+The property was occupied when the event occurred, and I immediately took steps to manage the situation. I arranged for a professional assessment, and a licensed building electrician inspected the electrical panel and performed multimeter testing to confirm the overvoltage originated from the external grid surge rather than internal faults or gradual wear. The electrician verified the typical damage pattern of connected electronics being destroyed by the surge through the heat pump circuit. I have preserved all damaged items and provided photo documentation before any repairs.
+Regarding the necessary declarations: I confirm that all damaged household contents are owned by myself or permanent household members. I affirm that the insured location is used primarily for private residential purposes. I declare that there have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy. I took immediate mitigating action by disconnecting affected circuits to prevent further damage. I allow full inspection of the premises and have preserved all damaged items for review. This claim strictly covers physical hardware damage to the listed electronic devices caused by the overvoltage event on August 30, 2026, and excludes any software, stored data, building structures, or non-household commercial equipment.

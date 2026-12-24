@@ -1,0 +1,17 @@
+Invoice No. F260000630
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Heavy-gauge steel workshop toolbox with brass latches (Household contents): Material €240.59, Labor €59.58, Disposal €49.83  ... €350.00
+  - Canvas-covered folding storage bench (Household contents): Material €1,134.18, Labor €327.48, Disposal €156.68  ... €1,618.34
+  - Leather-bound gardening hand tool roll (Household contents): Material €141.62, Labor €48.99, Disposal €9.39  ... €200.00
+  - Telescopic aluminum extension ladder (Household contents): Replacement item value  ... €482.84
+  - Roll of thick cotton duck drop cloth (Household contents): Replacement item value  ... €1,918.42
+
+Subtotal: €4,569.60
+VAT 20%: €913.92
+Total: €5,483.52

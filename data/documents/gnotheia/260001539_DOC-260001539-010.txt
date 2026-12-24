@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001539
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Brick chimney stack assembly (House): Replacement item value  --> €7,600.00
+  * Natural slate roof tiling (House): Replacement item value  --> €17,800.00
+  * Plastered party wall finish (House): Repair: materials €2,533.20, labor €4,049.90, disposal €783.48  --> €7,366.58
+  * Timber ceiling joist framing (House): Repair: materials €3,357.40, labor €5,756.60, disposal €686.00  --> €9,800.00
+  * Reinforced concrete foundation footing (House): Repair: materials €2,476.08, labor €4,665.65, disposal €778.27  --> €7,920.00
+
+Assessed total: €50,486.58
+VAT 20%: €10,097.32
+Total assessed: €60,583.90

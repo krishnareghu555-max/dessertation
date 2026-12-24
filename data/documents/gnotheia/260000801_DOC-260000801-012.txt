@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000801
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Apple iPad Air M2 11-inch (Electronic devices): Replacement item value  --> €1,296.77
+  * Samsung QN90C Neo QLED 65-Inch Smart Television (Electronic devices): Replacement item value  --> €3,592.82
+  * Sony PlayStation 5 Slim Disc Edition Console (Electronic devices): Replacement item value  --> €599.45
+  * Dell XPS 8950 Desktop Personal Computer (Electronic devices): Replacement item value  --> €1,950.96
+  * ASUS ROG Rapture GT-AXE16000 Tri-Band WiFi Router (Electronic devices): Repair: materials €420.77, labor €110.50, disposal €4.18  --> €535.45
+  * LG OLED C3 Series 55-Inch Wall-Mounted Display (Electronic devices): Repair: materials €992.75, labor €82.60, disposal €113.59  --> €1,188.94
+
+Assessed total: €9,164.39
+VAT 20%: €1,832.88
+Total assessed: €10,997.27

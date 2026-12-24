@@ -1,0 +1,17 @@
+Invoice No. F260001592
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Double-layer plasterboard ceiling lining (House): Material €3,169.78, Labor €5,990.92, Disposal €839.30  ... €10,000.00
+  - Softwood timber roof rafters (House): Material €5,324.11, Labor €8,283.36, Disposal €1,350.08  ... €14,957.55
+  - Decorative painted plaster finish (House): Material €2,761.36, Labor €4,442.54, Disposal €796.10  ... €8,000.00
+  - Cast iron valley gutter assembly (House): Replacement item value  ... €8,000.00
+  - Solid wood floorboards (House): Material €2,339.22, Labor €4,147.23, Disposal €1,513.55  ... €8,000.00
+
+Subtotal: €48,957.55
+VAT 20%: €9,791.51
+Total: €58,749.06

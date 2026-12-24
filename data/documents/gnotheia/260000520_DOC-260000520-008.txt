@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-20
+- Policy ID: PZ-PBI-500000021
+- Claim ID: 260000520
+- Date of loss: 2026-08-18
+- Date reported: 2026-08-20
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to House
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+- Contact phone: SYN-Phone+884 23 000023
+- Contact IBAN: VLT00 0000 0000 0000 0000 24
+Damaged items
+- Main Consumer Unit Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €1900
+- Fixed Ring-Final Circuit Wiring (Kitchen) (House / Overvoltage): REPAIR  Estimated cost: €850
+- Built-in Double Wall Outlet Units (House / Overvoltage): REPLACEMENT  Estimated cost: €90
+- Internal Earthing Conductor Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €4600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-20 SYN-Family-20, and I am writing to formally submit a claim under Policy ID PZ-PBI-500000021 regarding significant damage sustained at my residential property located at 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country. The loss event occurred on Tuesday, 18 August 2026, and I am reporting this incident today, 20 August 2026, under Claim ID 260000520.
+On the afternoon of 18 August, the region was experiencing a severe summer thunderstorm characterized by heavy rainfall and frequent lightning strikes. While the property was occupied and being used for its intended residential purpose, a lightning strike occurred in the immediate vicinity of our home. This atmospheric event had a direct and devastating impact on our electrical supply. Specifically, lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously. However, the impact extended far beyond movable items; the surge penetrated the building's fixed electrical infrastructure, causing extensive structural damage to the house's wiring and distribution systems.
+Upon noticing the initial signs of electrical failure and the unusual sounds coming from the distribution area, I immediately took mitigating action. I disconnected the affected equipment from the power source to prevent any potential fire hazard or further escalation of the damage. Following this immediate safety measure, I arranged for a professional assessment of the damage by an independent certified electrician. Their inspection confirmed that the damage pattern is consistent with external grid overvoltage and surge, validating that the root cause was the lightning-induced power spike rather than any internal fault or lack of maintenance.
+The damage to the house is substantial and affects several critical components of the fixed installation. First, the Main Consumer Unit Distribution Board, which acts as the central enclosure housing the fuses and breakers located in the utility cupboard, was completely destroyed. The electrician noted that the casing displayed intense signs of arcing and heat distortion, and the internal busbars were melted due to the extreme high-voltage surge.
+Second, the fixed ring-final circuit wiring in the kitchen was heavily damaged. Approximately 45 meters of twin-and-earth copper cable, which runs behind the kitchen wall skirting boards and within the ceiling void, suffered severe insulation breakdown and short-circuiting. This damage has rendered the entire kitchen circuit unsafe, necessitating the total removal and replacement of the cabling.
+Third, a set of built-in double wall outlet units installed along the hallway and living room walls were destroyed. These are fixed socket outlets integrated into the walls; the plastic backboxes are now cracked and charred, and the internal contact terminals are burnt beyond repair.
+Finally, the internal earthing conductor assembly located in the basement utility area was compromised. The main earth bonding cables that connect the electrical intake to the building's grounding rod were severed and oxidized instantly by the surge current. This failure critically compromises the safety integrity of the fixed installation.
+It is important to clarify that while the surge did affect appliances, the primary subject of this claim is the damage to the house itself. The destruction of the distribution board, the kitchen cabling, the fixed outlets, and the earthing system represents a significant loss to the building's infrastructure. The electrician emphasized that these components are integral parts of the property and cannot be easily replaced without major renovation work. The severity of the arcing and melting observed in the utility cupboard and the basement confirms that the voltage levels exceeded the design limits of the entire installation. I am fully committed to cooperating with the claims process to ensure these repairs are handled correctly and safely.
+Regarding the required declarations, I confirm the following: I am the owner of this building and the insured location is used primarily as a residential dwelling as specified in the policy. There have been no material increases in risk, no changes to the property use, and no periods of long-term unoccupancy prior to this incident. Immediate mitigating action was taken to prevent further damage, and I allow full inspection of the property. I have preserved the damaged items and provided photo documentation for verification before any permanent repairs commence. I can be contacted for further details regarding this claim at SYN-Phone+884 23 000023 or via my banking account ending in VLT00 0000 0000 0000 0000 24.

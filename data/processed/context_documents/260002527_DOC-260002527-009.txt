@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0217-SYN10-WX
+DATE OF ISSUANCE: 2026-02-17
+REPORTING PERIOD: 2026-02-16 22:00 to 2026-02-17 08:00 (Local Standard Time)
+MONITORING STATION: SYN-MET-10-06 (Primary Surface & Atmospheric Node)
+COORDINATE REFERENCE: SYN-City-10 Sector 06
+SUBJECT PROPERTY LOCATION: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+EXECUTIVE SUMMARY OF ATMOSPHERIC CONDITIONS
+This report documents the meteorological and hydrological parameters recorded during a severe winter storm event affecting the specified location. The event was characterized by rapid accumulation of high-density wet snow, intermittent freezing rain deposition, and significant temperature oscillations. These conditions generated extreme static and dynamic structural loads on overhead building surfaces, exceeding standard regional design thresholds for the reporting period.
+DETAILED METEOROLOGICAL OBSERVATIONS
+1. Precipitation Profile:
+Total liquid-equivalent precipitation measured at 42.5 mm over a ten-hour interval. The precipitation regime consisted primarily of wet snow with a liquid-to-solid ratio of approximately 1:7.5. A secondary layer of freezing rain (8.4 mm liquid equivalent) was deposited between 02:15 and 04:40, forming a continuous glaze ice coating on exposed upper surfaces.
+2. Snow Accumulation and Density:
+Ground-level snow depth reached 68 cm by 06:00. Overhead surface accumulation was estimated between 55 cm and 72 cm, dependent on surface friction coefficients and wind exposure. In-situ density sampling indicated a compacted wet-snow profile ranging from 380 to 420 kg/m³. This high density significantly increased the gravitational load exerted on structural overhead elements.
+3. Temperature Regime and Thermal Stress:
+Ambient air temperature oscillated between -5.2°C and +1.8°C throughout the event window. Three distinct freeze-thaw cycles were recorded within a six-hour period. These fluctuations induced repeated expansion and contraction in accumulated snowpack and ice layers, reducing internal cohesion and increasing shear stress on supporting frameworks.
+4. Wind Dynamics and Load Distribution:
+Sustained winds averaged 12 m/s from the northwest, with peak gusts reaching 24 m/s. Wind-driven redistribution created asymmetric snow loading, with localized drifts increasing surface pressure by up to 45% on leeward overhead sections. Dynamic wind loading combined with static snow weight produced compound structural stress.
+HYDROLOGICAL ASSESSMENT
+Surface infiltration was minimal due to frozen subsurface soil layers. However, thermal gradient reversal during temperature peaks caused localized meltwater generation beneath ice-glazed overhead surfaces. This resulted in controlled seepage of water along upper structural planes before refreezing. No evidence of groundwater rise or flood-related hydrological activity was recorded. All observed moisture movement was directly attributable to phase changes within the snow-ice accumulation profile.
+STRUCTURAL LOAD CALCULATIONS AND SEVERITY CLASSIFICATION
+Based on recorded snow depth, density, and ice glaze thickness, the calculated static snow load on horizontal overhead surfaces ranged from 2.1 to 2.8 kPa. Peak localized pressure, accounting for wind drift and asymmetric distribution, reached 3.2 kPa. These values exceed the standard regional design load for non-reinforced overhead architectural elements.
+The event is classified as Category IV — Extreme Winter Storm with Critical Structural Load Impact. The primary physical mechanism of structural stress was the combined weight of dense wet snow and glaze ice, exacerbated by thermal cycling and wind-induced load redistribution. The meteorological data confirms that the environmental forces acting upon the building’s overhead surfaces were sufficient to induce material failure under standard load-bearing assumptions.
+CONCLUSION
+The National Hydrometeorological Institute confirms that the weather conditions on 2026-02-17 constituted a severe winter storm event. The recorded parameters—specifically high-density snow accumulation, freezing rain glaze, temperature oscillations, and wind-driven load asymmetry—created exceptional structural stress on the building’s overhead surfaces. The data supports the conclusion that the primary cause of structural compromise was the direct application of snow and ice weight, compounded by thermally induced hydrological seepage and dynamic environmental loading. The resulting environmental impact necessitated immediate structural stabilization measures.
+AUTHORIZED SIGNATURE
+Dr. E. V. Kolar
+Chief Meteorologist, Regional Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

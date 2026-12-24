@@ -1,0 +1,18 @@
+Invoice No. F260000451
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-08-11
+Due Date: 2026-08-25
+
+Items:
+  - Corrugated galvanized steel roof panel (House): Replacement item value  ... €1,500.00
+  - Bituminous waterproof roof underlayment membrane (House): Material €4,836.88, Labor €11,991.86, Disposal €3,171.26  ... €20,000.00
+  - Softwood structural ceiling joist beam (House): Material €3,702.41, Labor €4,487.27, Disposal €1,810.32  ... €10,000.00
+  - Gypsum plasterboard ceiling tile (House): Replacement item value  ... €10,000.00
+  - Fiberglass cavity wall insulation batt (House): Material €2,750.40, Labor €6,556.83, Disposal €692.77  ... €10,000.00
+  - Aluminum exterior gutter downspout (House): Material €2,426.72, Labor €3,980.47, Disposal €1,592.81  ... €8,000.00
+
+Subtotal: €59,500.00
+VAT 20%: €11,900.00
+Total: €71,400.00

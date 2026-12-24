@@ -1,0 +1,17 @@
+Invoice No. F260002389
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid oak dining table with six chairs (Household contents): Material €1,703.01, Labor €766.32, Disposal €422.34  ... €2,891.67
+  - Cotton-polyester blend area rug (Household contents): Replacement item value  ... €350.00
+  - Wooden bookshelf unit (Household contents): Material €1,148.57, Labor €189.82, Disposal €135.62  ... €1,474.01
+  - Fabric-upholstered armchair (Household contents): Replacement item value  ... €1,822.78
+  - Ceramic decorative vase collection (Household contents): Replacement item value  ... €10,564.43
+
+Subtotal: €17,102.89
+VAT 20%: €3,420.58
+Total: €20,523.47

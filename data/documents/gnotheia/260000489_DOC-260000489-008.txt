@@ -1,0 +1,14 @@
+Invoice No. F260000489
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - damaged Household contents (Household contents): Material €891.00, Labor €143.08, Disposal €81.11  ... €1,115.19
+  - damaged Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €327.80, Labor €583.69, Disposal €279.47  ... €1,190.96
+
+Subtotal: €2,306.15
+VAT 20%: €461.23
+Total: €2,767.38

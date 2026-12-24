@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001201
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Woven cotton bath mat (Household contents): Repair: materials €54.80, labor €11.80, disposal €2.91  --> €69.51
+  * Solid wood storage stool (Household contents): Repair: materials €558.72, labor €187.97, disposal €86.74  --> €833.43
+  * Ceramic soap dispenser set (Household contents): Replacement item value  --> €1,808.08
+  * Natural fiber laundry basket (Household contents): Repair: materials €98.29, labor €42.52, disposal €9.19  --> €150.00
+  * Glass perfume storage box (Household contents): Repair: materials €69.22, labor €6.21, disposal €14.57  --> €90.00
+  * Linen hand towel set (Household contents): Repair: materials €66.17, labor €21.55, disposal €2.28  --> €90.00
+
+Assessed total: €3,041.02
+VAT 20%: €608.20
+Total assessed: €3,649.22

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001260
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Reinforced concrete perimeter foundation footing (House): Repair: materials €2,941.56, labor €3,504.09, disposal €594.35  --> €7,040.00
+  * Brick masonry exterior load-bearing wall (House): Repair: materials €2,636.36, labor €5,832.09, disposal €1,031.55  --> €9,500.00
+  * Clay pantile roofing assembly (House): Repair: materials €2,226.76, labor €4,026.51, disposal €1,246.73  --> €7,500.00
+  * Timber casement window frame (House): Replacement item value  --> €1,900.00
+  * Cast iron underground drainage stack (House): Repair: materials €1,453.82, labor €3,943.48, disposal €1,562.70  --> €6,960.00
+
+Assessed total: €32,900.00
+VAT 20%: €6,580.00
+Total assessed: €39,480.00

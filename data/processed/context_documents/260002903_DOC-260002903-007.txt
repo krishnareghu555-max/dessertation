@@ -1,0 +1,18 @@
+Invoice No. F260002903
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Clay Pantile Roof Covering (Southern Rear Slope) (House): Replacement item value  ... €20,000.00
+  - Timber Roof Rafters (Rear Section) (House): Material €5,664.28, Labor €11,345.69, Disposal €2,990.03  ... €20,000.00
+  - Rendered Brickwork Façade (Upper Rear Wall) (House): Material €3,557.44, Labor €5,572.64, Disposal €869.92  ... €10,000.00
+  - Softwood Fascia Board (Rear Eave Line) (House): Replacement item value  ... €8,000.00
+  - Double-Glazed Casement Window Unit (Master Bedroom) (House): Replacement item value  ... €2,000.00
+  - Cast Iron Rainwater Gutter (Rear Run) (House): Replacement item value  ... €8,000.00
+
+Subtotal: €68,000.00
+VAT 20%: €13,600.00
+Total: €81,600.00

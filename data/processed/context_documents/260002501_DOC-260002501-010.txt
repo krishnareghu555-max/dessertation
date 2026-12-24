@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002501
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Built-in wooden kitchen cabinet carcasses (Flat): Replacement item value  --> €13,950.00
+  * Plasterboard ceiling lining panels (Flat): Repair: materials €287.03, labor €897.43, disposal €215.54  --> €1,400.00
+  * Aluminum-framed double-glazed window unit (Flat): Repair: materials €312.15, labor €523.69, disposal €264.16  --> €1,100.00
+  * Ceramic floor tile surfacing (Flat): Repair: materials €1,268.56, labor €1,960.36, disposal €260.23  --> €3,489.15
+  * Galvanized steel ventilation ductwork (Flat): Replacement item value  --> €1,400.00
+
+Assessed total: €21,339.15
+VAT 20%: €4,267.83
+Total assessed: €25,606.98

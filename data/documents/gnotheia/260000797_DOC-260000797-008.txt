@@ -1,0 +1,17 @@
+Invoice No. F260000797
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Red Clay Hip Roof Tiles (House): Replacement item value  ... €20,000.00
+  - Grey Asbestos-Cement External Cladding Panels (House): Material €452.45, Labor €863.44, Disposal €184.11  ... €1,500.00
+  - Clear Polycarbonate Attic Skylight Unit (House): Replacement item value  ... €8,000.00
+  - Galvanized Steel Fascia Board Section (House): Material €2,253.00, Labor €4,606.22, Disposal €1,140.78  ... €8,000.00
+  - Cast Iron Rainwater Downpipe Segment (House): Material €1,622.39, Labor €4,806.95, Disposal €1,570.66  ... €8,000.00
+
+Subtotal: €45,500.00
+VAT 20%: €9,100.00
+Total: €54,600.00

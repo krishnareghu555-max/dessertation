@@ -1,0 +1,18 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-88867
+Inspection Date: 2026-09-01
+Property Address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+Date of Loss: 2026-08-28
+REPORT SUMMARY
+This report details the physical inspection of the residential flat located at 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country. The inspection was conducted on 2026-09-01 to assess damage resulting from a loss event on 2026-08-28. The property is confirmed as an occupied residential dwelling.
+CAUSE OF LOSS ASSESSMENT
+Physical evidence confirms the cause of loss is Faulty internal wiring causing structural damage from localized overvoltage and overheating. A certified building electrician verified overvoltage signatures consistent with a sudden power surge interacting with pre-existing wiring faults during a period of high ambient summer temperatures and grid voltage fluctuations. There is no physical evidence of intentional acts, lack of maintenance, dampness, or infestation.
+DETAILED DAMAGE FINDINGS
+1. Main Consumer Unit Enclosure with Internal Busbar Assembly (Flat): Located in the kitchen utility alcove. The unit is assessed as destroyed. The thermoplastic casing is severely distorted and charred black due to intense localized heat from overvoltage arcing. Internal copper busbars exhibit partial melting at termination points. The entire unit requires replacement.
+2. Fixed Copper Cable Run (Circuit 4) Behind Partition Wall (Flat): Located within the hallway studwork separating the corridor from the bedroom. The cable run is heavily damaged. XLPE insulation is heavily degraded and carbonized along a 1.5-meter stretch where current overload exceeded conductor capacity. Conductors are exposed and brittle.
+3. Double-Gang Wall Socket Outlet Assembly (Flat): Mounted on the interior face of the bedroom 1 partition wall. The assembly is destroyed. The housing is warped and melted around terminal screws due to a sustained arc fault. Contact plates are fused together, and fixing screws are seized in the substrate.
+4. Gypsum Plasterboard Lining Section Covering Affected Cavity (Flat): Located over the hallway ceiling void above the damaged conduit. The lining is moderately damaged. The surface displays extensive radial cracking and deep heat discoloration extending outward from the point of maximum thermal exposure. The structural integrity of the sheet is compromised.
+5. Rigid PVC Electrical Conduit Trunking Segment (Flat): Fixed to the bathroom ceiling joists. The segment is heavily damaged. The outer shell has softened and collapsed inward at junction boxes due to excessive thermal load exceeding the material rating during the surge event.
+STRUCTURAL IMPACT AND CONCLUSION
+The damage is strictly confined to the private flat boundaries. Significant thermal damage has been inflicted upon the fixed electrical installations and the adjacent building fabric, including partition walls and ceiling linings. No stolen or removed items were observed; spaces are clear of personal property. The physical condition of the property reflects significant thermal degradation consistent with the stated overvoltage event.
+End of Report.

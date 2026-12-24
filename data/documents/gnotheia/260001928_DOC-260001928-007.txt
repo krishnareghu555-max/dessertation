@@ -1,0 +1,17 @@
+Invoice No. F260001928
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Solid Oak Dining Table (Household contents): Replacement item value  ... €2,982.77
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Leather Recliner Chair (Household contents): Replacement item value  ... €1,982.53
+  - Sterling Silver Tea Service (Household contents): Replacement item value  ... €9,744.72
+  - Cashmere Throw Blanket (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €15,410.02
+VAT 20%: €3,082.00
+Total: €18,492.02

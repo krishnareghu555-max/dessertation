@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000967
+Assessor: SYN-Inspector-8318
+Address: 326 SYN-Street-8318, SYN-City-08, KRP-22 01, SYN-Country
+Property Address: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Phone: SYN-Phone+884 17 008317
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * South-facing external cement-render wall section (House): Repair: materials €2,560.35, labor €6,419.74, disposal €919.91  --> €9,900.00
+  * Living room interior plaster finish (south wall) (House): Repair: materials €2,831.02, labor €4,755.17, disposal €1,213.81  --> €8,800.00
+  * Bedroom window reveal masonry surround (House): Repair: materials €320.07, labor €965.23, disposal €414.70  --> €1,700.00
+  * Upper hallway ceiling plasterboard panel (House): Repair: materials €408.51, labor €729.04, disposal €257.45  --> €1,395.00
+  * Load-bearing brickwork backing to affected south wall (House): Repair: materials €840.49, labor €1,245.12, disposal €313.35  --> €2,398.96
+
+Assessed total: €24,193.96
+VAT 20%: €4,838.79
+Total assessed: €29,032.75

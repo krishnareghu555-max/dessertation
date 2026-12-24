@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-75
+- Policy ID: PZ-PBI-000000076
+- Claim ID: 260002175
+- Date of loss: 2026-02-19
+- Date reported: 2026-02-21
+- Risk: Weight of snow or ice
+- Cause of loss: Rapid snowmelt caused localized flooding around the property
+- Loss summary: Damage to House
+- Damage description: Rapid snowmelt caused localized flooding around the property
+- Contact address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+- Contact phone: SYN-Phone+884 78 000078
+- Contact IBAN: VLT00 0000 0000 0000 0000 79
+Damaged items
+- Rear elevation exterior masonry wall panel (House / Weight of snow or ice): REPAIR  Estimated cost: €1200
+- Basement concrete floor slab surface layer (House / Weight of snow or ice): REPAIR  Estimated cost: €12000
+- Internal load-bearing timber stud wall frame (House / Weight of snow or ice): REPAIR  Estimated cost: €8000
+- External uPVC rain gutter run section (House / Weight of snow or ice): REPLACEMENT  Estimated cost: €7000
+- Basement ceiling plasterboard lining sheet (House / Weight of snow or ice): REPLACEMENT  Estimated cost: €9000
+- Roof valley l flashing strip (House / Weight of snow or ice): REPAIR  Estimated cost: €8500
+Incident details
+- Property occupied: True
+- Mitigation: Removed the snow load from the affected structure; Made the area safe below the affected structure
+Claimant narrative
+I am SYN-Given-23 SYN-Family-75, the named policyholder on policy number PZ-PBI-000000076, formally submitting this claim for the loss event that occurred at my insured residential property located at 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country. The incident transpired on the morning of Thursday, 2026-02-19, and I subsequently reported the loss on 2026-02-21 under claim identifier 260002175. The root cause of this damage is classified under the weight of snow or ice, which directly resulted in rapid snowmelt caused localized flooding around the property.
+During the winter season, a significant accumulation of heavy snow placed excessive pressure on the roofline of my house. As temperatures increased rapidly, the resulting meltwater overwhelmed the drainage capacity. The external uPVC rain gutter run section positioned along the rear roof eaves could not withstand the mechanical stress of the compacted snow and ice weight, leading to multiple longitudinal cracks and displaced brackets. This structural failure allowed uncontrolled overflow, which created the localized flooding condition around the building's perimeter.
+The infiltrating meltwater caused extensive damage to the building fabric. The rear elevation exterior masonry wall panel in the exterior rear wall exhibits deep water saturation and efflorescence staining extending approximately 1.5 meters upward from ground level due to prolonged exposure. Inside the basement utility area, the basement concrete floor slab surface layer is heavily water-damaged, showing widespread dampness, moisture retention, and minor spalling along expansion joints. The rising damp also destroyed the basement ceiling plasterboard lining sheet beneath the first-floor joists, causing severe sagging, delamination, and brown water staining. Furthermore, capillary action from adjacent wet walls warped the internal load-bearing timber stud wall frame separating the hallway from the living area. Finally, thermal contraction cycles and snow load shifting deformed the roof valley l flashing strip in the roof valley, lifting its seams.
+Immediately upon identifying the issue, I took mitigating action by removing the snow load from the affected structure and making the area safe below the affected structure. Regarding the status of the property and my obligations, I confirm the following: the building and business premises are owned by me, and the insured location is used primarily for its intended residential purpose. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. I fully allow inspection and have preserved the damaged items and provided photo documentation prior to any permanent repairs. For correspondence regarding this claim, please contact me at SYN-Phone+884 78 000078 or via my bank account VLT00 0000 0000 0000 0000 79.

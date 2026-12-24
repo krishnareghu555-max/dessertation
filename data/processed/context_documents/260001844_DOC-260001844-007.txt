@@ -1,0 +1,17 @@
+Invoice No. F260001844
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Dark Grey Woven Fabric Sofa (Household contents): Material €2,201.18, Labor €845.18, Disposal €698.66  ... €3,745.02
+  - Solid Oak Dining Table Set (Household contents): Material €1,289.23, Labor €373.72, Disposal €89.84  ... €1,752.79
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Beige Linen Window Drapes (Household contents): Material €345.59, Labor €101.59, Disposal €21.96  ... €469.14
+  - Upholstered Reading Armchair (Household contents): Material €1,307.70, Labor €257.23, Disposal €335.81  ... €1,900.74
+
+Subtotal: €8,217.69
+VAT 20%: €1,643.54
+Total: €9,861.23

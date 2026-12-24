@@ -1,0 +1,17 @@
+Invoice No. F260000526
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Engraved silver pocket watch (Household contents): Replacement item value  ... €13,541.18
+  - Full-grain leather bifold wallet (Household contents): Replacement item value  ... €362.62
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Cashmere evening wrap (Household contents): Replacement item value  ... €1,871.57
+  - Solid brass decorative bookends (Household contents): Replacement item value  ... €1,997.82
+
+Subtotal: €18,123.19
+VAT 20%: €3,624.64
+Total: €21,747.83

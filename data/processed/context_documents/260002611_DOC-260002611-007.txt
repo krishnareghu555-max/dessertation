@@ -1,0 +1,17 @@
+Invoice No. F260002611
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Upholstered beige linen armchair (Household contents): Material €1,466.78, Labor €272.96, Disposal €214.76  ... €1,954.50
+  - Wool-blend hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak wooden coffee table (Household contents): Material €1,099.09, Labor €317.14, Disposal €180.58  ... €1,596.81
+  - Cotton quilted comforter set (Household contents): Replacement item value  ... €486.93
+  - Ceramic decorative storage jar (Household contents): Material €152.98, Labor €54.44, Disposal €11.51  ... €218.93
+
+Subtotal: €4,607.17
+VAT 20%: €921.43
+Total: €5,528.60

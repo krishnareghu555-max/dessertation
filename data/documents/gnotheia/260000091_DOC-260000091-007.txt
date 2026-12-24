@@ -1,0 +1,18 @@
+Invoice No. F260000091
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Hand-woven wool area rug (Household contents): Material €227.33, Labor €76.14, Disposal €46.53  ... €350.00
+  - Solid oak dining chair set (Household contents): Material €547.03, Labor €108.20, Disposal €91.96  ... €747.19
+  - Cotton linen curtain panels (Household contents): Material €216.49, Labor €83.15, Disposal €50.36  ... €350.00
+  - Leather-bound hardcover book collection (Household contents): Material €107.14, Labor €22.69, Disposal €14.45  ... €144.28
+  - Wooden storage cabinet (Household contents): Material €1,256.16, Labor €459.38, Disposal €156.82  ... €1,872.36
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €177.68, Labor €329.89, Disposal €125.85  ... €633.42
+
+Subtotal: €4,097.25
+VAT 20%: €819.45
+Total: €4,916.70

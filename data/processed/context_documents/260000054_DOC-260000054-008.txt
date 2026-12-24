@@ -1,0 +1,19 @@
+Invoice No. F260000054
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Sony Bravia XR-65A80L 65-inch OLED Television (Electronic devices): Replacement item value  ... €3,012.24
+  - Denon AVR-X3800H Home Theater Receiver (Electronic devices): Material €1,299.90, Labor €237.03, Disposal €84.00  ... €1,620.93
+  - Apple MacBook Pro 16-inch M3 Max Laptop (Electronic devices): Replacement item value  ... €2,295.70
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Material €469.46, Labor €60.89, Disposal €55.67  ... €586.02
+  - Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  ... €678.89
+  - Household contents (Household contents): Material €1,087.37, Labor €204.82, Disposal €117.49  ... €1,409.68
+
+Subtotal: €11,142.81
+VAT 20%: €2,228.56
+Total: €13,371.37

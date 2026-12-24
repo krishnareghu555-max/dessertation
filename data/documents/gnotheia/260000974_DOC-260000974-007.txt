@@ -1,0 +1,18 @@
+Invoice No. F260000974
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Household contents (Household contents): Material €842.35, Labor €379.14, Disposal €174.76  ... €1,396.25
+  - Sony Bravia XR-65A95K 65-inch OLED TV (Electronic devices): Replacement item value  ... €3,141.19
+  - Samsung QN65Q80C 65-inch QLED TV due to power surge (Electronic devices): Replacement item value  ... €3,356.36
+  - Apple MacBook Pro (14-inch, M2 chip) (Electronic devices): Replacement item value  ... €2,408.65
+  - Xiaomi Mi Electric Scooter Pro 2 (Electronic devices): Material €1,589.57, Labor €204.33, Disposal €92.69  ... €1,886.59
+  - Sonos Arc Soundbar (Electronic devices): Replacement item value  ... €563.63
+
+Subtotal: €12,752.67
+VAT 20%: €2,550.53
+Total: €15,303.20

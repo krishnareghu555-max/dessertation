@@ -1,0 +1,17 @@
+Invoice No. F260002961
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Solid oak double-door wardrobe (Household contents): Material €1,479.00, Labor €576.41, Disposal €263.95  ... €2,319.36
+  - Heavy wool area rug (Household contents): Replacement item value  ... €350.00
+  - Glass display cabinet (Household contents): Material €72.02, Labor €22.74, Disposal €5.24  ... €100.00
+  - Set of leather-bound encyclopedias (Household contents): Replacement item value  ... €149.02
+  - Decorative ceramic floor vase (Household contents): Material €3,433.33, Labor €1,065.69, Disposal €366.40  ... €4,865.42
+
+Subtotal: €7,783.80
+VAT 20%: €1,556.76
+Total: €9,340.56

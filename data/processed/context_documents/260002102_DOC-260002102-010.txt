@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002102
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Reinforced concrete load-bearing rear wall segment (House): Repair: materials €3,631.12, labor €5,238.26, disposal €630.62  --> €9,500.00
+  * Perimeter strip foundation slab (southwest quadrant) (House): Repair: materials €2,441.31, labor €3,548.34, disposal €1,510.35  --> €7,500.00
+  * Timber-framed glazed patio door assembly (House): Replacement item value  --> €1,400.00
+  * Plasterboard internal partition wall (utility corridor) (House): Repair: materials €3,182.62, labor €4,684.10, disposal €933.28  --> €8,800.00
+  * Cast iron drainage downpipe cluster (House): Repair: materials €2,551.15, labor €3,895.63, disposal €1,053.22  --> €7,500.00
+  * Brick veneer cladding panel (House): Repair: materials €356.13, labor €799.12, disposal €244.75  --> €1,400.00
+
+Assessed total: €36,100.00
+VAT 20%: €7,220.00
+Total assessed: €43,320.00

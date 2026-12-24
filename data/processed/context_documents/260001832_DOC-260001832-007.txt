@@ -1,0 +1,17 @@
+Invoice No. F260001832
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid pine multi-compartment tool cabinet (Household contents): Material €1,193.98, Labor €338.60, Disposal €361.02  ... €1,893.60
+  - Thick woven wool area rug with geometric border (Household contents): Replacement item value  ... €350.00
+  - Canvas utility storage bags set (Household contents): Material €1,129.92, Labor €459.48, Disposal €288.32  ... €1,877.72
+  - Wooden framed vintage landscape prints collection (Household contents): Material €217.30, Labor €73.63, Disposal €34.19  ... €325.12
+  - Heavy cotton canvas cam tent with aluminum poles (Household contents): Material €1,320.76, Labor €571.30, Disposal €107.34  ... €1,999.40
+
+Subtotal: €6,445.84
+VAT 20%: €1,289.17
+Total: €7,735.01

@@ -1,0 +1,41 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-58
+- Policy ID: PZ-PBI-000000059
+- Claim ID: 260000758
+- Date of loss: 2026-07-16
+- Date reported: 2026-07-18
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to House
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+- Contact phone: SYN-Phone+884 61 000061
+- Contact IBAN: VLT00 0000 0000 0000 0000 62
+Damaged items
+- Main electrical distribution panel (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Double-gang wall socket outlet (House / Overvoltage): REPAIR  Estimated cost: €70
+- Copper ring-main wiring cable (House / Overvoltage): REPAIR  Estimated cost: €1200
+- Light switch plate assembly (House / Overvoltage): REPAIR  Estimated cost: €150
+- Junction box cover plate (House / Overvoltage): REPAIR  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Details
+My name is SYN-Given-6 SYN-Family-58, and I am the policyholder for policy number PZ-PBI-000000059. I am submitting this claim, reference number 260000758, regarding damage to my residential property located at 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country.
+Incident Overview
+On Thursday, July 16, 2026, during the late afternoon, a severe summer thunderstorm developed in our area with heavy rain and frequent lightning activity. While my family and I were present in the home, a lightning strike occurred nearby, which triggered a significant high-voltage surge across the local utility grid. This sudden overvoltage event traveled directly through the service line into my house, causing immediate and extensive physical damage to the fixed electrical infrastructure and wiring systems throughout the building.
+Description of Damage
+The electrical surge destroyed the main electrical distribution panel housed in the utility cupboard near the front hall. The internal busbars show clear signs of arc-flash melting, and several molded case circuit breakers are charred and fused shut from the excessive current. In the kitchen, the double-gang wall socket mounted on the island support pillar is heavily damaged; the plastic faceplate has warped and cracked around the earth pin, and the internal brass terminals are blackened and pitted from electrical arcing. Behind the hallway ceiling plasterboard, approximately three meters of the copper ring-main wiring cable has short-circuited. The protective sheathing is scorched and peeled back, exposing copper conductors that are now oxidized and brittle due to thermal overload. Additionally, the light switch plate on the master bedroom door frame is fried, with a seized rocker mechanism and distinct yellow-brown scorch marks on the cover. Finally, the junction box cover plate in the bathroom ceiling rose is distorted and bowed outward from the rapid heating caused by the voltage spike.
+Mitigation Steps
+Upon discovering the damage and unusual burning odors, I immediately disconnected the affected electrical systems from the main power supply to prevent any fire hazard or further electrical faults. I subsequently arranged for a certified independent electrician to conduct a professional assessment, who confirmed the presence of an overvoltage signature at the mains entry point consistent with a lightning-induced grid surge.
+Declarations
+I confirm the following statements regarding this claim and my policy:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.
+Contact Information
+For any further communication or verification regarding this claim, you may reach me at SYN-Phone+884 61 000061. For settlement purposes, please use the following banking details: IBAN VLT00 0000 0000 0000 0000 62.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002576
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Load-bearing gypsum board partition wall (House): Repair: materials €2,437.00, labor €5,843.21, disposal €1,519.79  --> €9,800.00
+  * Suspension-mounted l ceiling grid (House): Repair: materials €3,286.36, labor €5,279.09, disposal €934.55  --> €9,500.00
+  * External masonry facade render coating (House): Repair: materials €2,604.35, labor €4,033.68, disposal €321.97  --> €6,960.00
+  * Hardwood door frame casing assembly (House): Repair: materials €436.77, labor €764.56, disposal €268.67  --> €1,470.00
+  * Interior reinforced concrete floor screed slab (House): Repair: materials €3,610.26, labor €6,502.16, disposal €1,767.58  --> €11,880.00
+
+Assessed total: €39,610.00
+VAT 20%: €7,922.00
+Total assessed: €47,532.00

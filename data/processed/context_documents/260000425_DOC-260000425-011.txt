@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000425
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Clay plain roof tiles on rear slope (House): Replacement item value  --> €19,500.00
+  * Brick chimney stack and flue liner (House): Replacement item value  --> €7,500.00
+  * Softwood ceiling joists in attic void (House): Replacement item value  --> €9,500.00
+  * Internal plaster finish on first-floor landing (House): Repair: materials €3,386.24, labor €5,880.43, disposal €2,233.33  --> €11,500.00
+  * Rendered exterior wall surface on gable end (House): Repair: materials €1,603.14, labor €2,268.47, disposal €1,100.98  --> €4,972.59
+
+Assessed total: €52,972.59
+VAT 20%: €10,594.52
+Total assessed: €63,567.11

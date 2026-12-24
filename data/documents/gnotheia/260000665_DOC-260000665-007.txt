@@ -1,0 +1,18 @@
+Invoice No. F260000665
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-01-14
+Due Date: 2026-01-28
+
+Items:
+  - Leather recliner armchair (Household contents): Replacement item value  ... €1,892.29
+  - Solid wood dining table (Household contents): Material €2,049.02, Labor €728.82, Disposal €140.11  ... €2,917.95
+  - Wool area rug (Household contents): Replacement item value  ... €350.00
+  - Down-filled comforter (Household contents): Material €339.92, Labor €110.84, Disposal €24.80  ... €475.56
+  - Ceramic decorative vases (Household contents): Replacement item value  ... €6,867.79
+  - Wooden bookcase (Household contents): Material €525.06, Labor €155.52, Disposal €119.42  ... €800.00
+
+Subtotal: €13,303.59
+VAT 20%: €2,660.72
+Total: €15,964.31

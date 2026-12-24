@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001156
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,444.01, labor €327.38, disposal €63.32  --> €1,834.71
+  * Samsung QN55Q80C 55-inch QLED Smart TV (Electronic devices): Replacement item value  --> €1,831.22
+  * Apple MacBook Air M2 13-inch Laptop (Electronic devices): Repair: materials €1,587.15, labor €344.27, disposal €131.96  --> €2,063.38
+  * Sony PlayStation 5 Slim Console (Electronic devices): Replacement item value  --> €599.81
+  * Canon EOS R6 Mark II DSLR Camera Body (Electronic devices): Repair: materials €440.81, labor €114.85, disposal €56.21  --> €611.87
+  * Dell XPS Tower 7930 Desktop PC (Electronic devices): Replacement item value  --> €2,069.79
+  * Nespresso Vertuo Next Coffee Machine (Electronic devices): Repair: materials €271.99, labor €38.82, disposal €33.89  --> €344.70
+
+Assessed total: €9,355.48
+VAT 20%: €1,871.10
+Total assessed: €11,226.58

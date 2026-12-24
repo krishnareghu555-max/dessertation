@@ -1,0 +1,17 @@
+Invoice No. F260000196
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Three-seater dark grey linen sofa (Household contents): Material €2,980.95, Labor €507.46, Disposal €241.03  ... €3,729.44
+  - Large wool area rug with geometric border (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding bookcase (Household contents): Material €612.78, Labor €178.22, Disposal €163.32  ... €954.32
+  - Queen-sized cotton bedding set (Household contents): Material €545.50, Labor €134.37, Disposal €55.31  ... €735.18
+  - Set of four upholstered dining chairs (Household contents): Material €526.21, Labor €117.40, Disposal €126.83  ... €770.44
+
+Subtotal: €6,539.38
+VAT 20%: €1,307.88
+Total: €7,847.26

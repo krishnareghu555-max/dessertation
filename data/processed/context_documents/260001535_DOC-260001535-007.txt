@@ -1,0 +1,17 @@
+Invoice No. F260001535
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Main Electrical Distribution Board Assembly (House): Replacement item value  ... €1,500.00
+  - Hallway Wall Cavity Copper Wiring Run (House): Replacement item value  ... €800.00
+  - Load-Bearing Partition Wall Plaster Finish (House): Material €3,528.12, Labor €5,143.55, Disposal €1,328.33  ... €10,000.00
+  - Kitchen Wall Socket Outlet Box Assembly (House): Material €33.96, Labor €55.16, Disposal €10.88  ... €100.00
+  - Internal Timber Door Frame Structure (House): Material €538.05, Labor €832.60, Disposal €129.35  ... €1,500.00
+
+Subtotal: €13,900.00
+VAT 20%: €2,780.00
+Total: €16,680.00

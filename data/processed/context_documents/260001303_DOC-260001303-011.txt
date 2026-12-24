@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001303
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Main Vertical Soil Stack Pipe (Cast Iron) (House): Replacement item value  --> €350.00
+  * Ceramic Tiled Flooring (Ground Floor Hallway) (House): Repair: materials €3,211.73, labor €6,927.03, disposal €1,361.24  --> €11,500.00
+  * Gypsum Plaster Partition Wall (Kitchen Boundary) (House): Repair: materials €2,324.30, labor €5,066.28, disposal €2,109.42  --> €9,500.00
+  * PVC Wastewater Branch Pipe (Under-Sink) (House): Replacement item value  --> €350.00
+  * Wooden Subfloor Joists (Master Bathroom) (House): Repair: materials €1,993.37, labor €3,575.96, disposal €1,930.67  --> €7,500.00
+
+Assessed total: €29,200.00
+VAT 20%: €5,840.00
+Total assessed: €35,040.00

@@ -1,0 +1,17 @@
+Invoice No. F260000178
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Dark green velvet armchair (Household contents): Replacement item value  ... €1,862.72
+  - Solid oak dining table (Household contents): Material €2,276.26, Labor €559.22, Disposal €147.29  ... €2,982.77
+  - Woven wool area rug (Household contents): Material €226.15, Labor €95.13, Disposal €28.72  ... €350.00
+  - Leather storage trunk containing personal linens (Household contents): Replacement item value  ... €566.94
+  - Set of decorative ceramic vases (Household contents): Material €576.18, Labor €82.73, Disposal €36.36  ... €695.27
+
+Subtotal: €6,457.70
+VAT 20%: €1,291.54
+Total: €7,749.24

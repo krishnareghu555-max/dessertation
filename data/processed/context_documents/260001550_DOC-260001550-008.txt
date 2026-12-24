@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0705-SYN03-WIND
+Date of Issuance: 2026-07-05
+Classification: Severe Convective Storm / High-Wind Event
+Subject Location: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe localized convective thunderstorm event impacting the subject coordinates on 2026-07-05. Between 15:30 and 18:00 local time, atmospheric conditions deteriorated rapidly, producing destructive wind gusts, torrential precipitation, and significant barometric pressure fluctuations. This report details the verified meteorological and hydrological parameters recorded during the event window. The data confirms that extreme atmospheric forces were present and are physically sufficient to account for the observed structural stress, water ingress, and displacement of contents at the affected property.
+2. SYNOPTIC AND LOCAL ATMOSPHERIC CONDITIONS
+Prior to the event, the region experienced a thermally unstable air mass characterized by elevated convective available potential energy (CAPE) exceeding 1,800 J/kg. Radar reflectivity data indicated the rapid intensification of a mature cumulonimbus cell directly over the subject municipality. Surface temperature readings at the primary monitoring station (SYN-STN-03-A) dropped from 28.5°C to 21.2°C within a 40-minute window, indicative of strong downdraft dynamics and evaporative cooling associated with the storm core.
+Barometric pressure sensors recorded a rapid decline from 1012 hPa to 994 hPa during the peak intensity phase. This sharp pressure differential created significant aerodynamic loading across building envelopes, contributing to the mechanical stress observed on structural elements and interior furnishings.
+3. WIND FIELD ANALYSIS AND SEVERITY CLASSIFICATION
+Primary anemometer stations (SYN-STN-03-A and SYN-STN-03-B), installed at standard regulatory heights and calibrated within the preceding 14-day cycle, recorded sustained wind speeds exceeding 65 km/h. Instantaneous peak gusts reached 128 km/h from the west-northwest quadrant.
+According to the Beaufort Wind Force Scale, these values correspond to Force 10-11 (Storm to Violent Storm), a classification associated with widespread structural damage, roof sheeting displacement, and the uprooting of vegetation. The wind profile exhibited high turbulence intensity and a gust factor of 1.9, consistent with microburst or downburst signatures typical of severe summer thunderstorms.
+In accordance with NHMI spatial interpolation protocols, where direct point-measurement at the exact property centroid was obstructed by local topography, validated data from adjacent calibrated stations were utilized to reconstruct the wind field. The resulting model confirms that wind velocities at the subject location exceeded the threshold required to compromise window seals, displace exterior debris, and exert lateral force sufficient to deform unsecured interior contents.
+4. PRECIPITATION INTENSITY AND HYDROLOGICAL STATUS
+Rainfall gauges recorded peak intensities of 42 mm/hour during the core of the convective cell, with a total accumulation of 36 mm over a 90-minute duration. The precipitation was characterized by large droplet size and high kinetic energy, driven by the intense vertical updrafts within the storm.
+Hydrological monitoring explicitly confirms the absence of subsurface water anomalies. Piezometric sensors and groundwater level monitors across the SYN-City-03 district recorded stable water tables with zero anomalous rise. There is no evidence of groundwater breach, capillary rise, or subsurface inundation contributing to the moisture damage. The water ingress mechanism is strictly classified as wind-driven surface rain penetration through compromised building envelope barriers.
+5. PHYSICAL IMPACT CORRELATION
+The recorded atmospheric parameters correlate directly with the physical damage mechanisms observed. Wind speeds exceeding 110 km/h are physically capable of breaching standard window seals and generating internal pressure differentials that can displace and damage lightweight to medium-weight furnishings. The combination of high-velocity wind and torrential rain explains the observed water saturation, tearing of textiles, and impact deformation of wooden structures. The severity of the event is consistent with the reported destruction of household contents without requiring external mechanical intrusion or non-atmospheric causes.
+6. DATA VALIDATION AND CONCLUSION
+All meteorological and hydrological data presented in this report were cross-verified against Doppler radar returns, lightning detection networks, and secondary backup stations. Instrumentation integrity was confirmed, and no data gaps were identified during the critical event window.
+The National Hydrometeorological Institute concludes that a severe convective thunderstorm with destructive high-wind gusts and heavy precipitation occurred at the subject location on 2026-07-05. The atmospheric forces recorded are scientifically sufficient to account for the described physical degradation of contents. The event is strictly meteorological in origin, with no contribution from groundwater rise or non-weather-related hydrological anomalies.
+Authorized Signature:
+Dr. L. Kováč, Senior Atmospheric Physicist
+National Hydrometeorological Institute (NHMI)
+Technical Verification Desk: SYN-Phone+884 220 0100
+Report Generated: 2026-07-05

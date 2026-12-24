@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000158
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Basement North Wall Plaster Finish (House): Repair: materials €1,765.81, labor €5,141.09, disposal €1,993.10  --> €8,900.00
+  * Foundation Perimeter Waterproofing Membrane (House): Repair: materials €2,476.54, labor €4,374.19, disposal €649.27  --> €7,500.00
+  * Ground Floor Fixed Timber Skirting Boards (House): Repair: materials €2,229.11, labor €6,481.41, disposal €1,609.48  --> €10,320.00
+  * Internal Concrete Floor Screed (House): Repair: materials €2,478.04, labor €3,484.71, disposal €927.83  --> €6,890.58
+
+Assessed total: €33,610.58
+VAT 20%: €6,722.12
+Total assessed: €40,332.70

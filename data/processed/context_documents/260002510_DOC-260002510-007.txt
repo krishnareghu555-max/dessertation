@@ -1,0 +1,17 @@
+Invoice No. F260002510
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Solid walnut rectangular dining table (Household contents): Replacement item value  ... €2,821.88
+  - High-backed upholstered armchair in navy fabric (Household contents): Replacement item value  ... €1,923.01
+  - Hand-woven wool area rug with geometric pattern (Household contents): Replacement item value  ... €350.00
+  - Polished brass standing floor lamp (Household contents): Replacement item value  ... €570.67
+  - Set of three glazed ceramic decorative vases (Household contents): Replacement item value  ... €11,136.73
+
+Subtotal: €16,802.29
+VAT 20%: €3,360.46
+Total: €20,162.75

@@ -1,0 +1,17 @@
+Invoice No. F260002896
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - South elevation load-bearing brickwork wall section (House): Material €2,472.50, Labor €6,245.45, Disposal €1,282.05  ... €10,000.00
+  - Rear roof timber rafter and purlin assembly (House): Replacement item value  ... €20,000.00
+  - Ground floor double-glazed sash window unit (south) (House): Replacement item value  ... €2,000.00
+  - Exterior cement render finish on south gable (House): Material €2,670.16, Labor €3,745.06, Disposal €1,584.78  ... €8,000.00
+  - Timber side-access door frame and threshold (House): Material €417.59, Labor €851.15, Disposal €231.26  ... €1,500.00
+
+Subtotal: €41,500.00
+VAT 20%: €8,300.00
+Total: €49,800.00

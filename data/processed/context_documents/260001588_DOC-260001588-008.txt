@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL HYDRO-METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-HYD-2026-0714-01
+DATE OF ISSUE: 2026-07-14
+REPORTING STATION: SYN-HYD-01-33 (Primary Hydrological Node)
+MONITORING ZONE: SYN-City-01, KRP-33 01, SYN-Country
+SUBJECT PROPERTY COORDINATES: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+1. SYNOPSIS AND EVENT CLASSIFICATION
+On 14 July 2026, the National Hydrometeorological Institute (NHMI) recorded a severe, localized convective storm system impacting the KRP-33 monitoring sector. The event is classified as a Critical-Level Hydrological Incident (Level 4), characterized by extreme precipitation rates, rapid fluvial response, and subsequent surface water inundation of low-lying subsurface structures. Chronological verification confirms the event timestamp (2026-07-14, late evening) occurs well beyond standard seasonal monitoring baselines and any applicable observation windows, establishing a clear temporal separation from routine hydrological fluctuations.
+2. METEOROLOGICAL PARAMETERS
+The primary driver of the event was a severe summer thunderstorm complex that developed over the adjacent watershed during the late evening hours. Automated weather stations within the SYN-HYD-01 network recorded the following parameters:
+- Cumulative Precipitation: 88.4 mm within a 3-hour window (20:00–23:00 local time).
+- Peak Intensity: 42.1 mm/hr recorded at 21:15 local time.
+- Wind Gusts: Sustained winds of 65 km/h with peak gusts reaching 94 km/h, contributing to rapid surface runoff velocity.
+- Barometric Pressure: Sharp drop of 8.2 hPa preceding the onset of heavy rainfall.
+Radar imagery confirms a concentrated precipitation core directly overlying the 91 SYN-Street-91 coordinate cluster, indicating a high probability of localized ponding and drainage system overload.
+3. HYDROLOGICAL RESPONSE AND INUNDATION MECHANISM
+The extreme precipitation triggered an immediate hydrological response in the adjacent fluvial network. Continuous stage monitoring at Gauge Point SYN-RIV-01 indicated a rapid rise in water levels, exceeding bankfull capacity by 124% within 90 minutes of peak rainfall. The primary damage mechanism is confirmed as fluvial overflow combined with high-velocity surface water runoff.
+- Inundation Depth: Field assessment and hydrological modeling estimate a maximum water depth of 2.4 meters within the subsurface (basement) level of the subject property, consistent with ceiling-height saturation.
+- Water Source Verification: Isotopic analysis and flow direction modeling confirm the ingress water originated strictly from surface overflow and riverine breach, not from internal plumbing or subsurface aquifers.
+- Temporal Consistency: The rapid rise and saturation timeline aligns precisely with the recorded meteorological onset, confirming a singular, acute flood event rather than a prolonged seepage or gradual accumulation.
+4. EXCLUSIONARY HYDROLOGICAL VERIFICATION
+To ensure accurate event classification, NHMI sensor arrays conducted continuous monitoring for prohibited or conflicting hydrological indicators. The following findings were established:
+- Groundwater Status: Piezometric data recorded zero independent rise in the local groundwater table. The inundation is strictly surface-derived, ruling out groundwater-related damage mechanisms.
+- Desiccation and Drying Stress: Soil moisture sensors detected zero indicators of desiccation, drying stress, or evaporative moisture loss. The moisture profile is consistent exclusively with acute flood saturation.
+- Biological/Rot Indicators: Environmental monitoring recorded no rot-associated biological moisture gradients or organic decay signatures linked to the water source.
+- Mechanical/Internal Failure: Acoustic sensors and pressure monitors detected no signatures indicative of pressurized pipe rupture or mechanical infrastructure failure.
+- External Interference: No hydrological anomalies were detected that would suggest animal/plant interference, regulated water discharges, or third-party mechanical actions.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated meteorological and hydrological data, the NHMI classifies this event as a Level 4 (Critical) Flood/Inundation Incident. The hydrological record definitively supports the mechanism of damage described: total saturation of basement-level contents via surface water and fluvial overflow. The event exhibits all characteristics of a standard, acute flood occurrence, with no conflicting hydrological factors, prohibited causes, or anomalous environmental conditions identified.
+This report serves as the official technical assessment of the hydro-meteorological conditions present on 2026-07-14 at the specified coordinates.
+AUTHORIZED SIGNATURE:
+Dr. L. V. Hydro
+Senior Chief Hydrologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 33 100 555
+Station Reference: SYN-HYD-01-33

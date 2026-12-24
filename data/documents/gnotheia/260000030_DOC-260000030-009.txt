@@ -1,0 +1,6 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-04
+Location: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Reference Station: NHMI-SYN-03
+At 15:42 local time, automated monitoring networks recorded a severe convective thunderstorm event over the specified coordinates. Atmospheric conditions included intense convective instability with a measured cloud-to-ground lightning flash density of 42 strikes/km²/hr. Peak horizontal wind gusts reached 38 m/s, accompanied by localized precipitation rates exceeding 45 mm/hr. The event is classified as Category IV Severe Thunderstorm. Direct strike confirmation is supported by electromagnetic field sensors at the reference station, indicating a primary downward leader termination at ground level. No secondary electrical anomalies or indirect discharge patterns were detected in local telemetry. Meteorological data confirms a direct atmospheric electrical discharge event.

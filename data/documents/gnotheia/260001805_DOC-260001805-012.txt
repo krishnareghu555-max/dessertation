@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001805
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-10-03
+
+Damage assessment:
+  * Heavy wool area rug (Household contents): Repair: materials €261.01, labor €35.65, disposal €46.34  --> €343.00
+  * Cotton linen curtain panel (Household contents): Repair: materials €202.53, labor €94.80, disposal €17.67  --> €315.00
+  * Solid oak wooden bookcase (Household contents): Repair: materials €745.59, labor €185.63, disposal €47.07  --> €978.29
+  * Ceramic stoneware dinner plates (Household contents): Replacement item value  --> €140.00
+  * Upholstered leather armchair (Household contents): Repair: materials €1,373.96, labor €340.22, disposal €149.11  --> €1,863.29
+
+Assessed total: €3,639.58
+VAT 20%: €727.92
+Total assessed: €4,367.50

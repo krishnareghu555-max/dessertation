@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-15
+- Policy ID: PZ-PBI-000000016
+- Claim ID: 260002215
+- Date of loss: 2026-07-28
+- Date reported: 2026-07-29
+- Risk: Groundwater
+- Cause of loss: Groundwater inundated basement damaging partition walls with insulation
+- Loss summary: Damage to House
+- Damage description: Groundwater inundated basement damaging partition walls with insulation
+- Contact address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+- Contact phone: SYN-Phone+884 18 000018
+- Contact IBAN: VLT00 0000 0000 0000 0000 19
+Damaged items
+- Northern basement concrete block partition wall section (House / Groundwater): REPAIR  Estimated cost: €10000
+- Embedded mineral wool insulation batts within northern partition cavity (House / Groundwater): REPLACEMENT  Estimated cost: €3300
+- Eastern gypsum-lined partition wall segment (House / Groundwater): REPAIR  Estimated cost: €7000
+- Southern partition galvanized steel framing track and stud assembly (House / Groundwater): REPAIR  Estimated cost: €6000
+- Western concrete footing slab edge beneath partition junction (House / Groundwater): REPAIR  Estimated cost: €2800
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+I, SYN-Given-15 SYN-Family-15, report that on Tuesday, July 28, 2026, groundwater inundated the basement of my property at 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country. This event caused structural damage to partition walls and insulation. The northern concrete block wall in the storage area is heavily damaged, and its embedded mineral wool insulation is destroyed. The eastern gypsum wall in the laundry zone is warped, the southern steel framing in the utility corridor is corroded, and the western concrete footing at the perimeter is stained. I immediately removed standing water and aired the affected rooms. I declare that I own the building, it is used for its intended purpose, no material risk changes occurred, and I have preserved the damage for inspection.

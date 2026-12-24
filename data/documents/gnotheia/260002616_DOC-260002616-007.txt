@@ -1,0 +1,17 @@
+Invoice No. F260002616
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Hand-carved mahogany writing desk (Household contents): Replacement item value  ... €1,379.62
+  - Persian wool area rug (Household contents): Replacement item value  ... €350.00
+  - Antique brass chandelier (Household contents): Replacement item value  ... €7,536.46
+  - Silk embroidered cushion set (Household contents): Replacement item value  ... €250.00
+  - Polished silver serving tray (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €9,666.08
+VAT 20%: €1,933.22
+Total: €11,599.30

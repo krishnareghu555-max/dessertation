@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001575
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Section of terracotta ridge tiling along rear slope (House): Repair: materials €2,006.90, labor €3,464.41, disposal €1,648.69  --> €7,120.00
+  * Upper course of red-brick chimney stack (House): Repair: materials €1,931.92, labor €4,890.90, disposal €677.18  --> €7,500.00
+  * Copper valley flashing assembly at junction of two roof slopes (House): Replacement item value  --> €19,500.00
+  * Rendered finish on external south-facing gable wall (House): Repair: materials €1,760.63, labor €3,246.87, disposal €1,377.51  --> €6,385.01
+  * Main consumer unit housing and internal busbar connections (House): Repair: materials €423.05, labor €601.09, disposal €375.86  --> €1,400.00
+
+Assessed total: €41,905.01
+VAT 20%: €8,381.00
+Total assessed: €50,286.01

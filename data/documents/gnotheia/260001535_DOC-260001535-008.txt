@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-35
+- Policy ID: PZ-PBI-000000036
+- Claim ID: 260001535
+- Date of loss: 2026-08-14
+- Date reported: 2026-08-15
+- Risk: Overvoltage
+- Cause of loss: Faulty internal wiring causing structural damage from localized overvoltage and overheating
+- Loss summary: Damage to House
+- Damage description: Faulty internal wiring causing structural damage from localized overvoltage and overheating
+- Contact address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+- Contact phone: SYN-Phone+884 38 000038
+- Contact IBAN: VLT00 0000 0000 0000 0000 39
+Damaged items
+- Main Electrical Distribution Board Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €950
+- Hallway Wall Cavity Copper Wiring Run (House / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Load-Bearing Partition Wall Plaster Finish (House / Overvoltage): REPAIR  Estimated cost: €10000
+- Kitchen Wall Socket Outlet Box Assembly (House / Overvoltage): REPAIR  Estimated cost: €90
+- Internal Timber Door Frame Structure (House / Overvoltage): REPAIR  Estimated cost: €1400
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-9 SYN-Family-35, and I am submitting this claim under policy PZ-PBI-000000036 regarding significant structural damage to my home located at 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country. The loss occurred on the afternoon of Friday, August 14, 2026. It was a notably hot summer day that quickly deteriorated into a severe localized thunderstorm accompanied by frequent lightning strikes. During the peak of the storm, I observed a sudden electrical disturbance throughout the house, followed by visible smoke and the distinct smell of burning materials. A powerful external power surge from the utility grid propagated into my home’s electrical system and immediately interacted with a pre-existing fault in the internal wiring. This interaction triggered a rapid, localized overvoltage event that generated intense, uncontrolled overheating, resulting in severe damage to fixed building components and structural elements.
+Upon safely entering the property to assess the situation, I identified extensive damage across three specific areas. In the ground-floor utility room, the main electrical distribution board assembly was completely destroyed by the surge; the internal copper busbars were heavily scorched and the protective plastic housing had partially melted from the extreme heat. Directly behind this failed unit, the plaster finish on the load-bearing partition wall suffered heavy heat damage; the surface was extensively blackened, blistered, and delaminated due to the sustained high temperatures radiating from the electrical failure. Moving into the hallway, the primary fixed copper wiring installed within the internal wall cavity was burned and destroyed, with the PVC insulation completely carbonized and stripped away. The intense radiant heat escaping from this overheated wall cavity also caused deep thermal charring and visible warping along the upper vertical stile of an adjacent internal timber door frame. Finally, in the kitchen, a fixed wall socket outlet mounted on the eastern interior wall was moderately damaged; the ceramic insulator was cracked and the brass terminal contacts were permanently fused together from electrical arcing during the initial voltage spike.
+I formally reported this incident on August 15, 2026. I immediately arranged for a professional assessment of the damage and contacted both a certified building electrician and the local fire brigade. The electrician confirmed the overvoltage source originated from the utility surge, while the fire brigade officer logged the scene response to assist with smoke mitigation and safety verification. I have taken all necessary immediate steps to secure the property and prevent further deterioration.
+As part of this official submission, I confirm the following declarations regarding the insured property and this loss event:
+- The building and business premises are fully owned by me as the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage, including arranging professional safety assessments and securing affected circuits.
+- I allow full inspection of the property and confirm that all damaged items have been preserved and documented with photographs prior to any permanent repairs.

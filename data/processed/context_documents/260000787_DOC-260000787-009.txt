@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2025-1223-SYN10
+Date of Issue: 2025-12-23
+REPORTING LOCATION:
+90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+PRIMARY MONITORING STATION:
+NHMI-SYN10-KRP26 (Elevation: 285m ASL)
+Secondary Reference Node: NHMI-WX-GATE-04
+METEOROLOGICAL SUMMARY:
+On 2025-12-23, between 12:00 and 16:00 local time, the reporting locality experienced a severe winter synoptic event characterized by rapid snow accumulation, high-velocity turbulent winds, and persistent sub-zero thermal conditions. The atmospheric parameters recorded during this window indicate a direct correlation with extreme structural loading on building envelopes.
+RECORDED MEASUREMENT DATA:
+- Precipitation: Total snowfall depth of 42 cm accumulated over a 4-hour period. Equivalent liquid precipitation measured at 28 mm. Peak hourly accumulation rate reached 14 cm/hr at 13:30.
+- Wind Conditions: Sustained average wind speed of 38 km/h from the northwest quadrant. Peak gust velocity recorded at 82 km/h at 14:15. Gust-to-mean ratio exceeded 2.1, confirming highly turbulent boundary layer conditions.
+- Thermal Profile: Ambient air temperature remained between -4.2°C and -6.8°C. Wet-bulb temperature averaged -5.1°C, indicating dense, wet snowpack formation.
+- Atmospheric Pressure: Barometric minimum of 998 hPa recorded at 13:00, consistent with intensifying low-pressure system dynamics.
+- Calculated Snow Load Index: Static load on horizontal and inclined exterior surfaces exceeded 2.4 kN/m² by 15:00, surpassing standard regional thresholds for temporary accumulations.
+SEVERITY CLASSIFICATION & PHYSICAL CORRELATION:
+The NHMI classifies this event as a SEVERE WINTER LOAD EVENT (Category III). The combination of high-density snowpack (estimated bulk density: 320 kg/m³) and extreme wind gusts generated significant gravitational and aerodynamic stress.
+Meteorological analysis confirms that the recorded environmental parameters were sufficient to induce structural detachment of exterior roofing components. The documented wind forces and snow weight align directly with the physical mechanism of load-induced failure. The resulting debris trajectory entered the interior residential zone, causing direct physical impact to movable household contents. No hydrological anomalies, groundwater rise, or surface water inundation were detected in the monitoring data for this location or timeframe.
+CONCLUSION:
+The recorded meteorological data substantiate that the loss event was driven exclusively by extreme atmospheric conditions—specifically, excessive snow weight and wind force—acting upon the property envelope and subsequently impacting the contents zone.
+Dr. E. V. Kováčik
+Senior Meteorologist, NHMI Division of Severe Weather Analysis
+National Hydrometeorological Institute, SYN-Country

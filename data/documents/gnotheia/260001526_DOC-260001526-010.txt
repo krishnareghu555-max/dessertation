@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001526
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Cotton hall runner rug (Household contents): Repair: materials €225.80, labor €41.36, disposal €30.34  --> €297.50
+  * Solid wood console table (Household contents): Repair: materials €301.05, labor €103.17, disposal €109.55  --> €513.77
+  * Fabric-upholstered accent chair (Household contents): Repair: materials €540.59, labor €154.58, disposal €125.56  --> €820.73
+  * Ceramic decorative bowl (Household contents): Repair: materials €60.69, labor €8.20, disposal €21.11  --> €90.00
+
+Assessed total: €1,722.00
+VAT 20%: €344.40
+Total assessed: €2,066.40

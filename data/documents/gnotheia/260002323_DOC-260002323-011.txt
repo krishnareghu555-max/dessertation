@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002323
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Reinforced concrete load-bearing wall (House): Replacement item value  --> €9,500.00
+  * Fixed steel central heating main pipe (House): Repair: materials €115.37, labor €221.87, disposal €14.76  --> €352.00
+  * Built-in ceramic tiled flooring (House): Replacement item value  --> €7,500.00
+  * Wooden exterior door frame (House): Repair: materials €427.28, labor €740.80, disposal €231.92  --> €1,400.00
+  * Interior plasterboard partition wall (House): Replacement item value  --> €9,900.00
+
+Assessed total: €28,652.00
+VAT 20%: €5,730.40
+Total assessed: €34,382.40

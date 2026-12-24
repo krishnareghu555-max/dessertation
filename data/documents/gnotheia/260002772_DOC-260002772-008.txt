@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference ID: NHMI-MET-2026-0729-SYN05
+Date of Issuance: 2026-07-29
+SECTION 1: EVENT IDENTIFICATION AND GEOGRAPHIC CONTEXT
+This report documents atmospheric conditions recorded by NHMI monitoring networks on 29 July 2026. The primary observation site corresponds to geographic coordinates 48.15°N, 17.50°E, encompassing the administrative zone of 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country. Event classification: Severe Super-Cell Thunderstorm with High-Energy Electrical Discharge Activity.
+SECTION 2: ATMOSPHERIC MEASUREMENTS
+Automated weather station SYN-WX-005 logged the following parameters during the active convective phase (13:15 – 15:45 local time):
+- Maximum Sustained Wind Speed: 78 km/h
+- Peak Gust Velocity: 112 km/h (Direction: 245°)
+- Atmospheric Pressure: Rapid barometric fall of 8.4 hPa within 45 minutes, reaching a minimum of 998.2 hPa.
+- Precipitation Rate: Peak intensity of 42 mm per hour. Total accumulation over the event window: 68.5 mm.
+- Ambient Temperature: Pre-storm peak of 33.8°C; rapid post-onset drop to 21.2°C within 20 minutes.
+SECTION 3: ELECTRICAL DISCHARGE ACTIVITY ANALYSIS
+The NHMI Lightning Detection Network (LDN) recorded extreme electrical activity in the target sector.
+- Cloud-to-Ground (CG) Strike Density: 52 strikes per square kilometer within a 2-kilometer radius of the observation site.
+- Peak Current Amplitude: Maximum recorded discharge of 145 kiloamperes (kA) at 14:22 local time.
+- Strike Proximity: Three distinct high-current CG strikes were logged within a 400-meter radius of the site coordinates.
+- Electromagnetic Field Intensity: Transient electromagnetic pulse (EMP) levels exceeded standard safety thresholds for unshielded low-voltage infrastructure, consistent with near-field lightning coupling phenomena.
+SECTION 4: HYDROLOGICAL OBSERVATIONS
+Surface runoff indices indicated rapid saturation of local soil layers. Hydrological sensors recorded a temporary rise in localized drainage channels, though no fluvial flood event was classified.
+SECTION 5: SEVERITY CLASSIFICATION
+Based on integrated meteorological and electrical data, this event is classified under NHMI Severity Scale Level 4 (Extreme Convective Hazard). The combination of high-velocity gusts, rapid pressure differentials, and intense localized lightning activity confirms a high-energy atmospheric disturbance capable of inducing significant electromagnetic transients in terrestrial infrastructure.
+END OF REPORT
+Authorized Signature: Dr. J. Novák, Chief Meteorologist, NHMI SYN-Region

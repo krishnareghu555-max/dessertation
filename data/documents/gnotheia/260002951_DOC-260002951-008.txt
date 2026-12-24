@@ -1,0 +1,17 @@
+Invoice No. F260002951
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Main Fused Distribution Board Assembly (House): Replacement item value  ... €1,500.00
+  - Dual-Gang Ceramic-Backed Wall Socket Outlet (House): Replacement item value  ... €100.00
+  - Fixed Internal Copper Cabling Run (Kitchen Branch Circuit) (House): Material €7,507.22, Labor €10,626.19, Disposal €1,866.59  ... €20,000.00
+  - Underfloor Heating Manifold Control Unit (House): Replacement item value  ... €1,000.00
+  - External IP-Rated Weatherproof Socket Enclosure (House): Material €18.94, Labor €58.99, Disposal €22.07  ... €100.00
+
+Subtotal: €22,700.00
+VAT 20%: €4,540.00
+Total: €27,240.00

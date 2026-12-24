@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001416
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Internal load-bearing masonry wall (rear of utility room) (House): Repair: materials €3,088.45, labor €5,745.90, disposal €665.65  --> €9,500.00
+  * Timber floor joist assembly (utility room subfloor) (House): Replacement item value  --> €10,440.00
+  * Plasterboard partition wall (utility room entrance) (House): Replacement item value  --> €8,600.00
+  * External steel-framed casement window (utility room) (House): Replacement item value  --> €1,900.00
+  * Ceramic floor tiling surface (utility room) (House): Repair: materials €4,481.89, labor €5,612.01, disposal €1,546.10  --> €11,640.00
+  * Copper water supply riser (fixed utility room fixture) (House): Replacement item value  --> €450.00
+
+Assessed total: €42,530.00
+VAT 20%: €8,506.00
+Total assessed: €51,036.00

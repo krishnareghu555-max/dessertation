@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002672
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Solid Oak Front Entry Door (House): Repair: materials €418.80, labor €762.78, disposal €218.42  --> €1,400.00
+  * Clay Pantile Roof Covering (House): Replacement item value  --> €17,000.00
+  * uPVC Double-Glazed Window Units (House): Repair: materials €516.85, labor €950.39, disposal €272.76  --> €1,740.00
+  * Interior Plasterboard Wall Finish (House): Repair: materials €3,341.17, labor €5,341.56, disposal €817.27  --> €9,500.00
+  * Solid Pine Floorboards (House): Repair: materials €2,818.43, labor €3,294.18, disposal €1,327.39  --> €7,440.00
+
+Assessed total: €37,080.00
+VAT 20%: €7,416.00
+Total assessed: €44,496.00

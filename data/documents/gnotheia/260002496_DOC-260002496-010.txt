@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002496
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Red Clay Roof Tiles (House): Replacement item value  --> €17,000.00
+  * Brick Chimney Stack (House): Repair: materials €1,714.81, labor €4,321.36, disposal €1,463.83  --> €7,500.00
+  * Lead Roof Flashing (House): Repair: materials €4,955.25, labor €12,372.29, disposal €2,172.46  --> €19,500.00
+  * Rendered External Wall Surface (House): Repair: materials €1,819.71, labor €3,198.50, disposal €1,243.55  --> €6,261.76
+  * Timber Fascia Board (House): Repair: materials €2,597.93, labor €3,160.15, disposal €1,741.92  --> €7,500.00
+
+Assessed total: €57,761.76
+VAT 20%: €11,552.35
+Total assessed: €69,314.11

@@ -1,0 +1,17 @@
+Invoice No. F260000107
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Granite composite outdoor worktop slab (House): Material €2,529.82, Labor €4,802.00, Disposal €668.18  ... €8,000.00
+  - Powder-coated aluminum pergola roof structure (House): Material €3,571.04, Labor €5,936.65, Disposal €2,942.89  ... €12,450.58
+  - Ceramic mosaic tile splashback panel (House): Replacement item value  ... €1,500.00
+  - Fixed stainless steel utility sink unit (House): Material €234.42, Labor €508.00, Disposal €57.58  ... €800.00
+  - External rendered masonry cladding (House): Material €1,750.72, Labor €3,842.91, Disposal €1,466.01  ... €7,059.64
+
+Subtotal: €29,810.22
+VAT 20%: €5,962.04
+Total: €35,772.26

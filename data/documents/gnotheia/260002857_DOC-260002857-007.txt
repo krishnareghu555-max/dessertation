@@ -1,0 +1,17 @@
+Invoice No. F260002857
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Load-bearing masonry wall section (House): Material €3,394.07, Labor €4,965.67, Disposal €1,640.26  ... €10,000.00
+  - Aluminum double-glazed casement window (House): Replacement item value  ... €2,000.00
+  - Timber floor joist assembly (House): Material €2,796.85, Labor €8,205.56, Disposal €997.59  ... €12,000.00
+  - Interior plasterboard partition wall (House): Material €1,056.39, Labor €2,088.42, Disposal €607.27  ... €3,752.08
+  - Cast iron drainage outlet pipe (House): Replacement item value  ... €120.00
+
+Subtotal: €27,872.08
+VAT 20%: €5,574.42
+Total: €33,446.50

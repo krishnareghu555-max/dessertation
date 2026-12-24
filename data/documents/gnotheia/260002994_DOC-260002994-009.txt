@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI/SYN-07/2026-09-02/LT-EV
+DATE OF ISSUE: 2026-09-02
+SUBJECT: TECHNICAL ASSESSMENT OF SEVERE CONVECTIVE ACTIVITY AND ELECTRICAL DISCHARGE PARAMETERS
+1. OBSERVATION PARAMETERS AND LOCATION DATA
+This official report documents the atmospheric conditions and synoptic data recorded by the National Hydrometeorological Institute regarding a severe convective weather event. The primary observation node is geolocated at the following coordinate reference:
+LOCATION OF RECORD: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-WS-07-97 (Convective Activity & Lightning Detection Node)
+SECONDARY REFERENCE STATIONS: SYN-WS-07-98, SYN-WS-07-99
+RADAR ARRAY: SYN-RAD-07 (Doppler Velocity & Reflectivity)
+EVENT CLASSIFICATION: SEVERE AUTUMN THUNDERSTORM — LEVEL 3
+2. EVENT TIMELINE AND ATMOSPHERIC CONDITIONS
+The convective system developed due to strong thermal instability and moisture advection from the southern sector. Initial cloud formation was detected at 12:45 local time. The mature stage of the storm, characterized by maximum intensity and peak electrical activity, occurred between 14:40 and 16:20 on September 2, 2026. Dissipation of the primary cell occurred by 17:45.
+During the peak intensity window, the following meteorological parameters were recorded by calibrated surface instruments at Station SYN-WS-07-97:
+- AIR TEMPERATURE: Initial reading of 23.4°C prior to cell passage; dropped to 15.8°C during the core of the storm due to evaporative cooling and downdrafts.
+- ATMOSPHERIC PRESSURE: A rapid barometric fall was recorded. Initial pressure stood at 1016.2 hPa. The minimum pressure reached 1007.6 hPa at 15:12. This represents a pressure gradient change of 8.6 hPa within a 45-minute interval, indicating a highly active low-pressure system.
+- WIND FIELD: Sustained wind speeds averaged 42 km/h. Peak gusts were recorded at 91.4 km/h at 15:05. Wind direction shifted abruptly from southerly to northwesterly, consistent with a strong cold front passage.
+- PRECIPITATION: Total accumulated rainfall for the event was 34.8 mm. The peak intensity rate reached 46.2 mm/hour between 14:50 and 15:10.
+3. ELECTRICAL ACTIVITY AND LIGHTNING ANALYSIS
+The most critical parameter for this assessment is the recorded electrical activity. The SYN-LDN (Lightning Detection Network) monitored the electromagnetic environment surrounding the observation location.
+Between 14:30 and 16:15, the network registered 164 distinct cloud-to-ground (CG) lightning discharges within a 5-kilometer radius of the primary monitoring station. The peak strike density reached 14 CG strikes per minute during the interval of 15:00 to 15:15. The electromagnetic field intensity and ground potential gradient exceeded standard ambient thresholds by a factor of 5.8.
+The rapid charge separation within the cumulonimbus structure generated significant electrostatic potential differences between the cloud base and the ground. The subsequent dissipation of this potential through high-current electrical discharges created transient electromagnetic disturbances. These disturbances are scientifically documented to induce voltage surges in local electrical distribution networks and connected infrastructure.
+4. SEVERITY CLASSIFICATION AND SYNOPTIC CONTEXT
+Based on the data compiled from Station SYN-WS-07-97 and corroborated by the SYN-RAD-07 Doppler radar, this event meets the NHMI criteria for a "SEVERE THUNDERSTORM — LEVEL 3".
+Classification Criteria Met:
+- Peak wind gusts exceeding 80 km/h.
+- Hourly precipitation intensity exceeding 25 mm.
+- Lightning strike density exceeding 10 strikes per minute within the immediate vicinity.
+- Convective Available Potential Energy (CAPE) index recorded at 1,920 J/kg prior to storm initiation, indicating strong vertical instability.
+5. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute confirms that on September 2, 2026, the location at 97 SYN-Street-97, SYN-City-07 was subjected to a verified severe thunderstorm event. The recorded meteorological data, specifically the high-density lightning activity, rapid pressure changes, and elevated electromagnetic field intensity, provide a conclusive scientific basis for weather-induced electrical anomalies. The intensity of the electrical discharge parameters indicates a high probability of induced overvoltage and surge phenomena affecting local electrical systems and connected electronic infrastructure during the stated timeframe.
+This report serves as the official technical record of atmospheric conditions for the referenced date, location, and event type.
+AUTHORIZED BY:
+Dr. V. SYN-METEOROLOGIST
+DIRECTOR, REGIONAL OPERATIONS DIVISION
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-CITY-07 STATION
+ISSUED: 2026-09-02

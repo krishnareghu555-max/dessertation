@@ -1,0 +1,16 @@
+Invoice No. F260000851
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Rear Elevation Load-Bearing Brick Masonry Wall (House): Material €3,476.07, Labor €5,915.51, Disposal €608.42  ... €10,000.00
+  - Ground Floor Aluminum Frame Sliding Glass Door (House): Replacement item value  ... €1,500.00
+  - Upper Level Fixed Double-Glazed Casement Window (House): Material €480.61, Labor €1,062.73, Disposal €456.66  ... €2,000.00
+  - Interior Drywall Partition Wall (South Corridor) (House): Material €780.09, Labor €1,463.52, Disposal €600.16  ... €2,843.77
+
+Subtotal: €16,343.77
+VAT 20%: €3,268.75
+Total: €19,612.52

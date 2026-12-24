@@ -1,0 +1,7 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Date: 2026-07-30
+Location: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Station ID: NHMI-SYN04-AUTO-12
+Event Classification: Severe Convective Thunderstorm with Direct Lightning Impact
+At approximately 14:35 local time, automated weather station NHMI-SYN04-AUTO-12 recorded peak wind gusts of 98 km/h and a rapid barometric pressure drop of 4.2 hPa within 15 minutes. Precipitation intensity reached 45 mm/hour. The lightning detection network registered a concentrated cluster of cloud-to-ground discharges, with a direct strike impact confirmed at the specified coordinates between 14:38 and 14:40. Peak lightning current density exceeded 25 kA. Atmospheric conditions were consistent with a high-energy thermodynamic instability event typical of severe summer convective activity.

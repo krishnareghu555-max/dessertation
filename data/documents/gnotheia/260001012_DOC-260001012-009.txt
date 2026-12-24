@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001012
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Red clay roof tiles (House): Repair: materials €6,591.35, labor €8,598.61, disposal €1,810.04  --> €17,000.00
+  * Solid oak ceiling beam (House): Repair: materials €2,714.99, labor €5,564.19, disposal €720.82  --> €9,000.00
+  * White plasterboard ceiling (House): Repair: materials €2,359.09, labor €3,719.95, disposal €380.07  --> €6,459.11
+  * Brick chimney breast (House): Repair: materials €2,109.70, labor €3,687.19, disposal €1,163.11  --> €6,960.00
+
+Assessed total: €39,419.11
+VAT 20%: €7,883.82
+Total assessed: €47,302.93

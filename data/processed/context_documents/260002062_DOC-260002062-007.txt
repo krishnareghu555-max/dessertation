@@ -1,0 +1,17 @@
+Invoice No. F260002062
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €260.95, Labor €70.56, Disposal €18.49  ... €350.00
+  - Three-seater beige fabric sofa (Household contents): Material €590.59, Labor €237.60, Disposal €46.83  ... €875.02
+  - Solid oak coffee table (Household contents): Material €661.88, Labor €235.45, Disposal €165.34  ... €1,062.67
+  - Floor-length cotton curtains (Household contents): Material €180.80, Labor €51.43, Disposal €54.87  ... €287.10
+  - Wooden hallway bookshelf unit (Household contents): Material €990.04, Labor €337.86, Disposal €81.14  ... €1,409.04
+
+Subtotal: €3,983.83
+VAT 20%: €796.77
+Total: €4,780.60

@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-14
+- Policy ID: PZ-PBI-000000015
+- Claim ID: 260002814
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-22
+- Risk: Landslide, rockfall
+- Cause of loss: Landslide displaced paving and damaged parking area
+- Loss summary: Damage to House
+- Damage description: Landslide displaced paving and damaged parking area
+- Contact address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+- Contact phone: SYN-Phone+884 17 000017
+- Contact IBAN: VLT00 0000 0000 0000 0000 18
+Damaged items
+- Reinforced concrete basement retaining wall (House / Landslide, rockfall): REPAIR  Estimated cost: €5500
+- Load-bearing masonry foundation beam (House / Landslide, rockfall): REPAIR  Estimated cost: €5500
+- Cast-concrete cellar floor slab (House / Landslide, rockfall): REPAIR  Estimated cost: €8000
+- Internal steel nforcement mesh (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Secured the area against further rockfall; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+On the evening of August 21, 2026, a severe summer thunderstorm with torrential rainfall triggered a landslide at my property located at 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country. The sliding earth displaced the paving and severely damaged the parking area. This event caused significant structural damage to the house, specifically deforming and bowing the reinforced concrete basement retaining wall along the rear boundary. Additionally, the load-bearing masonry foundation beam fractured and shifted, while the cast-concrete cellar floor slab cracked and lifted due to soil saturation. The internal steel reinforcement mesh within the wall is now buckled and exposed. I immediately secured the area against further rockfall, moved undamaged belongings away, and arranged for a professional structural assessment to document the damage.

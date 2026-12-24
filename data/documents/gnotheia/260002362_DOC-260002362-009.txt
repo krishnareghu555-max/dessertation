@@ -1,0 +1,21 @@
+**NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)**
+**OFFICIAL METEOROLOGICAL EVENT REPORT**
+**REPORT REFERENCE:** NHMI-2026-0706-SYN05-MET
+**DATE OF ISSUE:** 2026-07-06
+**LOCATION OF EVENT:** 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+**MONITORING STATION ID:** SYN-STAT-05 (Grid Coordinates: 48.55N, 18.22E)
+**1. EXECUTIVE SUMMARY**
+This technical assessment documents the atmospheric and hydrological parameters recorded at the specified coordinates on 2026-07-06. The report confirms the occurrence of a severe convective precipitation event characterized by high-intensity rainfall, significant wind load, and atmospheric saturation. The data presented herein establishes the meteorological conditions conducive to the ingress of atmospheric water into the internal environment of the property.
+**2. METEOROLOGICAL DATA LOG**
+During the event window (12:00 – 18:00 Local Time), Station SYN-STAT-05 recorded the following critical values: **Total Precipitation:** 58.4 mm accumulated over a 6-hour period. **Peak Intensity:** 24.2 mm/hr recorded at 14:45. **Wind Velocity:** Sustained speeds of 16.5 m/s from the South-West (225°); Gusts peaked at 27.8 m/s. **Relative Humidity:** Maintained at saturation levels (>98%) throughout the event duration. **Atmospheric Pressure:** Rapid drop of 4.2 hPa observed preceding the peak rainfall intensity. **Temperature:** Ambient air temperature stabilized at 23.2°C.
+**3. HYDROLOGICAL ASSESSMENT AND MECHANISM**
+The recorded meteorological parameters indicate a high-energy convective storm system. The combination of heavy precipitation volume and directional wind gusts exceeding 25 m/s generated a significant kinetic impact force against vertical building surfaces.
+Hydrological analysis confirms that under these specific conditions, the dynamic pressure of wind-driven rain exceeded the surface tension and drainage capacity of the external masonry envelope. The data supports the conclusion that the primary mechanism of loss was the forced penetration of atmospheric water through porous wall structures.
+The prolonged duration of exposure (approximately 4 hours of intense rainfall) ensured deep saturation of the exterior facade. Consequently, capillary action facilitated the migration of liquid water through the wall cavity, resulting in the wetting of the internal environment. The high ambient humidity and temperature differential further contributed to the condensation of moisture onto cooler surfaces and movable assets positioned within the affected zone.
+**4. SEVERITY CLASSIFICATION**
+Based on the National Hydrometeorological Severity Index: **Event Classification:** Class III — Severe Convective Precipitation with High Wind Load. **Impact Level:** High (Localized). **Cause Determination:** Atmospheric Precipitation (Rain Penetration).
+**5. CONCLUSION**
+The National Hydrometeorological Institute certifies that the environmental conditions on 2026-07-06 at the location of 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country, were consistent with a severe weather event causing water ingress. The meteorological data confirms that the damage mechanism was driven by external atmospheric forces, specifically high-intensity rainfall and wind-driven penetration.
+**AUTHORIZED SIGNATURE:**
+Dr. J. Novák, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

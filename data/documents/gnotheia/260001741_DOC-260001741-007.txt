@@ -1,0 +1,17 @@
+Invoice No. F260001741
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Three-cushion linen-upholstered sectional sofa (Household contents): Replacement item value  ... €250.00
+  - Hand-tufted wool area rug measuring two meters by three meters (Household contents): Replacement item value  ... €450.59
+  - Solid oak freestanding sideboard cabinet with carved detailing (Household contents): Replacement item value  ... €1,798.11
+  - Set of four decorative glazed ceramic floor vases (Household contents): Replacement item value  ... €6,050.85
+  - Heavy cotton embroidered throw blanket collection (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €8,899.55
+VAT 20%: €1,779.91
+Total: €10,679.46

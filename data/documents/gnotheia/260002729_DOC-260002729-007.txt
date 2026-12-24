@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-29
+- Policy ID: PZ-PBI-000000030
+- Claim ID: 260002729
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-04
+- Risk: Overvoltage
+- Cause of loss: Utility grid malfunction caused overvoltage that damaged the building electrical installation
+- Loss summary: Damage to House
+- Damage description: Utility grid malfunction caused overvoltage that damaged the building electrical installation
+- Contact address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+- Contact phone: SYN-Phone+884 32 000032
+- Contact IBAN: VLT00 0000 0000 0000 0000 33
+Damaged items
+- Primary Electrical Distribution Panel (House / Overvoltage): REPLACEMENT  Estimated cost: €950
+- Fixed Copper Conduit Wiring Run (House / Overvoltage): REPAIR  Estimated cost: €500
+- Surface-Mounted Double Socket Outlet (House / Overvoltage): REPAIR  Estimated cost: €80
+- Hardwired Intercom System Junction Box (House / Overvoltage): REPAIR  Estimated cost: €5000
+- External Security Lighting Control Unit (House / Overvoltage): REPLACEMENT  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Incident Details:
+I am SYN-Given-3 SYN-Family-29, the policyholder for the House at 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country. On 2026-08-03, a utility grid malfunction caused overvoltage that damaged the building electrical installation. The incident occurred during a hot summer afternoon. I immediately disconnected the affected equipment and arranged a professional assessment. A licensed electrician confirmed the damage originated from the utility grid.
+Declarations:
+I confirm the House is my primary residence and legally owned. There have been no material increases in risk or change of property use. I have preserved the damaged items and allow inspection.

@@ -1,0 +1,17 @@
+Invoice No. F260002765
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-02-18
+Due Date: 2026-03-04
+
+Items:
+  - Clay Pantile Roof Covering (House): Replacement item value  ... €20,000.00
+  - Galvanized Steel Rain Gutter System (House): Material €2,016.62, Labor €4,545.75, Disposal €1,437.63  ... €8,000.00
+  - Softwood Roof Truss Framework (House): Material €6,270.41, Labor €10,579.93, Disposal €3,149.66  ... €20,000.00
+  - Internal Plasterboard Ceiling Panels (House): Material €414.84, Labor €847.01, Disposal €238.15  ... €1,500.00
+  - Solid Oak Hardwood Flooring (House): Material €2,081.53, Labor €3,505.09, Disposal €1,839.15  ... €7,425.77
+
+Subtotal: €56,925.77
+VAT 20%: €11,385.15
+Total: €68,310.92

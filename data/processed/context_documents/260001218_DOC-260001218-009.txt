@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001218
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Samsung QN90C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €3,169.25
+  * LG C3 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,547.92
+  * Sony PlayStation 5 Console (Electronic devices): Replacement item value  --> €742.52
+  * Apple MacBook Pro 16-inch M3 Max Laptop (Electronic devices): Repair: materials €1,774.18, labor €176.23, disposal €184.59  --> €2,135.00
+  * ASUS ROG Strix Gaming Desktop PC (Electronic devices): Replacement item value  --> €2,134.84
+  * Denon AVR-X3800H Audio/Video Receiver (Electronic devices): Replacement item value  --> €2,093.17
+  * Sonos Arc Soundbar (Electronic devices): Repair: materials €432.46, labor €34.11, disposal €108.33  --> €574.90
+
+Assessed total: €12,397.60
+VAT 20%: €2,479.52
+Total assessed: €14,877.12

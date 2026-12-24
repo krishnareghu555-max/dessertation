@@ -1,0 +1,17 @@
+Invoice No. F260001608
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Modern Grey Fabric 3-Seater Sofa (Household contents): Replacement item value  ... €3,871.18
+  - Solid Oak Coffee Table (Household contents): Material €1,829.68, Labor €385.47, Disposal €514.01  ... €2,729.16
+  - LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  ... €1,725.24
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Material €462.15, Labor €146.34, Disposal €69.41  ... €677.90
+  - Emergency Debris Clearance and Site Demolition Services (Debris removal expenses): Service: Material €105.59, Labor €176.22, Disposal €128.93  ... €410.74
+
+Subtotal: €9,414.22
+VAT 20%: €1,882.84
+Total: €11,297.06

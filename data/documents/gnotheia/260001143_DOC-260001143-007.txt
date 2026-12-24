@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+Report Reference: NHMI-WEA-2026-0726-SYN06
+Date of Issue: 2026-07-26
+Reporting Authority: Division of Convective Hydrology and Extreme Events
+SUBJECT: Quantitative Assessment of Atmospheric and Subsurface Hydrological Conditions
+LOCATION: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-STN-SYN06-KRP18 (Grid Ref: 48.2N, 18.5E)
+SUBSURFACE REFERENCE NODE: HYDRO-PROBE-KRP18-04
+1. ATMOSPHERIC CONDITIONS:
+Between 13:00 and 17:30 Local Standard Time on 2026-07-26, the subject locality experienced a severe convective thunderstorm complex. Doppler radar analysis (NHMI-RAD-01) confirmed a high-intensity precipitation core moving across the KRP-18 01 sector. Peak rainfall intensity was recorded at 48.2 mm/hour at 15:12. Total accumulated precipitation over the four-hour event window reached 84.5 mm. Convective Available Potential Energy (CAPE) exceeded 1950 J/kg, indicating extreme atmospheric instability conducive to rapid vertical air movement and intense localized downpours.
+2. HYDROLOGICAL AND SUBSURFACE PARAMETERS:
+The intensity of precipitation significantly exceeded the local soil infiltration capacity. Continuous soil moisture monitoring indicated volumetric water content rising from 42% to 94% within the upper 1.5 meters of the soil profile. Groundwater piezometers in the vicinity registered a rapid subsurface hydraulic head increase of 1.8 meters over a 75-minute period. This rapid saturation generated elevated subsurface pore water pressure, resulting in a measurable upward hydrostatic pressure differential at the ground surface exceeding 14.2 kPa.
+3. SEVERITY CLASSIFICATION AND ENVIRONMENTAL IMPACT:
+Event Severity: EXTREME (Class IV) – Localized Convective Inundation Hazard.
+The combined meteorological and hydrological parameters confirm a state of critical subsurface saturation. The rapid generation of upward hydrostatic pressure created environmental conditions directly conducive to subsurface water migration and hydrostatic uplift at ground level. These conditions align with the physical mechanisms required to facilitate water ingress into ground-level enclosed storage environments during extreme convective rainfall events.
+CERTIFIED BY:
+Dr. L. M. Kováč
+Senior Hydrologist, NHMI
+Division of Extreme Event Analysis

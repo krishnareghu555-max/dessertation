@@ -1,0 +1,17 @@
+Invoice No. F260002875
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak vanity cabinet (Household contents): Material €1,184.78, Labor €424.10, Disposal €343.48  ... €1,952.36
+  - Cotton terry-cloth robe set (Household contents): Replacement item value  ... €145.96
+  - Ceramic decorative storage jar (Household contents): Replacement item value  ... €283.56
+  - Wooden folding step stool (Household contents): Material €533.85, Labor €84.95, Disposal €122.70  ... €741.50
+
+Subtotal: €3,473.38
+VAT 20%: €694.68
+Total: €4,168.06

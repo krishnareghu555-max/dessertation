@@ -1,0 +1,18 @@
+Invoice No. F260001475
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Green velvet upholstered armchair (Household contents): Replacement item value  ... €1,981.38
+  - Solid oak coffee table (Household contents): Material €1,853.47, Labor €743.93, Disposal €131.76  ... €2,729.16
+  - Beige wool area rug (Household contents): Material €224.70, Labor €74.00, Disposal €51.30  ... €350.00
+  - Pine wood hallway console table (Household contents): Material €2,090.41, Labor €449.15, Disposal €398.87  ... €2,938.43
+  - Cotton printed duvet cover set (Household contents): Material €455.74, Labor €109.36, Disposal €114.88  ... €679.98
+  - Ceramic decorative mantel clock (Household contents): Replacement item value  ... €365.53
+
+Subtotal: €9,044.48
+VAT 20%: €1,808.90
+Total: €10,853.38

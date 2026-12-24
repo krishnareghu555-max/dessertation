@@ -1,0 +1,18 @@
+Invoice No. F260002002
+Supplier: SYN-Contractor-66679
+Address: 745 SYN-Street-66679, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 78 066678
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Reinforced concrete foundation strip (western elevation) (House): Material €2,013.19, Labor €4,337.43, Disposal €1,649.38  ... €8,000.00
+  - Load-bearing masonry exterior wall (rear elevation) (House): Material €2,999.72, Labor €5,763.46, Disposal €1,236.82  ... €10,000.00
+  - Ground floor reinforced concrete slab (House): Material €4,653.53, Labor €5,841.51, Disposal €1,504.96  ... €12,000.00
+  - Timber-framed rear entrance door assembly (House): Material €436.48, Labor €827.34, Disposal €236.18  ... €1,500.00
+  - Brick chimney stack base (House): Material €2,267.31, Labor €4,846.17, Disposal €886.52  ... €8,000.00
+  - Internal plaster partition wall (ground floor) (House): Material €1,122.85, Labor €1,691.23, Disposal €590.73  ... €3,404.81
+
+Subtotal: €42,904.81
+VAT 20%: €8,580.96
+Total: €51,485.77

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001146
+Assessor: SYN-Inspector-46864
+Address: 910 SYN-Street-46864, SYN-City-04, KRP-44 01, SYN-Country
+Property Address: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Phone: SYN-Phone+884 63 046863
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Reinforced concrete basement floor slab section (House): Repair: materials €3,624.46, labor €6,021.65, disposal €1,873.89  --> €11,520.00
+  * Cast iron vertical soil stack pipe segment (House): Replacement item value  --> €350.00
+  * Ceramic glazed floor tiling installation (House): Repair: materials €3,156.75, labor €7,799.85, disposal €543.40  --> €11,500.00
+  * Gypsum plasterboard interior partition lining (House): Replacement item value  --> €7,520.00
+  * High-density polyethylene drainage elbow fitting (House): Replacement item value  --> €7,500.00
+
+Assessed total: €38,390.00
+VAT 20%: €7,678.00
+Total assessed: €46,068.00

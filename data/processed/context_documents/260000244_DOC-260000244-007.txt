@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-44
+- Policy ID: PZ-PBI-500000045
+- Claim ID: 260000244
+- Date of loss: 2026-07-11
+- Date reported: 2026-07-12
+- Risk: Groundwater
+- Cause of loss: Groundwater seeping through below-ground walls
+- Loss summary: Damage to Flat
+- Damage description: Groundwater seeping through below-ground walls
+- Contact address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+- Contact phone: SYN-Phone+884 47 000047
+- Contact IBAN: VLT00 0000 0000 0000 0000 48
+Damaged items
+- Reinforced concrete foundation wall (Basement Level) (Flat / Groundwater): REPAIR  Estimated cost: €5000
+- Interior cementitious waterproofing membrane (Lower Perimeter Walls) (Flat / Groundwater): REPAIR  Estimated cost: €4700
+- Plaster-finished masonry partition walls (Adjacent to ingress zones) (Flat / Groundwater): REPAIR  Estimated cost: €6000
+- Engineered timber subfloor panels (Perimeter Zone) (Flat / Groundwater): REPAIR  Estimated cost: €900
+- Steel-framed basement window assemblies (Lower Exterior Facade) (Flat / Groundwater): REPAIR  Estimated cost: €900
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Aired out the affected rooms
+Claimant narrative
+I, SYN-Given-18 SYN-Family-44 (Policy PZ-PBI-500000045), confirm that on July 11, 2026, groundwater seeped through below-ground walls, damaging my flat at 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country. The hydrostatic pressure compromised the basement’s reinforced concrete foundation wall, interior waterproofing membrane, plaster partition walls, engineered timber subfloor, and steel-framed basement windows. I own the building and premises, confirm proper use with no material increase in risk, and took immediate mitigating action by relocating belongings and airing the space. I allow full inspection and have preserved the damaged items for assessment.

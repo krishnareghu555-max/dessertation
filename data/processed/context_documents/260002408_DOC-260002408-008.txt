@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0822-CONV-01
+Date of Issue: 2026-08-22
+Classification: PUBLIC / TECHNICAL VERIFICATION
+SUBJECT: Meteorological Verification of Severe Convective Storm and Hail Event
+REFERENCE COORDINATES: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+EVENT PERIOD: 2026-08-22, 14:15–16:45 Local Standard Time
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe localized convective thunderstorm system affecting the reference location on the date specified. Based on automated surface observations, Doppler radar reflectivity analysis, and convective available potential energy (CAPE) modeling, the event is officially classified as a HIGH-SEVERITY HAIL AND WIND EVENT. The atmospheric parameters recorded exceed regional thresholds for structural impact on residential roofing, glazing, and exterior surfacing.
+METEOROLOGICAL STATION DATA:
+Data sourced from Automated Weather Station (AWS) SYN-AWS-7301, located within a 2.8 km radius of the reference coordinates. The station is part of the national high-resolution monitoring grid and underwent standard calibration protocols on 2026-08-15.
+Peak recorded parameters during the active convective phase (14:45–15:15 LST):
+- Maximum Sustained Wind Speed: 72 km/h
+- Peak Wind Gust: 98 km/h (Direction: 250° West-Southwest)
+- One-Hour Precipitation Accumulation: 44.5 mm
+- Maximum Hailstone Diameter: 48 mm (confirmed via ground survey and radar spectral width analysis)
+- Barometric Pressure Minimum: 997.8 hPa
+- Ambient Temperature at Onset: 28.2°C; rapid drop to 18.9°C during peak downdraft.
+RADAR AND ATMOSPHERIC ANALYSIS:
+Doppler radar analysis indicates a mature supercellular structure with a strong updraft velocity exceeding 32 m/s, facilitating the formation of large hail. Radar reflectivity values peaked at 67 dBZ directly over the reference municipality. The rapid temperature lapse rate and high CAPE values recorded prior to initiation created an environment highly conducive to severe hail development. The storm cell maintained peak intensity over the reference coordinates for approximately 24 minutes before dissipating eastward.
+IMPACT ASSESSMENT (METEOROLOGICAL):
+The recorded hail diameter of 48 mm and wind gusts approaching 100 km/h are consistent with significant physical degradation to exposed architectural elements, including roofing materials, external glazing, and concrete surfacing. The intensity and duration of the precipitation event confirm conditions sufficient to cause structural stress and material fracture. The intensity of the event is consistent with significant material impact requiring remediation.
+CONCLUSION:
+This report serves as an official technical verification of the atmospheric conditions present at the specified location and time. The data confirms a severe localized thunderstorm with large hail and high-velocity wind gusts. No further meteorological anomalies were recorded subsequent to the dissipation of the convective cell.
+AUTHORIZED BY:
+Dr. M. Kovac
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)
+Official Seal: NHMI-CONV-2026

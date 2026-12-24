@@ -1,0 +1,17 @@
+Invoice No. F260001398
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-02-18
+Due Date: 2026-03-04
+
+Items:
+  - Red clay pantile roofing units (House): Material €2,154.41, Labor €4,771.83, Disposal €1,073.76  ... €8,000.00
+  - Painted softwood fascia boards (House): Material €1,868.75, Labor €4,805.99, Disposal €1,325.26  ... €8,000.00
+  - Rendered external brickwork base (House): Material €3,101.09, Labor €4,005.81, Disposal €893.10  ... €8,000.00
+  - Engineered hardwood flooring planks (House): Material €2,026.55, Labor €4,701.81, Disposal €1,271.64  ... €8,000.00
+  - Timber door frame casing (House): Material €317.69, Labor €903.29, Disposal €279.02  ... €1,500.00
+
+Subtotal: €33,500.00
+VAT 20%: €6,700.00
+Total: €40,200.00

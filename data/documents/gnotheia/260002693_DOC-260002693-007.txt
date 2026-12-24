@@ -1,0 +1,17 @@
+Invoice No. F260002693
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Double-layer gypsum board partition wall separating corridor from utility closet (Flat): Material €1,732.50, Labor €3,318.14, Disposal €949.36  ... €6,000.00
+  - Solid oak hardwood flooring planks in the main living area (Flat): Replacement item value  ... €5,000.00
+  - Mineral wool thermal insulation batts installed within the external cavity wall (Flat): Material €2,154.77, Labor €3,382.07, Disposal €463.16  ... €6,000.00
+  - Painted render finish on the load-bearing masonry wall (Flat): Material €913.87, Labor €1,289.26, Disposal €151.90  ... €2,355.03
+  - Timber-framed internal door casing surrounding the pantry entrance (Flat): Material €326.12, Labor €410.85, Disposal €63.03  ... €800.00
+
+Subtotal: €20,155.03
+VAT 20%: €4,031.01
+Total: €24,186.04

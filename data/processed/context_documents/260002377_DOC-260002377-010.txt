@@ -1,0 +1,11 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI) — OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-08-07 | Event Date: 2026-08-07
+Location: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Primary Monitoring Station: SYN-MET-10-01
+METEOROLOGICAL DATA:
+A severe late-summer convective event occurred during late afternoon hours. Surface temperature peaked at 34°C. Rapid atmospheric destabilization produced intense localized thunderstorms with peak precipitation rates of 24 mm/h and sustained wind gusts reaching 27 m/s. Barometric pressure dropped sharply to 1006 hPa.
+ELECTRICAL ACTIVITY:
+Continuous cloud-to-ground lightning discharge was recorded within a 5 km radius of the reporting coordinates. Strike density exceeded 190 impulses/km²/hour between 14:30 and 17:00.
+SEVERITY CLASSIFICATION:
+Class 3 Severe Thunderstorm with High Electrical Hazard Potential. Convective Available Potential Energy (CAPE) exceeded 2300 J/kg, confirming extreme atmospheric instability conducive to intense electromagnetic transients.
+END OF REPORT.

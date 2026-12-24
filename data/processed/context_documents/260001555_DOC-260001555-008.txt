@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0822-SYN08-A
+ISSUING AUTHORITY: National Hydrometeorological Institute (NHMI)
+REPORT DATE: 2026-08-22
+STATION IDENTIFIER: SYN-CITY08-RADAR-01 / METEO-REF-0822
+OBSERVATION PERIOD: 12:00 – 18:00 CET (2026-08-22)
+GEOGRAPHIC FOCUS: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+1. EVENT CLASSIFICATION
+A severe localized convective thunderstorm system was recorded across the designated observation zone. The event is classified under NHMI Standard Code C-IV (Severe Convective Precipitation with High-Intensity Localized Downpour). The meteorological phenomenon originated from highly unstable atmospheric stratification, consistent with late-summer synoptic patterns. The storm cell exhibited rapid vertical development and strong updraft-downdraft coupling, characteristic of intense thermodynamic instability.
+2. ATMOSPHERIC MEASUREMENTS
+Automated weather stations and dual-polarization radar networks confirmed the following parameters during the peak event window (14:30–15:45 CET):
+- Cumulative Precipitation: 84.5 mm recorded within a 90-minute window at the primary reference station.
+- Peak Intensity: 38.2 mm/hour observed at 14:52 CET.
+- Wind Gusts: Maximum sustained gusts reached 76 km/h, with transient spikes up to 88 km/h associated with the microburst downdraft core.
+- Barometric Pressure: Rapid pressure drop of 4.8 hPa over a 45-minute interval preceding peak precipitation.
+- Temperature: Ambient air temperature decreased from 26.4°C to 19.1°C during the storm cell passage.
+- Radar Reflectivity (Z): Peak values exceeded 55 dBZ, indicating heavy precipitation cores and high liquid water content.
+- Convective Available Potential Energy (CAPE): Pre-storm readings indicated values exceeding 1,800 J/kg, supporting vigorous vertical convection.
+- Storm Motion Vector: Radar velocity data indicates a north-northeasterly propagation at 32 km/h, maintaining a concentrated precipitation core over the target quadrant for approximately 40 minutes.
+3. HYDROLOGICAL ASSESSMENT
+Surface runoff analysis indicates rapid saturation of urban drainage capacity due to the high-intensity precipitation rate. Hydrological models confirm that the primary mechanism of surface water accumulation was direct atmospheric deposition. There is no evidence of fluvial overflow, riverine breach, or groundwater table rise contributing to the localized water presence. The event characteristics align strictly with convective precipitation dynamics, where rainfall volume significantly exceeded infiltration and drainage rates, resulting in temporary surface ponding and hydrostatic pressure differentials capable of driving water through building envelope vulnerabilities.
+4. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-22, the specified geographic coordinates experienced a severe convective thunderstorm characterized by torrential rainfall and strong downdraft winds. The meteorological data unequivocally supports an atmospheric precipitation origin for the observed hydrological conditions. This report serves as the official technical record of atmospheric and hydrological parameters for the referenced event period and location.
+END OF REPORT

@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0812-SYN05-41
+Date of Issue: 2026-08-12
+Issuing Authority: NHMI Regional Operations, SYN-City-05
+EVENT IDENTIFICATION
+Event Type: Severe Convective Thunderstorm with Extreme Wind Gusts
+Observation Period: 2026-08-12, 14:00 – 18:00 Local Time
+Primary Monitoring Station: NHMI-SYN-05-41 (SYN-City-05 Regional Hub)
+Geospatial Reference: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+METEOROLOGICAL OBSERVATIONS
+Atmospheric conditions during the late afternoon of August 12, 2026, were characterized by high convective instability, elevated CAPE values, and strong low-level wind shear. These parameters facilitated the rapid development of a mature squall line passing through the reporting coordinates.
+Instrumental measurements recorded at Station NHMI-SYN-05-41 indicate the following peak values:
+- Peak Wind Gust: 97 km/h (Beaufort Scale Force 9) recorded at 16:15 local time.
+- Sustained Wind Speed: 58 km/h.
+- Gust Direction: Shifted from south-southwest to west-northwest, consistent with the rear-flank downdraft of a severe thunderstorm cell.
+- Precipitation Intensity: 42.5 mm accumulated within a 60-minute interval (15:30–16:30), exceeding the 90th percentile historical threshold for this location.
+- Barometric Pressure: Rapid fall of 4.2 hPa observed between 14:30 and 15:45.
+- Visibility: Reduced to less than 500 meters during peak convective activity due to heavy precipitation and wind-driven particulate matter.
+HYDROLOGICAL AND ENVIRONMENTAL ASSESSMENT
+The observed wind speeds exceeded the structural load threshold for unsecured external vegetation and lightweight architectural elements. Wind gusts in the 90–100 km/h range are classified under NHMI Severity Level 2 (Strong Gale), which is physically capable of dislodging large tree limbs and impacting exposed outdoor installations.
+Surface hydrology data indicates rapid urban soil saturation due to intense precipitation rates. However, monitoring confirms no fluvial flooding, river overflow, or groundwater inundation at the referenced coordinates. The primary mechanical force acting upon the environment was convective wind loading associated with the thunderstorm outflow.
+OFFICIAL CLASSIFICATION
+Event Classification: Severe Thunderstorm (ST-2)
+Hazard Category: Extreme Wind Gusts / Heavy Precipitation
+Data Confidence: High (Direct instrumental measurement)
+CERTIFICATION
+This report certifies that meteorological conditions on August 12, 2026, at the specified coordinates were consistent with a severe convective event capable of generating destructive wind forces and heavy rainfall.
+Dr. J. Novák
+Senior Meteorologist, NHMI
+Contact: SYN-Phone+884 05 123456

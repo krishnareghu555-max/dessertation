@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001117
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Solid Oak Dining Chair with Fabric Upholstery (Household contents): Repair: materials €587.88, labor €280.49, disposal €12.70  --> €881.07
+  * Samsung QN90B Neo QLED 65-inch Smart Television (Electronic devices): Replacement item value  --> €3,307.54
+  * Apple MacBook Pro 16-inch M2 Max Laptop (Electronic devices): Replacement item value  --> €2,536.07
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Repair: materials €189.66, labor €59.60, disposal €0.74  --> €250.00
+  * TP-Link Archer AX73 Wi-Fi Router (Electronic devices): Replacement item value  --> €503.16
+
+Assessed total: €7,477.84
+VAT 20%: €1,495.57
+Total assessed: €8,973.41

@@ -1,0 +1,17 @@
+Invoice No. F260002608
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Terracotta clay roof tiles (House): Replacement item value  ... €20,000.00
+  - Painted softwood fascia board (House): Material €2,568.28, Labor €3,799.02, Disposal €1,632.70  ... €8,000.00
+  - Plasterboard ceiling panel (House): Material €389.49, Labor €1,024.81, Disposal €85.70  ... €1,500.00
+  - White uPVC casement window (House): Replacement item value  ... €2,000.00
+  - Cast iron guttering section (House): Material €2,553.25, Labor €3,873.69, Disposal €1,573.06  ... €8,000.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

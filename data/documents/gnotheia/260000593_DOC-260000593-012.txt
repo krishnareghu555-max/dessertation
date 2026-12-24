@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000593
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED TV (Electronic devices): Replacement item value  --> €3,343.51
+  * Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Repair: materials €2,069.13, labor €120.36, disposal €187.62  --> €2,377.11
+  * Netgear Nighthawk RAXE500 Wi-Fi 6E Router (Electronic devices): Replacement item value  --> €651.81
+  * Sony PlayStation 5 Console (Electronic devices): Repair: materials €571.18, labor €108.81, disposal €62.53  --> €742.52
+  * Dark Grey Upholstered Fabric Armchair (Household contents): Repair: materials €1,059.36, labor €406.82, disposal €144.16  --> €1,610.34
+  * Wool Blend Area Rug (Household contents): Repair: materials €217.92, labor €29.68, disposal €63.90  --> €311.50
+
+Assessed total: €9,036.79
+VAT 20%: €1,807.36
+Total assessed: €10,844.15

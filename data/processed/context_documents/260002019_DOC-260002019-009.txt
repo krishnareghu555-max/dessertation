@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT ASSESSMENT REPORT
+Report Reference: NHMI/2026/0722/SYN02-054
+Issuing Authority: Department of Synoptic Meteorology and Hydrology
+Classification: Technical Meteorological Record
+EVENT IDENTIFICATION
+Date of Observation: 2026-07-22
+Reporting Timestamp: 2026-07-22 23:45 CET
+Primary Monitoring Station: NHMI-SYN02-054 (Automated Surface Observing System)
+Grid Reference: KRP-50, Sector SYN-City-02
+Location of Interest: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+SYNOPTIC AND LOCAL ATMOSPHERIC CONDITIONS
+On the evening of July 22, 2026, a localized convective system developed rapidly over the SYN-City-02 metropolitan zone. The event was driven by significant atmospheric instability, with convective available potential energy (CAPE) values exceeding 1,800 J/kg in the lower troposphere. A mesoscale low-pressure trough, positioned approximately fifteen kilometers west of the reporting grid, induced strong vertical wind shear and accelerated cyclogenesis. Surface barometric pressure at the primary monitoring station recorded a sharp decline from 1013.2 hPa at 18:00 to a minimum of 1004.5 hPa by 21:15, confirming the passage of a mature severe thunderstorm cell directly over the area of interest.
+INSTRUMENTAL METEOROLOGICAL MEASUREMENTS
+Automated sensors at Station NHMI-SYN02-054 logged the following peak parameters during the active event window (19:30–22:00):
+- Sustained Wind Speed: 42 km/h
+- Peak Gust Velocity: 78 km/h (recorded at 20:47)
+- Wind Direction: South-Southwest (SSW), shifting abruptly to North-Northwest (NNW) during cell passage
+- Precipitation Intensity: 28 mm/hour peak rate
+- Total Accumulated Rainfall: 44 mm
+- Ambient Temperature: 24.5°C dropping to 19.2°C post-frontal
+- Relative Humidity: 96%
+- Visibility: Reduced to less than 150 meters during peak convective activity
+SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT
+Based on the recorded instrumental data, the event is classified under the NHMI Severe Weather Index as follows:
+- Thunderstorm Classification: Severe (Category 3), defined by wind gusts exceeding 60 km/h and heavy precipitation rates.
+- Wind Hazard Level: Moderate-High. Gust velocities approaching 80 km/h are meteorologically sufficient to induce significant mechanical stress on mature deciduous and coniferous vegetation. Under saturated soil conditions, such wind loads frequently exceed the tensile strength of large branches, resulting in fracture and dislodgement.
+- Precipitation Hazard Level: High. Rainfall intensity exceeding 25 mm/hour generates rapid surface saturation and immediate runoff. When combined with wind-driven rain, these conditions create high potential for water ingress into non-hermetically sealed exterior storage environments.
+ENVIRONMENTAL IMPACT CORRELATION
+The meteorological profile observed on July 22, 2026, provides the direct environmental causality for vegetation-related mechanical incidents and subsequent water exposure of stored materials. The combination of high-velocity gusts and elevated humidity reduced the structural integrity of mature tree branches, leading to detachment events. Following the dislodgement of large vegetative sections, intense convective precipitation exposed underlying storage areas to direct hydrological loading. The recorded rainfall volume and intensity are consistent with rapid saturation of porous materials, textiles, paper-based archives, and composite furnishings located in exterior or semi-enclosed storage spaces. These conditions confirm the meteorological basis for water ingress affecting household contents, independent of primary structural building envelope failure.
+OFFICIAL CERTIFICATION
+The National Hydrometeorological Institute certifies that the atmospheric conditions recorded on the evening of July 22, 2026, at the specified location constitute a verified severe convective weather event. The measured wind velocities and precipitation intensities exceed standard environmental thresholds and establish the necessary technical causality for branch dislodgement and subsequent water damage to exposed contents. This report serves as the authoritative technical record of the weather parameters for the stated date and location.
+Prepared by:
+Dr. A. V. Koval
+Senior Meteorologist, Division of Convective Analysis
+National Hydrometeorological Institute (NHMI)
+Official Seal: NHMI-AUTH-2026-0722

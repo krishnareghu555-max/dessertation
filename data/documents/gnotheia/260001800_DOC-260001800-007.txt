@@ -1,0 +1,18 @@
+Invoice No. F260001800
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Household contents (Household contents): Material €1,509.65, Labor €345.11, Disposal €106.33  ... €1,961.09
+  - Philips 3200 Series Fully Automatic Espresso Machine (Electronic devices): Replacement item value  ... €780.60
+  - LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Material €1,387.54, Labor €203.59, Disposal €134.11  ... €1,725.24
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Material €249.32, Labor €24.89, Disposal €25.79  ... €300.00
+  - Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Material €1,101.97, Labor €97.83, Disposal €68.19  ... €1,267.99
+
+Subtotal: €7,574.27
+VAT 20%: €1,514.85
+Total: €9,089.12

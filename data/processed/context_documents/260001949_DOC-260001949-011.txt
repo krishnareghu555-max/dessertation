@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001949
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Exterior Brick Chimney Stack (House): Replacement item value  --> €6,880.00
+  * Clay Roof Tiles (House): Repair: materials €4,814.62, labor €10,052.61, disposal €4,632.77  --> €19,500.00
+  * Timber Ceiling Joists (House): Repair: materials €2,598.18, labor €5,180.61, disposal €1,721.21  --> €9,500.00
+  * Internal Plaster Partition Wall (House): Repair: materials €2,808.37, labor €5,738.81, disposal €952.82  --> €9,500.00
+  * Cast Iron Soil Pipe (House): Repair: materials €111.60, labor €178.88, disposal €59.52  --> €350.00
+
+Assessed total: €45,730.00
+VAT 20%: €9,146.00
+Total assessed: €54,876.00

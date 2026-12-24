@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL & HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0109-SYN08-ALPHA
+DATE OF ISSUE: 2026-01-09
+EVENT DATE: 2026-01-09
+LOCATION: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-MS-08-ALPHA
+SECONDARY REFERENCE STATIONS: SYN-MS-08-BETA, SYN-MS-08-GAMMA
+EVENT CLASSIFICATION:
+Extreme Winter Precipitation Event with Rapid Thermal Thaw Phase
+METEOROLOGICAL SEVERITY: EXTREME (Category 4)
+HYDROLOGICAL RISK: HIGH
+EXECUTIVE SUMMARY:
+On 2026-01-09, the monitoring grid covering SYN-City-08 recorded a severe winter storm characterized by prolonged heavy wet snowfall followed by an accelerated atmospheric warming cycle. This report details the quantitative meteorological and hydrological parameters observed during the event, confirming conditions sufficient to generate excessive structural snow loading and rapid surface water generation.
+METEOROLOGICAL OBSERVATIONS:
+Station SYN-MS-08-ALPHA recorded cumulative snow depth reaching 94 centimeters by 06:30 local time. The liquid water equivalent (LWE) of the accumulated snowpack was measured at 54 millimeters, indicating a high-density wet snow structure with an average volumetric density of 0.57 g/cm³. During the accumulation phase, ambient temperatures remained consistently below freezing, ranging from -7°C to -10°C. Following peak accumulation, a rapid frontal passage triggered a sharp temperature increase. Within a four-hour window, surface temperatures rose to +3°C. Concurrent wind gusts reached 85 km/h from the northwest, contributing to uneven snow distribution and increased aerodynamic loading on exposed structures.
+HYDROLOGICAL ANALYSIS:
+The transition from sub-zero to positive temperatures triggered an accelerated snowmelt cycle. Hydrological sensors indicated a peak melt rate of 16 millimeters of liquid water per hour. This rapid phase change generated substantial surface runoff volume. Soil moisture sensors at the monitoring grid reported immediate saturation of the upper 15 cm of the soil profile, significantly reducing infiltration capacity and promoting overland sheet flow. The rapid generation of meltwater created high hydrostatic pressure against vertical building facades and rooflines.
+STRUCTURAL LOAD & WATER INGRESS PARAMETERS:
+Based on the recorded snow depth and density, the calculated static snow load on horizontal surfaces exceeded 1,150 kg/m². The hydrological data confirms that the volume of meltwater produced by the thaw phase was sufficient to overwhelm standard surface drainage capacities. The combination of extreme snow weight and rapid meltwater generation created physical conditions conducive to water seepage through exterior barriers and localized pooling around structural foundations. The observed parameters rule out internal system failures or groundwater rise as primary drivers, identifying the event as a direct result of external meteorological forcing.
+CONCLUSION:
+The recorded meteorological and hydrological data confirm an extreme weather event involving excessive snow accumulation followed by rapid thermal melt. The physical mechanisms observed—specifically the high snow load exceeding 1,150 kg/m² and the subsequent rapid generation of liquid meltwater—provide definitive evidence of the environmental conditions present at the location. These parameters are consistent with the physical requirements for structural loading damage and meltwater-induced seepage.
+AUTHORIZED SIGNATURE:
+Dr. A. Novák
+Senior Hydrologist & Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Office SYN-08

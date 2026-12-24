@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-48
+- Policy ID: PZ-PHI-000000049
+- Claim ID: 260001348
+- Date of loss: 2026-08-09
+- Date reported: 2026-08-12
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+- Contact phone: SYN-Phone+884 51 000051
+- Contact IBAN: VLT00 0000 0000 0000 0000 52
+Damaged items
+- Samsung QN90B 65-inch Neo QLED TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €4100
+- Dell XPS 15 9520 Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2100
+- Sony PlayStation 5 Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €700
+- Front-load washing hine (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Double-door refrigerator (Household contents / Overvoltage): REPAIR  Estimated cost: €950
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+On Sunday, August 9, 2026, a severe summer thunderstorm struck our region. The lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously throughout our home at 51 SYN-Street-51, SYN-City-01. This sudden overvoltage instantly ruined my Samsung TV and PlayStation 5 in the living room, my Dell laptop in the home office, my refrigerator in the kitchen, and my washing machine in the utility room. I immediately disconnected all affected equipment from power to mitigate further damage. Each item is now completely non-functional due to the electrical surge.

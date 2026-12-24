@@ -1,0 +1,16 @@
+Invoice No. F260000284
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Main Electrical Distribution Board (House): Replacement item value  ... €1,500.00
+  - Primary Copper Feeder Wiring (House): Material €283.47, Labor €374.46, Disposal €142.07  ... €800.00
+  - Built-in Wall Socket Outlet (House): Material €24.49, Labor €55.04, Disposal €20.47  ... €100.00
+  - Residual Current Device (RCD) Module (House): Replacement item value  ... €8,000.00
+
+Subtotal: €10,400.00
+VAT 20%: €2,080.00
+Total: €12,480.00

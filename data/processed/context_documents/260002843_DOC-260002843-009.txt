@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002843
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Three-cushion velvet lounge sofa (Household contents): Repair: materials €163.22, labor €39.77, disposal €29.51  --> €232.50
+  * Solid pine freestanding wardrobe (Household contents): Replacement item value  --> €2,685.05
+  * Hand-woven jute hallway runner rug (Household contents): Replacement item value  --> €311.50
+  * Ceramic stoneware dinnerware set (Household contents): Repair: materials €344.34, labor €106.06, disposal €45.60  --> €496.00
+  * Leather-bound archival photo albums (Household contents): Replacement item value  --> €157.82
+  * Upholstered wingback reading chair (Household contents): Repair: materials €473.10, labor €136.37, disposal €113.50  --> €722.97
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €428.48, labor €765.95, disposal €187.09  --> €1,381.52
+
+Assessed total: €5,987.36
+VAT 20%: €1,197.47
+Total assessed: €7,184.83

@@ -1,0 +1,17 @@
+Invoice No. F260002505
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €2,171.17, Labor €301.57, Disposal €453.97  ... €2,926.71
+  - Deep emerald velvet recliner armchair (Household contents): Replacement item value  ... €1,812.42
+  - Hand-knotted wool area rug (Household contents): Material €251.00, Labor €79.81, Disposal €19.19  ... €350.00
+  - Four-tier mahogany bookcase unit (Household contents): Material €1,174.00, Labor €209.79, Disposal €84.82  ... €1,468.61
+  - Large glazed ceramic floor vase (Household contents): Replacement item value  ... €7,138.68
+
+Subtotal: €13,696.42
+VAT 20%: €2,739.28
+Total: €16,435.70

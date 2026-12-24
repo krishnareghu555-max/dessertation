@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001744
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * PVC condensate drainage pipe section (House): Replacement item value  --> €348.00
+  * Gypsum drywall partition panel behind boiler (House): Repair: materials €315.22, labor €909.20, disposal €175.58  --> €1,400.00
+  * Engineered wood flooring planks near boiler base (House): Repair: materials €2,813.47, labor €3,720.14, disposal €966.39  --> €7,500.00
+  * Masonry interior wall plaster finish (House): Repair: materials €2,275.56, labor €5,150.61, disposal €984.20  --> €8,410.37
+  * Steel boiler housing casing (House): Repair: materials €1,629.75, labor €4,413.05, disposal €757.20  --> €6,800.00
+  * Wooden baseboard molding along utility perimeter (House): Repair: materials €1,773.27, labor €3,467.89, disposal €745.40  --> €5,986.56
+
+Assessed total: €30,444.93
+VAT 20%: €6,088.99
+Total assessed: €36,533.92

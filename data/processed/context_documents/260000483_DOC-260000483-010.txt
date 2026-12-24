@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000483
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Load-bearing masonry wall (House): Repair: materials €3,653.15, labor €4,240.30, disposal €1,606.55  --> €9,500.00
+  * Reinforced concrete foundation slab (House): Repair: materials €2,204.85, labor €4,436.56, disposal €1,038.59  --> €7,680.00
+  * Structural steel I-beam (House): Replacement item value  --> €7,500.00
+  * Timber roof rafter assembly (House): Replacement item value  --> €18,000.00
+  * Plaster interior partition wall (House): Repair: materials €1,493.32, labor €4,128.66, disposal €2,156.90  --> €7,778.88
+
+Assessed total: €50,458.88
+VAT 20%: €10,091.78
+Total assessed: €60,550.66

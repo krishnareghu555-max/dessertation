@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Reference: NHMI/2026/08/25/LTN
+Event Date: 2026-08-25
+Location: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Monitoring Station: SYN-WS-10-KRP06
+Recorded Parameters:
+- Peak Wind Gust: 28 m/s (NW)
+- Hourly Precipitation: 42 mm
+- Lightning Density: 14 cloud-to-ground strikes within 1 km radius (15:30-16:15 local time)
+- Surface Pressure: 998 hPa (rapid depression)
+Severity Classification: Severe Localized Thunderstorm (Category 3)
+Meteorological Assessment:
+Intense convective activity with frequent direct lightning discharges and heavy precipitation was recorded during the late afternoon. The atmospheric instability index exceeded critical thresholds, confirming a high-impact electrical storm event. Data validates the presence of direct lightning strike conditions at the specified coordinates during the reported timeframe.

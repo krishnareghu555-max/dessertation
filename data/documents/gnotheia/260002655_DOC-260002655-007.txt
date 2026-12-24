@@ -1,0 +1,17 @@
+Invoice No. F260002655
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Beige cotton tea towel (Household contents): Material €72.18, Labor €22.57, Disposal €5.25  ... €100.00
+  - White ceramic soup bowl (Household contents): Material €72.11, Labor €11.25, Disposal €16.64  ... €100.00
+  - Bamboo chop board (Household contents): Replacement item value  ... €1,830.48
+  - Blue plastic food storage container (Household contents): Material €1,428.86, Labor €309.77, Disposal €111.90  ... €1,850.53
+  - Woven jute kitchen mat (Household contents): Material €275.22, Labor €38.90, Disposal €35.88  ... €350.00
+
+Subtotal: €4,231.01
+VAT 20%: €846.20
+Total: €5,077.21

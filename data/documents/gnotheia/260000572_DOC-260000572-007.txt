@@ -1,0 +1,17 @@
+Invoice No. F260000572
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €1,740.93, Labor €717.21, Disposal €272.22  ... €2,730.36
+  - High-back upholstered armchair (Household contents): Replacement item value  ... €1,989.25
+  - Large hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Tempered glass coffee table (Household contents): Replacement item value  ... €100.00
+  - Hardwood floor-standing bookcase (Household contents): Material €864.27, Labor €318.25, Disposal €178.49  ... €1,361.01
+
+Subtotal: €6,530.62
+VAT 20%: €1,306.12
+Total: €7,836.74

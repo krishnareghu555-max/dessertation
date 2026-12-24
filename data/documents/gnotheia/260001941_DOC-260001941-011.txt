@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001941
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Internal partition wall separating kitchen and living area (Flat): Repair: materials €1,865.45, labor €2,737.46, disposal €897.09  --> €5,500.00
+  * Kitchen external window unit including glazed pane (Flat): Replacement item value  --> €1,068.00
+  * Living room front entry door frame assembly (Flat): Repair: materials €187.60, labor €440.71, disposal €131.69  --> €760.00
+  * Ceiling plasterboard panel above kitchen cooking zone (Flat): Repair: materials €279.35, labor €746.17, disposal €374.48  --> €1,400.00
+  * Kitchen floor screed layer beneath ceramic tiling (Flat): Repair: materials €2,429.41, labor €3,461.54, disposal €1,609.05  --> €7,500.00
+
+Assessed total: €16,228.00
+VAT 20%: €3,245.60
+Total assessed: €19,473.60

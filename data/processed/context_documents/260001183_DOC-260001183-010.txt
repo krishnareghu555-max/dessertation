@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001183
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Charred cotton blackout curtains (Household contents): Replacement item value  --> €301.00
+  * Smoke-damaged solid oak bookcase (Household contents): Repair: materials €909.93, labor €206.02, disposal €78.38  --> €1,194.33
+  * Partially burnt wool area rug (Household contents): Repair: materials €298.85, labor €48.56, disposal €23.59  --> €371.00
+  * Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Replacement item value  --> €1,090.47
+  * Bose SoundLink Revolve II Bluetooth Speaker (Electronic devices): Repair: materials €452.60, labor €56.18, disposal €53.11  --> €561.89
+  * Debris removal expenses (Debris removal expenses): Service: materials €109.51, labor €195.09, disposal €84.36  --> €388.96
+
+Assessed total: €3,907.65
+VAT 20%: €781.53
+Total assessed: €4,689.18

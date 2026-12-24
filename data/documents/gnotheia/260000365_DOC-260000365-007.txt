@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-65
+- Policy ID: PZ-PBI-500000066
+- Claim ID: 260000365
+- Date of loss: 2026-08-01
+- Date reported: 2026-08-01
+- Risk: Fire
+- Cause of loss: A faulty heating appliance overheated and ignited nearby materials
+- Loss summary: Damage to House
+- Damage description: A faulty heating appliance overheated and ignited nearby materials
+- Contact address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+- Contact phone: SYN-Phone+884 68 000068
+- Contact IBAN: VLT00 0000 0000 0000 0000 69
+Damaged items
+- Gypsum plasterboard interior wall panels (House / Fire): REPLACEMENT  Estimated cost: €1200
+- Solid oak engineered flooring boards (House / Fire): REPAIR  Estimated cost: €7500
+- Fibrous cement ceiling cladding (House / Fire): REPLACEMENT  Estimated cost: €6000
+- Softwood painted door casings (House / Fire): REPAIR  Estimated cost: €1100
+- Copper-clad electrical conduit pipe (House / Fire): REPLACEMENT  Estimated cost: €250
+- Sealed tempered glass window units (House / Fire): REPAIR  Estimated cost: €1300
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-13 SYN-Family-65, holder of policy PZ-PBI-500000066. On August 1, 2026, at my residence at 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country, a faulty heating appliance overheated and ignited nearby materials. This fire severely damaged my House, compromising structural elements including walls, floors, ceilings, and windows. I immediately extinguished the blaze and secured the property. I declare I legally own this residential building, confirm no material increases in risk or changes in use have occurred, and authorize full inspection of the damaged premises. I am submitting claim 260000365 to cover these losses to my House.

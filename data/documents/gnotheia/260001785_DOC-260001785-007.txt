@@ -1,0 +1,17 @@
+Invoice No. F260001785
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Rear Exterior Load-Bearing Brick Wall Section (House): Material €2,814.61, Labor €6,374.17, Disposal €811.22  ... €10,000.00
+  - Double-Glazed Aluminum Casement Window Unit (House): Replacement item value  ... €2,000.00
+  - Solid Timber Internal Partition Wall (House): Material €3,418.01, Labor €5,902.84, Disposal €679.15  ... €10,000.00
+  - Suspended Plaster Ceiling Assembly (House): Material €2,728.10, Labor €5,240.90, Disposal €2,031.00  ... €10,000.00
+  - Engineered Wood Composite Flooring Panels (House): Material €434.35, Labor €945.72, Disposal €119.93  ... €1,500.00
+
+Subtotal: €33,500.00
+VAT 20%: €6,700.00
+Total: €40,200.00

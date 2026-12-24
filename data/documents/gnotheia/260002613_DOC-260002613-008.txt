@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0821-SYN06
+DATE OF ISSUANCE: 2026-08-21
+LOCATION OF RECORDING:
+16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+MONITORING STATION ID: SYN-06-URBAN-ARRAY-04
+EVENT CLASSIFICATION:
+SEVERE SUMMER CONVECTIVE THUNDERSTORM WITH EXTREME LOCALIZED PRECIPITATION
+OBSERVATION PERIOD:
+2026-08-21, 15:15 – 18:30 Local Time
+METEOROLOGICAL DATA SUMMARY:
+During the specified observation window, the monitoring station recorded a high-intensity convective weather system. Atmospheric conditions were characterized by rapid barometric pressure decline (minimum 992 hPa), elevated convective available potential energy (CAPE > 2500 J/kg), and sustained updraft velocities exceeding 25 m/s.
+Precipitation metrics indicate a flash-flood-level rainfall event. The maximum instantaneous precipitation intensity reached 62 millimeters per hour at 16:42. Cumulative precipitation over the three-hour event duration totaled 84 millimeters. These values significantly exceed the regional 10-year return period threshold for single-event accumulation.
+Wind data recorded peak gusts of 94 kilometers per hour, oriented primarily from the southwest, contributing to turbulent airflow and driving rain conditions against vertical and horizontal structural surfaces.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The recorded precipitation intensity and duration created immediate surface saturation across the monitored micro-catchment. Hydrological modeling confirms that rainfall rates exceeded standard urban drainage discharge capacities, resulting in rapid surface runoff generation and temporary water ponding on non-sloped architectural features.
+The event generated substantial hydrostatic pressure on horizontal building envelopes. Under these specific meteorological conditions, water ingress into interior spaces is physically consistent with the failure or degradation of exterior waterproofing barriers subjected to prolonged ponding and driven rain. The hydrological pathway is strictly atmospheric in origin, with no concurrent indicators of groundwater table elevation, riverine flooding, or subsurface hydrological anomalies detected at the site.
+CONCLUSION:
+The National Hydrometeorological Institute confirms the occurrence of a severe atmospheric precipitation event on 2026-08-21 at the specified coordinates. The recorded intensity, duration, and hydrostatic loading parameters are sufficient to cause water penetration through compromised flat roofing membranes via surface ponding mechanisms.
+AUTHORIZED SIGNATORY:
+Dr. M. V. K., Senior Hydrometeorologist
+National Hydrometeorological Institute (NHMI)

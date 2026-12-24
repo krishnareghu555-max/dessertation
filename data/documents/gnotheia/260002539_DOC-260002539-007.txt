@@ -1,0 +1,17 @@
+Invoice No. F260002539
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - uPVC Double-Glazed Casement Window (House): Replacement item value  ... €2,000.00
+  - Brick Chimney Stack and Flue Pot (House): Material €2,680.38, Labor €4,635.71, Disposal €683.91  ... €8,000.00
+  - Clay Pantile Roof Section (House): Replacement item value  ... €20,000.00
+  - Aluminum Fascia Board (House): Material €2,074.42, Labor €4,171.01, Disposal €1,754.57  ... €8,000.00
+  - Solid Timber External Front Door (House): Material €583.34, Labor €721.51, Disposal €195.15  ... €1,500.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

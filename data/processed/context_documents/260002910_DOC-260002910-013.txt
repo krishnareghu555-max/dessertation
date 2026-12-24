@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002910
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €605.19, labor €149.48, disposal €124.71  --> €879.38
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 14-inch M2 Pro Laptop (Electronic devices): Repair: materials €1,148.44, labor €261.66, disposal €127.63  --> €1,537.73
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  --> €739.99
+  * Xiaomi Mi Band 8 Fitness Tracker (Electronic devices): Repair: materials €591.37, labor €55.13, disposal €46.54  --> €693.04
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €282.21, labor €474.42, disposal €185.75  --> €942.38
+
+Assessed total: €7,639.72
+VAT 20%: €1,527.94
+Total assessed: €9,167.66

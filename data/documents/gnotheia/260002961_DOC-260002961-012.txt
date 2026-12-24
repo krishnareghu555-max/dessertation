@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002961
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Solid oak double-door wardrobe (Household contents): Repair: materials €1,391.09, labor €543.55, disposal €245.56  --> €2,180.20
+  * Heavy wool area rug (Household contents): Replacement item value  --> €343.00
+  * Glass display cabinet (Household contents): Repair: materials €64.72, labor €20.20, disposal €5.08  --> €90.00
+  * Set of leather-bound encyclopedias (Household contents): Replacement item value  --> €163.05
+  * Decorative ceramic floor vase (Household contents): Repair: materials €3,048.88, labor €850.03, disposal €479.97  --> €4,378.88
+
+Assessed total: €7,155.13
+VAT 20%: €1,431.03
+Total assessed: €8,586.16

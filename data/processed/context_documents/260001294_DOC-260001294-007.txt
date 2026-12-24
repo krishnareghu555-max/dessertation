@@ -1,0 +1,17 @@
+Invoice No. F260001294
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Solid wood dining table (Household contents): Material €1,954.54, Labor €618.47, Disposal €344.94  ... €2,917.95
+  - Wool pile carpet runner (Household contents): Replacement item value  ... €2,777.28
+  - Glass-fronted display cabinet (Household contents): Replacement item value  ... €100.00
+  - Cotton woven drapes (Household contents): Material €294.28, Labor €123.88, Disposal €48.96  ... €467.12
+  - Upholstered armchair frame (Household contents): Material €1,311.14, Labor €317.37, Disposal €331.17  ... €1,959.68
+
+Subtotal: €8,222.03
+VAT 20%: €1,644.41
+Total: €9,866.44

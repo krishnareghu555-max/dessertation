@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002036
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * First-floor southern aluminum guttering run (House): Replacement item value  --> €11,280.00
+  * Softwood fascia boarding behind gutter line (House): Repair: materials €2,741.79, labor €4,355.31, disposal €402.90  --> €7,500.00
+  * Rendered masonry facade panel adjacent to gutter (House): Repair: materials €516.52, labor €846.42, disposal €37.06  --> €1,400.00
+  * Master bedroom exterior uPVC window frame assembly (House): Repair: materials €626.46, labor €1,139.12, disposal €74.42  --> €1,840.00
+  * Cast iron rainwater downpipe connection bracket (House): Replacement item value  --> €7,520.00
+  * External timber cladding section beneath gutter line (House): Repair: materials €2,282.88, labor €5,266.00, disposal €291.12  --> €7,840.00
+
+Assessed total: €37,380.00
+VAT 20%: €7,476.00
+Total assessed: €44,856.00

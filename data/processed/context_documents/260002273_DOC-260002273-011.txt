@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002273
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Solid timber exterior back door (House): Replacement item value  --> €1,400.00
+  * Steel-reinforced door frame assembly (House): Replacement item value  --> €1,400.00
+  * Multi-point security locking mechanism (House): Replacement item value  --> €7,200.00
+  * Double-glazed rear window unit (House): Replacement item value  --> €1,900.00
+  * Interior plasterboard wall partition (House): Replacement item value  --> €9,900.00
+  * Wooden threshold strip (House): Replacement item value  --> €7,120.00
+
+Assessed total: €28,920.00
+VAT 20%: €5,784.00
+Total assessed: €34,704.00

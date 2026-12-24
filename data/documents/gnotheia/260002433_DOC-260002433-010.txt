@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002433
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Mineral wool thermal insulation batts (House): Repair: materials €1,177.36, labor €1,755.29, disposal €467.35  --> €3,400.00
+  * Internal low-voltage lighting control cabling (House): Replacement item value  --> €7,440.00
+  * Wooden roof sheathing boards (House): Repair: materials €4,293.57, labor €7,419.16, disposal €2,151.07  --> €13,863.80
+  * Steel ventilation grille mounting frame (House): Replacement item value  --> €2,400.00
+
+Assessed total: €27,103.80
+VAT 20%: €5,420.76
+Total assessed: €32,524.56

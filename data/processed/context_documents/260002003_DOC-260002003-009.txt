@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-0727-SYN06-LE
+Issue Date: 2026-07-27
+Primary Monitoring Station: STN-SYN06-KRP38
+Geographic Coordinates: 48°12'N, 17°55'E (Synthetic Grid)
+Reporting Location: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Convective Storm with High-Impact Electrical Discharge
+OBSERVED METEOROLOGICAL PARAMETERS (15:00–19:00 LOCAL TIME):
+- Atmospheric Pressure: Rapid barometric decline of 7.4 hPa recorded between 15:45 and 16:30, indicating intense convective updraft activity and frontal instability.
+- Wind Velocity: Peak gusts measured at 88 km/h from the southeast quadrant; sustained winds exceeded 55 km/h for a continuous duration of 42 minutes.
+- Precipitation Intensity: Cumulative rainfall of 34.2 mm within a 60-minute interval; peak intensity reached 12.5 mm per 5-minute period, causing localized surface runoff.
+- Relative Humidity: Spiked to 98% prior to storm onset, followed by rapid atmospheric saturation during the convective phase.
+- Visibility: Reduced to <500 meters during peak precipitation due to heavy rain and hydrometeor density.
+ELECTRICAL ACTIVITY & TRANSIENT ANALYSIS:
+- Lightning Discharge Density: 58 cloud-to-ground (CG) and intra-cloud (IC) strikes per square kilometer per hour recorded within a 5-kilometer radius of the reporting coordinates.
+- Electromagnetic Field Intensity: Peak transient electromagnetic field strength exceeded 450 V/m at ground level, consistent with close-proximity lightning discharges.
+- Strike Proximity Analysis: Automated lightning detection networks registered three high-current discharges (>30 kA) within a 1.2-kilometer radius of the specified address between 16:15 and 16:40.
+- Induction Potential: The recorded density and current magnitude of the electrical discharges confirm a high potential for induced overvoltage transients in unshielded low-voltage electrical distribution systems and sensitive electronic control boards.
+SEVERITY CLASSIFICATION:
+NHMI CLASS III – HIGH IMPACT ELECTRICAL & CONVECTIVE EVENT
+Risk Level: Elevated for electrical infrastructure and sensitive electronic equipment.
+OFFICIAL TECHNICAL CONCLUSION:
+The meteorological and hydrological data collected on 2026-07-27 confirm the occurrence of a severe thunderstorm system characterized by extreme electrical activity and high-intensity precipitation in the vicinity of 6 SYN-Street-6, SYN-City-06. The recorded lightning density, peak current values, and electromagnetic field parameters are scientifically consistent with environmental conditions that generate significant voltage transients and overvoltage events in residential electrical networks. This report serves as the official meteorological verification of the atmospheric conditions present at the time of the reported incident.
+Authorized Signature:
+Dr. E. Kováčik
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

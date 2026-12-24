@@ -1,0 +1,43 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-7
+- Policy ID: PZ-PBI-000000008
+- Claim ID: 260000407
+- Date of loss: 2026-08-24
+- Date reported: 2026-09-01
+- Risk: Waterleakage
+- Cause of loss: Boiler developed a slow leak causing gradual water damage
+- Loss summary: Damage to House
+- Damage description: Boiler developed a slow leak causing gradual water damage
+- Contact address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+- Contact phone: SYN-Phone+884 10 000010
+- Contact IBAN: VLT00 0000 0000 0000 0000 11
+Damaged items
+- Electrical installation (House / Waterleakage): REPAIR  Estimated cost: €2600
+Incident details
+- Property occupied: True
+- Mitigation: Stopped the source of the leak and contained the spreading water; Moved undamaged belongings away from the affected area
+Claimant narrative
+Claimant Details
+Full Name: SYN-Given-7 SYN-Family-7
+Policy ID: PZ-PBI-000000008
+Claim ID: 260000407
+Contact Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Contact Phone: SYN-Phone+884 10 000010
+Contact IBAN: VLT00 0000 0000 0000 0000 11
+Description of Loss Event
+I am submitting this claim to report water damage that occurred at my residential property on August 24, 2026. On that date, during a clear warm summer afternoon with stable atmospheric pressure, I discovered that the central heating system had failed. Specifically, the boiler developed a slow leak causing gradual water damage that progressively saturated the surrounding building structure. The property was occupied at the time, and the leak allowed moisture to migrate into the interior over the days preceding my discovery. There were no renovation works, pressure tests, or intentional acts contributing to this mechanical failure. The damage is strictly confined to the interior structural components affected by this specific water leakage event.
+Damaged Items and Locations
+As a direct result of the water migration from the boiler leak, the electrical installation within the house sustained damage. The moisture compromised the fixed electrical installation located in the utility room, where the boiler is situated, and extended into the kitchen and the hallway. I am not claiming for any personal belongings, furniture, or exterior landscaping; the loss is limited to the structural electrical installation damaged by the water leakage.
+Mitigation Actions Taken
+Upon discovering the leak and the resulting water damage, I immediately took steps to mitigate further loss. I stopped the source of the leak by shutting down the boiler and isolated the affected areas to contain the spreading water. I also moved all undamaged personal belongings and movable items away from the utility room, kitchen, and hallway to prevent secondary damage. A certified heating engineer later inspected the site and verified the boiler casing deterioration, mapping the moisture migration pattern across the affected electrical installations.
+- Embedded plastic junction box assembly: Estimated cost: €2600
+- Surface-mounted rigid PVC cable trunking: Estimated cost: €2600
+- Built-in steel consumer unit housing: Estimated cost: €2600
+Declarations
+I confirm the following statements regarding this claim:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

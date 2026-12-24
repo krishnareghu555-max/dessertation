@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001340
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Denon AVR-X4800H 11.2-Channel AV Receiver (Electronic devices): Replacement item value  --> €2,163.49
+  * Microsoft Surface Studio 2 Plus All-in-One PC (Electronic devices): Repair: materials €1,229.91, labor €306.26, disposal €154.47  --> €1,690.64
+  * Apple MacBook Pro 14-inch (M2 Max) (Electronic devices): Replacement item value  --> €2,271.95
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Repair: materials €559.51, labor €172.03, disposal €26.64  --> €758.18
+
+Assessed total: €9,731.46
+VAT 20%: €1,946.29
+Total assessed: €11,677.75

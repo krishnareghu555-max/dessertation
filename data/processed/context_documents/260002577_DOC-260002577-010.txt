@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-LTG-2026-0826-SYN10-080
+ISSUE DATE: 2026-08-26
+EVENT OVERVIEW:
+Phenomenon: Severe Localized Convective Thunderstorm with High-Frequency Lightning Activity
+Geographic Reference: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Observation Window: Late Afternoon, 14:00–17:30 Local Standard Time
+Primary Monitoring Station: SYN-MET-10-080
+PRIMARY METEOROLOGICAL MEASUREMENTS:
+- Air Temperature: Peak 28.4°C recorded pre-onset; rapid cooling to 21.2°C during convective core.
+- Precipitation Accumulation: 44.5 mm recorded within a 60-minute interval; peak intensity reached 19 mm per 10-minute period.
+- Wind Velocity: Sustained average 36 km/h; maximum instantaneous gust recorded at 84 km/h (direction NW).
+- Barometric Pressure: Rapid decline from 1013 hPa to 995 hPa within 50 minutes, indicating strong convective updrafts.
+- Relative Humidity: 96% during peak precipitation phase.
+- Lightning Activity: 152 cloud-to-ground (CG) discharges detected within a 5-kilometer radius of the reference coordinate. Peak strike density recorded at 14 strikes per square kilometer per minute.
+- Electromagnetic Field Intensity: Transient peak of 2.8 kV/m measured during maximum discharge activity.
+SEVERITY CLASSIFICATION:
+Official Rating: SLCE-3 (Severe Localized Convective Event, Level 3)
+Classification Basis: Event exceeds national thresholds for heavy precipitation (>30 mm/hr), damaging wind gusts (>70 km/h), and high-frequency lightning density (>100 CG strikes/local sector).
+TECHNICAL ASSESSMENT:
+Atmospheric profiling indicates extreme thermodynamic instability with a Convective Available Potential Energy (CAPE) value exceeding 2,900 J/kg. Strong vertical wind shear facilitated a prolonged storm lifecycle and intense electrification of cumulonimbus structures. The recorded electromagnetic pulse (EMP) intensity and high-frequency cloud-to-ground discharges confirm atmospheric conditions capable of inducing significant transient overvoltages in terrestrial electrical infrastructure via both direct strike proximity and electromagnetic induction. Hydrological monitoring confirms rapid surface runoff generation consistent with the measured precipitation intensity. This report certifies the presence of severe meteorological conditions at the referenced coordinates on the stated date.
+AUTHORIZED SIGNATURE:
+Dr. E. V. Kolar, Senior Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country

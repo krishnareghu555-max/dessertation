@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000080
+Assessor: SYN-Inspector-11490
+Address: 501 SYN-Street-11490, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 89 011489
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Large-format porcelain wall tiling assembly (House): Repair: materials €3,470.66, labor €4,813.60, disposal €1,215.74  --> €9,500.00
+  * Polymer-modified thinset adhesive bed (House): Repair: materials €3,295.93, labor €4,193.85, disposal €270.22  --> €7,760.00
+  * Flexible cementitious grout joint system (House): Replacement item value  --> €7,920.00
+  * Bituminous liquid-applied waterproofing membrane (House): Repair: materials €2,350.22, labor €4,459.40, disposal €690.38  --> €7,500.00
+  * Moisture-resistant gypsum plasterboard backing panel (House): Repair: materials €562.01, labor €763.21, disposal €129.78  --> €1,455.00
+
+Assessed total: €34,135.00
+VAT 20%: €6,827.00
+Total assessed: €40,962.00

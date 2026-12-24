@@ -1,0 +1,15 @@
+Invoice No. F260001491
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Main electrical distribution board with consumer unit (House): Replacement item value  ... €1,500.00
+  - Copper branch circuit wiring running from distribution board to kitchen and living areas (House): Material €260.89, Labor €493.06, Disposal €46.05  ... €800.00
+  - Wall-mounted electrical outlet sockets along kitchen work surface (House): Replacement item value  ... €100.00
+
+Subtotal: €2,400.00
+VAT 20%: €480.00
+Total: €2,880.00

@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-HYD-2026-0815-006
+Date of Issuance: 2026-08-15
+SUBJECT: Assessment of Meteorological Forcing and Hydrological Response – SYN-City-06 Basin
+1. LOCATION AND TEMPORAL PARAMETERS
+Event Location: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Event Period: 2026-08-15, 14:30 to 17:45 Local Time
+Reporting Stations: SYN-MET-006 (Primary Meteorological), SYN-G-006 (Primary Hydrological Gauge)
+2. METEOROLOGICAL OBSERVATIONS
+On the date of the event, the region experienced a severe convective thunderstorm system characterized by rapid intensification. Automated weather stations recorded peak precipitation rates exceeding 45 mm per hour between 15:15 and 16:00. Total accumulated rainfall at the primary monitoring station reached 92 mm within a three-hour window, significantly surpassing the 90th percentile threshold for late-summer events in this basin. Concurrently, peak wind gusts were measured at 98 km/h, contributing to surface runoff velocity and atmospheric instability.
+3. HYDROLOGICAL ANALYSIS AND FLOOD MECHANISM
+Hydrological monitoring at Gauge ID SYN-G-006, located upstream of the affected coordinates, detected an abrupt rise in river stage levels commencing at 15:45. The peak water level reached 4.8 meters above datum, exceeding the established bankfull elevation by 1.3 meters. This rapid hydrograph response confirms the event mechanism as an acute external inundation caused by surface water overflow from the primary watercourse.
+Groundwater monitoring wells in the vicinity (SYN-GW-06A/B) showed stable piezometric levels with negligible fluctuation during the event window, explicitly ruling out subsurface water table rise or capillary saturation as the primary damage vector. The hydrological signature is consistent with direct fluvial flooding driven by meteorological forcing, rather than slow-onset saturation, desiccation, or structural leakage.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the observed parameters, this event is classified under NHMI Severity Scale Level 3 (Major Localized Fluvial Flood). The data confirms that the inundation of the specified coordinates resulted directly from the river breaching its natural embankments due to intense precipitation. The hydrological conditions align with acute surface water flooding, excluding mechanisms associated with long-term decay, groundwater emergence, or internal infrastructure failure.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01, Chief Hydrologist
+National Hydrometeorological Institute (NHMI)

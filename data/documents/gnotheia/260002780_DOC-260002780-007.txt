@@ -1,0 +1,17 @@
+Invoice No. F260002780
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Fixed lower kitchen cabinetry unit (House): Material €5,767.57, Labor €11,324.81, Disposal €2,907.62  ... €20,000.00
+  - Internal kitchen wall paneling (House): Replacement item value  ... €10,000.00
+  - Ceiling surface above cooking zone (House): Material €2,888.41, Labor €5,839.07, Disposal €1,272.52  ... €10,000.00
+  - Fixed ceramic floor tiling (House): Material €3,669.87, Labor €6,459.21, Disposal €1,870.92  ... €12,000.00
+  - Upper built-in storage shelves (House): Material €1,209.28, Labor €2,127.55, Disposal €795.20  ... €4,132.03
+
+Subtotal: €56,132.03
+VAT 20%: €11,226.41
+Total: €67,358.44

@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-96
+- Policy ID: PZ-PBI-000000097
+- Claim ID: 260002196
+- Date of loss: 2026-08-19
+- Date reported: 2026-09-11
+- Risk: Atmospheric precipitation
+- Cause of loss: Rainwater entered through deteriorated mortar joints in brickwork
+- Loss summary: Damage to House
+- Damage description: Rainwater entered through deteriorated mortar joints in brickwork
+- Contact address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+- Contact phone: SYN-Phone+884 99 000099
+- Contact IBAN: VLT00 0000 0000 0000 0001 00
+Damaged items
+- Exterior load-bearing brick wall section (House / Atmospheric precipitation): REPAIR  Estimated cost: €8500
+- Interior plasterboard wall lining (House / Atmospheric precipitation): REPLACEMENT  Estimated cost: €9000
+- Ground floor timber joists (House / Atmospheric precipitation): REPAIR  Estimated cost: €7000
+- Masonry pointing and mortar bed (House / Atmospheric precipitation): REPLACEMENT  Estimated cost: €6500
+- Internal painted masonry surface (House / Atmospheric precipitation): REPAIR  Estimated cost: €3200
+Incident details
+- Property occupied: True
+- Mitigation: Covered the affected area to limit further water entering; Moved undamaged belongings away from the affected area
+Claimant narrative
+Policy ID: PZ-PBI-000000097
+Claim ID: 260002196
+Date of Loss: 2026-08-19
+Date Reported: 2026-09-11
+Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 99 000099
+IBAN: VLT00 0000 0000 0000 0001 00
+Cause of Loss: Rainwater entered through deteriorated mortar joints in brickwork.
+Damage Description: Exterior load-bearing brick wall section (Living room exterior wall), interior plasterboard lining (Living room), ground floor timber joists (Under living room floor), masonry pointing (Exterior rear elevation), and internal painted masonry surface (Adjacent hallway) are water-damaged and structurally compromised.
+Declarations: The House is owned by me for residential use. No material increase in risk or change of use occurred. Immediate mitigating action was taken to limit water ingress. Inspection is allowed; damaged items are preserved.

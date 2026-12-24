@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2025-12-17-SYN07-KRP
+DATE OF ISSUANCE: 2025-12-17
+STATION ID: SYN-STAT-007-KRP
+LOCATION: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+EVENT CLASSIFICATION: SEVERE WINTER STORM / HIGH WIND & SNOW LOAD
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has completed a technical assessment of the meteorological and hydrological conditions prevailing at the specified location on 2025-12-17. This report serves to validate the environmental forces acting upon the site during the reported timeframe of late afternoon. The data confirms the occurrence of a severe winter storm characterized by sustained high-velocity winds and rapid accumulation of heavy, wet snow. The recorded parameters exceed standard thresholds for structural and component stress, providing a verified meteorological basis for the reported damage mechanism involving the weight of snow or ice.
+2. SYNOPTIC OVERVIEW
+On the date of the event, a deep low-pressure system centered over the northern sector of SYN-Country drove a strong frontal boundary across the region. This system was associated with a steep temperature gradient and high moisture transport. The interaction between the cold air mass near the surface and the warmer, moisture-laden air aloft created ideal conditions for the formation of dense, wet snow rather than light, dry precipitation. The synoptic setup generated significant wind shear and turbulence across the affected zone, particularly in the KRP-95 administrative sector.
+3. LOCALIZED METEOROLOGICAL DATA
+Measurements recorded at Station SYN-STAT-007-KRP, located in close proximity to the event site, indicate the following conditions during the critical period of late afternoon (13:00 to 17:00 local time):
+A. WIND VELOCITY AND DIRECTION
+Sustained wind speeds averaged 62 km/h, with peak gusts reaching 88 km/h. The wind direction was predominantly north-westerly, creating a dynamic loading force on vertical surfaces. The high velocity of the wind contributed to the rapid accumulation of snow on windward surfaces and increased the effective weight load through aerodynamic drag and vibration.
+B. PRECIPITATION AND ACCUMULATION
+Precipitation intensity was classified as heavy. The liquid water equivalent of the precipitation measured approximately 18 mm over a four-hour period. Due to temperatures hovering near the freezing point (0°C to +1°C), the resulting snowpack exhibited high density.
+C. TEMPERATURE PROFILE
+Surface temperatures remained within the critical range of -1°C to +2°C. This thermal profile is consistent with the formation of "wet snow," which possesses significantly higher mass per unit volume compared to cold, dry snow.
+4. SNOW LOAD AND HYDROLOGICAL ASSESSMENT
+Based on the observed precipitation density and accumulation rates, the NHMI has calculated the estimated snow load at the time of the event. The specific gravity of the wet snowpack was determined to be approximately 350 kg/m³.
+At the time of the reported incident in the late afternoon, the accumulated depth on exposed horizontal surfaces was estimated at 45 cm. This results in a static load pressure of approximately 1.57 kPa (kilopascals) per square meter of surface area. When combined with the dynamic forces exerted by wind gusts exceeding 80 km/h, the total effective load on elevated components and accumulation surfaces significantly exceeds standard design tolerances for lightweight structural elements.
+The high density of the snow, coupled with the wind-driven vibration, creates a scenario where the weight of snow or ice can rapidly exceed the retention capacity of components, leading to detachment. The hydrological data confirms that the moisture content within the snowpack was sufficient to increase the mass of the accumulation to critical levels.
+5. IMPACT CORRELATION
+The meteorological data collected supports the physical plausibility of the reported damage mechanism. The combination of extreme wind shear and the substantial weight of the wet snow accumulation created conditions where the detachment of components due to the weight of snow or ice is consistent with the observed environmental forces.
+The recorded wind speeds and snow density are sufficient to explain the displacement of heavy objects and the subsequent impact on household contents. The data indicates that the environmental forces acting on the site were severe enough to cause the failure of retention mechanisms for accumulated snow loads. The timing of the event aligns with the peak accumulation and wind gust periods recorded by the station.
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2025-12-17, the location at 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country was subjected to a severe winter storm. The meteorological conditions, specifically the high-density wet snow accumulation and sustained wind speeds exceeding 60 km/h, created a verified environment of extreme snow load. These conditions are consistent with the reported mechanism of damage caused by the weight of snow or ice and the subsequent detachment of components impacting household contents.
+This report is limited to the assessment of meteorological and hydrological data. No determination of liability or structural integrity is made herein beyond the validation of the environmental forces.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Meteorologist-07
+Senior Hydrologist, NHMI Regional Division
+Station Code: SYN-STAT-007-KRP
+END OF REPORT

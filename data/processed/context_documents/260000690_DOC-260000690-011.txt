@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000690
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Basement North Load-Bearing Masonry Wall (House): Replacement item value  --> €9,400.00
+  * Ground Floor Central Ceiling Joist Assembly (House): Repair: materials €3,778.37, labor €6,509.14, disposal €1,592.49  --> €11,880.00
+  * Internal Wooden Staircase Stringers (House): Repair: materials €1,694.96, labor €4,724.48, disposal €1,080.56  --> €7,500.00
+  * External Ground Floor Window Frames and Glass Units (House): Replacement item value  --> €1,720.00
+  * Solid Timber Front Entry Door Frame (House): Repair: materials €506.29, labor €787.29, disposal €106.42  --> €1,400.00
+
+Assessed total: €31,900.00
+VAT 20%: €6,380.00
+Total assessed: €38,280.00

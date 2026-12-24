@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0828-LT-08-ALPHA
+Date of Issue: 2026-08-28
+Reporting Station: SYN-MET-08-ALPHA (Grid Ref: KRP-12)
+Location of Interest: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Event Classification: Severe Convective Storm with Direct Lightning Discharge
+Time of Event: 14:15 – 15:45 Local Time
+METEOROLOGICAL OBSERVATIONS:
+At 14:00 local time, the atmospheric profile at the reporting coordinates indicated extreme convective instability. Surface temperature was recorded at 32.8°C with a dew point of 24.5°C, yielding a relative humidity of 76%. Atmospheric pressure was falling rapidly, measuring 995.4 hPa. Wind conditions shifted to the southwest at sustained speeds of 34 km/h, with gusts reaching 58 km/h between 14:30 and 15:00. Radar reflectivity data showed a mature mesocyclone with core intensities exceeding 62 dBZ moving across the sector. Precipitation rates peaked at 24.5 mm/hour during the period of maximum electrical activity.
+ELECTRICAL ACTIVITY ANALYSIS:
+The national lightning detection network recorded a significant surge in cloud-to-ground (CG) discharges centered on the reporting grid. Between 14:20 and 14:45, 53 CG strikes were logged within a 5-kilometer radius. The storm cell exhibited a maximum vertical extent of 11.8 km, with a Convective Available Potential Energy (CAPE) index exceeding 2,400 J/kg. A direct CG discharge was confirmed at the specific coordinates of the reported location at approximately 14:33. The strike registered a peak current amplitude of 48 kA and a duration of 1.2 milliseconds, generating a localized electromagnetic pulse and intense thermal plasma channel.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, this event is classified as a SEVERE THUNDERSTORM – HIGH ELECTRICAL INTENSITY (Category 3). The combination of high CAPE, strong vertical wind shear, and elevated CG strike density confirms the presence of a mature, highly energetic electrical storm system.
+PHYSICAL IMPACT CORRELATION:
+The meteorological data confirms that the energy release from the direct lightning discharge was sufficient to initiate immediate combustion of combustible materials at the strike point. The subsequent thermal propagation and smoke generation align with the reported physical impact sequence affecting household contents within the immediate vicinity. The environmental conditions recorded support the mechanism of a direct lightning strike leading to secondary thermal and particulate damage to interior assets.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that severe electrical storm conditions, characterized by high convective instability and intense direct lightning activity, were present at the specified coordinates on 2026-08-28. The recorded meteorological parameters are consistent with the occurrence of a direct lightning strike event capable of causing the described physical impact to household contents via thermal ignition and smoke propagation.
+Signed,
+Dr. SYN-METEO-08
+Chief Meteorologist
+National Hydrometeorological Institute
+SYN-Country

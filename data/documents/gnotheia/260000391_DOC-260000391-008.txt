@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000391
+Assessor: SYN-Inspector-6323
+Address: 329 SYN-Street-6323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 22 006322
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Reinforced concrete foundation slab (Rear West Section) (House): Repair: materials €2,549.59, labor €4,449.59, disposal €500.82  --> €7,500.00
+  * Red brick load-bearing exterior wall (House): Repair: materials €1,605.93, labor €4,895.83, disposal €2,598.24  --> €9,100.00
+  * Cast iron external drain pipe (House): Replacement item value  --> €350.00
+  * Timber floor joists (Sub-floor level) (House): Repair: materials €3,745.90, labor €5,655.38, disposal €2,098.72  --> €11,500.00
+  * Internal plaster finish (Rear hallway walls) (House): Repair: materials €2,634.89, labor €4,917.18, disposal €1,847.93  --> €9,400.00
+
+Assessed total: €37,850.00
+VAT 20%: €7,570.00
+Total assessed: €45,420.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000310
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Load-bearing exterior brick facade wall (House): Repair: materials €2,854.86, labor €6,528.55, disposal €516.59  --> €9,900.00
+  * Reinforced concrete basement foundation slab (House): Repair: materials €2,203.49, labor €3,439.57, disposal €1,856.94  --> €7,500.00
+  * Interior gypsum board partition wall (House): Replacement item value  --> €9,500.00
+  * Wooden floor joist assembly (House): Repair: materials €1,914.74, labor €3,291.63, disposal €562.20  --> €5,768.57
+  * Built-in ceramic tiled bathroom backsplash (House): Repair: materials €1,394.97, labor €4,608.50, disposal €1,496.53  --> €7,500.00
+
+Assessed total: €40,168.57
+VAT 20%: €8,033.71
+Total assessed: €48,202.28

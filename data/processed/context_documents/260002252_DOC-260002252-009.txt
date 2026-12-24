@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT ID: NHMI-2026-09-02-LT-SYN05
+DATE OF ISSUE: 2026-09-02
+TIME OF REPORTING: 23:45 LOCAL TIME
+SUBJECT: METEOROLOGICAL ANALYSIS OF SEVERE THUNDERSTORM AND LIGHTNING ACTIVITY
+LOCATION: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+1. SYNOPSIS
+On the evening of September 2, 2026, the National Hydrometeorological Institute (NHMI) monitored the development of a severe localized convective storm system affecting the KRP-81 region. This report details the specific meteorological parameters and lightning activity recorded at the reporting coordinates. The data confirms the occurrence of a high-intensity direct lightning strike event associated with severe thunderstorm conditions.
+2. METEOROLOGICAL OBSERVATIONS
+Data was aggregated from the nearest automated reference station (Station ID: SYN-MET-05-REF) and the regional Lightning Mapping System (LMS). The following parameters were recorded during the peak intensity window (19:30–20:30 local time):
+- Atmospheric Pressure: 1008 hPa (noting a rapid barometric fall of 4 hPa within one hour).
+- Air Temperature: 16.5°C.
+- Relative Humidity: 94%.
+- Wind Conditions: Sustained wind speed of 14 m/s with peak gusts reaching 26 m/s from the southwest quadrant.
+- Precipitation: Heavy rainfall intensity recorded at 22.5 mm/hour.
+3. LIGHTNING ACTIVITY ANALYSIS
+The NHMI Lightning Mapping System detected a significant increase in electrical activity over the reporting location. At 19:52 local time, a high-current Cloud-to-Ground (CG) discharge was triangulated directly at the coordinates corresponding to the reporting address.
+- Strike Type: Direct Cloud-to-Ground (CG).
+- Peak Current: 48 kA.
+- Charge Transfer: 195 Coulombs.
+- Return Stroke Count: 3.
+The detection array utilized triangulation from three independent sensor nodes (SYN-L-01, SYN-L-02, SYN-L-03), confirming the strike location with a spatial accuracy of <50 meters. The recorded current magnitude and charge transfer parameters are indicative of a primary direct strike, distinguishing this event from secondary side-flashes or induced voltage surges.
+4. SEVERITY CLASSIFICATION
+Based on the recorded wind gusts, precipitation intensity, and lightning current density, this event is classified under the NHMI Severe Weather Scale as Category 3 (Severe). The atmospheric instability index (CAPE) reached 1,900 J/kg, creating conditions highly favorable for severe thunderstorm formation and direct electrical discharge.
+5. CONCLUSION
+The meteorological record confirms that the incident at the specified location was the direct result of a severe thunderstorm producing a high-intensity direct lightning strike. The atmospheric data and electrical discharge signatures provide conclusive evidence of a direct meteorological hazard impacting the reporting site.
+END OF REPORT
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-05
+Senior Meteorologist
+National Hydrometeorological Institute
+SYN-Country

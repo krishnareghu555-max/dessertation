@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0717-SYN09-0042
+EVENT PARAMETERS:
+DATE OF RECORD: 2026-07-17
+TIMEFRAME: 12:00 – 18:00 CET
+LOCATION: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN09-01 (Coordinates: 48.12N, 17.34E; Elevation: 184m ASL)
+STATION PROXIMITY: 1.4 km Northeast of event location
+EXECUTIVE SUMMARY:
+This document certifies the atmospheric and hydrological conditions prevailing on 2026-07-17 in the designated administrative district. Instrumental data confirms a severe convective precipitation event characterized by high-intensity rainfall, rapid pressure fluctuations, and associated convective wind gusts. The meteorological profile is consistent with a localized atmospheric hazard event.
+METEOROLOGICAL OBSERVATIONS:
+Between 13:45 and 15:30 CET, Station NHMI-SYN09-01 recorded a total precipitation accumulation of 74.2 mm. This value exceeds the 95th percentile for historical July averages in this region. Peak rainfall intensity reached 28.4 mm/hour at 14:12 CET.
+Atmospheric pressure dropped rapidly from 1014 hPa to 1006 hPa within a 45-minute window preceding the onset of heavy precipitation. Vertical wind shear and low-level instability indices (CAPE > 1,800 J/kg) supported strong updrafts. Surface wind measurements recorded sustained speeds of 24 m/s with peak gusts reaching 36 m/s at 14:28 CET. Air temperature decreased from 29.4°C to 22.1°C during the active convective phase.
+HYDROLOGICAL CONTEXT:
+Ground-level monitoring and radar reflectivity data indicate that moisture accumulation was derived exclusively from atmospheric convection. Surface saturation occurred due to direct precipitation loading exceeding soil infiltration capacity. Crucially, regional piezometric wells (W-SYN09-A through F) and fluvial gauging stations recorded no anomalous rise in groundwater tables and no riverine overflow. The hydrological regime confirms the absence of floodplain inundation, subsurface water intrusion, or waterlogging mechanisms. The moisture source is classified strictly as atmospheric precipitation.
+SEVERITY CLASSIFICATION:
+OFFICIAL RATING: LEVEL 3 HAZARD (Severe Convective Precipitation)
+ALERT STATUS: ORANGE WARNING ACTIVE (13:30 – 17:45 CET)
+CONCLUSION:
+The recorded meteorological parameters confirm an intense atmospheric precipitation event. The combination of high rainfall intensity and convective wind pressure created significant hydrostatic loading on vertical building surfaces. Under these documented conditions, atmospheric water ingress through compromised building envelopes is a physically consistent outcome of the recorded weather phenomena.
+AUTHORIZED BY:
+Dr. M. V. Kováč
+Chief Meteorologist, Regional Division SYN-09
+National Hydrometeorological Institute

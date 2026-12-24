@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000835
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Reinforced concrete foundation wall segment in rear basement area (House): Repair: materials €3,325.92, labor €5,150.44, disposal €923.64  --> €9,400.00
+  * Load-bearing masonry partition wall separating kitchen and hallway (House): Repair: materials €3,727.14, labor €5,451.99, disposal €320.87  --> €9,500.00
+  * Timber-framed double-glazed window unit installed in master bedroom (House): Replacement item value  --> €1,920.00
+  * Pre-cast reinforced concrete floor slab supporting second-story landing (House): Repair: materials €3,070.23, labor €5,383.46, disposal €3,046.31  --> €11,500.00
+  * Cast iron soil drainage stack penetrating cellar ceiling (House): Repair: materials €2,416.30, labor €4,567.87, disposal €2,015.83  --> €9,000.00
+
+Assessed total: €41,320.00
+VAT 20%: €8,264.00
+Total assessed: €49,584.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001386
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,379.09, labor €529.92, disposal €71.69  --> €1,980.70
+  * Samsung QN65Q80B 65-inch Neo QLED TV (Electronic devices): Replacement item value  --> €3,596.92
+  * Apple MacBook Air M2 13-inch laptop (Electronic devices): Replacement item value  --> €2,199.40
+  * Sony PlayStation 5 Digital Edition console (Electronic devices): Repair: materials €540.56, labor €56.16, disposal €32.57  --> €629.29
+  * Google Pixel 7 Pro smartphone (Electronic devices): Replacement item value  --> €756.42
+  * Miele Complete C3 Cat&Dog Vacuum and smoke (Electronic devices): Repair: materials €204.74, labor €58.57, disposal €22.16  --> €285.47
+
+Assessed total: €9,448.20
+VAT 20%: €1,889.64
+Total assessed: €11,337.84

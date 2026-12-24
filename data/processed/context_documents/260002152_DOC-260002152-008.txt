@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-52
+- Policy ID: PZ-PBI-000000053
+- Claim ID: 260002152
+- Date of loss: 2026-07-23
+- Date reported: 2026-07-24
+- Risk: Direct lightning strike
+- Cause of loss: Lightning traveled along metal guttering causing damage to the facade and window frames
+- Loss summary: Damage to House
+- Damage description: Lightning traveled along metal guttering causing damage to the facade and window frames
+- Contact address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+- Contact phone: SYN-Phone+884 55 000055
+- Contact IBAN: VLT00 0000 0000 0000 0000 56
+Damaged items
+- Main Ridge Roof Tiling (House / Direct lightning strike): REPLACEMENT  Estimated cost: €13500
+- External l Guttering System (House / Direct lightning strike): REPAIR  Estimated cost: €4500
+- Northern Façia Boarding (House / Direct lightning strike): REPLACEMENT  Estimated cost: €5500
+- External Wall Rendering (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- First Floor Window Assemblies (House / Direct lightning strike): REPLACEMENT  Estimated cost: €1900
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+I, SYN-Given-26 SYN-Family-52, report under policy PZ-PBI-000000053, claim 260002152, that on 2026-07-23, during a severe late-afternoon summer thunderstorm at 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country, a direct lightning strike impacted my roof. Lightning traveled along metal guttering causing damage to the facade and window frames. The ridge tiling shattered, northern guttering fractured, fascia boards charred, external rendering cracked, and first-floor window assemblies warped. I immediately disconnected affected equipment from power. I confirm I own the building, use it for residential purposes, and there has been no material increase in risk or change of use. I allow full inspection and have preserved the damaged items. Reported 2026-07-24.

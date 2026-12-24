@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0814-LTN-08
+Date of Issuance: 2026-08-14
+Classification: Public Technical Record
+SUBJECT: Atmospheric Conditions and Severe Weather Assessment
+EVENT DATE: 2026-08-14
+SUBJECT LOCATION: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-MET-08-ALPHA (Regional Convective Observatory)
+EXECUTIVE SUMMARY:
+This document provides a technical verification of meteorological conditions recorded on 2026-08-14 in the vicinity of the specified coordinates. Analysis of observational data confirms the occurrence of a severe localized convective thunderstorm. The event was characterized by high atmospheric instability, intense electrical discharge activity, rapid barometric depression, and high-velocity wind gusts. The meteorological profile is consistent with a mature supercellular phase developing from a high-temperature thermal environment.
+OBSERVED METEOROLOGICAL PARAMETERS:
+Station SYN-MET-08-ALPHA, situated within a 1.2 km radius of the subject location, recorded the following peak values during the event window (13:30 to 15:45 Local Standard Time):
+- Atmospheric Temperature: Pre-storm peak of 34.8°C recorded at 13:15 LST; rapid convective cooling to 25.4°C by 14:50 LST.
+- Barometric Pressure: Sustained pressure drop of 5.2 hPa over a 50-minute interval, indicating strong vertical updraft dynamics and storm intensification.
+- Wind Velocity: Sustained winds averaging 42 km/h; peak gusts reached 96 km/h (Beaufort Scale Force 9) at 14:42 LST.
+- Precipitation Intensity: Cumulative rainfall of 44.0 mm recorded within a 75-minute window; maximum intensity of 19.5 mm per hour.
+- Electrical Activity: The National Lightning Detection Network (NLDN) logged 156 cloud-to-ground (CG) strikes within a 3 km radius of the subject location. A minimum of 9 direct or near-field CG strikes were registered within a 500-meter perimeter between 14:25 and 14:55 LST.
+SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT:
+Based on the aggregated parameters, the National Hydrometeorological Institute classifies this event as a SEVERE CONVECTIVE THUNDERSTORM (Category III). The electrical activity index significantly exceeded regional safety thresholds for outdoor infrastructure and unshielded conductive networks. The combination of high ambient thermal energy prior to storm onset and the subsequent rapid pressure differential created conditions conducive to significant electromagnetic induction and elevated atmospheric potential gradients.
+TECHNICAL CONCLUSION:
+The official meteorological record confirms the presence of extreme atmospheric electrical activity and severe convective conditions at the specified location on the date of the event. The recorded lightning strike density, proximity, and associated barometric fluctuations are consistent with meteorological phenomena capable of inducing high-voltage transients in regional electrical distribution systems and localized grounding networks. This report serves as the official institutional verification of these atmospheric conditions.
+AUTHORIZED SIGNATORY:
+Dr. Marek Horváth
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01 Administrative District

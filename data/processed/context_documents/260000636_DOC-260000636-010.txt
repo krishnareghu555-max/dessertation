@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-LT-2026-0722-09
+REPORT DATE: 2026-07-22
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND ELECTRICAL ACTIVITY ASSESSMENT
+1. EVENT IDENTIFICATION
+Date of Observation: 2026-07-22
+Primary Observation Window: 14:30 – 19:45 Local Time
+Geographic Focus: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Monitoring Station: SYN-MET-09-ALPHA (Grid Reference: N 48.21, E 17.95)
+2. METEOROLOGICAL SUMMARY
+Between 14:30 and 19:45 on 2026-07-22, a severe multicellular thunderstorm complex developed over the SYN-City-09 metropolitan sector. The system exhibited rapid intensification characterized by strong updrafts, heavy convective precipitation, and extreme electrical discharge activity. Atmospheric instability indices (CAPE) exceeded 2,800 J/kg prior to storm initiation. The event coincided with a localized cold front passage, resulting in a sharp drop in surface pressure and temperature.
+3. RECORDING DATA AND MEASUREMENTS
+The following parameters were recorded by the SYN-MET-09-ALPHA automated monitoring network within a 3-kilometer radius of the reported coordinates:
+- Peak Gust Wind Speed: 118 km/h (measured at 16:12)
+- Sustained Wind Speed: 64 km/h (10-minute average)
+- Total Precipitation Accumulation: 47.3 mm (1-hour maximum intensity: 38.1 mm)
+- Cloud-to-Ground Lightning Strikes: 214 events detected within a 5-km radius
+- Lightning Density: 42.8 strikes/km²/hour
+- Barometric Pressure Minimum: 998.2 hPa (drop of 14.5 hPa in 75 minutes)
+- Surface Temperature Range: 32.4°C to 23.1°C
+4. SEVERITY CLASSIFICATION AND IMPACT ASSESSMENT
+Based on the recorded parameters, this event is classified under NHMI Protocol 7-A as a Class 4 Severe Thunderstorm with High Electrical Hazard Potential. The density and proximity of cloud-to-ground discharges indicate a significant probability of electromagnetic induction and transient overvoltage surges affecting low-voltage electrical distribution networks in the immediate vicinity. No flash flooding or surface water inundation was recorded at the specified coordinates. Hydrological sensors indicate stable ground moisture levels with no anomalous subsurface water rise.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that severe meteorological conditions, specifically intense lightning activity and rapid atmospheric pressure changes, were present at the subject location during the stated timeframe. These conditions are consistent with mechanisms capable of inducing electrical surges in residential infrastructure.
+AUTHORIZED SIGNATURE:
+Dr. M. Kollár
+Senior Meteorologist, Storm Analysis Division
+National Hydrometeorological Institute (NHMI)

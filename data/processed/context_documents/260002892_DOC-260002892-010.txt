@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002892
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Oak parquet flooring in ground floor living area (House): Replacement item value  --> €11,520.00
+  * Ceramic tile cladding and grouting in master bathroom (House): Repair: materials €2,024.70, labor €4,869.76, disposal €865.54  --> €7,760.00
+  * Gypsum board ceiling panels in kitchen (House): Replacement item value  --> €1,400.00
+  * PVC main soil stack pipe in basement utility corridor (House): Replacement item value  --> €350.00
+  * Plaster finish on internal hallway partition walls (House): Repair: materials €3,005.95, labor €6,350.52, disposal €143.53  --> €9,500.00
+
+Assessed total: €30,530.00
+VAT 20%: €6,106.00
+Total assessed: €36,636.00

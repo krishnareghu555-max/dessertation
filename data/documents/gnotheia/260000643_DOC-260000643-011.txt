@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000643
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Three-cushion upholstered armchair (Household contents): Repair: materials €168.61, labor €56.03, disposal €20.36  --> €245.00
+  * Woven cotton bedspread set (Household contents): Repair: materials €361.96, labor €134.49, disposal €16.51  --> €512.96
+  * Solid wood shelving unit (Household contents): Repair: materials €479.12, labor €110.27, disposal €99.85  --> €689.24
+  * Braided coir kitchen floor mat (Household contents): Replacement item value  --> €346.50
+  * Cardboard storage container holding personal correspondence (Household contents): Replacement item value  --> €2,115.58
+
+Assessed total: €3,909.28
+VAT 20%: €781.86
+Total assessed: €4,691.14

@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-LTN-2026-0711-03A
+Date of Issue: 2026-07-11
+Subject: Severe Convective Storm and Lightning Activity Assessment – SYN-City-03 Sector
+1. EVENT OVERVIEW
+This technical report documents the atmospheric conditions recorded during the severe convective event occurring on 11 July 2026 across the SYN-City-03 metropolitan sector. The assessment focuses on meteorological parameters relevant to atmospheric electrical phenomena, wind dynamics, and precipitation intensity affecting the vicinity of 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country. Data has been compiled from the NHMI surface observation network, lightning detection arrays, and Doppler radar systems to establish a verified meteorological baseline for the period of interest.
+2. OBSERVATION NETWORK AND DATA SOURCES
+Primary meteorological data were collected via the following certified NHMI stations:
+- Surface Station SYN-WS-03 (SYN-City-03 Central): Automated synoptic reporting.
+- Lightning Mapping Array LMA-SYN-01: 3D localization of intra-cloud and cloud-to-ground discharges.
+- Radar Site RAD-SYN-07: Volumetric reflectivity and storm motion tracking.
+- Electric Field Mill EFM-SYN-04: Atmospheric potential gradient monitoring.
+3. METEOROLOGICAL MEASUREMENTS
+The convective system initiated between 14:15 and 14:45 local time, with peak intensity sustained from 15:30 to 16:15. Recorded parameters for the affected sector are as follows:
+- Wind Dynamics: Peak instantaneous gust velocity of 29.4 m/s (105.8 km/h) recorded at 15:41 by Station SYN-WS-03. Sustained wind speeds averaged 19.8 m/s during the peak window. Gust direction shifted from WSW to NW, consistent with rear-flank downdraft dynamics.
+- Precipitation: Total accumulated rainfall of 44.7 mm measured over a 90-minute interval. Maximum intensity reached 21.3 mm/hour at 15:52, exceeding the NHMI threshold for heavy convective rainfall.
+- Lightning Activity: The Lightning Mapping Array recorded 162 total flashes within a 10-kilometer radius of the reference coordinates. Of these, 41 were classified as cloud-to-ground (CG) discharges. Peak flash density reached 28 flashes per square kilometer per hour between 15:30 and 16:00. The closest recorded CG strike occurred at 15:38, located 0.38 kilometers northeast of the subject locality.
+- Atmospheric Electric Field: Peak potential gradient of 48 kV/m was registered at 15:37 by EFM-SYN-04, indicating extreme charge separation and high probability of transient voltage induction in terrestrial conductors.
+- Barometric Pressure: A rapid pressure fall of 3.8 hPa was observed over a 25-minute period preceding peak lightning activity, characteristic of intense updraft development.
+4. SEVERITY CLASSIFICATION AND METEOROLOGICAL CONCLUSION
+Based on the aggregated data, this event is classified under the NHMI Convective Hazard Scale as Level 4: Severe Thunderstorm with Intense Electrical Activity. The combination of high flash density, close-proximity cloud-to-ground strikes, and elevated atmospheric electric field gradients confirms meteorological conditions sufficient to generate significant electromagnetic transients. These parameters align with established physical models for lightning-induced overvoltage propagation through low-voltage electrical distribution networks.
+This report serves as the official meteorological verification of the atmospheric conditions present on 11 July 2026. No further hydrological or climatological anomalies were recorded outside the parameters stated above.
+Authorized by:
+Dr. A. V. Križan
+Senior Meteorologist, Convective Hazard Division
+National Hydrometeorological Institute (NHMI)

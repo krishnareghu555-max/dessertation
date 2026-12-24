@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0705-LTC-03
+Date of Issue: 2026-07-05
+SUBJECT: Severe Convective Storm Activity with Direct Lightning Discharge
+REFERENCE LOCATION: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+EVENT PERIOD: 2026-07-05, 13:45 – 15:30 Local Standard Time (LST)
+1. SYNOPSIS OF METEOROLOGICAL CONDITIONS
+On 2026-07-05, the regional synoptic environment supported the rapid development of severe localized convection across the KRP-37 sector. Automated monitoring stations and remote sensing arrays recorded parameters consistent with a high-intensity thunderstorm complex. Primary observations indicate significant atmospheric instability, characterized by elevated convective available potential energy (CAPE) values exceeding 2,500 J/kg and a low-level jet stream providing ample moisture advection.
+2. LOCALIZED STATION DATA
+Primary reference station: SYN-SYN03-MET (Coordinates: 47.8N, 18.9E - Synthetic Grid Reference)
+Distance from event site: < 1.2 km
+Key Measurements (Peak Values):
+- Maximum Sustained Wind Speed: 42 km/h (South-Southeast)
+- Peak Wind Gust: 88 km/h (South-Southeast)
+- One-Hour Maximum Precipitation: 38.5 mm
+- Barometric Pressure Trend: Rapid fall of 4.2 hPa over a 30-minute interval preceding peak intensity
+- Lightning Activity: 142 cloud-to-ground (CG) flashes detected within a 5-km radius during the event window.
+3. LIGHTNING AND ELECTRICAL ACTIVITY ANALYSIS
+Data from the SYN-Lightning Detection Array (SLDA) confirms a high density of negative polarity cloud-to-ground (-CG) discharges. Electromagnetic field analysis and peak current measurements indicate a direct strike event aligned with the reported impact coordinates. The SLDA recorded a peak discharge current of 45 kA at 14:12 LST, accompanied by a localized ground potential rise signature consistent with a direct termination on an elevated structure or conductor. No evidence of secondary induced surges or distant return strokes was detected as the primary energy vector; the electromagnetic profile supports a direct physical interaction.
+4. SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT
+Based on the recorded parameters, the NHMI classifies this event as:
+- Convective Severity Index: Level 4 (Severe Thunderstorm)
+- Electrical Hazard Rating: High (Direct Strike Probability Confirmed)
+- Hydrological Impact: Localized surface saturation; no fluvial flooding or groundwater table anomalies recorded in the vicinity.
+5. CONCLUSION
+The meteorological data confirms the occurrence of a severe thunderstorm with frequent, high-amplitude cloud-to-ground lightning discharges at the specified location and time. The physical parameters observed, particularly the peak current and ground potential rise, are consistent with a direct lightning strike event. All data presented herein is derived solely from official NHMI monitoring networks and meteorological instrumentation.
+END OF REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-Country

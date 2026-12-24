@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-57
+- Policy ID: PZ-PHI-000000058
+- Claim ID: 260001857
+- Date of loss: 2026-08-28
+- Date reported: 2026-08-29
+- Risk: Overvoltage
+- Cause of loss: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Contact address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+- Contact phone: SYN-Phone+884 60 000060
+- Contact IBAN: VLT00 0000 0000 0000 0000 61
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €4100
+- Apple MacBook Pro 14-inch M3 Laptop (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2000
+- Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €400
+- LG Gram 17-inch Lightweight Notebook Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2300
+- Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €450
+- Xiaomi Mi Band 8 Fitness Tracker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €350
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-5 SYN-Family-57, and I am submitting claim 260001857 under policy PZ-PHI-000000058 regarding significant damage to my household contents and electronic devices. The loss occurred on Friday, August 28, 2026, at my insured residence located at 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country. During the late afternoon transitioning into early evening, a severe summer thunderstorm with intense cloud-to-ground lightning struck in close proximity to my home. This nearby lightning strike caused a sudden, high-voltage power surge that entered my electrical system through the grid, instantly destroying multiple connected devices and damaging various household items.
+The overvoltage pulse traveled through my wall outlets and caused immediate, irreversible harm. In my living room entertainment center, the internal power supply and mainboard of my Samsung QN90B 65-inch Neo QLED Smart TV were completely fried, leaving the screen black and the unit dead. My Apple MacBook Pro 14-inch M3 Laptop, stored in my home office desk drawer, suffered a catastrophic logic board short-circuit upon the surge event. In my master bedroom, the internal HDMI module and power circuits of my Sony PlayStation 5 Disc Edition melted, leaving visible burn marks on the outlets. My LG Gram 17-inch notebook on the study desk was heavily damaged with a scorched motherboard, while my Bose SoundLink Revolve+ II speaker charging on the kitchen counter lost its amplifier functionality. Additionally, the micro-surge damaged the sensors and charging contacts of my Xiaomi Mi Band 8 on the bedside table.
+As soon as the incident occurred, I took immediate mitigating action by disconnecting all affected equipment from the power source and arranging for a professional assessment of the damage. I confirm that all damaged household contents and electronics are owned by myself or permanent household members and are used exclusively for private purposes at this address. This location remains primarily a private residential dwelling with no material increase in risk, no change of property use, and no long-term unoccupancy. I explicitly allow full inspection of the site and confirm that all damaged items have been preserved with photo documentation provided. Please process this claim using my contact number SYN-Phone+884 60 000060 and bank account VLT00 0000 0000 0000 0000 0000 61.

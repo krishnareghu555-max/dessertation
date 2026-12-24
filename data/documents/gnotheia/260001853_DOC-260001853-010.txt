@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001853
+Assessor: SYN-Inspector-714
+Address: 714 SYN-Street-714, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 13 000713
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * High-backed fabric lounge chair (Household contents): Repair: materials €609.61, labor €122.49, disposal €51.99  --> €784.09
+  * Solid wood side cabinet (Household contents): Repair: materials €1,651.07, labor €217.26, disposal €147.17  --> €2,015.50
+  * Wool-blend rectangular floor rug (Household contents): Replacement item value  --> €392.00
+  * Stack of personal paper records (Household contents): Repair: materials €488.90, labor €169.67, disposal €56.60  --> €715.17
+  * Woven textile storage basket (Household contents): Repair: materials €104.68, labor €35.19, disposal €36.13  --> €176.00
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €313.33, labor €437.59, disposal €149.17  --> €900.09
+
+Assessed total: €4,982.85
+VAT 20%: €996.57
+Total assessed: €5,979.42

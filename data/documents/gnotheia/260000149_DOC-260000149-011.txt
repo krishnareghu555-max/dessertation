@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000149
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Interior plasterboard partition wall linings (House): Repair: materials €3,311.85, labor €5,509.38, disposal €678.77  --> €9,500.00
+  * Fixed ceramic tiling floor covering (House): Repair: materials €2,275.69, labor €6,345.00, disposal €2,299.31  --> €10,920.00
+  * Wooden door frame assemblies (House): Replacement item value  --> €1,395.00
+  * UPVC double-glazed window units (House): Repair: materials €365.29, labor €864.06, disposal €510.65  --> €1,740.00
+  * Internal suspended ceiling panels (House): Repair: materials €352.86, labor €791.88, disposal €255.26  --> €1,400.00
+
+Assessed total: €24,955.00
+VAT 20%: €4,991.00
+Total assessed: €29,946.00

@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-41
+- Policy ID: PZ-PBI-000000042
+- Claim ID: 260002141
+- Date of loss: 2026-07-16
+- Date reported: 2026-07-17
+- Risk: Fire
+- Cause of loss: Arson attack set the property on fire during the night
+- Loss summary: Damage to House, Outbuilding
+- Damage description: Arson attack set the property on fire during the night
+- Contact address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+- Contact phone: SYN-Phone+884 44 000044
+- Contact IBAN: VLT00 0000 0000 0000 0000 45
+Damaged items
+- Exterior Front Brickwork Facade (House / Fire): REPAIR  Estimated cost: €8000
+- Primary Entrance Timber Door Assembly (House / Fire): REPLACEMENT  Estimated cost: €1100
+- Roof Overhang Fascia Boarding (House / Fire): REPAIR  Estimated cost: €13000
+- Detached Garage External Sheathing Panels (Outbuilding / Fire): REPAIR  Estimated cost: €1100
+- Internal Garage Support Beams (Outbuilding / Fire): REPAIR  Estimated cost: €1300
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe
+Claimant narrative
+On the night of July 16, 2026, at 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country, an arson attack set the property on fire during the night. The hot, dry summer weather facilitated rapid damage to my house and detached garage. The exterior front brickwork facade is burned and heavily damaged, and the primary entrance timber door assembly is destroyed. Heat also damaged the roof overhang fascia boarding. Additionally, the detached garage external sheathing panels are burned, and the internal garage support beams are smoke-damaged. I took immediate mitigating action to extinguish the fire and make the area safe.
+Declarations:
+I confirm the building and premises are owned by me and used for residential purposes. There have been no material increases in risk, change of property use, or long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection and have preserved the damaged items for photo documentation.

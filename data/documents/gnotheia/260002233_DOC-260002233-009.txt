@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0729-LT-06
+Date of Issue: 2026-07-29
+EVENT IDENTIFICATION
+Date of Event: 2026-07-29
+Active Period: 13:40 – 15:45 Local Time
+Geospatial Coordinates: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Primary Meteorological Phenomenon: Severe Convective Thunderstorm with High-Energy Lightning Discharge
+MONITORING STATION DATA
+Primary Reference Station: SYN-WS-06-48A
+Secondary Validation Station: SYN-WS-06-48C
+Instrumentation: Automated synoptic weather suite with integrated lightning mapping array and barometric sensors.
+MEASUREMENT RECORDS
+Precipitation Analysis:
+Peak rainfall intensity reached 48 mm/hour at 14:15. Total accumulated precipitation over the active period measured 74 mm. Rainfall distribution was highly localized, consistent with a single-cell severe thunderstorm structure.
+Wind Dynamics:
+Maximum wind gust recorded at 95 km/h from the southwest (220°) at 14:08. Sustained wind speeds averaged 42 km/h during the peak convective phase. Vertical wind shear remained low, supporting rapid updraft development.
+Lightning & Electromagnetic Activity:
+Cloud-to-ground (CG) lightning frequency peaked at 22 strikes per minute within a 3-kilometer radius of the reporting coordinate. The closest recorded strike occurred at a distance of 0.6 kilometers from the primary monitoring station at 14:22. High-voltage atmospheric discharge was continuous between 13:50 and 14:50, generating significant transient electromagnetic field fluctuations across the local area.
+Atmospheric Pressure & Temperature:
+Barometric pressure experienced a rapid decline from 1014 hPa to 996 hPa over a 50-minute window, indicating strong convective instability. Ambient temperature dropped sharply from 29°C to 18°C due to cold-core downdrafts associated with the heavy precipitation core.
+HYDROLOGICAL ASSESSMENT
+Localized surface runoff increased rapidly upon soil saturation threshold exceedance. Municipal drainage systems experienced temporary capacity overload. No riverine flooding or groundwater rise was recorded; hydrological impact was restricted to atmospheric precipitation and localized surface flow.
+SEVERITY CLASSIFICATION & TECHNICAL DETERMINATION
+Official Classification: SEVERE THUNDERSTORM (Category 3)
+Lightning Hazard Level: EXTREME
+External Grid Stress Potential: HIGH
+Technical Conclusion: The documented atmospheric conditions confirm an intense convective event characterized by extreme lightning density and high-energy electrical discharges. These meteorological parameters are consistent with the generation of powerful transient voltage surges capable of affecting grounded electrical infrastructure within the immediate vicinity. The event represents a significant external atmospheric hazard to the reported coordinate.
+AUTHENTICATION
+Authorized by: Dr. SYN-Name-04, Senior Meteorologist, NHMI
+Official Seal: [METEOROLOGICAL RECORD VERIFIED]
+Technical Verification Line: SYN-Phone+884 101 5500

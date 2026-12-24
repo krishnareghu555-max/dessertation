@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-11
+- Claim ID: 260001711
+- Date of loss: 2026-08-11
+- Date reported: 2026-08-13
+- Risk: Explosion
+- Cause of loss: Boiler explosion caused significant structural damage to the utility room and adjacent areas
+- Loss summary: Damage to House
+- Damage description: Boiler explosion caused significant structural damage to the utility room and adjacent areas
+- Contact address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+- Contact phone: SYN-Phone+884 14 000014
+- Contact IBAN: VLT00 0000 0000 0000 0000 15
+Damaged items
+- Utility Room Load-Bearing Brick Wall (House / Explosion): REPAIR  Estimated cost: €10000
+- Reinforced Concrete Floor Slab (House / Explosion): REPLACEMENT  Estimated cost: €10500
+- Internal Drywall Partition System (House / Explosion): REPLACEMENT  Estimated cost: €8500
+- Exterior Timber Window Assembly (House / Explosion): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Moved undamaged belongings away from the affected area
+Claimant narrative
+My name is SYN-Given-11 SYN-Family-11, and I am submitting this claim regarding the severe structural damage to my residential property located at 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country. The loss occurred on Tuesday, 11 August 2026, and I formally reported the incident on 13 August 2026 under claim reference 260001711. Please be advised that despite an exhaustive search of my records, I currently do not know my policy number and am unable to locate my physical policy documents to provide it at this time.
+On the afternoon of the incident, the weather was characteristically warm and sunny for the summer season, with clear blue skies and ambient temperatures reaching approximately 32 degrees Celsius. While the property was occupied, a sudden and violent explosion erupted from the central heating boiler situated within the utility room. A neighbor residing in the adjacent property later confirmed hearing a loud detonation that sounded remarkably like a cannon shot. Following the blast, an independent plumbing engineer inspected the scene and verified that the boiler pressure vessel had ruptured, confirming the explosion as the direct cause of the subsequent structural failures.
+The force of the boiler explosion caused significant structural damage to the utility room and adjacent areas, severely compromising the building’s integrity. The primary rear-facing masonry wall of the utility room, which functions as a load-bearing brick wall, sustained severe vertical cracking and began bowing inward near its base due to the direct explosive force. Directly beneath the boiler’s position, a circular section of the reinforced concrete floor slab was shattered and displaced downwards by the intense impact shockwave. The rapid expansion of gases and the resulting pressure wave also completely blew outward and disintegrated the internal drywall partition system that separated the utility room from the main hallway. Additionally, the internal overpressure caused total failure of the glazing and severe warping of the timber frame on the exterior timber window assembly located on the side elevation of the utility room.
+Immediately following the incident, I took urgent steps to mitigate further harm. I made the affected area safe, secured the property against unauthorized access, and carefully moved all undamaged belongings away from the compromised zones to prevent secondary damage. For any necessary correspondence or payment processing regarding this claim, you may contact me at SYN-Phone+884 14 000014, and my banking details for reimbursement are held under the IBAN VLT00 0000 0000 0000 0000 15.
+Declarations:
+I hereby confirm the following regarding this claim:
+- The building and business premises are owned by me as the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy prior to this event.
+- Immediate mitigating action was taken to secure the property and prevent further damage.
+- I allow inspection of the damaged property and have preserved the damaged items and provided photo documentation before any permanent repairs are undertaken.

@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Policy ID: PZ-PBI-000000100
+- Claim ID: 260000999
+- Date of loss: 2026-07-25
+- Date reported: 2026-07-26
+- Risk: Explosion
+- Cause of loss: Explosion of a built-in gas appliance in the kitchen
+- Loss summary: Damage to Flat
+- Damage description: Explosion of a built-in gas household items in the kitchen
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- Kitchen Window Assembly (Flat / Explosion): REPLACEMENT  Estimated cost: €1400
+- Load-Bearing Partition Wall Section (Flat / Explosion): REPAIR  Estimated cost: €7500
+- Ceiling Plaster Finish (Flat / Explosion): REPAIR  Estimated cost: €3600
+- Interior Access Door Frame (Flat / Explosion): REPAIR  Estimated cost: €450
+- Gas Supply Line Joint (Flat / Explosion): REPLACEMENT  Estimated cost: €3100
+- Floor Tile Surface Area (Flat / Explosion): REPAIR  Estimated cost: €8500
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+I am SYN-Given-21 SYN-Family-99. On July 25, 2026, an explosion of a built-in gas appliance in the kitchen caused structural damage to my Flat. I confirm ownership of the Flat and its primary residential use, with no material increase in risk or change of property use. Immediate mitigating action was taken to secure the property and prevent further damage. I allow full inspection of the damaged Flat and have preserved the site. This claim pertains strictly to the Flat, excluding common building parts or land.

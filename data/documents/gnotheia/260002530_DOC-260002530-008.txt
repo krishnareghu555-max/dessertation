@@ -1,0 +1,44 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-16-SYN03-SEV
+DATE OF ISSUANCE: 2026-08-16
+REPORTING PERIOD: 2026-08-16 12:00 to 20:00 Local Time
+SUBJECT: VERIFICATION OF SEVERE CONVECTIVE THUNDERSTORM AND HAIL EVENT
+GEOGRAPHIC COORDINATES: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a localized severe convective weather event impacting the specified geographic coordinates on the afternoon of 2026-08-16. Synoptic analysis and ground-based observational data confirm the presence of a mature supercell thunderstorm characterized by intense precipitation, damaging wind gusts, and large hail. This report provides a technical breakdown of the meteorological and hydrological parameters recorded during the event window, serving as the official scientific record of atmospheric conditions.
+2. SYNOPTIC AND ATMOSPHERIC CONDITIONS
+Prior to the event onset, the region experienced elevated surface temperatures driven by prolonged solar radiation, creating a highly unstable atmospheric profile. Thermodynamic analysis indicates that Convective Available Potential Energy (CAPE) values exceeded 2,800 Joules per kilogram, with a Lifted Index (LI) reaching -7.5, indicating extreme buoyancy conducive to rapid vertical development. A stationary mesoscale boundary intersected the KRP-27 sector, providing the necessary lift to initiate deep convection. The dew point depression remained below 10°C throughout the afternoon, ensuring sufficient low-level moisture for robust precipitation formation.
+3. SURFACE OBSERVATIONS AND STATION DATA
+Data presented herein are sourced from the primary automated weather station (AWS) designated as SYN-OBS-27, located within the immediate meteorological catchment area of the reported site, supplemented by mobile mesonet units and radar verification.
+- Peak Event Window: 14:15 to 15:30 Local Time
+- Maximum Sustained Wind Speed: 72 km/h
+- Peak Instantaneous Gusts: 104 km/h (Direction: North-Northwest)
+- Barometric Pressure Drop: 6.2 hPa within 20 minutes (Downdraft signature)
+- Surface Temperature: Pre-storm peak of 34.8°C; post-storm minimum of 21.2°C
+- Relative Humidity: Rapid increase from 42% to 99%
+- Visibility: Reduced to less than 500 meters during peak intensity
+4. PRECIPITATION AND HAIL METRICS
+The convective system produced a high-intensity rainfall core and significant hailfall. Dual-polarization radar analysis (reflectivity factor Z and specific differential phase KDP) confirmed the presence of large, non-spherical hydrometeors aloft. The radar cross-section indicated a high concentration of graupel and hail within the updraft core, with maximum reflectivity values reaching 65 dBZ. Microphysical modeling suggests a terminal velocity for the largest hailstones exceeding 35 meters per second, correlating with the high kinetic energy impact potential observed at ground level.
+- Total Rainfall Accumulation: 48 millimeters recorded within 45 minutes
+- Peak Rainfall Intensity: 24 mm per hour
+- Hailstone Maximum Diameter: 4.5 centimeters (verified via ground collection and radar sizing)
+- Hail Accumulation Depth: 12 centimeters at ground level
+- Hail Fall Rate (Peak): 180 kg per square meter per minute
+- Hail Severity Classification: H-3 (Large Hail - Capable of structural impact)
+5. HYDROLOGICAL ASSESSMENT
+Antecedent soil moisture conditions were classified as Moderate (Index Level 3). The high-intensity rainfall rate (24 mm/h) significantly exceeded the local soil infiltration capacity, resulting in rapid surface runoff generation. Hydrological models indicate a temporary flash flood risk rating of Level 2 for low-lying drainage channels within the KRP-27 sector during the event window. The combination of heavy rainfall and hail accumulation contributed to rapid localized water accumulation on impermeable surfaces.
+6. SEVERITY CLASSIFICATION AND OFFICIAL DETERMINATION
+Based on the aggregated observational data, the NHMI assigns the following official severity classifications to the event:
+- Storm Severity Index (SSI): Class IV (Severe)
+- Hail Impact Potential: High (Consistent with deformation of metal and ceramic building envelope materials)
+- Wind Impact Category: W-2 (Damaging Gusts)
+- Official Warning Status: Severe Thunderstorm Warning (Level 3) was active for the region from 13:40 to 16:00 Local Time.
+7. CONCLUSION
+The meteorological record confirms that on 2026-08-16, the location at 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country was directly impacted by a severe convective thunderstorm. The recorded parameters—specifically hail diameters exceeding 4 centimeters and wind gusts surpassing 100 km/h—are scientifically consistent with the physical mechanisms required to cause localized structural degradation to exposed exterior building components. This report serves as the official technical verification of the atmospheric conditions associated with the reported occurrence.
+AUTHORIZED BY:
+DR. E. V. SYNTHESIS
+SENIOR METEOROLOGIST / HEAD OF SEVERE WEATHER ANALYSIS
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+CONTACT: SYN-Phone+884 001 2026
+OFFICIAL SEAL: [NHMI-SEAL-2026]

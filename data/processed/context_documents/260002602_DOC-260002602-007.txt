@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-2
+- Policy ID: PZ-PBI-000000003
+- Claim ID: 260002602
+- Date of loss: 2026-08-22
+- Date reported: 2026-08-24
+- Risk: Groundwater
+- Cause of loss: Nearby construction altered groundwater flow toward the property
+- Loss summary: Damage to House
+- Damage description: Nearby construction altered groundwater flow toward the property
+- Contact address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+- Contact phone: SYN-Phone+884 05 000005
+- Contact IBAN: VLT00 0000 0000 0000 0000 06
+Damaged items
+- South-facing basement concrete block load-bearing wall (House / Groundwater): REPAIR  Estimated cost: €8000
+- Reinforced concrete basement floor slab (House / Groundwater): REPAIR  Estimated cost: €12500
+- Exterior basement foundation waterproofing membrane (House / Groundwater): REPLACEMENT  Estimated cost: €4800
+- Interior gypsum plasterboard partition wall (hallway) (House / Groundwater): REPAIR  Estimated cost: €6500
+- Solid wood flooring planks (bedroom) (House / Groundwater): REPAIR  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+My name is SYN-Given-2 SYN-Family-2, and I am submitting this claim regarding my property located at 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country, under policy PZ-PBI-000000003. On Saturday, August 22, 2026, during hot and humid summer conditions with recent localized heavy rainfall that had already raised the regional water table, I discovered significant structural damage to my house. The direct cause of this loss is that nearby construction altered groundwater flow toward the property, forcing subsurface water against my foundation beyond its original design parameters.
+Inside the basement, the south-facing concrete block load-bearing wall is heavily water-damaged, showing extensive saturation and salt crystallization from hydrostatic pressure pushing through the exterior joints. The reinforced concrete basement floor slab is also moderately damaged, exhibiting multiple hairline cracks and widespread moisture penetration from upward groundwater migration. Outside, the exterior basement foundation waterproofing membrane has been destroyed, separated and punctured in several areas by soil displacement and extreme hydrostatic pressure. The moisture has migrated upward, heavily damaging the interior gypsum plasterboard partition wall in the hallway, which is swollen and stained along the lower sections. Additionally, the solid wood flooring planks in the bedroom are moderately damaged, having warped and cupped from prolonged exposure to the elevated ambient humidity moving from the compromised basement structure.
+A certified structural engineer confirmed the damage pattern matches subsurface groundwater migration rather than surface flooding. As soon as I noticed the issue, I took immediate mitigating action by moving stored belongings to a dry place, starting to remove the standing water, and airing out the affected rooms. I hereby declare that I own the building and it is used strictly for residential purposes with no material increase in risk or change of property use. There has been no long-term unoccupancy, and the damage is not due to lack of maintenance, intentional acts, or plant intrusion. Immediate mitigating action was taken, and I allow full inspection while preserving the damaged items and providing photo documentation before permanent repairs. My contact details for this claim are phone SYN-Phone+884 05 000005 and IBAN VLT00 0000 0000 0000 0000 06.

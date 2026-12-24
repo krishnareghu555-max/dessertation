@@ -1,0 +1,37 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-23
+- Policy ID: PZ-PHI-000000024
+- Claim ID: 260000723
+- Date of loss: 2026-08-17
+- Date reported: 2026-08-18
+- Risk: Vandalism
+- Cause of loss: Malicious damage to contents following a break-in
+- Loss summary: Damage to Household contents, Cleaning and drying property expenses
+- Damage description: Malicious damage to contents following a break-in
+- Contact address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+- Contact phone: SYN-Phone+884 26 000026
+- Contact IBAN: VLT00 0000 0000 0000 0000 27
+Damaged items
+- Upholstered fabric armchair (Household contents / Vandalism): REPAIR  Estimated cost: €2400
+- Solid wood dining table (Household contents / Vandalism): REPAIR  Estimated cost: €1600
+- Woven cotton area rug (Household contents / Vandalism): REPLACEMENT  Estimated cost: €300
+- Decorative ceramic floor vase (Household contents / Vandalism): REPLACEMENT  Estimated cost: €6500
+Expense claims
+- Cleaning and drying property expenses (Cleaning and drying property expenses / Vandalism): Estimated cost: €700
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Cleaned up the damaged area where possible; Secured the damaged surfaces against weather; Reported the vandalism to the police
+Claimant narrative
+My name is SYN-Given-23 SYN-Family-23, and I am submitting this claim under policy ID PZ-PHI-000000024 for claim reference 260000723 regarding a loss that occurred on August 17, 2026. On that date, my residence located at 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country, was the target of a break-in that resulted in malicious damage to my household contents. It was a warm and humid summer evening when I discovered the intrusion. Upon returning home, I immediately noticed that unauthorized individuals had gained access by forcing open the basement window.
+After reporting the incident to the police, I assessed the extent of the vandalism inflicted on my personal belongings. In the living room, my upholstered fabric armchair was deeply slashed with a sharp object, tearing the fabric and exposing the internal padding. In the dining area, the top surface of my solid wood dining table was thoroughly covered in black spray paint, leaving it moderately damaged and in need of professional stripping. I also found that the woven cotton area rug in the hallway had been destroyed; its perimeter edges were torn off, and the central pile was scuffed and stained with an unidentified dark liquid. Near the entryway, a large decorative ceramic floor vase had been struck forcefully and shattered into multiple fragments across the floor. Beyond the physical destruction of these specific items, I am also incurring necessary cleaning and drying property expenses to restore the affected areas.
+I took immediate steps to mitigate further loss. I cleaned up the damaged areas where possible and secured the exposed surfaces against the summer weather. I also arranged for a local locksmith to inspect the front door locks and the compromised basement entry points to ensure the property was secure. I have preserved the damaged items and taken photographs for documentation before any permanent repairs are undertaken.
+Declarations:
+- I confirm that the damaged household contents are owned by me or permanent household members.
+- I confirm the insured location is used primarily for private residential purposes.
+- I confirm there have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- I confirm that immediate mitigating action was taken to prevent further damage.
+- I confirm that I allow inspection of the property and have preserved the damaged items for review.
+For any follow-up regarding this claim, please contact me at SYN-Phone+884 26 000026. My banking details for reimbursement are IBAN VLT00 0000 0000 0000 0000 27.

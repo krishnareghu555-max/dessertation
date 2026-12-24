@@ -1,0 +1,17 @@
+Invoice No. F260002268
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Large grey wool area rug (Household contents): Replacement item value  ... €350.00
+  - Three-seater brown fabric sofa (Household contents): Material €1,190.60, Labor €302.54, Disposal €223.55  ... €1,716.69
+  - Solid oak wooden side table (Household contents): Material €1,309.31, Labor €349.90, Disposal €186.63  ... €1,845.84
+  - Decorative blue ceramic vase (Household contents): Replacement item value  ... €10,127.48
+  - Set of cotton velvet throw pillows (Household contents): Material €152.98, Labor €32.98, Disposal €14.04  ... €200.00
+
+Subtotal: €14,240.01
+VAT 20%: €2,848.00
+Total: €17,088.01

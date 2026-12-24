@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001210
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,179.55, labor €369.55, disposal €263.22  --> €1,812.32
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Sony PlayStation 5 Disc Edition Console (Electronic devices): Repair: materials €450.16, labor €134.48, disposal €61.08  --> €645.72
+  * TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices): Replacement item value  --> €538.49
+  * Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Replacement item value  --> €2,376.57
+  * DeLonghi Magnifica Evo ECAM290.85.BB Fully Automatic Coffee Machine (Electronic devices): Replacement item value  --> €659.69
+  * Samsung Galaxy S24 Ultra 5G Smartphone (Electronic devices): Repair: materials €1,176.52, labor €268.85, disposal €90.99  --> €1,536.36
+
+Assessed total: €9,033.95
+VAT 20%: €1,806.79
+Total assessed: €10,840.74

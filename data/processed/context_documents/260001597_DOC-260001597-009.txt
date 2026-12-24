@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-15-LG-042
+Date of Issue: 2026-07-15
+Subject: Severe Thunderstorm and Direct Lightning Strike Analysis
+Geographic Reference: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Observation Period: 14:00 – 17:30 Local Time (Late Afternoon)
+Primary Reporting Node: SYN-OBS-10-ALPHA (Synoptic & Lightning Detection Array)
+METEOROLOGICAL CONDITIONS:
+The reporting interval was dominated by a high-intensity summer convective system classified as a severe mesoscale convective complex. Vertical atmospheric instability, measured as Convective Available Potential Energy (CAPE), peaked at 3,450 J/kg, indicating extreme updraft potential. Surface atmospheric pressure exhibited a rapid decline from 1012 hPa to 996 hPa within a 75-minute window, consistent with strong microburst and downdraft dynamics associated with mature storm cells.
+PRECIPITATION AND WIND DATA:
+Cumulative rainfall recorded at the primary observation node totaled 52.8 mm. Peak precipitation intensity reached 19.5 mm per minute between 15:48 and 15:53. Sustained surface wind speeds averaged 31 m/s, with transient gusts peaking at 44 m/s. These conditions generated significant barometric turbulence and localized atmospheric pressure differentials.
+LIGHTNING ACTIVITY AND STRIKE PARAMETERS:
+The Lightning Detection and Ranging (LDAR) network registered 158 cloud-to-ground (CG) discharges within a 5-kilometer radius of the designated geographic coordinates. At 16:12:04, a direct, high-amplitude positive cloud-to-ground strike was confirmed at the reported location. The discharge parameters indicate a peak current of 192 kA with a duration of 14 milliseconds. This event profile is characteristic of a primary direct impact, distinct from induced voltage surges or side-flashing phenomena. The thermal energy release at the point of contact exceeded 30,000 Kelvin, providing a confirmed primary ignition source capable of immediate combustion of combustible materials located within the direct impact zone.
+SEVERITY CLASSIFICATION:
+Convective Storm Intensity: EXTREME (Category 5)
+Lightning Hazard Level: CRITICAL (Direct Impact Confirmed)
+Hydrological Risk: MODERATE (Heavy precipitation; no flash flood inundation or groundwater rise recorded)
+CONCLUSION:
+The synoptic and localized data conclusively verify a direct, high-energy cloud-to-ground lightning strike impacting the specified coordinates during a severe thunderstorm event. The atmospheric conditions, discharge characteristics, and timing confirm an overhead electrical discharge acting as the primary ignition mechanism. No secondary hydrological inundation or groundwater anomalies were detected at the site.
+Dr. L. Varga
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-City-10, KRP-96 01, SYN-Country

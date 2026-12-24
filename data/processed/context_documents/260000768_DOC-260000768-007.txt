@@ -1,0 +1,16 @@
+Invoice No. F260000768
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Solid-core rear exterior door leaf (Flat): Replacement item value  ... €800.00
+  - Timber rear exterior door frame (Flat): Replacement item value  ... €800.00
+  - Brass lever door handle set (Flat): Replacement item value  ... €800.00
+  - Aluminum entrance threshold plate (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €7,400.00
+VAT 20%: €1,480.00
+Total: €8,880.00

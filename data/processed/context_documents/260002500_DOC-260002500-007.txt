@@ -1,0 +1,15 @@
+Invoice No. F260002500
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-07-22
+Due Date: 2026-08-05
+
+Items:
+  - bathroom and personal care items (Household contents): Material €594.73, Labor €267.55, Disposal €58.29  ... €920.57
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €572.41, Labor €974.32, Disposal €252.20  ... €1,798.93
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €244.65, Labor €479.12, Disposal €222.60  ... €946.37
+
+Subtotal: €3,665.87
+VAT 20%: €733.17
+Total: €4,399.04

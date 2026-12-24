@@ -1,0 +1,18 @@
+Invoice No. F260001568
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-07-20
+Due Date: 2026-08-03
+
+Items:
+  - Solid oak rectangular dining table with eight matching upholstered chairs (Household contents): Replacement item value  ... €2,804.36
+  - Hand-knotted navy blue wool area rug (Household contents): Replacement item value  ... €350.00
+  - Antique brass-bound leather steamer trunk (Household contents): Replacement item value  ... €2,211.54
+  - Cream-glazed ceramic stoneware dinner service (Household contents): Replacement item value  ... €593.85
+  - Carved hardwood four-poster bed frame (Household contents): Replacement item value  ... €2,500.00
+  - Framed abstract landscape oil painting reproduction (Household contents): Replacement item value  ... €3,414.82
+
+Subtotal: €11,874.57
+VAT 20%: €2,374.91
+Total: €14,249.48

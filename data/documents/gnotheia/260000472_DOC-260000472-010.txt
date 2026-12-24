@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000472
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Ceramic floor tiling assembly (House): Repair: materials €3,446.65, labor €5,005.72, disposal €1,867.63  --> €10,320.00
+  * Gypsum board partition wall panel (House): Replacement item value  --> €1,400.00
+  * Plasterboard ceiling sheet (House): Repair: materials €3,340.85, labor €5,326.20, disposal €832.95  --> €9,500.00
+  * Wooden skirting board run (House): Repair: materials €89.27, labor €140.84, disposal €45.89  --> €276.00
+  * PVC soil drainage pipe joint (House): Replacement item value  --> €350.00
+
+Assessed total: €21,846.00
+VAT 20%: €4,369.20
+Total assessed: €26,215.20

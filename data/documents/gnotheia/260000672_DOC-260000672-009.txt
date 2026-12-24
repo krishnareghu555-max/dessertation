@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000672
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * North Elevation Exterior Render Plaster (House): Repair: materials €2,625.92, labor €3,792.50, disposal €1,081.58  --> €7,500.00
+  * Living Room North Wall Plasterboard Finish (House): Repair: materials €2,777.84, labor €5,280.24, disposal €1,441.92  --> €9,500.00
+  * Hallway Ceiling Coving (House): Repair: materials €3,287.62, labor €5,020.07, disposal €1,192.31  --> €9,500.00
+  * Master Bedroom West Wall Skirting Board Substrate (House): Repair: materials €3,384.22, labor €5,064.45, disposal €1,051.33  --> €9,500.00
+  * Window Reveal Mortar Jointing (House): Repair: materials €543.42, labor €807.95, disposal €508.63  --> €1,860.00
+
+Assessed total: €37,860.00
+VAT 20%: €7,572.00
+Total assessed: €45,432.00

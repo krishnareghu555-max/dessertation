@@ -1,0 +1,18 @@
+Invoice No. F260000042
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Hand-woven wool area rug (Household contents): Material €233.16, Labor €57.64, Disposal €59.20  ... €350.00
+  - Solid wooden sideboard (Household contents): Material €814.35, Labor €281.72, Disposal €248.54  ... €1,344.61
+  - Hardcover book collection (Household contents): Replacement item value  ... €139.52
+  - Cotton bed linens (Household contents): Material €287.15, Labor €69.66, Disposal €20.43  ... €377.24
+  - Decorative ceramic vase (Household contents): Material €1,353.84, Labor €249.24, Disposal €85.54  ... €1,688.62
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €391.97, Labor €684.55, Disposal €328.90  ... €1,405.42
+
+Subtotal: €5,305.41
+VAT 20%: €1,061.08
+Total: €6,366.49

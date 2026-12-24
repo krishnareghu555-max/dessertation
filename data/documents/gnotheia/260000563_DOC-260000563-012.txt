@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000563
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Terracotta plain clay roof tiling course (House): Replacement item value  --> €17,200.00
+  * Red brick chimney stack masonry (House): Repair: materials €2,342.58, labor €4,040.98, disposal €736.44  --> €7,120.00
+  * External sand-cement render finish (House): Repair: materials €2,425.75, labor €4,096.75, disposal €977.50  --> €7,500.00
+  * Fixed oak kitchen base cabinet carcass (House): Repair: materials €6,549.96, labor €9,392.85, disposal €2,137.59  --> €18,080.40
+  * Timber-framed double-glazed sash window unit (House): Repair: materials €678.64, labor €958.03, disposal €263.33  --> €1,900.00
+  * Main consumer unit enclosure and fuse panel assembly (House): Replacement item value  --> €1,400.00
+
+Assessed total: €53,200.40
+VAT 20%: €10,640.08
+Total assessed: €63,840.48

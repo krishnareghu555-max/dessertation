@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0804-LTN-10-REV-A
+ISSUANCE DATE: 2026-08-04
+SUBJECT: TECHNICAL ASSESSMENT OF ATMOSPHERIC CONDITIONS AND ELECTRICAL ACTIVITY
+LOCATION: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+EVENT PERIOD: 12:00 – 16:00 LOCAL TIME, 2026-08-04
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has completed a technical review of atmospheric and hydro-meteorological data corresponding to the reported incident at the specified coordinates. This report provides a quantitative analysis of synoptic conditions, local weather station telemetry, and lightning detection network logs. The objective is to establish the meteorological parameters present during the event window, specifically evaluating convective instability, electrical discharge characteristics, and their correlation with the reported structural interaction. All data presented herein are derived from official NHMI monitoring stations and radar systems.
+2. SYNOPTIC AND LOCAL ATMOSPHERIC CONDITIONS
+On the date of the event, the regional synoptic pattern was characterized by a rapidly deepening low-pressure system moving across the SYN-Country basin. Analysis of upper-air sounding data from Station SYN-10-UPR indicates significant thermal instability. Surface temperature readings at the nearest calibrated monitoring station (Station ID: SYN-10-04) reached 29.4°C, with a dew point of 22.1°C, resulting in a relative humidity of 68% at ground level.
+Vertical profile analysis reveals a steep lapse rate exceeding 9.5°C per kilometer between the surface and 500 hPa. Convective Available Potential Energy (CAPE) values peaked at 2,850 J/kg during the early afternoon hours. Such elevated CAPE readings indicate a highly unstable atmosphere capable of sustaining strong updrafts, which are a prerequisite for rapid charge separation within cumulonimbus clouds. The Lifted Index (LI) recorded -6.2, further confirming the presence of severe convective potential. These thermodynamic conditions were optimal for the development of mature thunderstorm cells with intense electrical activity.
+3. ELECTRICAL ACTIVITY AND LIGHTNING DETECTION NETWORK DATA
+The NHMI Lightning Detection Network (LDN), utilizing magnetic direction finding and time-of-arrival algorithms, logged extensive electrical activity in the vicinity of the subject coordinates. Between 13:15 and 14:45 local time, the network detected a total of 412 cloud-to-ground (CG) flashes within a 5-kilometer radius of the reported location.
+Crucially, the LDN data confirms a direct cloud-to-ground discharge event at the exact geographic coordinates of the subject property. The strike was recorded at 14:12 local time with a peak return stroke current estimated between 25 kA and 35 kA. This current magnitude is consistent with high-energy direct strikes capable of transferring substantial thermal and mechanical energy to grounded structures. The electrostatic potential gradient prior to the discharge exceeded 150 kV/m, indicating a severe breakdown of atmospheric insulation directly above the site. The data definitively rules out indirect induction or distant strike mechanisms as the primary energy source; the recorded parameters confirm a direct physical interaction between the lightning channel and the structure.
+4. PRECIPITATION AND WIND FIELD ANALYSIS
+Concurrent with the electrical activity, Doppler weather radar (SYN-RADAR-10) tracked a multicellular storm system moving northeast at 45 km/h. Precipitation intensity at the subject location reached 42 mm over a 30-minute period, classified as heavy rainfall. This rapid accumulation contributed to immediate surface runoff and localized saturation of the upper structural envelope.
+Wind telemetry from Station SYN-10-04 recorded sustained speeds of 48 km/h with gusts peaking at 92 km/h at 14:20. These gusts correspond to the downdraft outflow associated with the mature thunderstorm cell. The combination of heavy precipitation and strong convective downdrafts created conditions conducive to rapid heat transfer and structural stress, compounding the primary electrical impact.
+5. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated meteorological data, the event is classified under the NHMI Severe Weather Scale as Level 4: Severe Thunderstorm with Direct Lightning Impact. The atmospheric parameters—specifically the high CAPE, confirmed direct CG strike with high peak current, and concurrent heavy precipitation—provide conclusive technical evidence of a severe convective weather event.
+The meteorological record confirms that the primary causal mechanism for the reported incident was a direct atmospheric electrical discharge. The data does not support alternative hypotheses involving short-circuit propagation from distant sources, indirect lightning effects, or hydrological failure from groundwater rise. The recorded conditions are fully consistent with a direct lightning strike initiating a high-energy thermal event at the specified coordinates.
+AUTHORIZED BY:
+Dr. SYN-Name-01
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

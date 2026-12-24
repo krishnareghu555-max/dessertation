@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000872
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Utility Room Ceramic Tile Flooring (House): Repair: materials €2,058.45, labor €4,480.20, disposal €961.35  --> €7,500.00
+  * Gypsum Board Partition Wall Panel (House): Repair: materials €370.65, labor €648.93, disposal €380.42  --> €1,400.00
+  * Structural Plywood Subfloor Sheet (House): Replacement item value  --> €7,500.00
+  * Cast Iron Waste Pipe Connector (House): Repair: materials €92.97, labor €194.11, disposal €56.92  --> €344.00
+  * Adjacent Hallway Laminate Flooring (House): Repair: materials €1,980.24, labor €3,759.53, disposal €1,760.23  --> €7,500.00
+  * Exterior Foundation Wall Base Sealant (House): Repair: materials €2,294.57, labor €5,488.04, disposal €1,717.39  --> €9,500.00
+
+Assessed total: €33,744.00
+VAT 20%: €6,748.80
+Total assessed: €40,492.80

@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0719-SYN08
+Issue Date: 2026-07-19
+EVENT PARAMETERS:
+Event Date: 2026-07-19
+Observation Period: 12:30 – 17:45 Local Standard Time
+Reference Location: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Primary Monitoring Station: SYN-MET-08A (Urban Synoptic)
+Secondary Verification: SYN-RAD-12B (Doppler Radar Network)
+ATMOSPHERIC CONDITIONS AND MEASUREMENTS:
+On the specified date, the reference location was impacted by a localized severe convective storm system characterized by intense cumulonimbus development. Meteorological instrumentation at Station SYN-MET-08A recorded the following peak parameters during the active phase of the event:
+- Accumulated Precipitation: 72.4 mm over a 3.5-hour window.
+- Peak Hourly Intensity: 48.2 mm/hour (recorded at 14:15).
+- Maximum Wind Gust: 98 km/h (direction: SW 230°).
+- Sustained Wind Speed: 42 km/h.
+- Barometric Pressure: Dropped to 998 hPa prior to storm onset, followed by a rapid rebound to 1004 hPa.
+- Ambient Temperature: Decreased from 28°C to 19°C during the precipitation phase.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The observed precipitation intensity significantly exceeded standard urban drainage capacity thresholds for the reference coordinates. Hydrological modeling indicates a rapid accumulation of surface runoff and elevated hydrostatic pressure against vertical building structures. The combination of high-intensity rainfall and strong directional wind gusts created conditions conducive to wind-driven rain penetration. The kinetic energy of the precipitation, combined with transient positive pressure differentials on windward facades, is technically consistent with mechanisms that compromise external building envelope integrity, particularly in areas with material degradation or compromised sealing joints. The data confirms a high potential for acute water ingress through external walls and roof interfaces during the recorded timeframe.
+SEVERITY CLASSIFICATION:
+Based on World Meteorological Organization (WMO) standards and national meteorological guidelines:
+- Precipitation Severity: Severe (Category III)
+- Wind Severity: Strong Gale (Beaufort Scale 8-9)
+- Overall Event Classification: Significant Convective Storm with High Surface Runoff Potential
+CONCLUSION:
+The meteorological and hydrological data confirm the occurrence of an extreme weather event at the reference location on 2026-07-19. The recorded parameters of precipitation intensity, wind velocity, and hydrostatic pressure are sufficient to explain acute water ingress scenarios through compromised external structures. This report serves as the official technical record of atmospheric conditions for the stated date and location.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

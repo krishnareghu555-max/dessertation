@@ -1,0 +1,17 @@
+Invoice No. F260001501
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - High-back velvet armchair (Household contents): Material €1,295.99, Labor €445.95, Disposal €99.85  ... €1,841.79
+  - Solid oak extending dining table (Household contents): Material €652.64, Labor €147.77, Disposal €122.12  ... €922.53
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic stoneware dinner service set (Household contents): Material €372.83, Labor €145.34, Disposal €29.86  ... €548.03
+  - Upholstered guest daybed (Household contents): Material €1,174.62, Labor €393.43, Disposal €321.03  ... €1,889.08
+
+Subtotal: €5,551.43
+VAT 20%: €1,110.29
+Total: €6,661.72

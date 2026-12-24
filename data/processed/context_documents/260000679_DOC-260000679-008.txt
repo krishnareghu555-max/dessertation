@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-18
+Event Date: 2026-07-18
+Reference ID: NHMI-2026-0718-0042
+Reporting Station: SYN-CITY02-LIDAR-09
+Monitored Location: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+EXECUTIVE SUMMARY
+This document certifies the occurrence of a severe convective weather system affecting the specified geographic coordinates on 2026-07-18. Observations from the designated monitoring station confirm intense electrical activity, rapid barometric instability, and heavy precipitation consistent with a severe summer thunderstorm classification. The data presented herein serves as a technical verification of atmospheric conditions during the reported timeframe.
+OBSERVATIONAL DATA
+Atmospheric monitoring at Station SYN-CITY02-LIDAR-09 recorded the following parameters during the event window (14:00–18:00 local time):
+Electrical Activity: The lightning detection network registered 412 cloud-to-ground (CG) strikes within a 5-kilometer radius of the monitored address. Peak discharge intensity reached 250 kiloamperes. A localized surge in electrostatic potential was logged at 15:42, correlating with a rapid atmospheric voltage gradient shift exceeding 500 kV/km. Lightning mapping arrays confirmed multiple proximity strikes within 1.2 kilometers of the coordinate center.
+Precipitation: Cumulative rainfall totaled 48.5 millimeters over a 90-minute period. Peak intensity reached 22 millimeters per hour at 16:15. Relative humidity peaked at 94% immediately preceding the onset of convective activity.
+Wind Conditions: Sustained winds averaged 35 km/h, with peak gusts reaching 78 km/h at 16:05. Gust direction shifted rapidly from south-southwest to north-northwest during the storm core passage.
+Barometric Pressure: A rapid pressure drop of 4.2 hPa was observed between 14:30 and 15:00, indicating strong updraft dynamics typical of severe supercellular development.
+Temperature: Ambient temperature decreased sharply from 31.5°C to 22.8°C within 45 minutes post-onset.
+SEVERITY CLASSIFICATION
+Based on the National Convective Storm Scale (NCSS), this event is classified as Level 3 (Severe). The combination of high-intensity lightning density (>300 strikes per hour), extreme wind gusts (>70 km/h), and rapid barometric instability confirms a high-energy convective system. The recorded electrical parameters indicate a significant probability of transient overvoltage events affecting localized infrastructure and connected electronic systems.
+CONCLUSION
+The meteorological data unequivocally supports the presence of a severe thunderstorm with frequent lightning discharges and heavy rainfall at the monitored address on the stated date. This report is restricted to the technical assessment of weather and hydrological conditions.
+Dr. Elena V. Kovacova
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

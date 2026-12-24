@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-85
+- Policy ID: PZ-PBI-000000086
+- Claim ID: 260002685
+- Date of loss: 2026-09-03
+- Date reported: 2026-09-04
+- Risk: Overvoltage
+- Cause of loss: Garage door motor unrepairable after overvoltage damage post-warranty
+- Loss summary: Damage to House
+- Damage description: Garage door motor unrepairable after overvoltage damage post-warranty
+- Contact address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+- Contact phone: SYN-Phone+884 88 000088
+- Contact IBAN: VLT00 0000 0000 0000 0000 89
+Damaged items
+- Primary Electrical Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Integrated Garage Door Motor Control Unit (House / Overvoltage): REPAIR  Estimated cost: €1100
+- Fixed Residential Wiring Circuit (Ground Floor) (House / Overvoltage): REPAIR  Estimated cost: €800
+- Secondary Sub-Panel Junction Box (House / Overvoltage): REPAIR  Estimated cost: €900
+- Exterior Fixed Lighting Feed Line (House / Overvoltage): REPAIR  Estimated cost: €2500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-7 SYN-Family-85, claiming under policy PZ-PBI-000000086 for damage to my house at 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country. On the evening of September 3, 2026, a severe autumn thunderstorm with lightning caused a major power surge into the property’s fixed electrical network. This overvoltage destroyed the basement distribution board, fried the attached garage door motor control unit, and damaged ground-floor wiring, a rear sub-panel, and exterior lighting feeds. The garage door motor is now unrepairable after this overvoltage damage. I immediately disconnected affected equipment and arranged a professional assessment. I declare I own the building, it is used for residential purposes, there has been no increase in risk, and I allow inspection while preserving damaged items. My contact details are SYN-Phone+884 88 000088 and IBAN VLT00 0000 0000 0000 0000 89.

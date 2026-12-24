@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000355
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Three-seater fabric sofa (Household contents): Repair: materials €2,412.35, labor €953.64, disposal €513.62  --> €3,879.61
+  * Wooden dining table set (Household contents): Repair: materials €1,356.35, labor €439.04, disposal €244.42  --> €2,039.81
+  * Woven hallway runner rug (Household contents): Repair: materials €286.39, labor €66.59, disposal €35.52  --> €388.50
+  * Ceramic decorative vase (Household contents): Replacement item value  --> €4,840.00
+  * Cotton bedroom curtains (Household contents): Repair: materials €285.53, labor €75.15, disposal €34.82  --> €395.50
+  * Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: materials €118.63, labor €127.22, disposal €63.15  --> €309.00
+
+Assessed total: €11,852.42
+VAT 20%: €2,370.48
+Total assessed: €14,222.90

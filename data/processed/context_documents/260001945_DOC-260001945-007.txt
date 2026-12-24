@@ -1,0 +1,17 @@
+Invoice No. F260001945
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Freestanding white laminate storage cabinet (Household contents): Material €1,355.68, Labor €412.26, Disposal €200.50  ... €1,968.44
+  - Woven cotton floor runner (Household contents): Replacement item value  ... €1,940.65
+  - Cardboard box containing personal tax documents (Household contents): Replacement item value  ... €150.00
+  - Solid oak wooden knife block (Household contents): Material €140.63, Labor €38.63, Disposal €20.74  ... €200.00
+  - Set of glazed ceramic mixing bowls (Household contents): Material €69.34, Labor €10.71, Disposal €19.95  ... €100.00
+
+Subtotal: €4,359.09
+VAT 20%: €871.82
+Total: €5,230.91

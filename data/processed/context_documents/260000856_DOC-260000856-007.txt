@@ -1,0 +1,16 @@
+Invoice No. F260000856
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Solid oak dining table with turned legs (Household contents): Replacement item value  ... €2,851.08
+  - Hand-knotted wool area rug with floral motif (Household contents): Replacement item value  ... €350.00
+  - Leather-bound archival book collection (Household contents): Replacement item value  ... €145.83
+  - Antique brass standing mirror with ornate frame (Household contents): Replacement item value  ... €7,185.69
+
+Subtotal: €10,532.60
+VAT 20%: €2,106.52
+Total: €12,639.12

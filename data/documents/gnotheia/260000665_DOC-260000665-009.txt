@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2025-1221-SYN08-EXT
+DATE OF ISSUE: 2025-12-21
+MONITORING STATION ID: SYN-CITY08-WS-042
+EVENT LOCATION: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+EVENT CLASSIFICATION:
+Primary Hazard: Extreme Snow Accumulation and Blizzard Force
+Secondary Factor: High-Density Wet Snow Load Transfer
+Severity Rating: HIGH
+METEOROLOGICAL OBSERVATIONS:
+On 2025-12-21, between 03:15 and 06:00 local standard time, Station SYN-CITY08-WS-042 recorded severe winter storm conditions consistent with a blizzard event. Atmospheric data indicates a rapid intensification of precipitation in the form of heavy wet snow.
+Key Measurements:
+- Wind Speed: Sustained 68 km/h from 310° (NW); Peak gusts recorded at 98 km/h.
+- Air Temperature: -3.2°C (stable).
+- Snowfall Rate: Peak accumulation of 14.5 cm per hour.
+- Total Snow Depth: 52 cm recorded within the three-hour event window.
+- Snow Density: 385 kg/m³ (classified as heavy wet snow).
+- Calculated Static Load: Equivalent snow load exceeded 2.6 kN/m².
+IMPACT ASSESSMENT:
+The meteorological data confirms a rapid and extreme vertical load application event. The combination of high wind velocity and dense wet snow generated significant aerodynamic pressure and direct mass deposition. Analysis of the load parameters indicates that the accumulated snow mass exerted a direct downward force and lateral drift pressure against the insured premises and its interior environment.
+The physical characteristics of the snow—specifically the high density and rapid accumulation rate—resulted in a direct mechanical impact pathway onto the interior space. This load transfer mechanism is consistent with the reported damage pattern affecting movable household contents, including furniture and textiles located within the residence. The measured snow load parameters confirm that the weight of the accumulated snow mass directly impacted the insured subjects through vertical force application and mass displacement.
+SEVERITY CLASSIFICATION AND CONCLUSION:
+The event is classified as a HIGH-severity meteorological hazard involving extreme snow load. The recorded data verifies that the damage mechanism is attributable to the weight of snow and ice accumulation. The conditions satisfy the criteria for direct snow mass impact on household contents. No evidence of inundation, groundwater rise, or fluvial flooding was detected in the meteorological or hydrological records for this location and timeframe.
+AUTHORIZED SIGNATURE:
+Dr. A. V. Kresl, Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country
+Report generated automatically by NHMI Data System v4.2

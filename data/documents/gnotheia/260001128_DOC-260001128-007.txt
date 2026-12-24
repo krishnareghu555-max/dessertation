@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0828-SYN-01
+ISSUANCE DATE: 2026-08-28
+SUBJECT: SEVERE THUNDERSTORM AND LIGHTNING-INDUCED OVERVOLTAGE EVENT
+LOCATION: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+EVENT PERIOD: 2026-08-28, 15:15 – 17:30 LOCAL TIME
+1. EXECUTIVE SUMMARY
+This document presents the official meteorological and hydrological observations recorded by the National Hydrometeorological Institute (NHMI) regarding the severe convective weather event impacting the specified coordinates on 28 August 2026. The assessment focuses exclusively on atmospheric conditions, lightning activity, and associated electromagnetic phenomena relevant to infrastructure and electronic equipment vulnerability. The data confirms a high-energy external weather event capable of inducing catastrophic overvoltage conditions in residential electrical systems.
+2. PRIMARY METEOROLOGICAL OBSERVATIONS
+Primary monitoring was conducted via the nearest automated synoptic station, identified as NHMI-SYN-01, located approximately 1.2 kilometers northwest of the reported location. Supplemental data was aggregated from regional lightning detection networks and localized atmospheric sensors.
+Atmospheric conditions preceding the event indicated significant convective instability. At 14:45 local time, surface temperature reached 32.4°C with a dew point of 21.8°C, yielding a heat index of 35.1°C. Relative humidity decreased rapidly from 68% to 42% between 15:00 and 15:30, coinciding with the onset of strong downdrafts. Barometric pressure exhibited a sharp fall of 4.2 hPa within 45 minutes, stabilizing at 996.8 hPa during peak storm intensity.
+Wind measurements recorded sustained speeds of 58 km/h with peak gusts reaching 84 km/h at 16:12 local time. Gust fronts were accompanied by microburst activity, characterized by radial outflow velocities exceeding 25 m/s near ground level. These wind parameters contributed to structural stress on external utility lines and grounding infrastructure.
+3. PRECIPITATION AND HYDROLOGICAL DATA
+The convective system produced intense rainfall, with a maximum hourly accumulation of 42.6 mm recorded at 16:00. Total precipitation for the event duration (15:15–17:30) amounted to 68.4 mm. Short-duration peak intensity reached 112 mm/hr over a 15-minute window, contributing to rapid surface runoff. Hydrological stress remained confined to surface drainage systems; no subsurface water intrusion or foundation-level inundation was recorded at the primary monitoring coordinates.
+4. LIGHTNING ACTIVITY AND ELECTROMAGNETIC PHENOMENA
+The defining characteristic of this event was extreme lightning activity. The regional lightning detection network registered 142 cloud-to-ground (CG) strikes within a 5-kilometer radius of the reported location between 15:30 and 17:00. Peak strike density occurred at 16:05, with 18 CG strikes recorded within a 12-minute interval.
+Direct proximity strikes were confirmed. A primary return stroke was detected at a horizontal distance of approximately 48 meters from the reported coordinates at 16:08 local time. Peak current magnitude for this strike was measured at 115 kiloamperes (kA), classified as a high-intensity positive polarity strike. This proximity event generated a significant transient electromagnetic field, inducing substantial voltage surges in local power distribution lines and grounding networks.
+Grid monitoring data correlated with NHMI observations indicate external overvoltage transients exceeding 4,000 volts on the primary distribution feeder serving the affected zone. These surges propagated through the local utility infrastructure, creating conditions highly conducive to immediate failure of sensitive electronic components, including semiconductor-based control boards, display circuitry, and power supply units in residential electronic devices and computing hardware.
+5. SEVERITY CLASSIFICATION
+Based on the aggregated data, the National Hydrometeorological Institute classifies this event as follows:
+- Convective Storm Severity: Class 3 (Severe)
+- Lightning Hazard Level: Extreme (Category 4)
+- Overvoltage/Surge Risk: Critical
+- Hydrological Stress: Moderate (Surface Runoff)
+6. CONCLUSION
+The National Hydrometeorological Institute certifies that on 28 August 2026, a severe thunderstorm with extreme lightning activity and associated power grid surges impacted the location at 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country. The recorded meteorological and electromagnetic data provide definitive evidence of an external weather-induced overvoltage event capable of causing instantaneous damage to electronic devices, home entertainment systems, and computing equipment situated within the affected residence.
+AUTHORIZED SIGNATORY:
+Dr. L. Kováčik
+Senior Meteorologist, Convective Hazards Division
+National Hydrometeorological Institute (NHMI)
+Official Seal Affixed

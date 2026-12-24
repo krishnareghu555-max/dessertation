@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002527
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-03-10
+
+Damage assessment:
+  * Polycarbonate Terrace Canopy Glazing System (House): Replacement item value  --> €7,600.00
+  * Extruded Aluminum Canopy Support Framework (House): Repair: materials €1,482.99, labor €4,306.78, disposal €2,050.23  --> €7,840.00
+  * Bituminous Waterproofing Membrane (House): Repair: materials €2,244.92, labor €3,882.51, disposal €1,312.57  --> €7,440.00
+  * External Load-Bearing Brick Facade (House): Repair: materials €1,402.47, labor €4,174.74, disposal €612.58  --> €6,189.79
+  * Galvanized Steel Fascia Fixings (House): Replacement item value  --> €7,500.00
+
+Assessed total: €36,569.79
+VAT 20%: €7,313.96
+Total assessed: €43,883.75

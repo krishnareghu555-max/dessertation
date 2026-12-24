@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0823-SYN09-HAIL
+Issue Date: 2026-08-23
+SUBJECT: SEVERE CONVECTIVE STORM AND MACRO-HAIL EVENT ASSESSMENT
+LOCATION: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+OBSERVATION PERIOD: 14:15 – 18:30 Local Mean Time (LMT)
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe localized convective storm system impacting the specified coordinates on August 23, 2026. Synoptic analysis indicates a high-energy supercell structure characterized by intense vertical updrafts, heavy precipitation, and significant hail production. The event meets national criteria for a Severe Weather Warning Level 4.
+METEOROLOGICAL OBSERVATIONS:
+Primary data acquisition was conducted via automated weather station SYN-STN-09-KRP, located within the immediate impact radius. Regional Doppler radar reflectivity analysis corroborates ground-level measurements.
+KEY MEASUREMENTS:
+- WIND: Sustained surface winds recorded at 62 km/h (Beaufort Scale 7). Peak gust intensity reached 108 km/h at 16:42 LMT. Gust direction predominantly from the southwest, shifting rapidly to the northwest during the mature stage of the convective cell.
+- PRECIPITATION: Peak rainfall intensity measured at 48.5 mm/hour. Cumulative precipitation total for the event duration was 34.2 mm.
+- HAIL CHARACTERISTICS: Maximum hailstone diameter recorded at 41 mm (±2 mm margin of error). Terminal fall velocity estimated at 52–56 meters per second. Hail density index indicates a high concentration of stones exceeding 25 mm in diameter over a 25-minute period (16:15–16:40 LMT).
+- ATMOSPHERIC PARAMETERS: Convective Available Potential Energy (CAPE) exceeded 2,800 J/kg prior to initiation. Low-level wind shear supported organized rotating updraft dynamics necessary for macro-hail development.
+SEVERITY CLASSIFICATION:
+Event classified under the NHMI Convective Hazard Index as Category IV (Severe Macro-Hail and Damaging Wind). The kinetic energy transfer associated with hailstones of this diameter and velocity is technically consistent with structural impact damage to exterior building envelopes, including fracture of brittle masonry, deformation of metallic cladding, and compromise of glazing units.
+CONCLUSION:
+Meteorological conditions recorded on August 23, 2026, confirm a high-intensity severe thunderstorm event with macro-hailfall at the specified location. The physical parameters of the storm align with mechanical stress profiles capable of producing significant material and structural compromise to exposed assets within the impact zone.
+AUTHORIZED SIGNATURE:
+Dr. [Redacted]
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

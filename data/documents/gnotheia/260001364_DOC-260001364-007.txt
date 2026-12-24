@@ -1,0 +1,16 @@
+Invoice No. F260001364
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Northern elevation cedar cladding panels (House): Material €474.11, Labor €812.69, Disposal €213.20  ... €1,500.00
+  - Living room timber casement window unit (House): Replacement item value  ... €2,000.00
+  - Roof valley steel flashing (House): Material €6,179.38, Labor €12,245.12, Disposal €1,575.50  ... €20,000.00
+  - Party wall cement render finish (House): Material €2,968.81, Labor €5,286.35, Disposal €1,744.84  ... €10,000.00
+
+Subtotal: €33,500.00
+VAT 20%: €6,700.00
+Total: €40,200.00

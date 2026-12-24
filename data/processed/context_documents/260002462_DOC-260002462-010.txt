@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002462
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Reinforced Concrete Foundation Slab (Rear Perimeter) (House): Repair: materials €1,975.01, labor €3,871.83, disposal €1,353.16  --> €7,200.00
+  * External Load-Bearing Brick Wall (Rear Façade) (House): Repair: materials €2,624.92, labor €5,167.72, disposal €1,707.36  --> €9,500.00
+  * Garden Retaining Wall (Adjacent to Property Line) (House): Replacement item value  --> €8,600.00
+  * Internal Load-Bearing Partition Wall (First Floor) (House): Repair: materials €2,101.63, labor €5,846.62, disposal €2,251.75  --> €10,200.00
+
+Assessed total: €35,500.00
+VAT 20%: €7,100.00
+Total assessed: €42,600.00

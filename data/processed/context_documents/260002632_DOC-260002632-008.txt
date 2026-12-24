@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-32
+- Policy ID: PZ-PHI-000000033
+- Claim ID: 260002632
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-05
+- Risk: Burglary
+- Cause of loss: Break-in where the policyholder self-repaired the entry damage before claim settlement
+- Loss summary: Damage to Household contents, Lock cylinder replacement expenses
+- Damage description: Break-in where the policyholder self-repaired the entry damage before claim settlement
+- Contact address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+- Contact phone: SYN-Phone+884 35 000035
+- Contact IBAN: VLT00 0000 0000 0000 0000 36
+Damaged items
+- Solid teak wood dining table (Household contents / Burglary): REPLACEMENT  Estimated cost: €2400
+- Hand-knotted wool hallway runner rug (Household contents / Burglary): REPLACEMENT  Estimated cost: €300
+- Set of twelve white ceramic dinner plates (Household contents / Burglary): REPLACEMENT  Estimated cost: €170
+- Upholstered linen reading chair (Household contents / Burglary): REPLACEMENT  Estimated cost: €164
+- Brass-finish freestanding coat rack (Household contents / Burglary): REPLACEMENT  Estimated cost: €180
+Expense claims
+- Lock cylinder replacement expenses (Lock cylinder replacement expenses / Burglary): Estimated cost: €150
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: back door
+- Mitigation: Secured the entry point used by the intruder; Compiled a list of the missing belongings; Reported the burglary to the police
+Claimant narrative
+I, SYN-Given-6 SYN-Family-32, am formally submitting this claim under policy PZ-PHI-000000033, reference number 260002632, concerning a burglary that occurred at my private residence located at 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country. The incident took place on the afternoon of Monday, August 3, 2026, under hot and clear summer skies with temperatures near 28°C. At the time of the intrusion, the property was occupied. Unknown perpetrators gained unauthorized access by forcibly prying open the back door. Once inside, they systematically ransacked the interior, causing significant damage across multiple rooms. Household contents in the dining area were forcibly moved and ultimately stolen. Textiles in the main corridor were torn and heavily stained. Kitchen storage was breached, shattering the contents within. Seating in the study was scratched and bent, while fixtures near the entry were completely removed. The forced entry also compromised the door’s locking mechanism, necessitating a lock cylinder replacement. I have since secured the premises and personally self-repaired the initial entry damage prior to claim settlement. I immediately compiled an inventory of the affected items and reported the crime to the police. For correspondence, please contact me at SYN-Phone+884 35 000035 or via IBAN VLT00 0000 0000 0000 0000 36.
+Declarations:
+- The damaged household contents are owned by me or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved documentation of the loss.

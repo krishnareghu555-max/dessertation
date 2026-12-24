@@ -1,0 +1,16 @@
+Invoice No. F260002371
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Interior Gypsum Plasterboard Partition (House): Material €1,801.32, Labor €4,845.30, Disposal €1,353.38  ... €8,000.00
+  - Fixed Copper Electrical Wiring (House): Replacement item value  ... €800.00
+  - Painted Timber Skirting Board (House): Replacement item value  ... €300.00
+  - Plaster Ceiling Finish (House): Material €3,277.26, Labor €4,652.32, Disposal €2,070.42  ... €10,000.00
+
+Subtotal: €19,100.00
+VAT 20%: €3,820.00
+Total: €22,920.00

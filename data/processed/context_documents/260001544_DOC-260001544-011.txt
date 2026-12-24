@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001544
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Clay Pantile Roofing Units (House): Repair: materials €1,628.48, labor €3,506.01, disposal €1,745.51  --> €6,880.00
+  * Copper Valley Guttering (House): Repair: materials €2,217.91, labor €3,787.94, disposal €1,494.15  --> €7,500.00
+  * uPVC Fascia Cladding (House): Repair: materials €1,537.39, labor €4,229.46, disposal €1,833.15  --> €7,600.00
+  * Timber Soffit Ventilation Panels (House): Repair: materials €378.78, labor €830.38, disposal €190.84  --> €1,400.00
+  * Steel External Window Frames (House): Repair: materials €591.77, labor €745.77, disposal €482.46  --> €1,820.00
+
+Assessed total: €25,200.00
+VAT 20%: €5,040.00
+Total assessed: €30,240.00

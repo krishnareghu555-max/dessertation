@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-93
+- Claim ID: 260000493
+- Date of loss: 2026-08-16
+- Date reported: 2026-08-17
+- Risk: Vandalism
+- Cause of loss: KNX smart home system cyber vandalism — BCU key lockout by unauthorized key
+- Loss summary: Damage to Household contents
+- Damage description: KNX smart home system cyber vandalism — BCU key lockout by unauthorized key
+- Contact address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+- Contact phone: SYN-Phone+884 96 000096
+- Contact IBAN: VLT00 0000 0000 0000 0000 97
+Damaged items
+- Solid Oak Dining Table (Household contents / Vandalism): REPAIR  Estimated cost: €1100
+- Navy Blue Velvet Armchair (Household contents / Vandalism): REPAIR  Estimated cost: €1059
+- Hand-Painted Ceramic Vase Collection (Household contents / Vandalism): REPLACEMENT  Estimated cost: €12500
+- Walnut-Finish Open Shelving Unit (Household contents / Vandalism): REPAIR  Estimated cost: €600
+- Thick Wool Area Rug (Household contents / Vandalism): REPAIR  Estimated cost: €250
+Incident details
+- Property occupied: True
+- no signs of forced entry: True
+- Mitigation: Cleaned up the damaged area where possible; Reported the vandalism to the police
+Claimant narrative
+My name is SYN-Given-15 SYN-Family-93, and I am submitting this claim under reference number 260000493 regarding vandalism that occurred at my residence located at 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country. The incident took place on August 16, 2026, and I formally reported it the following day, August 17. For any correspondence, please contact me at SYN-Phone+884 96 000096. Regarding financial settlement, my designated account is IBAN VLT00 0000 0000 0000 0000 97. Please note that I do not currently have access to my policy documents and cannot confirm my policy number.
+On the afternoon of the loss, we experienced a typical hot summer day that transitioned into severe localized thunderstorms with heavy rain and strong winds between mid-afternoon and early evening. During this period, an unidentified third party exploited a vulnerability in my home automation interface to gain unauthorized remote access. This cyber interference triggered an electronic lockout of the security controls, effectively disabling the system and allowing the intruder silent physical entry into my occupied home. There was absolutely no forced entry involved; all exterior doors, windows, and locks remained completely undisturbed with no pry marks or signs of physical breach. A certified automation specialist later verified anomalous remote login sessions that preceded the physical vandalism.
+Upon discovering the breach, I found that several household items had been deliberately vandalized. In the main dining area, my solid oak dining table was extensively defaced with permanent black marker graffiti and the tabletop surface was deeply gouged with tools, though the legs remain structurally sound. In the living room near the large bay window, the fabric on my navy blue velvet armchair was deliberately slashed vertically, exposing the underlying cushioning foam. Moving to the hallway, three pieces from my hand-painted ceramic vase collection on the console table were intentionally knocked down and shattered across the floor. In the study, my walnut-finish open shelving unit was coated in bright red spray paint, and the side support brackets were forcibly bent outward, causing significant instability. Finally, in the main corridor, my thick wool area rug was sliced horizontally in the middle, stained with a dark viscous liquid, and had its fringe edges torn away.
+I took immediate mitigating action by cleaning up the damaged areas where possible and securing the property to prevent further loss. I have also reported the incident to the police. I have preserved all damaged items and taken comprehensive photographs for your assessment.
+Declarations:
+- The damaged household contents are OWNED by the policyholder / permanent household members
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

@@ -1,0 +1,17 @@
+Invoice No. F260001509
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Solid pine shelving unit with open compartments (Household contents): Material €528.70, Labor €97.07, Disposal €119.94  ... €745.71
+  - Woven natural fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Stack of hardcover literary volumes (Household contents): Replacement item value  ... €1,991.86
+  - Ceramic decorative urns (Household contents): Material €873.84, Labor €305.60, Disposal €72.99  ... €1,252.43
+  - Rolled linen drapery panels (Household contents): Material €1,380.80, Labor €519.88, Disposal €93.96  ... €1,994.64
+
+Subtotal: €6,334.64
+VAT 20%: €1,266.93
+Total: €7,601.57

@@ -1,0 +1,49 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF ATMOSPHERIC PHYSICS AND HYDROLOGY
+OFFICIAL METEOROLOGICAL VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0815-SYN04-ATM
+DATE OF ISSUE: 2026-08-15
+TIME OF ISSUE: 18:30 LOCAL TIME
+SUBJECT: METEOROLOGICAL VERIFICATION OF SEVERE ATMOSPHERIC PRECIPITATION EVENT
+LOCATION: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+EVENT DATE: 2026-08-15
+REPORTING PERIOD: 13:00 – 18:00 LOCAL TIME
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe convective thunderstorm event affecting the coordinates corresponding to 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country. This report serves as the official technical assessment of atmospheric conditions relevant to reported damage to Household contents. Data indicates that the loss mechanism was driven exclusively by high-intensity atmospheric precipitation and associated wind-driven hydrostatic pressure. No evidence of surface inundation, groundwater rise, or fluvial flooding was recorded in the immediate vicinity during the event window.
+2. SYNOPSIS OF ATMOSPHERIC CONDITIONS
+On 2026-08-15, the region of SYN-City-04 was subjected to a highly unstable synoptic pattern characterized by a rapid influx of warm, moist air masses interacting with a stationary frontal boundary. Thermodynamic analysis confirms that the Convective Available Potential Energy (CAPE) exceeded 2,500 J/kg, creating conditions favorable for the development of severe supercell thunderstorms.
+Between 14:00 and 17:00 local time, a localized mesoscale convective system (MCS) moved directly over the subject property. The system generated intense vertical updrafts and downdrafts, resulting in a localized pressure gradient anomaly. This rapid pressure fluctuation, combined with high-velocity wind gusts, created significant aerodynamic loading on building envelopes, forcing atmospheric moisture ingress through structural interfaces.
+3. STATION MEASUREMENT DATA
+Data retrieved from the nearest official NHMI monitoring station (Station ID: SYN-04-MET-09, located 1.2 km from the subject property) provides the following verified parameters for the event period:
+A. PRECIPITATION METRICS
+- Cumulative Precipitation (14:00–17:00): 72.4 mm
+- Peak Intensity (15-minute interval): 58.2 mm/hour (Recorded at 15:12)
+- Precipitation Type: Liquid (Rain)
+- Radar Confirmation: Doppler radar reflectivity values exceeded 55 dBZ directly over the property coordinates at 15:15, confirming extreme rainfall density.
+B. WIND DYNAMICS
+- Sustained Wind Speed: 45 km/h
+- Peak Gust Velocity: 108 km/h (Recorded at 15:18)
+- Wind Direction: North-Northwest (NNW)
+- Aerodynamic Impact: The recorded gust velocity generated a dynamic pressure load of approximately 650 Pascals on vertical surfaces. This force is sufficient to drive rain droplets horizontally against building facades and into compromised expansion joints or sealants, bypassing standard gravity-dependent drainage paths.
+C. ATMOSPHERIC PRESSURE
+- Minimum Barometric Pressure: 998.2 hPa
+- Pressure Drop Rate: -4.5 hPa per hour (14:30–15:30)
+- Analysis: The rapid barometric depression indicates a strong convective core, consistent with the observed wind-driven rain phenomenon.
+4. HYDROLOGICAL ASSESSMENT
+To ensure accurate classification of the loss event, a hydrological review was conducted to distinguish between atmospheric precipitation and inundation risks.
+- Surface Runoff: Moderate to High. Localized surface ponding was observed in low-lying areas due to the intensity of the rainfall rate exceeding the infiltration capacity of the soil.
+- Groundwater Levels: Stable. Monitoring wells in the SYN-City-04 district recorded no significant rise in the water table. The hydraulic head remained below the foundation level of the subject property.
+- Inundation Status: Negative. There was no evidence of river overflow, dam release, or backflow from municipal drainage systems. The water source was identified strictly as direct atmospheric fallout.
+5. CLASSIFICATION AND CONCLUSION
+Based on the station data, radar imagery, and hydrological review, the NHMI classifies this event as follows:
+- EVENT TYPE: Severe Convective Thunderstorm
+- PRIMARY HAZARD: Wind-Driven Atmospheric Precipitation
+- SEVERITY CLASSIFICATION: HIGH (Category 3)
+- LOSS CAUSE: DIRECT ATOSPHERIC PRECIPITATION
+The meteorological evidence confirms that the damage to Household contents was the direct result of high-intensity rainfall and wind-driven water ingress. The physical forces exerted by the storm (specifically the peak gust of 108 km/h and precipitation intensity of 58.2 mm/h) created the necessary conditions for water to penetrate the building envelope.
+This report confirms that the event satisfies the technical criteria for "Atmospheric Precipitation" as defined by national meteorological standards. It explicitly excludes the risk factors associated with "Inundation," "Groundwater Rise," or "Flooding," as no such hydrological anomalies were detected.
+AUTHORIZED BY:
+Dr. A. Kováč, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country
+END OF REPORT

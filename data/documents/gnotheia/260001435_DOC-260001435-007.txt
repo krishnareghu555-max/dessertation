@@ -1,0 +1,18 @@
+Invoice No. F260001435
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Antique brass chandelier fixture (Household contents): Replacement item value  ... €6,601.61
+  - Leather recliner armchair (Household contents): Replacement item value  ... €1,892.29
+  - Glass-front display cabinet (Household contents): Replacement item value  ... €100.00
+  - Heavy cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €12,220.61
+VAT 20%: €2,444.12
+Total: €14,664.73

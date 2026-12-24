@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002826
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Solid oak butcher block countertop insert (Household contents): Replacement item value  --> €150.00
+  * Heavy-duty cotton kitchen towel set (Household contents): Repair: materials €146.33, labor €36.78, disposal €31.73  --> €214.84
+  * Braided coir kitchen runner rug (Household contents): Repair: materials €304.87, labor €59.38, disposal €6.75  --> €371.00
+  * Clear tempered glass storage jars (Household contents): Repair: materials €67.78, labor €10.54, disposal €11.68  --> €90.00
+  * Linen dining chair seat pads (Household contents): Repair: materials €185.46, labor €83.31, disposal €22.25  --> €291.02
+  * Pine wooden step stool (Household contents): Repair: materials €470.07, labor €223.03, disposal €134.43  --> €827.53
+
+Assessed total: €1,944.39
+VAT 20%: €388.88
+Total assessed: €2,333.27

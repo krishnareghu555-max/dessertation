@@ -1,0 +1,17 @@
+Invoice No. F260001922
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - HP Spectre x360 14-inch Laptop (Electronic devices): Replacement item value  ... €2,473.22
+  - Samsung QLED 65-inch QN90A Television (Electronic devices): Material €1,675.12, Labor €437.72, Disposal €252.46  ... €2,365.30
+  - Apple MacBook Pro 16-inch Laptop (Model A2485) (Electronic devices): Replacement item value  ... €2,441.05
+  - ASUS ROG Strix GT-AX11000 Wireless Router (Electronic devices): Replacement item value  ... €566.03
+  - Sony PlayStation 5 Console (Electronic devices): Replacement item value  ... €681.21
+
+Subtotal: €8,526.81
+VAT 20%: €1,705.36
+Total: €10,232.17

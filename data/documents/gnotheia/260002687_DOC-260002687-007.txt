@@ -1,0 +1,17 @@
+Invoice No. F260002687
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - three-seater beige fabric sofa (Household contents): Material €3,177.26, Labor €548.82, Disposal €231.36  ... €3,957.44
+  - wool area rug with geometric design (Household contents): Replacement item value  ... €350.00
+  - solid oak dining table (Household contents): Material €1,206.42, Labor €240.03, Disposal €319.50  ... €1,765.95
+  - hardcover reference books (Household contents): Material €83.73, Labor €38.84, Disposal €16.90  ... €139.47
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €684.30, Labor €921.82, Disposal €283.74  ... €1,889.86
+
+Subtotal: €8,102.72
+VAT 20%: €1,620.54
+Total: €9,723.26

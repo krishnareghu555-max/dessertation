@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002624
+Assessor: SYN-Inspector-17740
+Address: 757 SYN-Street-17740, SYN-City-10, KRP-76 01, SYN-Country
+Property Address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 39 017739
+Calculation Date: 2026-07-17
+
+Damage assessment:
+  * Rendered Masonry Interior Walls (House): Repair: materials €2,134.71, labor €5,429.52, disposal €2,335.77  --> €9,900.00
+  * Suspended Timber Floor Joists (House): Repair: materials €3,594.34, labor €5,424.22, disposal €1,301.44  --> €10,320.00
+  * Fixed Vinyl Sheet Flooring (House): Replacement item value  --> €7,500.00
+  * Solid Wood Exterior Door Frame (House): Repair: materials €439.93, labor €874.60, disposal €95.47  --> €1,410.00
+  * Cast Iron Internal Drainage Pipe (House): Repair: materials €143.08, labor €181.06, disposal €51.86  --> €376.00
+
+Assessed total: €29,506.00
+VAT 20%: €5,901.20
+Total assessed: €35,407.20

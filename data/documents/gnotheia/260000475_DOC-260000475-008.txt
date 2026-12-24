@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-0815-SYN08-KRP42
+Date of Issue: 2026-08-15
+Reporting Authority: National Hydrometeorological Institute, Central Data Processing Division
+Geographic Scope: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+1. EVENT CLASSIFICATION AND SUMMARY
+On 15 August 2026, the KRP-42 administrative sector experienced a severe convective weather event characterized by extreme precipitation rates and high-velocity wind gusts. The atmospheric conditions met the criteria for a Category 5 Convective Storm under the National Severe Weather Scale. This event triggered a rapid hydrological response, resulting in localized flash flooding and municipal drainage system overload.
+2. METEOROLOGICAL OBSERVATIONS
+Primary data was collected via the SYN-MET-08-KRP42 automated observation station and corroborated by regional Doppler radar networks.
+- Timeframe of Peak Activity: 14:30 to 17:45 local standard time.
+- Atmospheric Instability: Convective Available Potential Energy (CAPE) values exceeded 2,800 J/kg, indicating a highly unstable air mass conducive to severe thunderstorm development.
+- Precipitation Metrics: A cumulative total of 84.7 millimeters of rainfall was recorded within a three-hour window. Peak intensity reached 41.3 mm/hour at 15:42, significantly exceeding the regional hourly tolerance threshold of 25 mm/hour.
+- Wind Parameters: Sustained surface winds averaged 19.2 m/s, with maximum gusts recorded at 28.8 m/s originating from the southwest quadrant.
+- Barometric Trends: A rapid pressure fall of 14 hPa was observed between 13:00 and 14:30, preceding the onset of precipitation.
+3. HYDROLOGICAL IMPACT ASSESSMENT
+The extreme precipitation rate overwhelmed the local surface water management infrastructure.
+- Surface Runoff Index: Reached Level 4 (Critical), indicating immediate saturation of permeable surfaces and rapid sheet flow generation.
+- Drainage Capacity: Municipal outfall systems in the SYN-City-08 sector exceeded design capacity by approximately 180%, leading to reverse flow and localized inundation of low-lying urban zones.
+- Water Level Monitoring: Adjacent hydrological gauges recorded a sudden rise of 1.6 meters above the standard base flow within 90 minutes of the storm peak.
+- Warning Status: The NHMI issued a Red Level Flash Flood Warning at 14:15, indicating imminent danger to public safety and infrastructure.
+4. TECHNICAL CONCLUSION
+The meteorological and hydrological data confirm that the event at the specified coordinates was driven by a severe convective storm system producing rainfall intensities and wind velocities consistent with extreme weather classification. The resulting hydrological conditions were sufficient to cause rapid surface water accumulation and drainage failure, creating an environment of significant flood risk. The event parameters indicate a high probability of substantial material impact on exposed structures and infrastructure. All measurements are certified as accurate according to NHMI calibration standards.
+END OF REPORT

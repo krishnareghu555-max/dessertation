@@ -1,0 +1,17 @@
+Invoice No. F260002847
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - Three-Seater Fabric Sofa (Household contents): Replacement item value  ... €3,803.54
+  - Solid Oak Dining Table (Household contents): Material €2,071.24, Labor €581.55, Disposal €329.98  ... €2,982.77
+  - Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Cotton Bedroom Curtains (Household contents): Material €216.91, Labor €92.13, Disposal €40.96  ... €350.00
+  - Professional Flood Restoration Service (Cleaning and drying property expenses): Service: Material €138.78, Labor €448.08, Disposal €220.95  ... €807.81
+
+Subtotal: €8,294.12
+VAT 20%: €1,658.82
+Total: €9,952.94

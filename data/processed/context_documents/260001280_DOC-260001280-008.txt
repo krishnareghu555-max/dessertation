@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-18-LTS-03
+Date of Issue: 2026-08-18
+SUBJECT: VERIFICATION OF SEVERE CONVECTIVE ACTIVITY AND DIRECT LIGHTNING DISCHARGE
+LOCATION: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+1. SYNOPSIS OF ATMOSPHERIC CONDITIONS
+On the evening of August 18, 2026, the region encompassing SYN-City-03 was subjected to a highly unstable convective weather system. Synoptic analysis indicates a rapid influx of warm, moist air masses colliding with a localized cold front, generating a steep lapse rate. This configuration resulted in elevated Convective Available Potential Energy (CAPE) exceeding 3,500 J/kg, creating optimal conditions for severe thunderstorm development and intense electrical activity. The atmospheric instability persisted throughout the evening hours, facilitating the formation of a localized supercell structure.
+2. OBSERVATIONAL DATA AND METRICS
+Data extracted from the nearest automated meteorological station (Station ID: SYN-STN-03-KRP), located within a 5-kilometer radius of the subject coordinates, recorded the following peak parameters during the event window (19:30 – 20:15 Local Time):
+- Wind Velocity: Sustained speeds of 75 km/h with peak gusts reaching 115 km/h (Beaufort Scale 10).
+- Precipitation Intensity: Cumulative rainfall of 45mm recorded within a 20-minute interval, indicating a rate exceeding 100mm/hour.
+- Barometric Pressure: A rapid depression of 4 hPa recorded in the 10 minutes preceding the peak activity.
+3. LIGHTNING NETWORK ANALYSIS
+The NHMI Lightning Detection Network (LDN) logged a high-density cluster of Cloud-to-Ground (CG) discharges centered directly over the subject property coordinates.
+- Strike Classification: Direct Impact.
+- Current Amplitude: The primary discharge registered a peak current of 45 kA, indicative of a high-energy direct strike.
+- Localization: The network triangulation confirms the strike impacted the immediate vicinity of the residence, specifically targeting mature vegetation adjacent to the property boundaries.
+4. IMPACT CORRELATION AND CLASSIFICATION
+The recorded meteorological parameters confirm that the environmental forces were sufficient to cause mechanical failure of mature vegetation. The high-amplitude direct lightning strike served as the primary destabilizing factor for the targeted tree, compounded by the concurrent high-velocity wind gusts. The subsequent hydrological influx was driven by the recorded torrential rainfall intensity.
+Based on the recorded data, this event is classified as a "Severe Thunderstorm with Lightning Hazard" (Category 3 on the NHMI Local Impact Scale). The intensity of the recorded event indicates a high potential for significant material disruption to the immediate environment.
+5. CONCLUSION
+The National Hydrometeorological Institute officially validates that a severe thunderstorm accompanied by a high-energy direct lightning strike occurred at the specified location and time. The atmospheric data is fully consistent with the physical mechanism of a lightning-induced vegetation collapse.
+End of Report.

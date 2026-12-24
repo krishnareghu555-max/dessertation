@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0708-SYN06-LGHT
+REPORT DATE: 2026-07-08
+STATION ID: SYN-06-AUTO-88 / LIGHTNING ARRAY L-99
+SUBJECT LOCATION: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+METEOROLOGICAL ASSESSMENT:
+On 2026-07-08, the NHMI regional monitoring network documented a severe convective weather system affecting the SYN-City-06 administrative sector. The event occurred during the late evening hours and was characterized by extreme atmospheric instability, rapid barometric depression, and intense electrometeorological activity.
+OBSERVED PARAMETERS (20:00–23:00 LOCAL TIME):
+- Precipitation: Cumulative total of 52.4 mm recorded at the primary gauge. Peak intensity reached 28.7 mm/hour between 21:15 and 21:45.
+- Lightning Activity: The national lightning detection array logged 189 cloud-to-ground (CG) discharges within a 5-kilometer radius of the subject coordinates. Peak discharge density exceeded 45 strikes per square kilometer per hour.
+- Wind: Sustained winds averaged 42 km/h, with maximum gusts reaching 94 km/h from the southwest quadrant.
+- Atmospheric Pressure: A rapid pressure fall of 16 hPa was recorded over a 90-minute window, dropping from 1014 hPa to 998 hPa, indicative of a mature supercell structure.
+- Electromagnetic Conditions: High-amplitude transient electromagnetic pulses were detected in close proximity to ground-level infrastructure, consistent with the physical effects of nearby high-energy lightning terminations.
+SEVERITY CLASSIFICATION:
+The observed conditions satisfy the NHMI criteria for a Severe Thunderstorm Warning (Level 3) and a High Lightning Hazard Index. The concentration of cloud-to-ground strikes and the associated electromagnetic field fluctuations indicate a significant potential for induced voltage transients in localized electrical distribution networks.
+HYDROLOGICAL NOTE:
+Ground-level hydrological sensors at the specified coordinates recorded no flash flooding, surface water accumulation, or groundwater table elevation exceeding normal seasonal baselines. The environmental impact was strictly atmospheric and electrometeorological.
+CONCLUSION:
+This report confirms the occurrence of an extreme meteorological event on 2026-07-08 at the specified location. The documented lightning density and electromagnetic conditions provide the necessary technical context for associated infrastructure stress events.
+AUTHORIZED BY:
+Dr. SYN-Officer-01
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Division SYN-06

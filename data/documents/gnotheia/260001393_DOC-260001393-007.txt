@@ -1,0 +1,19 @@
+Invoice No. F260001393
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid oak dining table (180cm x 90cm) (Household contents): Material €2,117.45, Labor €444.22, Disposal €260.50  ... €2,822.17
+  - Dark brown leather Chesterfield sofa (Household contents): Replacement item value  ... €3,797.08
+  - Hand-knotted Persian wool rug (beige and red design) (Household contents): Replacement item value  ... €350.00
+  - Teak solid wood coffee table (Household contents): Material €1,547.89, Labor €481.03, Disposal €98.78  ... €2,127.70
+  - Egyptian cotton King-size bedding set (Household contents): Replacement item value  ... €733.18
+  - Pine wooden wardrobe (double-door) (Household contents): Material €1,714.94, Labor €269.50, Disposal €345.87  ... €2,330.31
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €234.79, Labor €482.02, Disposal €195.07  ... €911.88
+
+Subtotal: €13,072.32
+VAT 20%: €2,614.46
+Total: €15,686.78

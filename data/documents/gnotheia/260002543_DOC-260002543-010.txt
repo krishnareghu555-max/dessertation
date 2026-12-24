@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002543
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * Braided cotton bath mat (Household contents): Replacement item value  --> €79.01
+  * Solid wood kitchen step stool (Household contents): Repair: materials €563.91, labor €147.40, disposal €48.69  --> €760.00
+  * Woven wicker laundry basket (Household contents): Repair: materials €105.65, labor €29.98, disposal €14.37  --> €150.00
+  * Packaged linen tea towels (Household contents): Repair: materials €61.84, labor €13.78, disposal €10.38  --> €86.00
+
+Assessed total: €1,075.01
+VAT 20%: €215.00
+Total assessed: €1,290.01

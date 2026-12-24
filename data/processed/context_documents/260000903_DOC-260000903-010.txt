@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000903
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Solid wooden dining table with six chairs (Household contents): Repair: materials €1,804.98, labor €453.34, disposal €567.41  --> €2,825.73
+  * Wool-woven rectangular area rug (Household contents): Replacement item value  --> €329.00
+  * Fabric-upholstered armchair with wooden legs (Household contents): Repair: materials €1,333.32, labor €466.55, disposal €97.47  --> €1,897.34
+  * Set of ceramic decorative vases (Household contents): Repair: materials €1,759.32, labor €462.09, disposal €169.95  --> €2,391.36
+  * Cotton-thread bed sheet and pillowcase set (Household contents): Replacement item value  --> €172.00
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €462.51, labor €1,064.96, disposal €255.61  --> €1,783.08
+
+Assessed total: €9,398.51
+VAT 20%: €1,879.70
+Total assessed: €11,278.21

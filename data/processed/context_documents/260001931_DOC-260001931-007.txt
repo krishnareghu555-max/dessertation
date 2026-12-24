@@ -1,0 +1,18 @@
+Invoice No. F260001931
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-07-23
+Due Date: 2026-08-06
+
+Items:
+  - Large woven seagrass laundry hamper (Household contents): Material €127.00, Labor €48.46, Disposal €24.54  ... €200.00
+  - Set of three cream-colored cotton terry bath mats (Household contents): Replacement item value  ... €79.12
+  - Solid oak hall bench with storage compartment (Household contents): Material €624.13, Labor €210.76, Disposal €50.56  ... €885.45
+  - Ceramic decorative floor vase with dried floral arrangement (Household contents): Material €275.28, Labor €103.86, Disposal €21.77  ... €400.91
+  - Stack of hardcover family photo albums (Household contents): Material €108.59, Labor €23.10, Disposal €11.06  ... €142.75
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €144.61, Labor €412.99, Disposal €170.82  ... €728.42
+
+Subtotal: €2,436.65
+VAT 20%: €487.33
+Total: €2,923.98

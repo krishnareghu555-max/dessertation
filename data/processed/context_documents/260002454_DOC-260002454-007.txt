@@ -1,0 +1,17 @@
+Invoice No. F260002454
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Heavy wool area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered fabric sofa (Household contents): Replacement item value  ... €3,974.16
+  - Solid wood dining table (Household contents): Material €2,074.55, Labor €628.04, Disposal €215.36  ... €2,917.95
+  - Cotton bedding set (Household contents): Replacement item value  ... €733.77
+  - Ceramic kitchenware collection (Household contents): Replacement item value  ... €1,946.60
+
+Subtotal: €9,922.48
+VAT 20%: €1,984.50
+Total: €11,906.98

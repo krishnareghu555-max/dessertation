@@ -1,0 +1,17 @@
+Invoice No. F260000723
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Upholstered fabric armchair (Household contents): Material €1,534.37, Labor €260.11, Disposal €201.30  ... €1,995.78
+  - Solid wood dining table (Household contents): Material €1,671.93, Labor €261.85, Disposal €121.48  ... €2,055.26
+  - Woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Decorative ceramic floor vase (Household contents): Replacement item value  ... €10,956.04
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €165.31, Labor €421.50, Disposal €198.65  ... €785.46
+
+Subtotal: €16,142.54
+VAT 20%: €3,228.51
+Total: €19,371.05

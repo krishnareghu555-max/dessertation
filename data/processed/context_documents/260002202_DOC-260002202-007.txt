@@ -1,0 +1,17 @@
+Invoice No. F260002202
+Supplier: SYN-Contractor-66679
+Address: 745 SYN-Street-66679, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 78 066678
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Solid pine wall-mounted shelving unit holding hardcover books and cardboard boxes (Household contents): Replacement item value  ... €150.00
+  - Large black polyethylene storage tote containing off-season winter clothing and linens (Household contents): Replacement item value  ... €180.00
+  - Heavy-duty rubber-backed utility rug covering the concrete floor (Household contents): Material €265.67, Labor €52.06, Disposal €32.27  ... €350.00
+  - Stainless steel kitchen utensil organizer containing wooden spoons and l whisks (Household contents): Material €271.35, Labor €54.08, Disposal €24.57  ... €350.00
+  - Upholstered fabric footstool with removable cushion used for guest seating (Household contents): Material €157.19, Labor €63.32, Disposal €29.49  ... €250.00
+
+Subtotal: €1,280.00
+VAT 20%: €256.00
+Total: €1,536.00

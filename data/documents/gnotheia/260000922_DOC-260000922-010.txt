@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000922
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Reinforced concrete foundation wall (north elevation) (House): Repair: materials €2,385.01, labor €6,036.70, disposal €1,078.29  --> €9,500.00
+  * Structural steel beam supporting rear extension (House): Repair: materials €2,131.01, labor €4,291.21, disposal €617.78  --> €7,040.00
+  * Load-bearing masonry chimney stack (House): Repair: materials €1,566.84, labor €4,839.17, disposal €1,093.99  --> €7,500.00
+  * Basement concrete floor slab (House): Repair: materials €4,576.45, labor €5,621.76, disposal €601.79  --> €10,800.00
+  * Interior plaster finish on west basement wall (House): Repair: materials €2,477.71, labor €6,219.39, disposal €802.90  --> €9,500.00
+
+Assessed total: €44,340.00
+VAT 20%: €8,868.00
+Total assessed: €53,208.00

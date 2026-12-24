@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-4
+- Policy ID: PZ-PHI-000000005
+- Claim ID: 260000604
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-05
+- Risk: Burglary
+- Cause of loss: Forced entry through a ground-floor window
+- Loss summary: Damage to Household contents, Lock cylinder replacement expenses
+- Damage description: Forced entry through a ground-floor window
+- Contact address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+- Contact phone: SYN-Phone+884 07 000007
+- Contact IBAN: VLT00 0000 0000 0000 0000 08
+Damaged items
+- Solid oak dining table with six matching chairs (Household contents / Burglary): REPLACEMENT  Estimated cost: €2100
+- Hand-woven wool area rug (Household contents / Burglary): REPLACEMENT  Estimated cost: €300
+- Antique brass floor lamp (Household contents / Burglary): REPLACEMENT  Estimated cost: €650
+- Velvet three-seat armchair (Household contents / Burglary): REPLACEMENT  Estimated cost: €1000
+- Ceramic decorative vase set (Household contents / Burglary): REPLACEMENT  Estimated cost: €7958
+Expense claims
+- Lock cylinder replacement expenses (Lock cylinder replacement expenses / Burglary): Estimated cost: €300
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: front door
+- Mitigation: Secured the entry point used by the intruder; Compiled a list of the missing belongings; Reported the burglary to the police
+Claimant narrative
+On August 3, 2026, intruders forced entry through a ground-floor window at my home, 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country. The incident heavily damaged my solid oak dining table with six matching chairs in the dining room, tore the hand-woven wool area rug at the main entrance, and bent the antique brass floor lamp beside the console. My velvet three-seat armchair in the living room near the corridor was ripped, and a ceramic decorative vase set near the front door was shattered. I am also claiming lock cylinder replacement expenses. I immediately secured the entry, documented damages, and reported the burglary to police.
+Declarations:
+- The damaged household contents are owned by the policyholder or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, changes of property use, or long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved damaged items with photo documentation.

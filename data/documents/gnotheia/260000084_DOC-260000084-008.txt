@@ -1,0 +1,37 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-84
+- Claim ID: 260000084
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-08
+- Risk: Fire
+- Cause of loss: Repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Repeated power outages followed by restart surges damaged the electric boiler regulator and building equipment
+- Contact address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+- Contact phone: SYN-Phone+884 87 000087
+- Contact IBAN: VLT00 0000 0000 0000 0000 88
+Damaged items
+- Solid wood dining table (Household contents / Fire): REPAIR  Estimated cost: €1100
+- Upholstered fabric armchair (Household contents / Fire): REPAIR  Estimated cost: €450
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Fire): REPLACEMENT  Estimated cost: €936
+- Sony PlayStation 5 Digital Edition (Electronic devices / Fire): REPAIR  Estimated cost: €450
+- Apple MacBook Pro 14-inch M3 (Electronic devices / Fire): REPLACEMENT  Estimated cost: €3200
+Incident details
+- Property occupied: True
+- Mitigation: Secured the property against further damage
+Claimant narrative
+Claimant Details
+I, SYN-Given-6 SYN-Family-84, am submitting this claim regarding the loss event at my residence on July 7, 2026, associated with Claim ID 260000084. My contact address is 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country, and my phone number is SYN-Phone+884 87 000087.
+Incident Narrative
+On that Tuesday afternoon, under hot and humid summer conditions, the regional power grid experienced severe instability. We endured repeated power outages followed by violent restart surges. These surges directly damaged the electric boiler regulator and building equipment. The failure of the regulator caused an electrical arc that produced intense radiant heat and thick black smoke, leading to widespread damage to my household contents and electronic devices.
+In the dining area, my solid wood dining table was situated adjacent to the hallway where the boiler is installed. The table surface sustained thermal shock and blistering from the radiant heat, leaving deep scorch marks across the central tabletop. Near the doorway leading to the utility area, my upholstered fabric armchair absorbed the heavy smoke; the seat cushions and backrest are now pervasively stained with dark soot.
+The electrical surges also destroyed my electronics. In the living room, my LG OLED55C1 television suffered catastrophic surge damage; the rear power supply is charred and melted, and the display panel shows permanent burn-through artifacts. In the bedroom, my Sony PlayStation 5 experienced immediate hardware failure; the internal motherboard is scorched, and the chassis shows plastic deformation from overheating. In my home office, my Apple MacBook Pro 14-inch was plugged in during the outage cycle. The voltage spike fried the logic board, rendering the device completely non-functional with visible discoloration near the charging port.
+I have taken immediate mitigating action to secure the property against further damage.
+Declarations
+I confirm the following regarding this claim:
+- The damaged household contents and electronic devices are owned by me or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved the damaged items and provided photo documentation.

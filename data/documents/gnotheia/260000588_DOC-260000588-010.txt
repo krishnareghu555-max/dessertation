@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000588
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Oak-effect laminate flooring (House): Repair: materials €1,928.54, labor €3,540.31, disposal €2,031.15  --> €7,500.00
+  * Ceramic tile flooring (House): Repair: materials €1,699.19, labor €4,246.85, disposal €933.96  --> €6,880.00
+  * Vinyl sheet flooring (House): Repair: materials €2,189.97, labor €4,746.02, disposal €564.01  --> €7,500.00
+  * Engineered wood flooring (House): Repair: materials €2,169.68, labor €4,397.01, disposal €1,273.31  --> €7,840.00
+  * Porcelain tile flooring (House): Repair: materials €2,033.61, labor €3,502.24, disposal €1,964.15  --> €7,500.00
+
+Assessed total: €37,220.00
+VAT 20%: €7,444.00
+Total assessed: €44,664.00

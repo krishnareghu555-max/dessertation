@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000191
+Assessor: SYN-Inspector-6323
+Address: 329 SYN-Street-6323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 22 006322
+Calculation Date: 2026-03-24
+
+Damage assessment:
+  * Aluminum rain gutter section (north elevation) (House): Repair: materials €2,163.37, labor €4,116.49, disposal €1,220.14  --> €7,500.00
+  * Timber fascia boards (northeast corner run) (House): Repair: materials €2,197.75, labor €3,699.74, disposal €1,542.51  --> €7,440.00
+  * Steel gutter support brackets (set of twelve) (House): Replacement item value  --> €6,800.00
+  * Downpipe joint connector (west side) (House): Repair: materials €2,369.11, labor €3,827.48, disposal €1,003.41  --> €7,200.00
+  * Eaves timber framing (localized area behind north gutter) (House): Repair: materials €764.17, labor €1,610.61, disposal €506.61  --> €2,881.39
+  * Roof valley flashing (adjacent to affected gutter line) (House): Repair: materials €1,663.25, labor €4,014.58, disposal €1,087.91  --> €6,765.74
+
+Assessed total: €38,587.13
+VAT 20%: €7,717.43
+Total assessed: €46,304.56

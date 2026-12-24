@@ -1,0 +1,17 @@
+Invoice No. F260001205
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-07-16
+Due Date: 2026-07-30
+
+Items:
+  - Oak parquet flooring panels in living room (House): Material €569.73, Labor €831.47, Disposal €98.80  ... €1,500.00
+  - Plasterboard partition wall separating hallway and study (House): Material €3,209.23, Labor €5,415.56, Disposal €1,375.21  ... €10,000.00
+  - Painted gypsum ceiling finish in master bedroom (House): Material €1,348.84, Labor €2,156.67, Disposal €661.14  ... €4,166.65
+  - Solid pine skirting boards along perimeter of affected rooms (House): Material €103.69, Labor €164.97, Disposal €31.34  ... €300.00
+  - Interior oak door frame surrounding main bathroom entrance (House): Material €387.17, Labor €751.53, Disposal €361.30  ... €1,500.00
+
+Subtotal: €17,466.65
+VAT 20%: €3,493.33
+Total: €20,959.98

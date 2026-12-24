@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000416
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * Grey Velvet Accent Chair (Household contents): Repair: materials €569.79, labor €180.39, disposal €83.06  --> €833.24
+  * Solid Oak Coffee Table (Household contents): Repair: materials €878.54, labor €357.17, disposal €225.25  --> €1,460.96
+  * Cotton Throw Blanket Set (Household contents): Replacement item value  --> €346.50
+  * Wool Area Rug (Household contents): Repair: materials €211.36, labor €59.10, disposal €37.54  --> €308.00
+  * Brown Leather Ottoman (Household contents): Repair: materials €322.79, labor €65.96, disposal €62.03  --> €450.78
+
+Assessed total: €3,399.48
+VAT 20%: €679.90
+Total assessed: €4,079.38

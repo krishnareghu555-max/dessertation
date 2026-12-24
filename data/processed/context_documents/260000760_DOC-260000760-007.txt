@@ -1,0 +1,17 @@
+Invoice No. F260000760
+Supplier: SYN-Contractor-2786
+Address: 788 SYN-Street-2786, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 002785
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Red clay roofing tiles (House): Replacement item value  ... €8,000.00
+  - Painted softwood fascia board (House): Material €1,927.05, Labor €4,244.80, Disposal €1,828.15  ... €8,000.00
+  - Galvanized steel downspout (House): Replacement item value  ... €8,000.00
+  - Rendered exterior plaster finish (House): Material €2,180.28, Labor €4,530.04, Disposal €1,289.68  ... €8,000.00
+  - Timber-framed casement window (House): Material €467.30, Labor €1,306.85, Disposal €225.85  ... €2,000.00
+
+Subtotal: €34,000.00
+VAT 20%: €6,800.00
+Total: €40,800.00

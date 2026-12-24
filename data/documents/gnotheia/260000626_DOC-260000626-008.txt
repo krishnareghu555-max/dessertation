@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-26
+- Claim ID: 260000626
+- Date of loss: 2026-08-02
+- Date reported: 2026-08-27
+- Risk: Groundwater
+- Cause of loss: Old property with no damp-proofing affected by rising groundwater
+- Loss summary: Damage to House
+- Damage description: Old property with no damp-proofing affected by rising groundwater
+- Contact address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+- Contact phone: SYN-Phone+884 29 000029
+- Contact IBAN: VLT00 0000 0000 0000 0000 30
+Damaged items
+- Basement reinforced concrete floor slab (House / Groundwater): REPAIR  Estimated cost: €9500
+- External load-bearing brickwork wall (ground floor) (House / Groundwater): REPAIR  Estimated cost: €6500
+- Interior lime plaster lining (hallway walls) (House / Groundwater): REPLACEMENT  Estimated cost: €6000
+- Softwood floor joists (rear ground floor) (House / Groundwater): REPAIR  Estimated cost: €9000
+- Fixed ceramic tile flooring (kitchen) (House / Groundwater): REPAIR  Estimated cost: €1400
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+I am reporting damage to my residence at 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country. On August 2, 2026, my old property with no damp-proofing was affected by rising groundwater. This caused structural damage: the basement concrete floor slab is heavily spalled, external ground-floor brickwork shows salt erosion, hallway lime plaster is destroyed, rear softwood joists are warped, and kitchen tiles are lifting. I immediately moved belongings, removed standing water, and aired the rooms.
+Declarations: I own the building and use it residentially. There has been no material increase in risk. Immediate mitigating action was taken. I allow inspection and have preserved damaged items.

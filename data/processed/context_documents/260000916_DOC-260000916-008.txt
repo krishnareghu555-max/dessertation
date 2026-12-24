@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL ATMOSPHERIC EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0713-09-KRP29
+DATE OF ISSUE: 2026-07-13
+REPORTING STATION: SYN-MET-09-KRP (Automated Synoptic Node)
+COORDINATES: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm System
+SEVERITY INDEX: Category 3 (High Impact)
+OBSERVATION WINDOW: Late Afternoon (14:00–18:00 Local Time)
+METEOROLOGICAL OBSERVATIONS:
+During the designated observation window, the reporting station recorded parameters consistent with a high-intensity severe convective storm. The synoptic environment was characterized by significant atmospheric instability, with a convective available potential energy (CAPE) index exceeding 2,800 J/kg.
+Precipitation Analysis:
+Total accumulated precipitation: 48.6 mm over a 95-minute duration.
+Peak intensity: 21.4 mm/hr recorded at 15:38 LT.
+Precipitation type: High-density liquid hydrometeors consistent with torrential downpour classification.
+Wind and Pressure Data:
+Maximum sustained wind speed: 62 km/h from 245° (WSW).
+Peak gust velocity: 88 km/h at 15:42 LT.
+Atmospheric pressure: Rapid barometric fall observed, dropping from 1012 hPa to 996 hPa within 40 minutes, indicating strong convective uplift and low-pressure core formation.
+Electrical Activity:
+Lightning detection network registered 156 cloud-to-ground strikes within a 5-kilometer radius of the reporting coordinates. Electromagnetic field intensity measurements indicate high-probability near-field strike exposure.
+HYDROLOGICAL AND ATMOSPHERIC IMPACT ASSESSMENT:
+The combination of torrential precipitation rates and high-velocity wind gusts generated significant kinetic energy transfer to the ground and surrounding structures. Wind-driven rain vectors were oriented perpendicular to prevailing building facades, creating pressure differentials capable of forcing atmospheric moisture through vertical apertures and ventilation shafts.
+Local hydrological saturation reached maximum capacity, resulting in rapid surface runoff and reduced infiltration rates. Atmospheric conditions during this event exceeded standard thresholds for severe weather classification. The observed meteorological forcing factors are technically consistent with high-intensity atmospheric precipitation events capable of inducing secondary structural ingress and electrical anomalies via wind-driven moisture penetration.
+CONCLUSION:
+The National Hydrometeorological Institute confirms the occurrence of a severe convective thunderstorm system over the specified coordinates on 2026-07-13. All recorded parameters align with official severe weather criteria. This report serves as a technical verification of atmospheric conditions only.
+AUTHORIZED BY:
+Dr. M. V. Horváth
+Chief Meteorologist, Regional Division KRP-29
+National Hydrometeorological Institute (NHMI)

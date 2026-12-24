@@ -1,0 +1,13 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL ASSESSMENT REPORT
+Station ID: NHMI-SYN05-AUTO-01
+Observation Period: 2026-08-29, 13:45–15:30 Local Time
+Location: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Recorded Parameters:
+- Maximum Sustained Wind: 42 km/h (NW sector)
+- Peak Gust Velocity: 76 km/h
+- Total Precipitation: 24.8 mm (intensity peak: 18 mm/hr)
+- Ambient Temperature: 27.1°C
+- Barometric Pressure: 1007 hPa (rapid decline of 4 hPa noted)
+Severity Classification: Level 2 – Severe Convective Activity.
+Meteorological Summary: Automated station data confirms active localized thunderstorm cells with strong gust fronts and intense short-duration rainfall. Atmospheric instability indices (CAPE > 1,200 J/kg) exceeded regional thresholds during the observation window. Recorded wind shear and pressure gradients are consistent with severe convective weather patterns for the specified coordinates and timestamp. This report serves as a technical verification of ambient meteorological conditions only.

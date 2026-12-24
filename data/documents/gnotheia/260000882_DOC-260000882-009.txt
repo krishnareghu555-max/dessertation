@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000882
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,101.69, labor €244.54, disposal €341.58  --> €1,687.81
+  * Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1BPUA 55-inch OLED television (Electronic devices): Repair: materials €1,607.39, labor €188.70, disposal €118.46  --> €1,914.55
+  * Apple iPad Pro 12.9-inch (6th gen) (Electronic devices): Replacement item value  --> €1,157.62
+  * Sony WH-1000XM5 wireless headphones (Electronic devices): Replacement item value  --> €250.00
+  * Miele Complete C3 Cat&Dog Vacuum (Electronic devices): Replacement item value  --> €708.30
+
+Assessed total: €7,473.14
+VAT 20%: €1,494.63
+Total assessed: €8,967.77

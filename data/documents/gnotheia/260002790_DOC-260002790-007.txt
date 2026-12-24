@@ -1,0 +1,16 @@
+Invoice No. F260002790
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Solid timber basement window frame (Flat): Replacement item value  ... €1,200.00
+  - Reinforced steel interior security door panel (Flat): Replacement item value  ... €1,500.00
+  - Load-bearing gypsum plaster wall section (Flat): Replacement item value  ... €6,000.00
+  - Hardwood flooring threshold strip (Flat): Replacement item value  ... €2,263.22
+
+Subtotal: €10,963.22
+VAT 20%: €2,192.64
+Total: €13,155.86

@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-03-LTN-101
+ISSUE DATE: 2026-08-03
+SUBJECT: Technical Assessment of Severe Convective Storm System
+REPORTING COORDINATES: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+PRIMARY OBSERVATION STATION: SYN-MET-01-KRP03 (Synthetic Regional Network Node)
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical record issued by the National Hydrometeorological Institute regarding the severe convective weather event that impacted the designated geographic coordinates on 2026-08-03. The analysis is derived exclusively from atmospheric observation networks, lightning mapping arrays, Doppler radar reflectivity models, and automated surface observing systems (ASOS) under the jurisdiction of the NHMI. This report provides quantitative meteorological and hydrological data relevant to the temporal window of the reported incident and serves as the definitive technical record of the atmospheric conditions.
+2. ATMOSPHERIC CONDITIONS AND THERMODYNAMIC PROFILE
+Between 13:00 and 16:30 local time on 2026-08-03, the region experienced a rapid development of deep convective instability. Upper-level trough dynamics combined with elevated surface moisture flux created a highly unstable atmospheric column. At 14:15 local time, the Convective Available Potential Energy (CAPE) index at the reporting station exceeded 3,200 J/kg, indicating a high probability of severe storm development. Vertical wind shear increased to 45 knots between the surface and 6 kilometers altitude, facilitating the organization of supercellular structures capable of producing intense electrical discharges and damaging wind gusts.
+3. QUANTITATIVE MEASUREMENT DATA
+The following meteorological parameters were recorded at the primary observation node (SYN-MET-01-KRP03) during the peak intensity phase of the storm system:
+- Peak Wind Gust Velocity: 94.5 km/h (measured at 10 meters elevation)
+- Sustained Wind Speed: 58 km/h
+- Total Precipitation Accumulation (60-minute interval): 47.2 mm
+- Maximum Precipitation Intensity: 28.4 mm per hour
+- Barometric Pressure Drop: 12.3 hPa over a 45-minute period
+- Ambient Temperature Range: 28.4°C pre-storm to 21.1°C post-storm
+- Relative Humidity: Increased from 42% to 96%
+4. LIGHTNING MAPPING AND ELECTRICAL DISCHARGE ANALYSIS
+The NHMI Lightning Detection Network (LIDAR-Net) monitored continuous intra-cloud (IC) and cloud-to-ground (CG) discharge activity throughout the event. Between 15:30 and 16:15 local time, a total of 1,184 CG strikes were detected within a 10-kilometer radius of the reporting coordinates.
+At 15:52:14 local time, the network recorded a high-amplitude positive cloud-to-ground (+CG) discharge event. Technical telemetry indicates a peak current amplitude exceeding 125 kiloamperes. The triangulation algorithm placed the discharge epicenter within a 35-meter radius of the subject coordinates. While the atmospheric data confirms the occurrence of a high-energy electrical discharge in immediate proximity to the location, the precise physical interaction vector—specifically whether the energy dissipation occurred via direct structural contact, conductive surge propagation through utility infrastructure, or electromagnetic induction—requires specialized forensic engineering analysis. Meteorological instrumentation records the atmospheric discharge event but does not delineate the subsequent mechanical or thermal pathways of energy transfer to interior assets.
+5. RADAR AND HYDROLOGICAL ASSESSMENT
+C-band Doppler radar imagery confirmed a high-reflectivity core (exceeding 55 dBZ) passing directly over the reporting sector. The hydrometeorological profile indicates intense convective rainfall with localized microburst characteristics. Surface runoff modeling suggests rapid saturation of impervious urban surfaces, though no fluvial flooding or groundwater inundation was detected by regional hydrological sensors.
+6. SEVERITY CLASSIFICATION
+Based on the aggregated meteorological parameters, this event is classified under the NHMI Severe Weather Index (NSWI) as Level 4: Severe. Classification criteria met include:
+- Cloud-to-ground lightning density exceeding 500 strikes per 10 km² per hour.
+- Sustained wind gusts exceeding 80 km/h.
+- Precipitation rates exceeding 25 mm per hour.
+- Detection of high-amplitude (+CG) electrical discharge within the immediate vicinity.
+7. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute confirms that the atmospheric conditions present at the specified coordinates on 2026-08-03 between 15:45 and 16:15 local time were consistent with a severe convective storm system characterized by extreme electrical activity and high-velocity wind gusts. The recorded high-amplitude lightning discharge represents a significant meteorological hazard event. This report serves as the definitive technical record of the weather parameters and atmospheric phenomena associated with the reported timeframe and location.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Official-Name
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)

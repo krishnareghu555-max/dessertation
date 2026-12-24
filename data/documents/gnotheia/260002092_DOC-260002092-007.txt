@@ -1,0 +1,17 @@
+Invoice No. F260002092
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Beige woven seagrass area rug (Household contents): Material €236.58, Labor €89.47, Disposal €23.95  ... €350.00
+  - Light grey linen-upholstered armchair (Household contents): Material €719.59, Labor €222.68, Disposal €58.49  ... €1,000.76
+  - Solid oak wooden side table (Household contents): Material €233.48, Labor €80.63, Disposal €33.70  ... €347.81
+  - Heavy cream-colored wool throw blanket (Household contents): Material €213.92, Labor €76.29, Disposal €59.79  ... €350.00
+  - Hand-painted ceramic decorative vase (Household contents): Replacement item value  ... €13,409.21
+
+Subtotal: €15,457.78
+VAT 20%: €3,091.56
+Total: €18,549.34

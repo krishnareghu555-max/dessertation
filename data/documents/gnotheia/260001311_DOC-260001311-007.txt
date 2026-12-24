@@ -1,0 +1,17 @@
+Invoice No. F260001311
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Three-Seater Uplifted Fabric Sofa (Household contents): Material €2,589.27, Labor €783.98, Disposal €549.61  ... €3,922.86
+  - Solid Wood Dining Table with Chairs (Household contents): Material €722.29, Labor €297.28, Disposal €155.51  ... €1,175.08
+  - Woven Cotton Hallway Runner (Household contents): Replacement item value  ... €1,936.48
+  - Velvet Accent Armchair (Household contents): Material €1,566.98, Labor €269.25, Disposal €120.57  ... €1,956.80
+  - Open-Shelving Storage Cabinet (Household contents): Material €371.44, Labor €123.85, Disposal €96.52  ... €591.81
+
+Subtotal: €9,583.03
+VAT 20%: €1,916.61
+Total: €11,499.64

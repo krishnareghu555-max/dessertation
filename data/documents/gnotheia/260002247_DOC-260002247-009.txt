@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-47
+- Claim ID: 260002247
+- Date of loss: 2026-07-16
+- Date reported: 2026-07-17
+- Risk: Overvoltage
+- Cause of loss: Power surge from nearby lightning destroyed household appliances with electronic components
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Power surge from nearby lightning destroyed household appliances with electronic components
+- Contact address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+- Contact phone: SYN-Phone+884 50 000050
+- Contact IBAN: VLT00 0000 0000 0000 0000 51
+Damaged items
+- LG OLED55C1 55-inch OLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1000
+- Dell XPS 15 (Model 9530) Notebook Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- Denon AVR-X2800H 7.2ch AV Receiver wiring (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- Netgear Nighthawk RAXE300 Wi-Fi 6E Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-21 SYN-Family-47, and I am writing to formally report a significant loss that occurred at my primary residence located at 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country. I am submitting this claim under reference number 260002247. Please note that I currently do not have access to my policy documents and cannot locate my policy number, so I am proceeding with this submission without it. The incident took place on Thursday, July 16, 2026, during the late afternoon hours while the property was fully occupied. At that time, we were experiencing typical hot and humid summer conditions that rapidly deteriorated into a severe, localized thunderstorm characterized by frequent intense lightning strikes. A direct cloud-to-ground lightning strike occurred approximately fifty meters from our home, producing a loud crack and an immediate power fluctuation that induced a massive voltage spike through the local utility grid and into our internal wiring. This event resulted in a power surge from nearby lightning that destroyed household appliances with electronic components throughout the residence.
+The transient overvoltage wave instantly compromised several high-value electronic devices across different rooms. In the living room entertainment center, my LG OLED55C1 55-inch OLED Smart Television was completely surge-damaged and destroyed; the main logic board and HDMI input modules suffered total thermal destruction, leaving the display permanently black with visible scorch marks around the rear panel vents. Also located in the living room media cabinet, my Denon AVR-X2800H 7.2-channel AV Receiver was destroyed when its AC adapter and internal power regulation circuitry melted from the excessive amperage surge. In the master bedroom, my Samsung Galaxy S24 Ultra smartphone was found charging on the bedside table when it short-circuited and was destroyed due to the backfeed current damaging its internal power management IC. Over in the home study, my Dell XPS 15 notebook computer on the desk was burnt-out and heavily damaged, with its motherboard and USB-C charging ports destroyed by the overvoltage traveling through the wall outlet. Additionally, the Netgear Nighthawk RAXE300 Wi-Fi 6E router mounted on the hallway shelf was completely fried, eliminating wireless connectivity throughout the premises. Beyond these specific electronic devices, various household contents also suffered moderate overvoltage damage, particularly affecting control boards on connected appliances.
+Immediately upon realizing the electrical failure, I took immediate mitigating action by disconnecting all affected equipment from the power supply to prevent any secondary damage or fire hazard. I carefully moved the damaged units to a dry, secure area to preserve them. To establish the precise cause, I arranged for a licensed residential electrician to inspect our distribution board and electrical outlets. The professional assessment confirmed that an external lightning-induced overvoltage was the sole cause of the electrical failures, ruling out any internal wiring faults or equipment malfunctions. The structural integrity of the building remains completely unaffected, with all damage strictly limited to the electronic devices and household contents described.
+I hereby confirm that all damaged household contents and electronic devices are owned by me or permanent members of my household, and this insured location is used exclusively for private residential purposes. I declare that there have been no material increases in risk, no changes to the property use, and no periods of long-term unoccupancy prior to this event. I affirm that none of the damaged items involve software, stored data, drones, or electric personal mobility devices, and this claim does not seek indemnification for financial loss or building structure damage. I fully allow for an inspection of the premises and have preserved all damaged items, ensuring they remain available alongside the photo documentation I have already prepared. For any further communication regarding this claim, please reach me at SYN-Phone+884 50 000050, and any applicable settlement should be directed to my account ending in IBAN VLT00 0000 0000 0000 0000 51.

@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0807-LTN-KRP
+Date of Issue: 2026-08-07
+Reporting Authority: Lightning & Convective Systems Division
+SUBJECT LOCATION:
+71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+EXECUTIVE SUMMARY:
+This document certifies the atmospheric conditions and lightning activity recorded on 2026-08-07 in the immediate vicinity of the subject coordinates. Data is derived from the NHMI regional monitoring network and calibrated automated weather stations (AWS). The observed parameters confirm a severe convective storm event characterized by intense cloud-to-ground (CG) lightning discharge, consistent with the generation of high-magnitude electrical transients in local infrastructure.
+OBSERVATION DATA (13:00 – 17:30 CET):
+Primary Monitoring Node: SYN-AWS-KRP01-07 (Sector KRP-93)
+Lightning Detection Array: SYN-LN-GRID-04
+Meteorological Measurements:
+- Wind Speed: Sustained 48 km/h (SW); Peak Gusts 85 km/h at 15:45 CET
+- Precipitation: Cumulative 31.2 mm; Peak Intensity 14.5 mm/10min
+- Atmospheric Pressure: Rapid fall from 1014 hPa to 996 hPa (Convective Instability Index: HIGH)
+- Visibility: Reduced to <200m during peak convective core passage
+Lightning Activity Metrics:
+- Total CG Strikes (5km radius): 162 events
+- Strike Density: 28 strikes/km²/min (Peak window: 15:40–15:55 CET)
+- Proximity: Closest CG strike recorded at 0.35 km NE of subject coordinates
+- Peak Return Stroke Current (Estimated via Magnetic Induction): 48 kA
+- Step Voltage Potential: Critical (>1000V/m²)
+EVENT CLASSIFICATION:
+- Storm Type: Mature Supercell / Severe Thunderstorm (Class IV)
+- Lightning Risk Level: CRITICAL (LRI-5)
+- Electrical Surge Potential: EXTREME
+- Classification Criteria: High-energy CG strikes within 500m, combined with rapid barometric collapse and high current amplitude, exceed standard residential grounding and surge protection thresholds.
+METEOROLOGICAL IMPACT ASSESSMENT:
+The recorded atmospheric instability and lightning parameters indicate a high-intensity electromagnetic environment. A 48 kA equivalent discharge within 350 meters generates a transient electromagnetic field capable of inducing severe overvoltage surges in low-voltage distribution networks, metallic conduits, and connected electronic loads. This phenomenon occurs independently of direct physical contact. The rapid voltage transients associated with such strike proximity are technically consistent with catastrophic failure of sensitive electrical components and distribution panels. The NHMI confirms these conditions represent an extreme weather hazard exceeding standard design tolerances for residential electrical systems.
+CERTIFICATION:
+The National Hydrometeorological Institute verifies that the atmospheric conditions on 2026-08-07 at the specified location meet the technical criteria for a severe lightning-induced overvoltage event. This report serves as the official meteorological record for the described environmental parameters.
+Authorized Signature:
+Dr. M. Novák
+Senior Meteorologist
+National Hydrometeorological Institute

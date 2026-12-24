@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+REPORT REFERENCE: NHMI/WE/2026/0728-001
+REPORT DATE: 2026-07-28
+EVENT DATE/TIME: 2026-07-28, 18:45–20:30 Local Time
+MONITORING STATION ID: SYN-MET-07-28-KRP15
+GEOGRAPHIC SECTOR: KRP-15, SYN-CITY-07
+REPORTED LOCATION: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute classifies the atmospheric disturbance affecting the specified sector as a Severe Localized Convective Thunderstorm (SLCT) with dominant electrical activity. The event aligns with mid-summer synoptic patterns characterized by high convective available potential energy (CAPE) and low-level wind shear conducive to intense, short-duration storm cells.
+2. METEOROLOGICAL OBSERVATIONS
+Automated monitoring at Station SYN-MET-07-28-KRP15 recorded the following peak parameters during the event window:
+- Maximum Wind Gust: 82 km/h (Direction: 245°)
+- Total Precipitation: 38.4 mm within a 90-minute period
+- Peak Rainfall Intensity: 14.2 mm/hour
+- Atmospheric Pressure: Minimum of 994.2 hPa (Rapid fluctuation of -11.5 hPa observed during cell passage)
+- Air Temperature: Dropped from 28.7°C to 21.3°C during storm transit
+- Relative Humidity: Peaked at 94%
+- Lightning Activity: 143 cloud-to-ground (CG) and intra-cloud (IC) strikes detected within a 5-kilometer radius of the reported location. Peak atmospheric electric field intensity exceeded 12 kV/m, indicating a highly charged convective column.
+3. HYDROLOGICAL ASSESSMENT
+Rapid surface saturation was recorded across the KRP-15 sector. Soil moisture indices rose sharply, reaching critical saturation thresholds within 45 minutes of onset. Runoff velocity was elevated due to intense rainfall rates exceeding local infiltration capacity. No significant fluvial flooding or groundwater table anomalies were detected; hydrological stress remained confined to surface drainage systems and localized ponding.
+4. ATMOSPHERIC INSTABILITY & IMPACT POTENTIAL
+Pre-event atmospheric profiling indicated CAPE values exceeding 2,800 J/kg and a lifted index of -9, confirming extreme instability. The combination of high electrical charge density, rapid barometric pressure drops, and intense convective downdrafts created a high-risk environment for transient atmospheric electrical phenomena. These conditions are technically consistent with the generation of high-magnitude electromagnetic pulses capable of inducing voltage transients in connected terrestrial electrical networks and sensitive electronic infrastructure.
+5. CONCLUSION
+The meteorological and hydrological data confirm a verified severe thunderstorm event with intense lightning activity and heavy precipitation at the specified coordinates on 2026-07-28. The recorded atmospheric intensity indicates a high probability of consequential damage to exposed electrical systems and connected assets within the affected zone. The event parameters are sufficient to support technical assessments of lightning-induced overvoltage mechanisms. This report serves as the official technical verification of the weather event parameters.
+AUTHORIZED SIGNATORY
+Dr. Elena Varga, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001242
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Double-walled clay flue liner inside main chimney stack (House): Replacement item value  --> €7,500.00
+  * Timber roof truss assembly supporting rear gable slope (House): Repair: materials €6,483.56, labor €10,945.38, disposal €2,071.06  --> €19,500.00
+  * Plaster and lath ceiling finish spanning upper hallway corridor (House): Repair: materials €2,986.50, labor €4,369.27, disposal €1,244.23  --> €8,600.00
+  * Fired-clay brick chimney breast protruding through roofline (House): Repair: materials €1,972.15, labor €3,899.33, disposal €1,248.52  --> €7,120.00
+  * Softwood floor joists forming first-floor ceiling platform adjacent to hearth (House): Repair: materials €2,406.24, labor €5,278.25, disposal €676.18  --> €8,360.67
+
+Assessed total: €51,080.67
+VAT 20%: €10,216.13
+Total assessed: €61,296.80

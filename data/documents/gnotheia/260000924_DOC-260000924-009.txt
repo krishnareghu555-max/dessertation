@@ -1,0 +1,45 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL REPORT
+Reference No: NHMI-2026-08-10-SYN07
+Date of Issue: 2026-08-10
+Reporting Authority: Department of Atmospheric Analysis
+SUBJECT: Verification of Atmospheric Conditions and Precipitation Event
+1. LOCATION AND SCOPE
+This report provides a technical assessment of the meteorological conditions prevailing at the specified coordinates on the date of the reported incident. The analysis is restricted to atmospheric and hydrological data relevant to the subject property.
+Location of Interest: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Reporting Station: SYN-MET-07-01 (Primary Reference; Proximity < 2.5 km)
+Event Period: Late Afternoon (Approx. 15:00 – 18:00 Local Time)
+2. EXECUTIVE SUMMARY
+Based on data collected from the primary monitoring station and corroborated by regional radar imagery, a severe convective weather system impacted the specified coordinates on 2026-08-10. The recorded parameters confirm the occurrence of intense atmospheric precipitation, high humidity, and significant wind activity. These conditions are consistent with mechanisms capable of inducing moisture ingress into residential structures. The severity of the recorded parameters indicates a high probability of material stress and potential structural moisture ingress, necessitating assessment of affected components.
+3. METEOROLOGICAL MEASUREMENTS
+The following data points were recorded by Station SYN-MET-07-01 during the critical timeframe of the event:
+- Maximum Air Temperature: 28.4°C
+- Cumulative Precipitation (Event Duration): 48.2 mm
+- Peak Precipitation Intensity: 22.5 mm/hour
+- Average Relative Humidity: 92%
+- Maximum Wind Gust: 68 km/h
+- Atmospheric Pressure Drop: 4 hPa (rapid fall preceding storm onset)
+- Visibility: Reduced to < 500 meters during peak intensity
+4. SYNOPTIC AND MICRO-METEOROLOGICAL ANALYSIS
+On the date in question, the region experienced a localized convective instability event driven by high surface temperatures and significant atmospheric moisture content. The thermal contrast between the heated ground surface and the cooler upper atmosphere generated strong updrafts, resulting in the rapid development of cumulonimbus clouds.
+The precipitation observed was of a convective nature, characterized by high intensity over a relatively short duration. This type of rainfall exerts significant hydrostatic pressure on vertical and horizontal building envelopes. The combination of high wind speeds and heavy rainfall resulted in wind-driven rain, a condition where precipitation is forced laterally against external surfaces rather than falling vertically. This dynamic increases the likelihood of water bypassing standard weather-resistant barriers on the exterior of the Flat.
+5. HYDROLOGICAL IMPACT ASSESSMENT
+The hydrological data indicates that the volume of precipitation exceeded the typical absorption and drainage capacity of the immediate environment. The rapid accumulation of water on external surfaces, combined with the high humidity levels, created a saturated environment around the building envelope.
+The recorded conditions are consistent with the following physical mechanisms:
+- Surface Saturation: Rapid wetting of external building materials.
+- Hydrostatic Pressure: Force exerted by wind-driven rain against the building envelope.
+- Capillary Action: Potential for water migration through microscopic defects in the building envelope under high-pressure conditions.
+The data confirms that the source of the moisture was atmospheric precipitation falling from above. There is no evidence in the meteorological record to suggest the presence of rising groundwater, subsurface waterlogging, or inundation from below at the time of the event.
+6. SEVERITY CLASSIFICATION
+Based on the National Hydrometeorological Scale for Convective Events:
+- Event Type: Severe Summer Thunderstorm
+- Severity Level: High
+- Risk Classification: Significant Potential for Atmospheric Moisture Ingress
+7. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-08-10, at the location of 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country, a severe convective storm occurred. The event was characterized by intense rainfall (48.2 mm cumulative), high humidity, and wind gusts reaching 68 km/h.
+The recorded meteorological parameters are sufficient to explain the potential for water ingress through the external envelope of the Flat. The conditions described are consistent with the physical mechanisms required for atmospheric precipitation to penetrate building barriers under high-pressure scenarios.
+END OF REPORT
+Authorized Signature:
+Dr. SYN-Name-07
+Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

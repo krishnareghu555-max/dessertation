@@ -1,0 +1,16 @@
+Invoice No. F260001463
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-02-18
+Due Date: 2026-03-04
+
+Items:
+  - Fixed double-glazed polycarbonate skylight unit (House): Replacement item value  ... €8,000.00
+  - Load-bearing softwood roof truss assembly (House): Material €7,863.64, Labor €10,649.07, Disposal €1,487.29  ... €20,000.00
+  - High-density rockwool thermal insulation batts (House): Replacement item value  ... €3,500.00
+  - Seamed aluminum external rain gutter section (House): Material €2,120.47, Labor €4,605.96, Disposal €1,273.57  ... €8,000.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

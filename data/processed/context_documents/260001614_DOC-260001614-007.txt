@@ -1,0 +1,17 @@
+Invoice No. F260001614
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Three-seat beige linen sofa (Household contents): Material €2,182.82, Labor €454.15, Disposal €507.71  ... €3,144.68
+  - Set of four solid oak dining chairs (Household contents): Replacement item value  ... €797.43
+  - Cream-colored wool hallway runner rug (Household contents): Material €230.56, Labor €84.49, Disposal €34.95  ... €350.00
+  - Amber-tinted glass decorative floor vase (Household contents): Replacement item value  ... €100.00
+  - Brown leather reclining armchair (Household contents): Material €1,308.35, Labor €492.60, Disposal €86.15  ... €1,887.10
+
+Subtotal: €6,279.21
+VAT 20%: €1,255.84
+Total: €7,535.05

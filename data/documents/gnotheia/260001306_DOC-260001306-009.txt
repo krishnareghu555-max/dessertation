@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001306
+Assessor: SYN-Inspector-88867
+Address: 955 SYN-Street-88867, SYN-City-07, KRP-65 01, SYN-Country
+Property Address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+Phone: SYN-Phone+884 66 088866
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Terracotta Pantile Roof Section (House): Repair: materials €5,757.83, labor €13,337.55, disposal €704.62  --> €19,800.00
+  * Concrete Ridge Cap Assembly (House): Replacement item value  --> €7,760.00
+  * Copper Valley Flashed Channel (House): Repair: materials €1,658.55, labor €4,559.58, disposal €1,301.87  --> €7,520.00
+  * Perforated Aluminum Soffit Panel (House): Repair: materials €438.85, labor €752.07, disposal €84.08  --> €1,275.00
+  * Cast Iron Rainwater Downpipe (House): Repair: materials €1,709.21, labor €3,916.77, disposal €1,414.02  --> €7,040.00
+
+Assessed total: €43,395.00
+VAT 20%: €8,679.00
+Total assessed: €52,074.00

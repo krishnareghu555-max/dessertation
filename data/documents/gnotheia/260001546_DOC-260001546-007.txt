@@ -1,0 +1,17 @@
+Invoice No. F260001546
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Hand-woven wool area rug measuring three meters by four meters (Household contents): Replacement item value  ... €622.38
+  - Solid oak rectangular dining table seating six persons (Household contents): Replacement item value  ... €2,850.20
+  - Set of twenty-four pieces of polished stainless steel cutlery (Household contents): Replacement item value  ... €566.36
+  - Heavyweight cotton quilt cover set with matching pillow shams (Household contents): Replacement item value  ... €200.00
+  - Large glazed ceramic display vase with hand-painted botanical motifs (Household contents): Replacement item value  ... €12,825.23
+
+Subtotal: €17,064.17
+VAT 20%: €3,412.83
+Total: €20,477.00

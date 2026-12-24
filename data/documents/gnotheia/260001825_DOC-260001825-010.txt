@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001825
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Reinforced concrete load-bearing foundation wall segment (House): Repair: materials €2,071.99, labor €5,017.31, disposal €2,410.70  --> €9,500.00
+  * Exterior basement waterproofing membrane layer (House): Replacement item value  --> €7,680.00
+  * Internal rendered masonry surface on lower-ground level (House): Repair: materials €2,395.54, labor €4,258.40, disposal €626.06  --> €7,280.00
+  * Perimeter French drain discharge pipe assembly (House): Repair: materials €117.08, labor €184.24, disposal €48.68  --> €350.00
+  * Structural floor slab edge beam nforcement cage (House): Repair: materials €2,681.67, labor €3,449.64, disposal €845.21  --> €6,976.52
+
+Assessed total: €31,786.52
+VAT 20%: €6,357.30
+Total assessed: €38,143.82

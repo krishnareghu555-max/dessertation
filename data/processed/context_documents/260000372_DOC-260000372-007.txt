@@ -1,0 +1,18 @@
+Invoice No. F260000372
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Three-seater linen-upholstered sofa in oatmeal color (Household contents): Replacement item value  ... €3,626.84
+  - Hand-woven wool area rug measuring two hundred by three hundred centimeters in navy blue pattern (Household contents): Material €1,602.29, Labor €515.39, Disposal €351.06  ... €2,468.74
+  - Solid oak dining table with eight matching chairs (Household contents): Material €640.15, Labor €208.03, Disposal €73.29  ... €921.47
+  - Set of twelve hand-painted ceramic dinner plates with floral motifs (Household contents): Material €154.35, Labor €24.62, Disposal €10.37  ... €189.34
+  - Large wicker storage trunk filled with seasonal blankets (Household contents): Replacement item value  ... €350.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €530.41, Labor €589.86, Disposal €156.31  ... €1,276.58
+
+Subtotal: €8,832.97
+VAT 20%: €1,766.59
+Total: €10,599.56

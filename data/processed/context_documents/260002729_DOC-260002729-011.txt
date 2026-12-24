@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002729
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Primary Electrical Distribution Panel (House): Replacement item value  --> €1,400.00
+  * Fixed Copper Conduit Wiring Run (House): Repair: materials €203.48, labor €467.91, disposal €32.61  --> €704.00
+  * Surface-Mounted Double Socket Outlet (House): Repair: materials €41.21, labor €47.27, disposal €8.52  --> €97.00
+  * Hardwired Intercom System Junction Box (House): Repair: materials €2,293.93, labor €4,527.61, disposal €678.46  --> €7,500.00
+  * External Security Lighting Control Unit (House): Replacement item value  --> €7,500.00
+
+Assessed total: €17,201.00
+VAT 20%: €3,440.20
+Total assessed: €20,641.20

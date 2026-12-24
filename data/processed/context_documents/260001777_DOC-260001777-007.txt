@@ -1,0 +1,17 @@
+Invoice No. F260001777
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Solid oak dining bench (Household contents): Material €1,326.90, Labor €455.21, Disposal €95.02  ... €1,877.13
+  - Woven jute floor mat (Household contents): Replacement item value  ... €250.00
+  - Cotton dish towel set (Household contents): Replacement item value  ... €100.00
+  - Freestanding wooden spice cabinet (Household contents): Material €539.37, Labor €193.33, Disposal €158.78  ... €891.48
+  - Laundry hamper with lid (Household contents): Material €157.94, Labor €31.11, Disposal €10.95  ... €200.00
+
+Subtotal: €3,318.61
+VAT 20%: €663.72
+Total: €3,982.33

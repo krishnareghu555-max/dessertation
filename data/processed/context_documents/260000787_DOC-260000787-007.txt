@@ -1,0 +1,15 @@
+Invoice No. F260000787
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-01-05
+Due Date: 2026-01-19
+
+Items:
+  - Three-seater upholstered sofa (Household contents): Material €2,855.11, Labor €852.38, Disposal €191.05  ... €3,898.54
+  - Hardwood floor-standing bookcase (Household contents): Material €790.85, Labor €371.04, Disposal €199.12  ... €1,361.01
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €5,609.55
+VAT 20%: €1,121.91
+Total: €6,731.46

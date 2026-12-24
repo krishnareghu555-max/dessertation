@@ -1,0 +1,18 @@
+Invoice No. F260002870
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Hand-woven Persian-style wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak four-poster bed frame (Household contents): Replacement item value  ... €2,499.52
+  - Antique silver-plated candelabra set (Household contents): Replacement item value  ... €12,675.96
+  - Cashmere blend knitted throw blankets (Household contents): Replacement item value  ... €350.00
+  - Leather-bound first edition book collection (Household contents): Replacement item value  ... €145.88
+  - Ceramic hand-painted dinnerware set (Household contents): Replacement item value  ... €576.80
+
+Subtotal: €16,598.16
+VAT 20%: €3,319.63
+Total: €19,917.79

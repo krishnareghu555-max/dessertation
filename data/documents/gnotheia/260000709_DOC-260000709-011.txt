@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000709
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Dark grey fabric 3-seater sofa (Household contents): Repair: materials €2,368.65, labor €874.97, disposal €744.09  --> €3,987.71
+  * Wooden tripod floor lamp with natural linen shade (Household contents): Repair: materials €434.61, labor €96.68, disposal €24.58  --> €555.87
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+
+Assessed total: €7,763.24
+VAT 20%: €1,552.65
+Total assessed: €9,315.89

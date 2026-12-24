@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-42
+- Policy ID: PZ-PHI-500000043
+- Claim ID: 260002042
+- Date of loss: 2026-07-09
+- Date reported: 2026-07-10
+- Risk: Burglary
+- Cause of loss: Break-in where the policyholder self-repaired the entry damage before claim settlement
+- Loss summary: Damage to Household contents, Lock cylinder replacement expenses
+- Damage description: Break-in where the policyholder self-repaired the entry damage before claim settlement
+- Contact address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+- Contact phone: SYN-Phone+884 45 000045
+- Contact IBAN: VLT00 0000 0000 0000 0000 46
+Damaged items
+- Walnut-finish solid wood sideboard (Household contents / Burglary): REPLACEMENT  Estimated cost: €1300
+- Charcoal-grey woven wool area rug (Household contents / Burglary): REPLACEMENT  Estimated cost: €350
+- Oak wood freestanding bookcase (Household contents / Burglary): REPLACEMENT  Estimated cost: €1300
+Expense claims
+- Lock cylinder replacement expenses (Lock cylinder replacement expenses / Burglary): Estimated cost: €250
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Secured the entry point used by the intruder
+Claimant narrative
+On the evening of Thursday, July 9, 2026, an intruder forcibly broke my basement window at 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country, during warm summer weather. They stole my walnut sideboard from the dining room, the charcoal-grey wool rug from the living room, and the oak bookcase from the study, while also damaging the main door lock cylinder. I immediately secured the broken entry point myself to prevent further loss. I declare that all damaged items are personally owned, my property is used strictly for private residential purposes, there has been no material increase in risk or long-term vacancy, and I have preserved photographic evidence of the damage while allowing full inspection. I am reporting this under policy PZ-PHI-500000043 for claim reference 260002042.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000226
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-02-27
+
+Damage assessment:
+  * Primary timber roof truss assembly (Outbuilding): Replacement item value  --> €7,040.00
+  * Reinforced concrete floor slab (Outbuilding): Repair: materials €1,802.24, labor €2,268.27, disposal €429.49  --> €4,500.00
+  * Vertical exterior wall paneling (Outbuilding): Replacement item value  --> €3,900.00
+  * Steel roof ridge flashing (Outbuilding): Replacement item value  --> €7,500.00
+  * Secondary internal support beam (Outbuilding): Repair: materials €1,088.90, labor €1,933.47, disposal €877.63  --> €3,900.00
+
+Assessed total: €26,840.00
+VAT 20%: €5,368.00
+Total assessed: €32,208.00

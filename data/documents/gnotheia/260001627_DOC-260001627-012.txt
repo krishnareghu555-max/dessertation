@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001627
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Main electrical distribution board assembly (House): Replacement item value  --> €1,485.00
+  * Double-gang wall power socket faceplate (House): Repair: materials €21.09, labor €54.18, disposal €14.73  --> €90.00
+  * Fixed recessed ceiling light fitting junction box (House): Repair: materials €2,473.68, labor €6,190.02, disposal €1,036.30  --> €9,700.00
+  * Built-in kitchen appliance dedicated power inlet (House): Replacement item value  --> €17,000.00
+  * Exterior wall-mounted copper grounding conductor segment (House): Repair: materials €767.23, labor €1,296.42, disposal €186.24  --> €2,249.89
+
+Assessed total: €30,524.89
+VAT 20%: €6,104.98
+Total assessed: €36,629.87

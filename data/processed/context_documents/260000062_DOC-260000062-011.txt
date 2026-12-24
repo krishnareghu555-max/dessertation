@@ -1,0 +1,20 @@
+Damage Calculation No. KS260000062
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €625.13, labor €174.83, disposal €115.53  --> €915.49
+  * Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €2,977.08
+  * Apple MacBook Pro 16-inch M2 Max Laptop Computer (Electronic devices): Repair: materials €2,128.68, labor €370.65, disposal €6.13  --> €2,505.46
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Replacement item value  --> €250.00
+  * Canon EOS R6 Mark II Mirrorless Camera Body (Electronic devices): Repair: materials €712.91, labor €209.89, disposal €61.70  --> €984.50
+  * LG OLED C2 55-inch 4K HDR Television Set (Electronic devices): Repair: materials €1,154.94, labor €74.94, disposal €227.53  --> €1,457.41
+  * TP-Link Deco XE75 Mesh WiFi System (Electronic devices): Replacement item value  --> €657.88
+  * Bose SoundLink Revolve+ Portable Bluetooth Speaker (Electronic devices): Repair: materials €160.91, labor €42.41, disposal €19.56  --> €222.88
+
+Assessed total: €9,970.70
+VAT 20%: €1,994.14
+Total assessed: €11,964.84

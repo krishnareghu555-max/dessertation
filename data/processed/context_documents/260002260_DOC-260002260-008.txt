@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REFERENCE: NHMI-2026-0731-LT-03-SYN
+REPORT DATE: 2026-07-31
+EVENT DATE: 2026-07-31
+EVENT TIME WINDOW: 15:30 – 16:45 LOCAL STANDARD TIME
+REPORTING STATION: SYN-WS-03-A (Primary Synoptic & Lightning Detection Array)
+GEOGRAPHIC COORDINATES: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+METEOROLOGICAL SUMMARY:
+On 2026-07-31, the NHMI monitoring network recorded the development of a severe localized convective system over the SYN-City-03 region. Thermodynamic profiling indicated high atmospheric instability, with a Convective Available Potential Energy (CAPE) index exceeding 2,800 J/kg. A steep lapse rate and elevated moisture convergence created optimal conditions for rapid vertical cloud development and intense electrification within the storm core.
+LIGHTNING ACTIVITY DATA:
+The NHMI Lightning Detection and Location Network (LDLN) registered a confirmed direct cloud-to-ground (CG) discharge at the referenced property coordinates at 15:47 local time. The strike parameters were as follows:
+- Peak Return Stroke Current: 92 kA (Negative Polarity)
+- Impulse Duration: 1.2 milliseconds
+- Strike Classification: Direct Atmospheric Impact (Category D)
+- Localization Accuracy: +/- 15 meters
+This peak current magnitude significantly exceeds the threshold for severe thermal and mechanical stress on exposed infrastructure. The recorded electrical parameters are consistent with the physical mechanisms required to cause instantaneous structural fragmentation, including the shattering of ceramic roofing materials and the thermal shock cracking of masonry chimney stacks.
+WIND AND PRECIPITATION OBSERVATIONS:
+Concurrent with the lightning activity, anemometers at SYN-WS-03-A recorded sustained wind speeds of 45 km/h, with peak gusts reaching 82 km/h from the southwest quadrant. These gusts were associated with the strong downdraft outflow boundary of the convective cell. Precipitation intensity peaked at 48 mm/h over a 10-minute interval. The rapid pressure fall of 4.5 hPa within 30 minutes prior to the event further corroborated the presence of a mature, high-intensity thunderstorm cell.
+SEVERITY CLASSIFICATION:
+Based on the integrated observational dataset, the event is officially classified under the NHMI Severe Weather Scale as:
+- Convective Severity: SEVERE (Level 3)
+- Lightning Hazard: EXTREME (Direct Strike Confirmed)
+- Structural Impact Potential: HIGH
+TECHNICAL CONCLUSION:
+The meteorological data confirms that the environmental conditions on 2026-07-31 were sufficient to produce the reported damage mechanism via a direct atmospheric electrical discharge. The recorded peak current, strike geometry, and associated convective parameters align with the physical evidence of roof and chimney compromise. No secondary weather hazards, such as flash flooding or tornado activity, were detected at the site coordinates during the event window.
+AUTHORIZED BY:
+Dr. L. V. Synovský
+Senior Meteorologist, Lightning & Severe Weather Division
+National Hydrometeorological Institute
+SYN-City-03 Regional Office

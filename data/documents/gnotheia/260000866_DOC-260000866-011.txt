@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000866
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Sony PlayStation 5 Disc Edition Console (Electronic devices): Replacement item value  --> €645.72
+  * ASUS ROG Strix GT-AX11000 Wi-Fi 6 Router (Electronic devices): Repair: materials €404.71, labor €83.22, disposal €28.11  --> €516.04
+  * Denon AVR-X3800H AV Surround Sound Receiver (Electronic devices): Replacement item value  --> €1,906.56
+  * Philips Hue Smart Lighting Bridge V2 (Electronic devices): Replacement item value  --> €1,090.21
+  * Sony Bravia XR-55A80K 55-inch OLED TV destroyed control boards (Electronic devices): Replacement item value  --> €1,821.19
+
+Assessed total: €8,826.92
+VAT 20%: €1,765.38
+Total assessed: €10,592.30

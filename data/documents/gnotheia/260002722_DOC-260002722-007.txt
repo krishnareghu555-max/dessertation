@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE OF SYN-COUNTRY
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI/SYN/2026/0809/REV-A
+DATE OF ISSUANCE: 2026-08-09
+SUBJECT: Severe Convective Activity and Wind-Driven Precipitation Analysis
+1. EXECUTIVE SUMMARY
+This report constitutes a technical assessment of atmospheric and hydrological conditions recorded on August 9, 2026, by the National Hydrometeorological Institute (NHMI). The analysis focuses on a localized severe convective event that impacted the region surrounding the reporting coordinates: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country. The purpose of this document is to provide objective meteorological data regarding wind velocity, precipitation intensity, and precipitation vectoring relevant to the physical conditions present during the mid-afternoon hours of the specified date.
+2. SYNOPTIC CONTEXT
+On the date of the event, the regional synoptic pattern was characterized by a highly unstable air mass situated ahead of a rapidly moving cold front. Thermodynamic profiles indicated a Convective Available Potential Energy (CAPE) exceeding 2,500 J/kg, creating conditions favorable for the development of intense, isolated thunderstorm cells. At approximately 14:30 local time, a mature supercell structure developed over the northern sector of SYN-City-05, initiating a period of severe weather that persisted for approximately ninety minutes.
+3. METEOROLOGICAL OBSERVATIONS AND DATA
+Data presented below were collected from the primary automated observation station, NHMI-SYN-05-C, located within a 2.5-kilometer radius of the reporting address. This station provides the most accurate representation of the micro-climatic conditions affecting the site.
+A. WIND METRICS
+The most critical factor for the event classification was the extreme wind activity.
+- Sustained Wind Speed: 68 km/h (North-Northwest).
+- Peak Gust Velocity: 118 km/h.
+- Gust Duration: Multiple gusts exceeding 90 km/h were recorded between 14:45 and 15:20.
+- Turbulence Index: High. Significant vertical wind shear was detected, contributing to the chaotic nature of the airflow at ground level.
+B. PRECIPITATION INTENSITY
+Rainfall rates associated with the convective core were exceptionally high.
+- Hourly Accumulation: 42 mm.
+- Peak Intensity: 38 mm per hour recorded at 15:05.
+- Drop Size Distribution: Spectrometer data indicates a prevalence of large-diameter raindrops (>3mm), which carry significantly higher kinetic energy upon impact compared to standard drizzle or light rain.
+C. VISIBILITY AND ATMOSPHERIC DENSITY
+Visibility was reduced to less than 500 meters during the peak of the storm due to the density of the precipitation curtain. Barometric pressure dropped sharply from 1012 hPa to 1004 hPa over a thirty-minute interval, indicating strong low-pressure inflow associated with the storm vortex.
+4. HYDROLOGICAL IMPACT ASSESSMENT
+Based on the recorded wind vectors and precipitation intensity, the NHMI classifies this event as a "Severe Wind-Driven Rain Event." Under standard meteorological conditions, rain falls vertically due to gravity. However, when horizontal wind speeds exceed 60 km/h, the trajectory of falling raindrops is significantly altered.
+At the recorded peak gust of 118 km/h, the angle of precipitation incidence was calculated to be approximately 45 degrees relative to the vertical. This aerodynamic phenomenon results in "horizontal rain," where precipitation is driven laterally with sufficient force to penetrate gaps, vents, and unsealed openings in vertical building envelopes. The kinetic energy of the wind-driven rain at this velocity is capable of forcing water through small apertures (such as air bricks or ventilation gaps) via pressure differentials, even in the absence of structural failure or flooding.
+5. SEVERITY CLASSIFICATION
+In accordance with the National Storm Classification Scale of SYN-Country, this event is classified as follows:
+- Event Type: Severe Summer Thunderstorm.
+- Severity Level: Class III (High Impact).
+- Primary Hazard: Wind-driven precipitation and gusts exceeding 100 km/h.
+- Hydrological Risk: Localized surface water accumulation and forced water ingress through building penetrations.
+6. CONCLUSION
+The meteorological data confirms that on the afternoon of August 9, 2026, the location at 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country, was subjected to extreme atmospheric conditions. The combination of high-velocity wind gusts and intense precipitation created a physical environment where horizontal water transport was the dominant hydrological feature. These conditions are scientifically consistent with mechanisms that allow atmospheric water to bypass standard exterior barriers and enter interior spaces through small architectural openings.
+This report is limited to the technical analysis of weather data and does not constitute an assessment of property damage, liability, or policy coverage.
+END OF REPORT
+AUTHORIZED SIGNATURE:
+Dr. J. Kovac, Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

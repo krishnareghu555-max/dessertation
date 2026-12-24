@@ -1,0 +1,16 @@
+Invoice No. F260000126
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Mid-century upholstered armchair with walnut legs (Household contents): Material €1,289.02, Labor €459.98, Disposal €104.50  ... €1,853.50
+  - Hand-woven wool area rug (Household contents): Material €220.68, Labor €83.06, Disposal €46.26  ... €350.00
+  - Solid oak freestanding bookcase (Household contents): Material €697.78, Labor €168.28, Disposal €49.02  ... €915.08
+  - Heavy cotton blackout curtains (Household contents): Material €250.30, Labor €42.60, Disposal €57.10  ... €350.00
+
+Subtotal: €3,468.58
+VAT 20%: €693.72
+Total: €4,162.30

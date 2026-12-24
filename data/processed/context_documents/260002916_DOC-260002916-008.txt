@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-08-07-009
+DATE OF ISSUE: 2026-08-07
+TIME OF ISSUE: 14:30 SYN-Country Standard Time
+SUBJECT: Verification of Atmospheric Conditions and Hydrological Impact Data
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the meteorological conditions recorded on August 7, 2026, in the vicinity of the specified coordinates. Data indicates the occurrence of a severe localized convective event characterized by intense precipitation and high-velocity wind gusts. These conditions are consistent with atmospheric phenomena capable of inducing structural stress and water ingress through compromised building envelopes.
+2. LOCATION AND STATION DATA
+TARGET LOCATION: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+PRIMARY MONITORING STATION: STN-SYN-09-A (Distance: 1.2 km NW of target)
+SECONDARY VALIDATION STATION: STN-SYN-09-B (Distance: 2.5 km SE of target)
+3. METEOROLOGICAL MEASUREMENTS (AUGUST 7, 2026)
+During the late afternoon period (13:00–17:00), the monitoring network recorded the following parameters:
+PRECIPITATION INTENSITY:
+- Total Accumulation: 64.5 mm within a 90-minute window.
+- Peak Intensity: 28.4 mm per hour recorded at 14:45.
+- Classification: Heavy Rainfall / Flash Flood Potential Category 2.
+WIND PARAMETERS:
+- Sustained Speed: 45 km/h.
+- Peak Gust Velocity: 98 km/h recorded at 14:52.
+- Direction: Variable, shifting rapidly from NW to SE, indicative of strong convective shear.
+ATMOSPHERIC PRESSURE:
+- Minimum Barometric Pressure: 1002 hPa.
+- Rate of Fall: Rapid drop of 4 hPa within 30 minutes prior to peak intensity.
+4. HYDROLOGICAL ASSESSMENT
+Analysis of local runoff models and station data confirms that the hydrological impact was driven exclusively by atmospheric precipitation. There is no evidence of rising water tables, subsurface groundwater intrusion, or riverine overflow affecting the target coordinates. The event is classified as a "Pluvial Flood" scenario, where surface saturation and rapid drainage overload occur solely due to the volume and velocity of rainfall.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded data, the event is classified as a SEVERE SUMMER THUNDERSTORM. The combination of peak wind gusts approaching 100 km/h and extreme precipitation rates exceeding 25 mm/hour represents a significant meteorological hazard. These specific atmospheric parameters are physically consistent with the mechanism of water ingress through roof structures and the subsequent saturation of interior building cavities.
+This report serves as the official technical record of the atmospheric conditions prevailing at the time of the incident.
+SIGNED:
+Dr. A. V. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country Regional Directorate

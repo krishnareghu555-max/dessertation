@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-LTG-2026-0801-03A
+Date of Issuance: 2026-08-01
+Reporting Authority: Central Meteorological Observatory, SYN-City-03 Sector
+SUBJECT: Verification of Severe Thunderstorm and Lightning Activity Parameters
+REPORTED LOCATION: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+EVENT PERIOD: 18:15 – 20:45 Local Standard Time, 2026-08-01
+1. METEOROLOGICAL OBSERVATIONS
+Data extracted from automated synoptic station SYN-CITY03-SURF-01 and regional lightning detection array LDR-NET-04. During the specified event window, the local atmosphere exhibited parameters consistent with a high-intensity convective thunderstorm.
+Primary Atmospheric Measurements:
+- Maximum Sustained Wind Speed: 68 km/h
+- Peak Gust Velocity: 94 km/h (recorded at 19:22)
+- Hourly Precipitation Total: 41.2 mm (peak intensity 18.5 mm/min at 19:10)
+- Barometric Pressure Trend: Rapid decline from 1011.4 hPa to 1003.8 hPa over 90 minutes
+- Relative Humidity: 96% at surface level during peak convection
+2. LIGHTNING ACTIVITY AND ELECTRIC FIELD ANALYSIS
+The regional lightning detection network recorded 37 distinct cloud-to-ground (CG) discharges within a 5-kilometer radius of the reported coordinates between 18:30 and 19:45. Peak negative charge density was measured at -14.5 coulombs per strike.
+Localized atmospheric electric field sensors registered transient spikes exceeding 12.5 kV/m immediately preceding ground contacts. These values significantly exceed the standard threshold for induced electromagnetic coupling in unshielded low-voltage distribution networks. The spatial distribution of strikes indicates a localized downward leader propagation pattern characteristic of severe thermodynamic instability.
+3. SEVERITY CLASSIFICATION
+Based on the National Convective Storm Scale (NCSS), the event is classified as:
+- Severity Class: 3 (Severe)
+- Primary Hazard: Intense Lightning and High-Velocity Gust Front
+- Secondary Hazard: Localized Surface Runoff
+4. CONCLUSIONS
+The recorded meteorological data confirm the presence of a severe thunderstorm system directly affecting the reported coordinates on the stated date. The combination of high-frequency cloud-to-ground discharges and elevated transient electric fields provides definitive physical evidence supporting the occurrence of a lightning-induced overvoltage event. No hydrological inundation or groundwater rise was detected at the site; the recorded precipitation resulted solely in surface runoff. This report serves as the official technical verification of the atmospheric conditions conducive to electrical surge phenomena.
+AUTHORIZED SIGNATORY:
+Dr. SYN-Name-01
+Chief Meteorologist, Lightning Hazard Division
+National Hydrometeorological Institute (NHMI)

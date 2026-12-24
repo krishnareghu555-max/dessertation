@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002422
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Samsung QN90C 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €1,513.70
+  * Sony PlayStation 5 Slim Digital Edition Console (Electronic devices): Replacement item value  --> €747.35
+  * Apple MacBook Pro 14-inch M3 Pro Laptop (Electronic devices): Repair: materials €563.44, labor €102.81, disposal €65.43  --> €731.68
+  * Bose QuietComfort 45 Wireless Headphones (Electronic devices): Repair: materials €225.69, labor €47.63, disposal €26.68  --> €300.00
+  * LG OLED55C2 55-inch OLED Television (Electronic devices): Repair: materials €1,228.59, labor €166.60, disposal €109.59  --> €1,504.78
+
+Assessed total: €4,797.51
+VAT 20%: €959.50
+Total assessed: €5,757.01

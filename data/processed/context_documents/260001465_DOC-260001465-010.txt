@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001465
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Engineered wood floorboards (House): Repair: materials €2,320.59, labor €4,362.85, disposal €816.56  --> €7,500.00
+  * Suspended timber ceiling panels (House): Repair: materials €347.78, labor €750.05, disposal €252.17  --> €1,350.00
+  * Plasterboard wall partition (House): Repair: materials €3,140.71, labor €4,748.33, disposal €1,610.96  --> €9,500.00
+  * Bathroom ceramic tile substrate (House): Replacement item value  --> €7,680.00
+  * Timber skirting board molding (House): Repair: materials €66.51, labor €123.37, disposal €60.12  --> €250.00
+
+Assessed total: €26,280.00
+VAT 20%: €5,256.00
+Total assessed: €31,536.00

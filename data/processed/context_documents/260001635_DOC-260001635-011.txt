@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001635
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Integrated Heat Pump Electrical Control Board (House): Replacement item value  --> €7,500.00
+  * Fixed Heat Pump Fan Motor Assembly (House): Repair: materials €2,157.35, labor €4,035.13, disposal €1,307.52  --> €7,500.00
+  * Main Distribution Board Surge Protection Device (House): Replacement item value  --> €1,350.00
+  * Concealed Copper Power Cabling Run (House): Repair: materials €2,525.83, labor €4,497.98, disposal €476.19  --> €7,500.00
+  * Hardwired Heat Pump Connection Terminals (House): Repair: materials €2,101.72, labor €3,408.48, disposal €1,529.80  --> €7,040.00
+
+Assessed total: €30,890.00
+VAT 20%: €6,178.00
+Total assessed: €37,068.00

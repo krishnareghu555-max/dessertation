@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+Report Reference: NHMI-SYN05-2026-0708-LTN
+Date of Issuance: 2026-07-08
+LOCATION OF RECORD:
+45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Primary Monitoring Station ID: NHMI-SYN05-AER-04
+Secondary Radar Node: NHMI-RAD-SYN05-CORE
+METEOROLOGICAL SUMMARY:
+On 2026-07-08, between 15:30 and 17:45 local time, a severe, high-intensity convective thunderstorm cell traversed the SYN-City-05 administrative sector. Atmospheric analysis indicates extreme thermodynamic instability, with Convective Available Potential Energy (CAPE) values exceeding 4,200 J/kg prior to storm initiation. The event was characterized by rapid updraft velocities, intense electrostatic charge separation, and a localized microburst structure typical of severe summer convective systems.
+OBSERVED METEOROLOGICAL PARAMETERS:
+- Wind Speed: Sustained winds of 65 km/h with peak gusts reaching 102 km/h recorded at 16:12 local time.
+- Precipitation: Total accumulation of 48.5 mm measured over a 90-minute period. Maximum intensity peaked at 22 mm per 10-minute interval at 16:05.
+- Barometric Pressure: Rapid pressure fall of 7.2 hPa observed between 15:45 and 16:20, indicative of a mature severe storm core passing overhead.
+- Lightning Activity: The NHMI Lightning Detection Network (LDN) registered 214 cloud-to-ground (CG) strikes within a 5-kilometer radius of the reporting coordinates. Peak discharge density occurred at 16:05, with an average stroke current magnitude of 35 kA. Ground-level field intensity sensors recorded transient electrical fields exceeding 18 kV/m, indicating a high-energy electromagnetic environment.
+RADAR AND REMOTE SENSING DATA:
+Dual-polarization weather radar detected a reflectivity core exceeding 65 dBZ at an altitude of 6,000 meters, confirming the presence of heavy precipitation cores and significant charge separation. Vertical Integrated Liquid (VIL) values peaked at 110 mm, consistent with a severe multicell thunderstorm structure capable of generating intense electrical transients.
+HYDROLOGICAL IMPACT ASSESSMENT:
+Due to the rapid precipitation intensity and antecedent soil moisture conditions, surface saturation was achieved within 45 minutes of storm onset. The NHMI hydrological model estimates a peak surface runoff rate of 85 liters per second per hectare across the urbanized zone. While no structural flooding was recorded at the monitoring station, the high-energy precipitation and rapid atmospheric pressure changes contributed to the overall severity of the convective system.
+SEVERITY CLASSIFICATION:
+Based on the composite meteorological data, this event is classified under the NHMI Severe Weather Scale as "Level 4 – Extreme Thunderstorm Activity." The combination of high-current lightning discharges, rapid pressure differentials, and intense electromagnetic field fluctuations creates conditions highly conducive to induced electrical transients within localized infrastructure and building electrical systems.
+TECHNICAL CONCLUSION:
+The recorded atmospheric conditions confirm a violent convective event with parameters significantly exceeding standard summer thunderstorm thresholds. The proximity of high-magnitude lightning discharges and the associated electromagnetic pulse characteristics are scientifically consistent with mechanisms capable of generating substantial electrical surges through direct coupling or lateral transfer into building wiring networks. The data validates the presence of a severe atmospheric disturbance capable of inducing electrical anomalies in sensitive electronic infrastructure.
+AUTHORIZED BY:
+Dr. L. V. Kovač
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI), SYN-Country

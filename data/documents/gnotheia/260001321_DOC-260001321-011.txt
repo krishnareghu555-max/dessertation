@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001321
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  --> €3,413.78
+  * Apple iMac 27-inch Retina 5K Display (Mid-2024) (Electronic devices): Repair: materials €1,148.68, labor €183.32, disposal €86.84  --> €1,418.84
+  * Sony PlayStation 5 Standard Edition Console (Electronic devices): Replacement item value  --> €619.27
+  * Philips Hue Bridge + Smart Lights (Electronic devices): Repair: materials €1,600.07, labor €379.73, disposal €55.70  --> €2,035.50
+  * Dell XPS 15 9530 Laptop and heat (Electronic devices): Repair: materials €939.26, labor €188.98, disposal €117.07  --> €1,245.31
+
+Assessed total: €8,732.70
+VAT 20%: €1,746.54
+Total assessed: €10,479.24

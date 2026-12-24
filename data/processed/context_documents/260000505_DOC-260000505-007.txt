@@ -1,0 +1,17 @@
+Invoice No. F260000505
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Gypsum plasterboard partition wall (House): Material €3,229.25, Labor €5,467.55, Disposal €1,303.20  ... €10,000.00
+  - Engineered timber flooring boards (House): Material €2,660.54, Labor €3,718.63, Disposal €1,620.83  ... €8,000.00
+  - Solid oak interior door frame (House): Material €518.38, Labor €773.23, Disposal €208.39  ... €1,500.00
+  - Plaster ceiling cornice molding (House): Replacement item value  ... €10,000.00
+  - Load-bearing masonry wall section (House): Material €2,476.16, Labor €6,898.07, Disposal €625.77  ... €10,000.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

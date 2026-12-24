@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001068
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Natural Slate Roof Tiling Section (House): Replacement item value  --> €19,500.00
+  * Timber Ceiling Joist Assembly (House): Repair: materials €2,712.36, labor €5,548.63, disposal €1,239.01  --> €9,500.00
+  * Brick Chimney Breast Walling (House): Repair: materials €2,196.34, labor €3,994.42, disposal €1,489.24  --> €7,680.00
+  * Mineral Wool Loft Insulation Batts (House): Repair: materials €853.07, labor €1,739.90, disposal €382.03  --> €2,975.00
+  * Cast Iron Rainwater Downpipe Upper Section (House): Repair: materials €1,706.61, labor €5,015.97, disposal €777.42  --> €7,500.00
+
+Assessed total: €47,155.00
+VAT 20%: €9,431.00
+Total assessed: €56,586.00

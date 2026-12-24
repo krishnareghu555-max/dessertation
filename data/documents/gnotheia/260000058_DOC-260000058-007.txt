@@ -1,0 +1,15 @@
+Invoice No. F260000058
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - upholstered fabric sofa (Household contents): Material €1,696.23, Labor €671.55, Disposal €448.61  ... €2,816.39
+  - solid wood dining table (Household contents): Material €838.86, Labor €128.97, Disposal €55.78  ... €1,023.61
+  - cotton bed linen set (Household contents): Material €545.61, Labor €103.98, Disposal €40.54  ... €690.13
+
+Subtotal: €4,530.13
+VAT 20%: €906.03
+Total: €5,436.16

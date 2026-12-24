@@ -1,0 +1,17 @@
+Invoice No. F260000394
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Aluminum Eaves Gutter Section (House): Material €2,636.43, Labor €4,894.77, Disposal €468.80  ... €8,000.00
+  - Cast Iron Soil Downpipe (House): Material €2,949.74, Labor €3,767.49, Disposal €1,282.77  ... €8,000.00
+  - Galvanized Steel Gutter Bracket Assembly (House): Replacement item value  ... €8,000.00
+  - uPVC Composite Fascia Board (House): Material €1,459.99, Labor €2,654.28, Disposal €574.98  ... €4,689.25
+  - Terracotta Plain Roof Tile (House): Material €5,693.79, Labor €10,759.41, Disposal €3,546.80  ... €20,000.00
+
+Subtotal: €48,689.25
+VAT 20%: €9,737.85
+Total: €58,427.10

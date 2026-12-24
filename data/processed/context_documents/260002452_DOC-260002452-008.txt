@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002452
+Assessor: SYN-Inspector-74689
+Address: 763 SYN-Street-74689, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 88 074688
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Double-glazed tempered unit in external front entrance door (House): Replacement item value  --> €1,350.00
+  * Fixed double-pane glass panel in rear kitchen window wall (House): Repair: materials €494.03, labor €736.24, disposal €169.73  --> €1,400.00
+  * Side-opening patio door insulated glass sheet (House): Repair: materials €376.83, labor €828.72, disposal €204.45  --> €1,410.00
+  * Conservatory fixed roof glazing panel (House): Repair: materials €409.94, labor €739.38, disposal €250.68  --> €1,400.00
+
+Assessed total: €5,560.00
+VAT 20%: €1,112.00
+Total assessed: €6,672.00

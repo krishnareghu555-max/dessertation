@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-5
+- Policy ID: PZ-PBI-500000006
+- Claim ID: 260001705
+- Date of loss: 2026-07-21
+- Date reported: 2026-07-22
+- Risk: Direct lightning strike
+- Cause of loss: Lightning struck a roof-mounted antenna destroying connected equipment inside
+- Loss summary: Damage to House
+- Damage description: Lightning struck a roof-mounted antenna destroying connected equipment inside
+- Contact address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+- Contact phone: SYN-Phone+884 08 000008
+- Contact IBAN: VLT00 0000 0000 0000 0000 09
+Damaged items
+- Clay roofing tiles surrounding antenna base (House / Direct lightning strike): REPLACEMENT  Estimated cost: €8000
+- Galvanized steel antenna mounting bracket (House / Direct lightning strike): REPLACEMENT  Estimated cost: €9000
+- Embedded copper electrical wiring run in hallway (House / Direct lightning strike): REPAIR  Estimated cost: €750
+- Interior gypsum plasterboard section in hallway (House / Direct lightning strike): REPAIR  Estimated cost: €6000
+- PVC electrical conduit pi in ceiling void (House / Direct lightning strike): REPAIR  Estimated cost: €10500
+- Solid oak doorframe in master bedroom (House / Direct lightning strike): REPAIR  Estimated cost: €5000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-5 SYN-Family-5, submitting a claim under policy PZ-PBI-500000006 for damage to my home at 8 SYN-Street-8, SYN-City-08. On July 21, 2026, a severe summer thunderstorm caused a direct lightning strike to my roof-mounted antenna, destroying connected equipment inside. The impact shattered clay roofing tiles and the galvanized steel mounting bracket. The electrical surge traveled through the structure, short-circuiting hallway copper wiring, charring interior plasterboard, melting ceiling conduits, and heat-damaging my master bedroom doorframe. I immediately disconnected affected equipment and secured the property. I declare I own this residential building, confirm no material increase in risk or change of use, state that immediate mitigating actions were taken, and allow full inspection while preserving all damaged items.

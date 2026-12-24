@@ -1,0 +1,18 @@
+Invoice No. F260001756
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Solid oak extendable dining table (Household contents): Material €2,226.66, Labor €547.64, Disposal €163.77  ... €2,938.07
+  - Beige microfiber upholstered armchair (Household contents): Replacement item value  ... €1,899.97
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Pine wooden bookshelf unit (Household contents): Material €1,071.58, Labor €322.78, Disposal €75.56  ... €1,469.92
+  - Ceramic dinnerware service set (Household contents): Replacement item value  ... €590.08
+  - Cotton percale bed linen set (Household contents): Material €518.50, Labor €178.80, Disposal €37.21  ... €734.51
+
+Subtotal: €7,982.55
+VAT 20%: €1,596.51
+Total: €9,579.06

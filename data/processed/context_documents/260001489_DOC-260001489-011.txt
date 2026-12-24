@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001489
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Clay chimney stack and pots (House): Replacement item value  --> €7,500.00
+  * Natural slate roof tiles (House): Repair: materials €5,817.46, labor €10,166.35, disposal €3,516.19  --> €19,500.00
+  * Timber ceiling joists (Attic) (House): Repair: materials €2,267.65, labor €5,203.51, disposal €1,028.84  --> €8,500.00
+  * Gypsum plasterboard wall lining (Kitchen) (House): Repair: materials €2,963.53, labor €5,112.52, disposal €1,423.95  --> €9,500.00
+  * External load-bearing brickwork (House): Repair: materials €1,697.12, labor €2,730.43, disposal €663.01  --> €5,090.56
+
+Assessed total: €50,090.56
+VAT 20%: €10,018.11
+Total assessed: €60,108.67

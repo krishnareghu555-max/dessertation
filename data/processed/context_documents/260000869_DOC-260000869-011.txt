@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000869
+Assessor: SYN-Inspector-66688
+Address: 754 SYN-Street-66688, SYN-City-08, KRP-12 01, SYN-Country
+Property Address: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+Phone: SYN-Phone+884 87 066687
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Glass preserving jar collection (Household contents): Replacement item value  --> €90.00
+  * Cotton kitchen towel set (Household contents): Repair: materials €174.22, labor €35.13, disposal €10.54  --> €219.89
+  * Solid wood chop board (Household contents): Repair: materials €662.79, labor €212.31, disposal €32.73  --> €907.83
+  * Woven fabric table runner (Household contents): Repair: materials €95.07, labor €16.53, disposal €20.56  --> €132.16
+
+Assessed total: €1,349.88
+VAT 20%: €269.98
+Total assessed: €1,619.86

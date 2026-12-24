@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002674
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Clay roof tiles (rear slope) (House): Replacement item value  --> €17,400.00
+  * Timber roof rafters (House): Repair: materials €5,686.57, labor €9,543.11, disposal €1,770.32  --> €17,000.00
+  * Brickwork wall (side elevation) (House): Repair: materials €2,727.88, labor €5,294.62, disposal €1,077.50  --> €9,100.00
+  * uPVC window frame (ground floor rear) (House): Repair: materials €439.07, labor €1,111.37, disposal €349.56  --> €1,900.00
+  * Wooden fascia board (rear eaves) (House): Replacement item value  --> €7,500.00
+
+Assessed total: €52,900.00
+VAT 20%: €10,580.00
+Total assessed: €63,480.00

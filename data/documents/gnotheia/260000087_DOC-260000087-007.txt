@@ -1,0 +1,16 @@
+Invoice No. F260000087
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Main uPVC waste pipe gooseneck assembly (Flat): Replacement item value  ... €300.00
+  - Fixed ceramic tile floor surfacing (Flat): Material €3,188.86, Labor €3,905.60, Disposal €905.54  ... €8,000.00
+  - Cementitious bonded floor screed (Flat): Material €2,477.54, Labor €4,402.28, Disposal €1,120.18  ... €8,000.00
+  - Interior partition wall plaster finish (Flat): Material €1,615.35, Labor €3,143.17, Disposal €1,241.48  ... €6,000.00
+
+Subtotal: €22,300.00
+VAT 20%: €4,460.00
+Total: €26,760.00

@@ -1,0 +1,17 @@
+Invoice No. F260001446
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Set of four solid oak dining chairs (Household contents): Replacement item value  ... €797.43
+  - Large hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Brass candelabra set (Household contents): Replacement item value  ... €272.86
+  - Brown leather recliner armchair (Household contents): Replacement item value  ... €1,996.35
+  - Ceramic vase collection (Household contents): Replacement item value  ... €6,797.13
+
+Subtotal: €10,213.77
+VAT 20%: €2,042.75
+Total: €12,256.52

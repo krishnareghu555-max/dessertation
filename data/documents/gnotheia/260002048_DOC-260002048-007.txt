@@ -1,0 +1,17 @@
+Invoice No. F260002048
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding bookcase (Household contents): Material €1,014.34, Labor €196.92, Disposal €229.03  ... €1,440.29
+  - Heavy linen curtain set (Household contents): Material €221.32, Labor €69.27, Disposal €59.41  ... €350.00
+  - Brown leather armchair (Household contents): Replacement item value  ... €1,940.48
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €698.98, Labor €751.30, Disposal €146.47  ... €1,596.75
+
+Subtotal: €5,677.52
+VAT 20%: €1,135.50
+Total: €6,813.02

@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-27-SYN05-WIND-EVENT
+Date of Issuance: 2026-08-27
+Reporting Authority: Senior Meteorologist, Convective Storm Division
+SUBJECT: TECHNICAL ASSESSMENT OF ATMOSPHERIC CONDITIONS AND SEVERITY CLASSIFICATION
+1. LOCATION AND TEMPORAL PARAMETERS
+The meteorological observations detailed herein pertain strictly to the geographical coordinates corresponding to the following location: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country. The event timeframe under analysis is dated 2026-08-27, specifically during the afternoon synoptic period between 13:00 and 17:00 local standard time.
+2. OBSERVING STATION AND INSTRUMENTATION
+Data was recorded and validated via the SYN-City-05 Primary Synoptic Station (Station ID: SYN05-P1), equipped with calibrated ultrasonic anemometers, barometric pressure sensors, and precipitation gauges compliant with national meteorological standards. Secondary verification was conducted using localized radar reflectivity data and lightning detection arrays covering the KRP-91 district.
+3. METEOROLOGICAL MEASUREMENTS AND OBSERVATIONS
+At approximately 14:12 local time, the monitoring network registered the rapid development of a severe convective thunderstorm complex. The following critical atmospheric parameters were recorded during the peak intensity phase:
+- Peak Wind Gust Velocity: 118 km/h (measured at 10-meter height)
+- Sustained Wind Speed: 74 km/h
+- Wind Direction: South-West with erratic veering indicative of microburst activity
+- Atmospheric Pressure: Rapid barometric depression from 1014 hPa to 996 hPa within a 40-minute interval
+- Precipitation Intensity: 48 millimeters accumulated over a 60-minute period, classified as heavy convective rainfall
+- Lightning Activity: 19 localized cloud-to-ground discharges detected within a 5-kilometer radius of the subject location
+- Ambient Temperature: 24°C pre-event, dropping to 18°C immediately following storm passage
+4. SEVERITY CLASSIFICATION
+Based on the recorded wind velocities and barometric instability, this event is officially classified under the National Convective Severity Index as a Category 3 Severe Storm. The peak gust velocity of 118 km/h corresponds to Force 11 on the Beaufort Scale, indicating conditions capable of causing extensive structural stress and the displacement of external objects.
+5. TECHNICAL CONCLUSION
+The National Hydrometeorological Institute confirms the occurrence of a severe summer thunderstorm characterized by extreme gusty winds and heavy precipitation at the specified location on 2026-08-27. The recorded meteorological parameters exceed standard safety thresholds for temporary external structures and are consistent with the physical mechanisms required to displace heavy objects via wind shear and impact forces. This report serves as an official technical verification of atmospheric conditions only.
+Authorized Signature:
+Dr. J. Novák
+Chief Meteorologist, Convective Operations
+National Hydrometeorological Institute (NHMI)

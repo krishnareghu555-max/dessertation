@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-97
+- Policy ID: PZ-PHI-000000098
+- Claim ID: 260000097
+- Date of loss: 2026-07-22
+- Date reported: 2026-07-23
+- Risk: Overvoltage
+- Cause of loss: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics
+- Contact address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+- Contact phone: SYN-Phone+884 00 000100
+- Contact IBAN: VLT00 0000 0000 0000 0001 01
+Damaged items
+- Samsung QN85B 65-inch Neo QLED 4K Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €4500
+- Apple MacBook Pro 16-inch Laptop (M2 Max) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2900
+- Sony PlayStation 5 Disc Drive Model CFI-1015B (Electronic devices / Overvoltage): REPAIR  Estimated cost: €550
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €350
+- Bose SoundTouch 30 Series III Smart Speaker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-19 SYN-Family-97, and I am submitting a claim under policy PZ-PHI-000000098 for a loss that occurred at my residence at 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country on July 22, 2026. Our home was fully occupied that day when a severe summer thunderstorm developed in the late afternoon, bringing intense lightning activity and heavy rain across the region. A lightning strike near the local electrical substation triggered a massive overvoltage surge that propagated directly through the utility grid into our house. This lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics almost instantly upon impact.
+As soon as I noticed the power disruption and unusual sounds from our equipment, I immediately took mitigating action by disconnecting all affected devices from the mains to prevent further destruction. Despite this rapid response, several household electronic devices sustained irreversible damage from the extreme voltage spike. In the living room, my Samsung QN85B 65-inch Neo QLED 4K Smart TV was surge-damaged; the screen went completely black, the rear chassis exhibits heavy scorch marks around the power inlet, and the internal T-Con board and capacitors are melted. On my desk in the home office, my Apple MacBook Pro 16-inch Laptop (M2 Max) short-circuited and was destroyed; the power adapter casing is cracked and the motherboard shows clear signs of thermal runaway and short circuits. In the guest bedroom, my Sony PlayStation 5 Disc Drive Model rests on a media shelf; it was fried by the surge, emitting a strong burning odor with a seized optical drive and damaged power supply. In the hallway, my TP-Link Archer AX73 Wi-Fi 6 Router, housed in a wall cabinet, burned out completely, with charred Ethernet ports and discolored ventilation slots. Finally, resting on the kitchen countertop, my Bose SoundTouch 30 Series III Smart Speaker was overloaded; it produced distorted noise before shutting down, with a fused internal amplifier and physically warped audio drivers.
+A certified electrician subsequently inspected our distribution board and confirmed the damage originated solely from an external grid-side overvoltage event linked to the storm. I am reporting this loss promptly and have preserved all damaged items along with comprehensive photographic documentation for review.
+I hereby confirm the following declarations regarding this claim: The damaged household contents are owned by me or permanent household members. The insured location is used primarily for private residential purposes. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection of the premises and have preserved the damaged items for review.

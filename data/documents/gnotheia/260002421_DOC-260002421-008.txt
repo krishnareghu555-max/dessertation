@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-21
+- Policy ID: PZ-PBI-500000022
+- Claim ID: 260002421
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-09
+- Risk: Waterleakage
+- Cause of loss: Shower pipework behind wall developed a leak
+- Loss summary: Damage to Flat
+- Damage description: Shower pipework behind wall developed a leak
+- Contact address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+- Contact phone: SYN-Phone+884 24 000024
+- Contact IBAN: VLT00 0000 0000 0000 0000 25
+Damaged items
+- Bathroom rear wall plasterboard and render lining (Flat / Waterleakage): REPAIR  Estimated cost: €5500
+- Bathroom ceramic tile cladding and adhesive bed (Flat / Waterleakage): REPLACEMENT  Estimated cost: €4600
+- Bathroom vinyl composite flooring underlay and surface layer (Flat / Waterleakage): REPAIR  Estimated cost: €5500
+- Adjacent hallway section of suspended timber subfloor and chipboard overlay (Flat / Waterleakage): REPAIR  Estimated cost: €2900
+- Ceiling coving and plaster finish in the shower cule area (Flat / Waterleakage): REPAIR  Estimated cost: €1900
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+[Claimant Details]
+SYN-Given-21 SYN-Family-21, Policy PZ-PBI-500000022, Flat at 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country.
+[Loss Narrative]
+On July 7, 2026, shower pipework behind the bathroom wall developed a leak. This concealed failure saturated the structure, heavily damaging the rear wall plasterboard and render, destroying the ceramic tile cladding, and warping the vinyl flooring. Moisture migrated into the hallway, moderately damaging the suspended timber subfloor, and stained the ceiling coving and plaster. I immediately moved undamaged belongings away and started drying the area.
+[Declarations]
+I confirm I own this Flat used for residential purposes. There have been no material increases in risk, no change of use, and no long-term unoccupancy. Immediate mitigating action was taken, and I allow inspection of the damaged Flat.

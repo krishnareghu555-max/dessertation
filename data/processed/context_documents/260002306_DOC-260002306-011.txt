@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002306
+Assessor: SYN-Inspector-88867
+Address: 955 SYN-Street-88867, SYN-City-07, KRP-65 01, SYN-Country
+Property Address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+Phone: SYN-Phone+884 66 088866
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Hardwood composite exterior wall cladding panel (House): Replacement item value  --> €1,470.00
+  * Cast iron rainwater downspout (House): Repair: materials €1,649.18, labor €4,420.19, disposal €1,430.63  --> €7,500.00
+  * Main electrical service entrance conduit (House): Repair: materials €2,467.44, labor €3,793.54, disposal €1,239.02  --> €7,500.00
+  * Double-glazed uPVC fixed window unit (House): Replacement item value  --> €1,900.00
+  * Painted softwood fascia board (House): Repair: materials €2,865.32, labor €4,441.47, disposal €193.21  --> €7,500.00
+
+Assessed total: €25,870.00
+VAT 20%: €5,174.00
+Total assessed: €31,044.00

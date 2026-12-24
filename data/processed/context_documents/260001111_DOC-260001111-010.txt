@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001111
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Marseilles-style clay roof tiles (House): Replacement item value  --> €19,400.00
+  * Brick chimney stack (House): Repair: materials €2,599.14, labor €3,729.76, disposal €1,171.10  --> €7,500.00
+  * Aluminium guttering run (House): Replacement item value  --> €7,760.00
+  * Rendered brickwork façade (House): Repair: materials €1,348.61, labor €4,437.45, disposal €1,713.94  --> €7,500.00
+  * Timber double-glazed window frames (House): Repair: materials €371.61, labor €1,005.88, disposal €322.51  --> €1,700.00
+  * External uPVC cladding panels (House): Replacement item value  --> €1,350.00
+
+Assessed total: €45,210.00
+VAT 20%: €9,042.00
+Total assessed: €54,252.00

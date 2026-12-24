@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0713-08
+REPORT DATE: 2026-07-13
+EVENT DATE: 2026-07-13
+LOCATION: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+MONITORING STATION ID: SYN-WS-08-KRP52
+1. EVENT CLASSIFICATION
+Type: Severe Convective Thunderstorm with High-Velocity Wind Gusts
+Severity Level: Class 3 (Localized Severe Storm Event)
+Meteorological Phenomenon: Rapidly Intensifying Mesoscale Convective System
+2. METEOROLOGICAL DATA SUMMARY
+Data recorded at Station SYN-WS-08-KRP52 during the period 14:00–17:30 local time on 2026-07-13.
+Parameter | Recorded Value
+---------------------------------|----------------
+Peak Gust Wind Speed | 78 km/h
+Sustained Wind Speed | 42 km/h
+Wind Direction | 315° (North-Northwest)
+Hourly Precipitation | 28.4 mm
+Barometric Pressure Drop | 4.2 hPa (over 45 minutes)
+Atmospheric Visibility | Reduced to < 800 meters during peak intensity
+3. TECHNICAL ASSESSMENT
+On the afternoon of July 13, 2026, monitoring equipment at the designated coordinates detected a sharp decline in barometric pressure, indicative of rapid convective development. This atmospheric instability generated localized wind shear, resulting in peak gust velocities of 78 km/h. These measurements exceed the regional baseline threshold for structural wind loading and are consistent with the meteorological profile of a severe summer thunderstorm. The storm cell exhibited a diameter of approximately 4 kilometers and moved at a translational speed of 25 km/h.
+Surface gauge data confirms a concentrated precipitation event of 28.4 mm within a one-hour window. Hydrological analysis indicates that water accumulation was restricted to immediate surface runoff. There is no recorded evidence of groundwater table elevation, fluvial flooding, or prolonged saturation at the specified location. The observed parameters confirm a high-velocity windstorm event with localized convective rainfall, capable of exerting significant aerodynamic force on exposed architectural structures.
+4. CERTIFICATION
+This report certifies the meteorological conditions recorded by official NHMI instrumentation. Data has been validated against regional radar networks and is considered accurate for technical assessment purposes.
+Authorized Signature:
+Dr. [Redacted], Chief Meteorologist
+National Hydrometeorological Institute

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001785
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Rear Exterior Load-Bearing Brick Wall Section (House): Repair: materials €2,320.50, labor €5,877.14, disposal €1,302.36  --> €9,500.00
+  * Double-Glazed Aluminum Casement Window Unit (House): Replacement item value  --> €1,980.00
+  * Solid Timber Internal Partition Wall (House): Repair: materials €3,262.13, labor €5,617.05, disposal €620.82  --> €9,500.00
+  * Suspended Plaster Ceiling Assembly (House): Repair: materials €2,354.95, labor €4,512.92, disposal €1,732.13  --> €8,600.00
+  * Engineered Wood Composite Flooring Panels (House): Repair: materials €409.98, labor €882.66, disposal €102.36  --> €1,395.00
+
+Assessed total: €30,975.00
+VAT 20%: €6,195.00
+Total assessed: €37,170.00

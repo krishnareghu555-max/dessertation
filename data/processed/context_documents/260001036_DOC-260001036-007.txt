@@ -1,0 +1,15 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-01
+Event Date: 2026-08-01
+Location: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Station ID: STN-SYN-09-A
+Summary:
+Automated monitoring stations confirmed a severe localized thunderstorm event in the specified sector during afternoon hours.
+Measurements:
+- Precipitation: 42 mm accumulated; peak intensity 85 mm/hour.
+- Wind: Peak gusts of 115 km/h.
+- Severity Classification: Severe Convective Storm (Category III).
+Technical Assessment:
+The recorded meteorological parameters indicate extreme atmospheric forcing. The combination of high-intensity precipitation and strong wind gusts generates significant hydrostatic pressure against vertical structures. These conditions are consistent with the physical forces required to drive water ingress through compromised external building seals.
+End of Report.

@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-51
+- Policy ID: PZ-PHI-000000052
+- Claim ID: 260002251
+- Date of loss: 2026-07-30
+- Date reported: 2026-07-31
+- Risk: Groundwater
+- Cause of loss: Sump pump failure allowed groundwater to accumulate
+- Loss summary: Damage to Household contents
+- Damage description: Sump pump failure allowed groundwater to accumulate
+- Contact address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+- Contact phone: SYN-Phone+884 54 000054
+- Contact IBAN: VLT00 0000 0000 0000 0000 55
+Damaged items
+- Solid oak rectangular dining table with six matching upholstered chairs (Household contents / Groundwater): REPAIR  Estimated cost: €2300
+- Three-seat beige fabric sectional sofa (Household contents / Groundwater): REPAIR  Estimated cost: €2400
+- Hand-woven natural fiber hallway runner rug (Household contents / Groundwater): REPLACEMENT  Estimated cost: €300
+- Tall mahogany wooden bookcase unit (Household contents / Groundwater): REPAIR  Estimated cost: €900
+- Set of twelve white ceramic dinner plates and matching soup bowls (Household contents / Groundwater): REPAIR  Estimated cost: €160
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Aired out the affected rooms
+Claimant narrative
+Claimant Details
+I am SYN-Given-25 SYN-Family-51, Policy PZ-PHI-000000052, Claim 260002251.
+Incident Description
+On 2026-07-30, sump pump failure allowed groundwater to accumulate at my residence at 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country.
+Damaged Contents
+I report damage to my dining table and chairs, living room sofa, hallway rug, study bookcase, and kitchen plates.
+Mitigation & Declarations
+I moved belongings and aired rooms immediately. I confirm these items are mine, my property is private residential, there was no increased risk, I took immediate action, and I allow inspection.

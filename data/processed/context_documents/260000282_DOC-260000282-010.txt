@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000282
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Utility Room Quarry Tile Flooring (House): Repair: materials €1,648.06, labor €5,085.25, disposal €766.69  --> €7,500.00
+  * Cast Iron Soil Stack Pipe (House): Replacement item value  --> €350.00
+  * Gypsum Plasterboard Wall Partition (Lower Section) (House): Repair: materials €3,048.65, labor €5,272.64, disposal €1,178.71  --> €9,500.00
+  * Internal PVC Waste Ventilation Stack (House): Repair: materials €656.64, labor €1,365.64, disposal €302.72  --> €2,325.00
+
+Assessed total: €19,675.00
+VAT 20%: €3,935.00
+Total assessed: €23,610.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001992
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Ridge Clay Roof Tile Set (House): Repair: materials €4,546.97, labor €10,160.61, disposal €4,092.42  --> €18,800.00
+  * Brick Chimney Stack Masonry (House): Repair: materials €2,627.97, labor €3,882.21, disposal €989.82  --> €7,500.00
+  * Copper Roof Flashing Strip (House): Replacement item value  --> €19,500.00
+  * Built-in PVC Electrical Conduit Run (House): Replacement item value  --> €7,920.00
+  * Steel Stormproof Window Frame Assembly (House): Repair: materials €735.55, labor €1,151.52, disposal €12.93  --> €1,900.00
+  * Cast Iron Rainwater Downpipe Section (House): Repair: materials €1,119.29, labor €2,881.81, disposal €878.06  --> €4,879.16
+
+Assessed total: €60,499.16
+VAT 20%: €12,099.83
+Total assessed: €72,598.99

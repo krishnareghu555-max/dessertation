@@ -1,0 +1,17 @@
+Invoice No. F260002498
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Beige wool area rug (Household contents): Material €233.70, Labor €55.03, Disposal €61.27  ... €350.00
+  - Dark brown leather armchair (Household contents): Material €1,231.76, Labor €370.38, Disposal €337.19  ... €1,939.33
+  - White linen curtain panel (Household contents): Replacement item value  ... €350.00
+  - Oak wooden side table (Household contents): Material €1,645.16, Labor €372.15, Disposal €353.61  ... €2,370.92
+  - Ceramic decorative floor vase (Household contents): Material €1,871.95, Labor €586.73, Disposal €475.94  ... €2,934.62
+
+Subtotal: €7,944.87
+VAT 20%: €1,588.97
+Total: €9,533.84

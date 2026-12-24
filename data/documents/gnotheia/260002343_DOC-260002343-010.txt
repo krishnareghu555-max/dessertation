@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002343
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €2,320.55, labor €370.71, disposal €410.82  --> €3,102.08
+  * High-pile wool area rug (Household contents): Replacement item value  --> €315.00
+  * Full-grain leather armchair (Household contents): Repair: materials €1,309.81, labor €325.55, disposal €214.94  --> €1,850.30
+  * Varnished pine bookshelf (Household contents): Repair: materials €1,110.12, labor €323.14, disposal €147.30  --> €1,580.56
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €385.67, labor €502.94, disposal €184.37  --> €1,072.98
+
+Assessed total: €7,920.92
+VAT 20%: €1,584.18
+Total assessed: €9,505.10

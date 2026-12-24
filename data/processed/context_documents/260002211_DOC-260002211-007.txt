@@ -1,0 +1,17 @@
+Invoice No. F260002211
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-01-02
+Due Date: 2026-01-16
+
+Items:
+  - Teak outdoor dining table and four matching chairs (Household contents): Material €1,940.13, Labor €736.76, Disposal €264.13  ... €2,941.02
+  - Wicker patio lounge chair set with cushions (Household contents): Replacement item value  ... €250.00
+  - Decorative glazed ceramic garden planters (set of three) (Household contents): Replacement item value  ... €272.81
+  - Wooden deck storage chest with louvered lid (Household contents): Material €1,511.99, Labor €344.52, Disposal €104.07  ... €1,960.58
+  - Cast iron garden fire pit with protective mesh screen (Household contents): Material €1,317.59, Labor €432.07, Disposal €91.14  ... €1,840.80
+
+Subtotal: €7,265.21
+VAT 20%: €1,453.04
+Total: €8,718.25

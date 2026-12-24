@@ -1,0 +1,17 @@
+Invoice No. F260001239
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Natural cedar shake cladding panel array on northeast gable wall (House): Material €503.29, Labor €734.31, Disposal €262.40  ... €1,500.00
+  - Primed spruce fascia board run beneath north roof edge (House): Material €2,962.12, Labor €4,663.35, Disposal €1,729.67  ... €9,355.14
+  - Stained pine soffit ventilation cover adjacent to south dormer opening (House): Material €758.88, Labor €1,584.49, Disposal €156.63  ... €2,500.00
+  - Hardwood window reveal trim surrounding west bedroom exterior aperture (House): Material €682.33, Labor €1,176.81, Disposal €140.86  ... €2,000.00
+  - Composite timber rainscreen plank section on rear elevation lower tier (House): Material €2,606.40, Labor €3,751.33, Disposal €1,642.27  ... €8,000.00
+
+Subtotal: €23,355.14
+VAT 20%: €4,671.03
+Total: €28,026.17

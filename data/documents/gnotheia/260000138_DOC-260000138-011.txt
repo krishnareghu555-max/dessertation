@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000138
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-07-17
+
+Damage assessment:
+  * Floral Velvet Curtain Set (Household contents): Repair: materials €233.10, labor €76.67, disposal €33.23  --> €343.00
+  * Solid Oak Bookcase (Household contents): Repair: materials €1,014.23, labor €207.10, disposal €219.23  --> €1,440.56
+  * Egyptian Cotton Duvet Cover Set (Household contents): Repair: materials €576.17, labor €261.22, disposal €25.81  --> €863.20
+  * Hand-Woven Wool Area Rug (Household contents): Repair: materials €250.77, labor €72.72, disposal €65.01  --> €388.50
+
+Assessed total: €3,035.26
+VAT 20%: €607.05
+Total assessed: €3,642.31

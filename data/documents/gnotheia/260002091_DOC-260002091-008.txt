@@ -1,0 +1,51 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-91
+- Policy ID: PZ-PHI-000000092
+- Claim ID: 260002091
+- Date of loss: 2026-07-26
+- Date reported: 2026-07-27
+- Risk: Waterleakage
+- Cause of loss: Burst pipe from plumbing installation caused water damage
+- Loss summary: Damage to Household contents, Waterleakage expenses, Cleaning and drying property expenses
+- Damage description: Burst pipe from plumbing installation caused water damage
+- Contact address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+- Contact phone: SYN-Phone+884 94 000094
+- Contact IBAN: VLT00 0000 0000 0000 0000 95
+Damaged items
+- 3-seater grey fabric sofa (Household contents / Waterleakage): REPAIR  Estimated cost: €2500
+- Solid oak dining table (Household contents / Waterleakage): REPAIR  Estimated cost: €1100
+- Cotton duvet cover set (Household contents / Waterleakage): REPLACEMENT  Estimated cost: €650
+- Wool blend area rug (Household contents / Waterleakage): REPAIR  Estimated cost: €350
+- Wooden bookshelf unit (Household contents / Waterleakage): REPAIR  Estimated cost: €1200
+Expense claims
+- Waterleakage expenses (Waterleakage expenses / Waterleakage): Estimated cost: €750
+- Cleaning and drying property expenses (Cleaning and drying property expenses / Waterleakage): Estimated cost: €1300
+Incident details
+- Property occupied: True
+- Mitigation: Stopped the source of the leak and contained the spreading water
+Claimant narrative
+[Claimant Information]
+Full Name: SYN-Given-13 SYN-Family-91
+Contact Address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Contact Phone: SYN-Phone+884 94 000094
+Contact IBAN: VLT00 0000 0000 0000 0000 95
+[Policy & Claim Reference]
+Policy ID: PZ-PHI-000000092
+Claim ID: 260002091
+Date of Loss: 2026-07-26
+Date Reported: 2026-07-27
+Risk Category: Waterleakage
+[Incident Narrative]
+On the afternoon of Sunday, July 26, 2026, I was at my residence when I heard a sudden, loud rushing sound coming from the bathroom area. Upon investigation, I discovered that a water supply pipe from our recent plumbing installation had unexpectedly ruptured due to a manufacturing flaw. It was a hot and humid summer day with isolated afternoon thunderstorms, and the burst pipe from the plumbing installation immediately released a significant volume of water throughout the apartment. I took immediate action to mitigate the situation; I shut off the main water supply to stop the source of the leak and began containing the spreading water to prevent it from reaching unaffected areas. I also contacted a licensed emergency plumber who arrived shortly after and confirmed the burst pipe origin.
+[Description of Damaged Items]
+The rapid release of water caused substantial damage to my household contents across multiple rooms. In the living room, my 3-seater grey fabric sofa was heavily water-damaged, with the seat cushions and lower frame fully saturated by standing water, causing deep staining. In the dining area, my solid oak dining table was warped and swollen from direct contact with the flowing water. In the master bedroom, my cotton duvet cover set was completely soaked through from ceiling drips and floor pooling, resulting in destruction. In the hallway, my wool blend area rug was heavily water-stained and waterlogged from the flood runoff. Finally, in the study, my wooden bookshelf unit suffered moderate water damage, with the lower shelves warping and joints separating.
+[Expense Claims]
+I am submitting claims for waterleakage expenses incurred during the management of the incident, as well as cleaning and drying property expenses required to restore the affected areas and items.
+[Declarations]
+I confirm the following statements regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

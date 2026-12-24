@@ -1,0 +1,17 @@
+Invoice No. F260002649
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Rear load-bearing masonry wall (Flat): Material €1,274.59, Labor €3,729.95, Disposal €995.46  ... €6,000.00
+  - Internal plasterboard partition wall (Flat): Replacement item value  ... €6,000.00
+  - Ceramic tiled floor surface (Flat): Replacement item value  ... €8,000.00
+  - Aluminum-framed window assembly (Flat): Replacement item value  ... €1,200.00
+  - Solid wood door frame (Flat): Material €267.41, Labor €433.11, Disposal €99.48  ... €800.00
+
+Subtotal: €22,000.00
+VAT 20%: €4,400.00
+Total: €26,400.00

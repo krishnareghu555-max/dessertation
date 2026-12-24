@@ -1,0 +1,17 @@
+Invoice No. F260001934
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Hand-knotted wool area rug measuring 2x3 meters (Household contents): Replacement item value  ... €150.00
+  - Set of twelve grey cotton bath towels (Household contents): Replacement item value  ... €190.98
+  - Freestanding solid pine utility cabinet (Household contents): Material €1,239.34, Labor €569.02, Disposal €145.39  ... €1,953.75
+  - Stack of three plastic laundry sorting baskets (Household contents): Replacement item value  ... €200.00
+  - Leather-bound family photograph album collection (Household contents): Material €111.44, Labor €24.61, Disposal €8.82  ... €144.87
+
+Subtotal: €2,639.60
+VAT 20%: €527.92
+Total: €3,167.52

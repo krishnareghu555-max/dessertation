@@ -1,0 +1,17 @@
+Invoice No. F260002026
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Interior plaster finish on load-bearing wall beneath south-facing window (Flat): Material €348.33, Labor €676.34, Disposal €175.33  ... €1,200.00
+  - Solid timber skirting boards lining corridor perimeter (Flat): Material €62.64, Labor €116.42, Disposal €20.94  ... €200.00
+  - Engineered wood flooring panels in primary bedroom (Flat): Material €536.38, Labor €766.76, Disposal €196.86  ... €1,500.00
+  - Painted gypsum drywall partition adjacent to utility area (Flat): Material €750.93, Labor €1,013.42, Disposal €526.51  ... €2,290.86
+  - Exterior render coating around rear access door frame (Flat): Material €247.21, Labor €400.66, Disposal €152.13  ... €800.00
+
+Subtotal: €5,990.86
+VAT 20%: €1,198.17
+Total: €7,189.03

@@ -1,0 +1,16 @@
+Invoice No. F260000153
+Supplier: SYN-Contractor-60141
+Address: 201 SYN-Street-60141, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 060140
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Upholstered three-seater sofa (Household contents): Replacement item value  ... €3,764.02
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood dining chair (Household contents): Material €565.42, Labor €171.87, Disposal €40.01  ... €777.30
+  - Cotton duvet cover and pillowcase set (Household contents): Material €303.79, Labor €97.43, Disposal €58.13  ... €459.35
+
+Subtotal: €5,350.67
+VAT 20%: €1,070.13
+Total: €6,420.80

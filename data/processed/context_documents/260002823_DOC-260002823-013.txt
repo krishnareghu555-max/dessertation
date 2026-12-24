@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002823
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * Plasterboard partition wall separating storage room from hallway (Flat): Repair: materials €1,524.37, labor €3,534.99, disposal €640.64  --> €5,700.00
+  * Oak-effect engineered wood flooring (Flat): Replacement item value  --> €4,500.00
+  * Suspended acoustic ceiling panels (Flat): Replacement item value  --> €1,400.00
+  * Solid-core internal wooden door (Flat): Repair: materials €224.50, labor €334.98, disposal €216.52  --> €776.00
+  * Fixed electrical cable trunking (Flat): Repair: materials €1,382.08, labor €2,164.17, disposal €1,303.75  --> €4,850.00
+
+Assessed total: €17,226.00
+VAT 20%: €3,445.20
+Total assessed: €20,671.20

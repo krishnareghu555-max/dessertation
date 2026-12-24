@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL OBSERVATION REPORT
+Report Date: 2026-08-01
+Document Reference: NHMI-MET-2026-0801-SYN04
+Classification: Public Technical Record
+1. LOCATION AND STATION IDENTIFICATION
+Observation Site: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN04-01 (Automated Surface Observing System)
+Reporting Window: 14:00 – 19:00 Local Time
+2. ATMOSPHERIC CONDITIONS SUMMARY
+On 2026-08-01, the local meteorological environment exhibited pronounced convective instability characteristic of late-summer thermal development. A stationary frontal boundary combined with elevated surface heating generated a highly unstable air mass. By mid-afternoon, rapid vertical cloud development was observed, transitioning into organized cumulonimbus structures with associated severe weather phenomena.
+3. QUANTITATIVE MEASUREMENT DATA
+The following parameters were recorded by calibrated instrumentation at the primary station and corroborated by regional radar telemetry:
+- Air Temperature: Peak surface temperature of 34.8°C recorded at 16:15.
+- Relative Humidity: Elevated moisture content of 82% prior to convective onset, decreasing rapidly to 48% during precipitation events.
+- Atmospheric Pressure: A sharp barometric fall was documented, dropping from 1013 hPa at 15:00 to a minimum of 1002 hPa at 17:10, indicating a deepening low-pressure cell.
+- Precipitation: Intense convective rainfall totaling 22.4 mm accumulated within a 50-minute period beginning at 16:40.
+- Wind Velocity: Gusts associated with microburst activity reached 31 m/s (Force 10 equivalent) at 17:05.
+- Electrical Activity: The lightning detection network registered 18 cloud-to-ground discharges within a 3-kilometer radius of the observation site between 16:35 and 17:20.
+4. SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the intensity of convective parameters, including a Convective Available Potential Energy (CAPE) index exceeding 3,100 J/kg and the frequency of electrical discharges, this event is classified under NHMI Severity Code TC-3 (Severe Thunderstorm with High Electrical Hazard). The rapid pressure gradient and intense electromagnetic activity confirm the presence of a high-energy meteorological event capable of inducing transient environmental fluctuations.
+This report certifies the occurrence of the documented meteorological conditions at the specified coordinates and time. Data integrity has been verified against national calibration standards.
+END OF REPORT

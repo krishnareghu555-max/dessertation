@@ -1,0 +1,40 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-19
+- Claim ID: 260001319
+- Date of loss: 2026-07-31
+- Date reported: 2026-08-02
+- Risk: Vandalism
+- Cause of loss: KNX smart home system cyber vandalism — BCU key lockout by unauthorized key
+- Loss summary: Damage to Household contents
+- Damage description: KNX smart home system cyber vandalism — BCU key lockout by unauthorized key
+- Contact address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+- Contact phone: SYN-Phone+884 22 000022
+- Contact IBAN: VLT00 0000 0000 0000 0000 23
+Damaged items
+- three-seater upholstered fabric sofa (Household contents / Vandalism): REPAIR  Estimated cost: €2900
+- large woven wool area rug (Household contents / Vandalism): REPLACEMENT  Estimated cost: €500
+- solid oak wooden dining table (Household contents / Vandalism): REPAIR  Estimated cost: €2400
+- glass-fronted display cabinet (Household contents / Vandalism): REPLACEMENT  Estimated cost: €90
+- set of six ceramic dinner plates (Household contents / Vandalism): REPLACEMENT  Estimated cost: €120
+Incident details
+- Property occupied: False
+- Forced entry: True
+- Entry point: ground-floor window
+- Mitigation: Reported the vandalism to the police
+Claimant narrative
+[CLAIMANT INFORMATION]
+I am SYN-Given-19 SYN-Family-19, the policyholder submitting this claim. My current contact address is 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country. I can be reached by telephone at SYN-Phone+884 22 000022. For any required payments or reimbursements, please utilize my bank account ending in IBAN VLT00 0000 0000 0000 0000 23. Regarding my policy documentation, I currently do not know my policy number and am unable to locate my policy documents at this time. I am requesting that this claim be processed under the active coverage associated with my name and address on file.
+[INCIDENT DETAILS]
+The loss event occurred on the date 2026-07-31. I formally reported the incident on 2026-08-02. The assigned claim identifier is 260001319. At the time of the incident, the property was unoccupied. The risk category for this event is Vandalism. The specific cause of loss is KNX smart home system cyber vandalism — BCU key lockout by unauthorized key. This cyber-induced lockout rendered the building's access control system permanently inoperable and prevented any remote reset, even by the manufacturer. Exploiting this digital failure, unknown third parties gained physical access to the premises by forcing open a ground-floor window. The incident took place during a clear and warm summer evening. A night-shift security patrol officer observed the forced window and visible signs of disturbance from the street and subsequently alerted the authorities. Upon learning of the breach, I immediately reported the vandalism to the police to initiate an official investigation.
+[DESCRIPTION OF DAMAGED HOUSEHOLD CONTENTS]
+Following the forced entry, perpetrators inflicted malicious damage upon movable household contents located throughout the property. I confirm that the building structure itself remains intact, but the following specific items were damaged during the intrusion. In the living room, my three-seater upholstered fabric sofa was heavily damaged; the seat cushions were deeply slashed with an instrument and the backrest was stained with red spray paint. In the central hallway, my large woven wool area rug was destroyed; multiple long gashes were cut across the pile and several corners were torn away. In the dining area, my solid oak wooden dining table was heavily damaged; the tabletop surface was extensively scratched with tools and two legs were fractured near the base from blunt-force impact. In the foyer, my glass-fronted display cabinet was destroyed; the front glass panel was completely shattered inward and the internal wooden shelves were cracked when the unit was struck. Finally, in the kitchen, a set of six ceramic dinner plates stored in a cupboard was destroyed; the plates were shattered into fragments when the cabinet door was kicked open violently by the intruders. These items constitute the full extent of the damaged household contents related to this event.
+[DECLARATIONS]
+I hereby provide the following confirmed statements regarding this claim:
+First, I declare that the damaged household contents described above are owned by me or by permanent household members residing at the insured location.
+Second, I confirm that the insured location is used primarily for private residential purposes.
+Third, I certify that there have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy prior to this incident.
+Fourth, I confirm that immediate mitigating action was taken to prevent further damage once the breach was discovered.
+Fifth, I explicitly allow inspection of the property and the damaged items, and I have preserved the damaged household contents and provided photo documentation prior to any permanent repairs.
+[SUBMISSION NOTES]
+I understand that this submission requires consistency across all documentation, including police reports and photographic evidence. I confirm that the damage described aligns strictly with the physical evidence observed at the scene following the KNX smart home system cyber vandalism — BCU key lockout by unauthorized key. I await further instructions regarding the assessment process and any additional documentation required to finalize the claim.

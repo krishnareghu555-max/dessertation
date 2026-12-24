@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000010
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Double-Glazed Kitchen Window Unit (House): Replacement item value  --> €1,700.00
+  * Living Room Patio Door Fixed Panel (House): Repair: materials €414.82, labor €889.18, disposal €61.00  --> €1,365.00
+  * Bathroom High-Level Ventilation Window (House): Replacement item value  --> €1,900.00
+  * Balcony Access Door Aluminum Frame (House): Repair: materials €381.47, labor €645.09, disposal €248.44  --> €1,275.00
+
+Assessed total: €6,240.00
+VAT 20%: €1,248.00
+Total assessed: €7,488.00

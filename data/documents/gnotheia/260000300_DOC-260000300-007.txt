@@ -1,0 +1,17 @@
+Invoice No. F260000300
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Solid teak rectangular garden dining table (Household contents): Replacement item value  ... €2,894.59
+  - Woven wicker garden lounge chair set (Household contents): Replacement item value  ... €799.14
+  - Outdoor cotton-blend seat cushion collection (Household contents): Material €148.83, Labor €60.85, Disposal €40.32  ... €250.00
+  - Cedar wood outdoor storage chest (Household contents): Material €993.39, Labor €171.49, Disposal €80.89  ... €1,245.77
+  - Cast iron bistro side table (Household contents): Material €1,207.94, Labor €271.49, Disposal €127.55  ... €1,606.98
+
+Subtotal: €6,796.48
+VAT 20%: €1,359.30
+Total: €8,155.78

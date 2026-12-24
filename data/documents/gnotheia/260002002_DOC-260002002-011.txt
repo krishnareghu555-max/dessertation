@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002002
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Reinforced concrete foundation strip (western elevation) (House): Repair: materials €1,925.94, labor €4,089.94, disposal €1,484.12  --> €7,500.00
+  * Load-bearing masonry exterior wall (rear elevation) (House): Repair: materials €2,439.85, labor €5,108.78, disposal €1,651.37  --> €9,200.00
+  * Ground floor reinforced concrete slab (House): Repair: materials €4,369.59, labor €5,467.65, disposal €1,322.76  --> €11,160.00
+  * Timber-framed rear entrance door assembly (House): Repair: materials €423.39, labor €782.31, disposal €194.30  --> €1,400.00
+  * Brick chimney stack base (House): Repair: materials €1,918.65, labor €4,438.42, disposal €1,162.93  --> €7,520.00
+  * Internal plaster partition wall (ground floor) (House): Repair: materials €1,134.61, labor €1,674.62, disposal €493.44  --> €3,302.67
+
+Assessed total: €40,082.67
+VAT 20%: €8,016.53
+Total assessed: €48,099.20

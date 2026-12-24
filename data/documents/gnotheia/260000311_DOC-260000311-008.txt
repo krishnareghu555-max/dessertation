@@ -1,0 +1,17 @@
+Invoice No. F260000311
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Red clay hip and valley roof tiles (House): Replacement item value  ... €20,000.00
+  - Brick chimney stack with concrete cap (House): Material €2,754.19, Labor €4,541.83, Disposal €703.98  ... €8,000.00
+  - Oak ceiling joist beams (House): Material €2,039.75, Labor €5,951.18, Disposal €1,031.56  ... €9,022.49
+  - White painted plasterboard partition wall (House): Material €650.61, Labor €1,710.58, Disposal €325.40  ... €2,686.59
+  - Seamless copper guttering run (House): Material €2,005.98, Labor €4,034.60, Disposal €1,959.42  ... €8,000.00
+
+Subtotal: €47,709.08
+VAT 20%: €9,541.82
+Total: €57,250.90

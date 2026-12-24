@@ -1,0 +1,17 @@
+Invoice No. F260001900
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Main Electrical Distribution Board (Flat): Replacement item value  ... €1,500.00
+  - Residual Current Device Assembly (Flat): Replacement item value  ... €5,000.00
+  - Fixed Copper Wiring Circuit - Kitchen Zone (Flat): Material €197.26, Labor €422.25, Disposal €180.49  ... €800.00
+  - Wall-Mounted Socket Outlet Bank (Flat): Material €20.63, Labor €43.89, Disposal €15.48  ... €80.00
+  - Fixed Electrical Conduit Run (Flat): Material €1,362.36, Labor €2,226.22, Disposal €298.06  ... €3,886.64
+
+Subtotal: €11,266.64
+VAT 20%: €2,253.33
+Total: €13,519.97

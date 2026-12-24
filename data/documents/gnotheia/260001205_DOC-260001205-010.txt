@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001205
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-07-13
+
+Damage assessment:
+  * Oak parquet flooring panels in living room (House): Repair: materials €599.11, labor €844.14, disposal €26.75  --> €1,470.00
+  * Plasterboard partition wall separating hallway and study (House): Repair: materials €3,205.16, labor €5,185.38, disposal €909.46  --> €9,300.00
+  * Painted gypsum ceiling finish in master bedroom (House): Repair: materials €1,160.92, labor €1,939.01, disposal €775.05  --> €3,874.98
+  * Solid pine skirting boards along perimeter of affected rooms (House): Repair: materials €96.19, labor €153.25, disposal €29.56  --> €279.00
+  * Interior oak door frame surrounding main bathroom entrance (House): Repair: materials €408.01, labor €732.81, disposal €259.18  --> €1,400.00
+
+Assessed total: €16,323.98
+VAT 20%: €3,264.80
+Total assessed: €19,588.78

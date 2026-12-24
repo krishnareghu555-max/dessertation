@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000395
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Basement North Load-Bearing Wall (House): Repair: materials €2,299.11, labor €6,545.56, disposal €655.33  --> €9,500.00
+  * Workshop Exterior Window Unit (House): Replacement item value  --> €1,800.00
+  * Interior Gypsum Partition Wall (House): Repair: materials €1,920.40, labor €5,610.01, disposal €1,969.59  --> €9,500.00
+  * Basement Concrete Floor Slab (House): Repair: materials €2,091.70, labor €2,666.68, disposal €1,095.47  --> €5,853.85
+
+Assessed total: €26,653.85
+VAT 20%: €5,330.77
+Total assessed: €31,984.62

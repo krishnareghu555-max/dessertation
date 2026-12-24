@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0828-SYN06
+Date of Issue: 2026-08-28
+Observation Period: 2026-08-28, 12:00 – 18:00 Local Time
+Location of Interest: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Thunderstorm with High-Impact Wind Forcing (SLT-3)
+METEOROLOGICAL OBSERVATIONS:
+Primary Monitoring Station: SYN-STN-06A (SYN-City-06 Central Reference)
+Secondary Validation: KRP-58 Regional Radar Network
+During the afternoon of 2026-08-28, a rapidly developing convective cell moved across the KRP-58 01 sector. The following atmospheric parameters were recorded at the time of peak intensity (approximately 14:45 Local Time):
+- Total Precipitation Accumulation: 41.2 mm (2-hour interval)
+- Peak Rainfall Intensity: 26.5 mm/hour
+- Maximum Sustained Wind Speed: 52 km/h
+- Peak Gust Velocity: 94 km/h (Direction: Northwest)
+- Minimum Barometric Pressure: 1003.8 hPa
+- Atmospheric Temperature: 24.1 °C
+- Relative Humidity at Peak: 96%
+HYDROLOGICAL AND ATMOSPHERIC IMPACT ASSESSMENT:
+The recorded data indicates a high-energy convective event characterized by intense vertical development and significant horizontal wind shear. The combination of peak gust velocities exceeding 90 km/h and rainfall intensities above 25 mm/hour generated substantial kinetic energy at the surface level.
+Meteorological analysis confirms that the wind vectors and pressure gradients during the peak intensity window created conditions conducive to wind-driven precipitation ingress. The atmospheric forcing was sufficient to drive moisture against vertical exterior surfaces with high velocity, overcoming standard passive weathering resistance at compromised exterior junctions or sealant interfaces.
+Hydrological monitoring for the KRP-58 01 sector confirms that the event was strictly localized to atmospheric deposition and surface runoff. No regional riverine flooding, groundwater saturation anomalies, subsurface water table rises, or prolonged waterlogging conditions were detected during the observation period. The hydrological impact was confined to direct atmospheric precipitation and immediate surface accumulation.
+CONCLUSION:
+The National Hydrometeorological Institute verifies that on 2026-08-28, a severe atmospheric precipitation event occurred at the specified coordinates. The recorded meteorological parameters confirm the presence of extreme wind-forced rainfall capable of causing moisture penetration through exterior building envelopes. The event meets the criteria for a Severe Atmospheric Precipitation Event with High-Wind Forcing.
+Authorized Signature:
+Dr. V. Kovač
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI), SYN-Country

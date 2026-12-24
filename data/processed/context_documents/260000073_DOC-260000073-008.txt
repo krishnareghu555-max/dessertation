@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-LGT-2026-08-30-SYN06
+Reporting Station: SYN-06-MET-04 / Lightning Array Node L-28
+Date of Analysis: 2026-08-30
+Subject: Severe Convective Storm and Direct Lightning Discharge Analysis
+LOCATION OF RECORD:
+76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+SYNOPSIS AND ATMOSPHERIC CONDITIONS:
+On 30 August 2026, the regional meteorological network recorded a period of extreme atmospheric instability affecting the KRP-28 administrative zone. A stationary thermal front combined with elevated surface heating generated high Convective Available Potential Energy (CAPE), with values peaking at 2,850 J/kg at 14:00 local time. Surface observations indicated ambient temperatures of 34.2°C and a dew point of 22.8°C, creating a highly saturated environment favorable for rapid updraft development and severe atmospheric electrification.
+EVENT PARAMETERS AND LIGHTNING ACTIVITY:
+Between 15:30 and 17:15 local time, a localized supercell thunderstorm tracked directly over the reporting coordinates. Doppler radar data confirmed maximum reflectivity values of 62 dBZ, indicative of intense precipitation cores and strong vertical motion. The automated lightning detection network registered a peak discharge density of 148 cloud-to-ground (CG) strikes per square kilometer within a 5-kilometer radius of the site.
+At 16:12 local time, the network logged a high-amplitude direct strike event. The return stroke current was measured at 165 kA, exceeding the threshold for extreme structural impact. The strike originated from the base of the primary convective cell and terminated directly on a grounded vertical structure within the immediate vicinity of the reported coordinates. The electric field intensity prior to discharge exceeded 380 kV/m, consistent with a direct vertical lightning attachment.
+SEVERITY CLASSIFICATION AND CONCLUSIONS:
+Based on the recorded electrical and convective parameters, this event is classified under the NHMI Severe Weather Scale as Category 4: Extreme Convective Activity with Direct Lightning Impact. The data confirms a high-intensity, direct lightning discharge occurring during a period of severe atmospheric instability. No significant hydrological inundation, groundwater rise, or secondary flood mechanisms were recorded at the site. The primary physical mechanism is strictly attributable to direct atmospheric electrical discharge and associated thermal energy transfer.
+AUTHORIZED SIGNATURE:
+Dr. V. Novak, Senior Atmospheric Physicist
+National Hydrometeorological Institute, Regional Division SYN-06

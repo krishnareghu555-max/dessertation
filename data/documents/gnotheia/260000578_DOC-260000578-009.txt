@@ -1,0 +1,51 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-0705-SYN01-ATM
+DATE OF ISSUE: 2026-07-05
+REPORTING AUTHORITY: Division of Convective Meteorology and Hydrological Monitoring
+LOCATION OF INTEREST: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document constitutes an official meteorological and hydrological assessment issued by the National Hydrometeorological Institute (NHMI). The purpose of this report is to verify and quantify the atmospheric conditions recorded at the specified coordinates on 2026-07-05. Based on data collected from automated monitoring stations and radar-derived precipitation models, the NHMI confirms the occurrence of a severe convective weather system characterized by intense localized rainfall and high-velocity wind gusts. The recorded parameters are consistent with a high-energy atmospheric event capable of driving precipitation into interior environments through compromised external apertures, resulting in direct moisture exposure to movable contents.
+2. METEOROLOGICAL STATION IDENTIFICATION AND CALIBRATION
+Primary data for this assessment was sourced from the nearest calibrated automated weather station within the regional monitoring network.
+Station Identification Code: NHMI-AUTO-SYN-01
+Station Coordinates: [REDACTED FOR OPERATIONAL SECURITY]
+Altitude Above Mean Sea Level: 245 meters
+Instrumentation Status: Fully Operational / Calibrated
+Data Integrity Check: PASSED
+Reporting Interval: 1-minute aggregated data streams
+All instrumentation, including anemometers, tipping-bucket rain gauges, and barometric sensors, underwent standard pre-event maintenance protocols. No sensor anomalies or data gaps were recorded during the period of interest.
+3. TEMPORAL ANALYSIS AND MEASUREMENT DATA
+The event occurred during the late afternoon hours on 2026-07-05. The following meteorological parameters were recorded during the peak intensity phase of the convective cell:
+Wind Velocity Parameters:
+- Maximum Recorded Gust: 24.5 m/s (88.2 km/h)
+- Sustained Wind Speed (10-min average): 12.8 m/s (46.1 km/h)
+- Wind Direction: Variable, predominantly South-West with rapid veering
+- Gust Factor: 1.92 (indicative of highly turbulent boundary layer conditions)
+Precipitation Parameters:
+- Total Accumulation (Event Duration): 48.2 mm
+- Peak Intensity Rate: 19.4 mm per 10 minutes
+- Raindrop Size Distribution: Broad spectrum with high kinetic energy, consistent with convective updrafts
+- Horizontal Rain Drive: Significant; wind vectors calculated to drive precipitation at acute angles relative to vertical surfaces
+Atmospheric Pressure and Thermodynamics:
+- Surface Pressure Drop: 4.2 hPa over a 45-minute interval
+- Temperature: 24.5°C (ambient), with localized downdraft cooling of 3.5°C
+- Relative Humidity: 94% at peak precipitation
+4. SEVERITY CLASSIFICATION AND STORM PROFILE
+Based on the recorded wind gusts exceeding 24 m/s and precipitation intensity surpassing 18 mm/10 min, this event is officially classified under the NHMI Severe Convective Storm Scale as:
+Classification: CLASS 3 – SEVERE THUNDERSTORM
+Profile: High-Intensity Convective Precipitation with Strong Mechanical Wind Forcing
+The meteorological profile indicates a mature supercell or multi-cell cluster with strong vertical wind shear. These conditions generate significant aerodynamic pressure differentials across exterior barriers and create high-velocity horizontal rain drive. Such atmospheric forcing is mechanically capable of dislodging unsecured lightweight objects and compromising the integrity of external seals, thereby facilitating direct water ingress into interior spaces.
+5. MOISTURE SOURCE VERIFICATION AND HYDROLOGICAL ASSESSMENT
+To ensure accurate attribution of the loss mechanism, the NHMI conducted a concurrent hydrological review of local groundwater and surface water levels.
+- Groundwater Table Status: Stable; no anomalous rise detected.
+- Surface Flooding: None reported; drainage systems remained functional.
+- Riverine Overflow: Absent.
+The moisture source responsible for the environmental exposure is confirmed as exclusively atmospheric convective precipitation. There is no hydrological evidence to support the presence of rising groundwater, subsurface saturation, or inundation from external water bodies. The event profile strictly aligns with damage mechanisms associated with severe weather-induced precipitation ingress.
+6. CONCLUSION
+The National Hydrometeorological Institute certifies that on 2026-07-05, the location at 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country experienced a severe convective storm event. The recorded meteorological parameters—specifically high-velocity wind gusts and intense horizontal precipitation drive—provide definitive scientific evidence of atmospheric conditions capable of causing water intrusion through compromised external barriers. These conditions are consistent with the physical mechanism required to expose interior movable contents to direct rainfall damage. The event is classified as a severe atmospheric precipitation incident, distinct from groundwater or flood-related hydrological events.
+OFFICIAL SIGNATURE:
+Dr. SYN-Name-01
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)
+Synthesized Digital Seal: NHMI-OFFICIAL-2026-0705-VLT00

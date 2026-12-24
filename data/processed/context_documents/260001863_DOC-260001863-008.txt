@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001863
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Ceramic tile flooring in ground-floor kitchen area (House): Replacement item value  --> €11,500.00
+  * Plasterboard wall panels lining central hallway (House): Replacement item value  --> €1,290.00
+  * Reinforced concrete foundation slab perimeter (House): Repair: materials €2,217.05, labor €4,197.58, disposal €1,425.37  --> €7,840.00
+  * Internal cast-iron soil stack pipe (House): Repair: materials €120.29, labor €184.68, disposal €39.03  --> €344.00
+  * Engineered wood subfloor beneath bathroom vanity zone (House): Repair: materials €2,283.44, labor €3,864.07, disposal €1,212.49  --> €7,360.00
+
+Assessed total: €28,334.00
+VAT 20%: €5,666.80
+Total assessed: €34,000.80

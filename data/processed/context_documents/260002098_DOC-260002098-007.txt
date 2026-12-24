@@ -1,0 +1,15 @@
+Invoice No. F260002098
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Samsung QN55Q80C 55-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €1,664.20
+  - Apple MacBook Pro 14-inch M3 Pro laptop (Electronic devices): Replacement item value  ... €2,448.47
+  - Sony PlayStation 5 Digital Edition gaming console (Electronic devices): Replacement item value  ... €678.89
+
+Subtotal: €4,791.56
+VAT 20%: €958.31
+Total: €5,749.87

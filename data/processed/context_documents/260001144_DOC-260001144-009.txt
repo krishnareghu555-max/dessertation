@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001144
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Main Electrical Distribution Board Assembly (House): Replacement item value  --> €1,485.00
+  * Fixed Copper Cable Run (Utility-to-Kitchen Circuit) (House): Repair: materials €5,985.02, labor €10,573.28, disposal €2,941.70  --> €19,500.00
+  * Built-in Heat Pump System Control Interface Panel (House): Replacement item value  --> €1,410.00
+  * Wall-Mounted Socket Outlet Cluster (Utility Room) (House): Replacement item value  --> €90.00
+  * External Earthing Rod Terminal Connection (House): Replacement item value  --> €7,120.00
+
+Assessed total: €29,605.00
+VAT 20%: €5,921.00
+Total assessed: €35,526.00

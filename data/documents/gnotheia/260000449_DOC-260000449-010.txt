@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-SYN-2026-07-17-0042
+DATE OF ISSUE: 2026-07-17
+TIME OF ISSUE: 16:30 CET
+SUBJECT: Meteorological Assessment for Incident at 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby issues this technical assessment regarding atmospheric and hydrological conditions recorded at the specified coordinates on 17 July 2026. Based on data retrieved from the national automated observation network, lightning detection arrays, and regional synoptic models, the NHMI confirms that the subject location was subjected to a severe convective storm event. The recorded meteorological parameters are consistent with the physical mechanisms required to generate high-intensity electromagnetic pulses and electrical surges affecting residential infrastructure.
+2. SYNOPTIC OVERVIEW
+On 17 July 2026, a deep low-pressure system traversed central SYN-Country, interacting with a warm, moisture-laden air mass originating from the southern quadrant. Thermodynamic profiling of the atmosphere over the SYN-City-02 region indicated highly unstable conditions. Convective Available Potential Energy (CAPE) values peaked at 3,200 J/kg between 16:00 and 18:00 CET. The lifting condensation level was depressed, facilitating rapid vertical development of cumulonimbus clouds. Strong wind shear was present, with directional changes exceeding 40 degrees between the 850 hPa and 500 hPa levels, creating an environment highly conducive to organized severe thunderstorm activity.
+3. LOCALIZED METEOROLOGICAL OBSERVATIONS
+Data presented below were recorded by Automated Weather Station ID: AWS-SYN02-E04, located approximately 1.2 kilometers northwest of the incident address. The station operates under strict national calibration protocols and provides minute-by-minute telemetry.
+- Period of Peak Intensity: 18:30 to 19:45 CET
+- Maximum Wind Gust: 32 m/s (115 km/h) recorded at 19:02 CET
+- Mean Wind Speed (10-min avg): 18 m/s during the core event window
+- Precipitation Rate: Peak intensity of 48.5 mm/hour at 19:15 CET
+- Cumulative Precipitation (Event Window): 72.4 mm
+- Barometric Pressure: Rapid depression from 1012 hPa to 994 hPa within a 45-minute period
+- Ambient Temperature: Dropped from 26°C to 18°C post-storm
+- Relative Humidity: Saturated at 98% during peak precipitation
+4. LIGHTNING ACTIVITY AND ELECTROMAGNETIC IMPACT
+The NHMI National Lightning Detection Network (NLND) monitored significant electrical activity within a 5-kilometer radius of the subject property. Between 18:30 and 19:45 CET, the network registered 184 cloud-to-ground (CG) lightning strikes. Of these, 23 strikes were located within a 500-meter radius of the incident coordinates.
+Peak return stroke currents were measured at 42 kiloamperes (kA) at 19:08 CET. The high density of intra-cloud and cloud-to-ground discharges generated intense localized electromagnetic fields. According to standard physical models, such field intensities are sufficient to induce transient overvoltages in connected electrical circuits, communication lines, and low-voltage electronic networks, even in the absence of a direct physical strike to the structure. The temporal correlation between the peak lightning activity and reported power grid fluctuations aligns precisely with the event window.
+5. HYDROLOGICAL ASSESSMENT
+The intense precipitation rate of nearly 50 mm/hour exceeded the infiltration capacity of the local soil profile. Rapid surface saturation occurred, resulting in a sharp increase in the runoff coefficient. Hydrological sensors in the immediate drainage basin recorded a peak discharge event consistent with flash flood conditions in low-lying urban zones. While the primary mechanism at the subject address appears to be electrical in nature, the associated hydrological stress confirms the extreme severity of the convective system.
+6. SEVERITY CLASSIFICATION
+Based on the integrated analysis of wind speeds, precipitation intensity, lightning strike density, and thermodynamic instability, this event is classified under the NHMI Severe Weather Scale as Category IV: Extreme Thunderstorm Activity with High Lightning Density. This classification denotes conditions posing a critical hazard to electrical infrastructure, electronics, and outdoor assets.
+7. TECHNICAL CONCLUSION
+The NHMI confirms that on 17 July 2026, the location 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country was impacted by a severe meteorological event. The recorded parameters—specifically the high-frequency cloud-to-ground lightning strikes, peak current magnitudes exceeding 40 kA, and associated electromagnetic field intensities—provide conclusive scientific evidence supporting the occurrence of a lightning-induced electrical surge event. These conditions are fully consistent with the physical mechanisms capable of causing catastrophic overvoltage damage to connected electronic systems and residential power circuits.
+AUTHORIZED BY:
+Dr. M. Kovac
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Directorate SYN-City-02
+OFFICIAL SEAL APPLIED

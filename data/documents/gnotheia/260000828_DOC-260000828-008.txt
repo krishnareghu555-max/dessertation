@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-15
+Reference ID: NHMI-2026-0715-LTC-01
+Monitoring Station: SYN-WS-01 (SYN-City-01 Regional Observatory)
+EVENT LOCATION:
+31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+EVENT PERIOD:
+18:00 – 21:00 CET, 15 July 2026
+SEVERITY CLASSIFICATION:
+SEVERE THUNDERSTORM WITH DIRECT LIGHTNING IMPACT
+Hazard Category: Atmospheric Electrical Discharge (Cloud-to-Ground)
+METEOROLOGICAL ANALYSIS:
+On the evening of 15 July 2026, the regional synoptic pattern indicated high atmospheric instability across the KRP-13 sector. A rapidly intensifying convective system moved through the vicinity of the reported coordinates between 19:15 and 19:45 CET. Automated weather station SYN-WS-01, located 2.4 km from the event site, recorded the following peak parameters during the convective cell passage:
+- Maximum Wind Gust: 92 km/h (Direction: 245°)
+- Precipitation Intensity: 28.5 mm/hour (Cumulative event total: 42.3 mm)
+- Barometric Pressure: Dropped from 1012 hPa to 1003 hPa within 45 minutes
+- Lightning Activity: 47 cloud-to-ground (CG) discharges detected within a 5 km radius.
+LIGHTNING STRIKE VERIFICATION:
+The NHMI Lightning Detection Network (LDN) logged a high-current direct strike event at 19:22:14 CET. The strike vector, current magnitude (estimated >45 kA), and return stroke characteristics confirm a direct physical impact on a vertical structure at the reported coordinates. The meteorological data correlates exclusively with a direct lightning initiation mechanism. The intensity of the convective event is consistent with high-severity physical damage potential to structures and contents.
+EXCLUSION OF ALTERNATIVE METEOROLOGICAL CAUSES:
+Groundwater monitoring stations in the KRP-13 01 sector reported stable water tables with no anomalous rise or saturation events. Hydrological data confirms the absolute absence of inundation or groundwater-related hazards at the time of the event. Furthermore, atmospheric conditions did not support widespread induced electrical surges or short-circuit mechanisms unrelated to the primary convective cell. The event is meteorologically classified as a direct lightning strike hazard; conditions for indirect lightning surges or non-convective electrical faults were not present in the observational record.
+CONCLUSION:
+The NHMI confirms that the atmospheric conditions on 15 July 2026 were consistent with a severe thunderstorm producing a direct cloud-to-ground lightning strike at the specified location. The meteorological record validates the direct lightning mechanism as the primary weather-related cause of the reported incident.
+AUTHORIZED BY:
+Dr. M. Kovač, Chief Meteorologist
+National Hydrometeorological Institute, Regional Division
+[NHMI OFFICIAL METEOROLOGICAL SEAL]

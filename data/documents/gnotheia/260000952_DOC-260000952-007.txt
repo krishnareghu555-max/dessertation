@@ -1,0 +1,17 @@
+Invoice No. F260000952
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Painted MDF internal hallway storage cupboard carcass (House): Material €1,788.81, Labor €4,352.01, Disposal €1,859.18  ... €8,000.00
+  - Fixed chrome-finished heated towel rail bracket assembly (House): Replacement item value  ... €8,000.00
+  - Laminate surface finish on built-in kitchen island cabinetry (House): Material €6,469.11, Labor €10,281.30, Disposal €3,249.59  ... €20,000.00
+  - Internal plasterboard partition separating utility room (House): Material €1,697.50, Labor €5,336.82, Disposal €965.68  ... €8,000.00
+  - Porcelain toilet pan and seat assembly (House): Replacement item value  ... €1,200.00
+
+Subtotal: €45,200.00
+VAT 20%: €9,040.00
+Total: €54,240.00

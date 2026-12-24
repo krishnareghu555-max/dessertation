@@ -1,0 +1,15 @@
+SITE INSPECTION REPORT
+Inspector: SYN-Inspector-93712
+Inspection Date: 2026-08-07
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Property status: Occupied. Residential dwelling. Summer season conditions confirmed. External weather records verify severe thunderstorm activity with frequent lightning strikes and heavy rainfall on date of loss.
+Primary cause established. Nearby lightning strike damaged the main electrical entrance panel and distribution board. High-voltage surge propagated through internal wiring infrastructure. Overvoltage event verified by licensed building electrician. Main electrical panel located in utility closet. Visible signs of arc flash damage on bus bars. Circuit breakers tripped. Assessment restricted to movable contents. Structural building elements excluded from scope. General interior condition stable. No secondary water intrusion observed.
+Living room inspection. LG OLED55C1 55-inch OLED Television located in entertainment unit. Internal power supply module and display driver board completely fused due to direct voltage spike from wall outlet. Unit non-responsive. Visual inspection confirms internal component failure. Condition: Destroyed.
+Living room. Beige microfiber upholstered armchair positioned directly beside living room wall outlet. Electrical arcing evident at socket. Deep scorch marks and singed fabric visible on seat cushion and backrest. Thermal damage localized to upholstery surface. Condition: Moderately damaged.
+Home office inspection. Apple MacBook Pro 14-inch M2 Laptop found plugged into home office desk charger. Logic board and USB-C charging ports short-circuited and melted from electrical backfeed. Hardware failure total. Condition: Heavily damaged.
+Master bedroom inspection. Sony PlayStation 5 Disc Edition Gaming Console situated in master bedroom gaming corner. Internal capacitors ruptured. Motherboard destroyed by instantaneous overvoltage surge. Component failure widespread. Condition: Destroyed.
+Kitchen inspection. Samsung Galaxy S24 Ultra Smartphone found charging near countertop outlet. Battery swelled. Charging integrated circuit burned out from localized power spike. Device structurally compromised. Condition: Destroyed.
+Dining room inspection. Solid oak wooden dining table examined. Legs and lower apron charred and warped. Intense radiant heat source identified from overheating floor junction box located beneath tabletop. Wood integrity compromised. Condition: Heavily damaged.
+Guest bedroom inspection. White cotton percale bed linen set inspected. Heavy black smoke staining and ash residue covering sheets and pillowcases. Source traced to small electrical fire at bedside socket during surge event. Textile contamination severe. Condition: Lightly damaged.
+Stolen or removed items absent from scene. Empty spaces noted where applicable. No alternate damage mechanisms identified. All observed damage consistent with overvoltage event originating at main electrical entrance panel.
+Photographic documentation referenced P-01 through P-07. Field notes complete. End of report.

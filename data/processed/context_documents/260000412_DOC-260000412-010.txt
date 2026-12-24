@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000412
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Vinyl Composite Tile Flooring Section (House): Replacement item value  --> €7,840.00
+  * Painted MDF Skirting Board Run (House): Repair: materials €85.35, labor €179.39, disposal €14.26  --> €279.00
+  * Internal PVC Soil Pipe Connection Joint (House): Repair: materials €89.05, labor €226.58, disposal €34.37  --> €350.00
+  * Plaster Wall Finishing Surface (House): Repair: materials €2,707.52, labor €6,102.26, disposal €990.22  --> €9,800.00
+  * Timber Sub-Floor Joist Segment (House): Repair: materials €3,667.37, labor €6,381.97, disposal €1,450.66  --> €11,500.00
+
+Assessed total: €29,769.00
+VAT 20%: €5,953.80
+Total assessed: €35,722.80

@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-23
+- Policy ID: PZ-PBI-000000024
+- Claim ID: 260000323
+- Date of loss: 2026-07-09
+- Date reported: 2026-08-08
+- Risk: Groundwater
+- Cause of loss: Prolonged rainfall causing sustained groundwater seepage over multiple days
+- Loss summary: Damage to House
+- Damage description: Prolonged rainfall causing sustained groundwater seepage over multiple days
+- Contact address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+- Contact phone: SYN-Phone+884 26 000026
+- Contact IBAN: VLT00 0000 0000 0000 0000 27
+Damaged items
+- Reinforced concrete basement retaining wall section (north-west elevation) (House / Groundwater): REPAIR  Estimated cost: €10000
+- Plasterboard interior partition wall lining (ground floor central corridor) (House / Groundwater): REPLACEMENT  Estimated cost: €6600
+- Softwood tongue-and-groove subfloor boarding (main living area) (House / Groundwater): REPAIR  Estimated cost: €10000
+- Timber internal door frame assembly with architrave (master bedroom) (House / Groundwater): REPAIR  Estimated cost: €850
+- External sand-lime brick masonry base course with cement render (south elevation) (House / Groundwater): REPAIR  Estimated cost: €2156
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water
+Claimant narrative
+My name is SYN-Given-23 SYN-Family-23, policyholder under ID PZ-PBI-000000024, submitting this claim regarding structural damage to my residential property located at 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country. The loss event originated on July 9, 2026, during a period of continuous heavy summer rainfall that severely saturated the soil surrounding my home. This prolonged precipitation caused the local water table to rise significantly, resulting in sustained groundwater seepage that penetrated the building envelope over multiple days rather than occurring as a single sudden flood event.
+As the groundwater pressure increased, I observed progressive moisture infiltration affecting several structural areas of the house. In the basement, the reinforced concrete retaining wall on the north-west elevation became heavily water-saturated, exhibiting widespread efflorescence, localized spalling of the cement matrix, and persistent dark staining extending up from the foundation. On the ground floor, capillary action from the saturated sub-base migrated upward into the central corridor, destroying the plasterboard interior partition walls through advanced swelling and delamination of the paper facing. The moisture also compromised the main living area, where the softwood tongue-and-groove subfloor boarding warped and cupped across a large section due to gradual absorption from below. Additionally, the prolonged ambient humidity caused the timber internal door frame assembly in the master bedroom to swell and distort, preventing the door from operating normally. Externally, the lowest courses of the sand-lime brick masonry on the south elevation show chronic moisture retention and discoloration consistent with rising damp from the surrounding earth.
+Upon discovering the seepage, I took immediate mitigating action by moving stored belongings to a dry location and beginning the removal of standing water to prevent further deterioration. The property remained occupied solely for residential use throughout this period, and no construction works or intentional acts contributed to this loss. A certified structural engineer has confirmed the progressive groundwater seepage pattern and ruled out surface flooding or pre-existing disrepair.
+I hereby confirm the following declarations regarding this claim:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs
+For verification purposes, please contact me at SYN-Phone+884 26 000026 or process payments via IBAN VLT00 0000 0000 0000 0000 27.

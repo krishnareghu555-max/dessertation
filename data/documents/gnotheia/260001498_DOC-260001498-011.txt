@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001498
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-02-16
+
+Damage assessment:
+  * Asphalt shingle roofing units on south-facing slope (House): Repair: materials €1,783.00, labor €3,799.18, disposal €1,917.82  --> €7,500.00
+  * Wooden roof rafters in central attic span (House): Repair: materials €6,530.26, labor €12,256.64, disposal €713.10  --> €19,500.00
+  * Interior gypsum board ceiling panels in master bedroom (House): Repair: materials €329.97, labor €788.81, disposal €261.22  --> €1,380.00
+  * Plywood roof decking sheets beneath shingles (House): Repair: materials €6,967.40, labor €9,716.56, disposal €1,716.04  --> €18,400.00
+  * Aluminum gutter downspout assembly along east facade (House): Repair: materials €1,541.92, labor €2,240.15, disposal €735.17  --> €4,517.24
+
+Assessed total: €51,297.24
+VAT 20%: €10,259.45
+Total assessed: €61,556.69

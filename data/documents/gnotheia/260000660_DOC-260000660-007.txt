@@ -1,0 +1,17 @@
+Invoice No. F260000660
+Supplier: SYN-Contractor-2786
+Address: 788 SYN-Street-2786, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 002785
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Solid pine wall-mounted bookcase (Household contents): Material €1,016.31, Labor €355.16, Disposal €79.62  ... €1,451.09
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Oak wooden dining sideboard (Household contents): Material €913.57, Labor €354.47, Disposal €267.25  ... €1,535.29
+  - Ceramic glazed floor vase (Household contents): Replacement item value  ... €6,974.89
+  - Linen upholstered sofa cushions (Household contents): Material €201.69, Labor €32.76, Disposal €15.55  ... €250.00
+
+Subtotal: €10,561.27
+VAT 20%: €2,112.25
+Total: €12,673.52

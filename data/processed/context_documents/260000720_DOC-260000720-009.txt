@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+Report Reference: NHMI-2026-0707-LT-SYN03
+Date of Issue: 2026-07-07
+SUBJECT: Severe Convective Weather System and Lightning Activity Assessment
+LOCATION: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+EVENT PERIOD: 14:00 – 18:00 Local Standard Time, 07 July 2026
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms that on 07 July 2026, a high-intensity severe thunderstorm cell developed and traversed the reporting sector of SYN-City-03. Synoptic analysis indicates the event was driven by a stationary frontal boundary interacting with an unstable, moisture-laden air mass. Atmospheric parameters recorded by the NHMI surface network and remote sensing systems exceed national thresholds for severe convective activity, including criteria for intense lightning generation.
+METEOROLOGICAL OBSERVATIONS:
+Primary data was sourced from Automated Weather Station SYN-03-A (located 2.4 km northwest of the subject coordinates) and corroborated by national radar and lightning detection networks.
+- Wind Dynamics: Peak gusts of 104 km/h were recorded at 15:42. Sustained winds averaged 45 km/h during the core passage. Low-level wind shear (0-1 km) exceeded 25 m/s, supporting organized convective structure.
+- Precipitation: Total rainfall accumulation reached 48.7 mm over a 110-minute period. Maximum intensity peaked at 28 mm/hour at 15:50.
+- Thermodynamics: Surface temperature ranged from 29°C pre-onset to 21°C post-cold pool passage. Convective Available Potential Energy (CAPE) values measured at 2,450 J/kg, indicating strong buoyant instability.
+- Pressure: A rapid barometric drop of 8 hPa was observed between 14:30 and 15:15, consistent with intense updraft development.
+LIGHTNING AND ELECTRICAL ACTIVITY ASSESSMENT:
+The National Lightning Detection Network (NLND) registered 189 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reporting location during the event window. Triangulation data localized 14 distinct CG strikes within a 100-meter perimeter of the subject property coordinates.
+Critical electrostatic field mill measurements at Station SYN-03-A recorded a vertical electric field gradient spike exceeding -52 kV/m at 15:57, immediately preceding the primary discharge event. This magnitude indicates a highly charged local environment conducive to direct lightning attachment to elevated structures or terrain features. Radar reflectivity data confirmed a convective core intensity of 62 dBZ directly overhead at the time of the primary electrical discharge.
+CLASSIFICATION AND TECHNICAL DETERMINATION:
+Based on wind velocity, precipitation intensity, lightning density, and radar reflectivity profiles, this event is officially classified as a SEVERE THUNDERSTORM (Category 3) under national synoptic guidelines. The recorded atmospheric physics, particularly the extreme electric field gradients and localized high-density CG strike clustering, provide definitive meteorological evidence supporting the occurrence of a direct lightning strike event at the specified coordinates on the stated date.
+AUTHORIZED SIGNATURE:
+Dr. J. Novak
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

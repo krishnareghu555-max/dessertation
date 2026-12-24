@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002281
+Assessor: SYN-Inspector-13947
+Address: 960 SYN-Street-13947, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 46 013946
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Reinforced masonry load-bearing partition wall (Flat): Repair: materials €1,663.57, labor €3,646.85, disposal €189.58  --> €5,500.00
+  * Suspended gypsum board ceiling grid system (Flat): Replacement item value  --> €5,500.00
+  * Cast concrete staircase stringer and riser assembly (Flat): Repair: materials €1,482.46, labor €2,075.21, disposal €942.33  --> €4,500.00
+  * Fixed timber exterior entry door frame (Flat): Repair: materials €245.55, labor €384.63, disposal €119.82  --> €750.00
+  * Ceramic tile flooring substrate in utility space (Flat): Repair: materials €1,192.36, labor €2,729.18, disposal €578.46  --> €4,500.00
+
+Assessed total: €20,750.00
+VAT 20%: €4,150.00
+Total assessed: €24,900.00

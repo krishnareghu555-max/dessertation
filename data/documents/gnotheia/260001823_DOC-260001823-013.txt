@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001823
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * uPVC double-glazed window unit (House): Replacement item value  --> €1,940.00
+  * Asphalt shingle roofing section (House): Repair: materials €1,443.81, labor €2,201.79, disposal €876.51  --> €4,522.11
+  * Pressure-treated timber boundary fence panel row (House): Replacement item value  --> €1,440.00
+  * Insulated steel sectional garage door panel set (Outbuilding): Repair: materials €403.56, labor €779.70, disposal €216.74  --> €1,400.00
+  * Galvanized steel roller track system (Outbuilding): Replacement item value  --> €3,900.00
+  * Over torsion spring assembly (Outbuilding): Replacement item value  --> €3,900.00
+  * Reinforced concrete lintel beam (Outbuilding): Repair: materials €1,340.19, labor €1,981.29, disposal €578.52  --> €3,900.00
+
+Assessed total: €21,002.11
+VAT 20%: €4,200.42
+Total assessed: €25,202.53

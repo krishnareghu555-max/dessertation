@@ -1,0 +1,16 @@
+Invoice No. F260002647
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Woven natural fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton linen dining tablecloth set (Household contents): Material €97.86, Labor €31.27, Disposal €9.19  ... €138.32
+  - Hardwood shelving unit containing paperback books (Household contents): Material €475.77, Labor €141.10, Disposal €122.99  ... €739.86
+  - Personal paper document storage box (Household contents): Material €104.36, Labor €37.44, Disposal €8.20  ... €150.00
+
+Subtotal: €1,378.18
+VAT 20%: €275.64
+Total: €1,653.82

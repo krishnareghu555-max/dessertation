@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000555
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Smoke-blackened plasterboard ceiling panel (Flat): Repair: materials €436.62, labor €765.43, disposal €197.95  --> €1,400.00
+  * Heat-warped solid wood interior door (Flat): Repair: materials €205.79, labor €460.82, disposal €83.39  --> €750.00
+  * Soot-stained painted gypsum partition wall (Flat): Repair: materials €1,021.40, labor €2,189.07, disposal €721.29  --> €3,931.76
+  * Charred wooden skirting board section (Flat): Replacement item value  --> €182.00
+  * Thermally stressed double-glazed window pane (Flat): Replacement item value  --> €1,164.00
+
+Assessed total: €7,427.76
+VAT 20%: €1,485.55
+Total assessed: €8,913.31

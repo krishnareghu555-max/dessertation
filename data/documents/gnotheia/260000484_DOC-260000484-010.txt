@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000484
+Assessor: SYN-Inspector-16263
+Address: 279 SYN-Street-16263, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 62 016262
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Main copper electrical wiring run connecting distribution board to upper circuits (House): Repair: materials €265.31, labor €416.62, disposal €68.07  --> €750.00
+  * Plasterboard wall cladding panel in central hallway (House): Repair: materials €306.24, labor €892.83, disposal €200.93  --> €1,400.00
+  * Drywall ceiling sheet in kitchen area above exposed cable channel (House): Repair: materials €1,499.45, labor €2,451.33, disposal €1,238.82  --> €5,189.60
+  * Thermal insulation batts surrounding attic electrical conduit (House): Replacement item value  --> €3,400.00
+  * Wooden subfloor joist section near attic access hatch (House): Repair: materials €1,408.97, labor €2,217.72, disposal €621.97  --> €4,248.66
+
+Assessed total: €14,988.26
+VAT 20%: €2,997.65
+Total assessed: €17,985.91

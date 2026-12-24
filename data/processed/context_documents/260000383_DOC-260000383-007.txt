@@ -1,0 +1,17 @@
+Invoice No. F260000383
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Hand-woven cotton bath mat (Household contents): Replacement item value  ... €76.91
+  - Solid oak free-standing linen cupboard (Household contents): Material €1,072.09, Labor €365.74, Disposal €199.29  ... €1,637.12
+  - Set of six terry-cloth towels (Household contents): Replacement item value  ... €100.00
+  - Natural rattan laundry storage hamper (Household contents): Material €133.51, Labor €42.88, Disposal €23.61  ... €200.00
+  - Glazed ceramic floor vase (Household contents): Material €3,082.78, Labor €507.41, Disposal €470.28  ... €4,060.47
+
+Subtotal: €6,074.50
+VAT 20%: €1,214.90
+Total: €7,289.40

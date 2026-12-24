@@ -1,0 +1,17 @@
+Invoice No. F260002461
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood antique dining sideboard (Household contents): Replacement item value  ... €6,504.14
+  - Cashmere knit throw blankets (Household contents): Replacement item value  ... €350.00
+  - Full-grain leather reading chair (Household contents): Replacement item value  ... €792.67
+  - Decorative ceramic vase collection (Household contents): Replacement item value  ... €6,907.98
+
+Subtotal: €14,904.79
+VAT 20%: €2,980.96
+Total: €17,885.75

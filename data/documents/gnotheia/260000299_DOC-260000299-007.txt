@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Policy ID: PZ-PBI-000000100
+- Claim ID: 260000299
+- Date of loss: 2026-02-25
+- Date reported: 2026-02-26
+- Risk: Weight of snow or ice
+- Cause of loss: Snow caused a carport structure to collapse
+- Loss summary: Damage to House
+- Damage description: Snow caused a carport structure to collapse
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- Exterior reinforced brick masonry wall section (House / Weight of snow or ice): REPAIR  Estimated cost: €7500
+- Glulam timber roof rafter assembly (House / Weight of snow or ice): REPLACEMENT  Estimated cost: €17500
+- Gypsum plasterboard ceiling lining panels (House / Weight of snow or ice): REPAIR  Estimated cost: €900
+- Thermally broken aluminum casement window unit (House / Weight of snow or ice): REPAIR  Estimated cost: €1300
+- Treated softwood floor joist array (House / Weight of snow or ice): REPAIR  Estimated cost: €7000
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe below the affected structure; Arranged professional assessment of the damage
+Claimant narrative
+On the night of February 25, 2026, severe winter snow caused the carport structure to collapse at my residence. The impact heavily damaged the north-facing exterior brick wall and shattered a ground-floor aluminum window. The excessive snow load also destroyed the main roof’s glulam rafters, allowing meltwater to soak the ceiling plasterboard and warp the hallway floor joists. I immediately made the area below the collapse safe and arranged a professional structural assessment. As the sole owner of this residential property, I confirm there was no maintenance neglect, material increase in risk, or change of use contributing to this loss.

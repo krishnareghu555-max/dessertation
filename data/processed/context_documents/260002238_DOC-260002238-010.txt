@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002238
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * heavy solid-oak double bed frame (Household contents): Replacement item value  --> €2,352.45
+  * deep-red velvet three-seater sofa (Household contents): Repair: materials €2,426.73, labor €559.65, disposal €413.62  --> €3,400.00
+  * large hand-knotted wool area rug (Household contents): Repair: materials €245.74, labor €81.44, disposal €50.82  --> €378.00
+  * antique glass-door corner display cabinet (Household contents): Replacement item value  --> €90.00
+  * set of twelve white porcelain dinner plates (Household contents): Repair: materials €105.53, labor €16.62, disposal €17.85  --> €140.00
+  * polished brass floor-standing lamp base (Household contents): Repair: materials €528.38, labor €154.47, disposal €87.24  --> €770.09
+
+Assessed total: €7,130.54
+VAT 20%: €1,426.11
+Total assessed: €8,556.65

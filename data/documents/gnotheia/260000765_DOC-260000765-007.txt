@@ -1,0 +1,17 @@
+Invoice No. F260000765
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-07-22
+Due Date: 2026-08-05
+
+Items:
+  - Three-seater grey linen fabric sofa (Household contents): Material €2,355.41, Labor €752.69, Disposal €605.00  ... €3,713.10
+  - Large hand-knotted wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Tall solid oak freestanding wardrobe (Household contents): Material €1,388.72, Labor €280.20, Disposal €91.52  ... €1,760.44
+  - Pair of heavy velvet blackout window drapes (Household contents): Material €284.10, Labor €65.96, Disposal €33.10  ... €383.16
+  - Set of four upholstered dining side chairs (Household contents): Material €575.97, Labor €160.27, Disposal €46.76  ... €783.00
+
+Subtotal: €6,989.70
+VAT 20%: €1,397.94
+Total: €8,387.64

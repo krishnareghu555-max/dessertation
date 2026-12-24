@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002355
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,084.42, labor €417.89, disposal €200.67  --> €1,702.98
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Apple MacBook Pro 14-inch (M3 Chip, 2024 Model) (Electronic devices): Repair: materials €2,072.85, labor €464.01, disposal €162.65  --> €2,699.51
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * Denon AVR-X2800H Surround Sound Receiver (Electronic devices): Replacement item value  --> €2,118.35
+  * Netgear Nighthawk AX12 Wi-Fi 6 Router (Electronic devices): Repair: materials €372.77, labor €47.31, disposal €48.25  --> €468.33
+
+Assessed total: €10,791.82
+VAT 20%: €2,158.36
+Total assessed: €12,950.18

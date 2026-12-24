@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0809-LT-08
+Date of Issue: 2026-08-09
+SUBJECT: ANALYSIS OF SEVERE CONVECTIVE STORM ACTIVITY AND ELECTRICAL DISCHARGE
+1. LOCATION AND SCOPE
+This report provides a technical assessment of the meteorological conditions and electrical activity recorded on the 9th of August, 2026. The analysis focuses on the specific geographic coordinates corresponding to the address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country. The data presented herein is derived from the NHMI national monitoring network and is intended to establish the atmospheric context of the event.
+2. MONITORING STATION DATA
+Primary data was sourced from Automatic Weather Station (AWS) ID: NHMI-SYN-08-22, located 2.8 kilometers North-East of the subject location. Secondary data includes lightning detection network logs (LDN-NET) and Doppler radar reflectivity scans.
+3. METEOROLOGICAL CONDITIONS
+On the date of the event, the region experienced a rapid development of severe convective storms. By late afternoon, specifically between 15:00 and 16:30 local time, the atmospheric profile indicated extreme instability.
+Recorded Parameters at Peak Intensity (15:35):
+- Air Temperature: 34.2°C
+- Relative Humidity: 82%
+- Atmospheric Pressure: 1001.5 hPa (falling rapidly)
+- Wind Speed: Sustained 16.5 m/s; Gusts recorded at 29.0 m/s from the South-West quadrant.
+- Precipitation Rate: 12.4 mm/hour, with a total accumulation of 18.5 mm over the 45-minute period of peak activity.
+4. ELECTRICAL ACTIVITY ASSESSMENT
+The Lightning Detection Network (LDN) registered a significant surge in electrical activity starting at 15:10. The data confirms a high density of Cloud-to-Ground (CG) discharges within a 3-kilometer radius of the subject location.
+Key Electrical Metrics:
+- Total CG Strokes (15:10–16:00): 58 events.
+- Peak Stroke Density: 12 strokes per square kilometer recorded at 15:32.
+- Discharge Type: The network logged multiple high-current positive and negative polarity strikes consistent with mature thunderstorm cells.
+Radar analysis confirms a high-intensity precipitation core (>60 dBZ) directly overhead the subject coordinates at the time of peak electrical activity. The spatial distribution of the recorded strikes validates the presence of a direct impact zone. The frequency and proximity of the Cloud-to-Ground discharges indicate a statistically significant probability of direct atmospheric electrical contact with elevated structures in the immediate vicinity.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded wind gusts, precipitation intensity, and electrical discharge frequency, the event is classified as a Severe Thunderstorm (Level 4). The meteorological data conclusively demonstrates that the atmospheric conditions on 2026-08-09 were sufficient to generate direct lightning strikes. The recorded parameters support the occurrence of a direct electrical discharge event impacting the specified geographic area during the late afternoon.
+END OF REPORT.

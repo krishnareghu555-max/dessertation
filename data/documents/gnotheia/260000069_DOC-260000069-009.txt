@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-08-16
+REPORT ID: NHMI-2026-08-16-SYN02-ATM-04
+MONITORING LOCATION:
+72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+PRIMARY REFERENCE STATION:
+NHMI-SYN02-AFT-16 (Synthetic Urban Convective Array)
+Coordinates: 48.12N, 17.45E (Synthetic Reference Grid)
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with High-Intensity Atmospheric Precipitation
+EXECUTIVE SUMMARY:
+On 16 August 2026, a localized severe convective storm cell developed directly over the monitoring zone. The event was characterized by rapid vertical cloud development, intense precipitation rates, and strong directional wind gusts associated with cold pool outflows. Meteorological observations confirm the primary hydrological mechanism was direct atmospheric precipitation driven by convective instability. This report verifies the atmospheric origin of the moisture ingress and excludes alternative hydrological sources such as fluvial overflow or subsurface groundwater rise.
+METEOROLOGICAL MEASUREMENT DATA:
+The following parameters were recorded by calibrated instruments at the primary reference station during the active event window (13:45–15:30 local time):
+- Total Precipitation Accumulation: 54.2 mm
+- Peak Precipitation Intensity: 19.8 mm/15min (recorded at 14:18)
+- Sustained Wind Speed: 42 km/h
+- Maximum Wind Gust: 102 km/h (Direction: NW, driving precipitation against SE-facing elevations)
+- Atmospheric Pressure: Rapid fall from 1009 hPa to 990 hPa within 50 minutes
+- Surface Air Temperature: 29.6°C pre-storm, dropping to 21.4°C during peak intensity
+- Lightning Activity: 38 cloud-to-ground strikes within a 5 km radius
+- Visibility: Reduced to <200 meters during peak rainfall intensity
+HYDROLOGICAL SOURCE VERIFICATION:
+Field analysis and radar verification confirm the event remains strictly classified as an atmospheric precipitation incident. The combination of high-intensity rainfall (>15 mm/15 min) and directional wind gusts exceeding 95 km/h generated significant hydrostatic pressure on building envelopes, sufficient to force moisture through degraded structural seals or window frames via wind-driven rain infiltration. 
+Crucially, hydrological surveys confirm zero contribution from surface water runoff accumulation, riverine flooding, or rising groundwater levels. No waterlogging, ponding, or aquifer saturation was detected at the site. The moisture ingress mechanism is directly attributable to convective storm dynamics and wind-driven atmospheric precipitation, consistent with standard atmospheric loss classifications.
+SEVERITY CLASSIFICATION & CONCLUSION:
+NHMI Severity Index: Level 3 (Severe Convective Storm)
+Risk Category: Atmospheric Precipitation / Wind-Driven Rain Infiltration
+Magnitude Assessment: The intensity of the recorded meteorological parameters is consistent with significant moisture infiltration events requiring structural remediation.
+Report Status: Verified and Final
+AUTHORIZED SIGNATURE:
+Dr. A. SYN-Meteorologist
+Senior Hydrological Analyst
+National Hydrometeorological Institute (NHMI)
+2026-08-16

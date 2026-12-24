@@ -1,0 +1,14 @@
+Damage Calculation No. KS260000954
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * kitchen appliances and utensils (Household contents): Repair: materials €265.81, labor €55.84, disposal €35.35  --> €357.00
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €398.06, labor €762.74, disposal €250.94  --> €1,411.74
+
+Assessed total: €1,768.74
+VAT 20%: €353.75
+Total assessed: €2,122.49

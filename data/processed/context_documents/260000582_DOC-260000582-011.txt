@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000582
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Triple-pane insulated window assembly (Kitchen North Wall) (Flat): Replacement item value  --> €1,104.00
+  * Reinforced concrete load-bearing wall segment (Kitchen-Living Partition) (Flat): Repair: materials €1,326.46, labor €3,160.85, disposal €1,012.69  --> €5,500.00
+  * Exterior solid-core entrance door jamb assembly (Flat): Repair: materials €196.98, labor €386.74, disposal €166.28  --> €750.00
+  * Suspended acoustic tile ceiling grid (Adjacent Corridor) (Flat): Replacement item value  --> €5,500.00
+  * Ceramic mosaic tiling substrate (Kitchen Floor Epicenter Zone) (Flat): Repair: materials €2,522.94, labor €4,228.64, disposal €1,008.42  --> €7,760.00
+
+Assessed total: €20,614.00
+VAT 20%: €4,122.80
+Total assessed: €24,736.80

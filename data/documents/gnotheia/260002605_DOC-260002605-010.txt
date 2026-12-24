@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002605
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Ceramic tiled laundry room floor (House): Replacement item value  --> €10,560.00
+  * PVC main drainage stack branch (House): Repair: materials €2,114.93, labor €3,910.51, disposal €1,334.56  --> €7,360.00
+  * Plaster-rendered interior wall surface (House): Repair: materials €3,162.27, labor €4,609.78, disposal €1,727.95  --> €9,500.00
+  * Solid wood skirting boards (House): Replacement item value  --> €250.00
+  * Mineral wool sub-floor insulation layer (House): Replacement item value  --> €10,800.00
+
+Assessed total: €38,470.00
+VAT 20%: €7,694.00
+Total assessed: €46,164.00

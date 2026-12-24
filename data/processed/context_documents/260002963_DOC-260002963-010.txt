@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002963
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * External brick chimney stack assembly (House): Replacement item value  --> €7,680.00
+  * Clay slate roofing panels (House): Repair: materials €282.53, labor €835.79, disposal €216.68  --> €1,335.00
+  * Internal load-bearing partition wall plaster finish (House): Repair: materials €2,132.01, labor €6,521.76, disposal €846.23  --> €9,500.00
+  * Timber-framed sash window unit (House): Replacement item value  --> €1,880.00
+
+Assessed total: €20,395.00
+VAT 20%: €4,079.00
+Total assessed: €24,474.00

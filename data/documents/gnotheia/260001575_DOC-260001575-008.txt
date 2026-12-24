@@ -1,0 +1,17 @@
+Invoice No. F260001575
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Section of terracotta ridge tiling along rear slope (House): Material €2,438.77, Labor €4,024.02, Disposal €1,537.21  ... €8,000.00
+  - Upper course of red-brick chimney stack (House): Material €2,021.88, Labor €5,198.76, Disposal €779.36  ... €8,000.00
+  - Copper valley flashing assembly at junction of two roof slopes (House): Replacement item value  ... €20,000.00
+  - Rendered finish on external south-facing gable wall (House): Material €1,790.50, Labor €3,207.37, Disposal €1,201.17  ... €6,199.04
+  - Main consumer unit housing and internal busbar connections (House): Material €481.78, Labor €667.34, Disposal €350.88  ... €1,500.00
+
+Subtotal: €43,699.04
+VAT 20%: €8,739.81
+Total: €52,438.85

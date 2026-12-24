@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001855
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Kitchen ceramic floor tiling (House): Repair: materials €4,083.28, labor €6,847.97, disposal €568.75  --> €11,500.00
+  * Hallway wall plasterwork (House): Repair: materials €2,253.04, labor €4,864.59, disposal €2,382.37  --> €9,500.00
+  * Ground-floor wooden skirting boards (House): Repair: materials €3,660.47, labor €4,771.75, disposal €1,887.78  --> €10,320.00
+  * Internal soil pipe gaskets (House): Replacement item value  --> €344.00
+
+Assessed total: €31,664.00
+VAT 20%: €6,332.80
+Total assessed: €37,996.80

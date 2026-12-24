@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001519
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * High-back upholstered fabric armchair (Household contents): Replacement item value  --> €2,009.90
+  * Solid oak rectangular coffee table (Household contents): Replacement item value  --> €2,878.21
+  * Thick-woven wool hallway runner (Household contents): Replacement item value  --> €1,853.45
+  * Free-standing pine bookshelf unit (Household contents): Repair: materials €1,087.54, labor €381.58, disposal €119.05  --> €1,588.17
+
+Assessed total: €8,329.73
+VAT 20%: €1,665.95
+Total assessed: €9,995.68

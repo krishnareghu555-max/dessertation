@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001721
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * North-Facing Exterior Load-Bearing Wall (House): Repair: materials €3,184.64, labor €4,786.65, disposal €1,528.71  --> €9,500.00
+  * External Rendered Plaster Finish (House): Repair: materials €1,393.05, labor €4,212.83, disposal €1,894.12  --> €7,500.00
+  * Ground Floor Timber Window Frame (House): Replacement item value  --> €1,900.00
+  * Internal Plaster Partition Wall (House): Repair: materials €2,255.91, labor €3,304.19, disposal €786.26  --> €6,346.36
+  * Attached Structural Decking Joist (House): Repair: materials €2,179.27, labor €3,664.78, disposal €1,275.95  --> €7,120.00
+
+Assessed total: €32,366.36
+VAT 20%: €6,473.27
+Total assessed: €38,839.63

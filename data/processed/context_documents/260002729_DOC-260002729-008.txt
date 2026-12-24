@@ -1,0 +1,12 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-08-03
+Event Date: 2026-08-03
+Location: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Monitoring Station ID: SYN-STN-02-KRP
+METEOROLOGICAL ASSESSMENT:
+Late afternoon observations recorded severe convective activity within the designated sector. Ambient temperature peaked at 35.8 °C, accompanied by rapid barometric fluctuations ranging from 998 to 1012 hPa. Intermittent heavy precipitation was measured at 22.6 mm/hr, with sustained wind gusts reaching 48 km/h.
+ELECTRICAL ACTIVITY:
+The primary monitoring node logged 142 cloud-to-ground lightning strikes within a 5-kilometer radius. Peak electromagnetic field intensity reached 18.5 kV/m, indicating extreme atmospheric electrical potential and ionization density.
+SEVERITY CLASSIFICATION: HIGH.
+The recorded parameters confirm a localized severe thunderstorm event characterized by intense electrostatic discharge and significant atmospheric instability, consistent with conditions capable of inducing high-voltage transients in regional infrastructure networks.

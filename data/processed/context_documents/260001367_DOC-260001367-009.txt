@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001367
+Assessor: SYN-Inspector-8318
+Address: 326 SYN-Street-8318, SYN-City-08, KRP-22 01, SYN-Country
+Property Address: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Phone: SYN-Phone+884 17 008317
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Solid oak rectangular dining table (Household contents): Repair: materials €1,803.19, labor €636.97, disposal €318.42  --> €2,758.58
+  * Hand-woven jute area rug (Household contents): Replacement item value  --> €308.00
+  * Upholstered linen reading chair (Household contents): Repair: materials €640.30, labor €170.30, disposal €49.03  --> €859.63
+  * Ceramic glazed mantel clock (Household contents): Repair: materials €305.91, labor €77.57, disposal €54.89  --> €438.37
+  * Leather-bound archival document box (Household contents): Repair: materials €87.39, labor €13.03, disposal €30.08  --> €130.50
+
+Assessed total: €4,495.08
+VAT 20%: €899.02
+Total assessed: €5,394.10

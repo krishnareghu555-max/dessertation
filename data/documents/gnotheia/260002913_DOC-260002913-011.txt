@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002913
+Assessor: SYN-Inspector-60323
+Address: 383 SYN-Street-60323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Phone: SYN-Phone+884 22 060322
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Fired-Clay Pantile Roofing Units (House): Replacement item value  --> €7,500.00
+  * External Brick Chimney Stack (House): Repair: materials €2,229.32, labor €4,403.87, disposal €486.81  --> €7,120.00
+  * Lead Valley Flashing (House): Replacement item value  --> €7,500.00
+  * Hardwood Fascia Board (House): Repair: materials €2,160.03, labor €5,173.67, disposal €186.30  --> €7,520.00
+  * Internal Plaster Ceiling Surface (House): Repair: materials €2,826.55, labor €6,451.32, disposal €222.13  --> €9,500.00
+
+Assessed total: €39,140.00
+VAT 20%: €7,828.00
+Total assessed: €46,968.00

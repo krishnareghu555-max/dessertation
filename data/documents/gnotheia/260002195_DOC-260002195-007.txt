@@ -1,0 +1,16 @@
+Invoice No. F260002195
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Solid oak four-poster bed frame (Household contents): Material €1,984.70, Labor €355.86, Disposal €158.96  ... €2,499.52
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Mahogany dining sideboard (Household contents): Material €1,195.55, Labor €227.89, Disposal €231.22  ... €1,654.66
+  - Cotton storage trunk set (Household contents): Material €421.67, Labor €116.94, Disposal €28.73  ... €567.34
+
+Subtotal: €5,071.52
+VAT 20%: €1,014.30
+Total: €6,085.82

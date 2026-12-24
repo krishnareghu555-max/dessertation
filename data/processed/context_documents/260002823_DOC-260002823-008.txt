@@ -1,0 +1,17 @@
+Invoice No. F260002823
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Plasterboard partition wall separating storage room from hallway (Flat): Material €1,766.88, Labor €3,805.18, Disposal €427.94  ... €6,000.00
+  - Oak-effect engineered wood flooring (Flat): Replacement item value  ... €5,000.00
+  - Suspended acoustic ceiling panels (Flat): Replacement item value  ... €1,500.00
+  - Solid-core internal wooden door (Flat): Material €258.52, Labor €367.00, Disposal €174.48  ... €800.00
+  - Fixed electrical cable trunking (Flat): Material €1,559.58, Labor €2,335.46, Disposal €1,104.96  ... €5,000.00
+
+Subtotal: €18,300.00
+VAT 20%: €3,660.00
+Total: €21,960.00

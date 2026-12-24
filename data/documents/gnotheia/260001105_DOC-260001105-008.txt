@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001105
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Hand-woven jute area rug (Household contents): Replacement item value  --> €308.00
+  * Solid oak sideboard cabinet (Household contents): Repair: materials €893.53, labor €390.38, disposal €288.70  --> €1,572.61
+  * Linen-cotton blend curtain panel (Household contents): Repair: materials €251.91, labor €46.54, disposal €16.55  --> €315.00
+  * Woven rattan storage basket (Household contents): Replacement item value  --> €190.00
+  * Leather-upholstered footstool (Household contents): Repair: materials €505.71, labor €147.47, disposal €119.98  --> €773.16
+
+Assessed total: €3,158.77
+VAT 20%: €631.75
+Total assessed: €3,790.52

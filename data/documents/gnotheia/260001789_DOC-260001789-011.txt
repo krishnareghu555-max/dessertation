@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001789
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Cast-iron soil drainage stack section (House): Replacement item value  --> €7,500.00
+  * Gypsum plasterboard partition wall lining (House): Repair: materials €3,095.12, labor €5,189.18, disposal €1,415.70  --> €9,700.00
+  * Copper domestic hot water riser pipe (House): Repair: materials €86.56, labor €203.20, disposal €58.24  --> €348.00
+  * uPVC double-glazed casement window assembly (House): Replacement item value  --> €1,780.00
+  * l-framed suspended acoustic ceiling system (House): Replacement item value  --> €9,500.00
+  * Solid-core timber interior door leaf (House): Repair: materials €383.70, labor €694.32, disposal €211.98  --> €1,290.00
+
+Assessed total: €30,118.00
+VAT 20%: €6,023.60
+Total assessed: €36,141.60

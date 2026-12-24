@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002391
+Assessor: SYN-Inspector-6323
+Address: 329 SYN-Street-6323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 22 006322
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * White-painted gypsum board ceiling panel (Flat): Repair: materials €393.94, labor €879.33, disposal €196.73  --> €1,470.00
+  * Solid oak hardwood floorboards (Flat): Replacement item value  --> €4,500.00
+  * Smooth-finish plastered interior wall coating (Flat): Repair: materials €1,446.11, labor €2,429.43, disposal €952.66  --> €4,828.20
+  * Ceramic tiled bathroom wall cladding (Flat): Repair: materials €364.68, labor €523.09, disposal €72.23  --> €960.00
+  * Painted softwood internal door casing (Flat): Repair: materials €147.30, labor €431.23, disposal €171.47  --> €750.00
+
+Assessed total: €12,508.20
+VAT 20%: €2,501.64
+Total assessed: €15,009.84

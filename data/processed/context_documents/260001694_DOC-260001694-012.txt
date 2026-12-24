@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001694
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Utility Room Plasterboard Wall Partition System (House): Replacement item value  --> €9,500.00
+  * Engineered Hardwood Floor Decking (House): Repair: materials €4,218.56, labor €6,196.80, disposal €984.64  --> €11,400.00
+  * Copper Water Supply Pipe Network (House): Repair: materials €127.00, labor €265.06, disposal €57.94  --> €450.00
+  * Painted Timber Door Frame Assembly (House): Repair: materials €451.77, labor €887.35, disposal €60.88  --> €1,400.00
+  * Electrical Wiring Conduit Infrastructure (House): Replacement item value  --> €750.00
+
+Assessed total: €23,500.00
+VAT 20%: €4,700.00
+Total assessed: €28,200.00

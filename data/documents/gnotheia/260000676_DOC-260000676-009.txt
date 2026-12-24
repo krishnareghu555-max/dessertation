@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL HYDRO-METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-HYD-2026-0807-SYN09
+Issuance Date: 2026-08-07
+Reporting Authority: Division of Atmospheric Dynamics and Hydrological Monitoring
+SUBJECT: Technical Assessment of Convective Precipitation and Surface Water Accumulation
+LOCATION OF INTEREST: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+EVENT DATE: 2026-08-07
+EXECUTIVE SUMMARY:
+This document constitutes the official hydro-meteorological record for the specified coordinates on 2026-08-07. Data aggregated from the national monitoring grid confirms the development of a severe localized convective storm system. The recorded atmospheric parameters and precipitation intensities are consistent with mechanisms that generate rapid surface water accumulation and temporary inundation. This report provides the technical basis for understanding the environmental conditions present during the reported event window.
+METEOROLOGICAL CONDITIONS AND ATMOSPHERIC PROFILE:
+During the early afternoon hours, the region experienced a stable thermal regime characterized by elevated surface temperatures. Readings from Station SYN-MET-09-A indicated temperatures rising to 29.8°C by 14:30, accompanied by relative humidity levels exceeding 84% and a dew point of 26.5°C. A distinct pressure trough moved through the area, with barometric pressure dropping by 5.1 hPa between 13:00 and 15:45. By 16:00, Convective Available Potential Energy (CAPE) values surged past 2,300 J/kg, signaling extreme atmospheric instability and a high probability of severe convective activity. Radar imagery from the SYN-RAD-09 sector confirmed the rapid intensification of a mesoscale convective complex directly over the target zone.
+HYDROLOGICAL DATA AND PRECIPITATION INTENSITY:
+At approximately 16:20 local time, the convective system initiated a period of intense precipitation. Automated tipping-bucket rain gauges recorded a peak intensity of 52.4 mm per hour between 16:30 and 17:00. Total accumulated rainfall for the event duration (16:00–18:45) reached 71.2 mm. Associated downdrafts produced wind gusts peaking at 96 km/h. The precipitation rate substantially exceeded the maximum infiltration capacity of the local soil strata, leading to immediate and widespread surface runoff generation.
+FLOODING MECHANISM AND HYDROLOGICAL RESPONSE:
+The rapid influx of surface water overwhelmed existing perimeter drainage systems, resulting in temporary ponding and subsurface saturation. Hydrological analysis suggests the inundation originated primarily from localized convective runoff, though the exact demarcation between overland flow and potential adjacent watercourse influence remains technically inconclusive due to micro-topographical factors. The event duration and intensity align with standard parameters for flash-flood generation in urbanized environments.
+OFFICIAL CLASSIFICATION:
+- EVENT TYPE: SEVERE CONVECTIVE STORM WITH LOCALIZED FLOODING
+- METEOROLOGICAL SEVERITY: LEVEL 3 (SEVERE)
+- HYDROLOGICAL IMPACT: SIGNIFICANT SURFACE WATER ACCUMULATION
+This report is issued solely as a technical record of meteorological and hydrological conditions.

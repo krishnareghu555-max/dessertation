@@ -1,0 +1,17 @@
+Invoice No. F260000151
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Tempered glass shower enclosure panel (Flat): Replacement item value  ... €1,500.00
+  - Fixed glass side panel adjacent to shower door (Flat): Material €398.41, Labor €862.44, Disposal €239.15  ... €1,500.00
+  - Stainless steel built-in shower tray (Flat): Material €383.74, Labor €656.57, Disposal €159.69  ... €1,200.00
+  - Ceramic wall tiling behind shower zone (Flat): Material €1,508.73, Labor €2,412.44, Disposal €773.57  ... €4,694.74
+  - Interior glazed corridor partition door (Flat): Material €266.34, Labor €480.37, Disposal €53.29  ... €800.00
+
+Subtotal: €9,694.74
+VAT 20%: €1,938.95
+Total: €11,633.69

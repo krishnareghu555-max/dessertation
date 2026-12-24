@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE NO: NHMI-2026-0825-SYN09-49
+DATE OF ISSUE: 2026-08-25
+REPORT TYPE: Severe Convective Storm and Large Hail Analysis
+LOCATION: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN09-AUTO-49 (Automated Surface Observing System)
+EVENT SUMMARY:
+On 25 August 2026, between 14:10 and 16:45 local time, the NHMI regional monitoring network recorded the passage of a high-intensity severe thunderstorm cell over the SYN-City-09 sector. The event is classified under the NHMI Severe Weather Scale as Level IV: Severe Thunderstorm with Large Hail and Intense Rainfall. This report details the measured atmospheric parameters and hydrological conditions associated with the event.
+THERMODYNAMIC AND KINEMATIC PROFILE:
+Pre-storm thermodynamic profiling indicated a highly unstable atmospheric column, with Convective Available Potential Energy (CAPE) exceeding 2,950 J/kg. Surface temperatures reached 28.4°C prior to the arrival of the primary microburst downdraft. As the mature cumulonimbus cell passed overhead, rapid evaporative cooling was observed, with ambient temperatures dropping to 19.1°C within a 25-minute window.
+MEASURED METEOROLOGICAL PARAMETERS:
+Automated station NHMI-SYN09-AUTO-49 logged the following peak values during the event duration:
+- Wind Velocity: Peak gust of 96 km/h from 250° (WSW) recorded at 15:18.
+- Precipitation Intensity: Maximum rainfall rate of 44.2 mm/hour at 15:25. Total event accumulation: 39.8 mm.
+- Hail Characteristics: Dual-polarization radar reflectivity (Z > 75 dBZ) and ground-based impact sensors confirmed large hail. Maximum recorded hailstone diameter was 52 mm (golf-ball size), with sustained impacts of stones ranging between 35 mm and 45 mm. Hail fall duration exceeded 18 minutes.
+HYDROLOGICAL AND SURFACE IMPACT ASSESSMENT:
+The kinetic energy of the recorded hailstones, combined with high-velocity downdraft winds, is consistent with significant surface impact and potential penetration of external building envelopes. Hydrological monitoring confirmed that all recorded moisture ingress at the site originated strictly from atmospheric precipitation and hail impact. No subsurface hydrological anomalies, groundwater table fluctuations, or fluvial flooding events were detected. The event parameters confirm direct atmospheric forcing as the sole meteorological driver of the recorded impacts.
+CERTIFICATION:
+This document serves as an official certification of the meteorological conditions present at the specified location and time. Data is derived from calibrated NHMI instrumentation and is valid for technical assessment of weather-related impacts.
+DR. ELARA VOSS
+SENIOR METEOROLOGIST / REGIONAL DIRECTOR
+NHMI SYN-CITY-09 OPERATIONS CENTER
+CONTACT: SYN-Phone+884 3901 4949

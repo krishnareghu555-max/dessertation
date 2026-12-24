@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-07-26-003
+DATE OF ISSUE: 2026-07-26
+REPORTING STATION: SYN-03-AUTO-001 (Primary Convective Monitoring Node)
+GEOGRAPHIC LOCATION: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+EXECUTIVE SUMMARY:
+On 2026-07-26, the National Hydrometeorological Institute recorded a severe convective weather system impacting the specified geographic zone. Automated and manual observational networks confirm the presence of intense atmospheric precipitation accompanied by high-velocity wind events during the afternoon hours. This report details the quantitative meteorological parameters associated with the event.
+METEOROLOGICAL OBSERVATIONS:
+Between 13:00 and 16:00 local time, Station SYN-03-AUTO-001 documented the following parameters:
+- Cumulative Precipitation: 48.5 mm within a 90-minute window.
+- Peak Intensity: 14.2 mm per 10 minutes at 14:22.
+- Wind Speed: Sustained average of 32 km/h; peak gusts reached 87 km/h at 14:35.
+- Atmospheric Pressure: Rapid barometric drop of 4.1 hPa observed between 12:30 and 13:45.
+- Temperature: Ambient temperature ranged from 24°C to 29°C prior to storm onset; post-storm cooling of 6°C recorded.
+- Phenomena: Radar and lightning detection networks confirmed embedded convective cells with frequent cloud-to-ground discharges.
+SEVERITY CLASSIFICATION:
+Based on the recorded intensity metrics and convective structure, the event is officially classified under the NHMI Severe Weather Scale as:
+CLASS: INTENSE CONVECTIVE THUNDERSTORM – LEVEL 4
+This classification denotes a high-probability atmospheric exposure event characterized by heavy rainfall accumulation and damaging wind gusts.
+CAUSAL ATTRIBUTION & HYDROLOGICAL CONTEXT:
+Meteorological records confirm atmospheric precipitation as the causal factor for the environmental exposure affecting the specified location. The classification of this occurrence as an atmospheric precipitation event remains subject to further attribution analysis. Hydrological monitoring confirms no groundwater rise, subsurface saturation, or prolonged waterlogging conditions contributed to the event. The phenomenon is distinct from inundation or groundwater-related risks.
+CONCLUSION:
+The National Hydrometeorological Institute certifies that the meteorological conditions recorded on 2026-07-26 align with a severe convective thunderstorm event involving significant atmospheric precipitation and gusty winds. These conditions represent a verified natural weather phenomenon. Further environmental impact assessments fall outside the scope of this meteorological report.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)

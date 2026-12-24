@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-16
+- Policy ID: PZ-PHI-000000017
+- Claim ID: 260001916
+- Date of loss: 2026-08-18
+- Date reported: 2026-08-19
+- Risk: Overvoltage
+- Cause of loss: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Contact address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+- Contact phone: SYN-Phone+884 19 000019
+- Contact IBAN: VLT00 0000 0000 0000 0000 20
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Samsung QN90B 65-Inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2500
+- Apple MacBook Pro 14-Inch M3 Pro Laptop (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1346
+- Sony PlayStation 5 Digital Edition Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €650
+- ASUS ROG Strix GT-AC5300 Wireless Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €312
+- Epson EcoTank ET-4760 Multifunction Printer (Electronic devices / Overvoltage): REPAIR  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On the afternoon of August 18, 2026, a severe summer thunderstorm with nearby lightning caused a power surge at my residence at 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country. The overvoltage damaged my household contents and several electronic devices while the property was occupied for private residential use. Specifically, my Samsung TV in the living room, MacBook in the home office, PlayStation in the family lounge, router in the hallway, and printer in the study were all destroyed or heavily damaged. I took immediate mitigating action by disconnecting the affected equipment and arranging a professional assessment. I declare these items are privately owned, confirm no material increase in risk, and allow inspection of the damaged goods.

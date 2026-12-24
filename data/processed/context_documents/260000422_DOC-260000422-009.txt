@@ -1,0 +1,17 @@
+Invoice No. F260000422
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Household contents (Household contents): Material €1,334.08, Labor €517.79, Disposal €109.22  ... €1,961.09
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Apple MacBook Pro 14-inch M3 Space Gray (Electronic devices): Material €1,507.65, Labor €388.90, Disposal €183.96  ... €2,080.51
+  - Sony PlayStation 5 Slim Digital Edition (Electronic devices): Replacement item value  ... €686.14
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €315.77, Labor €957.97, Disposal €150.10  ... €1,423.84
+
+Subtotal: €9,424.22
+VAT 20%: €1,884.84
+Total: €11,309.06

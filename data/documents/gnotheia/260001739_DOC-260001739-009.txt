@@ -1,0 +1,18 @@
+Invoice No. F260001739
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Solid oak parquet flooring (House): Material €1,804.54, Labor €4,684.71, Disposal €1,510.75  ... €8,000.00
+  - Internal gypsum plasterboard partition walls (House): Replacement item value  ... €10,000.00
+  - Load-bearing brick foundation wall (House): Material €3,978.10, Labor €5,496.42, Disposal €525.48  ... €10,000.00
+  - Hardwood exterior door frame (House): Material €533.29, Labor €782.94, Disposal €183.77  ... €1,500.00
+  - Timber roof truss framework (Outbuilding): Material €2,730.74, Labor €3,952.60, Disposal €1,316.66  ... €8,000.00
+  - Asphalt composite roofing shingles (Outbuilding): Material €1,249.06, Labor €2,434.05, Disposal €316.89  ... €4,000.00
+
+Subtotal: €41,500.00
+VAT 20%: €8,300.00
+Total: €49,800.00

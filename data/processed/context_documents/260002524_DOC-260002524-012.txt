@@ -1,0 +1,18 @@
+Invoice No. F260002524
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Thick hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid teak wood dining chair set (Household contents): Replacement item value  ... €763.89
+  - Heavyweight cotton sateen bedspread (Household contents): Replacement item value  ... €546.52
+  - Antique brass candlestick holder pair (Household contents): Replacement item value  ... €14,999.47
+  - Linen drapery panel set (Household contents): Replacement item value  ... €1,916.43
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €300.86, Labor €618.97, Disposal €209.58  ... €1,129.41
+
+Subtotal: €19,705.72
+VAT 20%: €3,941.14
+Total: €23,646.86

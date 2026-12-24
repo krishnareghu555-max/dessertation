@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000739
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Upholstered fabric armchair (Household contents): Repair: materials €1,474.40, labor €413.16, disposal €48.35  --> €1,935.91
+  * Solid wood dining table (Household contents): Repair: materials €1,520.28, labor €496.91, disposal €492.25  --> €2,509.44
+  * Cotton sheet and duvet set (Household contents): Replacement item value  --> €186.00
+  * Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED television (Electronic devices): Replacement item value  --> €1,464.80
+  * Sony WH-1000XM5 over-ear headphones (Electronic devices): Replacement item value  --> €267.00
+  * Samsung QN65Q80C 65-inch QLED TV (Electronic devices): Replacement item value  --> €3,746.81
+
+Assessed total: €11,864.82
+VAT 20%: €2,372.96
+Total assessed: €14,237.78

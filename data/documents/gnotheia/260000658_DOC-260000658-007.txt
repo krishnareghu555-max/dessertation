@@ -1,0 +1,17 @@
+Invoice No. F260000658
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Thick wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood dining table (Household contents): Material €2,061.52, Labor €710.71, Disposal €145.72  ... €2,917.95
+  - Cotton linen curtain set (Household contents): Replacement item value  ... €350.00
+  - Decorative ceramic floor vase (Household contents): Replacement item value  ... €12,749.62
+  - Upholstered armchair (Household contents): Material €795.39, Labor €352.58, Disposal €65.82  ... €1,213.79
+
+Subtotal: €17,581.36
+VAT 20%: €3,516.27
+Total: €21,097.63

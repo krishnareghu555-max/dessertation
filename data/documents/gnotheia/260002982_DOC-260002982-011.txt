@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002982
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Second-Floor Roof Hatch Assembly (House): Replacement item value  --> €11,640.00
+  * Perimeter Aluminum Flashing Strip (House): Repair: materials €2,481.72, labor €3,233.90, disposal €1,084.38  --> €6,800.00
+  * Plasterboard Ceiling Panel Section (House): Replacement item value  --> €1,400.00
+  * Timber Floor Joist Segment (House): Repair: materials €4,198.30, labor €5,368.83, disposal €1,932.87  --> €11,500.00
+  * Exterior Wall Cladding Board (House): Repair: materials €2,206.70, labor €5,909.16, disposal €1,384.14  --> €9,500.00
+
+Assessed total: €40,840.00
+VAT 20%: €8,168.00
+Total assessed: €49,008.00

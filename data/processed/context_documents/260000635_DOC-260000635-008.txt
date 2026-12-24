@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0818-SYN08-CONV
+DATE OF ISSUE: 2026-08-18
+MONITORING STATION: SYN-08-MET-01 (Primary), SYN-08-HYD-02 (Secondary)
+SUBJECT: Technical Assessment of Atmospheric Conditions and Precipitation Event
+REPORTED LOCATION: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+EXECUTIVE SUMMARY:
+On August 18, 2026, the National Hydrometeorological Institute monitoring network recorded a severe localized convective thunderstorm event affecting the SYN-City-08 administrative sector. This report provides a technical analysis of the meteorological parameters, precipitation intensity, and hydrological conditions observed during the event window between 13:30 and 17:00 local time.
+METEOROLOGICAL DATA RECORD:
+Automated weather stations within a 2-kilometer radius of the reported coordinates logged the following peak parameters during the convective phase:
+- Precipitation Intensity: Peak rate of 48 millimeters per hour recorded at 14:15. Total accumulated precipitation over the three-hour event window reached 72 millimeters.
+- Wind Velocity: Sustained winds of 55 kilometers per hour with peak gusts reaching 98 kilometers per hour from a southwest quadrant.
+- Atmospheric Pressure: A rapid barometric drop of 14 hectopascals was recorded in the hour preceding the onset of heavy precipitation.
+- Electrical Activity: 156 cloud-to-ground lightning strikes were detected within a 5-kilometer radius of the reporting coordinates.
+- Temperature: Ambient temperature decreased from 29°C to 21°C following the passage of the convective cell.
+HYDROLOGICAL ASSESSMENT AND WATER INGRESS ANALYSIS:
+The recorded precipitation intensity significantly exceeded the standard design capacity for localized surface drainage systems in the SYN-City-08 urban zone. Hydrological sensors at Station SYN-08-HYD-02 confirmed high-volume surface runoff and temporary ponding in low-lying exterior areas adjacent to the reported location.
+Analysis of the water ingress mechanism indicates that the primary source was direct atmospheric precipitation. The combination of high-intensity rainfall and sustained wind loading created positive hydrostatic pressure against the building envelope. Technical evaluation confirms that water penetration occurred via external atmospheric pathways, specifically through compromised exterior structural interfaces (e.g., expansion joints), driven by the recorded convective storm parameters.
+GROUNDWATER AND FLOODING STATUS:
+Continuous monitoring of the local aquifer and subsurface water table levels at Station SYN-08-HYD-02 showed no anomalous rise during the event window. Baseflow conditions remained stable, and piezometric readings indicated no upward hydrostatic pressure from subsurface sources. Consequently, the event is technically classified as a severe convective precipitation incident with surface runoff characteristics. It is explicitly distinguished from fluvial flooding, pluvial inundation of riverine origin, or groundwater intrusion events.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters (precipitation > 40mm/h, wind gusts > 90km/h), this event is classified under National Standard Code SCP-3: Severe Convective Storm with High-Impact Surface Runoff.
+The meteorological and hydrological data presented herein confirm that the physical conditions on August 18, 2026, were consistent with a high-intensity atmospheric precipitation event capable of forcing water ingress through exterior building defects.
+AUTHORIZED SIGNATURE:
+Dr. L. Kováč
+Senior Meteorologist, Sector 08
+National Hydrometeorological Institute (NHMI), SYN-Country

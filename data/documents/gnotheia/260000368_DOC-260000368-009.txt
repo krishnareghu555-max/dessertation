@@ -1,0 +1,15 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0712-089
+Date of Issue: 2026-07-12
+Subject: Atmospheric Condition Assessment for Severe Convective Event
+Location: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+This document constitutes the official technical assessment of meteorological conditions recorded on 12 July 2026, corresponding to the reported incident at the specified coordinates. Data were compiled from the nearest calibrated monitoring node, Station ID: NHMI-SYN01-AUTO-04, situated 1.8 km northwest of the subject property. All instruments operate in compliance with World Meteorological Organization (WMO) standards for severe convective monitoring and lightning detection.
+Between 13:00 and 16:00 local time, the station registered parameters indicative of an intense supercell thunderstorm. Peak wind gusts reached 31.2 m/s (112 km/h) at 14:19, accompanied by rapid gust variability exceeding 15 m/s within a 60-second window. Precipitation intensity peaked at 62 mm/hour over a 10-minute interval, with a cumulative total of 48.7 mm recorded by 15:30. Barometric pressure exhibited a sharp decline of 5.4 hPa within 35 minutes, confirming powerful convective updrafts and atmospheric instability.
+The regional Lightning Detection Network (LDN) logged 156 cloud-to-ground (CG) discharges within a 5-kilometer radius of the subject property between 13:40 and 14:45. Stroke analysis identified a direct discharge event correlated to the property’s geographic coordinates at 14:21:17. The recorded peak current exceeded 115 kA, with a duration consistent with high-energy direct atmospheric strikes. The discharge signature confirms a primary direct strike mechanism, with no concurrent regional grid fault anomalies or indirect surge propagation detected in the meteorological load data at the time of impact.
+Based on the integrated atmospheric dataset, the event is classified under the NHMI Severe Weather Scale as Category IV: Extreme Convective Storm with High-Energy Direct Discharge. The recorded parameters confirm the presence of conditions sufficient to cause direct lightning strike damage to elevated structural components. The intensity of the atmospheric discharge correlates with high-severity physical impact potential to exposed building elements.
+This report serves as the definitive meteorological verification of the event’s physical parameters and environmental conditions.
+Authorized Signature:
+Dr. J. Novák
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

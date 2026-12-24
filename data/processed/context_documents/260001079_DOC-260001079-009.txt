@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001079
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Primary Electrical Distribution Board (House): Replacement item value  --> €1,395.00
+  * Elevator Machine Room Drive Cabinet (House): Replacement item value  --> €7,500.00
+  * Vertical Elevator Control Cable Run (House): Replacement item value  --> €7,500.00
+  * Main Incoming Service Cable Termination (House): Repair: materials €1,766.59, labor €4,895.44, disposal €1,017.97  --> €7,680.00
+  * Fixed Emergency Exit Light Circuit Panel (House): Replacement item value  --> €1,380.00
+  * Building Entrance Intercom Base Station (House): Repair: materials €2,628.62, labor €3,376.23, disposal €1,195.15  --> €7,200.00
+
+Assessed total: €32,655.00
+VAT 20%: €6,531.00
+Total assessed: €39,186.00

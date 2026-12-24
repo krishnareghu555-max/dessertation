@@ -1,0 +1,17 @@
+SITE INSPECTION REPORT
+INSPECTOR: SYN-Inspector-30819
+DATE OF INSPECTION: 2026-09-09
+LOCATION: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+SUMMARY OF FINDINGS:
+I conducted a physical site inspection of the occupied residential property located at 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country. The purpose of this visit was to assess the extent of damage reported following a weather event on the evening of August 28, 2026. The investigation confirms that a nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired. The resulting high-voltage surge penetrated the electrical distribution system, impacting specific connected devices and household contents.
+PROPERTY CONDITION:
+The dwelling is actively occupied and maintained as a primary residence. The interior environment reflects a standard residential setup. Evidence of the electrical surge is concentrated within the electrical panel and specific rooms where sensitive electronics were connected.
+DETAILED DAMAGE ASSESSMENT:
+The following items were inspected and found to be damaged consistent with the described overvoltage event:
+1. Samsung QN90B Neo QLED 65-inch Smart Television (Electronic devices): Located in the living room. Visual inspection reveals that the main logic board and power supply unit were completely destroyed by the voltage spike entering through the HDMI and mains connections. The unit is non-functional. Condition: destroyed.
+2. Apple MacBook Pro 16-inch M2 Max Laptop (Electronic devices): Situated on the desk in the home office. The motherboard suffered catastrophic short-circuiting due to the overvoltage event. There is visible charring on the internal circuitry. The device is permanently inoperable. Condition: destroyed.
+3. Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Found charging on the nightstand in the master bedroom. The internal battery management system and driver units were fried by the current surge. The device shows signs of internal thermal failure. Condition: heavily damaged.
+4. Solid Oak Dining Chair with Fabric Upholstery (Household contents): Positioned near the kitchen island. A small localized scorch mark and singed fabric patch appeared on the seat cushion. This damage was caused by a minor electrical arc from a nearby wall outlet during the surge. Condition: moderately damaged.
+5. TP-Link Archer AX73 Wi-Fi Router (Electronic devices): Housed in the hallway cabinet. The external power adapter and internal networking chipset were melted and destroyed by the excessive voltage. The plastic casing is deformed due to heat. Condition: destroyed.
+CONCLUSION:
+The physical evidence observed across the property is consistent with a single electrical surge event originating from the nearby lightning strike. The damage is limited to the items listed above and the previously noted electrical components. No additional damage mechanisms or unrelated losses were identified during this inspection.

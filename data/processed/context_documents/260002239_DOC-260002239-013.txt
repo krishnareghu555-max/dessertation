@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002239
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Samsung Neo QLED QN90B 65-inch Smart TV (Electronic devices): Replacement item value  --> €3,568.00
+  * Apple MacBook Pro 16-inch M2 Max laptop (Electronic devices): Repair: materials €1,616.82, labor €105.84, disposal €366.21  --> €2,088.87
+  * Sony PlayStation 5 Digital Edition gaming console (Electronic devices): Replacement item value  --> €739.99
+  * LG OLED CX 55-inch Television (Electronic devices): Replacement item value  --> €1,845.41
+  * Netgear Nighthawk RAX50 Wi-Fi Router (Electronic devices): Replacement item value  --> €484.08
+  * Household contents (Household contents): Repair: materials €996.30, labor €255.03, disposal €269.77  --> €1,521.10
+
+Assessed total: €10,247.45
+VAT 20%: €2,049.49
+Total assessed: €12,296.94

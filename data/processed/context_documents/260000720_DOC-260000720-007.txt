@@ -1,0 +1,17 @@
+Invoice No. F260000720
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Terracotta Ridge Tiles (House): Replacement item value  ... €8,000.00
+  - Brick Chimney Stack (House): Material €2,367.91, Labor €4,615.39, Disposal €1,016.70  ... €8,000.00
+  - Spruce Attic Ceiling Joists (House): Replacement item value  ... €10,000.00
+  - Internal Gable Wall Plaster (House): Material €2,267.35, Labor €5,913.25, Disposal €1,819.40  ... €10,000.00
+  - Copper Roof Flashing (House): Replacement item value  ... €20,000.00
+
+Subtotal: €56,000.00
+VAT 20%: €11,200.00
+Total: €67,200.00

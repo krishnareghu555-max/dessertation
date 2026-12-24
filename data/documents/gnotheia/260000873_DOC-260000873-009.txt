@@ -1,0 +1,8 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI) - OFFICIAL WEATHER EVENT REPORT
+Date: 2026-01-02
+Station ID: NHMI-SYN-06-28
+Location: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Event Classification: Severe Winter Storm / High Snow Load Hazard
+Meteorological Data:
+Between 2025-12-31 18:00 and 2026-01-02 06:00, Station NHMI-SYN-06-28 recorded continuous heavy precipitation in the form of dense wet snow. Total accumulated snow depth reached 45 cm. Liquid Water Equivalent (LWE) measured at 38 mm, indicating high density consistent with severe structural loading potential. Ambient air temperature fluctuated between -6°C and +2°C. A rapid temperature rise to +2°C was recorded at 05:30, triggering accelerated surface melt and increased hydrostatic pressure on roof assemblies. Wind speeds remained moderate at 12-18 km/h, facilitating uniform accumulation. Observations confirm a primary hazard driven by static snow mass and subsequent meltwater infiltration.
+End of Report.

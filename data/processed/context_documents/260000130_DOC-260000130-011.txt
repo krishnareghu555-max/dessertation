@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000130
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Structural partition wall between heating room and main corridor (House): Repair: materials €2,095.86, labor €5,403.51, disposal €1,400.63  --> €8,900.00
+  * Suspended timber floor joists in heating room (House): Replacement item value  --> €11,500.00
+  * Internal plasterboard ceiling lining in adjacent hallway (House): Repair: materials €2,681.97, labor €4,850.97, disposal €1,667.06  --> €9,200.00
+  * Fixed rigid copper gas distribution pipe (House): Replacement item value  --> €350.00
+  * External double-glazed window unit facing rear yard (House): Replacement item value  --> €1,900.00
+  * Wall-mounted ceramic tile cladding in utility area (House): Repair: materials €2,240.74, labor €5,536.95, disposal €1,322.31  --> €9,100.00
+
+Assessed total: €40,950.00
+VAT 20%: €8,190.00
+Total assessed: €49,140.00

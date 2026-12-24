@@ -1,0 +1,17 @@
+Invoice No. F260000647
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Load-bearing masonry wall (House): Material €4,075.17, Labor €5,160.49, Disposal €764.34  ... €10,000.00
+  - Gypsum plasterboard partition wall (House): Replacement item value  ... €10,000.00
+  - Double-glazed aluminum casement window (House): Replacement item value  ... €2,000.00
+  - Porcelain ceramic tiled floor (House): Material €3,393.06, Labor €7,409.45, Disposal €1,197.49  ... €12,000.00
+  - Solid timber door frame (House): Replacement item value  ... €1,500.00
+
+Subtotal: €35,500.00
+VAT 20%: €7,100.00
+Total: €42,600.00

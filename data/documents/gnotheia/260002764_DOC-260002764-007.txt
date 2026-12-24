@@ -1,0 +1,18 @@
+Invoice No. F260002764
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  ... €678.89
+  - Apple MacBook Pro 14-inch M3 Pro Laptop Computer (Electronic devices): Material €1,730.32, Labor €131.56, Disposal €119.42  ... €1,981.30
+  - Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Replacement item value  ... €1,994.35
+  - Bose Smart Soundbar 900 Home Theater System (Electronic devices): Replacement item value  ... €558.94
+  - Logitech MX Keys Advanced Wireless Illuminated Keyboard (Electronic devices): Material €495.35, Labor €57.92, Disposal €50.58  ... €603.85
+
+Subtotal: €9,089.97
+VAT 20%: €1,817.99
+Total: €10,907.96

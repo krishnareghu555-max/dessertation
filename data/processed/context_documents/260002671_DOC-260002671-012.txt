@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002671
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Solid oak front door panel (House): Repair: materials €511.62, labor €623.44, disposal €199.94  --> €1,335.00
+  * Double-glazed uPVC ground floor window unit (House): Replacement item value  --> €1,720.00
+  * Rendered brick exterior wall surface (House): Repair: materials €1,372.18, labor €2,313.22, disposal €1,274.26  --> €4,959.66
+  * Aluminum rainwater downpipe section (House): Repair: materials €1,989.32, labor €4,306.52, disposal €1,204.16  --> €7,500.00
+  * Steel garage roller shutter guide rail (House): Repair: materials €2,681.92, labor €4,496.01, disposal €662.07  --> €7,840.00
+
+Assessed total: €23,354.66
+VAT 20%: €4,670.93
+Total assessed: €28,025.59

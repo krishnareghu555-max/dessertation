@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT DATE: 2026-07-24
+EVENT DATE: 2026-07-24
+LOCATION: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+MONITORING STATION: NHMI-MES-SYN03-01 (Primary Convective Monitoring Node)
+REPORT REFERENCE NO.: NHMI-2026-0724-ATM-03-53
+EXECUTIVE SUMMARY
+This document records the meteorological and hydrological parameters observed on 2026-07-24 within the specified geographic coordinates. Data analysis confirms the occurrence of a localized severe convective storm characterized by intense atmospheric precipitation and high-velocity wind gusts. The hydrological profile indicates that all water accumulation originated exclusively from atmospheric sources, with no concurrent regional flooding or groundwater anomalies detected.
+METEOROLOGICAL OBSERVATIONS
+Between 13:45 and 16:30 local time, monitoring station NHMI-MES-SYN03-01 recorded a rapid barometric pressure drop of 9 hPa, signaling the development of a deep convective cell over the urban sector. Peak precipitation intensity reached 64 millimeters per hour at 14:28. The total accumulated rainfall over the active three-hour event window was measured at 91 millimeters. This volume exceeds the 95th percentile threshold for the region during the summer season.
+Concurrent anemometer readings indicated sustained wind speeds of 48 kilometers per hour, with peak gusts reaching 102 kilometers per hour from the southwest quadrant. These wind vectors were consistent with the storm front’s propagation path. Atmospheric temperature fluctuated between 25°C and 18°C during the active phase, with relative humidity reaching saturation levels (>99%) immediately preceding the peak rainfall.
+HYDROLOGICAL ASSESSMENT
+Hydrological sensors at the nearest monitoring points confirm that the water accumulation resulted solely from direct atmospheric precipitation. There was no detectable rise in the regional water table, and no overflow from adjacent riverine systems was recorded. The event is classified as a localized convective downpour rather than a pluvial flood or groundwater inundation. The intensity and duration of the rainfall generated significant hydrostatic pressure differentials, which are consistent with mechanisms leading to water ingress through compromised exterior building envelopes, specifically terrace-level waterproofing layers.
+SEVERITY CLASSIFICATION
+Based on the National Hydrometeorological Severity Scale (NHSS), this event is classified as:
+- PRECIPITATION INTENSITY: LEVEL 4 (Severe)
+- WIND GUST SEVERITY: LEVEL 3 (Strong)
+- OVERALL EVENT RATING: ORANGE ALERT (High Impact Convective Storm)
+CONCLUSION
+The meteorological data confirms that on 2026-07-24, the location at 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country experienced a severe atmospheric precipitation event. The recorded parameters of rainfall volume, intensity, and wind velocity provide definitive evidence of an external weather-driven hydrological load. These conditions are sufficient to explain water penetration through deteriorated exterior barriers without invoking secondary hydrological risks such as groundwater intrusion or riverine flooding.
+AUTHORIZED BY:
+Dr. M. Kováčik
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

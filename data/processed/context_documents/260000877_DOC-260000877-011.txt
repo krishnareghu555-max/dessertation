@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000877
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Double-glazed aluminum-framed kitchen window assembly (Flat): Replacement item value  --> €1,164.00
+  * Internal gypsum board partition wall separating kitchen and living space (Flat): Repair: materials €1,419.41, labor €2,648.25, disposal €1,092.34  --> €5,160.00
+  * Plaster-finished masonry wall surface in corridor adjacent to kitchen (Flat): Repair: materials €2,217.67, labor €3,226.83, disposal €435.50  --> €5,880.00
+  * Composite wooden front entry door frame and threshold (Flat): Repair: materials €212.72, labor €400.81, disposal €170.47  --> €784.00
+  * Ceramic tile floor covering in primary cooking area (Flat): Repair: materials €1,566.29, labor €4,707.66, disposal €1,006.05  --> €7,280.00
+
+Assessed total: €20,268.00
+VAT 20%: €4,053.60
+Total assessed: €24,321.60

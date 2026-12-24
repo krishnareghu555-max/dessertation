@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-15
+- Policy ID: PZ-PHI-000000016
+- Claim ID: 260001315
+- Date of loss: 2026-07-18
+- Date reported: 2026-07-19
+- Risk: Extended warranty
+- Cause of loss: High-end coffee machine electronics failure with partial warranty overlap
+- Loss summary: Damage to Household contents
+- Damage description: High-end household items failure with partial warranty overlap
+- Contact address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+- Contact phone: SYN-Phone+884 18 000018
+- Contact IBAN: VLT00 0000 0000 0000 0000 19
+Damaged items
+- Solid oak kitchen worktop section (Household contents / Extended warranty): REPAIR  Estimated cost: €550
+- Hand-woven natural jute area rug (Household contents / Extended warranty): REPLACEMENT  Estimated cost: €200
+- Set of four upholstered linen dining chairs (Household contents / Extended warranty): REPAIR  Estimated cost: €550
+- Stackable white ceramic dinner plate collection (Household contents / Extended warranty): REPAIR  Estimated cost: €120
+- Hardcover culinary reference books (Household contents / Extended warranty): REPAIR  Estimated cost: €150
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the failed appliance
+Claimant narrative
+I, SYN-Given-15 SYN-Family-15, report a loss under policy PZ-PHI-000000016, claim 260001315. On July 18, 2026, at midday, my high-end coffee machine suffered an electronics failure with partial warranty overlap, releasing hot liquid that damaged my solid oak kitchen worktop, hand-woven jute rug, linen dining chairs, ceramic plates, and culinary reference books. I immediately stopped using the appliance. I confirm the damaged household contents are owned by me, the insured location is used primarily for private residential purposes, there have been no material increases in risk or long-term unoccupancy, immediate mitigating action was taken, and I allow inspection while preserving the damaged items for assessment.

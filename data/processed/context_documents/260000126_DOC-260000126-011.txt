@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000126
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Mid-century upholstered armchair with walnut legs (Household contents): Repair: materials €1,416.55, labor €557.03, disposal €28.20  --> €2,001.78
+  * Hand-woven wool area rug (Household contents): Repair: materials €247.01, labor €96.43, disposal €45.06  --> €388.50
+  * Solid oak freestanding bookcase (Household contents): Repair: materials €715.46, labor €139.86, disposal €96.36  --> €951.68
+  * Heavy cotton blackout curtains (Household contents): Repair: materials €213.41, labor €38.23, disposal €45.86  --> €297.50
+
+Assessed total: €3,639.46
+VAT 20%: €727.89
+Total assessed: €4,367.35

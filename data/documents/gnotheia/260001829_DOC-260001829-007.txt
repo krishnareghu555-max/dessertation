@@ -1,0 +1,17 @@
+Invoice No. F260001829
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-02-09
+Due Date: 2026-02-23
+
+Items:
+  - Solid dark oak dining table (Household contents): Material €1,629.80, Labor €523.04, Disposal €347.16  ... €2,500.00
+  - High-density plush wool area rug (Household contents): Replacement item value  ... €350.00
+  - Three-seater upholstered linen sofa (Household contents): Material €1,533.43, Labor €364.13, Disposal €117.10  ... €2,014.66
+  - Mahogany-finish freestanding bookshelf unit (Household contents): Material €808.85, Labor €300.13, Disposal €255.82  ... €1,364.80
+  - Set of woven cotton decorative throw blankets (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €6,579.46
+VAT 20%: €1,315.89
+Total: €7,895.35

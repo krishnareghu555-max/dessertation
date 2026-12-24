@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-1
+- Policy ID: PZ-PBI-500000002
+- Claim ID: 260002001
+- Date of loss: 2026-07-20
+- Date reported: 2026-07-23
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through utility room drains
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through utility room drains
+- Contact address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+- Contact phone: SYN-Phone+884 04 000004
+- Contact IBAN: VLT00 0000 0000 0000 0000 05
+Damaged items
+- Glazed ceramic floor tiling (House / Backflow waste): REPAIR  Estimated cost: €9000
+- Moisture-resistant gypsum board wall paneling (House / Backflow waste): REPLACEMENT  Estimated cost: €12000
+- Rigid PVC soil drainage pipeline (House / Backflow waste): REPLACEMENT  Estimated cost: €4500
+- Solid timber interior access door (House / Backflow waste): REPAIR  Estimated cost: €900
+- Vitreous enamel sanitary basin fixture (House / Backflow waste): REPAIR  Estimated cost: €850
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area
+Claimant narrative
+I am submitting a claim for my property at 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country, under policy PZ-PBI-500000002. On July 20, 2026, sewage backed up through the utility room drains during a heavy summer thunderstorm. This caused structural damage: the glazed ceramic floor tiling is saturated, moisture-resistant gypsum board walls are destroyed, the rigid PVC drainage pipeline is deformed, the solid timber access door is swollen, and the vitreous enamel basin is chemically stained. I moved undamaged belongings immediately. As part of my declarations, I confirm I own the building, it is used for residential purposes, there were no intentional acts or maintenance failures, and I allow inspection of the damaged items.

@@ -1,0 +1,18 @@
+Invoice No. F260002076
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Household contents (Household contents): Material €729.35, Labor €123.73, Disposal €149.60  ... €1,002.68
+  - Samsung QN55Q80B 55-inch QLED Smart TV (Electronic devices): Replacement item value  ... €1,700.32
+  - Apple MacBook Pro 14-inch M3 (Electronic devices): Material €1,762.17, Labor €165.27, Disposal €263.64  ... €2,191.08
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  ... €699.48
+  - Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Replacement item value  ... €1,994.35
+  - LG OLED65C3 65-inch OLED TV (Electronic devices): Material €1,930.65, Labor €524.44, Disposal €112.24  ... €2,567.33
+
+Subtotal: €10,155.24
+VAT 20%: €2,031.05
+Total: €12,186.29

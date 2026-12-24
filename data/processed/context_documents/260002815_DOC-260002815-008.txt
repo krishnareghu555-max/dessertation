@@ -1,0 +1,20 @@
+Site Inspection Report
+Inspector: SYN-Inspector-21081
+Date: 2026-07-31
+Location: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Property Status: Occupied residential Flat. Inspection conducted on-site. Weather context: Severe summer thunderstorm with intense lightning activity recorded on loss date.
+General Observation: Flat shows signs of electrical failure. No structural water damage. Damage isolated to fixed electrical distribution system. Cause determined as lightning overvoltage. Surge entered via main supply line. High voltage event localized at kitchen load point.
+Detailed Damage Assessment:
+1. Standard kitchen wall socket.
+Location: Kitchen wall.
+Condition: Destroyed.
+Physical State: Wall-mounted outlet inspected. Plastic housing charred black across faceplate and rear box. Internal metal contacts fused together by extreme heat. Evidence of intense arcing at terminal points. Outlet completely non-functional. Burn marks extend to surrounding wall surface. Component requires total replacement.
+2. Copper branch circuit wiring.
+Location: Kitchen wall cavity.
+Condition: Heavily damaged.
+Physical State: Fixed cables running from distribution to socket examined. PVC insulation melted and deformed along entire run. Insulation material bubbled and collapsed. Conductors exposed. Arcing marks visible on copper strands. Short-circuiting evident between phases. Thermal degradation severe. Wiring integrity lost. Run is unsafe for re-energizing.
+3. Internal electrical distribution board.
+Location: Hallway.
+Condition: Moderately damaged.
+Physical State: Primary fuse box inspected. Several automatic circuit breakers tripped irreversibly. Internal busbars show distinct scorch marks and discoloration. Minor melting detected at connection points on busbars. Control boards destroyed by overvoltage. Backflow of current caused localized thermal damage. Panel requires assessment for functionality. Visual inspection confirms thermal stress on enclosure.
+Additional Notes: Certified electrician reviewed scene. Confirmed damage pattern matches external lightning strike profile. No evidence of maintenance neglect. Damage restricted to electrical components listed.

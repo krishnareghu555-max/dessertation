@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000858
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,533.31, labor €277.88, disposal €169.51  --> €1,980.70
+  * Samsung QN90B Neo QLED 65-inch Television (Electronic devices): Replacement item value  --> €3,762.90
+  * Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Repair: materials €1,845.88, labor €284.12, disposal €154.29  --> €2,284.29
+  * Philips Hue Bridge + Smart Lights (Electronic devices): Replacement item value  --> €2,035.50
+  * TP-Link Archer AX73 WiFi 6 Router (Electronic devices): Replacement item value  --> €502.56
+  * Sony PlayStation 5 Digital Edition Console (Electronic devices): Repair: materials €457.28, labor €105.79, disposal €66.22  --> €629.29
+  * Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices): Replacement item value  --> €614.55
+
+Assessed total: €11,809.79
+VAT 20%: €2,361.96
+Total assessed: €14,171.75

@@ -1,0 +1,16 @@
+Invoice No. F260002803
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Clay roof tiles (House): Replacement item value  ... €20,000.00
+  - Aluminum rainwater guttering (House): Replacement item value  ... €8,000.00
+  - Timber fascia boards (House): Material €2,961.21, Labor €3,875.75, Disposal €1,163.04  ... €8,000.00
+  - Lead roof valley flashing (House): Material €6,978.48, Labor €9,770.35, Disposal €3,251.17  ... €20,000.00
+
+Subtotal: €56,000.00
+VAT 20%: €11,200.00
+Total: €67,200.00

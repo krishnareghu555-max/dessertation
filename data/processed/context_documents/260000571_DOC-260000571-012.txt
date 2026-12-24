@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000571
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * External Heat Pump Electrical Control Box (House): Replacement item value  --> €7,500.00
+  * Main Electrical Distribution Board (House): Repair: materials €340.71, labor €846.08, disposal €298.21  --> €1,485.00
+  * Dedicated Armored Cable Run to Heat Pump (House): Replacement item value  --> €6,880.00
+  * Surge Protection Device (SPD) Module (House): Replacement item value  --> €7,500.00
+  * Exterior Fixed Socket Outlet (House): Replacement item value  --> €89.00
+
+Assessed total: €23,454.00
+VAT 20%: €4,690.80
+Total assessed: €28,144.80

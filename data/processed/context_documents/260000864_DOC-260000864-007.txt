@@ -1,0 +1,17 @@
+Invoice No. F260000864
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Glass-fronted display cabinet (Household contents): Replacement item value  ... €100.00
+  - Cotton sateen bed linen set (Household contents): Replacement item value  ... €756.12
+  - Ceramic floor vase (Household contents): Replacement item value  ... €7,739.40
+
+Subtotal: €11,928.29
+VAT 20%: €2,385.66
+Total: €14,313.95

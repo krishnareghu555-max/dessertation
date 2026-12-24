@@ -1,0 +1,16 @@
+Invoice No. F260002801
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - rendered brickwork façade panel (House): Material €409.17, Labor €874.03, Disposal €216.80  ... €1,500.00
+  - UPVC window frames and sills (House): Material €412.18, Labor €1,276.52, Disposal €311.30  ... €2,000.00
+  - solid timber rear door frame (House): Material €599.99, Labor €757.79, Disposal €142.22  ... €1,500.00
+  - limestone foundation plinth (House): Material €2,269.35, Labor €5,258.65, Disposal €472.00  ... €8,000.00
+
+Subtotal: €13,000.00
+VAT 20%: €2,600.00
+Total: €15,600.00

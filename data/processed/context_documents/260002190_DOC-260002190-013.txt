@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002190
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Samsung QN55Q80B 55-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €1,536.21
+  * Apple MacBook Pro 16-inch M2 Max (Late 2023) (Electronic devices): Repair: materials €1,937.29, labor €116.04, disposal €232.33  --> €2,285.66
+  * Sony PlayStation 5 Slim Disc Edition (Electronic devices): Replacement item value  --> €590.76
+  * ASUS ROG Strix GT-AC5300 Tri-Band Gaming Router (Electronic devices): Replacement item value  --> €515.46
+  * Sonos Arc Ultra Premium Soundbar (Electronic devices): Replacement item value  --> €524.27
+  * home entertainment and computing (Household contents): Repair: materials €1,408.67, labor €308.80, disposal €166.31  --> €1,883.78
+
+Assessed total: €7,336.14
+VAT 20%: €1,467.23
+Total assessed: €8,803.37

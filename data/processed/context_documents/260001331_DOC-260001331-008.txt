@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-31
+- Claim ID: 260001331
+- Date of loss: 2026-07-12
+- Date reported: 2026-07-15
+- Risk: Robbery
+- Cause of loss: Robbery while the policyholder was in a parked vehicle in the driveway
+- Loss summary: Damage to House
+- Damage description: Robbery while the policyholder was in a parked vehicle in the driveway
+- Contact address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+- Contact phone: SYN-Phone+884 34 000034
+- Contact IBAN: VLT00 0000 0000 0000 0000 35
+Damaged items
+- Timber-Framed Sliding Balcony Door Assembly (House / Robbery): REPLACEMENT  Estimated cost: €1000
+- Exterior Rendered Facade Panel (House / Robbery): REPLACEMENT  Estimated cost: €1600
+- Solid Wood Interior Door Casing (House / Robbery): REPLACEMENT  Estimated cost: €950
+- Engineered Hardwood Flooring Strip (House / Robbery): REPLACEMENT  Estimated cost: €2500
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: balcony door
+- Mitigation: Compiled a list of the missing belongings
+Claimant narrative
+I am SYN-Given-5 SYN-Family-31, submitting claim 260001331 for the robbery at 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country. On the warm, humid evening of July 12, 2026, while I was temporarily parked in the driveway, assailants forced entry through the balcony door. They destroyed the sliding door assembly, damaged the exterior facade, broke the interior door casing, and scratched the hardwood flooring. I immediately compiled a list of missing belongings.
+Declarations:
+- I own the building and business premises.
+- The insured location is used primarily for its intended residential purpose.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved the damaged items and provided documentation.

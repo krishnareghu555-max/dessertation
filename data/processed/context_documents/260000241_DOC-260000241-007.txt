@@ -1,0 +1,17 @@
+Invoice No. F260000241
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Apple MacBook Pro 14-inch (M2 Pro) (Electronic devices): Material €1,158.94, Labor €318.57, Disposal €71.40  ... €1,548.91
+  - Apple Watch Series 8 GPS + Cellular (Electronic devices): Replacement item value  ... €3,587.07
+  - Hand-woven wool area rug (Household contents): Material €239.56, Labor €73.82, Disposal €36.62  ... €350.00
+  - Solid oak sideboard cabinet (Household contents): Material €1,012.56, Labor €421.57, Disposal €275.23  ... €1,709.36
+
+Subtotal: €8,898.60
+VAT 20%: €1,779.72
+Total: €10,678.32

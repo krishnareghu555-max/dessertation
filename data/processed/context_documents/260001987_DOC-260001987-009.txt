@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0719-STR-04
+DATE OF ISSUE: 2026-07-19
+SUBJECT: Severe Convective Storm and Lightning Activity Analysis
+1. EVENT IDENTIFICATION
+On the evening of 2026-07-19, a severe convective weather system impacted the administrative district of SYN-City-10. This report details the synoptic observations and meteorological measurements recorded in the immediate vicinity of the subject coordinates: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country.
+2. OBSERVATION DATA
+Primary data acquisition was conducted via the automated surface observing station designated as STN-SYN-10-04, located approximately 2.4 kilometers northwest of the subject location. The following parameters were recorded during the critical event window (19:00–20:30 Local Time):
+- Precipitation: Cumulative total of 46.2 mm recorded within the hour. Peak intensity reached 32 mm per 10 minutes at 19:25.
+- Wind Speed: Sustained winds averaged 45 km/h with peak gusts reaching 98 km/h at 19:32.
+- Atmospheric Pressure: Rapid barometric drop observed, falling from 1012 hPa to 1003 hPa within 40 minutes.
+- Temperature: Ambient temperature remained elevated at 24°C with a dew point of 19°C, indicating high atmospheric instability.
+3. ELECTRICAL ACTIVITY AND RADAR ANALYSIS
+The National Lightning Detection Network (NLDN) logged significant electrical activity coincident with the subject location. Between 19:15 and 19:45, 53 distinct cloud-to-ground (CG) lightning strikes were detected within a 5-kilometer radius of the subject coordinates. Peak current density measurements for individual strikes exceeded 18 kA.
+Weather radar imagery confirmed the presence of mature supercell structures moving southeastward across the KRP-26 district. Reflectivity values exceeded 55 dBZ, indicating heavy precipitation cores and strong updrafts. The thermodynamic profile recorded a Convective Available Potential Energy (CAPE) index of 2,150 J/kg, consistent with severe thunderstorm development.
+4. SEVERITY CLASSIFICATION AND IMPACT ASSESSMENT
+Based on the recorded parameters, this event is classified as a Category 3 Severe Thunderstorm. The high frequency of high-amplitude lightning strikes in close proximity to the subject coordinates creates a high-probability environment for induced transient overvoltages.
+The meteorological data confirms that the atmospheric conditions present on the evening of 2026-07-19 were sufficient to generate significant electromagnetic pulses capable of propagating through local electrical distribution grids. These observations align with the physical mechanisms required to induce overvoltage damage in connected infrastructure and sensitive electronic equipment.
+HEAD OF OPERATIONAL METEOROLOGY
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+SYN-COUNTRY

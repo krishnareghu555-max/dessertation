@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERICAL EVENT REPORT
+Report Identification: NHMI-2026-08-20-LTG-SYN04-72
+Date of Issue: 2026-08-20
+Reporting Authority: NHMI Central Operations Division
+Reference Location: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical assessment of the atmospheric, electrical, and hydro-meteorological conditions recorded on 2026-08-20 in the vicinity of the referenced coordinates. The data presented herein is derived from the NHMI national monitoring network, including automated weather stations, lightning detection arrays, and Doppler radar systems. The report confirms the occurrence of a severe convective thunderstorm event characterized by intense localized lightning activity and rapid atmospheric pressure fluctuations. The findings are strictly limited to meteorological and hydrological observations and serve as the authoritative record of environmental conditions at the time of the incident.
+2. SYNOPTIC AND THERMODYNAMIC CONDITIONS
+On the morning of 20 August 2026, synoptic analysis indicated the presence of a pronounced mid-level low-pressure trough moving across the central region of SYN-Country. This system interacted with a stationary frontal boundary, generating a highly unstable atmospheric profile. Thermodynamic indices calculated at 12:00 local time revealed elevated convective available potential energy (CAPE) values exceeding 2,800 J/kg. The lifted index (LI) dropped to -7.5, and the K-index reached 28, indicating optimal conditions for the rapid vertical development of deep convection. Surface dew point temperatures stabilized between 18°C and 20°C, providing the necessary moisture flux for intense precipitation generation. These parameters collectively established a high-risk environment for severe thunderstorm formation during the afternoon hours.
+3. LOCAL MONITORING STATION OBSERVATIONS
+Primary observational data for this event was recorded at NHMI Automated Weather Station ID: SYN-AWS-04-KRP14-ALPHA, located approximately 1.4 kilometers from the reference site. The following measurements were logged during the peak intensity window of the event (14:30 to 15:45 local time):
+- Maximum Sustained Wind Speed: 58 km/h
+- Peak Gust Velocity: 94 km/h (recorded at 14:42)
+- Hourly Precipitation Total: 52.3 mm
+- Peak Precipitation Intensity: 24.1 mm/min
+- Atmospheric Pressure Minimum: 998.2 hPa
+- Pressure Fall Rate: 6.8 hPa within a 50-minute interval
+- Temperature Drop: 4.2°C coincident with the cold pool outflow
+These measurements exceed the NHMI threshold for severe thunderstorm classification. The rapid barometric pressure drop and high-velocity gust front are consistent with strong downdraft dynamics associated with mature convective cells.
+4. LIGHTNING ACTIVITY AND ELECTROMAGNETIC ANALYSIS
+The NHMI Lightning Mapping Array (LMA) and ground-based electrostatic sensors detected a high-density cluster of electrical discharges centered over the KRP-14 administrative zone. Between 14:35 and 15:10, a total of 163 cloud-to-ground (CG) and intra-cloud (IC) strikes were recorded within a 5-kilometer radius of the reference location.
+At 14:47, a cloud-to-ground discharge was detected at a horizontal distance of approximately 280 meters from the reference coordinates. The strike registered a peak current magnitude of 54.8 kA with a fast-rising front. This discharge generated a significant electromagnetic pulse (EMP) and elevated ground potential gradients. The associated step voltage and induced transient overvoltage potential were sufficient to impact low-voltage distribution infrastructure within a 500-meter radius. The electric field intensity prior to breakdown reached 9.2 kV/m. These electrical parameters confirm a high-probability scenario for lightning-induced surge events affecting fixed electrical installations.
+5. HYDROLOGICAL ASSESSMENT AND FLOOD RISK CLARIFICATION
+While the event produced heavy convective rainfall, hydrological modeling and runoff analysis confirm that no fluvial flooding, riverine overflow, or groundwater table elevation occurred in the KRP-14 sector during this timeframe. The event is strictly classified as a meteorological thunderstorm with electrical hazards. There is no evidence of inundation risk or subsurface water migration. Any structural or electrical anomalies observed at the reference site are attributable solely to atmospheric electrical discharge and convective wind fields, excluding hydrological or groundwater-related mechanisms.
+6. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the integrated analysis of wind velocity, precipitation intensity, and peak lightning current density, the NHMI classifies this event under the National Severe Weather Scale (NSWS) as follows:
+- Event Type: Severe Thunderstorm (Lightning Surge Variant)
+- Severity Rating: High (Category IV)
+- Primary Hazard: Electrical Infrastructure Stress / Transient Overvoltage
+- Classification Code: LTG-SYN04-2026-0820-IV
+The meteorological data definitively confirms the presence of severe atmospheric conditions capable of inducing high-magnitude electrical surges on 2026-08-20 at the referenced location. This report serves as the official technical verification of the environmental parameters associated with the incident.
+Authorized by:
+NHMI Central Operations Division
+National Hydrometeorological Institute, SYN-Country

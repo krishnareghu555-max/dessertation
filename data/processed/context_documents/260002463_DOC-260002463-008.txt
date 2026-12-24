@@ -1,0 +1,15 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-47272
+Inspection Date: 2026-08-05
+Location: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+This report documents the physical inspection of the residential property following the reported loss event. The property was confirmed to be occupied at the time of the incident. The investigation focuses on damage resulting from a severe summer thunderstorm characterized by intense lightning activity. The primary cause of loss observed is that lightning overvoltage destroyed the air conditioning control board in a multi-split system. This surge propagated through the electrical system, affecting various electronic devices throughout the premises.
+The following items were inspected and assessed for physical damage:
+1. LG OLED55C1 55-inch OLED Television: Located in the living room. The device is destroyed. Inspection reveals the main control board and display driver ICs were fried by a power surge. Visible burn marks are present on the rear input ports, indicating high-intensity electrical discharge. The unit remains completely non-functional.
+2. Samsung Galaxy S24 Ultra Smartphone: Located at a third-party repair workshop in an adjacent district. The device is heavily damaged. The battery management system and charging port are short-circuited due to an external voltage spike transmitted via the wall outlet.
+3. Dyson V15 Detect Cordless Vacuum Cleaner: Located in the hallway closet. The unit is destroyed. The internal motor controller and LCD diagnostic screen have melted from sudden overvoltage. Safety circuits are permanently triggered, and the unit fails to power on.
+4. Xiaomi Mi Smart Home Automation Hub: Located on the study desk. The device is moderately damaged. The logic board is scorched by a backfeed surge, showing distinct discoloration and component failure.
+5. Microsoft Xbox Series X: Located in the detached garage. The console is destroyed. Internal power supply and logic board components were destroyed by a voltage spike from the charging station connection, rendering the hardware inoperable.
+6. Sony WH-1000XM5 Wireless Noise-Canceling Headphones: Located in the guest bedroom. The device is heavily damaged. The audio amplification circuitry surged and failed, resulting in total loss of function.
+7. Yamaha RX-V6A 7.2ch AV Receiver: Located at the front entrance. The unit is lightly damaged. Internal circuitry and connection ports show signs of surge damage consistent with the overvoltage event, though the chassis remains structurally sound.
+The physical evidence supports the assessment that a significant electrical surge occurred, causing the described destruction and damage to the listed electronic equipment.
+End of Report.

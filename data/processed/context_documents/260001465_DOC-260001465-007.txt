@@ -1,0 +1,17 @@
+Invoice No. F260001465
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Engineered wood floorboards (House): Material €2,298.30, Labor €4,546.50, Disposal €1,155.20  ... €8,000.00
+  - Suspended timber ceiling panels (House): Material €396.50, Labor €839.42, Disposal €264.08  ... €1,500.00
+  - Plasterboard wall partition (House): Material €3,124.20, Labor €4,862.40, Disposal €2,013.40  ... €10,000.00
+  - Bathroom ceramic tile substrate (House): Replacement item value  ... €8,000.00
+  - Timber skirting board molding (House): Material €82.79, Labor €150.10, Disposal €67.11  ... €300.00
+
+Subtotal: €27,800.00
+VAT 20%: €5,560.00
+Total: €33,360.00

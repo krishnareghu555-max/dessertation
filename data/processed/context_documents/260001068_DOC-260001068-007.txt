@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE NO: NHMI-2026-07-09-LT-71
+REPORT DATE: 2026-07-09
+SUBJECT: METEOROLOGICAL ANALYSIS OF SEVERE CONVECTIVE THUNDERSTORM EVENT
+LOCATION: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+EVENT DATE/TIME: 2026-07-09, 14:00–16:00 LOCAL TIME
+1. EXECUTIVE SUMMARY
+This report documents the synoptic and mesoscale meteorological conditions observed on 2026-07-09 in the vicinity of the referenced coordinates. Data is derived from the NHMI automated observation network, specifically Station ID: NHMI-AUTO-SYN-01 (located 1.4 km NE of the subject property), supplemented by the National Lightning Detection Network (NLDN) telemetry. The meteorological record confirms a severe summer thunderstorm characterized by extreme convective instability, high ambient temperatures, and intense cloud-to-ground electrical discharge activity. The observed parameters are consistent with a high-energy direct lightning strike event impacting the referenced location.
+2. SYNOPTIC AND MESOSCALE CONDITIONS
+During the afternoon of 2026-07-09, the region was influenced by a stationary frontal boundary interacting with a warm, moisture-laden airmass advecting from the south. This configuration generated a highly unstable atmospheric profile conducive to deep moist convection. Surface observations indicated elevated thermal energy, with temperatures reaching 34.5°C at 14:30 local time. The dew point temperature was recorded at 21.0°C, resulting in a low lifted condensation level and high total precipitable water vapor content.
+Vertical atmospheric profiling revealed Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg, indicating a robust thermodynamic environment capable of sustaining vigorous updrafts. Significant vertical wind shear was observed, with wind direction shifting from southeasterly at low levels to westerly at mid-levels, facilitating the organization of the storm cell and prolonging its lifecycle over the subject area.
+3. LOCALIZED METEOROLOGICAL OBSERVATIONS
+Automated sensor data from Station ID: NHMI-AUTO-SYN-01 recorded the following critical parameters during the event window:
+- Barometric Pressure: Rapid fall from 1012 hPa to 998 hPa over a 45-minute interval, indicative of a mature, intensifying convective cell.
+- Wind Speed: Peak gusts of 82 km/h from the southwest at 14:52, consistent with a thunderstorm downdraft or microburst phenomenon.
+- Precipitation: Intense rainfall rates peaked at 45 mm/hour between 14:30 and 15:15. Cumulative precipitation at the site was estimated at 28 mm.
+- Visibility: Reduced to less than 500 meters due to heavy precipitation and atmospheric turbulence.
+4. LIGHTNING DISCHARGE ANALYSIS
+The primary hazard parameter for this event was the electrical activity. The NHMI Advanced Lightning Mapping Array (ALMA) registered 142 cloud-to-ground (CG) strikes within a 5-kilometer radius of the subject property between 14:15 and 15:45. Of particular significance is discharge event CG-2026-07-09-1447, which was triangulated to a strike point within 15 meters of the property centroid.
+Technical parameters for this discharge include:
+- Peak Current Amplitude: 85 kA (Kiloamperes)
+- Polarity: Negative
+- Rise Time: <5 microseconds
+- Charge Transfer: 18 Coulombs
+The recorded peak current amplitude and rapid rise time exceed the NHMI threshold for high-impact direct attachment events. The negative polarity and low-altitude termination vector are characteristic of a leader stroke originating from the cloud base and establishing a conductive path to a grounded structure. The electromagnetic signature recorded by the ALMA sensors is consistent with a direct strike mechanism rather than a side-flash or induced surge phenomenon. While the precise physical termination point on the structure cannot be definitively isolated by atmospheric data alone, the discharge parameters confirm a direct high-energy electrical impact.
+5. SEVERITY CLASSIFICATION AND TECHNICAL DETERMINATION
+Based on the integrated analysis of thermodynamic instability, wind shear, and electrical discharge parameters, this event is classified as:
+NHMI SEVERE WEATHER SCALE LEVEL 3: HIGH IMPACT CONVECTIVE THUNDERSTORM
+The meteorological evidence satisfies the technical criteria for a Direct Lightning Strike classification. Specifically, the presence of a high-amplitude (>50 kA), negative-polarity cloud-to-ground discharge with a localized strike point confirms that the cause of loss was a direct atmospheric electrical impact. The observed conditions are sufficient to explain rapid thermal escalation and structural compromise at the referenced location.
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on the afternoon of 2026-07-09, a severe summer thunderstorm with intense lightning activity and high ambient temperatures impacted the subject location. The recorded discharge parameters provide objective scientific evidence supporting a direct lightning strike event.
+AUTHORIZED BY:
+Dr. A. V. K.
+Senior Meteorologist
+Division of Severe Weather Analysis
+National Hydrometeorological Institute (NHMI)
+SYN-City-01, SYN-Country

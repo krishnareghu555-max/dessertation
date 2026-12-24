@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001395
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Cast iron main soil stack pipe segment (House): Replacement item value  --> €368.00
+  * PVC secondary drainage branch line (House): Repair: materials €2,380.26, labor €3,941.03, disposal €958.71  --> €7,280.00
+  * Basement reinforced concrete floor slab surface (House): Repair: materials €3,849.16, labor €6,347.62, disposal €843.22  --> €11,040.00
+  * Masonry wall plaster finish (lower section) (House): Repair: materials €2,926.73, labor €5,126.10, disposal €1,747.17  --> €9,800.00
+
+Assessed total: €28,488.00
+VAT 20%: €5,697.60
+Total assessed: €34,185.60

@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-3
+- Policy ID: PZ-PHI-000000004
+- Claim ID: 260002003
+- Date of loss: 2026-07-27
+- Date reported: 2026-07-30
+- Risk: Overvoltage
+- Cause of loss: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed
+- Contact address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+- Contact phone: SYN-Phone+884 06 000006
+- Contact IBAN: VLT00 0000 0000 0000 0000 07
+Damaged items
+- LG OLED65C2 65-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2400
+- Sony PlayStation 5 Digital Edition Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €450
+- ASUS ROG Strix G15 Gaming Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2200
+- Xiaomi Mi Scooter Essential Electric Kick Scooter (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1800
+- W1 Front Load Washing Machine (Household contents / Overvoltage): REPAIR  Estimated cost: €750
+- Wool Blend Area Rug (Household contents / Overvoltage): REPAIR  Estimated cost: €250
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+I, SYN-Given-3 SYN-Family-3, am submitting this notification for claim 260002003 under policy PZ-PHI-000000004 regarding a loss that occurred at my residence on Monday, July 27, 2026. On that day, a severe summer thunderstorm with heavy rain and frequent lightning discharges struck the area. A significant power surge traveled through the utility grid and entered my home’s electrical system. While a licensed electrician inspected the site and noted blown breakers and high-voltage transients, the cause is assessed as probable overvoltage from a nearby lightning strike damaged electrical equipment, but cause not definitively confirmed.
+The surge caused immediate destruction to several electronic devices and household contents. In the living room, my LG OLED65C2 65-inch television was destroyed; the display is blacked out and the power supply shows burn marks. Adjacent to the TV’s socket, the wool blend area rug was heat-damaged with charred fibers from sparking contacts. In the master bedroom entertainment unit, my Sony PlayStation 5 Digital Edition short-circuited, destroying the control board; diagnostic testing confirms the processing core is non-functional. My ASUS ROG Strix G15 gaming laptop in the home office suffered melted wiring and a swollen battery while in its charging dock, with the DC power jack melted. Additionally, the Xiaomi Mi Scooter Essential stored in the garage experienced a short circuit in its controller module due to a secondary surge. Finally, the W1 front load washing machine in the utility room has a destroyed control board; inspection reveals a burnt trace on the circuit board responsible for cycle management.
+Upon discovering the damage, I took immediate mitigating action by disconnecting the affected equipment from power to prevent further harm.
+Declarations:
+- The damaged household contents are owned by me or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved the damaged items and provided photo documentation.
+You may contact me at SYN-Phone+884 06 000006. For settlement, please use IBAN VLT00 0000 0000 0000 0000 07. My address is 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country.

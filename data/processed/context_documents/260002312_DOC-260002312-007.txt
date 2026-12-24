@@ -1,0 +1,16 @@
+Invoice No. F260002312
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  ... €3,271.52
+  - Apple MacBook Pro 14-inch Laptop (M3 Chip) (Electronic devices): Replacement item value  ... €2,293.00
+  - Mid-century style velvet upholstered armchair (Household contents): Material €1,197.03, Labor €450.37, Disposal €163.29  ... €1,810.69
+  - Solid oak rectangular dining table (Household contents): Material €767.22, Labor €122.53, Disposal €223.91  ... €1,113.66
+
+Subtotal: €8,488.87
+VAT 20%: €1,697.77
+Total: €10,186.64

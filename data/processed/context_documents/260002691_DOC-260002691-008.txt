@@ -1,0 +1,17 @@
+Invoice No. F260002691
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - External render facade panel (Flat): Material €368.84, Labor €800.21, Disposal €330.95  ... €1,500.00
+  - Gypsum board ceiling lining (Flat): Replacement item value  ... €6,000.00
+  - Hardwood flooring strip assembly (Flat): Material €1,277.37, Labor €2,985.07, Disposal €737.56  ... €5,000.00
+  - Load bearing partition wall surface (Flat): Material €412.61, Labor €763.39, Disposal €292.50  ... €1,468.50
+  - Embedded electrical conduit casing (Flat): Material €1,787.54, Labor €2,783.89, Disposal €428.57  ... €5,000.00
+
+Subtotal: €18,968.50
+VAT 20%: €3,793.70
+Total: €22,762.20

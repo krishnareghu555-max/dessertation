@@ -1,0 +1,17 @@
+Invoice No. F260000340
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - High-back linen-upholstered armchair (Household contents): Replacement item value  ... €1,808.19
+  - Wooden storage chest with iron latch hardware (Household contents): Material €1,525.10, Labor €228.58, Disposal €189.35  ... €1,943.03
+  - Folded cotton bedding bundle wrapped in thin plastic (Household contents): Replacement item value  ... €1,929.53
+  - Bamboo multi-tier footwear organizer (Household contents): Material €1,085.49, Labor €307.07, Disposal €218.80  ... €1,611.36
+  - Sealed cardboard carton of household paper products (Household contents): Replacement item value  ... €1,849.93
+
+Subtotal: €9,142.04
+VAT 20%: €1,828.41
+Total: €10,970.45

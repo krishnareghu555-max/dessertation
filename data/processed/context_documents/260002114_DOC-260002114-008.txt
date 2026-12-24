@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-14
+- Policy ID: PZ-PBI-000000015
+- Claim ID: 260002114
+- Date of loss: 2026-07-14
+- Date reported: 2026-07-15
+- Risk: Explosion
+- Cause of loss: Fine wood dust in a basement workshop exploded when power tools were activated
+- Loss summary: Damage to House
+- Damage description: Fine wood dust in a basement workshop exploded when power tools were activated
+- Contact address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+- Contact phone: SYN-Phone+884 17 000017
+- Contact IBAN: VLT00 0000 0000 0000 0000 18
+Damaged items
+- Load-bearing reinforced concrete basement wall section (House / Explosion): REPAIR  Estimated cost: €8000
+- Heavy-gauge steel security window assembly (House / Explosion): REPLACEMENT  Estimated cost: €1200
+- Primary timber-framed external entrance door (House / Explosion): REPAIR  Estimated cost: €1500
+- Ground floor gypsum plaster ceiling grid system (House / Explosion): REPLACEMENT  Estimated cost: €9500
+- Structural steel support column (House / Explosion): REPAIR  Estimated cost: €7500
+- Pre-cast concrete floor slab segment (House / Explosion): REPAIR  Estimated cost: €9000
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property
+Claimant narrative
+Narrative:
+On a hot summer afternoon on July 14, 2026, fine wood dust in my basement workshop exploded when power tools were activated. The resulting blast severely compromised the house's structural integrity. The load-bearing concrete wall cracked, the steel security window blew out, and the timber entrance door warped from the shockwave. Above, the ground floor ceiling collapsed, while a basement steel support column warped and the concrete floor slab spalled. I immediately secured the property to prevent further damage.
+Declarations:
+- The building and premises are owned by me.
+- The location is used primarily for residential purposes.
+- There have been no material increases in risk or change of use.
+- Immediate mitigating action was taken to secure the site.
+- I allow inspection and have preserved damaged items.

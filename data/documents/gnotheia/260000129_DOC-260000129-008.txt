@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-29
+- Policy ID: PZ-PBI-000000030
+- Claim ID: 260000129
+- Date of loss: 2026-07-11
+- Date reported: 2026-07-25
+- Risk: Burglary
+- Cause of loss: Breaking of a lock to gain entry to the property
+- Loss summary: Damage to House
+- Damage description: Breaking of a lock to gain entry to the property
+- Contact address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+- Contact phone: SYN-Phone+884 32 000032
+- Contact IBAN: VLT00 0000 0000 0000 0000 33
+Damaged items
+- Double-glazed safety glass pane (House / Burglary): REPLACEMENT  Estimated cost: €4600
+- Hardwood window frame assembly (House / Burglary): REPLACEMENT  Estimated cost: €1800
+- Steel security grille (House / Burglary): REPLACEMENT  Estimated cost: €7000
+- Interior gypsum plasterboard wall section (House / Burglary): REPLACEMENT  Estimated cost: €2700
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Reported the burglary to the police
+Claimant narrative
+On Saturday, July 11, 2026, during a clear summer afternoon, I was at my residence at 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country when an intruder broke the lock to gain entry through the basement window. A neighbor observed suspicious activity nearby. The forced entry shattered the double-glazed safety glass pane and heavily damaged the hardwood window frame assembly. The exterior steel security grille was deformed from repeated impacts, and the interior gypsum plasterboard wall section adjacent to the window cracked from the vibration. I immediately reported the burglary to the police and secured the area. I confirm I own the building, it is used solely as my residence, there have been no material increases in risk or long-term unoccupancy, and I have preserved the damaged structural components for inspection.

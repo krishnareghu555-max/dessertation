@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+Report Reference: NHMI-2026-07-11-SYN02-LT
+Issue Date: 2026-07-11
+SUBJECT: CONFIRMATION OF SEVERE CONVECTIVE WEATHER EVENT AND LIGHTNING ACTIVITY
+LOCATION:
+102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+EVENT PERIOD:
+2026-07-11, Late Afternoon (14:30 – 17:00 Local Time)
+METEOROLOGICAL OBSERVATIONS:
+Automated Surface Observing Station (ASOS) ID: SYN-STN-02-KRP10
+Elevation: 245 m AMSL
+Distance from Subject Location: 1.2 km
+During the specified event window, the regional synoptic environment supported the rapid development of a severe multicellular thunderstorm complex. The convective system exhibited intense vertical growth, reaching a maximum cloud-top temperature of -68°C as observed by the SYN-SAT-04 geostationary platform.
+Primary Measurement Data Recorded:
+- Peak Wind Gust: 92 km/h (Northerly quadrant)
+- 1-Hour Accumulated Precipitation: 48.5 mm
+- Maximum Lightning Strike Density: 185 strikes per km² per hour
+- Barometric Pressure Drop: 9.2 hPa over a 45-minute interval
+- Cloud-to-Ground (CG) Discharges: 42 recorded events within a 5 km radius of the subject coordinates
+SEVERITY CLASSIFICATION:
+The National Hydrometeorological Institute classifies this event under the Severe Thunderstorm Warning Protocol, Level 3 (High Risk). The electrical discharge data indicates a high-energy convective cell with significant electrostatic potential. The recorded lightning strike density and proximity of ground flashes to the subject coordinates confirm conditions conducive to catastrophic induced voltage surges within local low-voltage distribution networks.
+HYDROLOGICAL CONTEXT:
+Intense precipitation rates resulted in immediate surface saturation and elevated runoff potential in the immediate vicinity. However, the primary meteorological hazard associated with this specific convective structure was the extreme electrical activity and rapid atmospheric pressure fluctuations.
+OFFICIAL DETERMINATION:
+Based on the comprehensive dataset from the SYN-STN-02-KRP10 network and satellite telemetry, the National Hydrometeorological Institute officially confirms the occurrence of a severe meteorological event on 2026-07-11 at the specified location. The recorded parameters—specifically the high-frequency lightning activity and extreme convective intensity—are technically consistent with physical mechanisms that generate severe overvoltage transients in residential electrical infrastructure. This report serves as the authoritative meteorological record for the verified event.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Meteorologist-02
+Senior Convective Analysis Officer
+National Hydrometeorological Institute (NHMI), SYN-Country

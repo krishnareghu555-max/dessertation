@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000447
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Kitchen floating laminate flooring (House): Replacement item value  --> €19,500.00
+  * Bathroom ceramic wall tiling (lower section) (House): Repair: materials €2,632.95, labor €6,041.46, disposal €1,025.59  --> €9,700.00
+  * Ground floor interior plaster walls (House): Repair: materials €3,838.63, labor €5,874.46, disposal €966.91  --> €10,680.00
+  * Built-in base kitchen cabinets (House): Repair: materials €5,672.31, labor €10,068.91, disposal €3,758.78  --> €19,500.00
+  * WC Pan and cistern assembly (House): Replacement item value  --> €1,140.00
+  * Perimeter wooden skirting boards (House): Repair: materials €86.48, labor €129.83, disposal €38.69  --> €255.00
+
+Assessed total: €60,775.00
+VAT 20%: €12,155.00
+Total assessed: €72,930.00

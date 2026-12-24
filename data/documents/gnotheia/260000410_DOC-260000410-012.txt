@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000410
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * South-facing basement concrete foundation retaining wall (House): Repair: materials €2,831.82, labor €5,103.50, disposal €1,564.68  --> €9,500.00
+  * Ground floor suspended timber floor joists (living room zone) (House): Repair: materials €3,371.71, labor €5,608.34, disposal €2,519.95  --> €11,500.00
+  * Internal load-bearing masonry partition wall (central hallway) (House): Repair: materials €2,334.19, labor €5,094.49, disposal €1,371.32  --> €8,800.00
+  * Exterior rear elevation brickwork pointing and mortar joints (House): Repair: materials €2,338.07, labor €3,631.12, disposal €1,710.81  --> €7,680.00
+  * Basement ceiling slab underside plaster finish (House): Repair: materials €2,259.23, labor €3,620.50, disposal €355.33  --> €6,235.06
+
+Assessed total: €43,715.06
+VAT 20%: €8,743.01
+Total assessed: €52,458.07

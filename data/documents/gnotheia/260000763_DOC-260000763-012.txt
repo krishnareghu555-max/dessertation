@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000763
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Terracotta ridge tiling assembly surrounding antenna base (House): Replacement item value  --> €7,520.00
+  * Main consumer unit distribution board housing (House): Repair: materials €469.33, labor €709.28, disposal €221.39  --> €1,400.00
+  * Copper earthing conductor cable run (House): Replacement item value  --> €7,500.00
+  * Reconstituted stone cladding panel adjacent to strike vector (House): Repair: materials €498.59, labor €753.92, disposal €157.49  --> €1,410.00
+  * PVCu fascias and soffits at roof perimeter (House): Repair: materials €1,288.71, labor €2,882.00, disposal €807.30  --> €4,978.01
+
+Assessed total: €22,808.01
+VAT 20%: €4,561.60
+Total assessed: €27,369.61

@@ -1,0 +1,16 @@
+Invoice No. F260000897
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Triple-glazed aluminum window pane (south-facing) (Flat): Replacement item value  ... €1,200.00
+  - Reinforced concrete balcony floor slab (Flat): Material €3,162.12, Labor €4,297.35, Disposal €540.53  ... €8,000.00
+  - External mineral fiber render coating (Flat): Material €1,397.22, Labor €1,779.36, Disposal €823.42  ... €4,000.00
+  - Gypsum plasterboard ceiling panel (Flat): Material €506.37, Labor €686.79, Disposal €306.84  ... €1,500.00
+
+Subtotal: €14,700.00
+VAT 20%: €2,940.00
+Total: €17,640.00

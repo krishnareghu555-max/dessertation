@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-08-09-LTG-091
+DATE OF ISSUE: 2026-08-09
+REPORTING PERIOD: 2026-08-09, 14:00 – 18:00 LOCAL TIME
+LOCATION OF INTEREST:
+9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-WS-09-CENTRAL (GRID: 48°12’N, 17°55’E)
+EVENT CLASSIFICATION:
+SEVERE CONVECTIVE THUNDERSTORM WITH HIGH-FREQUENCY CLOUD-TO-GROUND DISCHARGES
+METEOROLOGICAL ANALYSIS:
+On 9 August 2026, the SYN-City-09 region was subjected to an intense mesoscale convective system driven by extreme atmospheric instability. Synoptic data indicates that surface temperatures reached 34.2°C with a dew point of 24.1°C, resulting in a Convective Available Potential Energy (CAPE) value exceeding 3,800 J/kg. These thermodynamic conditions created a highly unstable lapse rate conducive to rapid vertical development of cumulonimbus clouds.
+Automated synoptic sensors at Station SYN-WS-09 recorded peak wind gusts of 102 km/h at 15:48, accompanied by a rapid barometric pressure drop from 1019 hPa to 1004 hPa. Total accumulated precipitation over the event window measured 52.3 mm, with a maximum intensity of 31 mm/hour observed between 16:10 and 16:25. Doppler radar reflectivity values exceeded 65 dBZ, confirming the presence of large hail and heavy rain cores within the storm cell.
+LIGHTNING ACTIVITY ASSESSMENT:
+The National Lightning Detection Network (NLDN) logged a total of 2,140 cloud-to-ground (CG) strokes within a 10-kilometer radius of the reporting coordinates. A critical concentration of electrical activity was mapped between 16:00 and 16:30, during which 18 direct terrestrial strikes were recorded within a 400-meter perimeter of the subject location. Pre-strike electrostatic field mill readings indicated vertical electric field intensities exceeding 18 kV/m, a threshold consistent with the initiation of high-current stepped leaders targeting elevated structures.
+SEVERITY AND TECHNICAL CONCLUSION:
+Based on the Integrated Severe Weather Scale (ISWS), this event is classified as Level 5 (Extreme). The combination of extreme CAPE values, high radar reflectivity, and dense cloud-to-ground discharge frequency confirms the presence of atmospheric conditions fully capable of producing direct, high-energy electrical impacts on residential infrastructure. The recorded parameters align with standard meteorological profiles for severe thunderstorms characterized by frequent direct lightning strikes.
+AUTHORIZED SIGNATURE:
+Dr. M. Kováč
+Senior Meteorologist, Regional Operations Center
+National Hydrometeorological Institute

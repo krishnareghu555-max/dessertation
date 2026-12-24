@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0817-LG-04
+DATE OF ISSUE: 2026-08-17
+SUBJECT: METEOROLOGICAL ASSESSMENT OF SEVERE THUNDERSTORM EVENT
+LOCATION OF IMPACT: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+METEOROLOGICAL CONDITIONS SUMMARY:
+On 2026-08-17, between 18:30 and 20:15 local time, the region surrounding SYN-City-04 experienced a severe localized convective storm system. Atmospheric monitoring stations recorded conditions consistent with intense electrical discharge activity. The synoptic setup featured high convective available potential energy (CAPE) exceeding 2,800 J/kg, coupled with strong vertical wind shear, facilitating the development of mature cumulonimbus clouds with extensive ice-phase microphysics conducive to rapid charge separation.
+INSTRUMENTAL MEASUREMENTS:
+Data from the nearest operational monitoring station (ID: SYN-WS-04A, grid reference 48.12N, 18.45E) recorded the following parameters during the event window:
+- Maximum sustained wind speed: 42 km/h
+- Peak wind gust: 88 km/h (observed at 19:12)
+- Precipitation intensity: 18.5 mm/min (peak), with a total accumulation of 34.2 mm over the two-hour period.
+- Barometric pressure: Rapid fall of 4.2 hPa within 45 minutes, stabilizing at 1008.3 hPa.
+- Temperature: Dropped from 28.4°C to 21.7°C due to cold pool outflow.
+- Relative humidity: Increased from 54% to 92%.
+LIGHTNING ACTIVITY AND ELECTRICAL PARAMETERS:
+The NHMI lightning detection network (LDN) registered a high-density cluster of cloud-to-ground (CG) discharges within a 2-kilometer radius of the specified location.
+- Total CG strikes recorded: 47
+- Peak return stroke current: 85 kA (positive polarity, observed at 19:08)
+- Strike density: 12.4 flashes per square kilometer per hour
+The recorded peak current magnitude exceeds the threshold required to induce severe thermal and mechanical stress upon direct contact with conductive structures. This confirms the presence of a direct atmospheric electrical discharge event capable of causing structural damage through immediate energy transfer.
+SEVERITY CLASSIFICATION:
+Based on the integrated parameters of peak wind gusts, precipitation intensity, and lightning current density, this event is officially classified as a SEVERE LOCALIZED THUNDERSTORM (CATEGORY III) under the National Storm Severity Scale.
+CAUSALITY AND EXCLUSION STATEMENT:
+Meteorological data confirms the primary mechanism of damage as a direct atmospheric lightning strike. There is no recorded evidence of surface water inundation, groundwater table rise, or riverine flooding in the vicinity. The electrical parameters indicate a primary atmospheric origin, distinct from secondary infrastructure failures or short-circuit propagation unrelated to the initial strike. The conditions are fully consistent with a direct lightning strike mechanism impacting elevated conductive elements.
+CONCLUSION:
+The NHMI certifies that on 2026-08-17, the location at 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country was subjected to a severe thunderstorm event characterized by intense lightning activity and high peak discharge currents. These meteorological conditions are sufficient to account for structural damage resulting from a direct lightning strike.
+DR. A. NOVAK
+CHIEF METEOROLOGIST
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-COUNTRY

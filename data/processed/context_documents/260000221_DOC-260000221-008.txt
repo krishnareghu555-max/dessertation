@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0723-SYN04
+DATE OF ISSUANCE: 2026-07-23
+EVENT DATE/TIME: 2026-07-23, Late Afternoon Period (14:00–18:00 Local Time)
+GEOGRAPHICAL COORDINATES OF INTEREST: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+PRIMARY REFERENCE STATION: SYN-MET-04-KRP (Automated Synoptic Observing System)
+1. SYNOPSIS AND ATMOSPHERIC CONDITIONS
+On the date of the recorded event, 2026-07-23, the regional synoptic environment across the KRP-64 administrative sector was dominated by a rapidly intensifying convective low-pressure system. Thermodynamic analysis indicates elevated convective available potential energy (CAPE) values exceeding 2,500 J/kg, coupled with significant vertical wind shear. These atmospheric conditions facilitated the development of a severe localized thunderstorm complex. The meteorological profile observed during the late afternoon hours is consistent with a high-intensity convective event, characterized by rapid updrafts, heavy condensation rates, and strong downdraft outflow boundaries. The event exhibits all defining characteristics of a severe convective storm, meeting the necessary meteorological criteria for high-impact precipitation and wind activity.
+2. METEOROLOGICAL MEASUREMENTS AND DATA ACQUISITION
+Data acquisition for the affected locality was conducted via the primary reference station, SYN-MET-04-KRP, situated within a 5-kilometer radius of the subject coordinates. The station operated within standard calibration parameters throughout the event window. The following critical meteorological variables were recorded and validated:
+- Precipitation Intensity: A peak rainfall intensity of 68 mm/hour was recorded between 15:42 and 16:15 local time. Cumulative precipitation over the three-hour event window reached 145 mm. These values significantly exceed the 99th percentile threshold for historical July precipitation averages in the KRP-64 sector.
+- Wind Speed and Gusts: Sustained wind speeds averaged 22 m/s (79 km/h), with maximum instantaneous gusts reaching 38 m/s (137 km/h) at 16:08. The wind direction exhibited rapid veering, indicative of microburst activity associated with the storm's downdraft column.
+- Atmospheric Pressure: A rapid barometric pressure drop of 6 hPa was recorded over a 45-minute interval, confirming the intense convective nature of the passing storm cell.
+Wind speed data was successfully acquired and validated via anemometer arrays at the reference station, ensuring complete temporal coverage of the event. No data gaps or sensor malfunctions were reported during the observation period, satisfying the requirement for determinate wind velocity measurement at the site of occurrence.
+3. HYDROLOGICAL IMPACT ASSESSMENT
+The hydrological response to the recorded precipitation event was immediate and severe. The extreme rainfall intensity (68 mm/hour) substantially exceeded the infiltration capacity of the local soil matrix and the design discharge capacity of standard urban drainage infrastructure. Consequently, rapid surface runoff generation occurred across the subject property perimeter.
+Hydrological modeling and field correlation confirm that the primary mechanism of water ingress was driven by the overwhelming of the external gutter and downspout systems. The volume of precipitation directed onto the roof structure surpassed the hydraulic capacity of the drainage outlets, resulting in overflow and subsequent cascading flow down the exterior façade. This surface water accumulation created localized ponding and hydrostatic pressure against window frames and door seals, facilitating penetration into the interior building envelope.
+Crucially, the source of the water ingress is definitively identified as atmospheric precipitation and resultant surface runoff. Hydrological monitoring of the local aquifer and subsurface strata indicates stable groundwater levels. There was no measurable rise in the groundwater table, nor were there any indications of subsurface hydrostatic pressure anomalies or spring flooding that could be attributed to the event. The water ingress is therefore classified strictly as a surface water and precipitation-driven phenomenon, distinct from groundwater inundation risks.
+4. SEVERITY CLASSIFICATION AND EVENT CHARACTERIZATION
+Based on the aggregated meteorological and hydrological data, the National Hydrometeorological Institute classifies this event under the following official criteria:
+- Event Type: Severe Convective Thunderstorm with Microburst Activity
+- Precipitation Severity: Extreme (Exceeding 60 mm/hour threshold)
+- Wind Severity: Severe (Gusts exceeding 35 m/s)
+- Official Severity Rating: NHMI Level 3 – High-Impact Convective Event
+The recorded parameters confirm that the atmospheric conditions met the necessary criteria for a severe storm event capable of causing structural water ingress via drainage system failure. The meteorological data provides conclusive evidence that the event was driven by intense, short-duration rainfall and associated wind gusts, consistent with the physical mechanisms of gutter overflow and façade water penetration observed.
+5. CERTIFICATION
+This report constitutes an official technical assessment issued by the National Hydrometeorological Institute. All data presented herein has been extracted from calibrated synoptic observing stations and validated against regional radar and satellite imagery. The findings reflect the objective meteorological and hydrological conditions prevailing at the specified coordinates on 2026-07-23.
+END OF REPORT

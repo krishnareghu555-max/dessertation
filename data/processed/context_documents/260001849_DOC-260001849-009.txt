@@ -1,0 +1,52 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0731-SYN02-LTNG-04
+DATE OF ISSUE: 2026-07-31
+REPORTING AUTHORITY: Department of Atmospheric Physics and Severe Weather Monitoring
+SUBJECT: Technical Assessment of Severe Convective Storm and Lightning Activity
+REFERENCE LOCATION: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+EVENT DATE: 2026-07-31
+EVENT TIMEFRAME: 13:30 – 17:00 Local Time (UTC+2)
+1. EXECUTIVE SUMMARY
+This document presents an official meteorological and hydrological analysis of atmospheric conditions recorded on July 31, 2026, within the administrative boundaries of SYN-City-02. The report is based on data collected from the NHMI regional monitoring network, including automated weather stations, lightning detection arrays, and Doppler radar systems. The purpose of this report is to verify the presence, intensity, and classification of severe weather phenomena affecting the reference location. This assessment is restricted to meteorological and hydrological data; it does not provide legal, insurance, or liability determinations regarding property damage or policy applicability.
+2. EVENT CLASSIFICATION AND SEVERITY
+Based on integrated observational data, the weather event occurring on the afternoon of July 31, 2026, is officially classified as a Class IV Severe Summer Thunderstorm. The system exhibited rapid convective development, strong vertical wind shear, and high instability parameters. The storm cell maintained a mature structure over the reference zone for approximately two hours, characterized by intense precipitation cores and frequent high-amplitude cloud-to-ground (CG) electrical discharges. The National Severe Weather Warning Scale rated the event as Level 3 (High Hazard) for lightning and wind gusts.
+3. STATION DATA AND METEOROLOGICAL MEASUREMENTS
+Primary data was sourced from NHMI Automated Weather Station SYN-AWS-02, located at coordinates 48.224°N, 17.118°E, approximately 1.2 kilometers from the reference location. Secondary validation was performed using lightning mapping array LMA-SYN-04 and radar site RAD-SYN-01.
+3.1 Precipitation Metrics
+- Total Accumulation (12:00–18:00): 52.4 mm
+- Peak 1-Hour Intensity: 36.8 mm/hr (recorded at 14:15)
+- Peak 5-Minute Intensity: 14.2 mm (recorded at 14:22)
+- Precipitation Type: Convective downpour with embedded heavy rain bands.
+- Radar Reflectivity: Peak values exceeded 58 dBZ within the storm core, indicating dense hydrometeor concentration.
+3.2 Wind Parameters
+- Sustained Wind Speed (10-minute average): 48 km/h
+- Maximum Recorded Gust: 86 km/h (recorded at 14:28)
+- Wind Direction: Shifted from North-Northwest to Southeast during storm passage.
+- Gust Factor: 1.8x sustained average, consistent with turbulent boundary layer dynamics associated with severe convective systems.
+3.3 Lightning Activity and Electrical Discharge
+- Total Cloud-to-Ground (CG) Strikes (within 5 km radius): 168 strikes
+- Peak Strike Density: 34 strikes per km² per hour (14:10–15:10)
+- Positive Polarity Strikes: 22% of total count (indicative of severe storm core and high energy release)
+- Peak Current Magnitude Detected: -42 kA (negative polarity) and +28 kA (positive polarity)
+- First Strike Recorded: 13:48 local time
+- Last Strike Recorded: 16:52 local time
+- Lightning Mapping Array Data: Confirmed multiple high-current discharge channels terminating within a 300-meter radius of the reference coordinates.
+3.4 Atmospheric Stability and Thermodynamics
+- Convective Available Potential Energy (CAPE): 2,850 J/kg (High instability)
+- Lifted Index: -8.5 (Strongly unstable)
+- Barometric Pressure: Dropped from 1014 hPa to 1005 hPa during intensification.
+- Ambient Temperature: Decreased from 30.2°C pre-storm to 21.4°C post-storm.
+- Relative Humidity: Increased from 64% to 96% during the precipitation phase.
+4. HYDROLOGICAL IMPACT ASSESSMENT
+The rapid precipitation intensity exceeded local surface infiltration capacity, resulting in temporary surface runoff and localized ponding. Hydrological sensors in the region recorded a transient rise in surface water levels, followed by gradual recession. Groundwater monitoring wells indicated no anomalous subsurface pressure changes; the primary hydrological stress was attributed to convective rainfall rather than fluvial flooding or groundwater inundation.
+5. TECHNICAL OBSERVATIONS ON ELECTRICAL HAZARD
+The lightning detection network recorded a high concentration of cloud-to-ground discharges with peak current magnitudes exceeding 40 kA within the vicinity of the reference location. The spatial distribution and temporal frequency of these strikes are consistent with a mature, electrically active convective cell. The presence of positive polarity strikes further indicates strong charge separation and high-energy electrical fields. These meteorological conditions confirm the existence of an environment capable of producing direct atmospheric electrical discharge impacting elevated structures, conductive pathways, and surface installations.
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on July 31, 2026, the area surrounding 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country was subjected to a Class IV Severe Summer Thunderstorm. Observed parameters—including peak lightning density, high-amplitude cloud-to-ground strikes, and intense convective rainfall—verify the presence of a severe lightning hazard and extreme atmospheric instability during the reported timeframe. This report serves as a technical verification of the atmospheric conditions recorded by NHMI monitoring infrastructure.
+DISCLAIMER:
+This document contains meteorological and hydrological data only. It does not constitute a determination of liability, coverage, or policy applicability. All measurements are subject to standard instrumental tolerances and calibration protocols. Financial implications and damage assessments are outside the scope of this technical report.
+AUTHORIZED SIGNATORY:
+Dr. J. Kováč
+Senior Meteorologist, Severe Weather Division
+National Hydrometeorological Institute (NHMI)

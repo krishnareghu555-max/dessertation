@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0812-SYN02
+Date of Issuance: 2026-08-12
+EVENT IDENTIFICATION
+Date of Atmospheric Event: 2026-08-12
+Primary Observation Window: 13:00 – 15:30 Local Standard Time
+Geographic Location: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Primary Monitoring Station: SYN-CITY-02-PRIMARY (Station ID: 4421-00)
+SYNOPSIS AND METEOROLOGICAL CONDITIONS
+The reporting period concluded a prolonged urban heatwave phase characterized by sustained surface temperatures exceeding 34.5°C for four consecutive days. At approximately 13:45 LST, a rapidly intensifying severe localized convective cell developed over the SYN-City-02 metropolitan sector. The system exhibited classic downburst and microburst dynamics, generating intense localized wind shear, rapid pressure fluctuations, and heavy precipitation rates within a confined geographic radius.
+MEASURED ATMOSPHERIC PARAMETERS
+Automated sensors at Station SYN-CITY-02-PRIMARY recorded the following peak values during the convective event:
+- Peak Gust Velocity: 98.4 km/h (Direction: 270° West)
+- Maximum Sustained Wind Speed: 68.2 km/h
+- Accumulated Precipitation (30-minute interval): 42.6 mm
+- Barometric Pressure Drop: 4.8 hPa within 15 minutes
+- Convective Available Potential Energy (CAPE): 2,150 J/kg
+- Precipitation Efficiency: 78%
+SEVERITY CLASSIFICATION AND HAZARD ASSESSMENT
+Based on the recorded peak gust velocity and precipitation intensity, the event satisfies the national criteria for a Level 3 Severe Localized Thunderstorm. The measured wind loading parameters indicate a high potential for mechanical stress on overhead vegetation, branches, and light structural components. Rapid surface runoff was documented across the KRP-60 01 grid sector due to immediate precipitation intensity exceeding local soil infiltration capacity. The atmospheric data confirms significant kinetic energy transfer consistent with severe convective storm activity.
+TECHNICAL CONCLUSION
+The atmospheric data confirms the presence of a severe convective storm system with peak wind gusts exceeding 95 km/h and intense localized precipitation at the specified coordinates on the reported date. This document constitutes a technical verification of meteorological conditions only. No policy interpretation, coverage determination, or liability assessment is implied by these findings.
+AUTHORIZED SIGNATURE
+Dr. [Redacted], Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

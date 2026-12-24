@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000398
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Solid Oak Wood Coffee Table (Household contents): Repair: materials €1,443.10, labor €277.86, disposal €195.43  --> €1,916.39
+  * Bagless Upright Vacuum Cleaner (Household contents): Replacement item value  --> €836.30
+  * Woven Cotton Area Rug (Household contents): Repair: materials €244.33, labor €64.16, disposal €52.01  --> €360.50
+  * Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €2,977.08
+  * Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices): Repair: materials €196.09, labor €48.31, disposal €25.60  --> €270.00
+  * LG Gram 16Z90Q Lightweight Laptop Computer (Electronic devices): Replacement item value  --> €2,731.22
+  * Panasonic NN-ST681S Countertop Convection Microwave Oven (Electronic devices): Replacement item value  --> €2,056.19
+
+Assessed total: €11,147.69
+VAT 20%: €2,229.54
+Total assessed: €13,377.23

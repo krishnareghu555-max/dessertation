@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001542
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * uPVC Front Door Assembly (House): Replacement item value  --> €1,400.00
+  * Double-Glazed Side Window Unit (House): Replacement item value  --> €1,900.00
+  * Exterior Rendered Wall Section (House): Repair: materials €3,064.27, labor €4,612.98, disposal €1,822.75  --> €9,500.00
+  * Timber Garage Door Panel (House): Repair: materials €436.04, labor €796.29, disposal €162.67  --> €1,395.00
+  * External Security Light Fixture Housing (House): Replacement item value  --> €7,920.00
+
+Assessed total: €22,115.00
+VAT 20%: €4,423.00
+Total assessed: €26,538.00

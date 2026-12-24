@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002950
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Thick woven wool area rug (Household contents): Repair: materials €253.06, labor €48.79, disposal €9.65  --> €311.50
+  * Solid oak wooden chop block (Household contents): Repair: materials €1,238.68, labor €516.96, disposal €180.34  --> €1,935.98
+  * Decorative ceramic fruit bowl (Household contents): Replacement item value  --> €95.00
+  * Set of linen tea towels (Household contents): Repair: materials €63.44, labor €10.88, disposal €15.68  --> €90.00
+  * Natural rattan storage basket (Household contents): Repair: materials €96.99, labor €28.08, disposal €24.93  --> €150.00
+
+Assessed total: €2,582.48
+VAT 20%: €516.50
+Total assessed: €3,098.98

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000674
+Assessor: SYN-Inspector-95200
+Address: 295 SYN-Street-95200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 99 095199
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,623.02, labor €274.73, disposal €82.95  --> €1,980.70
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * HP LaserJet Pro M404dn Monochrome Laser Printer (Electronic devices): Repair: materials €1,729.27, labor €111.18, disposal €351.31  --> €2,191.76
+  * Logitech MX Master 3S Advanced Wireless Mouse (Electronic devices): Replacement item value  --> €2,178.39
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Repair: materials €215.19, labor €12.88, disposal €21.93  --> €250.00
+
+Assessed total: €9,448.05
+VAT 20%: €1,889.61
+Total assessed: €11,337.66

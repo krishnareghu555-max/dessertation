@@ -1,0 +1,17 @@
+Invoice No. F260002311
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Internal hallway parquet flooring (House): Material €1,854.25, Labor €4,285.55, Disposal €1,860.20  ... €8,000.00
+  - Bathroom ceramic wall tiling (House): Material €3,025.19, Labor €5,290.64, Disposal €1,684.17  ... €10,000.00
+  - Plasterboard partition walls (House): Material €3,233.87, Labor €6,096.06, Disposal €670.07  ... €10,000.00
+  - Kitchen built-in cabinetry framework (House): Replacement item value  ... €20,000.00
+  - Composite exterior back door frame (House): Material €542.51, Labor €847.81, Disposal €109.68  ... €1,500.00
+
+Subtotal: €49,500.00
+VAT 20%: €9,900.00
+Total: €59,400.00

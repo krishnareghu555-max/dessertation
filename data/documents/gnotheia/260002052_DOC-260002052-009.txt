@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0813-SYN05-LGHT-01
+Date of Issuance: 2026-08-13
+Geospatial Reference: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+EXECUTIVE SUMMARY
+This document provides a technical verification of the atmospheric and hydrological conditions recorded in the vicinity of the designated coordinates on 13 August 2026. Data is compiled from the national synoptic monitoring network, automated surface observing systems, and the integrated lightning detection array. The assessment confirms the occurrence of a high-intensity convective weather system characterized by severe precipitation, extreme wind gusts, and high-energy electrical discharges.
+SYNOPTIC AND MESOSCALE CONDITIONS
+During the late afternoon period on 13 August 2026, a rapidly evolving supercell thunderstorm developed across the central sector of SYN-City-05. The atmospheric profile exhibited a highly unstable stratification with Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg. Strong directional wind shear in the lower troposphere (0–6 km) facilitated the organization of a rotating updraft, sustaining the storm’s longevity and intensity. These thermodynamic conditions created an optimal environment for frequent and high-magnitude cloud-to-ground lightning activity.
+INSTRUMENTAL MEASUREMENT DATA
+Primary data was collected from automated station NHMI-SYN05-01, positioned approximately 2.4 kilometers from the reference location. The following peak parameters were logged during the event window (14:30–16:45 local time):
+- Maximum 1-minute wind gust: 98 km/h (bearing 245°)
+- Sustained wind speed (10-minute average): 62 km/h
+- Cumulative precipitation: 64.3 mm
+- Peak precipitation intensity: 38 mm/hour (recorded at 15:12)
+- Barometric pressure minimum: 998.2 hPa (notable rapid fall of 4.1 hPa within 20 minutes)
+- Ambient air temperature: 24.8°C
+- Relative humidity: 92%
+All instruments operated within calibrated tolerances, and data integrity has been verified against neighboring network nodes.
+LIGHTNING ACTIVITY AND PHYSICAL CHARACTERISTICS
+The National Lightning Detection Network (NLDN) registered a dense cluster of cloud-to-ground (CG) discharges centered within a 500-meter radius of the reference site. Between 15:00 and 15:25, a total of 47 CG strikes were detected. Peak return stroke current estimates for the proximal discharges ranged between 35 kA and 68 kA. A direct lightning channel of this magnitude generates instantaneous temperatures exceeding 30,000 Kelvin, producing intense thermal radiation and rapid plasma expansion. The associated electromagnetic field intensity is consistent with the induction of high-voltage transients in unshielded conductive pathways and the potential for structural thermal stress upon ground contact.
+HYDROLOGICAL IMPACT ASSESSMENT
+The rapid accumulation of rainfall significantly exceeded the local soil infiltration capacity, resulting in immediate surface runoff and temporary ponding in depressional zones adjacent to the reference coordinates. Hydrological monitoring indicates no anomalous groundwater rise or fluvial flooding; observed water accumulation was strictly attributable to localized convective precipitation and surface drainage saturation.
+SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the aggregated atmospheric parameters, this event is classified as a Severe Convective Storm (Level 3) with an Extreme Lightning Hazard designation. The recorded combination of high-current direct discharges, rapid barometric fluctuation, and intense thermal loading establishes a verified meteorological mechanism capable of causing structural compromise and secondary environmental damage through direct impact, thermal conduction, and electromagnetic coupling. This report confirms the presence of atmospheric conditions consistent with a direct lightning strike event at the specified location on the stated date. Attribution of specific material damage vectors or financial implications remains outside the technical scope of this meteorological assessment.

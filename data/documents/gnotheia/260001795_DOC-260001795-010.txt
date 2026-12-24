@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001795
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Cast iron panel radiator (House): Repair: materials €438.96, labor €757.08, disposal €153.96  --> €1,350.00
+  * Engineered oak parquet flooring (House): Replacement item value  --> €6,880.00
+  * Gypsum plasterboard wall lining (House): Repair: materials €3,424.24, labor €5,111.23, disposal €964.53  --> €9,500.00
+  * Varnished pine skirting boards (House): Repair: materials €89.96, labor €179.14, disposal €27.90  --> €297.00
+  * Solid core interior wooden door (House): Repair: materials €475.33, labor €709.42, disposal €215.25  --> €1,400.00
+
+Assessed total: €19,427.00
+VAT 20%: €3,885.40
+Total assessed: €23,312.40

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002857
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Load-bearing masonry wall section (House): Repair: materials €3,276.73, labor €4,828.66, disposal €1,694.61  --> €9,800.00
+  * Aluminum double-glazed casement window (House): Replacement item value  --> €1,900.00
+  * Timber floor joist assembly (House): Repair: materials €2,656.28, labor €7,794.98, disposal €948.74  --> €11,400.00
+  * Interior plasterboard partition wall (House): Repair: materials €1,156.72, labor €2,135.97, disposal €421.87  --> €3,714.56
+  * Cast iron drainage outlet pipe (House): Replacement item value  --> €110.00
+
+Assessed total: €26,924.56
+VAT 20%: €5,384.91
+Total assessed: €32,309.47

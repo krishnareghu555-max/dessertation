@@ -1,0 +1,18 @@
+Invoice No. F260001289
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Hand-woven wool area rug measuring 3x5 meters (Household contents): Material €96.74, Labor €27.62, Disposal €25.64  ... €150.00
+  - Solid oak side table standing 75 centimeters tall (Household contents): Material €1,830.29, Labor €397.56, Disposal €564.36  ... €2,792.21
+  - Upholstered linen armchair with carved wooden frame (Household contents): Material €1,536.97, Labor €246.39, Disposal €111.81  ... €1,895.17
+  - Glazed ceramic decorative vase featuring hand-painted floral motifs (Household contents): Replacement item value  ... €8,819.98
+  - Stack of folded wool-blend throw blankets (Household contents): Material €224.55, Labor €107.47, Disposal €17.98  ... €350.00
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €88.31, Labor €158.75, Disposal €34.46  ... €281.52
+
+Subtotal: €14,288.88
+VAT 20%: €2,857.78
+Total: €17,146.66

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001646
+Assessor: SYN-Inspector-46864
+Address: 910 SYN-Street-46864, SYN-City-04, KRP-44 01, SYN-Country
+Property Address: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Phone: SYN-Phone+884 63 046863
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Internal plasterboard partition wall between kitchen and living room (Flat): Repair: materials €2,007.73, labor €3,612.27, disposal €200.00  --> €5,820.00
+  * uPVC casement window assembly in primary cooking area (Flat): Replacement item value  --> €1,092.00
+  * Timber-framed front entry door jamb and threshold (Flat): Repair: materials €172.16, labor €515.05, disposal €80.79  --> €768.00
+  * Suspended lightweight acoustic ceiling grid in corridor (Flat): Repair: materials €2,030.36, labor €3,398.78, disposal €510.86  --> €5,940.00
+  * Ceramic tile flooring installation in central food preparation zone (Flat): Repair: materials €1,097.26, labor €2,807.44, disposal €1,045.30  --> €4,950.00
+
+Assessed total: €18,570.00
+VAT 20%: €3,714.00
+Total assessed: €22,284.00

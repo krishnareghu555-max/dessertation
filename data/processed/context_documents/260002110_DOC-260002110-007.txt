@@ -1,0 +1,52 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0830-03A
+Date of Issue: 2026-08-30
+Reporting Authority: Division of Convective Storm Analysis
+Subject: Severe Convective Precipitation and Wind Event Analysis
+LOCATION OF RECORD:
+13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+1. EXECUTIVE SYNOPSIS
+This document provides a technical assessment of the meteorological and hydrological conditions recorded on 2026-08-30 in the vicinity of the specified coordinates. The event is classified as a Severe Localized Convective Thunderstorm (SLCT-IV). Primary observational data indicates intense atmospheric instability, characterized by rapid barometric pressure fluctuations, high-velocity wind gusts, and extreme precipitation intensity. The recorded parameters confirm that the moisture ingress at the site was directly driven by convective atmospheric forces.
+2. STATION IDENTIFICATION AND DATA INTEGRITY
+All data presented herein are sourced from the nearest certified ground-based monitoring station, verified for operational continuity throughout the event window.
+Station ID: SYN-WS-03-KRP87
+Station Type: Automated Synoptic and Mesonet Hybrid
+Elevation: 245 meters Above Sea Level (ASL)
+Operational Status: Fully Functional
+Data Verification: Passed (Integrity Check Code: 884-OK)
+Calibration Cycle: Completed 2026-08-29
+3. METEOROLOGICAL OBSERVATIONS (EVENT WINDOW: 14:00–17:00 LOCAL TIME)
+The event peaked between 15:30 and 16:15 local time. The following measurements represent the maximum recorded values during the convective phase:
+Wind Velocity Profile:
+- Sustained Wind Speed: 48 km/h (Direction: 310° NW)
+- Maximum Gust Speed: 86 km/h (Direction: 045° NE, indicative of downburst shear)
+- Wind Shear Index: High (0-3km layer)
+Precipitation Metrics:
+- Total Accumulation (3-hour): 42 mm
+- Peak Intensity: 14.5 mm per 10-minute interval
+- Raindrop Size Distribution: Bimodal (consistent with convective stratiform transition)
+Atmospheric Pressure and Thermodynamics:
+- Minimum Barometric Pressure: 1002.4 hPa (Recorded at 15:45)
+- Pressure Gradient: Rapid fall of 9.2 hPa within 45 minutes, followed by sharp rebound
+- Surface Temperature: 28.4°C falling to 21.1°C at event peak
+- Relative Humidity: 98% saturation at ground level
+4. CONVECTIVE DYNAMICS AND ATMOSPHERIC MECHANICS
+Synoptic analysis indicates the presence of a high-energy convective cell with an estimated Convective Available Potential Energy (CAPE) exceeding 2100 J/kg. The rapid cooling of the surface layer combined with strong upper-level jet stream interaction generated significant vertical wind shear. This dynamic produced a localized microburst effect, forcing high-velocity, moisture-laden air masses downward and laterally.
+The physical mechanism of the event involved wind-driven precipitation. The recorded gust velocities (86 km/h) significantly exceed standard aerodynamic loading thresholds for unsealed fenestration and roof interfaces. The combination of high-intensity rainfall and directional wind shear created a pressure differential capable of forcing atmospheric water through compromised building envelopes, particularly at elevated attic interfaces and roof windows.
+5. HYDROLOGICAL CONTEXT AND SUBSURFACE EXCLUSION
+To ensure accurate classification of the water source, local hydrological sensors were reviewed. The following findings exclude alternative water intrusion pathways:
+- Groundwater Table: Stable at 12 meters below surface; no anomalous rise detected.
+- Surface Runoff: No pluvial inundation or fluvial overflow recorded at site elevation.
+- Subsurface Migration: No evidence of capillary action or hydrostatic pressure from soil saturation.
+The hydrological record confirms that the water source was strictly atmospheric (precipitation and wind-driven rain). There is no indication of subsurface water movement, groundwater rise, or surface flooding contributing to the event. The moisture intrusion is attributable solely to convective precipitation interacting with the built environment under high-wind conditions.
+6. TECHNICAL CONCLUSION
+The meteorological and hydrological data substantiate a severe atmospheric precipitation event on 2026-08-30. The recorded wind speeds, precipitation intensity, and pressure gradients are consistent with the physical mechanism of wind-driven rain infiltration through roof-level interfaces.
+While the physical parameters align definitively with convective precipitation profiles, the precise boundary between primary wind-driven rain and secondary structural runoff remains a function of architectural interface assessment rather than purely meteorological observation. Consequently, the classification of the event as atmospheric precipitation is supported by the absence of groundwater or surface flooding indicators and the presence of high-velocity convective wind parameters.
+The intensity of the recorded atmospheric event resulted in significant displacement of precipitation into interior spaces, causing substantial material saturation consistent with the described exposure.
+END OF REPORT
+Authorized Signature:
+Dr. J. Kovač
+Senior Meteorologist, Convective Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

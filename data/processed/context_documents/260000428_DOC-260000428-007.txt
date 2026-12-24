@@ -1,0 +1,19 @@
+Invoice No. F260000428
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €2,508.38, Labor €738.56, Disposal €399.28  ... €3,646.22
+  - Woven beige wool area rug (Household contents): Material €253.14, Labor €75.63, Disposal €21.23  ... €350.00
+  - Solid oak hallway sideboard (Household contents): Material €1,119.20, Labor €396.79, Disposal €163.95  ... €1,679.94
+  - Tall blue ceramic floor vase (Household contents): Replacement item value  ... €7,891.34
+  - Heavy linen bedroom drapes (Household contents): Material €357.77, Labor €62.10, Disposal €66.11  ... €485.98
+  - Brown leather study armchair (Household contents): Material €756.15, Labor €166.73, Disposal €175.71  ... €1,098.59
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €286.90, Labor €586.50, Disposal €284.40  ... €1,157.80
+
+Subtotal: €16,309.87
+VAT 20%: €3,261.97
+Total: €19,571.84

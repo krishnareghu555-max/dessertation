@@ -1,0 +1,13 @@
+Invoice No. F260002504
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - furnishings and textiles (Household contents): Material €1,101.87, Labor €192.28, Disposal €68.92  ... €1,363.07
+
+Subtotal: €1,363.07
+VAT 20%: €272.61
+Total: €1,635.68

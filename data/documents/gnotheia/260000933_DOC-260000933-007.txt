@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-33
+- Claim ID: 260000933
+- Date of loss: 2026-08-10
+- Date reported: 2026-08-12
+- Risk: Theft
+- Cause of loss: Theft of building materials from the site such as copper piping
+- Loss summary: Damage to House
+- Damage description: Theft of building materials from the site such as copper piping
+- Contact address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+- Contact phone: SYN-Phone+884 36 000036
+- Contact IBAN: VLT00 0000 0000 0000 0000 37
+Damaged items
+- Type L copper water supply pipe run (House / Theft): REPLACEMENT  Estimated cost: €400
+- Steel-reinforced rear entry door frame (House / Theft): REPLACEMENT  Estimated cost: €1000
+- Hardwood parquet flooring section (House / Theft): REPLACEMENT  Estimated cost: €6000
+- Timber-framed casement window unit (House / Theft): REPLACEMENT  Estimated cost: €1700
+- Brickwork cavity wall infill panel (House / Theft): REPLACEMENT  Estimated cost: €1400
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: back door
+- Mitigation: Secured the entry point used by the intruder; Compiled a list of the missing belongings; Reported the theft to the police
+Claimant narrative
+On the evening of August 10, 2026, intruders forced entry through the back door of our home at 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country while we slept. They stole building materials, specifically copper piping, causing damage to the House. We immediately secured the entry, documented the loss, and reported it to the police. I confirm that I own the building, it is used strictly for residential purposes, there are no undisclosed risk changes, and we took immediate steps to mitigate further damage. We allow inspection and have preserved the evidence. Please contact me at SYN-Phone+884 36 000036 or use IBAN VLT00 0000 0000 0000 0000 37.

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001118
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Kitchen ceiling gypsum board panel above extractor unit (House): Repair: materials €311.41, labor €714.96, disposal €293.63  --> €1,320.00
+  * Painted masonry wall section surrounding chimney breast (House): Repair: materials €3,439.16, labor €5,992.86, disposal €467.98  --> €9,900.00
+  * Fixed wooden skirting boards along north kitchen wall (House): Repair: materials €548.97, labor €1,100.78, disposal €583.25  --> €2,233.00
+  * Internal copper wiring conduits within affected ceiling void (House): Replacement item value  --> €736.00
+  * Chimney flue liner bricks below vent opening (House): Repair: materials €1,907.59, labor €5,123.65, disposal €468.76  --> €7,500.00
+  * Kitchen door frame timber surround (House): Repair: materials €388.21, labor €716.92, disposal €229.87  --> €1,335.00
+
+Assessed total: €23,024.00
+VAT 20%: €4,604.80
+Total assessed: €27,628.80

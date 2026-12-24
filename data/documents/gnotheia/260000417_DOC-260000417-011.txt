@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000417
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * External cast iron gas supply pipeline (House): Replacement item value  --> €7,840.00
+  * Red brick load-bearing exterior wall (House): Repair: materials €2,292.42, labor €6,033.56, disposal €774.02  --> €9,100.00
+  * Solid oak floor joists (House): Replacement item value  --> €11,280.00
+  * Internal partition plasterboard wall (House): Replacement item value  --> €9,500.00
+  * uPVC double-glazed window unit (House): Replacement item value  --> €1,940.00
+  * Ceramic tiled flooring surface (House): Repair: materials €1,820.63, labor €4,156.01, disposal €1,703.36  --> €7,680.00
+
+Assessed total: €47,340.00
+VAT 20%: €9,468.00
+Total assessed: €56,808.00

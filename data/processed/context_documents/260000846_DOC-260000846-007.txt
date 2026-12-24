@@ -1,0 +1,17 @@
+Invoice No. F260000846
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €1,654.32, Labor €708.99, Disposal €470.57  ... €2,833.88
+  - Large hand-knotted wool area rug (Household contents): Material €270.69, Labor €52.90, Disposal €26.41  ... €350.00
+  - Solid oak wooden coffee table (Household contents): Material €1,216.60, Labor €457.50, Disposal €194.28  ... €1,868.38
+  - Heavy cream-colored cotton curtains (Household contents): Material €244.22, Labor €89.02, Disposal €16.76  ... €350.00
+  - Tall pine wooden bookshelf (Household contents): Material €971.28, Labor €249.23, Disposal €218.07  ... €1,438.58
+
+Subtotal: €6,840.84
+VAT 20%: €1,368.17
+Total: €8,209.01

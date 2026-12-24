@@ -1,0 +1,18 @@
+Invoice No. F260001883
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Solid hardwood dining table (Household contents): Material €1,768.67, Labor €661.07, Disposal €367.32  ... €2,797.06
+  - Wool pile area rug (Household contents): Replacement item value  ... €350.00
+  - Leather recliner armchair (Household contents): Replacement item value  ... €1,892.29
+  - Oak shelving unit (Household contents): Material €515.85, Labor €209.14, Disposal €35.93  ... €760.92
+  - Cotton canvas drapes (Household contents): Replacement item value  ... €492.99
+  - Debris removal expenses (Debris removal expenses): Service: Material €68.91, Labor €153.68, Disposal €89.58  ... €312.17
+
+Subtotal: €6,605.43
+VAT 20%: €1,321.09
+Total: €7,926.52

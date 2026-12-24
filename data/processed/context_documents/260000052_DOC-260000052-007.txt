@@ -1,0 +1,17 @@
+Invoice No. F260000052
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €2,982.77
+  - Thick wool pile area rug (Household contents): Replacement item value  ... €350.00
+  - Set of hand-blown decorative glass vases (Household contents): Replacement item value  ... €100.00
+  - Leather upholstered reading chair (Household contents): Replacement item value  ... €797.74
+  - Collection of wool winter coats (Household contents): Replacement item value  ... €1,489.70
+
+Subtotal: €5,720.21
+VAT 20%: €1,144.04
+Total: €6,864.25

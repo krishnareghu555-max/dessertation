@@ -1,0 +1,16 @@
+Invoice No. F260001878
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Hand-woven wool area rug positioned adjacent to cooking island (Household contents): Material €227.58, Labor €72.90, Disposal €49.52  ... €350.00
+  - Upholstered wooden dining chair placed near countertop edge (Household contents): Material €515.18, Labor €148.92, Disposal €121.70  ... €785.80
+  - Ceramic decorative vase resting on nearby sideboard shelf (Household contents): Replacement item value  ... €8,655.57
+  - Cotton blackout curtains hanging beside kitchen pass-through window (Household contents): Material €239.59, Labor €78.53, Disposal €31.88  ... €350.00
+
+Subtotal: €10,141.37
+VAT 20%: €2,028.27
+Total: €12,169.64

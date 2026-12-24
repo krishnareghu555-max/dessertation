@@ -1,0 +1,43 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-9
+- Policy ID: PZ-PHI-000000010
+- Claim ID: 260000809
+- Date of loss: 2026-08-09
+- Date reported: 2026-08-10
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+- Contact phone: SYN-Phone+884 12 000012
+- Contact IBAN: VLT00 0000 0000 0000 0000 13
+Damaged items
+- Samsung QN90B Neo QLED 55-inch Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Apple MacBook Pro 14-inch M2 Pro Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2800
+- Sony PlayStation 5 Slim Gaming Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €550
+- ASUS ROG Rapture GT-AX11Pro Wireless Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Amazon Echo Show 15 Smart Display (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Information
+I am SYN-Given-9 SYN-Family-9, the policyholder associated with policy ID PZ-PHI-000000010. I am submitting claim ID 260000809 for damage that occurred on 2026-08-09 at my insured residence located at 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country. My contact phone number is SYN-Phone+884 12 000012 and my designated IBAN for settlement is VLT00 0000 0000 0000 0000 13.
+Incident Description and Cause of Loss
+On the evening of Sunday, 2026-08-09, a severe summer thunderstorm with frequent lightning strikes and heavy rain affected the area. A lightning strike occurred in close proximity to my property, triggering a catastrophic lightning-induced overvoltage surge that traveled through the domestic electrical system and incoming data lines. This surge instantly destroyed multiple household electronic devices. A certified residential electrician has confirmed the overvoltage origin, and a neighbor witnessed the strike near the property. The loss occurred entirely within the insured location during the active policy coverage period.
+Damaged Items and Locations
+The following household electronics, all owned by me, were completely destroyed by the voltage spike:
+In the living room, my Samsung QN90B Neo QLED 55-inch Television suffered total failure of the main control board and power supply, leaving the screen permanently black. Also in the living room, my ASUS ROG Rapture GT-AX11Pro Wireless Router was destroyed when the WAN Ethernet port and internal circuits were fried.
+In the home office, my Apple MacBook Pro 14-inch M2 Pro Laptop experienced a critical logic board short-circuit after the connected surge protector failed to clamp the transient voltage.
+In the media room, my Sony PlayStation 5 Slim Gaming Console was heavily damaged; the internal power supply melted and the motherboard exhibits extensive burn marks from the surge entering the wall outlet.
+In the kitchen, my Amazon Echo Show 15 Smart Display was destroyed when the surge propagated through the household wiring, obliterating the control boards and fusing the touchscreen.
+Mitigation and Coverage Confirmation
+Upon discovering the damage, I immediately disconnected all affected equipment from power to prevent further harm and arranged for a professional assessment. These items are standard household electronics used solely for private residential purposes. They do not include software, stored data, drones, or electric personal mobility devices, and they are not permanently installed building fixtures.
+Declarations
+I confirm the following statements regarding this claim:
+- The damaged household contents are OWNED by me or permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage by disconnecting the affected equipment from power.
+- I ALLOW INSPECTION of the property and have preserved the damaged items and provided photo documentation prior to any permanent repairs.

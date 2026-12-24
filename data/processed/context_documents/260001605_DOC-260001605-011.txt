@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001605
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Terracotta clay roof tiles (House): Replacement item value  --> €18,800.00
+  * Red brick chimney stack (House): Repair: materials €2,290.98, labor €3,851.23, disposal €1,357.79  --> €7,500.00
+  * Copper standing seam ridge flashing (House): Repair: materials €1,620.25, labor €3,786.01, disposal €2,093.74  --> €7,500.00
+  * Softwood timber roof rafter assembly (House): Repair: materials €5,409.47, labor €10,146.26, disposal €2,644.27  --> €18,200.00
+  * Cast iron rainwater downpipe (House): Repair: materials €2,430.66, labor €4,482.27, disposal €127.07  --> €7,040.00
+  * Interior gypsum plaster ceiling board (House): Repair: materials €3,021.97, labor €4,288.44, disposal €1,489.59  --> €8,800.00
+
+Assessed total: €67,840.00
+VAT 20%: €13,568.00
+Total assessed: €81,408.00

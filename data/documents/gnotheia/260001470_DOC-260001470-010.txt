@@ -1,0 +1,25 @@
+SITE INSPECTION REPORT
+TO: SYN-Given-18 SYN-Family-70
+FROM: SYN-Inspector-92896
+DATE: 2026-08-13
+SUBJECT: Physical Damage Assessment
+LOCATION:
+73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+INSPECTION SUMMARY AND APPROACH
+On the date of inspection, I arrived at the insured property to conduct a comprehensive physical assessment of the damage claimed. The weather at the time of the visit was clear and dry, which stands in contrast to the severe summer thunderstorm with intense rainfall and frequent lightning discharges that occurred on the date of loss, 2026-08-03. The property is a fully occupied residential dwelling, characterized by standard household furnishings and active utility connections. The claimant was present throughout the inspection and provided access to all affected rooms, including the living room, home office, master bedroom, and hallway.
+CAUSE OF LOSS VERIFICATION
+Following a review of the electrical infrastructure and the specific damage patterns observed on the affected devices, the mechanism of loss has been established. The cause of loss is a power surge from nearby lightning destroyed household appliances with electronic components. This conclusion is supported by the presence of burn marks on electrical outlets and the simultaneous failure of multiple electronic devices connected to the main grid. There is no evidence of water intrusion or physical impact damage to the building structure itself.
+DETAILED DAMAGE ASSESSMENT
+LIVING ROOM
+In the living room, the first item inspected was the LG OLED55C1 55-inch OLED Television. The device is currently destroyed. The main screen panel is fried and completely non-functional, with visible scorching around the HDMI input port, which served as the entry point for the voltage spike. The internal logic board is also destroyed. Adjacent to the television, located within the media cabinet, is the Sony PlayStation 5 Console. This unit is destroyed. The power supply unit has melted, and the mainboard exhibits signs of catastrophic component failure. Melted wiring is visible on the exterior casing, confirming severe thermal damage.
+HOME OFFICE
+Proceeding to the home office, the Apple MacBook Pro 14-inch M3 was found situated on the desk. The device is heavily damaged. The motherboard has short-circuited instantly, rendering the laptop inoperable. While the external chassis remains intact, the internal electronics are compromised due to the surge traveling down the charging cable.
+MASTER BEDROOM
+In the master bedroom, the Samsung Galaxy S24 Ultra Smartphone was located charging on the nightstand. The device is destroyed. The battery has visibly swollen, indicating a severe internal chemical reaction, and the internal circuitry is surge-damaged and ruined by the backfeed from the wall outlet.
+HALLWAY
+In the hallway, the Google Nest Wi-Fi Point was mounted on the wall. The router unit is moderately damaged. The device has completely failed and is no longer broadcasting a signal. Distinct burn marks were observed on the electrical outlet immediately adjacent to the device, confirming the path of the electrical spike.
+HOUSEHOLD CONTENTS AND GENERAL OBSERVATIONS
+Throughout the residence, various household contents were assessed for secondary damage. These items are moderately damaged, showing signs of being overvoltage-damaged. The inspection confirms that the damage is strictly limited to the electronic components and overvoltage effects described.
+I also inspected the main electrical panel and the meter box located outside the residence. The certified electrician noted earlier that the surge originated from the external grid via the meter box. My visual inspection confirms no physical damage to the meter box housing, but the internal breakers show signs of having tripped during the event.
+I conducted a thorough sweep of the property to verify inventory. STOLEN/REMOVED items are ABSENT. I observed only the damaged items listed above in their respective locations. There are no empty spaces or missing inventory that would suggest theft. The property is confirmed to be occupied and suitable for habitation, barring the electrical repairs required.
+END OF REPORT

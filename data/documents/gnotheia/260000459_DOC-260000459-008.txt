@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT DATE: 2026-08-21
+REFERENCE ID: NHMI-SYN02-2026-08-21-HAIL-SEV
+OBSERVATION STATION: SYN-Station-02-KRP30 (Primary) / SYN-Radar-Node-02 (Secondary)
+1. EVENT IDENTIFICATION AND GEOLOCATION
+Reported Coordinate: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with Macroscopic Hail
+Temporal Window: 14:15 – 16:45 Local Standard Time
+2. METEOROLOGICAL MEASUREMENTS AND MICROPHYSICAL ANALYSIS
+Data acquired via automated surface observing systems (ASOS), optical disdrometers, and dual-polarization Doppler radar confirm the following parameters at the specified coordinate:
+- Maximum Sustained Wind Speed: 68.3 km/h
+- Peak Wind Gust: 94.7 km/h (Direction: 315° NW)
+- Total Precipitation Accumulation: 52.4 mm over 150 minutes
+- Maximum Intensity Rate: 38.2 mm/hour (Recorded at 15:12)
+- Maximum Hailstone Diameter: 47.5 mm (Verified via ground recovery and radar reflectivity Z > 65 dBZ)
+- Hail Density: 1.08 g/cm³
+- Terminal Velocity of Largest Hailstones: 68.4 m/s
+- Ambient Temperature: 29.5 °C (Onset) / 21.8 °C (Peak Convection)
+- Surface Pressure: Minimum 1005.4 hPa (Drop of 7.8 hPa from baseline)
+- Lightning Activity: 187 cloud-to-ground and intra-cloud strikes within 5km radius
+3. SEVERITY CLASSIFICATION
+According to the NHMI Convective Storm Severity Scale (CSSS), this event is classified as Level IV (Severe Hailstorm). The recorded hail diameter exceeds the 40mm threshold for structural impact potential. The calculated kinetic energy per hailstone (approximately 14.2 Joules for the maximum diameter) is sufficient to cause puncture damage to standard flat roofing membranes and associated waterproofing layers.
+4. HYDROLOGICAL IMPACT ASSESSMENT
+The rapid precipitation rate exceeded standard urban drainage capacity thresholds. Radar-derived rainfall estimates indicate immediate surface saturation and runoff generation. The combination of macroscopic hail impact and high-intensity rainfall created conditions conducive to water ingress through compromised exterior roofing barriers. No fluvial flooding or riverine overflow was observed.
+5. EXCLUSION OF SUBSURFACE ANOMALIES
+Hydrological monitoring confirms no rise in the local water table. Groundwater levels remained stable at -3.2 meters below surface. There is zero evidence of subsurface hydrostatic pressure, soil liquefaction, or groundwater inundation contributing to the event conditions. The hydrological forcing is exclusively atmospheric and convective in origin.
+6. OFFICIAL CONCLUSION
+The National Hydrometeorological Institute certifies that the meteorological conditions recorded on 2026-08-21 at the specified location constitute a severe hailstorm event. The physical parameters (hail diameter, terminal velocity, precipitation intensity) are scientifically consistent with the reported mechanism of hail-induced puncture to flat roofing systems and subsequent water infiltration.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01
+Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

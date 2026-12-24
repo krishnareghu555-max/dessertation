@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002683
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * North Eave Aluminum Guttering Run (House): Replacement item value  --> €7,500.00
+  * First Floor South Facing Rendered Masonry Wall (House): Repair: materials €2,577.58, labor €5,886.32, disposal €1,976.10  --> €10,440.00
+  * Master Bedroom External Softwood Casement Window Frame (House): Repair: materials €597.48, labor €1,195.46, disposal €107.06  --> €1,900.00
+  * Cedar Clad Fascia Board (Rear Extension) (House): Repair: materials €1,732.53, labor €4,177.30, disposal €1,850.17  --> €7,760.00
+  * External Bathroom Ventilation Shaft Cap (House): Repair: materials €466.70, labor €1,227.60, disposal €580.70  --> €2,275.00
+
+Assessed total: €29,875.00
+VAT 20%: €5,975.00
+Total assessed: €35,850.00

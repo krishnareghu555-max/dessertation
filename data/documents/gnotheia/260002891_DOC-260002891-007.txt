@@ -1,0 +1,17 @@
+Invoice No. F260002891
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Heavy wool winter blankets (Household contents): Replacement item value  ... €350.00
+  - Thick cotton blackout curtains (Household contents): Material €264.80, Labor €49.97, Disposal €35.23  ... €350.00
+  - Leather-bound family photo albums (Household contents): Material €100.27, Labor €30.66, Disposal €7.22  ... €138.15
+  - Assorted silk scarves (Household contents): Replacement item value  ... €1,930.53
+  - Woven sisal floor mats (Household contents): Material €179.38, Labor €52.52, Disposal €18.10  ... €250.00
+
+Subtotal: €3,018.68
+VAT 20%: €603.74
+Total: €3,622.42

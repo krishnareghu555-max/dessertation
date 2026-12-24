@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001840
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Solid oak rectangular dining table (Household contents): Repair: materials €2,077.77, labor €799.49, disposal €225.05  --> €3,102.31
+  * Natural fiber braided area rug (Household contents): Replacement item value  --> €378.00
+  * Set of four upholstered dining chairs (Household contents): Repair: materials €544.16, labor €177.36, disposal €79.74  --> €801.26
+  * Heavyweight cotton kitchen curtains (Household contents): Repair: materials €253.29, labor €57.90, disposal €14.31  --> €325.50
+  * Ceramic stoneware dinner plate collection (Household contents): Repair: materials €114.93, labor €16.88, disposal €13.69  --> €145.50
+
+Assessed total: €4,752.57
+VAT 20%: €950.51
+Total assessed: €5,703.08

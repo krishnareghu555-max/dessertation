@@ -1,0 +1,17 @@
+Invoice No. F260002200
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Three-seater beige linen sofa (Household contents): Material €2,436.41, Labor €1,021.51, Disposal €303.82  ... €3,761.74
+  - Solid oak rectangular dining table (Household contents): Material €1,862.31, Labor €814.16, Disposal €250.24  ... €2,926.71
+  - Cotton quilt bedding set (Household contents): Replacement item value  ... €749.75
+  - Ceramic stoneware dinner service (Household contents): Material €369.97, Labor €141.15, Disposal €60.63  ... €571.75
+  - Wool pile hallway runner rug (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €8,359.95
+VAT 20%: €1,671.99
+Total: €10,031.94

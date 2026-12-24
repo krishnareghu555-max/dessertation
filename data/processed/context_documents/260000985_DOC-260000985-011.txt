@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000985
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Reinforced concrete load-bearing wall section (House): Repair: materials €3,359.97, labor €4,982.31, disposal €557.72  --> €8,900.00
+  * Cast iron soil stack pipe segment (House): Replacement item value  --> €350.00
+  * Steel-framed fire-rated access door (House): Repair: materials €499.14, labor €778.77, disposal €207.09  --> €1,485.00
+  * Plasterboard drywall partition wall (House): Replacement item value  --> €9,500.00
+  * Recessed aluminum bulk ceiling panel assembly (House): Repair: materials €617.65, labor €726.51, disposal €110.84  --> €1,455.00
+
+Assessed total: €21,690.00
+VAT 20%: €4,338.00
+Total assessed: €26,028.00

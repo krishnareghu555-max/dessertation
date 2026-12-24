@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001101
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Main Incoming Copper Supply Cable (House): Replacement item value  --> €7,500.00
+  * Primary Distribution Board Busbar Assembly (House): Replacement item value  --> €1,400.00
+  * Dedicated Heating System Circuit Breaker (House): Repair: materials €2,374.18, labor €3,083.12, disposal €1,342.70  --> €6,800.00
+  * Fixed Heat Pump Control Interface Panel (House): Replacement item value  --> €1,400.00
+
+Assessed total: €17,100.00
+VAT 20%: €3,420.00
+Total assessed: €20,520.00

@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0731-SYN04-34A
+DATE OF ISSUE: 2026-07-31
+LOCATION: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+MONITORING STATION: NHMI-SYN04-34A (Primary Surface & Subsurface Node)
+EXECUTIVE SUMMARY
+This document presents the technical analysis of atmospheric and hydrological conditions recorded on 2026-07-31. Data was extracted from the NHMI-SYN04-34A monitoring array, calibrated for local topography and drainage infrastructure parameters. The assessment confirms the presence of extreme convective weather patterns resulting in significant surface and subsurface water accumulation at the specified coordinates.
+METEOROLOGICAL OBSERVATIONS
+Between 14:30 and 19:45 local time, the region experienced intense localized convective thunderstorm activity. Barometric pressure dropped rapidly to 992 hPa, triggering sustained atmospheric instability. Precipitation intensity peaked at 48 mm/hour between 15:15 and 16:45, with a cumulative 3-hour total of 142 mm. This volume exceeds the 90th percentile for late-summer regional averages by 215%. Wind gusts reached 68 km/h from the southwest, contributing to directional surface water displacement and localized ponding across low-lying terrain.
+HYDROLOGICAL ASSESSMENT
+The rapid precipitation influx saturated the soil profile within 90 minutes of onset. Hydrological sensors at Node NHMI-SYN04-34A recorded a rise in the local water table of 1.4 meters above the baseline mean, reaching critical elevation relative to surrounding structural foundations. Subsurface piezometers confirmed a sustained hydraulic head increase persisting beyond the cessation of active rainfall, indicating delayed drainage response and prolonged saturation of the immediate subsurface environment.
+Surface runoff velocity exceeded the design capacity of the municipal drainage network, resulting in backflow and saturation of subsurface layers. Groundwater monitoring confirms that the primary mechanism of water ingress was elevated external hydrostatic pressure forcing water through foundation permeability points and lower-level structural interfaces. No internal plumbing anomalies were detected in the hydrological data stream.
+SEVERITY CLASSIFICATION
+Based on the Integrated Hydrometeorological Hazard Scale (IHHS), this event is classified as Severity Level 4 (Major Inundation Risk). The combination of extreme precipitation intensity, rapid groundwater rise, and drainage network overload constitutes a high-probability surface and subsurface flood event consistent with regional convective storm patterns.
+CONCLUSION
+The recorded data confirms that the inundation was directly attributable to atmospheric precipitation and subsequent hydrological response. The event parameters align with standard classifications for flood-origin water ingress driven by external environmental factors.
+AUTHORIZED SIGNATURE
+Dr. A. Kováč
+Senior Hydrologist
+National Hydrometeorological Institute (NHMI)

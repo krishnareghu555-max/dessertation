@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-16
+- Policy ID: PZ-PHI-000000017
+- Claim ID: 260002616
+- Date of loss: 2026-08-09
+- Date reported: 2026-08-10
+- Risk: Theft
+- Cause of loss: Items stolen by a house-sitter while the policyholder was away
+- Loss summary: Damage to Household contents
+- Damage description: Items stolen by a house-sitter while the policyholder was away
+- Contact address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+- Contact phone: SYN-Phone+884 19 000019
+- Contact IBAN: VLT00 0000 0000 0000 0000 20
+Damaged items
+- Hand-carved mahogany writing desk (Household contents / Theft): REPLACEMENT  Estimated cost: €900
+- Persian wool area rug (Household contents / Theft): REPLACEMENT  Estimated cost: €192
+- Antique brass chandelier (Household contents / Theft): REPLACEMENT  Estimated cost: €6000
+- Silk embroidered cushion set (Household contents / Theft): REPLACEMENT  Estimated cost: €300
+- Polished silver serving tray (Household contents / Theft): REPLACEMENT  Estimated cost: €110
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: basement window
+- Mitigation: Secured the entry point used by the intruder; Compiled a list of the missing belongings; Reported the theft to the police
+Claimant narrative
+On August 9, 2026, while I was temporarily away from my private residence at 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country, my Household contents (Theft) were stolen by a house-sitter who gained access through a forced basement window on a clear, warm summer night. I immediately secured the compromised entry point, compiled an inventory of the missing items, and filed a police report. I confirm the following declarations: the damaged contents are owned by me; the property is used strictly for private residential purposes; there have been no material increases in risk, changes in use, or long-term unoccupancy; immediate mitigating actions were taken to prevent further loss; and I fully allow inspection of the premises and preserved evidence.

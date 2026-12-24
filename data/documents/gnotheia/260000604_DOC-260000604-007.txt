@@ -1,0 +1,18 @@
+Invoice No. F260000604
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Solid oak dining table with six matching chairs (Household contents): Replacement item value  ... €2,908.90
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Antique brass floor lamp (Household contents): Replacement item value  ... €561.07
+  - Velvet three-seat armchair (Household contents): Replacement item value  ... €978.60
+  - Ceramic decorative vase set (Household contents): Replacement item value  ... €14,470.62
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €129.87, Labor €111.36, Disposal €58.77  ... €300.00
+
+Subtotal: €19,569.19
+VAT 20%: €3,913.84
+Total: €23,483.03

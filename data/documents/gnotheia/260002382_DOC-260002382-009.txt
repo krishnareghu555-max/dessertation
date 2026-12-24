@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0725-05KRP-01
+Date of Issue: 2026-07-25
+SUBJECT: VERIFICATION OF SEVERE CONVECTIVE STORM AND DIRECT LIGHTNING DISCHARGE
+LOCATION: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+MONITORING STATION: SYN-ASOS-05-KRP91 (Automated Synoptic Observation System)
+1. EVENT PERIOD AND CLASSIFICATION
+The National Hydrometeorological Institute confirms the occurrence of a localized severe convective storm system over the specified coordinates during the period of 14:30 to 17:45 Local Standard Time (LST) on 2026-07-25. The event has been classified under Severity Category IV: Extreme Electrical Hazard with Dry Microburst Characteristics.
+2. ATMOSPHERIC PARAMETERS
+Synoptic analysis indicates a highly unstable atmospheric profile preceding the event. Convective Available Potential Energy (CAPE) values peaked at 3,950 J/kg, with a lifted index of -18. Surface temperature recorded 33.4°C with a dew point of 18.2°C, indicating significant convective fuel. Mean sea-level pressure exhibited a rapid fall rate of -3.2 hPa per hour between 15:00 and 16:30 LST.
+3. PRECIPITATION AND WIND OBSERVATIONS
+Consistent with dry thunderstorm dynamics, surface precipitation gauges recorded 0.0 mm. Radar reflectivity data (C-band) showed precipitation cores exceeding 60 dBZ at altitudes between 3,000 and 6,000 meters, indicating substantial evaporation prior to ground contact. Peak wind gusts measured 76 km/h from 245° (WSW), associated with a localized downburst outflow.
+4. LIGHTNING ACTIVITY AND STRIKE CONFIRMATION
+The NHMI Lightning Mapping Array (LMA) detected 158 total flash events within a 5-kilometer radius of the reporting coordinates. Of these, 142 were classified as Cloud-to-Ground (CG) discharges. Peak electrical activity density reached 22 CG strikes per square kilometer per hour between 16:10 and 16:40 LST.
+Critical Data Point: At 16:22:14 LST, the LMA and broadband magnetometers confirmed a high-amplitude direct lightning termination. The return stroke peak current was measured at 135 kiloamperes (kA). The geolocation of the discharge termination point falls within a 15-meter radius of the exterior structural perimeter of the reported location. The discharge vector confirms a direct atmospheric-to-surface connection, excluding secondary surge propagation or indirect induction as the primary initiation mechanism.
+5. OFFICIAL DETERMINATION
+The meteorological and hydrological data conclusively verify a severe dry thunderstorm event characterized by extreme vertical instability and frequent direct cloud-to-ground lightning discharges. The recorded parameters confirm a direct lightning strike impact at the specified coordinates on 2026-07-25.
+AUTHORIZED SIGNATURE:
+Dr. E. Kováč
+Chief Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)

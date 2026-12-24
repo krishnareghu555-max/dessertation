@@ -1,0 +1,17 @@
+Invoice No. F260001447
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Reinforced concrete load-bearing wall section (House): Material €2,606.84, Labor €5,374.19, Disposal €2,018.97  ... €10,000.00
+  - Perimeter foundation footing segment (House): Replacement item value  ... €8,000.00
+  - Timber sub-floor joist assembly (House): Material €3,871.69, Labor €6,835.07, Disposal €1,293.24  ... €12,000.00
+  - External brickwork chimney stack base (House): Material €2,795.52, Labor €4,167.72, Disposal €1,036.76  ... €8,000.00
+  - Steel-framed external door er (House): Material €455.24, Labor €720.82, Disposal €323.94  ... €1,500.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

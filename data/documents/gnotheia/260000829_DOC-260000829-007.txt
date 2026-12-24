@@ -1,0 +1,15 @@
+Invoice No. F260000829
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Bathroom ceramic floor tiling and subfloor (Flat): Material €2,890.51, Labor €4,358.05, Disposal €751.44  ... €8,000.00
+  - Plastic shower waste drainage pipe (Flat): Replacement item value  ... €300.00
+  - Water-resistant bathroom wall panels (Flat): Material €380.60, Labor €782.56, Disposal €336.84  ... €1,500.00
+
+Subtotal: €9,800.00
+VAT 20%: €1,960.00
+Total: €11,760.00

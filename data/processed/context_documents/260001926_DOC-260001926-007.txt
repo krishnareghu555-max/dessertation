@@ -1,0 +1,18 @@
+Invoice No. F260001926
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Reinforced concrete basement perimeter wall section (House): Material €3,644.28, Labor €5,775.08, Disposal €580.64  ... €10,000.00
+  - Ground floor suspended timber subfloor joists (House): Replacement item value  ... €12,000.00
+  - Internal plaster finish on ground floor interior walls (House): Material €3,170.16, Labor €6,516.14, Disposal €2,313.70  ... €12,000.00
+  - External storm drainage pi network connection (House): Material €2,080.64, Labor €5,407.24, Disposal €512.12  ... €8,000.00
+  - Foundation support beam cap layer (House): Material €2,630.87, Labor €3,908.00, Disposal €480.07  ... €7,018.94
+  - Exterior brickwork cladding at ground level (House): Material €3,198.89, Labor €4,253.14, Disposal €547.97  ... €8,000.00
+
+Subtotal: €57,018.94
+VAT 20%: €11,403.79
+Total: €68,422.73

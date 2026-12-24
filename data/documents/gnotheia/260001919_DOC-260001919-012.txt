@@ -1,0 +1,18 @@
+Invoice No. F260001919
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Hand-carved mahogany dining table with six matching upholstered chairs (Household contents): Material €1,896.80, Labor €396.29, Disposal €359.90  ... €2,652.99
+  - Set of twelve hand-blown glass decanters and crystal tumblers (Household contents): Replacement item value  ... €190.04
+  - Large Persian-style woven wool hallway runner (Household contents): Material €1,210.57, Labor €345.96, Disposal €282.88  ... €1,839.41
+  - Solid oak freestanding bookshelf unit filled with hardcover volumes (Household contents): Replacement item value  ... €1,390.65
+  - Decorative ceramic floor urn containing dried botanical arrangement (Household contents): Replacement item value  ... €7,763.00
+  - Debris removal expenses (Debris removal expenses): Service: Material €155.92, Labor €195.63, Disposal €138.66  ... €490.21
+
+Subtotal: €14,326.30
+VAT 20%: €2,865.26
+Total: €17,191.56

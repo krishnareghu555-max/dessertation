@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002530
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Galvanized steel roof vent cowl assembly (House): Repair: materials €6,611.69, labor €9,070.73, disposal €3,917.58  --> €19,600.00
+  * Cast iron chimney rain cap (House): Replacement item value  --> €7,500.00
+  * Clay pantile roofing units (House): Repair: materials €2,588.37, labor €3,651.94, disposal €639.69  --> €6,880.00
+  * Exterior rendered wall surface (House): Repair: materials €2,328.69, labor €3,562.48, disposal €1,397.33  --> €7,288.50
+
+Assessed total: €41,268.50
+VAT 20%: €8,253.70
+Total assessed: €49,522.20

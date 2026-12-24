@@ -1,0 +1,17 @@
+Invoice No. F260001746
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - dark oak wooden dining table (Household contents): Replacement item value  ... €2,749.46
+  - wool area rug in beige tone (Household contents): Replacement item value  ... €350.00
+  - cotton bed linen set in light blue color (Household contents): Replacement item value  ... €763.00
+  - ceramic storage jars on open shelving unit (Household contents): Replacement item value  ... €774.88
+  - upholstered armchair in grey fabric (Household contents): Material €917.21, Labor €196.29, Disposal €149.42  ... €1,262.92
+
+Subtotal: €5,900.26
+VAT 20%: €1,180.05
+Total: €7,080.31

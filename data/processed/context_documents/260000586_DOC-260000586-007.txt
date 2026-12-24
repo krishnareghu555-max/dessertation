@@ -1,0 +1,16 @@
+Invoice No. F260000586
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Solid oak floor-standing bookcase with open shelving (Household contents): Material €1,062.25, Labor €297.50, Disposal €136.02  ... €1,495.77
+  - Woven wool rectangular area rug (Household contents): Material €234.55, Labor €61.92, Disposal €53.53  ... €350.00
+  - Upholstered fabric armchair with wooden legs (Household contents): Replacement item value  ... €1,992.90
+  - Cotton linen window curtain pair (Household contents): Material €222.14, Labor €72.09, Disposal €55.77  ... €350.00
+
+Subtotal: €4,188.67
+VAT 20%: €837.73
+Total: €5,026.40

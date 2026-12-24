@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-71
+- Policy ID: PZ-PBI-000000072
+- Claim ID: 260000571
+- Date of loss: 2026-07-11
+- Date reported: 2026-07-12
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to House
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+- Contact phone: SYN-Phone+884 74 000074
+- Contact IBAN: VLT00 0000 0000 0000 0000 75
+Damaged items
+- External Heat Pump Electrical Control Box (House / Overvoltage): REPLACEMENT  Estimated cost: €7500
+- Main Electrical Distribution Board (House / Overvoltage): REPAIR  Estimated cost: €1600
+- Dedicated Armored Cable Run to Heat Pump (House / Overvoltage): REPLACEMENT  Estimated cost: €5000
+- Surge Protection Device (SPD) Module (House / Overvoltage): REPLACEMENT  Estimated cost: €9000
+- Exterior Fixed Socket Outlet (House / Overvoltage): REPLACEMENT  Estimated cost: €90
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On Saturday, July 11, 2026, a severe summer thunderstorm struck the local utility grid, causing a high-voltage surge to enter my property. This event resulted in lightning-induced overvoltage that destroyed the heat pump EEV regulator and fan motor within the external control box located in the exterior utility area. The surge also caused significant damage to the building's fixed electrical systems, melting the main distribution board in the hallway cupboard and its SPD module, burning the dedicated armored cable run underground, and melting an exterior fixed socket on the rear wall. I immediately disconnected the affected equipment and arranged a professional assessment to confirm the extent of the damage.

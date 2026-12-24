@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND ATMOSPHERIC EVENT REPORT
+Report Date: 2026-07-28
+Event Date: 2026-07-28
+Reference ID: NHMI-2026-0728-SYN02-ATM
+Reporting Station: SYN-CITY02-MET-04 (Primary Regional Observatory)
+Location: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+EXECUTIVE SUMMARY:
+This report documents the atmospheric conditions recorded at the designated coordinates on 2026-07-28. Certified monitoring instrumentation confirms the occurrence of a severe convective weather system characterized by intense precipitation and high-velocity wind gusts during the afternoon hours. All data presented herein reflects strictly meteorological and atmospheric hydrological parameters relevant to the event.
+METEOROLOGICAL OBSERVATIONS:
+Between 13:00 and 16:00 local time, the monitoring station recorded a rapid deterioration in atmospheric stability associated with a localized mesoscale convective system. Key instrument readings include:
+- Precipitation Accumulation: 52.4 millimeters recorded over a 120-minute period.
+- Peak Intensity: Maximum rainfall rate of 24.8 millimeters per minute observed at 14:12.
+- Wind Velocity: Sustained average of 38 km/h with peak gusts reaching 98 km/h at 14:15.
+- Atmospheric Pressure: Rapid barometric drop from 1016 hPa to 1001 hPa preceding the precipitation peak.
+- Temperature: Pre-event ambient temperature of 29.2°C; post-frontal drop to 21.5°C.
+- Electrical Activity: 18 confirmed lightning strikes within a 5-kilometer radius of the reporting coordinates.
+SEVERITY CLASSIFICATION:
+Based on national meteorological standards, the event is classified as Category III: Severe Convective Thunderstorm. The recorded parameters significantly exceed the regional thresholds for heavy rainfall (≥40mm/2h) and damaging wind gusts (≥90km/h). The convective available potential energy (CAPE) index reached 2,950 J/kg prior to onset, indicating strong vertical updrafts capable of sustaining large precipitation volumes and intense downdrafts.
+ATMOSPHERIC HYDROLOGICAL CONTEXT:
+Hydrological analysis confirms that all precipitation originated exclusively from atmospheric condensation within the convective column. Groundwater monitoring sensors at the SYN-CITY02 network recorded no anomalous rise in the water table, and piezometric levels remained stable within normal seasonal ranges. There is no evidence of fluvial flooding, surface runoff from adjacent water bodies, or subsurface hydrological pressure contributing to the event. The rainfall trajectory was vertical, driven by convective downdrafts, with no lateral subsurface flow detected.
+CONCLUSION:
+The meteorological data unequivocally establishes the presence of a severe atmospheric precipitation event at the specified coordinates on 2026-07-28. The intensity of the rainfall and the velocity of the wind gusts are consistent with conditions capable of causing water ingress into residential environments from overhead atmospheric sources. This report serves as an official technical record of the atmospheric conditions prevailing at the time of the reported incident.
+AUTHORIZED SIGNATURE:
+Dr. A. V. Novak
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Office SYN-City-02

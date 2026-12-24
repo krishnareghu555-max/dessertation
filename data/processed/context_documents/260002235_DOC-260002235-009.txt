@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-WEA-2026-0805-SYN08
+ISSUING AUTHORITY: Regional Synoptic Division, SYN-Country
+SUBJECT: Severe Convective Storm and Hail Impact Analysis
+DATE OF EVENT: 05 August 2026
+REPORT DATE: 05 August 2026
+LOCATION DATA:
+Primary Reporting Sector: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Reference Monitoring Station: NHMI-SYN-08-AERO (Grid Sector KRP-62)
+METEOROLOGICAL SUMMARY:
+On 05 August 2026, between 15:15 and 17:45 Local Standard Time, a severe localized convective system developed over the KRP-62 administrative sector. The atmospheric profile indicated strong instability, characterized by elevated convective available potential energy (CAPE > 2,500 J/kg) and significant low-level wind shear. These conditions facilitated the formation of a mature supercell structure with a sustained updraft velocity exceeding 25 m/s, which supported the growth of large hailstones prior to terminal descent. The event was strictly convective in origin, with no hydrological contribution from groundwater saturation, riverine flooding, or subsurface water table anomalies.
+MEASURED ATMOSPHERIC PARAMETERS:
+The following data were recorded by the NHMI-SYN-08-AERO automated weather station during the peak intensity phase of the event:
+- Maximum Hailstone Diameter: 55 mm ± 3 mm (consistent with golf-ball scale classification).
+- Peak Sustained Wind Speed: 68 km/h from 270° (West).
+- Maximum Wind Gust: 94 km/h, associated with downburst activity at the storm periphery.
+- Hourly Precipitation Accumulation: 28.6 mm, with peak intensity reaching 42 mm/hour.
+- Surface Pressure Anomaly: Rapid drop of 4.5 hPa over a 20-minute interval preceding the hail core arrival.
+- Cloud Base Height: Estimated at 850 meters above ground level during the mature stage.
+SEVERITY CLASSIFICATION:
+Based on the recorded hail diameter, wind gust velocity, and precipitation intensity, the event is classified under NHMI Protocol 7 as a Category 3 Severe Local Convective Event (SLCE). This classification denotes a high-impact meteorological phenomenon capable of causing acute mechanical stress and kinetic damage to exposed structural components, including roofing materials, ventilation fixtures, and exterior masonry.
+IMPACT ASSESSMENT (METEOROLOGICAL BASIS):
+The terminal velocity of 55 mm hailstones, combined with the recorded downburst wind vectors, generated sufficient kinetic energy to fracture brittle materials and deform metal roofing components. The recorded parameters confirm that the primary damage mechanism to the building envelope corresponds directly to high-velocity hail impact and associated wind loading. The spatial distribution of the storm cell aligns precisely with the reported sector, verifying the presence of severe convective conditions at the specified location and time.
+OFFICIAL CERTIFICATION:
+This report certifies that the described meteorological conditions occurred at the specified coordinates. The data presented herein is derived from calibrated NHMI instrumentation and is intended for technical verification of environmental impact.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01
+Senior Meteorologist, Regional Synoptic Division
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

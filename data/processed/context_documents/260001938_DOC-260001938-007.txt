@@ -1,0 +1,16 @@
+Invoice No. F260001938
+Supplier: SYN-Contractor-10053
+Address: 63 SYN-Street-10053, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 010052
+Issue Date: 2026-10-03
+Due Date: 2026-10-17
+
+Items:
+  - Floor-length heavyweight beige linen curtain set (Household contents): Replacement item value  ... €350.00
+  - Mid-century style navy-blue velvet upholstered armchair (Household contents): Material €1,361.27, Labor €481.67, Disposal €107.72  ... €1,950.66
+  - Hand-woven natural jute and wool area rug measuring two-by-three meters (Household contents): Material €307.41, Labor €120.24, Disposal €55.16  ... €482.81
+  - Solid oak rectangular coffee table with natural matte wood finish (Household contents): Material €520.13, Labor €164.24, Disposal €54.21  ... €738.58
+
+Subtotal: €3,522.05
+VAT 20%: €704.41
+Total: €4,226.46

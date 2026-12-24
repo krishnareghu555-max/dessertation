@@ -1,0 +1,17 @@
+Invoice No. F260002879
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Hand-carved Teak Wood Coffee Table (Household contents): Material €2,102.69, Labor €555.55, Disposal €304.17  ... €2,962.41
+  - Wool Blend Area Rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered Fabric Armchair (Household contents): Material €1,180.83, Labor €497.36, Disposal €93.55  ... €1,771.74
+  - Solid Oak Dining Table (Household contents): Material €256.59, Labor €70.59, Disposal €19.43  ... €346.61
+  - Ceramic Decorative Vases (Household contents): Replacement item value  ... €11,253.96
+
+Subtotal: €16,684.72
+VAT 20%: €3,336.94
+Total: €20,021.66

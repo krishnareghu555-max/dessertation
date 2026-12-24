@@ -1,0 +1,17 @@
+Invoice No. F260003000
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Ceramic tiled flooring in kitchen (House): Replacement item value  ... €20,000.00
+  - Plasterboard wall panels along exterior foundation in hallway (House): Replacement item value  ... €1,500.00
+  - PVC main soil stack penetration seal at basement level (House): Replacement item value  ... €8,000.00
+  - Solid wood parquet flooring in dining area (House): Material €2,925.67, Labor €4,599.56, Disposal €474.77  ... €8,000.00
+  - Built-in wooden vanity cabinet base unit in master bathroom (House): Replacement item value  ... €8,000.00
+
+Subtotal: €45,500.00
+VAT 20%: €9,100.00
+Total: €54,600.00

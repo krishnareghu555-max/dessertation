@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-2
+- Policy ID: PZ-PBI-000000003
+- Claim ID: 260001002
+- Date of loss: 2026-07-05
+- Date reported: 2026-07-12
+- Risk: Atmospheric precipitation
+- Cause of loss: Rainwater entered through a failed valley gutter on the roof
+- Loss summary: Damage to House
+- Damage description: Rainwater entered through a failed valley gutter on the roof
+- Contact address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+- Contact phone: SYN-Phone+884 05 000005
+- Contact IBAN: VLT00 0000 0000 0000 0000 06
+Damaged items
+- Galvanized steel valley gutter section (House / Atmospheric precipitation): REPAIR  Estimated cost: €5500
+- Gypsum plasterboard ceiling panel (House / Atmospheric precipitation): REPLACEMENT  Estimated cost: €850
+- Softwood roof truss beam (House / Atmospheric precipitation): REPAIR  Estimated cost: €9000
+- Internal wall plaster finish (House / Atmospheric precipitation): REPAIR  Estimated cost: €7500
+- Timber skirting board (House / Atmospheric precipitation): REPAIR  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Covered the affected area to limit further water entering; Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+I, SYN-Given-2 SYN-Family-2 at 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country (Policy PZ-PBI-000000003), report loss on July 5, 2026. A severe summer thunderstorm caused rainwater to enter through a failed valley gutter on my roof. The galvanized steel gutter deformed and blocked, flooding the roof cavity. Structural damage followed: a softwood roof truss beam in the attic void soaked and warped. In the upper hallway, the gypsum plasterboard ceiling saturated and sagged, the internal wall plaster stained, and timber skirting boards warped. I immediately covered the area, moved belongings, and started drying.
+DECLARATIONS:
+- The BUILDING is OWNED by the policyholder.
+- Used primarily for RESIDENTIAL purposes.
+- NO material risk increase, use change, or unoccupancy.
+- IMMEDIATE MITIGATING ACTION taken.
+- I ALLOW INSPECTION; items preserved and photographed.

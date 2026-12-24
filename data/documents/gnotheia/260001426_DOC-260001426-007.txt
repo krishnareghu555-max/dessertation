@@ -1,0 +1,17 @@
+Invoice No. F260001426
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Copper-insulated mains electrical supply cables (House): Material €2,468.64, Labor €5,023.25, Disposal €508.11  ... €8,000.00
+  - Fixed plastic electrical distribution board (House): Replacement item value  ... €1,500.00
+  - Gypsum plasterboard interior wall lining (House): Material €2,549.31, Labor €5,717.00, Disposal €1,733.69  ... €10,000.00
+  - Hardwood floorboards (House): Material €2,560.82, Labor €3,434.54, Disposal €1,395.75  ... €7,391.11
+  - Ceiling-mounted light fixture housing (House): Material €2,136.65, Labor €6,495.14, Disposal €1,368.21  ... €10,000.00
+
+Subtotal: €36,891.11
+VAT 20%: €7,378.22
+Total: €44,269.33

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000930
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Cracked load-bearing brick masonry wall section (House): Repair: materials €1,938.16, labor €5,542.45, disposal €1,119.39  --> €8,600.00
+  * Fractured reinforced concrete floor slab (House): Repair: materials €2,335.69, labor €7,176.15, disposal €1,768.16  --> €11,280.00
+  * Displaced external plaster and render finish (House): Repair: materials €2,276.51, labor €3,719.60, disposal €1,523.89  --> €7,520.00
+  * Stressed timber ceiling joist assembly (House): Repair: materials €2,594.59, labor €5,084.61, disposal €1,420.80  --> €9,100.00
+  * Broken sub-surface drainage pi network (House): Replacement item value  --> €7,920.00
+  * Warped exterior wooden cladding panels (House): Repair: materials €480.21, labor €703.24, disposal €181.55  --> €1,365.00
+
+Assessed total: €45,785.00
+VAT 20%: €9,157.00
+Total assessed: €54,942.00

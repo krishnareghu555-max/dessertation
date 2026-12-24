@@ -1,0 +1,13 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Station ID: SYN-MET-10-A
+Report Date: 2026-08-21
+Event Period: 16:15–18:10 Local Time
+Location: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Meteorological Classification: Severe Convective Thunderstorm (Category 3)
+Recorded Measurements:
+- Cumulative Precipitation: 52.4 mm (Peak intensity: 31 mm/hr)
+- Maximum Wind Gust: 98 km/h
+- Atmospheric Pressure Drop: -4.2 hPa within 20 minutes
+Technical Assessment:
+Data confirms a localized, high-intensity convective event characterized by torrential rainfall and extreme wind shear. Conditions were sufficient to induce rapid hydrostatic pressure differentials across exterior building envelopes. No pluvial flooding or groundwater saturation was recorded at this station.

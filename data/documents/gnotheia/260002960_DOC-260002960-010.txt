@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002960
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Woven natural-fiber area rug (Household contents): Repair: materials €249.27, labor €32.49, disposal €78.74  --> €360.50
+  * Solid wood freestanding storage cabinet (Household contents): Repair: materials €1,081.01, labor €431.85, disposal €247.59  --> €1,760.45
+  * Cotton bath textile set (Household contents): Replacement item value  --> €1,707.07
+  * Light-colored upholstered armchair (Household contents): Repair: materials €1,373.97, labor €392.99, disposal €263.02  --> €2,029.98
+  * Collection of hardbound reference volumes (Household contents): Replacement item value  --> €1,697.64
+  * Glazed ceramic decorative vessel (Household contents): Repair: materials €1,201.57, labor €409.12, disposal €106.39  --> €1,717.08
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €317.80, labor €622.67, disposal €296.54  --> €1,237.01
+
+Assessed total: €10,509.73
+VAT 20%: €2,101.95
+Total assessed: €12,611.68

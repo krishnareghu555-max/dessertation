@@ -1,0 +1,17 @@
+Invoice No. F260002818
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - High-back velvet accent chair (Household contents): Replacement item value  ... €728.94
+  - Hand-woven wool area rug (Household contents): Material €239.85, Labor €60.65, Disposal €49.50  ... €350.00
+  - Solid oak storage bench (Household contents): Replacement item value  ... €1,876.73
+  - Cotton terry-cloth laundry basket (Household contents): Replacement item value  ... €200.00
+  - Glazed ceramic decorative vase (Household contents): Replacement item value  ... €7,443.73
+
+Subtotal: €10,599.40
+VAT 20%: €2,119.88
+Total: €12,719.28

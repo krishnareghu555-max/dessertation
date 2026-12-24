@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002425
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Upright vacuum cleaner drive motor assembly (Household contents): Replacement item value  --> €869.02
+  * Front-loading washing hine drum bearing set (Household contents): Repair: materials €1,348.53, labor €352.81, disposal €274.60  --> €1,975.94
+  * Built-in dishwasher door latch release mechanism (Household contents): Repair: materials €678.02, labor €265.46, disposal €124.58  --> €1,068.06
+  * Refrigerator condenser fan blade assembly (Household contents): Repair: materials €174.66, labor €32.36, disposal €41.32  --> €248.34
+
+Assessed total: €4,161.36
+VAT 20%: €832.27
+Total assessed: €4,993.63

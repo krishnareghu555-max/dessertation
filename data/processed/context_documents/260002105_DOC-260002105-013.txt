@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002105
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Red Clay Facing Bricks (House): Repair: materials €2,900.59, labor €3,447.36, disposal €1,152.05  --> €7,500.00
+  * White UPVC Casement Window Frame (House): Replacement item value  --> €1,780.00
+  * Aluminum Composite Fascia Board (House): Repair: materials €2,648.39, labor €4,159.23, disposal €152.38  --> €6,960.00
+  * Galvanized Corrugated Steel Roofing Sheets (Outbuilding): Replacement item value  --> €3,800.00
+  * Softwood Load-Bearing Studs (Outbuilding): Repair: materials €962.42, labor €2,451.61, disposal €105.97  --> €3,520.00
+
+Assessed total: €23,560.00
+VAT 20%: €4,712.00
+Total assessed: €28,272.00

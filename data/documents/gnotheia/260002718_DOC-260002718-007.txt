@@ -1,0 +1,17 @@
+Invoice No. F260002718
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Solid dark wood dining table (Household contents): Replacement item value  ... €2,907.73
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of ceramic decorative plates (Household contents): Replacement item value  ... €150.00
+  - Heavy cotton blackout curtains (Household contents): Material €277.92, Labor €51.08, Disposal €21.00  ... €350.00
+  - Light pine wooden wardrobe (Household contents): Material €1,444.32, Labor €569.07, Disposal €313.11  ... €2,326.50
+
+Subtotal: €6,084.23
+VAT 20%: €1,216.85
+Total: €7,301.08

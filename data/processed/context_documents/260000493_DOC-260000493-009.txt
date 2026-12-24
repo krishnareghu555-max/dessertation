@@ -1,0 +1,16 @@
+POLICE INCIDENT REPORT
+REFERENCE: 2026-0817-KNX-V-001
+DATE OF REPORT: 2026-08-17
+RESPONDING OFFICER: Sgt. R. Varga, Cyber-Crimes & Property Division
+LOCATION: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+INCIDENT SUMMARY:
+On August 16, 2026, during a hot summer afternoon thunderstorm, the complainant, SYN-Given-15 SYN-Family-93 (Contact: SYN-Phone+884 96 000096), was present inside their residence when an unidentified third party gained unauthorized access. Investigation confirms the suspect utilized a compromised KNX smart home interface to remotely disable electronic security controls. This cyber-physical breach facilitated silent entry without the use of force. All exterior doors, windows, and mechanical locks were found intact and undisturbed; no forced entry marks were observed on the structure.
+UPON GAINING ACCESS, the suspect engaged in a deliberate campaign of vandalism against movable household contents. The damage was extensive and malicious in nature, characterized by slashing, smashing, and graffiti application. The following specific items were identified as damaged:
+- Solid Oak Dining Table (Dining Room): Surface scratching and graffiti application.
+- Navy Blue Velvet Armchair (Living Room): Fabric slashed.
+- Hand-Painted Ceramic Vase Collection (Hallway): Shattered and destroyed.
+- Walnut-Finish Open Shelving Unit (Study): Spray-painted and structurally bent.
+- Thick Wool Area Rug (Main Corridor): Cut and stained.
+INVESTIGATION NOTES:
+A certified home automation specialist was consulted to analyze the smart home system logs. The specialist confirmed anomalous remote login sessions occurred prior to the physical intrusion, resulting in a total BCU key lockout that rendered the system permanently inoperable. The complainant stated they witnessed the aftermath of the vandalism shortly after the electronic controls failed. The severe weather conditions, including heavy rainfall and strong winds between 16:30 and 17:45, coincided with the timeline of the electronic breach. The deliberate nature of the damage to multiple distinct items across different rooms suggests a targeted intent to cause property loss. The suspect remains at large.
+STATUS: OPEN - UNDER INVESTIGATION.

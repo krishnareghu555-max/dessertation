@@ -1,0 +1,17 @@
+Invoice No. F260002537
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Ceramic toilet pan with integral trapway (House): Material €355.12, Labor €735.51, Disposal €109.37  ... €1,200.00
+  - Engineered oak plank flooring (House): Replacement item value  ... €8,000.00
+  - Gypsum plasterboard partition wall (House): Material €3,306.27, Labor €5,292.38, Disposal €1,401.35  ... €10,000.00
+  - PVC waste drainage pipe assembly (House): Material €151.85, Labor €196.13, Disposal €52.02  ... €400.00
+  - Built-in timber vanity cabinet carcass (House): Material €2,404.02, Labor €3,981.81, Disposal €1,614.17  ... €8,000.00
+
+Subtotal: €27,600.00
+VAT 20%: €5,520.00
+Total: €33,120.00

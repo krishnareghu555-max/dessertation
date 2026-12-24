@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000926
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Charred plasterboard partition walls (storage room) (Flat): Replacement item value  --> €5,500.00
+  * Scorched wooden ceiling joists (hallway) (Flat): Repair: materials €1,572.96, labor €2,725.23, disposal €861.81  --> €5,160.00
+  * Heat-distorted internal door frames (Flat): Replacement item value  --> €750.00
+  * Smoke-blackened plaster finishes (corridor) (Flat): Repair: materials €1,173.76, labor €2,252.79, disposal €1,073.45  --> €4,500.00
+  * Fire-damaged electrical distribution board enclosure (Flat): Replacement item value  --> €1,400.00
+
+Assessed total: €17,310.00
+VAT 20%: €3,462.00
+Total assessed: €20,772.00

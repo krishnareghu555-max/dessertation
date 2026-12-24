@@ -1,0 +1,17 @@
+Invoice No. F260000947
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Terracotta chimney crown cap (House): Replacement item value  ... €8,000.00
+  - Masonry brick flue surround (House): Material €2,575.15, Labor €4,089.31, Disposal €1,335.54  ... €8,000.00
+  - Softwood roof rafter assembly (House): Material €5,392.45, Labor €11,701.49, Disposal €2,906.06  ... €20,000.00
+  - Plasterboard ceiling paneling (House): Material €3,286.70, Labor €5,101.09, Disposal €1,612.21  ... €10,000.00
+  - Timber support beam (House): Material €1,937.17, Labor €4,028.11, Disposal €914.37  ... €6,879.65
+
+Subtotal: €52,879.65
+VAT 20%: €10,575.93
+Total: €63,455.58

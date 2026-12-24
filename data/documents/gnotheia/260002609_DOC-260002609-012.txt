@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002609
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Solid Pine Storage Bench (Household contents): Replacement item value  --> €1,798.17
+  * Heavy Canvas Tent (Household contents): Repair: materials €1,112.01, labor €182.15, disposal €347.34  --> €1,641.50
+  * Woven Rattan Picnic Basket (Household contents): Repair: materials €120.28, labor €20.27, disposal €9.45  --> €150.00
+  * Wool Throw Blankets (Household contents): Repair: materials €173.55, labor €71.04, disposal €55.41  --> €300.00
+  * Foldable l Garden Chairs (Household contents): Repair: materials €521.32, labor €200.42, disposal €125.23  --> €846.97
+  * Painted Wooden Toy Chest (Household contents): Repair: materials €1,244.90, labor €434.21, disposal €182.98  --> €1,862.09
+
+Assessed total: €6,598.73
+VAT 20%: €1,319.75
+Total assessed: €7,918.48

@@ -1,0 +1,17 @@
+Invoice No. F260002714
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Natural fibre braided floor mat (Household contents): Material €183.72, Labor €50.63, Disposal €15.65  ... €250.00
+  - Solid wood rectangular side table (Household contents): Material €932.06, Labor €233.47, Disposal €135.98  ... €1,301.51
+  - Heavy cotton window drapes (Household contents): Replacement item value  ... €467.74
+  - Hardcover literature volume set (Household contents): Material €143.56, Labor €47.42, Disposal €9.02  ... €200.00
+  - Upholstered guest armchair (Household contents): Material €1,390.74, Labor €320.37, Disposal €99.96  ... €1,811.07
+
+Subtotal: €4,030.32
+VAT 20%: €806.06
+Total: €4,836.38

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002539
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * uPVC Double-Glazed Casement Window (House): Replacement item value  --> €1,920.00
+  * Brick Chimney Stack and Flue Pot (House): Repair: materials €2,253.52, labor €4,181.97, disposal €1,064.51  --> €7,500.00
+  * Clay Pantile Roof Section (House): Replacement item value  --> €19,500.00
+  * Aluminum Fascia Board (House): Repair: materials €1,714.57, labor €3,513.90, disposal €1,571.53  --> €6,800.00
+  * Solid Timber External Front Door (House): Repair: materials €571.16, labor €695.34, disposal €128.50  --> €1,395.00
+
+Assessed total: €37,115.00
+VAT 20%: €7,423.00
+Total assessed: €44,538.00

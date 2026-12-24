@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001246
+Assessor: SYN-Inspector-46864
+Address: 910 SYN-Street-46864, SYN-City-04, KRP-44 01, SYN-Country
+Property Address: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Phone: SYN-Phone+884 63 046863
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Plasterboard ceiling panel assembly (Flat): Repair: materials €282.34, labor €770.27, disposal €347.39  --> €1,400.00
+  * Interior drywall partition lining (Flat): Repair: materials €1,202.61, labor €2,605.41, disposal €691.98  --> €4,500.00
+  * Engineered wood floorboards (Flat): Repair: materials €1,145.31, labor €2,668.89, disposal €685.80  --> €4,500.00
+  * Timber door frame and architrave (Flat): Repair: materials €272.39, labor €373.27, disposal €90.34  --> €736.00
+  * Integrated window sill and glazing bead (Flat): Repair: materials €334.49, labor €759.41, disposal €46.10  --> €1,140.00
+
+Assessed total: €12,276.00
+VAT 20%: €2,455.20
+Total assessed: €14,731.20

@@ -1,0 +1,17 @@
+Invoice No. F260002233
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Samsung QN55Q60C 55-inch QLED Smart TV (Electronic devices): Replacement item value  ... €1,725.38
+  - Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  ... €678.89
+  - Apple MacBook Pro 16-inch Laptop (M3 Max) (Electronic devices): Material €1,750.97, Labor €420.11, Disposal €115.61  ... €2,286.69
+  - TP-Link Archer AX73 AC3200 Wi-Fi Router (Electronic devices): Replacement item value  ... €555.65
+  - Bose Lifestyle 600 SoundSystem Base Station (Electronic devices): Replacement item value  ... €1,978.16
+
+Subtotal: €7,224.77
+VAT 20%: €1,444.95
+Total: €8,669.72

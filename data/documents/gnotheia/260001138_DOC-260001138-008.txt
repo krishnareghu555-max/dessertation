@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001138
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Triple-glazed front entrance fixed-pane window unit (House): Replacement item value  --> €1,760.00
+  * Double-glazed patio sliding door glass panel set (House): Repair: materials €444.62, labor €869.56, disposal €85.82  --> €1,400.00
+  * Triple-glazed bay window corner unit (House): Replacement item value  --> €1,900.00
+  * Double-glazed kitchen extension casement window (House): Repair: materials €695.58, labor €991.34, disposal €213.08  --> €1,900.00
+  * Triple-glazed conservatory roof lantern panel (House): Replacement item value  --> €1,400.00
+
+Assessed total: €8,360.00
+VAT 20%: €1,672.00
+Total assessed: €10,032.00

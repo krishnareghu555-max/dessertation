@@ -1,0 +1,17 @@
+Invoice No. F260000714
+Supplier: SYN-Contractor-61983
+Address: 45 SYN-Street-61983, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 061982
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Hand-blown ceramic soap dispenser set (Household contents): Material €1,197.78, Labor €437.89, Disposal €248.01  ... €1,883.68
+  - Waffle-weave cotton bath mat (Household contents): Replacement item value  ... €77.57
+  - Frosted glass cosmetic storage jar (Household contents): Replacement item value  ... €100.00
+  - Teak wooden toilet paper holder (Household contents): Material €1,239.69, Labor €371.39, Disposal €356.96  ... €1,968.04
+  - Heavy-duty vinyl shower curtain liner (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €4,379.29
+VAT 20%: €875.86
+Total: €5,255.15

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002189
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Reinforced Concrete Foundation Slab (Outbuilding): Replacement item value  --> €3,840.00
+  * External Timber Load-Bearing Wall Frame (Outbuilding): Repair: materials €976.11, labor €2,118.55, disposal €585.34  --> €3,680.00
+  * Wooden Roof Truss Assembly (Outbuilding): Repair: materials €1,335.53, labor €1,593.55, disposal €355.12  --> €3,284.20
+  * Fiber Cement Exterior Cladding Boards (Outbuilding): Replacement item value  --> €3,900.00
+  * Interior Wood Chipboard Floor Decking (Outbuilding): Repair: materials €593.44, labor €995.38, disposal €222.64  --> €1,811.46
+
+Assessed total: €16,515.66
+VAT 20%: €3,303.13
+Total assessed: €19,818.79

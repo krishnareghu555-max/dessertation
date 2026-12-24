@@ -1,0 +1,18 @@
+Invoice No. F260000449
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  ... €3,271.52
+  - Dell XPS 8940 Desktop Tower Computer (Electronic devices): Replacement item value  ... €2,342.28
+  - Sony PlayStation 5 Slim Gaming Console (Electronic devices): Replacement item value  ... €667.29
+  - TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  ... €565.00
+  - Commax DVI-811W Video Intercom Indoor Panel (Electronic devices): Material €1,307.81, Labor €406.74, Disposal €97.47  ... €1,812.02
+  - Household contents (Household contents): Material €1,024.23, Labor €169.57, Disposal €174.09  ... €1,367.89
+
+Subtotal: €10,026.00
+VAT 20%: €2,005.20
+Total: €12,031.20

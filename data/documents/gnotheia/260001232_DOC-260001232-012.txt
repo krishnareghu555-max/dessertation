@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001232
+Assessor: SYN-Inspector-86706
+Address: 792 SYN-Street-86706, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 05 086705
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Internal Plaster Finishes (House): Repair: materials €2,332.56, labor €4,268.01, disposal €899.43  --> €7,500.00
+  * Timber Floorboards (House): Repair: materials €2,657.18, labor €4,105.49, disposal €917.33  --> €7,680.00
+  * External Masonry Render (House): Repair: materials €3,153.60, labor €4,334.51, disposal €431.89  --> €7,920.00
+  * Wooden Skirting Boards (House): Repair: materials €80.48, labor €161.17, disposal €40.35  --> €282.00
+
+Assessed total: €23,382.00
+VAT 20%: €4,676.40
+Total assessed: €28,058.40

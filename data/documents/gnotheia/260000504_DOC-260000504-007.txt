@@ -1,0 +1,16 @@
+Invoice No. F260000504
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Dark brown leather bifold wallet (Household contents): Replacement item value  ... €391.76
+  - Beige cotton canvas tote bag (Household contents): Replacement item value  ... €180.00
+  - Navy blue wool-blend blazer (Household contents): Replacement item value  ... €1,912.46
+  - Black leather wrist watch strap set (Household contents): Replacement item value  ... €7,150.77
+
+Subtotal: €9,634.99
+VAT 20%: €1,927.00
+Total: €11,561.99

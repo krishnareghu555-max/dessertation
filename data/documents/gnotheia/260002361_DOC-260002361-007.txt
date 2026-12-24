@@ -1,0 +1,17 @@
+Invoice No. F260002361
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Ground Floor Ceramic Floor Tiling – Kitchen Zone (House): Material €3,091.92, Labor €7,250.12, Disposal €1,657.96  ... €12,000.00
+  - Internal Plasterboard Wall Partitions – Ground Floor Corridor (House): Material €4,951.95, Labor €6,219.35, Disposal €828.70  ... €12,000.00
+  - Solid Wood Skirting Boards – Multiple Ground Floor Rooms (House): Material €1,717.83, Labor €4,944.69, Disposal €1,337.48  ... €8,000.00
+  - Sub-Floor Drainage Pipe Network – Lower Utility Section (House): Replacement item value  ... €700.00
+  - Painted Plaster Ceiling Surfaces – Adjacent Ground Floor Spaces (House): Material €683.10, Labor €978.64, Disposal €403.81  ... €2,065.55
+
+Subtotal: €34,765.55
+VAT 20%: €6,953.11
+Total: €41,718.66

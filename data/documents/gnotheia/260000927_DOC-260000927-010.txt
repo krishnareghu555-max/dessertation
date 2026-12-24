@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000927
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Solid Oak Bookcase (Household contents): Repair: materials €895.18, labor €303.48, disposal €241.90  --> €1,440.56
+  * Wool Blend Overcoats (Household contents): Repair: materials €837.46, labor €317.68, disposal €171.85  --> €1,326.99
+  * Leather Upholstered Armchair (Household contents): Replacement item value  --> €2,071.80
+  * Ceramic Dinnerware Set (Household contents): Repair: materials €332.08, labor €110.07, disposal €69.93  --> €512.08
+  * Cotton Bed Linen Bundle (Household contents): Repair: materials €316.02, labor €79.44, disposal €115.17  --> €510.63
+
+Assessed total: €5,862.06
+VAT 20%: €1,172.41
+Total assessed: €7,034.47

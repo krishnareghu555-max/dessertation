@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0723-08-KRP
+Date of Issue: 2026-07-23
+LOCATION OF INTEREST:
+38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+EVENT PERIOD:
+2026-07-23, 15:30 – 19:00 Local Standard Time
+METEOROLOGICAL SYNOPSIS:
+On July 23, 2026, the KRP-62 administrative sector experienced a high-intensity convective thunderstorm complex. Synoptic analysis indicates the presence of a potent cold front interacting with a localized moisture pool, resulting in elevated Convective Available Potential Energy (CAPE) values exceeding 2,400 J/kg. The system exhibited rapid vertical development, characterized by strong updraft velocities and frequent electrification within the mixed-phase region of the storm cloud.
+PRIMARY STATION MEASUREMENTS:
+Data extracted from monitoring station SYN-MET-08 (nearest operational node to the reported coordinates) during the peak event window (16:10–17:25):
+- Peak Sustained Wind Speed: 38 km/h
+- Maximum Gust Velocity: 72 km/h
+- Precipitation Accumulation (2-hour): 42.5 mm
+- Relative Humidity: 92% (saturation achieved at 16:45)
+- Barometric Pressure: Rapid transient drop of 4.2 hPa within a 45-minute interval.
+LIGHTNING ACTIVITY AND DISCHARGE DATA:
+The National Lightning Detection Network (NLDN) logged a significant discharge cluster centered on the reported coordinates. Between 16:10 and 17:25, the system recorded 14 cloud-to-ground (CG) strikes within a 1.5 km radius. Peak return stroke current amplitude reached 45 kA. The spatial distribution and current intensity indicate a high-density strike pattern consistent with the generation of localized acoustic shockwaves and rapid pressure transients.
+SEVERITY CLASSIFICATION:
+Based on the Integrated Storm Severity Index (ISSI), the event is classified as SEVERE (Class III). Criteria met include peak gusts exceeding 65 km/h, lightning density >10 strikes/km²/h, and rapid barometric fluctuations.
+TECHNICAL ASSESSMENT OF ENVIRONMENTAL FORCES:
+The recorded meteorological parameters—specifically the high-current CG discharges combined with rapid pressure differentials—are consistent with the generation of aerodynamic and acoustic forces capable of inducing structural stress on glazing and interior environments. The data confirms the presence of extreme electrical and aerodynamic activity at the time and location specified. Surface hydrology remained within standard drainage capacity; no anomalous groundwater rise or flooding was detected.
+AUTHORIZED SIGNATORY:
+Dr. L. Varga, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

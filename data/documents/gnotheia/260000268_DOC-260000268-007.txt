@@ -1,0 +1,17 @@
+Invoice No. F260000268
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Natural slate roof tiles (House): Replacement item value  ... €20,000.00
+  - Red brick chimney stack (House): Material €2,259.53, Labor €4,427.90, Disposal €1,312.57  ... €8,000.00
+  - Primary timber roof trusses (House): Material €6,101.60, Labor €10,770.55, Disposal €3,127.85  ... €20,000.00
+  - Rendered brick exterior wall panel (House): Material €501.89, Labor €824.06, Disposal €174.05  ... €1,500.00
+  - Cast iron rainwater downpipe (House): Replacement item value  ... €8,000.00
+
+Subtotal: €57,500.00
+VAT 20%: €11,500.00
+Total: €69,000.00

@@ -1,0 +1,23 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-33
+- Policy ID: PZ-PBI-000000034
+- Claim ID: 260000233
+- Date of loss: 2026-07-04
+- Date reported: 2026-07-06
+- Risk: Overvoltage
+- Cause of loss: Power surge from a nearby strike damaging electronics
+- Loss summary: Damage to House
+- Damage description: Power surge from a nearby strike damaging electronics
+- Contact address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+- Contact phone: SYN-Phone+884 36 000036
+- Contact IBAN: VLT00 0000 0000 0000 0000 37
+Damaged items
+- Main Electrical Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €950
+- Wall-Mounted Porcelain Outlet (House / Overvoltage): REPAIR  Estimated cost: €120
+- Internal Copper Cable Run (House / Overvoltage): REPAIR  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+I, SYN-Given-7 SYN-Family-33, am submitting claim 260000233 under policy PZ-PBI-000000034 regarding damage to my residence at 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country. On the afternoon of July 4, 2026, a severe summer thunderstorm caused a lightning strike nearby, resulting in a power surge from a nearby strike damaging electronics throughout the fixed electrical system. The main distribution board in the hallway utility cupboard is destroyed with fused breakers, the porcelain outlet in the kitchen wall is burnt with a melted faceplate, and the copper wiring in the living room ceiling void is short-circuited with charred insulation. I immediately arranged a professional assessment to mitigate further damage. I confirm I own the property, it is used for residential purposes, and I allow full inspection of the damaged components. Contact me at SYN-Phone+884 36 000036 or via IBAN VLT00 0000 0000 0000 0000 37.

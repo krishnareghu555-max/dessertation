@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-8 SYN-Family-86
+- Policy ID: PZ-PBI-000000087
+- Claim ID: 260002886
+- Date of loss: 2026-08-26
+- Date reported: 2026-08-27
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Contact address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+- Contact phone: SYN-Phone+884 89 000089
+- Contact IBAN: VLT00 0000 0000 0000 0000 90
+Damaged items
+- Primary Electrical Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Fixed Copper Supply Cable Run (House / Overvoltage): REPAIR  Estimated cost: €4900
+- Built-in Wall Socket Assemblies (House / Overvoltage): REPAIR  Estimated cost: €70
+- External Power Entry Conduit (House / Overvoltage): REPAIR  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-8 SYN-Family-86, and I am the policyholder for account PZ-PBI-000000087. I am submitting this notification for Claim ID 260002886 regarding severe structural and electrical damage that occurred at my insured property located at 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country. The loss event took place on Wednesday, August 26, 2026, during the late afternoon hours. At the time, a severe summer thunderstorm with intense lightning strikes and high winds was moving directly over the area. The property was occupied, and the incident resulted in immediate and extensive damage to the building's fixed electrical infrastructure.
+The confirmed cause of loss is that lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards. This massive power surge did not remain isolated to the elevator machinery; it traveled violently through the utility grid and into the home’s primary electrical network, causing widespread destruction to the building's structural wiring and components. Upon initial inspection, I found that the Primary Electrical Distribution Board located in the utility closet was completely destroyed. The enclosure and internal busbars were severely charred and warped by the high-voltage surge, rendering the unit non-functional and creating an immediate safety hazard.
+The surge energy continued to propagate through the internal walls, heavily damaging the Fixed Copper Supply Cable Run. The heavy-gauge copper conductors feeding the kitchen and hallway circuits exhibit clear signs of insulation melting and localized conductor fusing due to the excessive current flow. Furthermore, the voltage spike traveled into the living spaces, where multiple Built-in Wall Socket Assemblies were moderately damaged, showing cracked plastic housings and scorched terminals. The damage pattern even extended to the building's exterior, as the External Power Entry Conduit housing the incoming mains cable on the facade shows distinct burn marks and thermal distortion where the surge energy dissipated before entering the structure.
+To ensure the safety of the building and prevent further damage, I immediately took mitigating action by disconnecting the affected equipment from power. I subsequently arranged for a professional assessment, and a licensed building electrician confirmed the surge pattern through visual inspection, verifying that the damage is consistent with a direct lightning-induced overvoltage event. I have preserved all damaged items and provided comprehensive photo documentation for your review. I can be reached at SYN-Phone+884 89 000089, and my payment details are associated with IBAN VLT00 0000 0000 0000 0000 90.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

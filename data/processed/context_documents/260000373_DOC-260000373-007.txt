@@ -1,0 +1,17 @@
+Invoice No. F260000373
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Solid wood six-seater dining table (Household contents): Material €1,753.67, Labor €719.30, Disposal €469.80  ... €2,942.77
+  - Three-cushion fabric sofa (Household contents): Replacement item value  ... €250.00
+  - Glass-front display cabinet (Household contents): Material €75.11, Labor €19.41, Disposal €5.48  ... €100.00
+  - Wool-blend floor rug (Household contents): Replacement item value  ... €350.00
+  - Hardwood bookshelf (Household contents): Material €942.75, Labor €257.05, Disposal €217.13  ... €1,416.93
+
+Subtotal: €5,059.70
+VAT 20%: €1,011.94
+Total: €6,071.64

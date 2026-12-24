@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000677
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-07-17
+
+Damage assessment:
+  * Terracotta roof tile assembly (House): Replacement item value  --> €19,500.00
+  * Gypsum plasterboard ceiling lining (House): Repair: materials €2,787.52, labor €4,784.31, disposal €1,928.17  --> €9,500.00
+  * Softwood load-bearing joists (House): Repair: materials €2,314.38, labor €3,726.48, disposal €1,079.14  --> €7,120.00
+  * Timber external wall cladding (House): Repair: materials €1,548.54, labor €3,881.44, disposal €1,220.84  --> €6,650.82
+  * Brick chimney stack masonry (House): Repair: materials €2,446.81, labor €3,274.69, disposal €1,778.50  --> €7,500.00
+
+Assessed total: €50,270.82
+VAT 20%: €10,054.16
+Total assessed: €60,324.98

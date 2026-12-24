@@ -1,0 +1,15 @@
+Damage Calculation No. KS260002038
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Fiber Cement Exterior Cladding Panels (House): Repair: materials €422.78, labor €564.97, disposal €317.25  --> €1,305.00
+  * Terracotta Roof Tiles (Ridge Line) (House): Repair: materials €2,334.71, labor €3,893.62, disposal €995.48  --> €7,223.81
+  * Wooden Window Frame (First Floor Living Area) (House): Repair: materials €565.68, labor €975.79, disposal €358.53  --> €1,900.00
+
+Assessed total: €10,428.81
+VAT 20%: €2,085.76
+Total assessed: €12,514.57

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001266
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Reinforced steel security door (Flat): Replacement item value  --> €750.00
+  * Wooden doorframe surround (Flat): Replacement item value  --> €4,950.00
+  * Basement window glazing panel (Flat): Replacement item value  --> €1,395.00
+  * Interior partition wall plaster surface (Flat): Replacement item value  --> €5,760.00
+  * Steel door hinge assembly (Flat): Replacement item value  --> €784.00
+
+Assessed total: €13,639.00
+VAT 20%: €2,727.80
+Total assessed: €16,366.80

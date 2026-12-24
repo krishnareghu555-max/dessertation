@@ -1,0 +1,17 @@
+Invoice No. F260000228
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Bathroom Porcelain Tile Flooring Assembly (Flat): Material €1,402.78, Labor €2,524.49, Disposal €1,072.73  ... €5,000.00
+  - Gypsum Plasterboard Interior Wall Lining (Flat): Replacement item value  ... €6,000.00
+  - Painted Pine Skirting Board Molding (Flat): Material €65.21, Labor €100.75, Disposal €34.04  ... €200.00
+  - Solid Timber Internal Door Frame (Flat): Material €273.35, Labor €432.60, Disposal €94.05  ... €800.00
+  - Waterproof Laminate Subfloor Panels (Flat): Material €392.70, Labor €804.28, Disposal €303.02  ... €1,500.00
+
+Subtotal: €13,500.00
+VAT 20%: €2,700.00
+Total: €16,200.00

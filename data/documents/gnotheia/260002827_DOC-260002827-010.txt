@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002827
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Reinforced concrete floor slab (House): Repair: materials €3,108.09, labor €6,301.49, disposal €1,390.42  --> €10,800.00
+  * Load-bearing brick masonry wall base (House): Repair: materials €2,600.22, labor €5,781.95, disposal €1,117.83  --> €9,500.00
+  * Cast iron soil stack connection (House): Replacement item value  --> €7,500.00
+  * Cementitious tile adhesive layer (House): Repair: materials €1,668.16, labor €3,999.41, disposal €1,832.43  --> €7,500.00
+
+Assessed total: €35,300.00
+VAT 20%: €7,060.00
+Total assessed: €42,360.00

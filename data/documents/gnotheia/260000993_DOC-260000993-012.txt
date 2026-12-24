@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000993
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-07-14
+
+Damage assessment:
+  * Front entrance double-glazed door unit (House): Replacement item value  --> €1,400.00
+  * Living room timber-framed bay window assembly (House): Repair: materials €617.00, labor €960.06, disposal €322.94  --> €1,900.00
+  * Exterior render finish on south-facing elevation (House): Repair: materials €2,451.73, labor €4,597.33, disposal €450.94  --> €7,500.00
+  * Clay pantile roofing covering rear slope (House): Repair: materials €1,794.47, labor €2,995.98, disposal €747.47  --> €5,537.92
+  * Brickwork surrounding chimney stack base (House): Repair: materials €2,138.62, labor €3,875.54, disposal €1,028.99  --> €7,043.15
+
+Assessed total: €23,381.07
+VAT 20%: €4,676.21
+Total assessed: €28,057.28

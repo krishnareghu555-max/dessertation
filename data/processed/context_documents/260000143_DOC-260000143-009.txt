@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000143
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Ground-floor living room uPVC double-glazed window unit (House): Replacement item value  --> €1,900.00
+  * Exterior rendered brickwork façade section (House): Repair: materials €2,040.88, labor €3,516.15, disposal €1,482.97  --> €7,040.00
+  * Window sill and frame silicone sealant strip (House): Repair: materials €492.14, labor €1,086.21, disposal €321.65  --> €1,900.00
+  * Internal hallway plasterboard partition wall (House): Repair: materials €1,175.74, labor €2,126.90, disposal €411.65  --> €3,714.29
+
+Assessed total: €14,554.29
+VAT 20%: €2,910.86
+Total assessed: €17,465.15

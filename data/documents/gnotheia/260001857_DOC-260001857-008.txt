@@ -1,0 +1,19 @@
+Invoice No. F260001857
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Household contents (Household contents): Material €1,095.94, Labor €182.80, Disposal €263.34  ... €1,542.08
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Material €1,740.68, Labor €194.69, Disposal €118.84  ... €2,054.21
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Material €495.13, Labor €149.12, Disposal €33.65  ... €677.90
+  - LG Gram 17-inch Lightweight Notebook Computer (Electronic devices): Replacement item value  ... €2,434.30
+  - Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Material €320.93, Labor €38.68, Disposal €57.04  ... €416.65
+  - Xiaomi Mi Band 8 Fitness Tracker (Electronic devices): Material €305.14, Labor €70.28, Disposal €35.94  ... €411.36
+
+Subtotal: €10,809.14
+VAT 20%: €2,161.83
+Total: €12,970.97

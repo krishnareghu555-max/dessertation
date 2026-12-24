@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001106
+Assessor: SYN-Inspector-88867
+Address: 955 SYN-Street-88867, SYN-City-07, KRP-65 01, SYN-Country
+Property Address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+Phone: SYN-Phone+884 66 088866
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Main Consumer Unit Enclosure with Internal Busbar Assembly (Flat): Replacement item value  --> €1,400.00
+  * Fixed Copper Cable Run (Circuit 4) Behind Partition Wall (Flat): Repair: materials €1,613.06, labor €3,008.61, disposal €878.33  --> €5,500.00
+  * Double-Gang Wall Socket Outlet Assembly (Flat): Replacement item value  --> €70.00
+  * Gypsum Plasterboard Lining Section Covering Affected Cavity (Flat): Repair: materials €865.28, labor €2,449.97, disposal €1,184.75  --> €4,500.00
+  * Rigid PVC Electrical Conduit Trunking Segment (Flat): Repair: materials €761.85, labor €2,820.90, disposal €1,217.25  --> €4,800.00
+
+Assessed total: €16,270.00
+VAT 20%: €3,254.00
+Total assessed: €19,524.00

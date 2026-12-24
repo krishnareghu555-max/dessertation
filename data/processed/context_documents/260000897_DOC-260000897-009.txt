@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REF: NHMI/2026/08/08-SYN10-HAIL
+DATE OF ISSUE: 2026-08-08
+SUBJECT: Meteorological Conditions and Severe Weather Event Assessment
+LOCATION: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a localized severe convective storm system impacting the specified coordinates on the afternoon of 2026-08-08. Atmospheric monitoring and ground-based telemetry indicate extreme precipitation intensity and significant hail generation, resulting in direct meteorological impact upon the Flat structure at the recorded location.
+2. OBSERVATIONAL DATA
+Primary data was collected via automated weather station NHMI-SYN10-0884, positioned within a 1.2 km radius of the subject location. Supplementary verification was conducted using Doppler radar reflectivity mapping and lightning detection networks.
+Recorded parameters during the peak intensity window (14:45–15:30 SYN-City Time):
+- Maximum Sustained Wind Speed: 78 km/h (North-Northwest)
+- Peak Gust Velocity: 115 km/h
+- Total Precipitation Accumulation: 52.4 mm over 45 minutes
+- Maximum Rainfall Intensity: 68 mm/hour
+- Hailstone Maximum Diameter: 38 mm
+- Barometric Pressure: Dropped rapidly from 1012 hPa to 996 hPa within 20 minutes
+- Ambient Temperature: Decreased from 26.5°C to 19.2°C coincident with hail onset
+3. SEVERITY CLASSIFICATION
+Based on the recorded hail diameter, wind gust velocity, and precipitation intensity, this event is classified under the National Severe Weather Scale as:
+- Storm Category: Severe Supercell Thunderstorm
+- Hail Hazard Rating: Level 4 (Destructive Impact)
+- Wind Hazard Rating: Level 3 (Gust Front)
+4. ATMOSPHERIC PROFILE AND IMPACT ANALYSIS
+Vertical atmospheric profiling indicated a high Convective Available Potential Energy (CAPE) index exceeding 2,800 J/kg, supporting the development of strong updrafts capable of suspending and enlarging ice particles. Radar reflectivity data confirms a bright band consistent with large hail cores moving directly over the subject coordinates.
+The Flat at the reported location was situated within the primary hail path. The combination of high-velocity wind gusts and large-diameter hailstones generated significant kinetic impact forces against exterior surfaces. The meteorological conditions align with physical mechanisms required for structural damage caused by hail impact. No hydrological data indicates groundwater inundation or subsurface flooding contributing to the event profile.
+5. CONCLUSION
+The NHMI certifies that the meteorological conditions recorded on 2026-08-08 constitute a verified severe weather event characterized by destructive hail and high-velocity winds. These conditions were sufficient to cause the reported physical impact upon the Flat structure.
+Authorized Signature:
+Dr. A. Synova, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

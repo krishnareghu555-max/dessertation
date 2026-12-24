@@ -1,0 +1,17 @@
+Invoice No. F260000290
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Solid oak four-poster bed frame (Household contents): Replacement item value  ... €2,499.52
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Antique brass standing mirror (Household contents): Replacement item value  ... €11,211.88
+  - Collection of cashmere knitwear (Household contents): Replacement item value  ... €749.84
+  - Silver-plated dining cutlery set (Household contents): Replacement item value  ... €550.29
+
+Subtotal: €15,361.53
+VAT 20%: €3,072.31
+Total: €18,433.84

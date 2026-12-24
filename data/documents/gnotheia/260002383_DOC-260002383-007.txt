@@ -1,0 +1,17 @@
+Invoice No. F260002383
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Timber-framed plasterboard wall lining (Flat): Material €2,282.12, Labor €2,877.27, Disposal €840.61  ... €6,000.00
+  - Gypsum plaster skim coating (Flat): Replacement item value  ... €5,000.00
+  - Fixed vinyl composite flooring (Flat): Material €1,538.02, Labor €2,799.34, Disposal €662.64  ... €5,000.00
+  - Timber skirting board assembly (Flat): Material €65.03, Labor €110.58, Disposal €24.39  ... €200.00
+  - Internal timber door jamb (Flat): Material €238.15, Labor €441.06, Disposal €120.79  ... €800.00
+
+Subtotal: €17,000.00
+VAT 20%: €3,400.00
+Total: €20,400.00

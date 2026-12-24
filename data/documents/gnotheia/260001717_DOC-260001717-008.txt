@@ -1,0 +1,17 @@
+Invoice No. F260001717
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Hand-knotted wool area rug measuring approximately two meters by three meters (Household contents): Replacement item value  ... €488.61
+  - Set of four solid hardwood dining chairs with upholstered seats (Household contents): Replacement item value  ... €723.48
+  - Heavy brass pedestal floor lamp with ceramic shade (Household contents): Replacement item value  ... €587.52
+  - Cotton sateen duvet cover and pillowcase ensemble (Household contents): Replacement item value  ... €266.88
+  - External perimeter door locking mechanism assembly (Lock cylinder replacement expenses): Service: Material €262.16, Labor €363.84, Disposal €174.89  ... €800.89
+
+Subtotal: €2,867.38
+VAT 20%: €573.48
+Total: €3,440.86

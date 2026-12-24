@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001327
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Primary underground copper water supply pipe segment (House): Replacement item value  --> €450.00
+  * Brass full-bore isolation  assembly at perimeter (House): Repair: materials €2,456.57, labor €3,849.60, disposal €813.83  --> €7,120.00
+  * Stainless steel braided flexible hose connector (House): Replacement item value  --> €7,040.00
+  * Reinforced concrete floor slab section beneath pipe trench (House): Repair: materials €3,351.45, labor €5,783.12, disposal €2,365.43  --> €11,500.00
+  * External cement-rendered brickwork around pipe penetration (House): Repair: materials €111.84, labor €183.79, disposal €48.37  --> €344.00
+
+Assessed total: €26,454.00
+VAT 20%: €5,290.80
+Total assessed: €31,744.80

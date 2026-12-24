@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000394
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Aluminum Eaves Gutter Section (House): Repair: materials €2,253.31, labor €4,462.44, disposal €784.25  --> €7,500.00
+  * Cast Iron Soil Downpipe (House): Repair: materials €2,573.79, labor €3,348.78, disposal €1,437.43  --> €7,360.00
+  * Galvanized Steel Gutter Bracket Assembly (House): Replacement item value  --> €7,500.00
+  * uPVC Composite Fascia Board (House): Repair: materials €1,249.02, labor €2,434.62, disposal €771.15  --> €4,454.79
+  * Terracotta Plain Roof Tile (House): Repair: materials €5,418.08, labor €9,660.71, disposal €2,321.21  --> €17,400.00
+
+Assessed total: €44,214.79
+VAT 20%: €8,842.96
+Total assessed: €53,057.75

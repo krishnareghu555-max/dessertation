@@ -1,0 +1,18 @@
+Invoice No. F260000093
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Heavy-gauge steel outdoor storage cabinet (Household contents): Replacement item value  ... €1,881.89
+  - Set of manual gardening hand tools (Household contents): Replacement item value  ... €200.00
+  - Canvas multi-pocket tool roll bag (Household contents): Replacement item value  ... €1,874.55
+  - Aluminum telescopic extension ladder (Household contents): Replacement item value  ... €469.82
+  - Plastic stackable storage crates (Household contents): Replacement item value  ... €273.90
+  - Wooden portable work stool (Household contents): Replacement item value  ... €606.00
+
+Subtotal: €5,306.16
+VAT 20%: €1,061.23
+Total: €6,367.39

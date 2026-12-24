@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-57
+- Policy ID: PZ-PBI-000000058
+- Claim ID: 260000057
+- Date of loss: 2026-07-05
+- Date reported: 2026-07-06
+- Risk: Explosion
+- Cause of loss: Boiler explosion caused significant structural damage to the utility room and adjacent areas
+- Loss summary: Damage to House
+- Damage description: Boiler explosion caused significant structural damage to the utility room and adjacent areas
+- Contact address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+- Contact phone: SYN-Phone+884 60 000060
+- Contact IBAN: VLT00 0000 0000 0000 0000 61
+Damaged items
+- Plasterboard partition wall (House / Explosion): REPAIR  Estimated cost: €10500
+- Reinforced concrete floor slab (House / Explosion): REPLACEMENT  Estimated cost: €9500
+- Timber-framed interior door (House / Explosion): REPAIR  Estimated cost: €1200
+- Copper hot-water riser pipe (House / Explosion): REPLACEMENT  Estimated cost: €220
+- Rendered exterior brick façade (House / Explosion): REPAIR  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area
+Claimant narrative
+I am SYN-Given-5 SYN-Family-57, reporting claim 260000057 under policy PZ-PBI-000000058. On July 5, 2026, a boiler explosion at my residence, 60 SYN-Street-60, caused significant structural damage to the utility room and adjacent areas. The blast shattered the reinforced concrete floor slab beneath the boiler and ruptured the copper hot-water riser pipe in the wall cavity. The plasterboard partition wall separating the utility room from the corridor was blown outward, and the timber interior door warped beyond alignment. Outward pressure even cracked the rendered exterior brick façade near the ventilation opening. I immediately moved undamaged belongings to mitigate further loss. As the sole owner, I confirm this property is used strictly for residential purposes with no material changes in risk or occupancy, and I authorize full inspection of the preserved damage.

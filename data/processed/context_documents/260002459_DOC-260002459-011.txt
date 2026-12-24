@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002459
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * South-facing basement reinforced concrete foundation wall (approx. 15 meters length) (House): Repair: materials €3,463.64, labor €4,413.46, disposal €1,622.90  --> €9,500.00
+  * Ground floor interior gypsum plasterboard lining (north corridor section, approx. 8 square meters) (House): Replacement item value  --> €11,500.00
+  * Subfloor treated timber joists (kitchen area, 12 units spanning 3.5 meters each) (House): Repair: materials €4,911.06, labor €9,861.09, disposal €4,027.85  --> €18,800.00
+  * External basement perimeter render coating (west elevation, approx. 20 square meters) (House): Repair: materials €2,628.02, labor €3,876.55, disposal €995.43  --> €7,500.00
+
+Assessed total: €47,300.00
+VAT 20%: €9,460.00
+Total assessed: €56,760.00

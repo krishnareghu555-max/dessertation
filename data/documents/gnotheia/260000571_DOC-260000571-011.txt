@@ -1,0 +1,5 @@
+Site Inspection Report
+Inspector: SYN-Inspector-62725
+Inspection Date: 2026-07-16
+Location: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Assessment: A severe summer thunderstorm caused a lightning-induced overvoltage event that destroyed the heat pump EEV regulator and fan motor. The property was occupied during the incident. Physical inspection confirms extensive electrical damage. The External Heat Pump Electrical Control Box in the Exterior Utility Area is fried and short-circuited, with internal circuitry destroyed. The Main Electrical Distribution Board in the Hallway Cupboard is heavily damaged, exhibiting melted and arc-damaged components. The Dedicated Armored Cable Run in the Ground is burnt and severed. The SPD Module within the Hallway Cupboard is blown and exploded. Additionally, the Exterior Fixed Socket Outlet on the Exterior Rear Wall is burnt and melted. All observed damage is consistent with a high-voltage surge.

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-28
+Event Date: 2026-07-28
+Reference Code: NHMI-SYN-2026-0728-10
+LOCATION OF OBSERVATION:
+30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Primary Monitoring Station: SYN-MET-10-KRP06-01
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Macro-Hail and Damaging Wind Gusts
+Severity Index: Level 4 (Extreme Localized Impact)
+METEOROLOGICAL DATA SUMMARY (Event Window: 13:45 – 15:30 Local Time):
+Atmospheric Pressure: Rapid barometric drop recorded from 1012 hPa to 998 hPa at storm initiation.
+Surface Temperature: Pre-storm temperature of 32.4°C; rapid cooling to 19.1°C during cold pool outflow.
+Wind Measurements: Sustained winds of 55 km/h; peak gusts recorded at 108 km/h originating from the southwest quadrant.
+Precipitation: Intense convective rainfall totaling 48.5 mm within a 60-minute period. Peak intensity exceeded 35 mm/hour.
+Hail Characteristics: Large hailstones confirmed via radar reflectivity and ground sensors. Maximum hailstone diameter recorded at 48 mm (macro-hail category). Impact density estimated at >120 stones per square meter.
+ATMOSPHERIC ANALYSIS:
+On the date of record, a highly unstable airmass overlaid the KRP-06 region, characterized by a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg. Strong vertical wind shear (0–6 km) facilitated the development of a long-lived supercell structure. The convective system produced a severe microburst and intense updrafts capable of suspending and growing hailstones to macro-sizes prior to precipitation fallout.
+The event occurred during peak afternoon convective hours. Doppler radar data confirms a concentrated core of high reflectivity (>70 dBZ) passing directly over the observation coordinates. The combination of macro-hail impact and extreme wind gusts generated significant kinetic energy transfer to the ground surface and structural elements within the immediate vicinity.
+CONCLUSION:
+The National Hydrometeorological Institute verifies that a severe, localized thunderstorm event occurred at the specified coordinates on 2026-07-28. The recorded meteorological parameters confirm the presence of damaging macro-hail and extreme wind gusts consistent with a Level 4 convective storm classification. This report serves as the official technical assessment of the atmospheric conditions at the time of the event.
+Signed,
+Chief Meteorological Officer
+National Hydrometeorological Institute (NHMI)

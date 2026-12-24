@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-91
+- Claim ID: 260001391
+- Date of loss: 2026-08-05
+- Date reported: 2026-08-06
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Contact address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+- Contact phone: SYN-Phone+884 94 000094
+- Contact IBAN: VLT00 0000 0000 0000 0000 95
+Damaged items
+- Mitsubishi Electric MSZ-FD25VA Split-System Indoor Unit Control Board (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+- Samsung QN85B 55-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1200
+- Apple MacBook Pro 14-inch M3 Space Black Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2800
+- TP-Link Deco X50 Tri-Band Gigabit Mesh WiFi System Node (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €750
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-13 SYN-Family-91, and I am submitting claim 260001391 regarding damage to household electronics that occurred at my residence on August 5, 2026. On that Wednesday late afternoon, a severe summer thunderstorm struck our area with intense lightning activity and heavy rain. While the property was occupied, a massive external voltage spike entered our internal electrical distribution. The primary impact was that lightning overvoltage destroyed the air conditioning control board in a multi-split system. This initial failure caused a cascading surge that severely damaged several other connected electronic devices throughout the home.
+In the living room, the main logic and relay control board inside our wall-mounted Mitsubishi Electric MSZ-FD25VA indoor unit was completely fried, showing carbonized traces and blown capacitors. In the master bedroom, our Samsung QN85B 55-inch Neo QLED smart television short-circuited; its power supply and T-Con board are permanently fused, though the screen remains intact. My Apple MacBook Pro 14-inch M3 laptop, which was plugged into a desk strip in the home office, suffered total hardware failure with a melted motherboard and charging ports. Additionally, a node from our TP-Link Deco X50 mesh WiFi system in the hallway was burnt out, displaying physical scorch marks and emitting a burnt plastic odor. I immediately arranged for a licensed residential electrician to conduct an on-site surge analysis, confirming the damage matches an external lightning strike. I have preserved all items and provided photographic documentation. Please note I do not currently have access to my policy documents or policy number.
+Declarations
+I confirm the following regarding this loss: The damaged household contents are owned by me and permanent household members. The insured location is used primarily for private residential purposes. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection and have preserved the damaged items for review. My contact details are 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country, phone SYN-Phone+884 94 000094, and settlement account VLT00 0000 0000 0000 0000 95.

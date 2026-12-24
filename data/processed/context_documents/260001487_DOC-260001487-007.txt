@@ -1,0 +1,17 @@
+Invoice No. F260001487
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Hand-carved hardwood dining table (seats six) (Household contents): Replacement item value  ... €2,730.48
+  - Thick woven wool area rug (2 meters x 3 meters) (Household contents): Replacement item value  ... €494.10
+  - Upholstered velvet lounge armchair (Household contents): Replacement item value  ... €1,831.42
+  - Cotton-linen fitted sheet and duvet cover set (Household contents): Replacement item value  ... €200.00
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €80.66, Labor €119.50, Disposal €50.39  ... €250.55
+
+Subtotal: €5,506.55
+VAT 20%: €1,101.31
+Total: €6,607.86

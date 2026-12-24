@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0808-SYN08-LT
+DATE OF ISSUE: 2026-08-08
+SUBJECT: METEOROLOGICAL CONDITIONS AND ATMOSPHERIC ELECTRICAL ACTIVITY ASSESSMENT
+REPORTING COORDINATES: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-WS-08-PRIMARY
+SECONDARY REFERENCE STATION: SYN-WS-08-ALT
+EXECUTIVE SUMMARY
+This technical report documents the meteorological parameters, synoptic conditions, and localized atmospheric electrical activity recorded on 08 August 2026, affecting the geographic coordinates corresponding to 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country. Data aggregation from the National Meteorological Observation Network confirms the occurrence of a severe convective thunderstorm event characterized by high thermodynamic instability, intense precipitation rates, and significant cloud-to-ground lightning discharges. The atmospheric conditions recorded during the late afternoon period align with criteria for a high-severity localized weather disturbance.
+SYNOPTIC ENVIRONMENT AND THERMODYNAMIC PROFILE
+On the date of the event, the broader region of SYN-City-08 was situated under the influence of a rapidly deepening low-pressure trough migrating from the southwestern quadrant. Surface analysis indicated a warm frontal boundary interacting with a stationary cold front, creating a zone of pronounced vertical lift. Thermodynamic profiling conducted via radiosonde launch at 12:00 UTC revealed elevated Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg, indicating a highly unstable atmosphere conducive to vigorous vertical development. The lifted index registered at -9.5, and the dew point depression remained minimal, suggesting high moisture content in the lower troposphere. These parameters established optimal conditions for the formation of supercellular and multicellular thunderstorm complexes capable of producing severe localized impacts.
+LOCALIZED METEOROLOGICAL MEASUREMENTS
+Automated surface observing systems at Station SYN-WS-08-PRIMARY recorded the following parameters during the active phase of the storm (14:30 to 16:45 local time):
+- Maximum Wind Gust: 88 km/h from the west-southwest quadrant.
+- Sustained Wind Speed: Peak of 55 km/h during the mature stage of the convective cell.
+- Barometric Pressure: A rapid fall of 4.2 hPa over a 45-minute interval, followed by a sharp pressure wave spike of 1.8 hPa coincident with the primary electrical discharge event.
+- Precipitation Intensity: Cumulative rainfall of 42.5 mm recorded within a 60-minute window, with a peak intensity rate of 18 mm per 10 minutes.
+- Visibility: Reduced to less than 400 meters during the peak precipitation and electrical activity phase.
+- Ambient Temperature: Pre-storm peak of 31.5°C, dropping rapidly to 22.0°C following the onset of heavy precipitation and evaporative cooling.
+ATMOSPHERIC ELECTRICAL ACTIVITY ANALYSIS
+The National Lightning Detection Network (NLDN) recorded a significant concentration of atmospheric electrical discharges within a 5-kilometer radius of the reporting coordinates. Between 15:10 and 15:45 local time, the system logged 142 cloud-to-ground (CG) strikes and 315 intra-cloud (IC) discharges. Radar reflectivity data indicated a strong positive charge center aloft interacting with negative charge regions near the surface, facilitating frequent downward leaders.
+At 15:28 local time, a high-intensity direct cloud-to-ground discharge was geolocated to within 50 meters of the reported coordinates. Based on the electromagnetic signature and peak amplitude recorded by the nearest sensor array, the estimated peak current of this specific discharge ranged between 65 kA and 85 kA. This magnitude of electrical energy release is consistent with events capable of inducing significant localized thermal effects, structural impacts, and secondary ignition phenomena upon contact with elevated conductive structures or building envelopes. The strike mechanism was classified as a direct impact event, rather than a side-flash or induced surge from a distant discharge.
+HYDROLOGICAL AND ENVIRONMENTAL IMPACT ASSESSMENT
+The rapid accumulation of precipitation resulted in immediate surface saturation across the local drainage basin. Runoff models indicate that soil infiltration capacity was exceeded, leading to localized surface water flow and temporary ponding in low-lying topographical areas. The combination of intense rainfall and wind gusts contributed to minor environmental debris displacement and localized hydrological stress on surface infrastructure.
+SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated meteorological data, atmospheric electrical parameters, and localized impact indicators, the National Hydrometeorological Institute assigns the following official severity classifications to the event occurring on 08 August 2026 at the specified coordinates:
+- Convective Storm Severity Index (CSSI): Level 8 (Severe)
+- Lightning Hazard Rating: Level 4 (High Risk - Direct Strike Confirmed)
+- Localized Impact Classification: Significant Structural/Thermal Energy Transfer
+In conclusion, the meteorological record definitively confirms the occurrence of a severe thunderstorm event with a direct, high-current cloud-to-ground lightning discharge impacting the vicinity of 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country. The recorded atmospheric conditions, electrical parameters, and localized energy release are fully consistent with the physical mechanisms required to produce substantial localized thermal and kinetic effects on surface structures and contents. This report serves as the official technical meteorological assessment for the documented event.
+END OF REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL RECORD - TECHNICAL USE ONLY

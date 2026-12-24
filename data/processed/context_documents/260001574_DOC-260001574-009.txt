@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN07-2026-0727-A
+Date of Issue: 2026-07-27
+Reporting Period: 2026-07-27, 18:00–23:59 Local Time
+Subject Location: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+EXECUTIVE SUMMARY
+This document provides a technical assessment of the atmospheric and hydrological conditions recorded at the subject coordinates on the date of the reported structural incident. Data is derived from calibrated automated synoptic stations and regional hydrological modeling networks maintained by the NHMI. This report contains solely meteorological observations and hydrological calculations.
+METEOROLOGICAL CONDITIONS
+On 2026-07-27, the region was impacted by a severe midsummer convective thunderstorm system characterized by high atmospheric instability. Convective Available Potential Energy (CAPE) indices exceeded 2,800 J/kg, supporting rapid vertical cloud development and intense localized precipitation. The event peaked during late evening hours. Automated anemometers recorded sustained wind speeds of 48 km/h, with peak gusts reaching 85 km/h from the southwest quadrant. These wind parameters are consistent with downburst dynamics associated with mature convective cells and indicate significant aerodynamic loading on external structures.
+HYDROLOGICAL MEASUREMENTS AND RUNOFF ANALYSIS
+Primary automated rain gauge Station ID: NHMI-RG-SYN07-44 recorded cumulative precipitation of 158 mm over a four-hour observation window. Peak rainfall intensity was measured at 72 mm per hour between 20:30 and 21:30 local time. Soil moisture sensors at depth intervals of 0–40 cm indicated saturation levels exceeding 98% of field capacity prior to the peak rainfall event.
+The rapid accumulation of surface runoff exceeded the infiltration capacity of the local catchment area, generating substantial hydrostatic pressure against perimeter retaining structures. Hydrological modeling confirms that the observed precipitation rates were sufficient to induce immediate surface flooding, soil slippage, and structural saturation in low-gradient terrain surrounding the subject property.
+SEVERITY CLASSIFICATION
+Based on the NHMI National Hazard Scale, this event is classified as follows:
+- Precipitation Severity: Extreme (Category 4)
+- Flash Flood Risk: High (Immediate inundation potential)
+- Wind Gust Severity: Severe (Probable structural load impact)
+TECHNICAL NOTES
+The recorded data confirms a direct correlation between extreme atmospheric precipitation and subsequent surface water accumulation. The hydrological profile indicates surface-driven inundation mechanisms. No indicators of subsurface groundwater rise, desiccation, or biological degradation were detected in the monitoring data. The event characteristics align strictly with convective rainfall-induced surface flooding.
+Dr. M. Kováč
+Senior Hydrologist, NHMI Regional Division 07
+Official Seal: NHMI-VALID-2026

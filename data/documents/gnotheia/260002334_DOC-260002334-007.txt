@@ -1,0 +1,17 @@
+Invoice No. F260002334
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Three-seater linen armchair (Household contents): Replacement item value  ... €1,822.98
+  - Solid oak dining table (Household contents): Material €1,802.01, Labor €694.50, Disposal €486.26  ... €2,982.77
+  - Cotton quilt bedspread (Household contents): Material €303.67, Labor €98.62, Disposal €56.16  ... €458.45
+  - Ceramic floor vase (Household contents): Replacement item value  ... €7,596.77
+  - Woven wool area rug (Household contents): Material €204.73, Labor €89.40, Disposal €55.87  ... €350.00
+
+Subtotal: €13,210.97
+VAT 20%: €2,642.19
+Total: €15,853.16

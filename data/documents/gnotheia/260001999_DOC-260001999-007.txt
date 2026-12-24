@@ -1,0 +1,17 @@
+Invoice No. F260001999
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Oakwood storage trunk with iron fittings (Household contents): Material €395.84, Labor €103.45, Disposal €96.83  ... €596.12
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid pine folding garden bench (Household contents): Material €1,241.55, Labor €320.54, Disposal €303.72  ... €1,865.81
+  - Canvas storage cubes containing seasonal linens (Household contents): Replacement item value  ... €294.04
+  - Decorative ceramic tile collection (Household contents): Replacement item value  ... €1,956.13
+
+Subtotal: €5,062.10
+VAT 20%: €1,012.42
+Total: €6,074.52

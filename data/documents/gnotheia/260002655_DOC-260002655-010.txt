@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002655
+Assessor: SYN-Inspector-53598
+Address: 651 SYN-Street-53598, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 97 053597
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Beige cotton tea towel (Household contents): Repair: materials €65.08, labor €20.63, disposal €4.29  --> €90.00
+  * White ceramic soup bowl (Household contents): Repair: materials €64.58, labor €9.12, disposal €16.30  --> €90.00
+  * Bamboo chop board (Household contents): Replacement item value  --> €1,995.22
+  * Blue plastic food storage container (Household contents): Repair: materials €1,381.20, labor €233.83, disposal €198.49  --> €1,813.52
+  * Woven jute kitchen mat (Household contents): Repair: materials €267.08, labor €38.21, disposal €34.21  --> €339.50
+
+Assessed total: €4,328.24
+VAT 20%: €865.65
+Total assessed: €5,193.89

@@ -1,0 +1,16 @@
+Invoice No. F260000393
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Movable household contents - Main Living Area (Household contents): Replacement item value  ... €1,929.93
+  - Domestic textile collections - Slee Quarters (Household contents): Replacement item value  ... €1,815.59
+  - General household accessories - Hallway Storage (Household contents): Replacement item value  ... €1,935.49
+  - Personal domestic effects - Dining Area (Household contents): Replacement item value  ... €1,971.22
+
+Subtotal: €7,652.23
+VAT 20%: €1,530.45
+Total: €9,182.68

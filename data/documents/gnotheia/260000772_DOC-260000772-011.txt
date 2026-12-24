@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000772
+Assessor: SYN-Inspector-62163
+Address: 225 SYN-Street-62163, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Phone: SYN-Phone+884 62 062162
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Interior Gypsum Board Ceiling Assembly (Flat): Repair: materials €2,079.88, labor €2,618.30, disposal €801.82  --> €5,500.00
+  * Engineered Timber Flooring Surface (Flat): Repair: materials €1,646.83, labor €1,992.58, disposal €860.59  --> €4,500.00
+  * Painted Drywall Partition Finish (Flat): Repair: materials €1,639.46, labor €2,508.23, disposal €98.31  --> €4,246.00
+  * Suspended Acoustic Ceiling Panel System (Flat): Replacement item value  --> €1,410.00
+
+Assessed total: €15,656.00
+VAT 20%: €3,131.20
+Total assessed: €18,787.20

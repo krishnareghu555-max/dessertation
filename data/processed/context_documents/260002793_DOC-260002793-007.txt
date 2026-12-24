@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0202-SYN06-MET
+STATION IDENTIFIER: NHMI-REF-SYN06-02
+DATE OF ISSUE: 2026-02-02
+SUBJECT: Atmospheric and Hydrological Conditions Contributing to Structural Water Infiltration
+LOCATION OF RECORD:
+96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+EVENT SUMMARY:
+This report documents the meteorological and hydrological parameters recorded at reference station NHMI-REF-SYN06-02 on 2026-02-02. Data analysis confirms severe winter weather conditions characterized by heavy snow accumulation, sub-zero temperature fluctuations, and rapid freeze-thaw cycling. These parameters directly facilitated the formation of a critical ice dam along the subject structure’s roofline, resulting in meltwater infiltration beneath roofing materials and subsequent interior saturation.
+METEOROLOGICAL PARAMETERS:
+Atmospheric monitoring during the late morning hours of 2026-02-02 recorded the following conditions:
+- Air Temperature: Sustained range of -5.8°C to -1.2°C, with rapid diurnal oscillation exceeding 4°C within a two-hour window.
+- Precipitation: Cumulative snowfall accumulation measured at 54.3 cm over the preceding 48-hour period. Snow density averaged 0.28 g/cm³, indicating high moisture content conducive to rapid melt generation.
+- Wind Conditions: Negligible wind speeds recorded (2–4 km/h), preventing natural snow displacement and allowing uniform load distribution across the roof plane.
+- Solar Radiation: Intermittent high-intensity solar exposure during morning hours generated surface melt rates estimated at 18 mm/hour despite sub-freezing ambient air temperatures.
+HYDROLOGICAL ANALYSIS AND INFILTRATION MECHANISM:
+Thermal gradient analysis indicates that heat transfer from the building interior combined with solar radiation melted the lower snowpack. Meltwater flowed toward the colder roof eaves, where it refroze, forming a continuous ice barrier (ice dam). Hydrological modeling confirms that this barrier impeded further drainage, forcing meltwater to back up beneath the roofing tiles. This hydrostatic pressure drove water into the interior through ceiling penetrations and structural gaps.
+Groundwater monitoring at the site confirms stable aquifer levels at a depth of 5.2 meters. No subsurface saturation, rising water table, or flood-related hydrological activity was detected. The water source is strictly atmospheric precipitation and roof-plane meltwater, isolated from any groundwater or inundation risk.
+SEVERITY CLASSIFICATION:
+Based on the recorded snow load, meltwater generation rate, and confirmed ice dam formation, the event is classified as SEVERE (Code: WINTER-ICE-04). Conditions fully meet the threshold for critical snow/ice weight and meltwater infiltration mechanisms.
+OFFICIAL CERTIFICATION:
+The data presented herein confirms that the environmental conditions on 2026-02-02 directly caused the reported water infiltration via ice dam formation. The mechanism is consistent with damage arising from the weight of snow and ice and subsequent meltwater migration.
+AUTHORIZED SIGNATURE:
+Dr. V. Kovač
+Senior Meteorologist, NHMI Regional Division
+National Hydrometeorological Institute (NHMI)

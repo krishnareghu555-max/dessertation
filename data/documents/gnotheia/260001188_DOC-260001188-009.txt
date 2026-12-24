@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001188
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Clay Roof Tile Assembly (Rear Slope) (House): Replacement item value  --> €19,500.00
+  * Galvanized Steel Rainwater Gutter (House): Repair: materials €2,905.92, labor €3,945.28, disposal €988.80  --> €7,840.00
+  * Timber Fascia Board (House): Repair: materials €1,636.42, labor €4,549.12, disposal €1,314.46  --> €7,500.00
+  * Plasterboard Ceiling Lining (Master Bedroom) (House): Repair: materials €2,553.12, labor €6,084.15, disposal €862.73  --> €9,500.00
+  * Aluminum Window Frame (Dormer) (House): Repair: materials €650.92, labor €1,163.88, disposal €65.20  --> €1,880.00
+  * Exterior Cement Render Finish (House): Repair: materials €1,890.37, labor €3,694.63, disposal €725.25  --> €6,310.25
+
+Assessed total: €52,530.25
+VAT 20%: €10,506.05
+Total assessed: €63,036.30

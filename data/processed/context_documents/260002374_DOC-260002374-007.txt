@@ -1,0 +1,17 @@
+Invoice No. F260002374
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Clay chimney pots and flue lining (House): Replacement item value  ... €8,000.00
+  - Softwood roof trusses (chimney breast area) (House): Replacement item value  ... €20,000.00
+  - Plasterboard ceiling partition (master bedroom) (House): Material €3,001.76, Labor €5,350.98, Disposal €1,647.26  ... €10,000.00
+  - Rendered masonry finish (rear gable wall) (House): Material €3,013.57, Labor €6,179.65, Disposal €806.78  ... €10,000.00
+  - Bituminous roofing membrane (House): Replacement item value  ... €8,000.00
+
+Subtotal: €56,000.00
+VAT 20%: €11,200.00
+Total: €67,200.00

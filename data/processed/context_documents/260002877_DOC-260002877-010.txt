@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002877
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Solid Oak Dining Table (Household contents): Repair: materials €2,037.56, labor €526.47, disposal €538.05  --> €3,102.08
+  * Set of Four Upholstered Dining Chairs (Household contents): Replacement item value  --> €801.26
+  * Wool Area Rug (Household contents): Repair: materials €220.04, labor €61.29, disposal €26.67  --> €308.00
+  * Cotton Blackout Kitchen Curtains (Household contents): Repair: materials €201.61, labor €31.48, disposal €74.91  --> €308.00
+  * Ceramic Decorative Vases (Household contents): Repair: materials €163.36, labor €51.60, disposal €51.06  --> €266.02
+
+Assessed total: €4,785.36
+VAT 20%: €957.07
+Total assessed: €5,742.43

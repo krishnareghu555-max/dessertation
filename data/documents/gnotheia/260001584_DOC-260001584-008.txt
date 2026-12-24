@@ -1,0 +1,18 @@
+Invoice No. F260001584
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Upholstered armchair (Household contents): Material €1,442.97, Labor €286.02, Disposal €224.93  ... €1,953.92
+  - Woven area rug (Household contents): Material €252.31, Labor €81.45, Disposal €16.24  ... €350.00
+  - Wooden display cabinet (Household contents): Replacement item value  ... €1,918.42
+  - Ceramic table lamp (Household contents): Replacement item value  ... €559.58
+  - Cotton throw blankets (Household contents): Material €271.65, Labor €61.36, Disposal €16.99  ... €350.00
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €113.67, Labor €116.12, Disposal €24.29  ... €254.08
+
+Subtotal: €5,386.00
+VAT 20%: €1,077.20
+Total: €6,463.20

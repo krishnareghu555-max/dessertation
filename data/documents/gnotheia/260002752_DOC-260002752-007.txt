@@ -1,0 +1,18 @@
+Invoice No. F260002752
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - High-backed linen armchair (Household contents): Material €1,369.11, Labor €429.80, Disposal €97.60  ... €1,896.51
+  - Woven cotton area rug (Household contents): Material €228.34, Labor €95.73, Disposal €25.93  ... €350.00
+  - Solid oak bedside table (Household contents): Material €400.29, Labor €147.27, Disposal €30.15  ... €577.71
+  - Set of terry cloth bath linens (Household contents): Replacement item value  ... €1,930.72
+  - Ceramic decorative storage vessels (Household contents): Material €476.48, Labor €172.63, Disposal €36.85  ... €685.96
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €325.57, Labor €561.24, Disposal €308.16  ... €1,194.97
+
+Subtotal: €6,635.87
+VAT 20%: €1,327.17
+Total: €7,963.04

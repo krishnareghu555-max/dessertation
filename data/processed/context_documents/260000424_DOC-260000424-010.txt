@@ -1,0 +1,17 @@
+Invoice No. F260000424
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Solid-oak four-seat wooden bench (Household contents): Material €1,403.08, Labor €225.75, Disposal €314.00  ... €1,942.83
+  - Wool-blend hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Fabric two-seater lounge chair (Household contents): Material €509.19, Labor €164.18, Disposal €114.85  ... €788.22
+  - Hardcover book collection stack (Household contents): Material €100.09, Labor €25.42, Disposal €15.36  ... €140.87
+  - Debris removal expenses (Debris removal expenses): Service: Material €133.53, Labor €227.43, Disposal €139.04  ... €500.00
+
+Subtotal: €3,721.92
+VAT 20%: €744.38
+Total: €4,466.30

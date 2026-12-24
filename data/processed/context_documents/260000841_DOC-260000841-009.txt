@@ -1,0 +1,30 @@
+OFFICIAL HYDROMETEOROLOGICAL EVENT REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+REFERENCE: NHMI-2026-07-29-SYN04-FLUVIAL
+DATE OF ISSUE: 2026-07-29
+EVENT CLASSIFICATION:
+Convective Precipitation Event with Secondary Fluvial Inundation (Flash Flood Level 4)
+LOCATION OF RECORD:
+44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+MONITORING STATION:
+Primary Reference Node: SYN-MET-HYDRO-04 (Coordinates: 44.12N, 18.45E)
+Secondary River Gauge: RIV-SYN-04-UPSTREAM
+METEOROLOGICAL SUMMARY:
+On 2026-07-29, between 14:00 and 18:30 local time, the SYN-City-04 meteorological basin experienced a high-intensity convective thunderstorm system. Synoptic analysis indicates a stationary low-pressure trough interacting with elevated atmospheric moisture advection from the southwest. This configuration generated localized extreme precipitation rates and unstable atmospheric conditions conducive to rapid surface runoff accumulation.
+MEASUREMENT DATA:
+- Accumulated Precipitation: 142.5 mm recorded over a 4-hour window (14:00–18:00).
+- Peak Precipitation Intensity: 48.2 mm/hour at 15:45 local time.
+- Atmospheric Pressure: Minimum barometric reading of 998 hPa at peak storm intensity.
+- Wind Conditions: Maximum sustained gusts of 85 km/h observed at 15:30, oriented SW to NE.
+- Relative Humidity: Sustained at 98–100% throughout the precipitation phase.
+HYDROLOGICAL RESPONSE:
+The rapid accumulation of surface runoff exceeded the immediate absorption capacity of the local watershed and drainage infrastructure. Hydrological sensors at the adjacent river monitoring gauge (ID: RIV-SYN-04-UP) recorded a critical and accelerated rise in water levels corresponding to the precipitation peak.
+- Pre-Event Base Level: 1.2 meters.
+- Peak River Stage: 4.8 meters recorded at 17:15 local time.
+- Rate of Rise: 0.9 meters per hour between 15:30 and 17:00.
+- Flow Velocity: Increased to 3.4 meters per second, exceeding the structural design threshold of the natural river embankments.
+EVENT MECHANISM AND IMPACT ZONE:
+The combination of extreme discharge volume and elevated flow velocity induced structural failure along the eastern riverbank sector adjacent to the KRP-04 01 administrative zone. This breach resulted in uncontrolled fluvial inundation extending into the immediate residential perimeter. Physical survey data at the 44 SYN-Street-44 coordinate indicates a maximum water ingress level of 0.85 meters above the ground floor threshold. The event is strictly attributed to meteorologically driven hydrological overflow and bank failure; no seismic activity, anthropogenic structural failure, or groundwater table rise was detected.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that the conditions on 2026-07-29 at the specified coordinates constitute a verified natural flood event originating from intense convective precipitation and subsequent riverine overflow. All recorded parameters align with the defined criteria for a Level 4 flash flood with fluvial breach characteristics.
+END OF REPORT

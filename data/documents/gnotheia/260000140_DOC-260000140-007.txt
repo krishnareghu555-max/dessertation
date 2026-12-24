@@ -1,0 +1,17 @@
+Invoice No. F260000140
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-01-08
+Due Date: 2026-01-22
+
+Items:
+  - Carved oak wooden dining table (Household contents): Material €2,091.38, Labor €563.41, Disposal €142.56  ... €2,797.35
+  - Navy blue upholstered fabric armchair (Household contents): Replacement item value  ... €1,917.06
+  - Hand-woven wool hallway runner rug (Household contents): Material €200.15, Labor €87.55, Disposal €62.30  ... €350.00
+  - Floral pattern cotton linen duvet cover (Household contents): Material €307.39, Labor €116.91, Disposal €75.32  ... €499.62
+  - Set of ceramic decorative storage jars (Household contents): Material €192.69, Labor €83.73, Disposal €14.06  ... €290.48
+
+Subtotal: €5,854.51
+VAT 20%: €1,170.90
+Total: €7,025.41

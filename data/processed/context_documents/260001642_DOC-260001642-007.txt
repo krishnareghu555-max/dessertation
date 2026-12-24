@@ -1,0 +1,17 @@
+Invoice No. F260001642
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2025-12-19
+Due Date: 2026-01-02
+
+Items:
+  - Primary timber-truss roof framing system (Outbuilding): Replacement item value  ... €8,000.00
+  - South-facing reinforced masonry exterior wall (Outbuilding): Material €1,049.49, Labor €2,642.80, Disposal €307.71  ... €4,000.00
+  - Northern steel-framed roll-up access door assembly (Outbuilding): Material €209.27, Labor €267.48, Disposal €123.25  ... €600.00
+  - Interior gypsum board partition wall system (Outbuilding): Material €589.41, Labor €1,383.79, Disposal €262.88  ... €2,236.08
+  - Perimeter concrete foundation footing (Outbuilding): Material €679.40, Labor €1,120.72, Disposal €90.61  ... €1,890.73
+
+Subtotal: €16,726.81
+VAT 20%: €3,345.36
+Total: €20,072.17

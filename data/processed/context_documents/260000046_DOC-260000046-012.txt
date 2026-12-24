@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000046
+Assessor: SYN-Inspector-46864
+Address: 910 SYN-Street-46864, SYN-City-04, KRP-44 01, SYN-Country
+Property Address: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Phone: SYN-Phone+884 63 046863
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Samsung QN90C Neo QLED 65-Inch Television (Electronic devices): Replacement item value  --> €3,468.48
+  * Apple MacBook Pro 14-inch Laptop (M3 Max) (Electronic devices): Replacement item value  --> €2,539.39
+  * Sony PlayStation 5 Slim Gaming Console (Electronic devices): Repair: materials €650.47, labor €50.82, disposal €26.06  --> €727.35
+  * Stainless Steel Front-Loading Washing Machine (Household contents): Replacement item value  --> €1,323.83
+  * Full-Frame Digital SLR Camera with Lens Kit (Household contents): Replacement item value  --> €2,574.80
+
+Assessed total: €10,633.85
+VAT 20%: €2,126.77
+Total assessed: €12,760.62

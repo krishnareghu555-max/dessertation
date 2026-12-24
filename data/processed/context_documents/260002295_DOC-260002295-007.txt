@@ -1,0 +1,18 @@
+Invoice No. F260002295
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - 1200x1500mm tempered safety glass rooflight pane (House): Replacement item value  ... €8,000.00
+  - Extruded anodized aluminum rooflight support frame (House): Material €2,932.95, Labor €4,321.58, Disposal €745.47  ... €8,000.00
+  - Moisture-resistant plasterboard ceiling panel (House): Material €510.50, Labor €888.85, Disposal €100.65  ... €1,500.00
+  - Interior painted drywall surface section (House): Material €2,893.28, Labor €4,237.16, Disposal €869.56  ... €8,000.00
+  - Solid oak engineered wood flooring planks (House): Material €2,424.02, Labor €4,271.01, Disposal €1,304.97  ... €8,000.00
+  - Load-bearing timber ceiling joist (House): Material €2,263.76, Labor €5,393.80, Disposal €2,342.44  ... €10,000.00
+
+Subtotal: €43,500.00
+VAT 20%: €8,700.00
+Total: €52,200.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002796
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Load-bearing brick partition wall separating heating room (House): Replacement item value  --> €9,300.00
+  * Solid oak interior access door to main hallway (House): Replacement item value  --> €1,400.00
+  * Built-in ceramic tiling on kitchen floor surface (House): Replacement item value  --> €11,500.00
+  * Double-glazed aluminum-framed exterior window unit (House): Replacement item value  --> €1,840.00
+  * Fixed copper water distribution pi network (House): Replacement item value  --> €7,500.00
+
+Assessed total: €31,540.00
+VAT 20%: €6,308.00
+Total assessed: €37,848.00

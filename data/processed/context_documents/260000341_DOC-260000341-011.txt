@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000341
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Replacement item value  --> €2,376.57
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,303.63, labor €442.16, disposal €9.07  --> €1,754.86
+  * Philips Hue White Ambiance Smart Bridge Hub (Electronic devices): Replacement item value  --> €511.45
+  * Household contents (Household contents): Repair: materials €568.54, labor €161.14, disposal €131.07  --> €860.75
+
+Assessed total: €7,551.42
+VAT 20%: €1,510.28
+Total assessed: €9,061.70

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002266
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Brick Chimney Stack (Upper Section) (House): Replacement item value  --> €7,440.00
+  * Clay Roof Tiles (Strike Zone) (House): Replacement item value  --> €19,200.00
+  * Timber Roof Rafters (Attic Void) (House): Repair: materials €4,446.28, labor €11,003.43, disposal €4,350.29  --> €19,800.00
+  * External Wall Plaster (Rear Gable) (House): Repair: materials €1,928.34, labor €5,223.95, disposal €2,647.71  --> €9,800.00
+  * Copper Valley Flashing (House): Replacement item value  --> €7,500.00
+
+Assessed total: €63,740.00
+VAT 20%: €12,748.00
+Total assessed: €76,488.00

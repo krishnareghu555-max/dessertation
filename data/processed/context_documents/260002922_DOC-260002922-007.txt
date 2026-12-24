@@ -1,0 +1,16 @@
+Invoice No. F260002922
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Load-bearing brick exterior wall (House): Material €2,642.27, Labor €6,674.86, Disposal €682.87  ... €10,000.00
+  - Timber front entry door frame (House): Material €490.58, Labor €809.57, Disposal €199.85  ... €1,500.00
+  - External reinforced concrete stairs (House): Replacement item value  ... €8,000.00
+  - Perimeter concrete foundation slab (House): Material €1,862.61, Labor €4,996.73, Disposal €1,140.66  ... €8,000.00
+
+Subtotal: €27,500.00
+VAT 20%: €5,500.00
+Total: €33,000.00

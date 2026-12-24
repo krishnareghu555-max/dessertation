@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001879
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Solid oak parquet flooring (Flat): Repair: materials €1,432.41, labor €2,196.37, disposal €871.22  --> €4,500.00
+  * Interior gypsum drywall partition (Flat): Repair: materials €2,054.28, labor €2,643.81, disposal €251.91  --> €4,950.00
+  * Timber baseboard skirting (Flat): Replacement item value  --> €190.00
+  * Sub-floor plywood layer (Flat): Repair: materials €1,909.54, labor €3,637.13, disposal €1,653.33  --> €7,200.00
+
+Assessed total: €16,840.00
+VAT 20%: €3,368.00
+Total assessed: €20,208.00

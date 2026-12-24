@@ -1,0 +1,16 @@
+Invoice No. F260002592
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Charcoal-grey fabric three-seater sofa (Household contents): Material €2,575.31, Labor €891.41, Disposal €165.44  ... €3,632.16
+  - Hand-woven natural jute area rug (Household contents): Replacement item value  ... €350.00
+  - Solid walnut dining sideboard (Household contents): Material €1,401.40, Labor €299.88, Disposal €94.94  ... €1,796.22
+  - White cotton blackout curtains (Household contents): Material €276.67, Labor €42.66, Disposal €30.67  ... €350.00
+
+Subtotal: €6,128.38
+VAT 20%: €1,225.68
+Total: €7,354.06

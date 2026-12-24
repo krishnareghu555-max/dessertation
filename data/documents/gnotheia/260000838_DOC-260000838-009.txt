@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000838
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-02-02
+
+Damage assessment:
+  * Seamless aluminum rain gutter section (4-meter run) (House): Replacement item value  --> €6,960.00
+  * Painted softwood fascia board panel (House): Repair: materials €398.67, labor €742.74, disposal €163.59  --> €1,305.00
+  * Galvanized steel downpipe support bracket set (House): Replacement item value  --> €7,500.00
+  * Copper roof edge flashing strip (House): Repair: materials €2,504.39, labor €5,994.40, disposal €1,089.97  --> €9,588.76
+  * Load-bearing roof truss joint connector plate (House): Repair: materials €993.69, labor €2,625.74, disposal €1,000.35  --> €4,619.78
+
+Assessed total: €29,973.54
+VAT 20%: €5,994.71
+Total assessed: €35,968.25

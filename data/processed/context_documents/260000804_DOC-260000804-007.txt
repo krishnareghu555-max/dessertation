@@ -1,0 +1,17 @@
+Invoice No. F260000804
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Three-seater woven-fabric sofa (Household contents): Replacement item value  ... €3,906.14
+  - Thick wool pile area rug (Household contents): Material €246.97, Labor €70.08, Disposal €32.95  ... €350.00
+  - Hardcover fiction book collection (Household contents): Replacement item value  ... €142.24
+  - Cotton percale bed linen set (Household contents): Material €484.63, Labor €147.39, Disposal €102.49  ... €734.51
+  - Ceramic stoneware dinner service (Household contents): Replacement item value  ... €571.75
+
+Subtotal: €5,704.64
+VAT 20%: €1,140.93
+Total: €6,845.57

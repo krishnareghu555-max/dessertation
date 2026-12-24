@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-72
+- Policy ID: PZ-PBI-000000073
+- Claim ID: 260000872
+- Date of loss: 2026-08-13
+- Date reported: 2026-08-15
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through utility room drains
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through utility room drains
+- Contact address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+- Contact phone: SYN-Phone+884 75 000075
+- Contact IBAN: VLT00 0000 0000 0000 0000 76
+Damaged items
+- Utility Room Ceramic Tile Flooring (House / Backflow waste): REPAIR  Estimated cost: €6000
+- Gypsum Board Partition Wall Panel (House / Backflow waste): REPAIR  Estimated cost: €1300
+- Structural Plywood Subfloor Sheet (House / Backflow waste): REPLACEMENT  Estimated cost: €6000
+- Cast Iron Waste Pipe Connector (House / Backflow waste): REPAIR  Estimated cost: €250
+- Adjacent Hallway Laminate Flooring (House / Backflow waste): REPAIR  Estimated cost: €5500
+- Exterior Foundation Wall Base Sealant (House / Backflow waste): REPAIR  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+On Thursday, August 13, 2026, during the late afternoon, our area experienced severe summer thunderstorms accompanied by torrential rainfall. The intense precipitation quickly saturated the local drainage systems and the municipal sewer network, overwhelming the capacity of the external infrastructure. As a direct consequence of this external hydraulic overload, high-pressure sewage began to reverse flow into my property at 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country. The primary entry point was the floor drain located in the utility room, where I observed sewage backed up through utility room drains, rapidly contaminating the space. The sudden reversal of flow was violent, forcing the effluent upward with significant pressure that immediately impacted the building's interior and structural elements.
+The backflow caused significant damage to the building structure of the house. The utility room floor and lower wall sections became heavily saturated with sewage effluent, leading to deep staining and compromising the integrity of the building materials. The rising water also affected the underlying subfloor structure, causing visible warping and softening of the wood. Additionally, the turbulent reverse flow placed mechanical stress on the waste pipe connector. The contaminated water wicked past the utility room threshold, damaging the flooring in the adjacent hallway. Furthermore, the extreme hydrostatic pressure from the backing-up sewage compromised the waterproofing sealant at the exterior foundation base near the utility room slab. This event resulted in substantial structural and building damage to the house, extending beyond superficial contamination to affect core building components in the utility room, hallway, and exterior foundation perimeter.
+Upon discovering the backup, I immediately stopped using the affected drains to prevent further inflow. I took steps to contain the backed-up water and began the initial cleaning process. I also moved any undamaged personal belongings away from the affected areas to protect them from further contamination. I am submitting this claim to address the structural damage to the house caused by this backflow waste event.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

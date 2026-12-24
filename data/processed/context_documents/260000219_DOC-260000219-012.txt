@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000219
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Main Distribution Board Polycarbonate Enclosure (House): Replacement item value  --> €1,410.00
+  * Fixed Copper Cable Sheathing Segment (House): Repair: materials €2,197.39, labor €4,546.98, disposal €855.63  --> €7,600.00
+  * Wall-Mounted Ceramic Power Outlet Faceplate (House): Replacement item value  --> €108.00
+  * Ceiling-Rose l Junction Box Cover (House): Repair: materials €1,693.73, labor €4,776.99, disposal €2,229.28  --> €8,700.00
+  * Fixed Heating Control Unit Plastic Casing (House): Replacement item value  --> €7,840.00
+
+Assessed total: €25,658.00
+VAT 20%: €5,131.60
+Total assessed: €30,789.60

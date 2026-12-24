@@ -1,0 +1,17 @@
+Invoice No. F260002725
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Reinforced concrete ground floor slab (Outbuilding): Material €1,745.18, Labor €2,978.75, Disposal €276.07  ... €5,000.00
+  - Load-bearing clay brick external walls (Outbuilding): Material €1,461.96, Labor €2,226.51, Disposal €311.53  ... €4,000.00
+  - Pitched timber roof structure (Outbuilding): Material €2,540.47, Labor €4,416.38, Disposal €1,043.15  ... €8,000.00
+  - Steel-reinforced sectional garage door (Outbuilding): Replacement item value  ... €600.00
+  - Perimeter foundation retaining wall (Outbuilding): Material €1,328.81, Labor €2,157.82, Disposal €513.37  ... €4,000.00
+
+Subtotal: €21,600.00
+VAT 20%: €4,320.00
+Total: €25,920.00

@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Date: 2026-09-01
+Reference Code: NHMI-2026-0901-KRP02-088
+Event Timestamp: 2026-09-01, 19:30 – 20:15 Local Time
+DESIGNATED OBSERVATION ZONE:
+58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe convective weather system impacting the KRP-02 administrative region on the date specified. Atmospheric monitoring stations and regional radar networks recorded parameters exceeding standard operational thresholds, resulting in significant transient electrical disturbances and mechanical stress on regional infrastructure.
+METEOROLOGICAL MEASUREMENTS:
+Primary Data Source: Regional Weather Station SYN-WS-08-04 (Grid Reference: 44.2N, 18.1E)
+Secondary Verification: Mobile Doppler Radar Unit SYN-DR-02
+Recorded Parameters at Event Peak (19:45):
+- Atmospheric Precipitation: Intensity peaked at 42.6 mm/hour. Total accumulated rainfall within the one-hour window preceding the event reached 68.3 mm. Soil saturation levels reached critical capacity (Class 4), indicating immediate surface runoff potential.
+- Wind Velocity: Sustained winds averaged 48 km/h from the north-northwest. Peak gust velocity was recorded at 86 km/h at 19:44, exceeding the standard mechanical load tolerance for overhead transmission conductors in this sector.
+- Barometric Pressure: A rapid pressure gradient was observed, dropping 5.8 hPa within a 20-minute interval prior to the peak convective burst.
+- Electrical Discharge Activity: Automated lightning detection networks logged 18 strikes within a 1.5-kilometer radius of the designated zone. A primary high-energy discharge (estimated peak current >150 kA) was registered at 19:44:12, with epicenter coordinates aligning with regional power transmission corridors.
+HYDROLOGICAL AND INFRASTRUCTURE IMPACT ASSESSMENT:
+The rapid intensification of the convective cell generated a localized microburst and severe electrostatic discharge. Hydrological sensors indicate that the precipitation rate exceeded the infiltration capacity of the local terrain, causing temporary flash flooding in low-lying utility conduits. Concurrently, the combination of high-velocity wind shear and direct atmospheric electrical discharge induced a catastrophic voltage transient in the regional power distribution network.
+SEVERITY CLASSIFICATION:
+Event Classification: Severe Autumn Thunderstorm (Category 3 - High Impact)
+Official Determination: The recorded meteorological and hydrological parameters are scientifically consistent with conditions capable of inducing grid failure, mechanical line disruption, and secondary overvoltage surges in fixed residential electrical installations. The physical environment at the time of the event provided sufficient energy transfer to account for the reported infrastructure anomalies.
+AUTHORIZED SIGNATORY:
+Dr. V. K. SYN-Meteorologist
+Senior Analyst, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

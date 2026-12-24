@@ -1,0 +1,17 @@
+Invoice No. F260002720
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Beige woven poly-cotton outdoor seat cushions (Household contents): Material €160.52, Labor €47.84, Disposal €41.64  ... €250.00
+  - Dark-stained solid wood folding side table (Household contents): Material €1,103.95, Labor €457.85, Disposal €86.44  ... €1,648.24
+  - Natural rattan reclining sun lounger (Household contents): Replacement item value  ... €2,000.00
+  - Hand-painted ceramic decorative vase (Household contents): Material €1,494.09, Labor €565.51, Disposal €100.65  ... €2,160.25
+  - Thick wool pile area rug (Household contents): Material €232.09, Labor €99.43, Disposal €18.48  ... €350.00
+
+Subtotal: €6,408.49
+VAT 20%: €1,281.70
+Total: €7,690.19

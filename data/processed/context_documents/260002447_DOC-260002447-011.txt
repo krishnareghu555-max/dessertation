@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002447
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Cast iron rainwater guttering section (rear elevation) (House): Replacement item value  --> €6,880.00
+  * Rendered brickwork cladding panel (north gable end) (House): Repair: materials €523.51, labor €753.51, disposal €122.98  --> €1,400.00
+  * Softwood soffit boarding strip (under-eaves) (House): Repair: materials €2,413.27, labor €4,311.16, disposal €1,195.57  --> €7,920.00
+  * Steel-reinforced timber window frame assembly (ground floor study) (House): Repair: materials €622.16, labor €1,090.59, disposal €187.25  --> €1,900.00
+  * Clay tile roofing ridge cap (impact zone vicinity) (House): Repair: materials €2,530.94, labor €3,927.60, disposal €741.46  --> €7,200.00
+
+Assessed total: €25,300.00
+VAT 20%: €5,060.00
+Total assessed: €30,360.00

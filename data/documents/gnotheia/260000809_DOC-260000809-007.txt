@@ -1,0 +1,17 @@
+Invoice No. F260000809
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Samsung QN90B Neo QLED 55-inch Television (Electronic devices): Replacement item value  ... €1,669.24
+  - Apple MacBook Pro 14-inch M2 Pro Laptop (Electronic devices): Replacement item value  ... €2,289.18
+  - Sony PlayStation 5 Slim Gaming Console (Electronic devices): Material €513.82, Labor €124.70, Disposal €28.77  ... €667.29
+  - ASUS ROG Rapture GT-AX11Pro Wireless Router (Electronic devices): Replacement item value  ... €569.56
+  - Amazon Echo Show 15 Smart Display (Electronic devices): Replacement item value  ... €1,960.10
+
+Subtotal: €7,155.37
+VAT 20%: €1,431.07
+Total: €8,586.44

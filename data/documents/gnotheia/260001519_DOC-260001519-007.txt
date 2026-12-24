@@ -1,0 +1,16 @@
+Invoice No. F260001519
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - High-back upholstered fabric armchair (Household contents): Replacement item value  ... €1,896.13
+  - Solid oak rectangular coffee table (Household contents): Replacement item value  ... €2,936.95
+  - Thick-woven wool hallway runner (Household contents): Replacement item value  ... €1,872.17
+  - Free-standing pine bookshelf unit (Household contents): Material €973.69, Labor €310.78, Disposal €159.32  ... €1,443.79
+
+Subtotal: €8,149.04
+VAT 20%: €1,629.81
+Total: €9,778.85

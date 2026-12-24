@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL ATMOSPHERIC EVENT REPORT
+Report Reference: NHMI-2026-0704-ATM-04-KRP14
+Date of Issue: 2026-07-04
+SUBJECT: Technical Assessment of Convective Precipitation Event and Associated Hydrological Ingress
+LOCATION: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+EVENT DATE/TIME: 2026-07-04, 14:30–17:45 Local Standard Time
+1. EXECUTIVE METEOROLOGICAL SUMMARY
+On 2026-07-04, the subject property was impacted by a severe localized convective storm system. The event is characterized by rapid atmospheric instability, high convective available potential energy (CAPE), and sustained torrential precipitation. Hydrological analysis confirms that the extreme rainfall intensity exceeded the drainage capacity of the exterior building envelope, resulting in direct atmospheric water ingress into the interior environment. This report provides the official instrumental data and technical correlation between the external meteorological event and the observed physical alterations to the property’s interior contents.
+2. SYNOPTIC CONDITIONS AND STORM STRUCTURE
+Atmospheric monitoring indicates the development of a mature mesoscale convective complex (MCC) over the KRP-14 region. Prior to the event, surface temperatures reached 29°C with a dew point of 22°C, creating a highly saturated lower atmosphere. Rapid upper-level divergence triggered strong vertical updrafts, resulting in the formation of deep cumulonimbus clouds. The storm cell exhibited classic severe thunderstorm characteristics, including intense microbursts, high liquid water content, and a prolonged heavy rainfall phase. Barometric pressure fell rapidly from 1008 hPa to 994 hPa within a two-hour window, indicating a strong low-pressure center directly over the locality.
+3. LOCALIZED INSTRUMENTAL MEASUREMENTS
+Data recorded at the nearest official monitoring station, SYN-STN-04-KRP14 (coordinates: 48.15N, 17.42E), provides the following verified parameters for the event window:
+- Cumulative Precipitation: 52.4 mm over 150 minutes
+- Peak Precipitation Intensity: 41.2 mm/hour (recorded at 15:45)
+- Maximum 1-Minute Accumulation: 3.8 mm
+- Maximum Wind Gust: 92 km/h (direction: Northwest)
+- Average Relative Humidity: 97% (interior/exterior equilibrium reached)
+- Surface Pressure: 994 hPa (minimum)
+- Ambient Temperature: 24°C (post-storm cooling)
+These measurements classify the event as a Level 3 Severe Convective Precipitation Incident according to NHMI severity standards. The precipitation rate significantly exceeded the standard design drainage thresholds for historic masonry structures.
+4. HYDROLOGICAL TRANSPORT AND STRUCTURAL INTERACTION
+The hydrological assessment confirms that the damage mechanism is directly attributable to external atmospheric precipitation. The torrential rainfall saturated the exterior masonry of the listed building. Due to the absence of a functional damp-proof course, the hydrostatic pressure gradient between the saturated exterior wall and the drier interior environment forced lateral water migration.
+Capillary action and hydrostatic pressure drove liquid water through the porous stone and brick matrix. The wetting front advanced inward until it breached the interior surface, resulting in direct water contact with adjacent materials. Concurrently, the high exterior humidity disrupted the interior vapor pressure balance, causing widespread condensation on cooler interior surfaces. This combination of liquid infiltration and condensation created a saturated microenvironment within the affected rooms.
+5. CORRELATION WITH MATERIAL DEGRADATION
+The physical condition of the household contents is consistent with the documented atmospheric precipitation event. The hydrological ingress pattern correlates directly with the placement of items against the compromised exterior walls. Observed physical effects include:
+- Hygroscopic materials (books, paper effects, textiles): Exhibited structural warping, fiber saturation, and mold initiation due to prolonged exposure to liquid water and high humidity.
+- Wooden furnishings and structural elements: Showed signs of water absorption, swelling, and surface saturation.
+- Soft furnishings and linens: Displayed moisture retention, staining, and secondary biological growth consistent with rain penetration.
+- Personal garments and stored items: Affected by direct water contact and condensation saturation.
+No evidence of subsurface groundwater rise, riverine flooding, or internal plumbing failure was detected. The moisture source is exclusively external atmospheric precipitation.
+6. OFFICIAL CLASSIFICATION AND CONCLUSION
+Based on the instrumental data and hydrological analysis, this event is officially classified as an Atmospheric Precipitation Incident. The causal chain is established as follows: severe convective rainfall → exterior masonry saturation → hydrostatic pressure-driven ingress through wall defect → direct moisture contact with interior contents.
+This report serves as the definitive technical record of the meteorological and hydrological conditions responsible for the observed physical damage at 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country on 2026-07-04. The data confirms that the loss mechanism is consistent with direct atmospheric precipitation ingress.
+Authorized Signature:
+Dr. E. V. SYN
+Senior Hydrologist
+National Hydrometeorological Institute (NHMI)

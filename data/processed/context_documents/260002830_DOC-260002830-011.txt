@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002830
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-03-06
+
+Damage assessment:
+  * Tempered Glass Skylight Unit (House): Replacement item value  --> €7,500.00
+  * Wooden Roof Truss Beam (House): Repair: materials €5,168.32, labor €12,010.95, disposal €1,820.73  --> €19,000.00
+  * Plasterboard Ceiling Panel (House): Repair: materials €399.53, labor €838.08, disposal €162.39  --> €1,400.00
+  * Roof Sheathing Plywood (House): Repair: materials €3,503.44, labor €10,035.56, disposal €5,961.00  --> €19,500.00
+
+Assessed total: €47,400.00
+VAT 20%: €9,480.00
+Total assessed: €56,880.00

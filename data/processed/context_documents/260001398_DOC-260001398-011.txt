@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001398
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-02-13
+
+Damage assessment:
+  * Red clay pantile roofing units (House): Repair: materials €1,904.01, labor €4,096.24, disposal €799.75  --> €6,800.00
+  * Painted softwood fascia boards (House): Repair: materials €1,884.97, labor €4,584.49, disposal €1,050.54  --> €7,520.00
+  * Rendered external brickwork base (House): Repair: materials €2,599.73, labor €3,375.42, disposal €824.85  --> €6,800.00
+  * Engineered hardwood flooring planks (House): Repair: materials €1,873.73, labor €4,581.60, disposal €1,464.67  --> €7,920.00
+  * Timber door frame casing (House): Repair: materials €328.10, labor €893.69, disposal €248.21  --> €1,470.00
+
+Assessed total: €30,510.00
+VAT 20%: €6,102.00
+Total assessed: €36,612.00

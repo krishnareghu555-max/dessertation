@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002886
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * Primary Electrical Distribution Board (House): Replacement item value  --> €1,395.00
+  * Fixed Copper Supply Cable Run (House): Repair: materials €2,137.71, labor €4,524.90, disposal €837.39  --> €7,500.00
+  * Built-in Wall Socket Assemblies (House): Repair: materials €27.32, labor €44.80, disposal €17.88  --> €90.00
+  * External Power Entry Conduit (House): Repair: materials €1,610.54, labor €4,397.20, disposal €1,032.26  --> €7,040.00
+
+Assessed total: €16,025.00
+VAT 20%: €3,205.00
+Total assessed: €19,230.00

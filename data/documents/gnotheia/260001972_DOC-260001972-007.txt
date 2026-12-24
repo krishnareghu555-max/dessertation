@@ -1,0 +1,17 @@
+Invoice No. F260001972
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €2,377.17, Labor €865.88, Disposal €403.17  ... €3,646.22
+  - Solid wood dining table (Household contents): Material €1,276.56, Labor €223.60, Disposal €91.33  ... €1,591.49
+  - Large wool area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton blackout curtains (Household contents): Material €209.58, Labor €37.24, Disposal €14.47  ... €261.29
+  - Wooden chest of drawers (Household contents): Material €1,262.44, Labor €214.01, Disposal €312.03  ... €1,788.48
+
+Subtotal: €7,637.48
+VAT 20%: €1,527.50
+Total: €9,164.98

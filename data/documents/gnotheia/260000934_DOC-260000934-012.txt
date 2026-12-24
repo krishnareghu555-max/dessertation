@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000934
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Brick Masonry Section of Kitchen Rear Facade (House): Repair: materials €6,592.22, labor €9,045.39, disposal €3,762.39  --> €19,400.00
+  * Ceramic Tile Flooring System (House): Replacement item value  --> €7,500.00
+  * Aluminum Alloy Framed Sliding Door Unit (House): Replacement item value  --> €1,400.00
+  * Drywall Partition Wall Segment (House): Repair: materials €2,592.77, labor €4,273.17, disposal €1,734.06  --> €8,600.00
+  * Suspension Ceiling Framework (House): Replacement item value  --> €8,700.00
+
+Assessed total: €45,600.00
+VAT 20%: €9,120.00
+Total assessed: €54,720.00

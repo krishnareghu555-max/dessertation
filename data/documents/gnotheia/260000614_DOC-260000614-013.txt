@@ -1,0 +1,14 @@
+Damage Calculation No. KS260000614
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,245.83, labor €325.81, disposal €381.49  --> €1,953.13
+  * Sony PlayStation 5 CFI-1215B (Electronic devices): Repair: materials €514.98, labor €107.57, disposal €23.71  --> €646.26
+
+Assessed total: €2,599.39
+VAT 20%: €519.88
+Total assessed: €3,119.27

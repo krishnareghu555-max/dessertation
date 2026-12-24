@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-83
+- Policy ID: PZ-PHI-000000084
+- Claim ID: 260001683
+- Date of loss: 2026-07-06
+- Date reported: 2026-07-13
+- Risk: Extended warranty
+- Cause of loss: Heating system circulation pump failure after warranty expired
+- Loss summary: Damage to Household contents
+- Damage description: Heating system circulation pump failure after warranty expired
+- Contact address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+- Contact phone: SYN-Phone+884 86 000086
+- Contact IBAN: VLT00 0000 0000 0000 0000 87
+Damaged items
+- Three-seater beige fabric sofa (Household contents / Extended warranty): REPAIR  Estimated cost: €4000
+- Solid oak rectangular dining table (Household contents / Extended warranty): REPAIR  Estimated cost: €2000
+- Hand-woven jute area rug (Household contents / Extended warranty): REPLACEMENT  Estimated cost: €192
+- Cotton blackout window drapes (Household contents / Extended warranty): REPAIR  Estimated cost: €622
+- Ceramic decorative storage chest (Household contents / Extended warranty): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional repair assessment; Kept the failed appliance available for inspection
+Claimant narrative
+On July 6, 2026, our heating system circulation pump failed after its warranty expired, releasing water that damaged several household items. The living room sofa and guest room ceramic chest were heavily damaged, the dining table was moderately warped, the hallway jute rug was destroyed, and the master bedroom drapes were stained. We immediately arranged a professional assessment and retained the failed pump for inspection.
+Declarations:
+- Damaged household contents are owned by the policyholder or permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, change of property use, or long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- Inspection is allowed; damaged items are preserved for assessment.

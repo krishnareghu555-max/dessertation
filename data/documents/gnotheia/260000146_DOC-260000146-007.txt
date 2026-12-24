@@ -1,0 +1,17 @@
+Invoice No. F260000146
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Replacement item value  ... €3,646.22
+  - Solid oak dining table with six chairs (Household contents): Material €2,132.60, Labor €500.00, Disposal €259.07  ... €2,891.67
+  - Heavy velvet bedroom curtains (Household contents): Replacement item value  ... €350.00
+  - Dark wood hallway sideboard (Household contents): Material €1,095.79, Labor €408.49, Disposal €198.20  ... €1,702.48
+  - Brown leather recliner armchair (Household contents): Replacement item value  ... €1,996.35
+
+Subtotal: €10,586.72
+VAT 20%: €2,117.34
+Total: €12,704.06

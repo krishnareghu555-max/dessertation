@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000262
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * External Rendered Plaster Finish (Flat): Repair: materials €1,278.96, labor €2,695.15, disposal €525.89  --> €4,500.00
+  * Mineral Wool Insulation Board (Flat): Repair: materials €728.30, labor €978.70, disposal €213.00  --> €1,920.00
+  * Load-Bearing Brick Substrate (Flat): Repair: materials €654.13, labor €1,299.18, disposal €330.64  --> €2,283.95
+  * External Window Frame Sealant (Flat): Repair: materials €248.52, labor €645.37, disposal €206.11  --> €1,100.00
+  * Balcony Railing Mounting Brackets (Flat): Repair: materials €1,181.73, labor €1,926.51, disposal €530.40  --> €3,638.64
+
+Assessed total: €13,442.59
+VAT 20%: €2,688.52
+Total assessed: €16,131.11

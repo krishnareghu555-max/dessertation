@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-19-SYN04
+DATE OF ISSUANCE: 2026-07-19
+SECTION I: EVENT IDENTIFICATION AND LOCATION
+EVENT TYPE: Severe Localized Convective Thunderstorm
+DATE OF OCCURRENCE: 2026-07-19
+TIME WINDOW: 14:00 – 18:30 Local Time
+SUBJECT LOCATION: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-MET-04-19
+STATION PROXIMITY: < 500 meters from subject coordinates
+SECTION II: METEOROLOGICAL OBSERVATIONS
+Automated recording systems within the SYN-City-04 sector detected a rapid intensification of convective activity during the late afternoon hours. The following parameters were recorded by Station SYN-MET-04-19 during the peak impact window (15:00 – 16:30):
+1. PRECIPITATION DATA: - Total Accumulated Rainfall: 68.4 mm - Peak Intensity Rate: 42.1 mm/hour (Recorded at 15:12) - Precipitation Efficiency: High; dominated by heavy convective rain bands. - Duration of Excessive Rainfall (>20mm/h): 54 minutes.
+2. WIND PARAMETERS: - Sustained Wind Speed: 55 km/h - Maximum Gust Velocity: 98 km/h - Wind Direction: Predominantly North-Northwest (NNW), with transient shear shifts. - Gust Frequency: High; 14 gust events exceeding 70 km/h recorded during the event window.
+3. ATMOSPHERIC CONDITIONS: - Barometric Pressure: Rapid fall of 6.2 hPa over 45 minutes, indicative of strong low-pressure convection. - Lightning Activity: 142 cloud-to-ground and intra-cloud strikes detected within a 5km radius. - Temperature: Surface temperature dropped 7°C during the downdraft phase.
+SECTION III: HYDROLOGICAL AND IMPACT ANALYSIS
+The observed meteorological profile corresponds to a Class III Severe Convective Event. The recorded precipitation rates significantly exceed the standard urban drainage design thresholds for the SYN-City-04 region. The hydrological data confirms that the primary environmental stressor during this period was intense atmospheric precipitation.
+Wind vector analysis indicates a sustained pressure gradient directed toward the subject property coordinates. The combination of high-intensity vertical rainfall and strong directional wind gusts creates a high-risk environment for water ingress into residential structures. The meteorological conditions recorded are consistent with mechanisms that force precipitation against exterior building envelopes, potentially overwhelming standard weather-resistant barriers.
+The event is classified strictly as a localized atmospheric precipitation event. No evidence of widespread riverine flooding, groundwater rise, or storm surge was detected in the immediate vicinity. The loss mechanism is attributable solely to the interaction of the recorded convective storm parameters with the subject location.
+SECTION IV: OFFICIAL CLASSIFICATION
+SEVERITY CLASSIFICATION: SEVERE (CONVECTIVE)
+CAUSE CATEGORY: ATMOSPHERIC PRECIPITATION
+REPORT STATUS: VERIFIED
+AUTHORIZED BY:
+Department of Meteorology and Climatology
+National Hydrometeorological Institute (NHMI)

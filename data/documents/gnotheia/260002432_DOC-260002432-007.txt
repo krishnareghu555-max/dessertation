@@ -1,0 +1,19 @@
+Invoice No. F260002432
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Ceramic mosaic tiled bathroom floor surface (Flat): Material €3,008.81, Labor €4,485.76, Disposal €505.43  ... €8,000.00
+  - Treated plywood bathroom subfloor substrate (Flat): Replacement item value  ... €5,000.00
+  - PVC shower waste trap and drainage fitting assembly (Flat): Replacement item value  ... €1,200.00
+  - Moisture-resistant gypsum board bathroom ceiling panel (Flat): Material €438.30, Labor €763.85, Disposal €297.85  ... €1,500.00
+  - Painted MDF bathroom skirting board run (Flat): Material €48.28, Labor €106.50, Disposal €45.22  ... €200.00
+  - Enamel-finished cast iron bathtub surround (Flat): Material €323.41, Labor €697.00, Disposal €179.59  ... €1,200.00
+  - Chromium-plated brass shower mixing  body (Flat): Material €380.87, Labor €599.71, Disposal €219.42  ... €1,200.00
+
+Subtotal: €18,300.00
+VAT 20%: €3,660.00
+Total: €21,960.00

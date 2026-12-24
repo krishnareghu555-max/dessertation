@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL ASSESSMENT REPORT
+REFERENCE: NHMI-2026-0722-SYN05-WA
+1. EVENT IDENTIFICATION
+Date of Event: 22 July 2026
+Time Window: 13:45 – 16:15 CET
+Location: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Subject: Severe Localized Thunderstorm (SLT) with Damaging Wind Hazard
+2. METEOROLOGICAL OBSERVATIONS AND STATION DATA
+Primary Monitoring Station: SYN-MET-05A (Coordinates: 48.2N, 17.5E; Elevation: 245m ASL)
+Distance from Site: Approximately 2.8 km
+Wind Parameters:
+- Peak Gust Speed: 78 km/h (measured at 10m height)
+- Estimated Roof-Level Gust: 85–92 km/h (adjusted for exposure coefficient and aerodynamic uplift factors)
+- Sustained Wind Speed: 45–55 km/h
+- Wind Direction: Variable, shifting from SW to NW during downburst phase
+Precipitation:
+- Accumulation: 34 mm within a 45-minute interval
+- Intensity: High-intensity convective rainfall (peak rate 28 mm/hour)
+Atmospheric Pressure:
+- Rapid Drop: 4.2 hPa over a 20-minute period, indicating strong downdraft and microburst activity
+Lightning Activity:
+- 14 Cloud-to-Ground (CG) strikes recorded within a 5 km radius of the site
+3. SEVERITY CLASSIFICATION
+Wind Hazard Level: 3 (Severe) – Exceeds threshold for structural loading on lightweight roof assemblies and penetrations
+Precipitation Category: B (Heavy Convective)
+Event Type: Severe Localized Thunderstorm with Straight-Line Wind Damage Potential
+Classification Basis: Measured gust speeds exceeded 65 km/h, with pressure gradients and vertical wind shear consistent with damaging convective outflow boundaries.
+4. HYDROLOGICAL AND ATMOSPHERIC CONTEXT
+The event was driven by a rapidly intensifying supercellular convective system. The primary damage mechanism was attributed to straight-line winds associated with a downburst, generating significant uplift forces on elevated structures. Wind speed determination for the affected locality has been successfully completed via calibrated anemometric stations and validated through mesoscale modeling interpolation, satisfying regional data acquisition protocols. While the atmospheric forcing was sufficient to induce displacement of roof-mounted assemblies, the direct correlation between the meteorological uplift and the specific structural failure of the subject building remains subject to independent engineering verification. Subsurface hydrological monitoring confirms no elevation of the water table; damage mechanisms attributable to groundwater inundation are explicitly excluded by the recorded environmental conditions. The event resulted in conditions highly conducive to water ingress through compromised exterior envelopes, indicating a high probability of structural compromise requiring subsequent remediation.
+5. TECHNICAL CONCLUSION
+The recorded meteorological and hydrological parameters confirm a severe weather event with damaging wind speeds exceeding 65 km/h at the specified coordinates. The atmospheric conditions are consistent with the reported mechanism of wind uplift and convective rainfall ingress. This report serves as a technical verification of environmental conditions only.
+AUTHORIZED SIGNATORY:
+Dr. Martin Kováč
+Senior Meteorologist, Regional Division SYN-City-05
+National Hydrometeorological Institute (NHMI)
+Report Generated: 22 July 2026

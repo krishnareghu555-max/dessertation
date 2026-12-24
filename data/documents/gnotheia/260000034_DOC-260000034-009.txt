@@ -1,0 +1,56 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL TECHNICAL ASSESSMENT REPORT
+REFERENCE: NHMI-2026-0718-WX-0042
+DATE OF ISSUE: 2026-07-18
+SUBJECT: Official Meteorological and Hydrological Event Assessment
+LOCATION: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+EVENT DATE: 2026-07-18
+EVENT WINDOW: Late Afternoon (14:00 – 19:00 Local Time)
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical record of atmospheric and hydrological conditions as monitored by the National Hydrometeorological Institute (NHMI) for the specified geographic coordinates. The assessment is derived from calibrated instrumentation data from the nearest primary reference station and validated against regional synoptic modeling. The recorded parameters confirm the occurrence of a severe convective weather system characterized by high-velocity wind gusts, intense localized precipitation, and significant barometric instability during the stated event window.
+2. REFERENCE STATION AND METHODOLOGY
+Primary Data Source: Station ID MET-SYN-07-001
+Geographic Proximity: 2.4 kilometers from subject coordinates.
+Instrumentation: Class-1 anemometer (cup-type, 10m elevation), tipping-bucket rain gauge (0.2mm resolution), barometric pressure sensor, lightning detection array.
+Calibration Status: Certified within 48 hours prior to event.
+Data Processing: Raw telemetry was filtered for statistical outliers and cross-referenced with the National Synoptic Grid Model (NSGM) to confirm spatial consistency and rule out localized instrument error.
+3. METEOROLOGICAL OBSERVATIONS
+A. Wind Dynamics
+During the peak intensity phase (16:15 – 16:45 Local Time), the following wind parameters were recorded at the reference station:
+- Sustained Wind Speed: 38 km/h (10.6 m/s).
+- Peak Gust Velocity: 78 km/h (21.7 m/s).
+- Wind Direction: South-Southwest (175°).
+- Turbulence Index: High (gust factor exceeding 1.8).
+The recorded peak gust velocity significantly exceeds the baseline threshold for severe wind hazard classification. The directional vector indicates a direct impingement trajectory relative to the subject property’s southern and western exposures.
+B. Precipitation and Convective Activity
+- Peak Hourly Accumulation: 42.0 mm.
+- Total Event Accumulation: 58.4 mm.
+- Rainfall Intensity Classification: Extreme (Category 4).
+- Lightning Activity: 14 confirmed strikes within a 5-kilometer radius; peak electrical discharge density recorded at 16:22 Local Time.
+- Visibility: Reduced to less than 200 meters during the peak convective cell passage.
+C. Atmospheric Pressure and Thermodynamics
+- Barometric Pressure Drop: 4.2 hPa over a 45-minute interval.
+- Ambient Temperature: 24°C pre-event, dropping rapidly to 19°C post-event.
+- Relative Humidity: Spiked to 96% during peak precipitation.
+The rapid pressure decline and temperature drop are consistent with the dynamics of a mature severe thunderstorm exhibiting microburst characteristics.
+4. HYDROLOGICAL PARAMETERS
+Surface runoff modeling based on the recorded precipitation intensity indicates a high potential for localized saturation. The intensity of 42 mm/hour exceeds the maximum infiltration capacity of typical urbanized soil profiles in the region. While the primary energy transfer vectors were atmospheric, the hydrological data confirms conditions where temporary surface ponding and elevated subsurface moisture pressure were theoretically probable.
+5. SEVERITY CLASSIFICATION AND HAZARD SCALING
+Based on the National Synoptic Hazard Scale (NSHS), the event is classified as follows:
+- Wind Hazard: Category B (Severe Gusts) — Peak velocities exceed 70 km/h.
+- Precipitation Hazard: Level 3 (Intense Convective) — Hourly accumulation exceeds 40 mm.
+- Overall Event Classification: Severe Summer Thunderstorm with High-Impact Wind and Debris Transport Potential.
+6. THEORETICAL IMPACT POTENTIAL ANALYSIS
+This section outlines the physical potential of the recorded meteorological parameters to interact with built environments.
+The measured peak gust velocity of 78 km/h generates dynamic pressure loads exceeding 245 Pascals. This threshold is recognized in structural engineering standards as the point where non-reinforced glazing, lightweight exterior cladding, and unsecured roofing components become susceptible to failure under direct wind load or projectile impact.
+The combination of high-velocity wind shear and intense convective rainfall creates an environment conducive to the acceleration of loose debris to kinetic energies capable of compromising building envelopes.
+The directional wind vector (175°) aligns with the property’s southern exposure, indicating that any structural interaction would have originated from this azimuth.
+The recorded parameters confirm the presence of a severe weather event with sufficient physical magnitude to theoretically cause damage consistent with high-velocity wind-driven debris impact and hydrostatic stress on exterior building components.
+7. CERTIFICATION
+This report reflects the official recorded data of the National Hydrometeorological Institute. It is intended for technical reference regarding the atmospheric and hydrological conditions present at the specified time and location.
+AUTHORIZED SIGNATURE:
+Dr. J. Kovač, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-07, KRP-55 01, SYN-Country
+Contact: SYN-Phone+884 550 0100
+Institutional Bank: SYN-Bank-1 | IBAN: VLT00 0000 0000 0000 0000 00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001045
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,232.47, labor €433.08, disposal €188.18  --> €1,853.73
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED TV (Electronic devices): Repair: materials €1,469.51, labor €159.02, disposal €39.26  --> €1,667.79
+  * Sony PlayStation 5 Console (Electronic devices): Replacement item value  --> €742.52
+  * Apple Watch Series 9 (Electronic devices): Repair: materials €538.08, labor €188.66, disposal €95.73  --> €822.47
+  * JBL Flip 6 Portable Bluetooth Speaker (Electronic devices): Repair: materials €155.89, labor €33.34, disposal €19.35  --> €208.58
+
+Assessed total: €7,049.95
+VAT 20%: €1,409.99
+Total assessed: €8,459.94

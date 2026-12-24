@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001027
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Built-in oak kitchen cabinet carcass (Flat): Repair: materials €3,712.71, labor €8,642.78, disposal €2,144.51  --> €14,500.00
+  * Plasterboard internal partition wall (Flat): Repair: materials €1,730.67, labor €3,508.43, disposal €260.90  --> €5,500.00
+  * Ceramic floor tiling assembly (Flat): Repair: materials €2,209.12, labor €3,435.28, disposal €1,235.60  --> €6,880.00
+  * Wooden entrance door frame (Flat): Repair: materials €252.03, labor €403.97, disposal €72.00  --> €728.00
+  * Bathroom ceramic washbasin pedestal (Flat): Repair: materials €185.70, labor €309.37, disposal €38.93  --> €534.00
+
+Assessed total: €28,142.00
+VAT 20%: €5,628.40
+Total assessed: €33,770.40

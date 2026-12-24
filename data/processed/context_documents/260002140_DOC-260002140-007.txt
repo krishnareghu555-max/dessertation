@@ -1,0 +1,18 @@
+Invoice No. F260002140
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-03-13
+Due Date: 2026-03-27
+
+Items:
+  - Porch roof timber framing system (House): Replacement item value  ... €20,000.00
+  - Composite front entrance door frame (House): Material €371.57, Labor €897.80, Disposal €230.63  ... €1,500.00
+  - Exterior brick facade cladding (House): Material €2,136.59, Labor €5,791.80, Disposal €2,071.61  ... €10,000.00
+  - Pressure-treated porch floor joists (House): Material €3,601.32, Labor €7,204.75, Disposal €1,193.93  ... €12,000.00
+  - Aluminum rain gutter run (House): Replacement item value  ... €8,000.00
+  - Interior entryway ceiling drywall (House): Material €2,283.48, Labor €6,278.80, Disposal €1,437.72  ... €10,000.00
+
+Subtotal: €61,500.00
+VAT 20%: €12,300.00
+Total: €73,800.00

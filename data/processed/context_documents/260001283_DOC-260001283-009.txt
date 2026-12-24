@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0729-LT-06-01
+DATE OF ISSUE: 2026-07-29
+REPORTING AUTHORITY: Division of Severe Convective Weather & Atmospheric Electricity
+I. EVENT IDENTIFICATION
+LOCATION OF RECORD: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+EVENT DATE/TIME: 2026-07-29, 16:15–18:45 Local Time (UTC+2)
+PRIMARY PHENOMENON: Severe Summer Thunderstorm with High-Frequency Cloud-to-Ground Lightning Activity
+II. METEOROLOGICAL STATION DATA
+PRIMARY REFERENCE STATION: STN-SYN06-A (SYN-City-06 Central Monitoring Hub)
+COORDINATES: 48.12° N, 17.45° E (Approximate Grid Reference for Reporting Sector)
+RECORDED PARAMETERS (PEAK VALUES DURING EVENT WINDOW):
+- ATMOSPHERIC PRESSURE: Rapid barometric depression observed; minimum recorded at 1002 hPa (drop of 16 hPa within 90 minutes).
+- PRECIPITATION INTENSITY: Maximum hourly rainfall rate of 38.4 mm; cumulative total for event duration: 52.1 mm.
+- WIND VELOCITY: Sustained winds averaging 42 km/h; maximum instantaneous gust recorded at 98.5 km/h at 17:22.
+- TEMPERATURE: Pre-storm surface temperature 29.4°C; rapid cooling to 18.2°C during peak convective phase.
+- LIGHTNING ACTIVITY (NLDN-SYN NETWORK): - Total Discharges (Radius 5 km): 187 - Cloud-to-Ground (CG) Strikes: 142 - Peak Positive CG Strike Current Density: >120 kA (recorded 3 events within 200m radius of reference location). - Intra-Cloud (IC) Activity: High frequency, indicating intense vertical charge separation.
+III. ATMOSPHERIC & ELECTRICAL ANALYSIS
+Synoptic analysis confirms the development of a localized supercell thunderstorm structure driven by high convective available potential energy (CAPE > 2,400 J/kg) and strong low-level moisture advection from the southern sector. The thermodynamic profile exhibited a steep lapse rate, facilitating rapid updraft velocities exceeding 25 m/s.
+The National Lightning Detection Network (NLDN-SYN) verified a concentrated cluster of high-energy cloud-to-ground discharges directly impacting the reporting grid sector between 16:45 and 17:35. The recorded current densities and strike frequencies are consistent with the generation of extreme transient electromagnetic fields. These atmospheric electrical conditions are scientifically capable of inducing severe voltage surges in external power distribution networks and hardwired infrastructure through both direct coupling and induced electromagnetic fields.
+IV. SEVERITY CLASSIFICATION
+OFFICIAL CLASSIFICATION: SEVERE THUNDERSTORM WARNING – LEVEL 3 (HIGH IMPACT)
+ELECTRICAL RISK PROFILE: EXTREME
+METEOROLOGICAL CERTIFICATION: Confirmed occurrence of severe convective storm with hazardous lightning parameters at the specified coordinates and time.
+AUTHORIZED SIGNATURE:
+Dr. M. Kováčik
+Senior Meteorologist, Severe Weather Division
+National Hydrometeorological Institute (NHMI), SYN-Country

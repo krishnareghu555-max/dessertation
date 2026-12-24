@@ -1,0 +1,17 @@
+Invoice No. F260001718
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Solid Oak Dining Table with Carved Legs (Household contents): Material €2,012.30, Labor €356.85, Disposal €453.31  ... €2,822.46
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Cotton Linen Bedding Set (Household contents): Replacement item value  ... €760.19
+  - Ceramic Decorative Vase Collection (Household contents): Material €1,700.11, Labor €428.32, Disposal €267.38  ... €2,395.81
+  - Wooden Bookshelf with Turned Posts (Household contents): Material €913.20, Labor €219.84, Disposal €246.95  ... €1,379.99
+
+Subtotal: €7,708.45
+VAT 20%: €1,541.69
+Total: €9,250.14

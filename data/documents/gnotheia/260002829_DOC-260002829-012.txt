@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002829
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED TV (Electronic devices): Replacement item value  --> €1,667.79
+  * Sony PlayStation 5 gaming console (Electronic devices): Replacement item value  --> €707.67
+  * Apple MacBook Air M2 notebook computer (Electronic devices): Replacement item value  --> €2,147.74
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Repair: materials €552.14, labor €44.02, disposal €19.69  --> €615.85
+  * Front-load washing hine (Household contents): Repair: materials €1,556.63, labor €329.96, disposal €52.79  --> €1,939.38
+
+Assessed total: €8,833.29
+VAT 20%: €1,766.66
+Total assessed: €10,599.95

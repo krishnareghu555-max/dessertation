@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002858
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Clay Pantile Roof Units (House): Replacement item value  --> €19,500.00
+  * Synthetic Roof Underlayment (House): Replacement item value  --> €19,500.00
+  * Softwood Fascia Board (House): Repair: materials €1,997.95, labor €4,691.54, disposal €810.51  --> €7,500.00
+  * Structural Spruce Rafters (House): Repair: materials €1,676.75, labor €4,300.69, disposal €273.67  --> €6,251.11
+  * Cast Iron Rainwater Downpipe (House): Repair: materials €2,209.16, labor €3,767.97, disposal €1,062.87  --> €7,040.00
+
+Assessed total: €59,791.11
+VAT 20%: €11,958.22
+Total assessed: €71,749.33

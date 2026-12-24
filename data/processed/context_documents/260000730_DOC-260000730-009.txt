@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-30
+- Policy ID: PZ-PBI-000000031
+- Claim ID: 260000730
+- Date of loss: 2026-08-10
+- Date reported: 2026-08-17
+- Risk: Vandalism
+- Cause of loss: KNX smart home system cyber vandalism — BCU key lockout by unauthorized key
+- Loss summary: Damage to House
+- Damage description: KNX smart home system cyber vandalism — BCU key lockout by unauthorized key
+- Contact address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+- Contact phone: SYN-Phone+884 33 000033
+- Contact IBAN: VLT00 0000 0000 0000 0000 34
+Damaged items
+- Solid Oak Rear Entry Door (House / Vandalism): REPAIR  Estimated cost: €1300
+- Double-Glazed Kitchen Window Unit (House / Vandalism): REPLACEMENT  Estimated cost: €1600
+- Painted Plasterboard Hallway Wall Section (House / Vandalism): REPLACEMENT  Estimated cost: €7000
+- Aluminum-Framed Sliding Patio Door Glass Panel (House / Vandalism): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: back door
+- Mitigation: Cleaned up the damaged area where possible; Secured the damaged surfaces against weather; Reported the vandalism to the police
+Claimant narrative
+On 2026-08-10 at 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country, I experienced a KNX smart home system cyber vandalism incident involving a BCU key lockout by an unauthorized key. This allowed forced entry via the back door, resulting in a smashed solid oak rear entry door, broken double-glazed kitchen window unit, spray-painted painted plasterboard hallway wall section, and smashed aluminum-framed sliding patio door glass panel. I cleaned the area, secured the building, and reported the crime. I declare that the building and business premises are owned by me, the property is used for its intended residential purpose, there has been no material increase in risk, and I have preserved the damaged items for inspection.

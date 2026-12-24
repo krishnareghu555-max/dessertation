@@ -1,0 +1,17 @@
+Invoice No. F260001222
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Solid Oak Bookcase (Household contents): Material €975.05, Labor €330.22, Disposal €179.84  ... €1,485.11
+  - Cotton Quilted Bedspread Set (Household contents): Replacement item value  ... €561.89
+  - Leather Recliner Armchair (Household contents): Material €1,337.98, Labor €373.48, Disposal €215.07  ... €1,926.53
+  - Ceramic Decorative Vase Collection (Household contents): Replacement item value  ... €14,168.33
+  - Wool Area Rug (Household contents): Material €244.54, Labor €82.69, Disposal €22.77  ... €350.00
+
+Subtotal: €18,491.86
+VAT 20%: €3,698.37
+Total: €22,190.23

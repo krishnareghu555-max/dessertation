@@ -1,0 +1,16 @@
+Invoice No. F260002577
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Main Electrical Distribution Board (Flat): Replacement item value  ... €1,500.00
+  - Double-Gang Ceramic Wall Socket (Flat): Material €25.18, Labor €45.34, Disposal €9.48  ... €80.00
+  - Fixed Internal Copper Wiring Loop (Flat): Replacement item value  ... €800.00
+  - Living Room Ceiling Junction Box (Flat): Material €1,516.27, Labor €3,271.31, Disposal €1,212.42  ... €6,000.00
+
+Subtotal: €8,380.00
+VAT 20%: €1,676.00
+Total: €10,056.00

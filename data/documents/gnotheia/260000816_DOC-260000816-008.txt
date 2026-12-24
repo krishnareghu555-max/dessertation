@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-WX-2026-0110-SYN09
+DATE OF ISSUE: 2026-01-10
+REPORTING PERIOD: 2026-01-07 to 2026-01-10
+SUBJECT: ATMOSPHERIC CONDITIONS AND PRECIPITATION LOAD ANALYSIS
+LOCATION: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document serves as the official technical record of meteorological conditions observed in the vicinity of the reporting location on January 10, 2026. The National Hydrometeorological Institute (NHMI) confirms that a severe snowfall event occurred, characterized by sustained sub-zero temperatures and high-density precipitation accumulation. The data presented herein establishes the environmental parameters responsible for the excessive vertical load applied to the outbuilding structure.
+2. OBSERVATION DATA AND MEASUREMENTS
+Primary monitoring was conducted via Station ID: STN-SYN-CITY09-04, located within 500 meters of the reporting coordinates.
+Atmospheric Parameters (Recorded at 14:00 Local Time on 2026-01-10):
+- Air Temperature: -4.2 degrees Celsius (°C)
+- Dew Point: -5.1 degrees Celsius (°C)
+- Relative Humidity: 92%
+- Barometric Pressure: 1028 hPa (High Pressure System)
+- Wind Speed: 3.5 km/h (Direction: Variable/North-Northwest)
+- Visibility: 400 meters
+Precipitation Metrics:
+- Total Snow Accumulation (72-hour period): 45 centimeters (cm)
+- Average Snowfall Rate (Peak Event): 1.8 cm per hour
+- Liquid Water Equivalent: 45 millimeters (mm)
+- Snow Density: 260 kg/m³ (Wet/Heavy Consistency)
+3. METEOROLOGICAL ANALYSIS OF LOAD
+The synoptic pattern during this period was dominated by a stationary cold front that facilitated continuous precipitation without subsequent melting. The temperature profile, remaining consistently below freezing (-4.2°C), prevented the formation of meltwater runoff layers, thereby retaining the full mass of the precipitation on the roof surfaces.
+The measured snow density of 260 kg/m³ indicates "wet snow" conditions. This specific density significantly increases the gravitational force exerted on structural elements compared to dry, powdery snow. The calm wind conditions (3.5 km/h) prevented natural shedding or drifting of the snow, resulting in uniform and excessive accumulation across the entire surface area of the outbuilding.
+4. IMPACT ON STRUCTURAL SUBJECTS
+Based on the calculated snow load intensity derived from the measurements above, the vertical pressure exerted on the roof structure exceeded standard residential design thresholds for the reporting period. The meteorological data confirms that the weight of the accumulated precipitation was the primary physical force acting upon the following structural components:
+- Corrugated steel roofing sheet assembly (Outbuilding)
+- Timber rafter system (Outbuilding)
+- Wooden support beam (Outbuilding)
+The physical conditions recorded demonstrate a direct correlation between the high-density snow accumulation and the structural stress applied to the outbuilding.
+5. SEVERITY CLASSIFICATION
+Event Classification: SEVERE SNOWFALL / HIGH LOAD RISK
+Severity Code: SN-SEV-04
+Status: CONFIRMED
+This report certifies that the weather event described above meets the criteria for a significant meteorological hazard capable of causing structural failure due to the weight of snow or ice.
+Signed,
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 01 00000000

@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-30
+- Policy ID: PZ-PBI-000000031
+- Claim ID: 260000030
+- Date of loss: 2026-07-04
+- Date reported: 2026-07-11
+- Risk: Direct lightning strike
+- Cause of loss: Fire from a lightning strike spread from roof to the entire upper floor
+- Loss summary: Damage to House
+- Damage description: Fire from a lightning strike spread from roof to the entire upper floor
+- Contact address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+- Contact phone: SYN-Phone+884 33 000033
+- Contact IBAN: VLT00 0000 0000 0000 0000 34
+Damaged items
+- Clay roof tiles on north-facing slope (House / Direct lightning strike): REPLACEMENT  Estimated cost: €25500
+- Timber ceiling joists in master bedroom (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+- Double-glazed uPVC window in upstairs hallway (House / Direct lightning strike): REPAIR  Estimated cost: €1700
+- Plasterboard internal partition wall in living room (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- Copper downpipe along east façade (House / Direct lightning strike): REPAIR  Estimated cost: €5000
+- Hardwood parquet flooring on upper landing (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+Incident details
+- Property occupied: True
+- Mitigation: Secured the property against further damage
+Claimant narrative
+Incident Narrative:
+On 2026-07-04, a direct lightning strike ignited fire spreading from my roof to the entire upper floor at 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country. I secured the property immediately. Specific damage includes burned clay roof tiles on the north slope, charred timber ceiling joists in the master bedroom, heat-damaged hallway window, smoke-damaged living room wall, melted east façade downpipe, and charred upper landing parquet.
+Declarations:
+- The building and premises are owned by me.
+- Used primarily for residential purposes.
+- No material risk increase, use change, or long-term unoccupancy.
+- Immediate mitigating action taken to prevent further damage.
+- Inspection allowed; damaged items preserved and documented.

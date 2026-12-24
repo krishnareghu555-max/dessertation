@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-3 SYN-Family-55
+- Claim ID: 260002455
+- Date of loss: 2026-09-01
+- Date reported: 2026-09-02
+- Risk: Overvoltage
+- Cause of loss: Network router and backup power supply destroyed by power surge after warranty
+- Loss summary: Damage to House
+- Damage description: Network router and backup power supply destroyed by power surge after warranty
+- Contact address: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+- Contact phone: SYN-Phone+884 58 000058
+- Contact IBAN: VLT00 0000 0000 0000 0000 59
+Damaged items
+- Main Electrical Distribution Board (House / Overvoltage): REPAIR  Estimated cost: €1400
+- Fixed Copper Wiring Run (Living Room Circuit) (House / Overvoltage): REPLACEMENT  Estimated cost: €440
+- Wall-Mounted Socket Outlet Assembly (Kitchen Ring Final) (House / Overvoltage): REPAIR  Estimated cost: €70
+- Hallway Lighting Control Junction Box (House / Overvoltage): REPAIR  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Personal Details
+I am SYN-Given-3 SYN-Family-55, the policyholder submitting this claim. My current contact address is 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country. You may reach me by telephone at SYN-Phone+884 58 000058. For any financial settlement regarding this loss, please use my IBAN VLT00 0000 0000 0000 0000 59. I must note that I currently cannot locate my policy documents and therefore do not know my policy number.
+Incident Description
+The loss event occurred on Tuesday, September 1, 2026, at approximately 19:45, while the property was occupied. During this time, we experienced severe autumn weather characterized by heavy rainfall, strong wind gusts, and intermittent lightning strikes. These conditions disrupted regional power transmission lines and induced a utility grid malfunction that sent a high-voltage surge directly into my home. This overvoltage event instantly destroyed key components of the building’s fixed electrical infrastructure. I immediately disconnected the affected equipment from the power supply to prevent further harm and arranged for a professional assessment the following day. I reported the claim on September 2, 2026, under claim ID 260002455. The incident is classified as overvoltage damage, specifically involving the network router and backup power supply destroyed by power surge after warranty.
+Damaged Items Narrative
+The surge caused significant structural and building damage confined strictly to the fixed electrical installations. In the utility cupboard, the main electrical distribution board was heavily surge-damaged, with internal copper busbars fused together and three molded-case circuit breakers blown. Within the living room ceiling void above the lounge seating area, the concealed fixed copper wiring run was completely destroyed, as the PVC insulation melted and the conductors short-circuited against the joist brackets. In the kitchen, a wall-mounted socket outlet assembly sustained heavy damage, showing burn marks where the ceramic backbox fractured from thermal shock and the brass terminals burnt black and fused to the earth link. Finally, the hallway lighting control junction box was moderately damaged, with its surface-mounted plastic casing warped and partially melted while the internal wire ferrules were scorched and electrically bonded together. A certified independent electrician confirmed this damage pattern aligns exclusively with an external grid-induced overvoltage surge affecting the fixed installation.
+Declarations
+I confirm that the building and premises are owned by me as the policyholder. The insured location is used primarily for its intended residential purpose as specified in the policy. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage upon discovery. I allow inspection of the property and have preserved the damaged items, providing photo documentation before undertaking any permanent repairs.

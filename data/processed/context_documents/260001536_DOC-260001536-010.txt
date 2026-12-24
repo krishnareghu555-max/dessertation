@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001536
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Wool area rug (Household contents): Repair: materials €195.57, labor €55.77, disposal €56.66  --> €308.00
+  * Solid wood sideboard (Household contents): Repair: materials €1,227.25, labor €464.37, disposal €160.45  --> €1,852.07
+  * Curtain fabric panels (Household contents): Replacement item value  --> €343.00
+  * Stackable plastic storage bins (Household contents): Repair: materials €97.32, labor €22.91, disposal €13.27  --> €133.50
+  * Hallway runner carpet (Household contents): Repair: materials €516.18, labor €90.15, disposal €30.63  --> €636.96
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €603.81, labor €1,105.18, disposal €191.01  --> €1,900.00
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €216.48, labor €981.15, disposal €257.37  --> €1,455.00
+
+Assessed total: €6,628.53
+VAT 20%: €1,325.71
+Total assessed: €7,954.24

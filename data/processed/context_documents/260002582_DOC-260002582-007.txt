@@ -1,0 +1,17 @@
+Invoice No. F260002582
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Solid oak base kitchen cabinet (Household contents): Material €530.86, Labor €143.48, Disposal €125.66  ... €800.00
+  - Linen-blend kitchen towel set (Household contents): Replacement item value  ... €235.01
+  - Upholstered wooden dining chair (Household contents): Material €522.24, Labor €127.48, Disposal €148.56  ... €798.28
+  - Woven cotton floor runner (Household contents): Material €695.53, Labor €230.86, Disposal €54.27  ... €980.66
+  - Ceramic decorative vase (Household contents): Material €167.59, Labor €30.20, Disposal €52.06  ... €249.85
+
+Subtotal: €3,063.80
+VAT 20%: €612.76
+Total: €3,676.56

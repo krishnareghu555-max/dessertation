@@ -1,0 +1,15 @@
+Invoice No. F260001751
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Household contents (Household contents): Material €1,366.37, Labor €295.56, Disposal €101.53  ... €1,763.46
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €355.76, Labor €766.10, Disposal €204.96  ... €1,326.82
+  - Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Material €683.46, Labor €143.97, Disposal €113.80  ... €941.23
+
+Subtotal: €4,031.51
+VAT 20%: €806.30
+Total: €4,837.81

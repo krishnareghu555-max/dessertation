@@ -1,0 +1,16 @@
+Invoice No. F260000239
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Bathroom Ceramic Floor Tiling System (Flat): Material €2,084.95, Labor €4,418.87, Disposal €1,496.18  ... €8,000.00
+  - PVC Shower Waste Drainage Assembly (Flat): Replacement item value  ... €1,200.00
+  - Moisture-Resistant Wall Plasterboard Panels (Flat): Material €390.50, Labor €728.59, Disposal €380.91  ... €1,500.00
+  - Painted Timber Door Frame Surround (Flat): Material €236.56, Labor €442.77, Disposal €120.67  ... €800.00
+
+Subtotal: €11,500.00
+VAT 20%: €2,300.00
+Total: €13,800.00

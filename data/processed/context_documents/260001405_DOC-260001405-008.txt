@@ -1,0 +1,14 @@
+Site Inspection Report
+Inspector Name: SYN-Inspector-9266
+Inspection Date: 2026-07-30
+Property Address:
+8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Report:
+On the evening of the inspection, I arrived at the occupied single-family residence to assess the reported loss. The claimant was present and provided access to all affected areas. My investigation confirms the physical cause of the loss was that Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously.
+In the living room, I examined the Samsung QN90A Neo QLED 65-inch Smart Television located centrally in the entertainment unit. The main processing board was completely fried with visible scorch marks around the HDMI and power input ports. The display panel was permanently unresponsive, and internal capacitors were swollen and leaking residue consistent with an acute voltage spike. The item is assessed as destroyed. Also in the living room, the three-seater grey linen upholstered sofa situated against the north wall exhibited distinct localized charring and fabric melting on the left armrest and seat cushion, matching an electrical arc flash trajectory. This item is assessed as moderately damaged.
+In the home office, the Dell Inspiron 3891 Desktop Computer Tower positioned on the desk showed a short-circuited motherboard with blackened traces near the CPU socket. The power supply unit casing was ruptured outward from thermal expansion, and graphics card connectors were melted shut, rendering the system irreparable. This item is assessed as destroyed.
+Inside the hallway distribution cabinet, the TP-Link Archer AX73 Dual-Band Gigabit Wireless Router had a severely deformed and charred plastic outer shell. The internal printed circuit board was entirely carbonized, and antenna connection points were fused together. This item is assessed as destroyed.
+In the utility room laundry alcove, the front-loading automatic washing machine with a stainless steel drum had a cracked digital control interface panel with an extinguished backlight. The internal timing relay and motor controller module were burnt beyond recovery. This item is assessed as heavily damaged.
+In the game room, the Sony PlayStation 5 Standard Edition Disc Drive Model stored on the media shelf had thermally destroyed internal GPU and memory modules. Rear ventilation grilles were warped, and the optical drive tray was seized shut. This item is assessed as destroyed.
+Finally, in the master bedroom, the Apple Watch Series 8 GPS + Cellular Aluminum Case on its charging dock had a permanently disabled battery management IC and an unresponsive touchscreen with corroded contacts. This item is assessed as destroyed.
+No structural damage to the building envelope was observed. The damage is confined to the household contents and electronic devices listed above.

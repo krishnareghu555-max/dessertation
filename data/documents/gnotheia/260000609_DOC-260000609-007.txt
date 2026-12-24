@@ -1,0 +1,17 @@
+Invoice No. F260000609
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Household contents (Household contents): Material €1,224.36, Labor €446.61, Disposal €290.12  ... €1,961.09
+  - Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Replacement item value  ... €300.00
+  - Apple MacBook Pro 16-inch M3 (Electronic devices): Material €2,108.97, Labor €204.88, Disposal €120.39  ... €2,434.24
+  - Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Replacement item value  ... €566.36
+  - Samsung Galaxy Tab S9 FE Android Tablet (Electronic devices): Material €669.40, Labor €86.71, Disposal €129.26  ... €885.37
+
+Subtotal: €6,147.06
+VAT 20%: €1,229.41
+Total: €7,376.47

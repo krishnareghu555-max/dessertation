@@ -1,0 +1,16 @@
+Invoice No. F260000621
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Rear load-bearing masonry wall (House): Material €3,768.96, Labor €5,007.45, Disposal €1,223.59  ... €10,000.00
+  - Perimeter foundation footing (House): Material €2,704.91, Labor €4,767.38, Disposal €527.71  ... €8,000.00
+  - Timber-framed casement window assembly (House): Replacement item value  ... €2,000.00
+  - Internal plasterboard partition walls (House): Material €2,948.58, Labor €5,808.77, Disposal €1,242.65  ... €10,000.00
+
+Subtotal: €30,000.00
+VAT 20%: €6,000.00
+Total: €36,000.00

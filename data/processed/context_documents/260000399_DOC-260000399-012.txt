@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000399
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Upholstered fabric sofa (Household contents): Repair: materials €2,439.11, labor €785.61, disposal €406.91  --> €3,631.63
+  * Wool-blend area rug (Household contents): Repair: materials €267.56, labor €61.20, disposal €59.74  --> €388.50
+  * Solid wood shelving unit (Household contents): Repair: materials €347.45, labor €153.01, disposal €43.77  --> €544.23
+  * Cotton bedding ensemble (Household contents): Repair: materials €279.45, labor €132.79, disposal €0.67  --> €412.91
+
+Assessed total: €4,977.27
+VAT 20%: €995.45
+Total assessed: €5,972.72

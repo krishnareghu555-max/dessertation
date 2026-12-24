@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001900
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Replacement item value  --> €1,485.00
+  * Residual Current Device Assembly (Flat): Replacement item value  --> €4,250.00
+  * Fixed Copper Wiring Circuit - Kitchen Zone (Flat): Repair: materials €160.76, labor €380.71, disposal €208.53  --> €750.00
+  * Wall-Mounted Socket Outlet Bank (Flat): Repair: materials €18.37, labor €38.60, disposal €13.03  --> €70.00
+  * Fixed Electrical Conduit Run (Flat): Repair: materials €1,465.91, labor €2,281.03, disposal €100.83  --> €3,847.77
+
+Assessed total: €10,402.77
+VAT 20%: €2,080.55
+Total assessed: €12,483.32

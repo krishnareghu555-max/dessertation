@@ -1,0 +1,17 @@
+Invoice No. F260002306
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-08-11
+Due Date: 2026-08-25
+
+Items:
+  - Hardwood composite exterior wall cladding panel (House): Replacement item value  ... €1,500.00
+  - Cast iron rainwater downspout (House): Material €1,970.36, Labor €4,826.06, Disposal €1,203.58  ... €8,000.00
+  - Main electrical service entrance conduit (House): Material €2,727.17, Labor €4,116.59, Disposal €1,156.24  ... €8,000.00
+  - Double-glazed uPVC fixed window unit (House): Replacement item value  ... €2,000.00
+  - Painted softwood fascia board (House): Material €2,827.78, Labor €4,586.74, Disposal €585.48  ... €8,000.00
+
+Subtotal: €27,500.00
+VAT 20%: €5,500.00
+Total: €33,000.00

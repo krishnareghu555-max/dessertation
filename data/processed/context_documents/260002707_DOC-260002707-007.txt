@@ -1,0 +1,17 @@
+Invoice No. F260002707
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Samsung QN65Q80C Neo QLED 4K Smart TV (Electronic devices): Replacement item value  ... €3,000.00
+  - Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  ... €678.89
+  - Lenovo ThinkPad E14 Gen 4 Business Laptop (Electronic devices): Replacement item value  ... €2,339.57
+  - TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices): Replacement item value  ... €579.02
+  - Apple MacBook Air M2 Notebook Computer (Electronic devices): Replacement item value  ... €2,386.38
+
+Subtotal: €8,983.86
+VAT 20%: €1,796.77
+Total: €10,780.63

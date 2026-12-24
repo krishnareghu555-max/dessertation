@@ -1,0 +1,17 @@
+Invoice No. F260000465
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - North gable roof section (House): Replacement item value  ... €20,000.00
+  - Upper north exterior wall cladding (House): Material €4,134.79, Labor €5,084.09, Disposal €781.12  ... €10,000.00
+  - Main electrical distribution board enclosure (House): Replacement item value  ... €1,500.00
+  - First-floor north-facing window assembly (House): Replacement item value  ... €2,000.00
+  - Internal plasterboard partition wall (House): Material €3,048.28, Labor €4,603.37, Disposal €2,348.35  ... €10,000.00
+
+Subtotal: €43,500.00
+VAT 20%: €8,700.00
+Total: €52,200.00

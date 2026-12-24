@@ -1,0 +1,17 @@
+Invoice No. F260000400
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Natural rattan armchair with woven seat cushion (Household contents): Material €180.13, Labor €58.17, Disposal €11.70  ... €250.00
+  - Teak wood folding garden table (Household contents): Replacement item value  ... €2,895.81
+  - Heavyweight cotton outdoor throw blanket (Household contents): Material €275.49, Labor €50.60, Disposal €23.91  ... €350.00
+  - Large glazed ceramic decorative vase (Household contents): Replacement item value  ... €10,722.30
+  - Resin wicker storage chest with brass hardware (Household contents): Material €1,446.42, Labor €278.76, Disposal €239.88  ... €1,965.06
+
+Subtotal: €16,183.17
+VAT 20%: €3,236.63
+Total: €19,419.80

@@ -1,0 +1,18 @@
+Invoice No. F260001591
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Solid oak freestanding bookcase (Household contents): Material €557.76, Labor €218.07, Disposal €163.30  ... €939.13
+  - Hand-painted ceramic floral vase (Household contents): Replacement item value  ... €10,463.54
+  - Heavyweight cotton tapestry wall hanging (Household contents): Material €296.11, Labor €118.77, Disposal €24.23  ... €439.11
+  - Leather-bound archival document box (Household contents): Material €104.45, Labor €20.56, Disposal €24.99  ... €150.00
+  - Stained-glass style decorative lamp shade (Household contents): Material €63.73, Labor €18.57, Disposal €17.70  ... €100.00
+  - Vintage brass telescope replica (Household contents): Material €408.12, Labor €147.84, Disposal €29.90  ... €585.86
+
+Subtotal: €12,677.64
+VAT 20%: €2,535.53
+Total: €15,213.17

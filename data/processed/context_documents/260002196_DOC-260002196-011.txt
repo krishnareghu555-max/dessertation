@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002196
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-10-03
+
+Damage assessment:
+  * Exterior load-bearing brick wall section (House): Repair: materials €2,912.75, labor €5,337.87, disposal €1,249.38  --> €9,500.00
+  * Interior plasterboard wall lining (House): Replacement item value  --> €9,500.00
+  * Ground floor timber joists (House): Repair: materials €2,728.90, labor €6,249.65, disposal €2,521.45  --> €11,500.00
+  * Masonry pointing and mortar bed (House): Replacement item value  --> €6,880.00
+  * Internal painted masonry surface (House): Repair: materials €1,661.82, labor €2,903.09, disposal €220.89  --> €4,785.80
+
+Assessed total: €42,165.80
+VAT 20%: €8,433.16
+Total assessed: €50,598.96

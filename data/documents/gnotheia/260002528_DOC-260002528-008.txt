@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-28
+- Policy ID: PZ-PHI-000000029
+- Claim ID: 260002528
+- Date of loss: 2026-08-10
+- Date reported: 2026-08-13
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+- Contact phone: SYN-Phone+884 31 000031
+- Contact IBAN: VLT00 0000 0000 0000 0000 32
+Damaged items
+- Samsung QN90C Neo QLED 55-Inch 4K Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- Sony PlayStation 5 Digital Edition Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €650
+- Apple MacBook Pro 14-inch M3 Pro (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- Sonos Arc Soundbar (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Sony Bravia XR-55A80K 55-inch OLED TV damage (Electronic devices / Overvoltage): REPAIR  Estimated cost: €550
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On August 10, 2026, at my residence at 31 SYN-Street-31, SYN-City-01, a severe summer thunderstorm caused a lightning-induced overvoltage surge through my electrical system. This surge destroyed multiple electronic devices throughout the home. In the media lounge, my Samsung TV, PlayStation 5, and Sonos soundbar failed instantly with visible burn damage. My MacBook Pro in the study was destroyed while charging, and my Sony Bravia TV in the bedroom sustained moderate surge damage. I immediately disconnected all affected equipment and arranged a professional assessment.
+Declarations:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation.

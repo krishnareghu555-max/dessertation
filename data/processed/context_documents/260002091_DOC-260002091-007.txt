@@ -1,0 +1,19 @@
+Invoice No. F260002091
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - 3-seater grey fabric sofa (Household contents): Material €2,431.30, Labor €890.47, Disposal €183.69  ... €3,505.46
+  - Solid oak dining table (Household contents): Material €1,092.28, Labor €427.16, Disposal €87.04  ... €1,606.48
+  - Cotton duvet cover set (Household contents): Replacement item value  ... €793.78
+  - Wool blend area rug (Household contents): Material €280.56, Labor €49.04, Disposal €20.40  ... €350.00
+  - Wooden bookshelf unit (Household contents): Material €1,047.77, Labor €257.42, Disposal €168.82  ... €1,474.01
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €410.28, Labor €605.24, Disposal €100.79  ... €1,116.31
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €347.50, Labor €795.62, Disposal €158.04  ... €1,301.16
+
+Subtotal: €10,147.20
+VAT 20%: €2,029.44
+Total: €12,176.64

@@ -1,0 +1,17 @@
+Invoice No. F260001458
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Three-seater upholstered fabric sofa (Household contents): Material €2,223.51, Labor €830.72, Disposal €470.24  ... €3,524.47
+  - Wool blend area rug measuring two meters by three meters (Household contents): Material €345.36, Labor €108.00, Disposal €26.48  ... €479.84
+  - Set of four cotton dining chairs with wooden frames (Household contents): Material €441.54, Labor €181.28, Disposal €132.80  ... €755.62
+  - Double bed frame with foam mattress and box spring (Household contents): Replacement item value  ... €150.00
+  - Cotton sateen duvet set including pillowcases (Household contents): Replacement item value  ... €487.31
+
+Subtotal: €5,397.24
+VAT 20%: €1,079.45
+Total: €6,476.69

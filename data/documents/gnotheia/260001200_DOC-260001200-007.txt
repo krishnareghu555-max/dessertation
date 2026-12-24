@@ -1,0 +1,17 @@
+Invoice No. F260001200
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Wooden seating and table units (Household contents): Replacement item value  ... €2,967.44
+  - Textiles and soft furnishings (Household contents): Replacement item value  ... €1,983.92
+  - Personal apparel and footwear (Household contents): Replacement item value  ... €1,998.61
+  - Dining utensils and cookware (Household contents): Replacement item value  ... €150.00
+  - Miscellaneous personal effects and documents (Household contents): Replacement item value  ... €1,974.79
+
+Subtotal: €9,074.76
+VAT 20%: €1,814.95
+Total: €10,889.71

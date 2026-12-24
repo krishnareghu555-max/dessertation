@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002466
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * White-painted plasterboard partition wall separating kitchen and hallway (Flat): Repair: materials €1,794.90, labor €3,428.92, disposal €276.18  --> €5,500.00
+  * Timber-framed interior access door leading to hallway (Flat): Replacement item value  --> €750.00
+  * Double-glazed uPVC window assembly installed in living room exterior wall (Flat): Replacement item value  --> €1,056.00
+  * Suspended plaster ceiling grid system covering kitchen area (Flat): Repair: materials €1,339.22, labor €3,142.77, disposal €1,018.01  --> €5,500.00
+  * Copper hot water supply pipe concealed within kitchen wall cavity (Flat): Repair: materials €1,960.13, labor €2,874.14, disposal €625.73  --> €5,460.00
+
+Assessed total: €18,266.00
+VAT 20%: €3,653.20
+Total assessed: €21,919.20

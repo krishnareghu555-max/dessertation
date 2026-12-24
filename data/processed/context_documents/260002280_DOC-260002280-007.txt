@@ -1,0 +1,17 @@
+Invoice No. F260002280
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding bookcase (Household contents): Replacement item value  ... €1,440.29
+  - Cotton bed linen set (Household contents): Replacement item value  ... €761.96
+  - Decorative ceramic vase (Household contents): Replacement item value  ... €10,073.47
+  - Leather-bound storage trunk (Household contents): Replacement item value  ... €586.15
+
+Subtotal: €13,211.87
+VAT 20%: €2,642.37
+Total: €15,854.24

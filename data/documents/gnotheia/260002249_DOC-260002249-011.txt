@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002249
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Clay pantile roofing section (South Elevation) (House): Replacement item value  --> €7,280.00
+  * External brickwork facade panel (Rear Elevation) (House): Repair: materials €360.93, labor €713.21, disposal €325.86  --> €1,400.00
+  * UPVC double-glazed casement window assembly (Master Bedroom) (House): Replacement item value  --> €1,740.00
+  * Aluminum guttering run (Rear Eaves Line) (House): Replacement item value  --> €7,500.00
+  * Timber fascia boarding strip (Rear Eaves) (House): Repair: materials €2,314.57, labor €3,804.76, disposal €1,640.67  --> €7,760.00
+  * Cast iron soil pipe connector (Ground Level Junction) (House): Repair: materials €140.39, labor €201.07, disposal €8.54  --> €350.00
+
+Assessed total: €26,030.00
+VAT 20%: €5,206.00
+Total assessed: €31,236.00

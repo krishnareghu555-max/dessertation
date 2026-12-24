@@ -1,0 +1,16 @@
+Invoice No. F260001799
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - cotton-blend patterned floor rug (Household contents): Material €222.11, Labor €74.16, Disposal €53.73  ... €350.00
+  - solid oak bedside cabinet (Household contents): Material €1,281.11, Labor €271.77, Disposal €296.46  ... €1,849.34
+  - linen cotton bed sheet set (Household contents): Replacement item value  ... €200.00
+  - ceramic storage jars for dry provisions (Household contents): Material €199.62, Labor €71.58, Disposal €25.27  ... €296.47
+
+Subtotal: €2,695.81
+VAT 20%: €539.16
+Total: €3,234.97

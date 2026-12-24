@@ -1,0 +1,17 @@
+Invoice No. F260002719
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-28
+Due Date: 2026-10-12
+
+Items:
+  - Copper water supply pipe assembly (House): Replacement item value  ... €500.00
+  - Engineered wood flooring substrate (House): Material €2,546.08, Labor €4,111.69, Disposal €1,342.23  ... €8,000.00
+  - Interior drywall partition panel (House): Material €381.39, Labor €744.94, Disposal €373.67  ... €1,500.00
+  - Ceramic floor tiling installation (House): Material €2,845.15, Labor €7,008.88, Disposal €2,145.97  ... €12,000.00
+  - Steel water heater mounting bracket (House): Replacement item value  ... €8,000.00
+
+Subtotal: €30,000.00
+VAT 20%: €6,000.00
+Total: €36,000.00

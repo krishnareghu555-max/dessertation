@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002438
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Cast-in-Place Reinforced Concrete Foundation Slab (House): Repair: materials €2,959.36, labor €4,674.35, disposal €46.29  --> €7,680.00
+  * External Basement Waterproofing Bitumen Membrane (House): Repair: materials €1,857.35, labor €3,206.53, disposal €1,896.12  --> €6,960.00
+  * Perimeter French Drain Gravel Bed and Aggregates (House): Replacement item value  --> €7,500.00
+  * Ground-Level Exterior Brickwork Mortar Joints (House): Repair: materials €1,267.37, labor €3,081.85, disposal €722.79  --> €5,072.01
+
+Assessed total: €27,212.01
+VAT 20%: €5,442.40
+Total assessed: €32,654.41

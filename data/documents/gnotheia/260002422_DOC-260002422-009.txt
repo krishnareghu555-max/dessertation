@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-10
+Reference ID: NHMI-2026-08-10-SYN05-EM
+Observation Zone: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+This document presents a technical meteorological and hydrological assessment of atmospheric conditions recorded on 2026-08-10 within the designated observation zone. Data is compiled from the National Automated Surface Observing System (NASOS), dual-polarization radar networks, and wide-area lightning detection arrays. The analysis isolates convective parameters, atmospheric electrical activity, and transient environmental stressors relevant to the reported event timeline.
+PRIMARY METEOROLOGICAL MEASUREMENTS:
+Station Identifier: SYN-AOSS-05-KRP71
+Observation Window: 12:00 to 18:00 Local Standard Time
+Peak Intensity Period: 14:30 to 15:45
+Atmospheric Pressure: Rapid barometric decline recorded from 1016 hPa to 997 hPa, indicating strong mesocyclonic activity.
+Wind Velocity: Sustained speeds of 62 km/h with maximum gusts reaching 98 km/h (Beaufort Scale Force 9).
+Precipitation: Total liquid-equivalent accumulation of 52 mm within a 75-minute interval.
+Hail Characteristics: Maximum hailstone diameter measured at 48 mm. Terminal velocity calculations indicate kinetic impact energy exceeding 2.1 Joules per stone.
+Lightning Activity: 387 cloud-to-ground and intra-cloud discharges detected within a 5-kilometer radius. Peak return stroke current estimated at 135 kA.
+Thermal Profile: Ambient temperature dropped from 30°C to 17°C due to intense downdraft cooling.
+SEVERITY CLASSIFICATION & TECHNICAL ANALYSIS:
+The convective system is classified as a SEVERE SUPERCELL THUNDERSTORM (Category IV on the National Convective Scale). The combination of high-velocity hailfall, extreme pressure gradients, and dense lightning activity generated a highly turbulent electromagnetic environment. Radar reflectivity data confirms a concentrated core of severe convective energy directly overlying the observation coordinates during the peak intensity window.
+The recorded atmospheric electrical parameters, specifically the high density of cloud-to-ground strikes and associated electromagnetic pulse (EMP) radiation, are consistent with the generation of transient voltage surges and overvoltage conditions within localized power distribution circuits. Meteorological science establishes that such convective profiles produce significant electromagnetic interference capable of inducing current spikes in connected electronic systems. The data confirms that environmental conditions during the specified timeframe were sufficient to create the electrical stress mechanisms required to impact sensitive semiconductor components and household electronic devices.
+CONCLUSION:
+The NHMI confirms that on 2026-08-10, severe convective weather characterized by large hail, high-velocity winds, and intense lightning activity occurred at the specified location. These conditions generated measurable atmospheric electrical stress and transient voltage potentials capable of impacting household electronic devices. This report serves as the authoritative technical meteorological record for the event parameters.
+Authorized Signature:
+Dr. E. V. Synovský
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

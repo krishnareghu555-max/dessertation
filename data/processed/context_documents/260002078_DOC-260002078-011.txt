@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002078
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Engineered Oak Flooring (House): Repair: materials €2,149.30, labor €3,913.11, disposal €1,437.59  --> €7,500.00
+  * Plasterboard Partition Walls (House): Replacement item value  --> €8,500.00
+  * Solid Timber Skirting Boards (House): Repair: materials €68.08, labor €140.80, disposal €41.12  --> €250.00
+  * Concrete Foundation Slab (House): Repair: materials €1,554.12, labor €2,772.04, disposal €409.42  --> €4,735.58
+  * External Window Frames (House): Repair: materials €706.01, labor €1,022.45, disposal €171.54  --> €1,900.00
+
+Assessed total: €22,885.58
+VAT 20%: €4,577.12
+Total assessed: €27,462.70

@@ -1,0 +1,16 @@
+Invoice No. F260001232
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Internal Plaster Finishes (House): Material €2,508.20, Labor €4,565.14, Disposal €926.66  ... €8,000.00
+  - Timber Floorboards (House): Material €2,751.27, Labor €4,264.72, Disposal €984.01  ... €8,000.00
+  - External Masonry Render (House): Material €3,154.18, Labor €4,354.77, Disposal €491.05  ... €8,000.00
+  - Wooden Skirting Boards (House): Material €90.16, Labor €174.18, Disposal €35.66  ... €300.00
+
+Subtotal: €24,300.00
+VAT 20%: €4,860.00
+Total: €29,160.00

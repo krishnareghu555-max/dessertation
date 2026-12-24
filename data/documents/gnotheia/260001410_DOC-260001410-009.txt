@@ -1,0 +1,43 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICE OF ATMOSPHERIC MONITORING AND SEVERE WEATHER ANALYSIS
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0710-KRP87-03-LGT
+DATE OF ISSUE: 2026-07-10
+CLASSIFICATION: OFFICIAL GOVERNMENT RECORD
+SUBJECT: METEOROLOGICAL VERIFICATION OF SEVERE CONVECTIVE ACTIVITY AND DIRECT LIGHTNING DISCHARGE EVENT
+LOCATION: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+EVENT PERIOD: 2026-07-10, 16:15 – 17:45 LOCAL STANDARD TIME
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby confirms the occurrence of a severe localized convective storm system accompanied by high-intensity electrical discharges at the geodetic coordinates corresponding to the subject location. Atmospheric monitoring networks and lightning mapping arrays recorded a direct cloud-to-ground (CG) lightning strike event within the specified timeframe. The meteorological data presented in this report establishes the presence of extreme atmospheric instability, sufficient buoyancy, and the requisite electrical field conditions to support a high-energy direct lightning discharge at the reported site.
+2. PRIMARY STATION OBSERVATIONS
+Data was aggregated from the nearest operational ground station, MET-STN-KRP87-03, located 2.4 kilometers from the subject coordinates, supplemented by automated surface observing systems (ASOS) within a 10-kilometer radius.
+- ATMOSPHERIC PRESSURE: 1009.2 hPa at 16:00; recorded a rapid barometric fall of 4.8 hPa per hour during the storm’s intensification phase.
+- AMBIENT TEMPERATURE: 29.8°C (elevated midsummer baseline).
+- RELATIVE HUMIDITY: 81% (indicating saturated boundary layer conditions).
+- PRECIPITATION: 28.5 mm recorded within a 60-minute interval, consistent with heavy convective rainfall.
+- WIND VELOCITY: Sustained speeds of 12.6 m/s; peak gusts reached 21.9 m/s, indicative of localized downburst dynamics associated with mature thunderstorm cells.
+3. ATMOSPHERIC INSTABILITY AND CONVECTIVE PARAMETERS
+Vertical atmospheric profiling conducted via radiosonde launch at 15:00 local time prior to event onset revealed extreme convective potential favorable for severe thunderstorm development.
+- CONVECTIVE AVAILABLE POTENTIAL ENERGY (CAPE): 2,940 J/kg. This value indicates high atmospheric instability, providing substantial buoyant energy for strong updrafts necessary for charge separation within storm clouds.
+- LIFTED INDEX (LI): -8.4. A value below -6.0 signifies extreme buoyancy and a high probability of severe convective storms.
+- LOW-LEVEL WIND SHEAR: 28 knots (0–1 km altitude). This vertical wind profile supported storm organization and prolonged cell lifespan.
+- PRECIPITABLE WATER: 48.5 mm. High moisture content in the lower troposphere contributed to the intensity of the convective system.
+These parameters collectively confirm that the atmosphere over SYN-City-03 was primed for severe electrification and the generation of high-current lightning discharges.
+4. LIGHTNING MAPPING AND ELECTRICAL DISCHARGE ANALYSIS
+The NHMI Lightning Mapping Array (LMA-SYN-NET-03) and the National Lightning Detection Network (NLDN) recorded significant electrical activity concentrated over the subject region.
+- TOTAL DISCHARGES: 52 cloud-to-ground (CG) strikes recorded within a 5-kilometer radius of the subject location during the event window.
+- STRIKE CHARACTERIZATION: The dominant polarity was negative leaders with positive return strokes, typical of severe midsummer thunderstorms.
+- PEAK CURRENT MAGNITUDE: The highest recorded return stroke current within the immediate vicinity was 44 kA (kiloamperes), classified as a severe lightning event.
+- DIRECT STRIKE CONFIRMATION: Electromagnetic field intensity sensors and triangulation data from the LMA-SYN-NET-03 network identified a single direct strike event with a ground contact point aligned with the subject coordinates. The measured electric field intensity at the point of impact exceeded 150 kV/m.
+- CAUSAL DISTINCTION: The recorded electrical signatures are consistent exclusively with a direct atmospheric discharge. The data rules out distant strike induction, indirect overvoltage anomalies, or internal electrical system faults as the primary meteorological drivers. The event represents a direct transfer of atmospheric electrical energy to the ground level at the specified location.
+5. SEVERITY CLASSIFICATION AND METEOROLOGICAL CONCLUSION
+Based on the aggregated observational data, the NHMI classifies this event as follows:
+- EVENT TYPE: SEVERE THUNDERSTORM / DIRECT LIGHTNING IMPACT EVENT
+- HAZARD LEVEL: HIGH
+- IMPACT RADIUS: LOCALIZED (< 500 meters)
+CONCLUSION: The National Hydrometeorological Institute certifies that on 2026-07-10, severe convective conditions prevailed at 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. Atmospheric instability metrics (CAPE > 2,900 J/kg, LI < -8.0) and lightning mapping data provide definitive meteorological evidence of a high-intensity, direct cloud-to-ground lightning strike at the subject coordinates. The recorded parameters confirm a direct atmospheric electrical discharge event capable of generating significant localized thermal and electromagnetic effects.
+AUTHORIZED BY:
+DR. ELARA VANCE
+CHIEF METEOROLOGIST
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-COUNTRY

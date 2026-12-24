@@ -1,0 +1,17 @@
+Invoice No. F260002251
+Supplier: SYN-Contractor-61735
+Address: 796 SYN-Street-61735, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 061734
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Solid oak rectangular dining table with six matching upholstered chairs (Household contents): Material €2,037.51, Labor €761.19, Disposal €146.11  ... €2,944.81
+  - Three-seat beige fabric sectional sofa (Household contents): Material €1,156.53, Labor €309.69, Disposal €273.30  ... €1,739.52
+  - Hand-woven natural fiber hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Tall mahogany wooden bookcase unit (Household contents): Material €1,156.79, Labor €199.17, Disposal €88.71  ... €1,444.67
+  - Set of twelve white ceramic dinner plates and matching soup bowls (Household contents): Material €135.88, Labor €27.96, Disposal €28.24  ... €192.08
+
+Subtotal: €6,671.08
+VAT 20%: €1,334.22
+Total: €8,005.30

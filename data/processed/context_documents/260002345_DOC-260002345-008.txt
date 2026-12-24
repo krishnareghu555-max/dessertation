@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-45
+- Policy ID: PZ-PBI-000000046
+- Claim ID: 260002345
+- Date of loss: 2026-08-19
+- Date reported: 2026-08-21
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up from public sewer during violent storm with extreme precipitation
+- Loss summary: Damage to House
+- Damage description: Sewage backed up from public sewer during violent storm with extreme precipitation
+- Contact address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+- Contact phone: SYN-Phone+884 48 000048
+- Contact IBAN: VLT00 0000 0000 0000 0000 49
+Damaged items
+- Reinforced concrete basement floor slab (House / Backflow waste): REPAIR  Estimated cost: €8500
+- Glazed ceramic floor tiling assembly (House / Backflow waste): REPLACEMENT  Estimated cost: €14000
+- Plasterboard partition wall lining (lower section) (House / Backflow waste): REPAIR  Estimated cost: €9000
+- Cast iron vertical soil stack pipe segment (House / Backflow waste): REPAIR  Estimated cost: €250
+- Finished hardwood skirting board runs (House / Backflow waste): REPAIR  Estimated cost: €200
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning
+Claimant narrative
+I am writing to formally report damage to my residential property located at 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country. The loss event occurred on August 19, 2026, and was reported on August 21, 2026. On the late afternoon of the loss, the region was struck by a violent summer thunderstorm characterized by extreme precipitation and frequent lightning strikes. This severe weather event overwhelmed the municipal sewer infrastructure, causing sewage to back up from the public sewer during the violent storm with extreme precipitation. The backed-up fluids forced their way into my home through the underground drainage connections and sanitary stacks, resulting in significant structural and building damage throughout the lower levels and ground floor.
+The damage began in the basement utility room, where the reinforced concrete basement floor slab was heavily damaged and left sewage-contaminated after fluids entered through the submerged floor drains. The pressure from the backup pushed water into the kitchen, where the glazed ceramic floor tiling assembly became completely water-soaked and destroyed, necessitating total removal. In the hallway, the sewage reached elevated levels, causing water damage to the lower sections of the plasterboard partition wall lining, which softened due to the moisture. Additionally, in the basement service corridor, the cast iron vertical soil stack pipe segment showed signs of corrosion and light damage due to the high-pressure reverse flow of the wastewater. In the living room, the finished hardwood skirting board runs were warped and heavily damaged from prolonged exposure to the standing water before it could be extracted.
+This incident falls under the risk category of backflow waste and involves damage to the house structure. As soon as the backup began, I stopped using the affected drains and took immediate action to contain the backed-up water and start cleaning to limit the spread of contamination. A licensed plumbing contractor and a municipal sanitation engineer later inspected the site and confirmed the damage was strictly due to the external system failure during the storm.
+I confirm the following declarations: The building is owned by me and is used primarily as my residence. There have been no material increases in risk or change of property use, and there has been no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection and have preserved the damaged items and provided photo documentation.

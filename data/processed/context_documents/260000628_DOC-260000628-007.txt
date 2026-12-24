@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SEV-2026-0824-KRP13-001
+Report Date: 2026-08-24
+Reporting Authority: NHMI Division of Severe Weather & Atmospheric Electricity
+Monitoring Station ID: NHMI-AUTO-013-KRP (Primary Synoptic Node)
+LOCATION OF RECORD:
+31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Thunderstorm with High-Energy Electromagnetic Transients
+Severity Rating: Level 4 (Extreme)
+TECHNICAL METEOROLOGICAL ASSESSMENT:
+On 2026-08-24, between 15:25 and 17:10 LOCAL, the NHMI atmospheric monitoring network detected a rapidly intensifying convective system impacting the KRP-13 administrative sector. The storm exhibited supercellular characteristics driven by elevated convective available potential energy (CAPE > 3,400 J/kg) and a steep mid-level temperature lapse rate.
+PRIMARY MEASUREMENT DATA (Station NHMI-AUTO-013-KRP):
+- Event Duration: 105 minutes
+- Peak Wind Gust: 96 km/h (North-Northwest)
+- Maximum Sustained Wind: 72 km/h
+- Total Precipitation (60-min): 44.8 mm
+- Peak Rainfall Intensity: 19.2 mm/min
+- Minimum Barometric Pressure: 997.6 hPa (Rapid fall of 7.2 hPa in 18 minutes)
+- Lightning Activity: 214 cloud-to-ground (CG) strokes within a 5-kilometer radius; mean strike density of 4.1 flashes/km²/hour; maximum recorded peak current amplitude of 158 kA.
+ATMOSPHERIC & ELECTRICAL ANALYSIS:
+The observed parameters indicate an extreme electromagnetic environment. High-amplitude CG discharges, coupled with rapid electrostatic field fluctuations and severe atmospheric pressure gradients, generated conditions highly conducive to induced voltage transients in proximate electrical distribution infrastructure. The NHMI confirms that the recorded lightning density and peak current values exceed the regional threshold for widespread grid-side transient overvoltage propagation. These meteorological conditions are technically consistent with high-energy surge events affecting low-voltage distribution networks and connected electrical systems.
+CERTIFICATION:
+This document certifies the occurrence, timing, and intensity of a severe meteorological event at the specified coordinates. All data is derived from NHMI-calibrated synoptic, radar, and lightning mapping systems. This report serves as the official technical record of atmospheric conditions for the stated period.
+Authorized Signature:
+Dr. M. Novák
+Senior Meteorologist, NHMI
+Division of Severe Weather Analysis

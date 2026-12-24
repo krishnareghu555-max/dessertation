@@ -1,0 +1,16 @@
+Invoice No. F260002008
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Solid oak freestanding bookcase with five open shelves (Household contents): Material €1,110.19, Labor €314.60, Disposal €73.90  ... €1,498.69
+  - Large glazed ceramic floor vase with deep blue finish (Household contents): Replacement item value  ... €13,880.15
+  - Thick woven wool area rug with geometric border pattern (Household contents): Material €266.37, Labor €45.95, Disposal €37.68  ... €350.00
+  - High-backed velvet armchair in charcoal grey fabric (Household contents): Material €1,306.33, Labor €502.67, Disposal €96.54  ... €1,905.54
+
+Subtotal: €17,634.38
+VAT 20%: €3,526.88
+Total: €21,161.26

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000771
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Terracotta Clay Roof Tiles (House): Replacement item value  --> €18,800.00
+  * Softwood Roof Truss Beams (House): Repair: materials €4,962.80, labor €8,663.72, disposal €4,373.48  --> €18,000.00
+  * Plasterboard Ceiling Panels (House): Repair: materials €428.01, labor €842.23, disposal €129.76  --> €1,400.00
+  * Copper Ridge Flashing (House): Replacement item value  --> €7,760.00
+  * Brick Chimney Masonry (House): Repair: materials €1,932.88, labor €3,786.35, disposal €1,800.77  --> €7,520.00
+
+Assessed total: €53,480.00
+VAT 20%: €10,696.00
+Total assessed: €64,176.00

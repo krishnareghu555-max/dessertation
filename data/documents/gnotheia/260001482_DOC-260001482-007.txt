@@ -1,0 +1,17 @@
+Invoice No. F260001482
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - ivory wool area rug (Household contents): Replacement item value  ... €350.00
+  - solid oak sideboard (Household contents): Material €1,280.76, Labor €203.99, Disposal €295.81  ... €1,780.56
+  - set of four fabric dining chairs (Household contents): Material €518.57, Labor €199.80, Disposal €69.15  ... €787.52
+  - cotton linen kitchen towel set (Household contents): Replacement item value  ... €237.07
+  - hardbound family photo album (Household contents): Material €107.15, Labor €16.88, Disposal €23.06  ... €147.09
+
+Subtotal: €3,302.24
+VAT 20%: €660.45
+Total: €3,962.69

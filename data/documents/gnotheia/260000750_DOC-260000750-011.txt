@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000750
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * LG OLED55C3 55-inch Smart Television (Electronic devices): Replacement item value  --> €1,579.07
+  * TP-Link Deco XE75 Mesh WiFi System (Electronic devices): Replacement item value  --> €657.88
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,418.85, labor €224.04, disposal €111.97  --> €1,754.86
+  * Apple MacBook Air M3 Laptop Computer (Electronic devices): Replacement item value  --> €2,518.56
+  * Sony WH-1000XM5 Wireless Noise-Canceling Headphones (Electronic devices): Replacement item value  --> €250.00
+
+Assessed total: €6,760.37
+VAT 20%: €1,352.07
+Total assessed: €8,112.44

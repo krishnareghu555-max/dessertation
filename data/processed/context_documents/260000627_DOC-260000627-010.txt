@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000627
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Stored Furniture (Household contents): Replacement item value  --> €1,861.53
+  * Household Textiles (Household contents): Repair: materials €1,146.03, labor €473.55, disposal €92.44  --> €1,712.02
+  * Decorative Glass Objects (Household contents): Replacement item value  --> €90.00
+  * Personal Storage Boxes (Household contents): Replacement item value  --> €140.00
+  * Kitchen Utensils (Household contents): Repair: materials €187.91, labor €48.83, disposal €60.76  --> €297.50
+
+Assessed total: €4,101.05
+VAT 20%: €820.21
+Total assessed: €4,921.26

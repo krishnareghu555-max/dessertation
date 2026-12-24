@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-98
+- Policy ID: PZ-PHI-500000099
+- Claim ID: 260000398
+- Date of loss: 2026-08-24
+- Date reported: 2026-08-25
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage damaged the elevator electrical system including frequency inverter, contactors, and control boards
+- Contact address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+- Contact phone: SYN-Phone+884 01 000101
+- Contact IBAN: VLT00 0000 0000 0000 0001 02
+Damaged items
+- Solid Oak Wood Coffee Table (Household contents / Overvoltage): REPAIR  Estimated cost: €1300
+- Bagless Upright Vacuum Cleaner (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Woven Cotton Area Rug (Household contents / Overvoltage): REPAIR  Estimated cost: €300
+- Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €4500
+- Sony WH-1000XM5 Wireless Noise-Cancelling Headphones (Electronic devices / Overvoltage): REPAIR  Estimated cost: €250
+- LG Gram 16Z90Q Lightweight Laptop Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+- Panasonic NN-ST681S Countertop Convection Microwave Oven (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On August 24, 2026, a severe summer thunderstorm caused a lightning-induced overvoltage surge at my home. The surge destroyed my Samsung TV in the living room, LG laptop in the office, Panasonic microwave in the kitchen, Sony headphones in the bedroom, and vacuum in the hallway. My oak coffee table and area rug in the living room also suffered burn damage from electrical arcing. I immediately disconnected all affected equipment and arranged for a professional assessment.
+Declarations:
+I confirm all damaged items are my personal property at this private residence. There have been no material increases in risk or change of use. I allow inspection of the preserved items.

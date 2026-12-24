@@ -1,0 +1,17 @@
+Invoice No. F260001260
+Supplier: SYN-Contractor-2786
+Address: 788 SYN-Street-2786, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 002785
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Reinforced concrete perimeter foundation footing (House): Material €3,183.44, Labor €3,844.53, Disposal €972.03  ... €8,000.00
+  - Brick masonry exterior load-bearing wall (House): Material €2,427.30, Labor €5,953.17, Disposal €1,619.53  ... €10,000.00
+  - Clay pantile roofing assembly (House): Material €2,203.04, Labor €4,181.53, Disposal €1,615.43  ... €8,000.00
+  - Timber casement window frame (House): Replacement item value  ... €2,000.00
+  - Cast iron underground drainage stack (House): Material €1,599.84, Labor €4,493.72, Disposal €1,906.44  ... €8,000.00
+
+Subtotal: €36,000.00
+VAT 20%: €7,200.00
+Total: €43,200.00

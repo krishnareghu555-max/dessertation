@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-100
+- Policy ID: PZ-PBI-000000101
+- Claim ID: 260001900
+- Date of loss: 2026-08-24
+- Date reported: 2026-09-07
+- Risk: Overvoltage
+- Cause of loss: Power surge destroyed household appliances with electronic components
+- Loss summary: Damage to Flat
+- Damage description: Power surge destroyed household appliances with electronic components
+- Contact address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+- Contact phone: SYN-Phone+884 03 000103
+- Contact IBAN: VLT00 0000 0000 0000 0001 04
+Damaged items
+- Main Electrical Distribution Board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Residual Current Device Assembly (Flat / Overvoltage): REPLACEMENT  Estimated cost: €4000
+- Fixed Copper Wiring Circuit - Kitchen Zone (Flat / Overvoltage): REPAIR  Estimated cost: €750
+- Wall-Mounted Socket Outlet Bank (Flat / Overvoltage): REPAIR  Estimated cost: €60
+- Fixed Electrical Conduit Run (Flat / Overvoltage): REPAIR  Estimated cost: €2700
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On the evening of August 24, 2026, an intense summer thunderstorm with frequent lightning strikes impacted local substations, triggering a severe power surge into my flat at 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country. This overvoltage event destroyed the fixed electrical infrastructure. The main distribution board and residual current device in the kitchen were completely fried with charred internals, while the fixed copper wiring in the kitchen zone melted with burnt insulation. Scorch marks and arcing damaged the wall-mounted socket outlet bank in the living room, and the fixed electrical conduit run along the hallway ceiling suffered thermal cracking and deformation. I immediately disconnected the affected systems from power and arranged a professional assessment. As the policyholder and owner of this residential property, I confirm there have been no material changes in risk or long-term unoccupancy, and I authorize inspection of the preserved damage evidence.

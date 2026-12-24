@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+Report Date: 2026-07-31
+Reference ID: NHMI/2026/0731/SYN-02-LOC
+SUBJECT: Atmospheric and Hydrological Conditions Assessment for 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+EXECUTIVE SUMMARY:
+This official report documents the meteorological and hydrological parameters recorded during the severe weather event affecting the specified locality on the evening of July 31, 2026. The assessment is derived from data collected by automated synoptic stations, Doppler radar networks, and local hydrological sensors maintained by the NHMI.
+METEOROLOGICAL CONDITIONS:
+The event was initiated by a rapidly intensifying convective thunderstorm complex. Prior to storm development, the region experienced prolonged atmospheric stability with elevated thermal loading. Recorded parameters during the peak event window (18:15–20:30 local time) include:
+- Total Precipitation Accumulation: 44.2 millimeters within a 90-minute duration.
+- Peak Rainfall Intensity: 28.5 millimeters per hour, logged at 19:08.
+- Ambient Temperature: Pre-event surface temperature of 33.8°C at 16:00, dropping to 23.5°C following convective cooling.
+- Wind Dynamics: Maximum gust velocity of 71 kilometers per hour, predominantly from the south-southwest quadrant.
+- Barometric Pressure: Rapid depressurization of 4.1 hectopascals over a two-hour period preceding storm onset.
+HYDROLOGICAL RESPONSE:
+Antecedent soil moisture indices indicated critically low saturation levels due to extended antecedent aridity. Consequently, the initial high-intensity rainfall phase generated immediate, high-volume surface runoff with minimal infiltration. Localized urban drainage infrastructure capacity was exceeded, resulting in rapid surface water accumulation and localized flash flooding. Hydrological monitoring points in the immediate catchment area recorded a transient spike in shallow subsurface saturation and surface flow velocity exceeding standard urban drainage design thresholds. Radar reflectivity data confirmed a concentrated precipitation core with high spatial density directly over the reported coordinates.
+SEVERITY CLASSIFICATION:
+Based on the integrated analysis of precipitation intensity, wind velocity, and hydrological response, this event is officially classified by the NHMI as a Class III Significant Localized Convective Storm with Flash Flood Potential. The physical conditions documented confirm a direct environmental causality between the intense atmospheric event and the resulting surface water accumulation.
+CONCLUSION:
+The data presented herein reflects the objective meteorological and hydrological state at the time of the incident. No additional atmospheric anomalies were recorded following the dissipation of the convective cell at approximately 20:45 local time. This report serves as the technical baseline for the environmental conditions present at the specified location.
+END OF REPORT

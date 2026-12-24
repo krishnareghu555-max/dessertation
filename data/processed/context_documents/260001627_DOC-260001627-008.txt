@@ -1,0 +1,41 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-27
+- Policy ID: PZ-PBI-000000028
+- Claim ID: 260001627
+- Date of loss: 2026-08-26
+- Date reported: 2026-08-27
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Contact address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+- Contact phone: SYN-Phone+884 30 000030
+- Contact IBAN: VLT00 0000 0000 0000 0000 31
+Damaged items
+- Main electrical distribution board assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Double-gang wall power socket faceplate (House / Overvoltage): REPAIR  Estimated cost: €130
+- Fixed recessed ceiling light fitting junction box (House / Overvoltage): REPAIR  Estimated cost: €9000
+- Built-in kitchen appliance dedicated power inlet (House / Overvoltage): REPLACEMENT  Estimated cost: €19000
+- Exterior wall-mounted copper grounding conductor segment (House / Overvoltage): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Full Name: SYN-Given-1 SYN-Family-27
+Policy ID: PZ-PBI-000000028
+Claim ID: 260001627
+Date of Loss: 2026-08-26
+Incident Description: On the late afternoon of Wednesday, August 26, 2026, a severe summer thunderstorm occurred near my residence. A lightning strike in the vicinity induced a significant overvoltage surge through the local utility grid that penetrated the building’s electrical infrastructure. The specific cause of this loss is that lightning overvoltage destroyed the air conditioning control board in a multi-split system. This external power surge caused immediate damage to fixed electrical installations and wiring circuits throughout the property.
+Damaged Items and Locations:
+In the utility room, the main electrical distribution board assembly was surge-damaged and destroyed; the internal busbars and connection terminals exhibit heavy scorching and melting. In the main hallway, a double-gang wall power socket faceplate is heavily damaged with burn marks on the outlets and a deformed plastic casing. In the living room, a fixed recessed ceiling light fitting junction box has fused wiring connections where the insulation melted. In the kitchen, behind the cooking range, the built-in kitchen appliance dedicated power inlet is short-circuited and destroyed with charred contact points. Finally, on the exterior wall near the air-conditioning mounting bracket, the exterior wall-mounted copper grounding conductor segment shows heat-damaged insulation with blistered sheathing.
+Contact Information:
+Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 30 000030
+IBAN: VLT00 0000 0000 0000 0000 31
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

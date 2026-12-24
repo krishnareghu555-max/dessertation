@@ -1,0 +1,18 @@
+Invoice No. F260001634
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - High-back upholstered armchair (Household contents): Replacement item value  ... €1,989.25
+  - Solid wood bookcase (Household contents): Material €990.74, Labor €271.02, Disposal €218.09  ... €1,479.85
+  - Hand-woven wool area rug (Household contents): Material €224.13, Labor €84.22, Disposal €41.65  ... €350.00
+  - Decorative ceramic vase (Household contents): Replacement item value  ... €8,036.07
+  - Fabric dining chair (Household contents): Material €515.58, Labor €177.89, Disposal €101.54  ... €795.01
+  - Cotton linen drapes (Household contents): Material €333.70, Labor €59.49, Disposal €90.39  ... €483.58
+
+Subtotal: €13,133.76
+VAT 20%: €2,626.75
+Total: €15,760.51

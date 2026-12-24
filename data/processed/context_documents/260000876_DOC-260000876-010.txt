@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000876
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * White uPVC double-glazed casement window frame (Flat): Repair: materials €263.91, labor €572.50, disposal €255.59  --> €1,092.00
+  * Polished black granite window sill (Flat): Repair: materials €383.91, labor €565.32, disposal €142.77  --> €1,092.00
+  * Mineral-based exterior render panel (Flat): Repair: materials €574.25, labor €775.53, disposal €120.22  --> €1,470.00
+  * Thermally broken aluminum composite fascia board (Flat): Repair: materials €1,412.13, labor €2,577.64, disposal €960.23  --> €4,950.00
+  * Steel entrance door perimeter weather seal (Flat): Replacement item value  --> €696.00
+
+Assessed total: €9,300.00
+VAT 20%: €1,860.00
+Total assessed: €11,160.00

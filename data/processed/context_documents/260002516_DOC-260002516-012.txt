@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002516
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * North-facing asbestos-cement roofing sheets (Eternit) (House): Repair: materials €2,226.35, labor €4,608.65, disposal €665.00  --> €7,500.00
+  * South-east clay roof ridge tiles (House): Repair: materials €4,066.08, labor €5,918.28, disposal €1,126.78  --> €11,111.14
+  * Dormer window glazing unit (House): Replacement item value  --> €1,800.00
+  * External rendered masonry wall panel (House): Repair: materials €315.96, labor €781.50, disposal €177.54  --> €1,275.00
+  * Cast iron rainwater gutter brackets (House): Replacement item value  --> €7,500.00
+
+Assessed total: €29,186.14
+VAT 20%: €5,837.23
+Total assessed: €35,023.37

@@ -1,0 +1,17 @@
+Invoice No. F260002158
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Three-Seater Grey Fabric Sofa (Household contents): Replacement item value  ... €3,646.22
+  - Solid Oak Dining Table with Six Matching Chairs (Household contents): Replacement item value  ... €2,908.90
+  - Woven Wool Area Rug with Geometric Border (Household contents): Replacement item value  ... €350.00
+  - Navy Blue Upholstered Reading Armchair (Household contents): Replacement item value  ... €1,861.18
+  - Tall Wooden Bookshelf with Adjustable Shelves (Household contents): Replacement item value  ... €1,371.67
+
+Subtotal: €10,137.97
+VAT 20%: €2,027.59
+Total: €12,165.56

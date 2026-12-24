@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002175
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-03-12
+
+Damage assessment:
+  * Rear elevation exterior masonry wall panel (House): Repair: materials €461.49, labor €722.95, disposal €180.56  --> €1,365.00
+  * Basement concrete floor slab surface layer (House): Repair: materials €3,112.71, labor €6,097.85, disposal €1,949.44  --> €11,160.00
+  * Internal load-bearing timber stud wall frame (House): Repair: materials €1,722.44, labor €5,470.55, disposal €2,307.01  --> €9,500.00
+  * External uPVC rain gutter run section (House): Replacement item value  --> €7,500.00
+  * Basement ceiling plasterboard lining sheet (House): Replacement item value  --> €9,100.00
+  * Roof valley l flashing strip (House): Repair: materials €3,701.61, labor €7,964.87, disposal €3,218.92  --> €14,885.40
+
+Assessed total: €53,510.40
+VAT 20%: €10,702.08
+Total assessed: €64,212.48

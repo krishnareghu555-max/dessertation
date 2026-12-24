@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002435
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-10-04
+
+Damage assessment:
+  * Reinforced timber boundary fence panel set (House): Replacement item value  --> €1,400.00
+  * Galvanized steel swing gate assembly (House): Repair: materials €367.70, labor €546.10, disposal €118.20  --> €1,032.00
+  * Cast concrete gate support pillar (House): Repair: materials €236.04, labor €634.64, disposal €229.32  --> €1,100.00
+  * Aluminum fascia trim strip (House): Repair: materials €1,370.57, labor €3,857.50, disposal €1,651.93  --> €6,880.00
+  * Hardwood composite decking boards (House): Repair: materials €1,996.74, labor €3,267.94, disposal €550.15  --> €5,814.83
+  * Cedar shingle siding section (Outbuilding): Repair: materials €1,078.81, labor €2,214.43, disposal €606.76  --> €3,900.00
+
+Assessed total: €20,126.83
+VAT 20%: €4,025.37
+Total assessed: €24,152.20

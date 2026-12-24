@@ -1,0 +1,17 @@
+Invoice No. F260000699
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Woven natural fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood upholstered armchair (Household contents): Replacement item value  ... €1,996.16
+  - Cotton sateen bed linen set (Household contents): Replacement item value  ... €756.12
+  - Ceramic decorative plate collection (Household contents): Replacement item value  ... €150.00
+  - Knitted wool throw blankets (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €3,602.28
+VAT 20%: €720.46
+Total: €4,322.74

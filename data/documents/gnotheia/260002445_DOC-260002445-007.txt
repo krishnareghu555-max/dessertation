@@ -1,0 +1,14 @@
+Invoice No. F260002445
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - jewellery and valuables; Jewellery and watches (Household contents): Replacement item value  ... €975.27
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €136.06, Labor €122.47, Disposal €41.47  ... €300.00
+
+Subtotal: €1,275.27
+VAT 20%: €255.05
+Total: €1,530.32

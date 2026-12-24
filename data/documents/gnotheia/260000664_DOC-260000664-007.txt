@@ -1,0 +1,18 @@
+Invoice No. F260000664
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Navy-blue linen-upholstered armchair (Household contents): Material €1,238.72, Labor €396.92, Disposal €194.82  ... €1,830.46
+  - Solid mahogany four-drawer chest (Household contents): Material €660.97, Labor €140.63, Disposal €50.34  ... €851.94
+  - Patterned wool area rug (Household contents): Replacement item value  ... €350.00
+  - Glass-fronted hallway cabinet (Household contents): Replacement item value  ... €100.00
+  - Leather-bound hardcover book collection (Household contents): Material €111.38, Labor €25.49, Disposal €7.41  ... €144.28
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €220.33, Labor €573.93, Disposal €247.44  ... €1,041.70
+
+Subtotal: €4,318.38
+VAT 20%: €863.68
+Total: €5,182.06

@@ -1,0 +1,27 @@
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-02-06-SYN10
+ISSUING AUTHORITY: National Hydrometeorological Institute (NHMI)
+DATE OF ISSUE: 2026-02-06
+REPORT TYPE: Severe Weather Event Analysis / Structural Load Assessment
+SUBJECT LOCATION:
+60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+MONITORING STATION:
+Primary Automated Station: NHMI-SYN-10-06
+Coordinates: [REDACTED FOR PUBLIC RELEASE]
+Calibration Status: Certified / Operational
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of an extreme winter precipitation event affecting the subject location on 2026-02-06. Instrumental records indicate a period of heavy, persistent snowfall accompanied by sub-zero temperatures, resulting in rapid snow accumulation and high-density snowpack formation. The meteorological conditions generated significant static and dynamic loading on exposed structures within the monitored zone.
+METEOROLOGICAL OBSERVATIONS (24-HOUR PERIOD):
+Data extracted from automated weather stations and validated via regional radar telemetry for the period 2026-02-05 06:00 to 2026-02-06 06:00 Local Time. ATMOSPHERIC TEMPERATURE: Minimum Recorded: -9.4°C (03:15 LT) Maximum Recorded: -1.8°C (08:45 LT) Mean Temperature: -5.2°C Note: Temperatures remained consistently below the freezing point, preventing meltwater drainage and promoting adhesion of accumulating snow. PRECIPITATION: Total Liquid Equivalent: 48.3 mm Peak Intensity: 14.2 mm/hour (recorded between 04:30 and 05:30 LT) Precipitation Type: Dense wet snow transitioning to heavy flurries. WIND CONDITIONS: Prevailing Direction: Northeast (NE) Average Speed: 16 km/h Peak Gusts: 38 km/h (05:12 LT) Note: Gust fronts contributed to localized drifting and uneven distribution of snow mass on elevated surfaces.
+HYDROLOGICAL AND SNOW LOAD ASSESSMENT:
+Field measurements and station data were utilized to calculate the gravitational load exerted on horizontal structural planes at the subject location. NEW SNOW DEPTH ACCUMULATION: 72 cm TOTAL SNOW DEPTH: 95 cm AVERAGE SNOW DENSITY: 340 kg/m³ (indicative of wet, heavy snowpack typical of near-freezing thermal profiles) CALCULATED STATIC LOAD: Approximately 3.23 kPa (kilopascals) or 329 kg/m². DYNAMIC COMPONENT: Wind-induced drift and thermal contraction cycles created additional lateral shear forces exceeding 0.45 kPa.
+SEVERITY CLASSIFICATION:
+Based on the NHMI Winter Accumulation Index (WAI), this event is classified as:
+LEVEL 4 – EXTREME WINTER ACCUMULATION EVENT
+Criteria Met: Snow depth > 70 cm; Density > 300 kg/m³; Combined load > 3.0 kPa.
+METEOROLOGICAL CONCLUSION:
+The recorded atmospheric and hydrological parameters confirm that the subject structure was subjected to an exceptional environmental load. The combination of high-density wet snow, prolonged freezing temperatures, and peak precipitation intensity resulted in a calculated snow load significantly exceeding standard regional design baselines. The meteorological data supports the presence of excessive downward pressure and sliding shear forces capable of compromising roof covering integrity and inducing secondary water ingress pathways through compromised structural membranes.
+CERTIFIED BY:
+Directorate of Atmospheric Sciences
+National Hydrometeorological Institute
+SYN-Country

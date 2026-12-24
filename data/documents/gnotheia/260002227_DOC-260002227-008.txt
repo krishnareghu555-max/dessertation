@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT IDENTIFIER: NHMI-MET-2026-0708-0891
+DATE OF ISSUE: 2026-07-08
+REPORTING AUTHORITY: Department of Synoptic Meteorology & Climatology
+1. EVENT OVERVIEW AND CLASSIFICATION
+This report documents the synoptic and mesoscale atmospheric conditions recorded at the specified coordinate set during the observation window on 2026-07-08. Based on automated telemetry from the designated reference station, the event is classified as a Severe Convective Thunderstorm with Embedded Microburst Activity. The atmospheric instability index reached critical thresholds, resulting in localized high-impact wind and precipitation events consistent with late-summer convective patterns.
+2. PRIMARY LOCATION AND STATION DATA
+Primary Observation Zone: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Reference Station ID: SYN-CITY10-MET-04 (Elevation: 245 m ASL)
+Data Integrity: Verified. Telemetry continuous throughout the event window.
+3. METEOROLOGICAL OBSERVATIONS (13:00 – 19:00 LOCAL TIME)
+Wind Dynamics:
+Sustained wind speeds averaged 42 km/h from a northwesterly quadrant. Peak gust velocity was recorded at 104 km/h at 15:47 local time. Vertical wind shear analysis indicates a rapid downdraft velocity of 28 m/s associated with the storm core passage. Gust front propagation speed exceeded 60 km/h. These values exceed the regional 90th percentile threshold for non-tropical convective events.
+Precipitation Metrics:
+Total accumulated precipitation at the reference station was 48.2 mm within a 95-minute duration. Peak intensity reached 22.5 mm per 10-minute interval at 15:52. Precipitation type included heavy convective rain and mixed-phase hail (maximum recorded diameter: 14 mm).
+Barometric and Thermal Conditions:
+A rapid pressure fall of -5.1 hPa was logged over a 25-minute period preceding the peak gust event. Ambient temperature decreased from 29.4°C to 21.1°C post-core passage, indicating significant cold pool advection.
+4. HYDROLOGICAL CONTEXT
+Surface hydrological monitoring indicates rapid runoff generation due to precipitation intensity exceeding soil infiltration capacity. No anomalous rise in the local groundwater table was detected. The hydrological impact is strictly attributed to atmospheric precipitation and surface flow dynamics, excluding subsurface water intrusion mechanisms.
+5. TECHNICAL CONCLUSION
+The recorded atmospheric parameters confirm the presence of a high-severity convective storm system at the specified location during the late afternoon of 2026-07-08. Measured peak wind gusts and precipitation intensities align with the criteria for severe weather classification. The data provided herein represents the official meteorological record for the stated coordinates and timeframe.
+Authorized Signature:
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

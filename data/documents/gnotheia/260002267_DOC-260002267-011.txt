@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002267
+Assessor: SYN-Inspector-8318
+Address: 326 SYN-Street-8318, SYN-City-08, KRP-22 01, SYN-Country
+Property Address: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Phone: SYN-Phone+884 17 008317
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Upholstered wooden dining chairs (Household contents): Replacement item value  --> €674.02
+  * Woven natural fiber area rug (Household contents): Replacement item value  --> €381.50
+  * Cotton blackout window treatments (Household contents): Repair: materials €1,370.64, labor €449.81, disposal €53.32  --> €1,873.77
+  * Glazed ceramic table lamp (Household contents): Repair: materials €448.24, labor €103.36, disposal €7.47  --> €559.07
+  * Hardcover reference library (Household contents): Repair: materials €99.33, labor €26.45, disposal €4.18  --> €129.96
+  * Oak veneer coffee table (Household contents): Repair: materials €1,256.64, labor €173.08, disposal €439.07  --> €1,868.79
+
+Assessed total: €5,487.11
+VAT 20%: €1,097.42
+Total assessed: €6,584.53

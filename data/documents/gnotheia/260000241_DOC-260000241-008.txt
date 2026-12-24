@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-41
+- Policy ID: PZ-PHI-000000042
+- Claim ID: 260000241
+- Date of loss: 2026-07-31
+- Date reported: 2026-08-03
+- Risk: Overvoltage
+- Cause of loss: Utility grid malfunction caused overvoltage that damaged the building electrical installation
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Utility grid malfunction caused overvoltage that damaged the building electrical installation
+- Contact address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+- Contact phone: SYN-Phone+884 44 000044
+- Contact IBAN: VLT00 0000 0000 0000 0000 45
+Damaged items
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Apple MacBook Pro 14-inch (M2 Pro) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €851
+- Apple Watch Series 8 GPS + Cellular (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3200
+- Hand-woven wool area rug (Household contents / Overvoltage): REPAIR  Estimated cost: €250
+- Solid oak sideboard cabinet (Household contents / Overvoltage): REPAIR  Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+I, SYN-Given-15 SYN-Family-41, am submitting this claim under policy PZ-PHI-000000042 regarding a loss on July 31, 2026. During a hot summer afternoon at my residence at 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country, a utility grid malfunction caused overvoltage that damaged the building electrical installation. This surge destroyed several Electronic devices and caused significant damage to Household contents. I immediately disconnected all affected equipment to prevent further harm, and a certified electrician confirmed the external grid origin. I declare that all damaged items are owned by me, the property is used solely for private residential purposes, there have been no material increases in risk or long-term unoccupancy, and I have preserved all damaged items and documentation for your inspection.

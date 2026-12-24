@@ -1,0 +1,48 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0704-SYN08-MET
+DATE OF ISSUE: 2026-07-04
+TIME OF ISSUE: 17:45 LOCAL STANDARD TIME
+CLASSIFICATION: OFFICIAL TECHNICAL RECORD
+SUBJECT: Atmospheric Parameter Assessment and Hydrological Interaction Analysis
+LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+EVENT PERIOD: 13:30 to 16:45 LOCAL STANDARD TIME, 04 JULY 2026
+1. EXECUTIVE SUMMARY OF ATMOSPHERIC CONDITIONS
+This report documents the meteorological and hydrological parameters recorded during a localized convective precipitation event affecting the specified geographic coordinates. Monitoring data indicates a rapid intensification of summer thunderstorm activity characterized by high precipitation rates, significant wind gusts, and elevated atmospheric instability. The recorded environmental conditions are consistent with mechanisms capable of driving substantial water ingress against vertical structural surfaces and accelerating surface saturation in the absence of enhanced hydrological barriers.
+2. TEMPORAL METEOROLOGICAL PROFILE
+Primary data was acquired via the nearest calibrated reference station (Station ID: SYN-STA-08A), located within a 2.4 km radius of the subject location. Supplementary data was corroborated via regional Doppler radar networks and automated surface observing systems.
+PRECIPITATION METRICS:
+- Cumulative Total: 52.3 mm recorded over a 195-minute period.
+- Peak Intensity: 21.8 mm per hour, sustained between 14:12 and 14:38 LST.
+- Onset Characteristics: Rapid transition from clear skies to moderate precipitation at 13:45 LST, followed by heavy convective downpour at 14:05 LST.
+- Radar Reflectivity: Maximum reflectivity values reached 58 dBZ, indicating heavy rain cores and potential hail contamination within the storm cell.
+WIND DYNAMICS:
+- Sustained Speed: Mean velocity of 34 km/h during the peak precipitation window.
+- Gust Velocity: Maximum recorded gust of 72 km/h at 14:28 LST.
+- Directional Vector: Predominant flow from 240° to 260° (West-Southwest).
+- Impact: The combination of high-velocity gusts and heavy rainfall generated significant kinetic energy transfer to exposed surfaces, increasing the likelihood of wind-driven rain penetration.
+THERMODYNAMIC PARAMETERS:
+- Temperature: Pre-event surface temperature of 27.6°C dropped rapidly to 20.4°C during peak precipitation.
+- Relative Humidity: Elevated to 96% during the event period.
+- Atmospheric Pressure: Barometric pressure declined sharply from 1019 hPa to 1011 hPa preceding storm onset, indicative of a strong low-pressure convective system.
+- Instability Indices: Convective Available Potential Energy (CAPE) reached 1,850 J/kg; Lifted Index recorded at -7.5, confirming a highly unstable atmosphere conducive to severe thunderstorm development.
+3. HYDROLOGICAL AND SURFACE INTERACTION ANALYSIS
+The meteorological data indicates conditions that significantly alter standard surface hydrology. Prior to the event, soil moisture indices in the region were already elevated at approximately 74% of field capacity due to antecedent precipitation in the preceding week.
+- Infiltration Capacity: The measured peak rainfall intensity (21.8 mm/hour) substantially exceeded the estimated infiltration rate of the local soil profile (approx. 12 mm/hour), leading to immediate surface saturation.
+- Runoff Generation: Positive runoff was initiated at 14:10 LST. The rapid accumulation of surface water increased hydrostatic pressure against building foundations and lower wall sections.
+- Wind-Driven Rain Component: The directional alignment of the wind (WSW) combined with gust velocities exceeding 60 km/h created conditions favorable for rain droplets to be driven horizontally against vertical facades. Under these parameters, standard masonry without continuous waterproofing layers is subject to increased moisture absorption and capillary action.
+- Evapotranspiration Suppression: High wind speeds and saturation levels suppressed natural evaporation, prolonging the duration of surface wetness and maintaining high moisture gradients between the exterior environment and interior spaces.
+4. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the integrated analysis of precipitation intensity, wind dynamics, and atmospheric instability, this event is classified under the NHMI Severe Weather Scale as follows:
+- EVENT CLASSIFICATION: Class 3 Convective Precipitation Event (Moderate to Severe).
+- LOCALIZED IMPACT INDEX: ELEVATED.
+- RISK FACTORS: High probability of water ingress via wind-driven rain; elevated risk of saturation-related structural moisture migration; potential for rapid interior dampening in structures lacking continuous damp-proof barriers.
+CONCLUSION:
+The meteorological and hydrological data confirm that the atmospheric conditions on 04 July 2026 were sufficiently intense and sustained to drive significant water penetration through exterior building envelopes. The combination of high-intensity convective rainfall, strong directional wind gusts, and pre-existing soil saturation created a high-pressure hydrological environment against the subject location. While the NHMI does not assess structural integrity or material liability, the recorded parameters are scientifically consistent with the physical mechanisms required to initiate rapid water ingress and subsequent interior saturation events. The intensity of the event suggests a non-trivial potential for material impact, though specific quantification of such effects falls outside the meteorological mandate.
+AUTHORIZED BY:
+Dr. V. Kováčik
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 001 2026
+Office Reference: SYN-Bank-01 / VLT00 0000 0000 0000 0000 00
+END OF REPORT

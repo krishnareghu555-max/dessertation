@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000681
+Assessor: SYN-Inspector-13947
+Address: 960 SYN-Street-13947, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 46 013946
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Water-saturated movable household contents adjacent to boiler unit (Household contents): Repair: materials €1,644.66, labor €226.58, disposal €225.68  --> €2,096.92
+  * Mold-affected movable household contents in secondary impact zone (Household contents): Repair: materials €1,224.23, labor €328.72, disposal €102.28  --> €1,655.23
+  * cleaning and drying services for impacted areas (Cleaning and drying property expenses): Service: materials €307.01, labor €776.46, disposal €288.95  --> €1,372.42
+
+Assessed total: €5,124.57
+VAT 20%: €1,024.91
+Total assessed: €6,149.48

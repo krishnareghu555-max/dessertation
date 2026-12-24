@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-8 SYN-Family-8
+- Policy ID: PZ-PBI-000000009
+- Claim ID: 260002608
+- Date of loss: 2026-07-13
+- Date reported: 2026-07-16
+- Risk: Storm
+- Cause of loss: Storm blew down a tree onto the property
+- Loss summary: Damage to House
+- Damage description: Storm blew down a tree onto the property
+- Contact address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+- Contact phone: SYN-Phone+884 11 000011
+- Contact IBAN: VLT00 0000 0000 0000 0000 12
+Damaged items
+- Terracotta clay roof tiles (House / Storm): REPLACEMENT  Estimated cost: €13500
+- Painted softwood fascia board (House / Storm): REPAIR  Estimated cost: €6000
+- Plasterboard ceiling panel (House / Storm): REPAIR  Estimated cost: €1400
+- White uPVC casement window (House / Storm): REPLACEMENT  Estimated cost: €1200
+- Cast iron guttering section (House / Storm): REPAIR  Estimated cost: €4600
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage; Cleared dangerous debris from the affected area; Secured the property against further damage
+Claimant narrative
+Incident: On Monday afternoon, July 13, 2026, a severe summer thunderstorm generated high winds that blew down a tree onto my property at 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country.
+Damage: The impact heavily damaged terracotta clay roof tiles on the rear roof, cracked the painted softwood fascia board on the exterior rear wall, and detached the cast iron guttering section on the exterior rear. A branch destroyed the white uPVC casement window in the living room, allowing rain to soak the plasterboard ceiling panel in the master bedroom.
+Mitigation: I immediately covered the damaged area, cleared debris, and secured the property.
+Declarations: I confirm the building is owned by me and used solely for residential purposes. There has been no material risk increase, change of use, or long-term unoccupancy. I took immediate mitigating action and authorize inspection, having preserved the damaged items.

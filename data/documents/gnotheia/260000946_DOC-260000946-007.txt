@@ -1,0 +1,18 @@
+Invoice No. F260000946
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €271.45, Labor €56.89, Disposal €21.66  ... €350.00
+  - Plastic laundry basket containing cotton bed linen (Household contents): Replacement item value  ... €200.00
+  - Cardboard storage box with personal correspondence (Household contents): Material €120.14, Labor €18.89, Disposal €10.97  ... €150.00
+  - Assorted ceramic coffee mugs and glasses (Household contents): Material €65.12, Labor €8.39, Disposal €6.49  ... €80.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €353.90, Labor €466.68, Disposal €179.85  ... €1,000.43
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €160.63, Labor €325.11, Disposal €98.74  ... €584.48
+
+Subtotal: €2,364.91
+VAT 20%: €472.98
+Total: €2,837.89

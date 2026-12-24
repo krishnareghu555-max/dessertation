@@ -1,0 +1,39 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-74
+- Policy ID: PZ-PHI-000000075
+- Claim ID: 260000974
+- Date of loss: 2026-07-30
+- Date reported: 2026-07-31
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+- Contact phone: SYN-Phone+884 77 000077
+- Contact IBAN: VLT00 0000 0000 0000 0000 78
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Sony Bravia XR-65A95K 65-inch OLED TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2200
+- Samsung QN65Q80C 65-inch QLED TV due to power surge (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3300
+- Apple MacBook Pro (14-inch, M2 chip) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3100
+- Xiaomi Mi Electric Scooter Pro 2 (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1500
+- Sonos Arc Soundbar (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-22 SYN-Family-74, and I am submitting claim 260000974 under policy number PZ-PHI-000000075 for damage that occurred at my residence on July 30, 2026.
+On Thursday late afternoon, a severe summer thunderstorm with heavy rain and frequent lightning strikes developed over the area. A lightning strike occurred very close to my property, causing a massive external power surge that traveled directly through the home’s electrical distribution system. The initial impact was immediately evident in the kitchen, where the lightning overvoltage destroyed coffee machine internal electronics, rendering the control unit and display completely non-functional. The surge propagated rapidly through the wiring, damaging household contents and destroying multiple electronic devices throughout the house.
+In the living room, my Sony Bravia XR-65A95K 65-inch OLED TV suffered surge-fried electronics; the main power supply and logic boards were completely destroyed, leaving the screen black with visible burn marks on the rear input panel. The Sonos Arc Soundbar mounted nearby also failed immediately, with its internal amplifier circuits burnt out and scorch marks visible on the AC inlet connector. In the master bedroom, my Samsung QN65Q80C 65-inch QLED TV short-circuited; I observed smoke residue inside the chassis vents, and the unit will not power on. In the home office, the surge traveled up the USB-C power cable and destroyed the motherboard of my Apple MacBook Pro (14-inch, M2 chip), melting solder points permanently. Finally, in the hallway, my Xiaomi Mi Electric Scooter Pro 2, which was plugged in to charge, had its controller board and battery management system short-circuited by the voltage spike.
+Upon discovering the damage, I immediately disconnected all affected equipment from power to prevent further harm. I have arranged a professional assessment, and a certified electrician has inspected the distribution board, confirming an external overvoltage entry point consistent with the lightning event.
+Declarations
+- The damaged household contents are OWNED by the policyholder / permanent household members
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs
+Contact Details
+Address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 77 000077
+IBAN: VLT00 0000 0000 0000 0000 78

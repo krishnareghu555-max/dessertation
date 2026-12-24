@@ -1,0 +1,17 @@
+Invoice No. F260001763
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Reinforced concrete floor slab (Outbuilding): Material €1,112.06, Labor €3,150.81, Disposal €737.13  ... €5,000.00
+  - Plasterboard partition wall assembly (Outbuilding): Material €951.26, Labor €2,667.21, Disposal €381.53  ... €4,000.00
+  - PVC soil drainage pipe section (Outbuilding): Replacement item value  ... €4,000.00
+  - Timber-framed exterior door casing (Outbuilding): Material €164.02, Labor €363.82, Disposal €72.16  ... €600.00
+  - Rendered masonry retaining wall segment (Outbuilding): Material €385.48, Labor €627.69, Disposal €210.95  ... €1,224.12
+
+Subtotal: €14,824.12
+VAT 20%: €2,964.82
+Total: €17,788.94

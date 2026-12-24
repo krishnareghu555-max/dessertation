@@ -1,0 +1,17 @@
+Invoice No. F260001639
+Supplier: SYN-Contractor-92715
+Address: 807 SYN-Street-92715, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 092714
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - L-shaped dark grey fabric sofa (Household contents): Material €2,979.76, Labor €558.41, Disposal €196.21  ... €3,734.38
+  - Heavy wool pile hallway runner (Household contents): Replacement item value  ... €1,967.05
+  - Solid oak rectangular dining table (Household contents): Material €1,312.93, Labor €223.01, Disposal €310.37  ... €1,846.31
+  - Cotton linen bedding set (Household contents): Replacement item value  ... €760.19
+  - Ceramic stoneware dinner service (Household contents): Material €381.18, Labor €93.33, Disposal €97.24  ... €571.75
+
+Subtotal: €8,879.68
+VAT 20%: €1,775.94
+Total: €10,655.62

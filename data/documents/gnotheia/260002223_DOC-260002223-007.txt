@@ -1,0 +1,17 @@
+Invoice No. F260002223
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Porcelain-ceramic tiled floor covering in primary bathroom (Flat): Replacement item value  ... €8,000.00
+  - Rigid PVC waste discharge conduit segment (Flat): Replacement item value  ... €5,000.00
+  - Load-bearing masonry wall base section adjacent to WC (Flat): Material €1,670.54, Labor €3,936.91, Disposal €392.55  ... €6,000.00
+  - Cementitious waterproof screed layer beneath shower zone (Flat): Material €321.78, Labor €639.05, Disposal €239.17  ... €1,200.00
+  - Fixed timber-framed access panel covering vertical drainage shaft (Flat): Replacement item value  ... €1,500.00
+
+Subtotal: €21,700.00
+VAT 20%: €4,340.00
+Total: €26,040.00

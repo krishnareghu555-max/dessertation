@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0811-KRP73-LS
+Date of Issue: 2026-08-11
+Reporting Authority: Department of Convective Storm Monitoring
+Subject: Severe Convective Storm and Lightning Activity Assessment
+Location of Interest: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report documents the atmospheric conditions, precipitation metrics, and electrical discharge activity recorded on August 11, 2026, in the vicinity of the specified coordinates. The data is derived from the NHMI regional monitoring network, automated surface observing stations, and lightning detection arrays. The purpose of this document is to provide a technical meteorological assessment of the severe convective event that occurred during the late afternoon hours, specifically regarding parameters relevant to transient atmospheric disturbances.
+2. SYNOPTIC AND THERMODYNAMIC CONDITIONS
+On the date of the event, the region was influenced by a dominant high-pressure ridge characterized by elevated surface temperatures and significant atmospheric instability. By 14:00 local time, surface temperatures in SYN-City-01 exceeded 34°C, with a dew point depression of less than 8°C. These thermodynamic conditions created a steep environmental lapse rate, resulting in a Convective Available Potential Energy (CAPE) index exceeding 2,500 J/kg. This highly unstable atmosphere was conducive to the rapid vertical development of intense localized thunderstorms.
+3. LOCAL METEOROLOGICAL OBSERVATIONS
+Data Source: Automated Surface Observing Station (ASOS)
+Station Identification: ASOS-SYN01-KRP73
+Elevation: 215 meters Above Sea Level
+Observation Window: 15:00 to 17:30 Local Time
+Peak Event Window: 16:15 to 16:45 Local Time
+During the peak event window, the following meteorological parameters were recorded:
+- Precipitation: Cumulative rainfall of 42.5 mm over a 30-minute period. Peak intensity reached 85 mm/hour.
+- Wind Speed: Sustained winds of 18 m/s with gusts recorded at 28 m/s (100.8 km/h) from a southwesterly direction.
+- Atmospheric Pressure: Rapid barometric drop of 4.2 hPa observed within a 15-minute interval prior to peak precipitation.
+- Visibility: Reduced to less than 500 meters due to heavy precipitation and convective turbulence.
+4. LIGHTNING ACTIVITY ANALYSIS
+The primary meteorological feature relevant to this event was the intense electrical activity associated with the mature stage of the thunderstorm cell. The NHMI Lightning Detection Network (LDN) logged a total of 387 cloud-to-ground (CG) and intra-cloud (IC) discharges within a 5-kilometer radius of the reporting location between 16:00 and 17:00 local time.
+Critical electrical parameters include:
+- Strike Density: A localized peak of 42 strikes per square kilometer per hour was recorded at 16:22 local time.
+- Proximity: Three direct or near-direct cloud-to-ground strikes were detected within a 300-meter radius of the subject location.
+- Current Magnitude: Two of the recorded discharges exhibited peak currents exceeding 80 kiloamperes (kA), indicating a high-energy transfer event.
+- Temporal Distribution: The discharge activity was highly concentrated, with 78% of total strikes occurring within a 20-minute window.
+5. HYDROLOGICAL AND ENVIRONMENTAL IMPACT
+The rapid precipitation rate resulted in immediate surface saturation and localized runoff. While no structural flooding was reported, the intensity of the downpour contributed to a temporary increase in ambient humidity and conductive moisture levels in the immediate environment. Soil moisture sensors indicated a shift from dry to saturated conditions within 45 minutes of the event onset.
+6. SEVERITY CLASSIFICATION
+Based on the NHMI Standardized Convective Severity Index (SCSI), this event has been classified as Category 3 (Severe). This classification is determined by the combination of high-velocity wind gusts, extreme precipitation intensity, and elevated lightning strike density exceeding regional safety thresholds.
+7. TECHNICAL CONCLUSION
+The meteorological data confirms the occurrence of a severe, localized convective storm with intense electrical activity on August 11, 2026, in the vicinity of 11 SYN-Street-11, SYN-City-01. The recorded parameters—specifically the high-current lightning discharges within close proximity to the subject location—are consistent with atmospheric conditions capable of inducing significant transient voltage surges in local electrical distribution networks. Such surges are technically recognized as a primary mechanism for damage to connected electronic devices. This report serves as a technical verification of the atmospheric conditions present at the time of the reported incident.
+Dr. Elena V. Kovaříková
+Senior Meteorological Analyst
+Department of Convective Storm Monitoring
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0703-SYN05-001
+DATE OF ISSUE: 2026-07-03
+REPORTING AUTHORITY: Division of Convective Meteorology and Urban Hydrology
+1. EVENT IDENTIFICATION
+Date of Occurrence: 2026-07-03
+Time Window: 13:45 – 15:30 Local Standard Time
+Designated Location: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN-05-001 (Urban Microclimate Array)
+2. METEOROLOGICAL SUMMARY
+On the date specified, the national monitoring network recorded the rapid development of a severe localized convective system classified as a High-Intensity Thunderstorm (Category 3). The event was characterized by significant barometric instability, rapid vertical cloud development, and extreme precipitation rates confined to a narrow geographic radius.
+At Station NHMI-SYN-05-001, the following parameters were logged during the peak intensity phase (14:12 – 14:28):
+- Maximum 1-Minute Rainfall Intensity: 68.4 mm/hour
+- Accumulated Precipitation (Event Total): 44.2 mm
+- Peak Wind Gust Velocity: 98.5 km/h (Direction: 245° West-Southwest)
+- Minimum Sea-Level Pressure: 998.2 hPa (Rapid fall of 14 hPa observed 30 minutes prior to onset)
+- Ambient Temperature Range: 29.1°C pre-storm to 21.8°C post-dissipation
+- Lightning Strike Density: 142 strikes/km² within the affected micro-zone
+3. HYDROLOGICAL IMPACT ASSESSMENT
+Hydrological modeling indicates that the recorded precipitation intensity significantly exceeded the standard infiltration and surface drainage capacity for the designated urban zone. The short-duration, high-volume rainfall generated immediate surface saturation and substantial localized ponding potential on horizontal architectural elements.
+Radar reflectivity data confirmed a persistent high-intensity core exceeding 55 dBZ directly overhead of the reported coordinates. The atmospheric conditions created a high hydrostatic load on all exposed flat surfaces, with runoff velocity and volume sufficient to challenge standard waterproofing tolerances. The event produced a rapid rise in local surface water levels, consistent with severe convective flooding patterns.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated data from Station NHMI-SYN-05-001 and surrounding sensor arrays, the National Hydrometeorological Institute formally classifies this event as a Severe Localized Thunderstorm with Intense Short-Duration Rainfall. The meteorological parameters recorded confirm an extreme weather anomaly capable of causing significant surface water accumulation and subsequent hydrostatic pressure on horizontal structures.
+This report certifies the occurrence, intensity, and duration of the atmospheric event at the specified coordinates. Further structural or material assessments fall outside the jurisdiction of the NHMI.
+Authorized Signature:
+Dr. A. V. Synov
+Chief Meteorologist, Convective Systems Division
+National Hydrometeorological Institute

@@ -1,0 +1,17 @@
+Invoice No. F260001419
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Interior plaster finish on north-facing load-bearing wall (House): Material €2,546.50, Labor €6,234.14, Disposal €1,219.36  ... €10,000.00
+  - External brickwork pointing on south elevation (House): Material €2,389.38, Labor €4,802.98, Disposal €807.64  ... €8,000.00
+  - Wooden skirting boards in central hallway (House): Material €98.33, Labor €168.89, Disposal €32.78  ... €300.00
+  - Paint coating on ceiling area adjacent to affected wall (House): Material €3,738.81, Labor €5,668.21, Disposal €592.98  ... €10,000.00
+  - Drywall partition separating utility closet (House): Material €1,789.18, Labor €2,831.32, Disposal €474.01  ... €5,094.51
+
+Subtotal: €33,394.51
+VAT 20%: €6,678.90
+Total: €40,073.41

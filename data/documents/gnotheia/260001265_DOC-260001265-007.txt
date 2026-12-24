@@ -1,0 +1,15 @@
+Invoice No. F260001265
+Supplier: SYN-Contractor-35381
+Address: 416 SYN-Street-35381, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 80 035380
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Heaved reinforced concrete driveway apron slabs (House): Material €2,119.29, Labor €5,218.81, Disposal €661.90  ... €8,000.00
+  - Subsided limestone terrace pavers (House): Material €2,902.86, Labor €4,368.31, Disposal €728.83  ... €8,000.00
+  - Displaced granite bluestone walkway stones (House): Material €1,775.39, Labor €2,497.94, Disposal €314.55  ... €4,587.88
+
+Subtotal: €20,587.88
+VAT 20%: €4,117.58
+Total: €24,705.46

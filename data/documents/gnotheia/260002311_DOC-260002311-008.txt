@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-11
+- Policy ID: PZ-PBI-000000012
+- Claim ID: 260002311
+- Date of loss: 2026-08-23
+- Date reported: 2026-08-26
+- Risk: Vandalism
+- Cause of loss: Vandalism causing water damage by leaving taps running during a break-in
+- Loss summary: Damage to House
+- Damage description: Vandalism causing water damage by leaving taps running during a break-in
+- Contact address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+- Contact phone: SYN-Phone+884 14 000014
+- Contact IBAN: VLT00 0000 0000 0000 0000 15
+Damaged items
+- Internal hallway parquet flooring (House / Vandalism): REPAIR  Estimated cost: €7500
+- Bathroom ceramic wall tiling (House / Vandalism): REPAIR  Estimated cost: €9000
+- Plasterboard partition walls (House / Vandalism): REPAIR  Estimated cost: €9000
+- Kitchen built-in cabinetry framework (House / Vandalism): REPLACEMENT  Estimated cost: €13000
+- Composite exterior back door frame (House / Vandalism): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: back door
+- Mitigation: Cleaned up the damaged area where possible; Reported the vandalism to the police
+Claimant narrative
+My name is SYN-Given-11 SYN-Family-11, and I am submitting this claim under policy PZ-PBI-000000012, reference 260002311, regarding damage to my home located at 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country. The loss occurred on the evening of Sunday, 23 August 2026, and I formally reported it on 26 August 2026.
+On that Sunday evening, the weather was hot and humid with clear summer skies. While I was at home, unknown individuals forced their way into the property through the rear entrance. They broke the composite exterior back door frame while prying it open. A neighbor nearby noticed suspicious figures acting aggressively near the rear boundary around that time. Once inside, the intruders deliberately vandalized the interior. They smashed fixtures and, most importantly, left the water taps running. This caused a major flood that quickly spread through the house, damaging the building fabric.
+The standing water caused extensive harm to several areas. In the internal hallway, the solid wood parquet flooring became heavily water-damaged, with the boards warping and buckling from the prolonged soaking. In the bathroom, the ceramic wall tiling was smashed and detached. The floodwater also rose up the plasterboard partition walls separating the living quarters, leaving them swollen and deeply stained. In the kitchen, the built-in wooden cabinetry framework was completely destroyed, as the base panels rotted and warped from direct exposure to the water.
+As soon as I discovered the break-in and the flooding, I took immediate steps to limit the harm. I shut off the water supply where possible, began cleaning up the affected areas, and reported the vandalism and forced entry to the police right away.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-08-06-SYN08-FLD-04
+DATE OF ISSUE: 2026-08-06
+SUBJECT: SEVERE CONVECTIVE WEATHER EVENT AND SURFACE INUNDATION ANALYSIS
+LOCATION: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe localized meteorological event classified as a high-intensity convective thunderstorm with associated pluvial flash flooding. This technical assessment details the atmospheric conditions, precipitation metrics, and hydrological response recorded on 2026-08-06 affecting the specified coordinates. The data presented herein is derived from NHMI-certified monitoring stations, validated radar telemetry, and automated weather sensors. The primary objective of this report is to establish the meteorological and hydrological parameters responsible for the surface water inundation event at the referenced location.
+2. SYNOPTIC AND CONVECTIVE ANALYSIS
+On 06 August 2026, atmospheric conditions over the region were characterized by extreme instability. A stationary frontal boundary, interacting with strong low-level moisture advection, created a highly favorable environment for deep moist convection. By late afternoon, Convective Available Potential Energy (CAPE) values exceeded 2,400 J/kg, indicating a high potential for severe storm development.
+At approximately 15:45 local time, a rapidly intensifying Mesoscale Convective System (MCS) developed directly overhead. The storm cell exhibited classic characteristics of a severe multicell complex, including strong updrafts, significant vertical wind shear, and intense localized precipitation cores. The convective activity generated a sharp pressure gradient, resulting in rapid environmental changes within a short temporal window. The storm lifecycle was brief but intense, with the peak convective phase lasting approximately 90 minutes before dissipating into scattered showers.
+3. LOCALIZED METEOROLOGICAL MEASUREMENTS
+Data recorded at the nearest NHMI-certified monitoring station, designated SYN-STS-08-KRP72, located within a 1.2-kilometer radius of the subject coordinates, confirms the severity of the event. The following measurements were logged during the peak event window (15:30–17:15):
+- PRECIPITATION ACCUMULATION: 74.8 millimeters recorded within a 90-minute interval.
+- PEAK PRECIPITATION INTENSITY: 42.5 millimeters per hour, sustained for a continuous 20-minute period.
+- WIND SPEED: Peak gust velocity of 104 kilometers per hour from 245 degrees (WSW).
+- ATMOSPHERIC PRESSURE: Rapid barometric fall of 6.2 hPa preceding the storm core, with a minimum recorded pressure of 993.8 hPa.
+- LIGHTNING ACTIVITY: High-density electrical discharge detected, with 480 cloud-to-ground strikes registered within a 5-kilometer radius of the subject location.
+- TEMPERATURE: Ambient temperature dropped sharply from 28.4°C to 21.1°C immediately following the precipitation peak, consistent with cold pool outflow from a severe thunderstorm.
+These measurements significantly exceed the regional thresholds for severe weather alerts and confirm the presence of extreme hydrometeorological forcing at the site.
+4. HYDROLOGICAL RESPONSE AND SURFACE INUNDATION ASSESSMENT
+The hydrological response to the recorded precipitation was immediate and severe. Soil infiltration capacity was rapidly exceeded due to the extreme precipitation intensity and antecedent soil moisture conditions. This resulted in critical surface runoff generation and rapid overland flow.
+Hydrological modeling and field data indicate that local drainage infrastructure was overwhelmed by the volume of surface water. The event is classified as a pluvial flash flood, characterized by the rapid accumulation of surface water on impermeable surfaces and in low-lying areas. The inundation mechanism was exclusively driven by atmospheric precipitation and subsequent surface runoff. There is no hydrological evidence indicating a rise in the groundwater table, subsurface seepage, or riverine overflow contributing to the event.
+The rapid ingress of surface water into ground-level structures and utility spaces is consistent with the observed hydraulic pressure and flow rates. The physical mechanism of damage to ground-level assets would be attributed to direct contact with, or submersion in, this surface floodwater. The event demonstrates a clear causal link between the extreme meteorological parameters and the resulting surface water inundation.
+5. SEVERITY CLASSIFICATION AND TECHNICAL CONCLUSION
+Based on the compiled data, the National Hydrometeorological Institute assigns the following official classifications to the event:
+- METEOROLOGICAL SEVERITY: LEVEL 3 (SEVERE THUNDERSTORM) – Characterized by heavy hail potential, damaging wind gusts exceeding 90 km/h, and extreme rainfall rates.
+- HYDROLOGICAL SEVERITY: FLASH FLOOD WARNING LEVEL 2 – Rapid surface inundation with high potential for property damage and utility system impairment.
+CONCLUSION:
+The meteorological and hydrological data conclusively verify that on 2026-08-06, the location at 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country was subjected to a severe convective thunderstorm event. This event produced extreme precipitation and rapid surface water accumulation, resulting in a pluvial flash flood. The documented parameters confirm that the physical conditions necessary for surface water inundation and subsequent impact on ground-level infrastructure were present and active. This report serves as the official technical record of the atmospheric and hydrological conditions for the stated date and location.
+AUTHORIZED SIGNATORY:
+Dr. Elena V. Koval
+Senior Chief Hydrologist
+National Hydrometeorological Institute (NHMI)
+Office of Severe Weather Monitoring

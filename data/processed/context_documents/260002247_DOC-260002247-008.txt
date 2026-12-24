@@ -1,0 +1,18 @@
+Invoice No. F260002247
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  ... €1,725.24
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Dell XPS 15 (Model 9530) Notebook Computer (Electronic devices): Replacement item value  ... €2,012.97
+  - Denon AVR-X2800H 7.2ch AV Receiver wiring (Electronic devices): Replacement item value  ... €1,807.14
+  - Netgear Nighthawk RAXE300 Wi-Fi 6E Router (Electronic devices): Replacement item value  ... €562.89
+  - Household contents (Household contents): Material €1,359.15, Labor €247.94, Disposal €354.00  ... €1,961.09
+
+Subtotal: €9,608.68
+VAT 20%: €1,921.74
+Total: €11,530.42

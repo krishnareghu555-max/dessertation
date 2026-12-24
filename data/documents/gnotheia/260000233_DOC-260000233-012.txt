@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000233
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * Wall-Mounted Porcelain Outlet (House): Repair: materials €32.11, labor €60.55, disposal €17.34  --> €110.00
+  * Internal Copper Cable Run (House): Repair: materials €2,594.25, labor €3,659.58, disposal €1,246.17  --> €7,500.00
+
+Assessed total: €9,095.00
+VAT 20%: €1,819.00
+Total assessed: €10,914.00

@@ -1,0 +1,16 @@
+Invoice No. F260002779
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Solid Mahogany Writing Desk (Household contents): Material €905.29, Labor €381.53, Disposal €71.63  ... €1,358.45
+  - Thick Pile Synthetic Area Rug (Household contents): Replacement item value  ... €350.00
+  - Leather-Bound Hardcover Book Set (Household contents): Material €99.45, Labor €38.70, Disposal €6.88  ... €145.03
+  - Ceramic Decorative Vase (Household contents): Material €2,473.40, Labor €758.38, Disposal €355.17  ... €3,586.95
+
+Subtotal: €5,440.43
+VAT 20%: €1,088.09
+Total: €6,528.52

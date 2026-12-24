@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001361
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Mineral wool attic insulation batts (House): Replacement item value  --> €3,220.00
+  * Low-voltage lighting circuit wiring (House): Repair: materials €160.42, labor €401.42, disposal €188.16  --> €750.00
+  * Wooden attic floor planking (House): Repair: materials €4,128.70, labor €5,975.02, disposal €816.28  --> €10,920.00
+  * Fiberglass duct wrap (House): Repair: materials €2,234.49, labor €3,762.09, disposal €1,283.42  --> €7,280.00
+  * Exterior roof ventilation baffles (House): Replacement item value  --> €19,000.00
+
+Assessed total: €41,170.00
+VAT 20%: €8,234.00
+Total assessed: €49,404.00

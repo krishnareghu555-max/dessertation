@@ -1,0 +1,18 @@
+Invoice No. F260002035
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Solid hardwood dining table (Household contents): Material €1,908.05, Labor €751.20, Disposal €137.81  ... €2,797.06
+  - Fabric-upholstered three-seater sofa (Household contents): Replacement item value  ... €3,935.40
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Wooden open bookshelf (Household contents): Material €1,103.31, Labor €212.70, Disposal €101.21  ... €1,417.22
+  - Ceramic decorative storage chest (Household contents): Material €934.61, Labor €416.00, Disposal €73.90  ... €1,424.51
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €163.67, Labor €395.22, Disposal €151.51  ... €710.40
+
+Subtotal: €10,634.59
+VAT 20%: €2,126.92
+Total: €12,761.51

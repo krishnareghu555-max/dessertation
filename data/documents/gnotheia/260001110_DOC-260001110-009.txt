@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001110
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Solid-core exterior front entry door (House): Replacement item value  --> €1,365.00
+  * Double-glazed aluminum patio window (House): Replacement item value  --> €1,900.00
+  * Steel sectional garage door assembly (House): Replacement item value  --> €1,290.00
+  * Exterior utility access panel (House): Replacement item value  --> €1,400.00
+  * Fiber-cement exterior siding section (House): Replacement item value  --> €5,527.35
+
+Assessed total: €11,482.35
+VAT 20%: €2,296.47
+Total assessed: €13,778.82

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000123
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Upholstered linen armchair (Household contents): Repair: materials €1,420.33, labor €256.68, disposal €464.72  --> €2,141.73
+  * Woven cotton hallway runner (Household contents): Replacement item value  --> €2,033.30
+  * Solid oak bedside cabinet (Household contents): Repair: materials €916.25, labor €153.85, disposal €90.82  --> €1,160.92
+  * Ceramic bathroom accessory caddy set (Household contents): Repair: materials €75.87, labor €28.69, disposal €7.04  --> €111.60
+
+Assessed total: €5,447.55
+VAT 20%: €1,089.51
+Total assessed: €6,537.06

@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0713-082
+Date of Issue: 2026-07-13
+Subject: Atmospheric Conditions and Precipitation Metrics Assessment
+LOCATION: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+1. EVENT CLASSIFICATION AND ATMOSPHERIC SUMMARY
+On 13 July 2026, between 12:15 and 14:30 local time, the regional monitoring network recorded a severe convective thunderstorm event affecting the SYN-City-02 metropolitan sector. The event is classified under NHMI Protocol 4-C as a High-Intensity Convective System (HICS). Primary atmospheric drivers included rapid vertical air displacement, significant barometric pressure depression, and elevated moisture advection. This report details the quantitative meteorological parameters and resultant surface hydrological conditions observed at the reference coordinates.
+2. PRIMARY METEOROLOGICAL OBSERVATIONS
+Data sourced from Automated Weather Station SYN-MET-02-KRP, located 1.2 km northwest of the subject coordinates.
+- Precipitation Accumulation: 68.4 mm recorded over a 90-minute window.
+- Peak Intensity Rate: 72.5 mm/hour observed at 12:47 local time.
+- Wind Dynamics: Sustained winds of 35 km/h with peak gusts reaching 98 km/h from the southwest quadrant.
+- Barometric Pressure: Rapid fall of 4.2 hPa within 25 minutes preceding peak precipitation.
+- Lightning Activity: 142 cloud-to-ground strikes detected within a 5 km radius.
+- Atmospheric Instability Indices: CAPE (Convective Available Potential Energy) peaked at 2,150 J/kg; K-Index reached 32, indicating high thunderstorm potential.
+- Temperature: Ambient temperature dropped from 29°C to 18°C during the event onset.
+3. SURFACE HYDROLOGICAL CONDITIONS AND PHYSICAL IMPACT
+The precipitation intensity significantly exceeded the standard design capacity for localized surface drainage infrastructure in the KRP-70 sector. Hydrological modeling indicates that the sustained rainfall rate of greater than 60 mm/hour generated immediate surface saturation and rapid runoff accumulation. At the specific elevation of the subject property, the volumetric flow of atmospheric precipitation overwhelmed peripheral drainage channels. This resulted in temporary surface ponding and hydrostatic pressure buildup at elevation differentials, specifically at exterior threshold interfaces. The combination of high-intensity rainfall and southwest wind gusts created a wind-driven rain component, increasing the kinetic energy of precipitation against vertical and semi-vertical surfaces. The atmospheric conditions established a direct hydraulic gradient forcing precipitation ingress through compromised perimeter seals at the balcony threshold interface.
+4. SEVERITY ASSESSMENT AND ATMOSPHERIC CAUSATION
+Based on the recorded parameters, the event meets the NHMI criteria for a Category III Severe Convective Event. The precipitation metrics confirm that the primary mechanism for water accumulation was direct atmospheric fallout of extreme intensity, rather than subsurface hydrological movement or prolonged saturation. The rapid onset and high kinetic energy of the rainfall are consistent with the observed surface overflow and threshold breach conditions. The atmospheric data conclusively supports the determination that the localized water ingress was a direct physical consequence of the recorded severe convective thunderstorm and associated torrential rainfall metrics.
+END OF REPORT
+Authorized Signature: Chief Meteorologist, SYN-City-02 Regional Office
+National Hydrometeorological Institute (NHMI)

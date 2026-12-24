@@ -1,0 +1,18 @@
+Invoice No. F260001528
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Three-cushion beige linen sofa (Household contents): Material €193.36, Labor €43.11, Disposal €13.53  ... €250.00
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak sideboard cabinet (Household contents): Material €731.63, Labor €280.86, Disposal €76.65  ... €1,089.14
+  - Stack of paperback novels and printed records (Household contents): Replacement item value  ... €141.71
+  - Cotton kitchen towel set (Household contents): Replacement item value  ... €226.69
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €255.61, Labor €651.66, Disposal €302.02  ... €1,209.29
+
+Subtotal: €3,266.83
+VAT 20%: €653.37
+Total: €3,920.20

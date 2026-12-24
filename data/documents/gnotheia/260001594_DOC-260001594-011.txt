@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001594
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Solid oak rectangular dining table (Household contents): Repair: materials €2,203.84, labor €341.79, disposal €617.37  --> €3,163.00
+  * Heavyweight cotton duvet cover set (Household contents): Repair: materials €663.19, labor €59.45, disposal €118.16  --> €840.80
+  * Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Sony WH-1000XM5 Wireless Headphones (Electronic devices): Replacement item value  --> €250.00
+
+Assessed total: €7,473.46
+VAT 20%: €1,494.69
+Total assessed: €8,968.15

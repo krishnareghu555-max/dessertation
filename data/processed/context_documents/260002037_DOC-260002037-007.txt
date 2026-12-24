@@ -1,0 +1,17 @@
+Invoice No. F260002037
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Beige linen-upholstered recliner chair (Household contents): Replacement item value  ... €1,846.21
+  - Woven wool area rug (Household contents): Material €264.08, Labor €52.04, Disposal €33.88  ... €350.00
+  - Wooden storage chest with fabric lining (Household contents): Material €939.43, Labor €164.51, Disposal €165.15  ... €1,269.09
+  - Cotton duvet cover set (Household contents): Replacement item value  ... €793.78
+  - Ceramic decorative vase (Household contents): Material €456.03, Labor €106.38, Disposal €123.09  ... €685.50
+
+Subtotal: €4,944.58
+VAT 20%: €988.92
+Total: €5,933.50

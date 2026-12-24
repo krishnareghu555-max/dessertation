@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-REP-2026-08-31-SYN03
+REPORT DATE: 2026-08-31
+SUBJECT: Severe Convective Storm and Wind Gust Event Analysis
+LOCATION: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN-03-17 (Regional Convective Telemetry Node)
+The National Hydrometeorological Institute formally confirms the occurrence of a localized severe convective storm system impacting the specified geographic coordinates on 31 August 2026. The event was active between 15:15 and 17:45 local time and is classified under Meteorological Hazard Code MHC-CONV-3 (Severe Convective Activity). Atmospheric instability indices recorded in the preceding hours indicated elevated potential for rapid vertical cloud development, resulting in intense downdrafts, localized wind shear, and associated mechanical hazards to exposed vegetation and surface objects.
+Continuous monitoring via station NHMI-SYN-03-17, supplemented by calibrated Doppler radar and surface weather arrays, recorded the following peak meteorological parameters during the active phase of the convective cell:
+- Maximum Sustained Wind Speed: 18.4 m/s (66.2 km/h)
+- Peak Gust Velocity: 27.6 m/s (99.4 km/h), significantly exceeding the standard fatigue threshold for mature deciduous and coniferous branch structures.
+- Wind Direction: Predominantly South-West to West (220°–270°), with rapid vector fluctuations characteristic of microburst dynamics and downburst outflow boundaries.
+- Precipitation Intensity: 34.2 mm/hour recorded at peak convective core passage.
+- Cumulative Hourly Rainfall: 41.8 mm over a continuous 60-minute interval.
+- Barometric Pressure: Rapid depression of 4.2 hPa within a 30-minute window, correlating with strong updraft-downdraft cycling.
+The recorded wind gust velocities and associated kinetic energy transfer are scientifically consistent with the mechanical detachment of mature tree branches. The rapid pressure drop and high-velocity shear zones generated localized turbulence capable of compromising vegetative structural integrity and propelling detached biomass onto adjacent open surfaces. Hydrological analysis confirms the event remained strictly atmospheric and convective; no prolonged surface saturation, groundwater rise, or fluvial overflow was detected in the immediate vicinity.
+Based on the aggregated telemetry and severity metrics, the National Hydrometeorological Institute classifies this incident as a Class 3 Severe Weather Event. The meteorological parameters confirm a discrete, high-intensity convective episode with wind and precipitation metrics sufficient to generate the reported mechanical damage pattern involving falling vegetation and associated surface impact.
+AUTHORIZED SIGNATURE:
+Dr. L. V. Kovač
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

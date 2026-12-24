@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002940
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Basement load-bearing masonry wall (House): Repair: materials €3,147.25, labor €4,512.46, disposal €1,840.29  --> €9,500.00
+  * Reinforced concrete basement floor slab (House): Replacement item value  --> €10,920.00
+  * Timber-framed sash window (House): Replacement item value  --> €1,900.00
+  * Steel-reinforced internal staircase stringer (House): Replacement item value  --> €7,500.00
+  * Roof truss assembly (House): Repair: materials €7,059.13, labor €11,557.27, disposal €883.60  --> €19,500.00
+
+Assessed total: €49,320.00
+VAT 20%: €9,864.00
+Total assessed: €59,184.00

@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0726-CONV-100
+Date of Issue: 2026-07-26
+Reporting Authority: National Hydrometeorological Institute (NHMI), SYN-Country
+SUBJECT: Meteorological Assessment of Severe Convective Precipitation Event
+LOCATION:
+100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+EVENT IDENTIFICATION:
+On 26 July 2026, between 13:45 and 15:30 local time, a localized severe summer thunderstorm complex traversed the reporting coordinates. The event was classified as a high-intensity convective precipitation episode accompanied by strong microburst wind activity.
+SYNOPTIC AND RADAR CONTEXT:
+The thunderstorm developed along a stationary front boundary characterized by elevated convective available potential energy (CAPE) exceeding 1,800 J/kg. Doppler radar data from the regional network indicated a mature supercell structure with a maximum reflectivity core (Zmax) of 62 dBZ directly overhead the reporting location at 14:12. The convective cell exhibited rapid vertical development, reaching a top altitude of approximately 12,500 meters above mean sea level. Strong low-level moisture advection from the southwest resulted in a saturated boundary layer, facilitating intense condensation and heavy liquid precipitation fallout.
+IN-SITU MEASUREMENT DATA (STATION ID: SYN-MET-10-01):
+Automated meteorological sensors at the nearest certified observation point recorded the following parameters during the event window:
+- Total Precipitation Accumulation: 48.2 mm (measured over 90 minutes)
+- Peak Precipitation Intensity: 22.4 mm per hour (recorded at 14:12)
+- Wind Speed (Sustained): 42 km/h
+- Maximum Wind Gust: 88 km/h (direction 270°)
+- Barometric Pressure: Rapid drop of 5.1 hPa between 13:30 and 14:00
+- Relative Humidity: 98% sustained during peak precipitation phase
+- Ambient Temperature: Decreased from 29.1°C to 21.4°C following frontal passage
+- Lightning Activity: 34 cloud-to-ground strikes within a 5-kilometer radius
+SEVERITY CLASSIFICATION:
+Based on the National Convective Storm Severity Index (NCSSI), this event is classified as Level 3 – Severe Localized Precipitation with Gusty Winds. The recorded rainfall rate and duration significantly exceeded standard urban atmospheric drainage thresholds, creating conditions of extreme surface saturation and high hydrostatic pressure against vertical property perimeters.
+ATMOSPHERIC IMPACT STATEMENT:
+The documented meteorological parameters confirm the occurrence of a qualifying atmospheric precipitation hazard. The combination of extreme rainfall volume, high-intensity wind-driven rain, and prolonged moisture exposure is scientifically consistent with the reported water ingress affecting movable household contents. The atmospheric conditions recorded are sufficient to account for the observed moisture infiltration without requiring alternative hydrological causes such as groundwater rise or fluvial inundation.
+SCOPE AND LIMITATIONS:
+This report constitutes a technical verification of atmospheric conditions only. It does not evaluate structural integrity, building envelope performance, material degradation, or insurance policy applicability. All findings are restricted to meteorological and hydrological data recorded by NHMI-certified instruments.
+AUTHORIZED SIGNATURE:
+Dr. L. Kováčik
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

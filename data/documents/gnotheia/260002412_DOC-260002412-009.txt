@@ -1,0 +1,48 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF ATMOSPHERIC PHYSICS AND SEVERE WEATHER MONITORING
+OFFICIAL WEATHER EVENT CERTIFICATION
+REPORT REFERENCE: NHMI-SYN-2026-0706-LGT
+DATE OF ISSUE: 2026-07-06
+CLASSIFICATION: PUBLIC RECORD / TECHNICAL ASSESSMENT
+1. EVENT IDENTIFICATION AND SCOPE
+This report serves as the official meteorological certification regarding severe convective activity recorded by the National Hydrometeorological Institute (NHMI) network. The analysis pertains specifically to the atmospheric conditions observed at the coordinates corresponding to the reported incident location: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country.
+The assessment is based on data collected from the nearest operational ground stations, Doppler radar arrays, and the National Lightning Detection Network (NLDN) for the period of 12:00 to 20:00 local time on 2026-07-06. The purpose of this document is to verify the presence, intensity, and characteristics of the weather phenomena that occurred at the specified location and time, establishing the physical basis for environmental impact assessment.
+2. SYNOPSIS OF ATMOSPHERIC CONDITIONS
+On the afternoon of 2026-07-06, a high-pressure ridge situated to the north of the SYN-Country region facilitated the advection of unstable, moisture-laden air masses into the central valley sector. Thermodynamic analysis of the atmosphere indicated a highly unstable profile conducive to the development of severe thunderstorms.
+At approximately 14:45 local time, a Mesoscale Convective System (MCS) began to organize rapidly over the SYN-City-05 municipality. The system evolved into a mature, multi-cellular thunderstorm complex characterized by strong updrafts, significant vertical development, and intense electrical activity. The storm cell passed directly over the vicinity of the reported address, 15 SYN-Street-15, between 15:10 and 16:30 local time.
+3. LOCALIZED STATION DATA AND MEASUREMENTS
+Data retrieved from the primary monitoring station (Station ID: SYN-MET-05-CENTRAL), located within a 2.5-kilometer radius of the incident coordinates, provides the following quantitative measurements for the event period:
+A. Electrical Activity (Lightning Phenomenology)
+The event was defined by extreme electrical instability. The National Lightning Detection Network recorded a peak lightning density of 68 cloud-to-ground (CG) and intra-cloud (IC) discharges per square kilometer per hour in the immediate vicinity of the reported location.
+- Total CG Strikes: 42 direct strikes recorded within a 1-kilometer radius of the address.
+- Peak Current Intensity: Multiple return strokes registered peak currents exceeding 80 kiloamperes (kA).
+- Proximity: Three (3) cloud-to-ground strikes were detected within a 50-meter radius of the reported structure.
+- Electrical Characterization: The high frequency of stepped leaders and return strokes created a transient electromagnetic field capable of inducing significant voltage surges in nearby conductive structures, including utility grids and low-voltage distribution networks.
+B. Precipitation Analysis
+Radar reflectivity data indicated intense rainfall rates associated with the core of the thunderstorm.
+- Hourly Accumulation: 48 millimeters recorded between 15:00 and 16:00.
+- Peak Intensity: Instantaneous rainfall rates reached 35 millimeters per hour at 15:22.
+- Type: Convective rainfall with intermittent hail (diameter up to 12mm) detected by the hydrometeor classification algorithm.
+C. Wind and Pressure Parameters
+The storm exhibited features of a microburst, characterized by a sudden, violent downdraft.
+- Peak Gust Speed: 94 kilometers per hour recorded at 15:25.
+- Pressure Drop: A rapid barometric pressure decrease of 4 hPa was recorded over a 10-minute interval preceding the peak wind event, indicating the arrival of the gust front.
+4. THERMODYNAMIC PARAMETERS
+To support the classification of the event, the following thermodynamic indices were calculated based on radiosonde data released from the regional observatory at 12:00 local time:
+- Convective Available Potential Energy (CAPE): 2,850 Joules per kilogram (J/kg). This value significantly exceeds the threshold for severe storm development (typically > 1,500 J/kg).
+- Lifted Index (LI): -9.0, indicating extreme atmospheric instability.
+- Dew Point Depression: Low values (< 4°C) at surface level confirmed high atmospheric moisture content, fueling the convective energy release.
+5. SEVERITY CLASSIFICATION
+Based on the integrated data from the lightning detection network, radar reflectivity, and surface station measurements, the NHMI classifies the event at 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country as follows:
+- Event Type: Severe Thunderstorm with High-Intensity Lightning Activity.
+- Severity Level: Level 4 (Major Hazard).
+- Primary Hazards Identified: Direct lightning strike risk, induced electrical surges (overvoltage), heavy precipitation, and damaging wind gusts.
+6. CONCLUSION AND CERTIFICATION
+The National Hydrometeorological Institute certifies that on 2026-07-06, between the hours of 15:00 and 16:30 local time, the location identified as 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country was subjected to a severe meteorological event.
+The recorded atmospheric conditions—specifically the high density of cloud-to-ground lightning strikes, the magnitude of electrical current intensities, and the rapid fluctuation of the electromagnetic environment—are scientifically consistent with the generation of high-voltage transients (surges) in connected electrical infrastructure. The data confirms that the environment possessed the necessary physical parameters to cause damage to sensitive electronic equipment via induced overvoltage and direct weather impacts.
+This report contains strictly meteorological and hydrological data derived from official NHMI monitoring systems. It serves as the technical basis for verifying the occurrence of the weather event described.
+AUTHORIZED SIGNATORY:
+Dr. [Redacted], Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Severe Weather Analysis
+END OF REPORT

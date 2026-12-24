@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002798
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Load-bearing interior partition wall (House): Repair: materials €2,850.99, labor €4,482.36, disposal €2,166.65  --> €9,500.00
+  * Ceramic tiled flooring slab (House): Repair: materials €2,539.89, labor €4,441.64, disposal €518.47  --> €7,500.00
+  * Fixed wooden staircase stringer (House): Repair: materials €1,844.65, labor €3,903.24, disposal €1,132.11  --> €6,880.00
+  * Built-in kitchen base cabinet carcass (House): Replacement item value  --> €19,400.00
+  * Exterior rendered brickwork panel (House): Repair: materials €469.02, labor €716.32, disposal €214.66  --> €1,400.00
+
+Assessed total: €44,680.00
+VAT 20%: €8,936.00
+Total assessed: €53,616.00

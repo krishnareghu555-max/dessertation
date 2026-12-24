@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000807
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Ground floor external wall cavity insulation panels (House): Replacement item value  --> €1,320.00
+  * Cast iron soil stack pipe section (ground floor run) (House): Replacement item value  --> €11,880.00
+  * Interior ground floor plasterboard wall lining (House): Repair: materials €3,498.68, labor €5,740.28, disposal €2,261.04  --> €11,500.00
+  * Wooden subfloor boarding (affected perimeter zone) (House): Repair: materials €1,852.99, labor €3,886.02, disposal €1,760.99  --> €7,500.00
+  * Sanitary waste connection fitting (soil branch junction) (House): Replacement item value  --> €750.00
+
+Assessed total: €32,950.00
+VAT 20%: €6,590.00
+Total assessed: €39,540.00

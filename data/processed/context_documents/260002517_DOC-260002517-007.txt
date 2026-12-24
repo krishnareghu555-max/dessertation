@@ -1,0 +1,17 @@
+Invoice No. F260002517
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Egyptian cotton bath towel set (Household contents): Replacement item value  ... €100.00
+  - Woven seagrass laundry basket (Household contents): Material €124.07, Labor €45.26, Disposal €30.67  ... €200.00
+  - Linen hand towel collection (Household contents): Material €66.09, Labor €19.49, Disposal €14.42  ... €100.00
+  - Bamboo toilet paper holder (Household contents): Replacement item value  ... €1,909.29
+  - Ceramic countertop organizer tray (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €2,459.29
+VAT 20%: €491.86
+Total: €2,951.15

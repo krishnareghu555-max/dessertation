@@ -1,0 +1,18 @@
+Invoice No. F260002732
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Reinforced concrete foundation retaining wall (lower segment) (Flat): Material €1,841.17, Labor €3,032.94, Disposal €1,125.89  ... €6,000.00
+  - Ground-level reinforced concrete floor slab (Flat): Material €2,907.57, Labor €4,083.42, Disposal €1,009.01  ... €8,000.00
+  - Interior gypsum plasterboard lining system (Flat): Replacement item value  ... €5,000.00
+  - Fixed ceramic tile cladding (Flat): Material €1,247.41, Labor €2,558.90, Disposal €1,193.69  ... €5,000.00
+  - Engineered wood flooring planks (Flat): Replacement item value  ... €5,000.00
+  - Solid oak skirting board assembly (Flat): Material €50.01, Labor €107.38, Disposal €42.61  ... €200.00
+
+Subtotal: €29,200.00
+VAT 20%: €5,840.00
+Total: €35,040.00

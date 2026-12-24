@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-22-SYN07
+DATE OF ISSUANCE: 2026-08-22
+STATION IDENTIFICATION:
+Primary Monitoring Node: SYN-MET-07-KRP15
+Geographic Reference: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Elevation: Standardized Regional Baseline
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with High-Impact Wind Surge
+Classification Code: SEV-CONV-WIND-0822
+RECORDING PERIOD:
+2026-08-22, 14:30 to 18:00 Local Time
+OBSERVED METEOROLOGICAL PARAMETERS:
+- Maximum Sustained Wind Speed: 52.4 km/h
+- Peak Gust Velocity: 98.7 km/h (Recorded at 15:42 Local Time)
+- Wind Vector: Predominantly North-Northwest with rapid directional shear
+- Precipitation Intensity: 42.3 mm/hour (Peak convective rate)
+- Barometric Pressure: Rapid decline of 4.2 hPa over 60 minutes; stabilized at 998.1 hPa
+- Atmospheric Instability (CAPE): 1,850 J/kg
+- Radar Reflectivity: 55 dBZ peak directly over reporting coordinates
+TECHNICAL ASSESSMENT:
+The recorded data confirms the passage of a high-energy convective system characterized by extreme wind shear and intense precipitation. The peak gust velocity of 98.7 km/h exceeds the regional severe weather threshold for late-summer convective events. Such velocities generate significant dynamic pressure differentials between exterior and interior environments. When combined with the recorded precipitation intensity of 42.3 mm/hour, these conditions are meteorologically sufficient to drive substantial volumes of water into interior spaces through environmental interfaces.
+The rapid barometric pressure drop and elevated convective available potential energy further corroborate the violent nature of the storm cell. The observed parameters are fully consistent with the generation of wind-driven rain infiltration and internal moisture saturation capable of affecting vulnerable interior contents. Note: Where direct on-site anemometry is unavailable, data is extrapolated from the nearest calibrated monitoring node within a 5km radius, maintaining a ±5% margin of error for gust velocity.
+No evidence of hydrological flooding, surface water accumulation, or groundwater rise was detected in the regional monitoring network; the event is strictly classified as a meteorological convective wind and precipitation anomaly.
+CONCLUSION:
+The National Hydrometeorological Institute certifies that a severe thunderstorm event with high-velocity winds and intense precipitation occurred at the specified location and time. The documented atmospheric conditions provide a direct meteorological basis for the reported damage to interior contents via wind-driven moisture infiltration.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák, Senior Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country

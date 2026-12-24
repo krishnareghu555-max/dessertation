@@ -1,0 +1,18 @@
+Invoice No. F260000598
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid Mahogany Dining Table (Household contents): Material €1,973.17, Labor €780.85, Disposal €147.87  ... €2,901.89
+  - Dark Green Velvet Armchair (Household contents): Replacement item value  ... €1,862.72
+  - Hand-Woven Wool Area Rug (Household contents): Material €228.81, Labor €84.54, Disposal €36.65  ... €350.00
+  - Teak Wood Coffee Table (Household contents): Material €1,002.65, Labor €382.68, Disposal €182.39  ... €1,567.72
+  - Silk Embroidered Wall Hanging (Household contents): Material €1,353.53, Labor €499.18, Disposal €87.36  ... €1,940.07
+  - Ceramic Decorative Vases (Household contents): Material €130.22, Labor €57.86, Disposal €11.92  ... €200.00
+
+Subtotal: €8,822.40
+VAT 20%: €1,764.48
+Total: €10,586.88

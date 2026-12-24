@@ -1,0 +1,16 @@
+Invoice No. F260001237
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Dark green velvet armchair (Household contents): Replacement item value  ... €1,862.72
+  - Solid oak dining table (Household contents): Material €2,226.72, Labor €401.44, Disposal €354.61  ... €2,982.77
+  - Heavy wool area rug (Household contents): Material €231.93, Labor €100.12, Disposal €17.95  ... €350.00
+  - Cotton curtain panels (Household contents): Material €246.52, Labor €72.38, Disposal €31.10  ... €350.00
+
+Subtotal: €5,545.49
+VAT 20%: €1,109.10
+Total: €6,654.59

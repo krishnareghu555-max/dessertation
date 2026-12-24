@@ -1,0 +1,17 @@
+Invoice No. F260000444
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Primary Structural Timber Frame (House): Replacement item value  ... €8,000.00
+  - Exterior Load-Bearing Brickwork (House): Material €2,385.84, Labor €4,022.93, Disposal €1,591.23  ... €8,000.00
+  - Roof Decking Sheathing (House): Replacement item value  ... €20,000.00
+  - Fixed Internal Partition Walls (House): Replacement item value  ... €10,000.00
+  - Embedded Building Electrical Conduits (House): Replacement item value  ... €8,000.00
+
+Subtotal: €54,000.00
+VAT 20%: €10,800.00
+Total: €64,800.00

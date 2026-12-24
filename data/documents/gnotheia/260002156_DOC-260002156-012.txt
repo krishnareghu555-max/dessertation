@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002156
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Red clay plain roof tiles (House): Replacement item value  --> €19,000.00
+  * Bitumen roofing underlayment (House): Repair: materials €2,026.58, labor €4,125.05, disposal €1,348.37  --> €7,500.00
+  * Softwood fascia boards (House): Repair: materials €2,791.86, labor €4,017.57, disposal €690.57  --> €7,500.00
+  * Galvanized steel guttering system (House): Repair: materials €778.30, labor €1,497.88, disposal €230.87  --> €2,507.05
+  * Lead chimney flashings (House): Repair: materials €2,443.42, labor €4,072.31, disposal €684.27  --> €7,200.00
+
+Assessed total: €43,707.05
+VAT 20%: €8,741.41
+Total assessed: €52,448.46

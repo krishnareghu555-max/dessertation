@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-07-04
+REFERENCE CODE: NHMI-2026-0704-SYN05
+MONITORING STATION ID: SYN05-WX-A
+REPORTING COORDINATES: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+EVENT CLASSIFICATION: Severe Localized Convective Thunderstorm with High-Impact Wind Gusts
+SYNOPSIS OF METEOROLOGICAL CONDITIONS:
+On 2026-07-04, automated weather monitoring systems and regional radar networks recorded a significant convective weather event affecting the SYN-City-05 municipal zone. The event initiated during the late afternoon period, characterized by rapid development of cumulonimbus cloud formations driven by elevated atmospheric instability and surface thermal uplift.
+INSTRUMENTAL MEASUREMENTS (RECORDED AT STATION SYN05-WX-A):
+- Event Onset Time: 15:38 Local Standard Time (LST)
+- Peak Gust Interval: 15:52 – 15:55 LST
+- Maximum Sustained Wind Speed: 54.2 km/h
+- Peak Instantaneous Wind Gust: 79.8 km/h (Direction: 310°/NW)
+- Vertical Wind Shear Index: Elevated (>18 m/s between 500m and 2000m altitude)
+- Precipitation Intensity (Peak): 42.6 mm/hour
+- Total Accumulated Rainfall (1-Hour Window): 31.4 mm
+- Surface Atmospheric Pressure: 997.8 hPa (Trend: Rapidly falling)
+- Visibility Reduction: Minimum 0.9 km due to heavy precipitation and wind-driven particulate matter.
+METEOROLOGICAL ANALYSIS:
+The recorded data indicates the passage of a mature thunderstorm cell exhibiting microburst characteristics. Strong updrafts, estimated at 12–15 m/s based on vertical velocity profiles, were followed by a rapid downdraft outflow. The resulting gust front produced a sharp wind shift from the southwest to the northwest, accompanied by a sudden spike in horizontal wind velocity. These conditions are consistent with severe convective activity capable of generating substantial aerodynamic lift and lateral force on exposed structural elements and rooftop fixtures. The combination of high-velocity gusts and heavy precipitation aligns with a Level 3 severity classification on the NHMI Severe Weather Scale.
+OFFICIAL DETERMINATION:
+The National Hydrometeorological Institute confirms that at the specified location and time, meteorological conditions met the criteria for a severe localized thunderstorm event. Peak wind gusts significantly exceeded 75 km/h, and precipitation rates were classified as heavy. These atmospheric parameters provide the direct meteorological basis for observed structural displacement and external fixture failure.
+AUTHORIZED SIGNATORY:
+Dr. M. Kováč, Chief Meteorologist
+National Hydrometeorological Institute (NHMI), SYN-Country

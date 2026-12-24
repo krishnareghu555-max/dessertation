@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001921
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Double-glazed aluminum basement window unit (House): Replacement item value  --> €1,860.00
+  * Tempered safety glass pane (House): Replacement item value  --> €7,500.00
+  * Steel-reinforced basement access door (House): Replacement item value  --> €1,440.00
+  * Heavy-duty stainless steel door hinges (House): Replacement item value  --> €1,335.00
+  * Exterior brick facade masonry (House): Replacement item value  --> €9,500.00
+  * Interior drywall partition (House): Replacement item value  --> €7,500.00
+
+Assessed total: €29,135.00
+VAT 20%: €5,827.00
+Total assessed: €34,962.00

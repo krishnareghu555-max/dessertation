@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000552
+Assessor: SYN-Inspector-74689
+Address: 763 SYN-Street-74689, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 88 074688
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Solid Oak Wooden Dining Table (Household contents): Repair: materials €1,473.60, labor €587.95, disposal €427.81  --> €2,489.36
+  * Heavy Wool Area Rug (Household contents): Replacement item value  --> €343.00
+  * Fabric Upholstered Armchair (Household contents): Repair: materials €321.67, labor €84.69, disposal €77.41  --> €483.77
+  * LG OLED65C2PSA 65-inch OLED Television (Electronic devices): Replacement item value  --> €3,844.89
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Repair: materials €181.33, labor €53.56, disposal €15.11  --> €250.00
+
+Assessed total: €7,411.02
+VAT 20%: €1,482.20
+Total assessed: €8,893.22

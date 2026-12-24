@@ -1,0 +1,46 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-48
+- Policy ID: PZ-PHI-000000049
+- Claim ID: 260001448
+- Date of loss: 2026-07-19
+- Date reported: 2026-07-20
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+- Contact phone: SYN-Phone+884 51 000051
+- Contact IBAN: VLT00 0000 0000 0000 0000 52
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Panasonic NN-ST681W Countertop Microwave Oven (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Samsung QN55Q60B 55-inch 4K UHD Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2600
+- Sony PlayStation 5 Digital Edition CFI-1200B (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €750
+- Apple MacBook Air M1 A2337 13-inch Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1400
+- TP-Link Archer AX50 Wi-Fi 6 Wireless Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+CLAIMANT IDENTIFICATION AND POLICY REFERENCE
+My name is SYN-Given-22 SYN-Family-48, and I am the policyholder associated with Policy ID PZ-PHI-000000049. I am submitting this claim, reference number 260001448, regarding a significant loss event that occurred at my insured residence located at 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country. My contact number for this matter is SYN-Phone+884 51 000051, and I have designated my account at SYN-Bank-1, holding IBAN VLT00 0000 0000 0000 0000 52, for any relevant communications or settlements.
+INCIDENT OVERVIEW
+The loss occurred on Sunday, July 19, 2026, during the late afternoon hours. At approximately 4:45 PM, while I was present in the property, a severe summer thunderstorm developed rapidly overhead. The weather conditions were characterized by intense localized heavy rain and frequent cloud-to-ground lightning strikes typical of midsummer storms in the Northern Hemisphere. There was no snow, frost, or freezing precipitation involved; the event was purely a result of high-voltage atmospheric discharge.
+During the peak of the storm, a direct lightning strike occurred in close proximity to the residence. This strike induced a massive power surge that traveled through the local electrical grid and entered the property’s electrical system. The primary mechanism of the loss was that lightning overvoltage destroyed coffee machine internal electronics, which served as the initial indicator of the surge's severity. This overvoltage event immediately impacted multiple connected electronic devices and general household contents throughout the home.
+DETAILED DESCRIPTION OF DAMAGED ITEMS
+I have conducted a thorough visual inspection of the affected areas and can confirm the following specific damages resulting from the overvoltage surge. These items are the only ones damaged in this incident.
+In the kitchen, my Panasonic NN-ST681W Countertop Microwave Oven was directly affected. The device is now completely fried and destroyed. Upon inspection, the control panel display is entirely blacked out, and the touch interface is unresponsive. This failure is due to the voltage spike frying the internal motherboard, rendering the appliance non-functional.
+Moving to the living room, two major electronic devices sustained critical damage. First, my Samsung QN55Q60B 55-inch 4K UHD Smart TV, positioned in the entertainment unit, has short-circuited and is destroyed. The main power board exhibits visible burn marks and distinct short-circuit traces, leaving the screen completely dark and the unit unable to power on. Second, my Sony PlayStation 5 Digital Edition CFI-1200B, stored in the living room cabinet, suffered heavy damage. The internal power supply unit melted upon impact of the surge, destroying the components and causing the device to emit acrid smoke before shutting down.
+In the home office, my Apple MacBook Air M1 A2337 13-inch Laptop was charging at the time of the strike. The device is now burnt and destroyed. The logic board components are visibly scorched, and the laptop fails to power on entirely.
+Finally, in the hallway closet, my TP-Link Archer AX50 Wi-Fi 6 Wireless Router was surge-damaged and destroyed. The backfeed surge completely destroyed the internal circuitry, leaving the network ports physically fused together.
+Additionally, general household contents throughout the property were damaged by the overvoltage event, showing signs of electrical stress consistent with the surge described.
+MITIGATION AND PROFESSIONAL INSPECTION
+Immediately upon realizing the extent of the electrical fault, I took immediate mitigating action by disconnecting all affected equipment from the power source to prevent further damage or potential fire hazards. I subsequently contacted a licensed electrician, J. Novak, who inspected the distribution board. He confirmed that the damage was caused by external lightning-induced overvoltage, noting charred outlet contacts as evidence. I have preserved all damaged items and provided photo documentation to support this claim.
+DECLARATIONS
+By submitting this narrative, I confirm the following statements regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

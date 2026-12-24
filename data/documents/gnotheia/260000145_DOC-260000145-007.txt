@@ -1,0 +1,17 @@
+Invoice No. F260000145
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €2,114.44, Labor €638.14, Disposal €174.13  ... €2,926.71
+  - Wool blend hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Leather recliner armchair (Household contents): Material €1,260.04, Labor €410.41, Disposal €221.84  ... €1,892.29
+  - Cotton percale bed linen set (Household contents): Material €517.71, Labor €134.26, Disposal €82.54  ... €734.51
+  - Ceramic dinnerware collection (Household contents): Replacement item value  ... €592.40
+
+Subtotal: €6,495.91
+VAT 20%: €1,299.18
+Total: €7,795.09

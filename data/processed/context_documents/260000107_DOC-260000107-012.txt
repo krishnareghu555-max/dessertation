@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000107
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Granite composite outdoor worktop slab (House): Repair: materials €2,245.21, labor €4,427.92, disposal €826.87  --> €7,500.00
+  * Powder-coated aluminum pergola roof structure (House): Repair: materials €3,457.26, labor €5,720.50, disposal €2,774.80  --> €11,952.56
+  * Ceramic mosaic tile splashback panel (House): Replacement item value  --> €1,275.00
+  * Fixed stainless steel utility sink unit (House): Repair: materials €223.46, labor €452.04, disposal €20.50  --> €696.00
+  * External rendered masonry cladding (House): Repair: materials €1,777.38, labor €4,081.63, disposal €1,765.40  --> €7,624.41
+
+Assessed total: €29,047.97
+VAT 20%: €5,809.59
+Total assessed: €34,857.56

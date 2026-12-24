@@ -1,0 +1,17 @@
+Invoice No. F260002715
+Supplier: SYN-Contractor-66152
+Address: 218 SYN-Street-66152, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 51 066151
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Main electrical distribution board (House): Replacement item value  ... €1,500.00
+  - Internal copper wiring cables (House): Material €212.74, Labor €416.87, Disposal €170.39  ... €800.00
+  - Standard white plastic wall socket outlets (House): Material €26.71, Labor €50.76, Disposal €22.53  ... €100.00
+  - Circuit breaker panel cover (House): Material €357.11, Labor €805.81, Disposal €337.08  ... €1,500.00
+  - Protective wiring conduit pipes (House): Material €318.43, Labor €373.99, Disposal €107.58  ... €800.00
+
+Subtotal: €4,700.00
+VAT 20%: €940.00
+Total: €5,640.00

@@ -1,0 +1,22 @@
+Site Inspection Report
+Inspector: SYN-Inspector-31412
+Inspection Date: 2026-07-31
+Location: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Property Status: Occupied private residence. Inspection conducted inside dwelling.
+Incident Summary: Loss date 2026-07-26. Late afternoon timeframe. Severe summer thunderstorm with intense lightning activity. Cause identified: Power surge from nearby lightning destroyed household appliances with electronic components. Certified electrician verified distribution board. Confirmed external grid overvoltage. No internal wiring faults detected.
+Damage Assessment by Area:
+Living Room:
+Sony Bravia XR-65A80L Television. Mainboard and power supply unit completely fried. Voltage spike entered via HDMI and power connections. No structural casing damage. Electronic failure total. Condition: Destroyed.
+Denon AVR-X3800H Receiver. Located in audio rack. Amplifier modules and digital signal processor short-circuited. Unit inoperable. Hardware failure verified. Condition: Heavily damaged.
+Home Office:
+Apple MacBook Pro 16-inch. Logic board and charging port assembly destroyed. Backfeed through power outlet confirmed. Operating system and user data intact. Condition: Destroyed.
+Master Bedroom:
+Samsung Galaxy S24 Ultra Smartphone. Battery management system and motherboard melted internally. Device failed to boot. Physical deformation of internal components observed. Condition: Destroyed.
+Kitchen:
+Bose SoundLink Flex Speaker. Internal circuitry and battery pack surged beyond tolerance. Burn marks visible on internal components. Complete electrical failure. Condition: Moderately damaged.
+Playroom:
+Sony PlayStation 5 Digital Edition. Power supply unit and main processing board shorted out. Condition: Destroyed.
+Household Contents:
+Overvoltage damage noted across general household contents. Control boards on minor appliances fried. No structural damage to building. Condition: Moderately damaged.
+Conclusion:
+Damage pattern consistent with high-voltage surge. Significant loss of electronic functionality. Affected equipment disconnected from power. No signs of forced entry or vandalism.

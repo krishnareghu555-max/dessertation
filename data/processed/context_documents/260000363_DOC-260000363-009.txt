@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-63
+- Policy ID: PZ-PBI-000000064
+- Claim ID: 260000363
+- Date of loss: 2026-07-25
+- Date reported: 2026-08-08
+- Risk: Overvoltage
+- Cause of loss: Nearby lightning strike damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to House
+- Damage description: Nearby lightning strike damaged the main electrical entrance panel and distribution board
+- Contact address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+- Contact phone: SYN-Phone+884 66 000066
+- Contact IBAN: VLT00 0000 0000 0000 0000 67
+Damaged items
+- Main Service Entrance Cutout Box (House / Overvoltage): REPAIR  Estimated cost: €9000
+- Primary Consumer Unit Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €900
+- Fixed Copper Feeder Cables (House / Overvoltage): REPAIR  Estimated cost: €8000
+- Integrated Surge Protection Device Module (House / Overvoltage): REPLACEMENT  Estimated cost: €6500
+- Wall-Mounted Isolating Switch Assembly (House / Overvoltage): REPAIR  Estimated cost: €8500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-11 SYN-Family-63, and I am submitting this claim under policy ID PZ-PBI-000000064 regarding the significant damage to my primary residence located at 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country. The incident occurred on Saturday, July 25, 2026, during the late afternoon. On that day, we experienced a severe summer thunderstorm characterized by intense localized lightning activity and heavy rain. Regrettably, a nearby lightning strike damaged the main electrical entrance panel and distribution board, sending a destructive high-voltage surge through the overhead supply line directly into my home’s fixed electrical infrastructure.
+Upon discovering the extent of the overvoltage impact, I immediately took mitigating action by disconnecting the affected equipment from the power source to prevent further hazards. The surge caused catastrophic structural and electrical damage concentrated primarily within my dedicated utility alcove and the adjacent hallway partition. Inside the utility alcove, the main service entrance cutout box behind the secured door was heavily surge-damaged; the cast-iron casing suffered severe thermal warping, and the internal fuse carrier was completely vaporized, leaving charred residues extending into the surrounding brickwork. Directly linked to this, the fixed copper feeder cables running in rigid conduit were burned and heavily damaged, with their PVC insulation jackets blistered and fused together, exposing the copper conductors due to extreme resistive heating.
+The primary consumer unit distribution board mounted on the interior wall of the utility alcove was short-circuited and destroyed. Its steel enclosure is cracked along the upper seam, and multiple molded-case circuit breaker terminals show extensive melting with visible arcing tracks across the main busbar. Bolted onto the DIN rail within this board, the integrated surge protection device module was completely destroyed; its varistor elements catastrophically failed, fracturing the plastic housing and filling the internal compartment with black soot. Additionally, the wall-mounted isolating switch assembly installed on the plasterboard partition separating the utility alcove from the hallway was surge-damaged. The mechanical operating lever is now seized, and distinct burn-through marks penetrate the rear mounting plate directly into the structural stud.
+I have arranged for a certified building electrician to perform a professional assessment of this damage, confirming it resulted from acute electrical overstress unrelated to gradual deterioration or maintenance issues. My contact number is SYN-Phone+884 66 000066, and for settlement purposes, please use IBAN VLT00 0000 0000 0000 0000 67.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

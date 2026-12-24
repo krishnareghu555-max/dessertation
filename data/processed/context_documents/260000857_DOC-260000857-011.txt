@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000857
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Interior load-bearing brick partition wall separating living room and hallway (House): Repair: materials €3,383.20, labor €5,162.85, disposal €1,353.95  --> €9,900.00
+  * Reinforced concrete floor slab supporting first-floor landing area (House): Repair: materials €3,542.96, labor €5,109.21, disposal €1,787.83  --> €10,440.00
+  * Exterior rendered façade panel on northern elevation above ground floor windows (House): Replacement item value  --> €1,400.00
+  * Internal timber staircase stringer and tread assembly connecting ground to upper floor (House): Repair: materials €4,585.03, labor €5,478.85, disposal €1,576.12  --> €11,640.00
+  * Basement retaining wall segment along eastern perimeter boundary (House): Repair: materials €2,398.92, labor €4,874.79, disposal €2,226.29  --> €9,500.00
+
+Assessed total: €42,880.00
+VAT 20%: €8,576.00
+Total assessed: €51,456.00

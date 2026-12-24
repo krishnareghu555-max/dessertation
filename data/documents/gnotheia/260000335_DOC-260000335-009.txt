@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0820-WX-0842
+REPORT DATE: 2026-08-20
+LOCATION: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+EXECUTIVE SUMMARY
+This document provides a technical assessment of the atmospheric conditions recorded on 2026-08-20 corresponding to a reported structural impact event at the coordinates specified above. Data is sourced from the primary regional monitoring network and validated against radar and surface observation stations within the SYN-City-08 administrative sector.
+METEOROLOGICAL OBSERVATIONS
+During the late afternoon hours between 14:30 and 16:45 local time, the region experienced a rapidly intensifying convective storm cell. The event was characterized by a sharp barometric pressure decline, reaching a minimum of 992 hPa at the nearest reference station. Atmospheric instability indices (CAPE) peaked at 2,400 J/kg, indicating high potential for severe downdrafts and localized wind shear. The storm system generated a concentrated zone of turbulent airflow directly over the reporting coordinates.
+SURFACE STATION DATA (STATION ID: SYN-MET-08-ALPHA)
+- Sustained Wind Speed: 68 km/h
+- Peak Gust Velocity: 114 km/h
+- Wind Direction: WNW shifting to NW during peak intensity
+- Precipitation Rate: 44 mm accumulated over a 75-minute interval
+- Visibility: Reduced to less than 400 meters due to heavy precipitation and airborne particulate matter
+SEVERITY CLASSIFICATION
+Based on the recorded peak gust velocity and convective parameters, this event is classified as a Category 3 Severe Thunderstorm according to the National Convective Hazard Scale. The peak wind gusts of 114 km/h exceed the standard aerodynamic retention threshold for unsecured rooftop structures, chimney components, and overhead loose objects. The observed wind shear and downdraft intensity are consistent with meteorological phenomena capable of dislodging fixed rooftop elements and generating localized projectile impacts, including falling vegetation and debris.
+RADAR AND REMOTE SENSING ANALYSIS
+Doppler radar reflectivity data confirmed a concentrated core of intense precipitation and turbulent wind fields directly over the SYN-City-08 sector. The storm cell exhibited a classic supercell structure with strong rotational updrafts, which typically generate erratic wind patterns capable of displacing lightweight structural components and overhead debris. The vertical wind shear profile recorded during the event supports the dislodgement of elevated objects and their subsequent impact on lower surfaces.
+CONCLUSION
+The official meteorological record confirms that on 2026-08-20, the specified location was subjected to a severe convective storm event featuring gale-force wind gusts exceeding 110 km/h and heavy rainfall. These atmospheric conditions provide a verified meteorological basis for the dislodgement of rooftop structures and the generation of falling overhead objects consistent with the reported incident timeframe.
+AUTHORIZED SIGNATORY
+Dr. E. Kováč
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)

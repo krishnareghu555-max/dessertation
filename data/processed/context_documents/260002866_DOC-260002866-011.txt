@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002866
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Three-seater beige fabric sofa (Household contents): Repair: materials €2,739.02, labor €862.23, disposal €66.16  --> €3,667.41
+  * Large rectangular wool-blend area rug (Household contents): Replacement item value  --> €325.50
+  * Solid oak four-shelf bookcase (Household contents): Repair: materials €671.65, labor €157.46, disposal €64.98  --> €894.09
+  * King-size foam core mattress (Household contents): Repair: materials €309.43, labor €139.83, disposal €31.42  --> €480.68
+  * Floor-length cotton blackout curtains (Household contents): Repair: materials €216.38, labor €67.94, disposal €30.68  --> €315.00
+
+Assessed total: €5,682.68
+VAT 20%: €1,136.54
+Total assessed: €6,819.22

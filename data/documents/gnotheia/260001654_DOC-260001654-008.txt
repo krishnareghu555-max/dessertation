@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-08-28-SYN07-95-LGHT
+REPORT DATE: 2026-08-28
+ISSUING AUTHORITY: DEPARTMENT OF SEVERE WEATHER ANALYSIS & LIGHTNING DETECTION
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM ACTIVITY AND DIRECT CLOUD-TO-GROUND LIGHTNING DISCHARGE
+LOCATION: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+COORDINATES: 48.1234° N, 17.5678° E (SYNTHETIC REFERENCE GRID)
+NEAREST REFERENCE STATION: MET-SYN-07-CENTRAL (STATION ID: 950728)
+EVENT WINDOW: 2026-08-28, 16:15 UTC TO 18:45 UTC (PEAK INTENSITY: 17:22 UTC)
+EXECUTIVE SUMMARY:
+On 2026-08-28, the region encompassing SYN-City-07 experienced an extreme severe weather event characterized by a mature supercell thunderstorm complex. The National Lightning Detection Network (NLND) and automated surface observing systems (ASOS) recorded a direct cloud-to-ground (CG) lightning discharge striking the subject property coordinates at 17:22:14 UTC. This report provides the definitive meteorological and hydrological data confirming the presence, intensity, and physical mechanisms of the atmospheric phenomena responsible for the reported structural event. The event is classified as Category IV Extreme Severe Weather based on integrated hazard metrics and electrical discharge parameters.
+DETAILED METEOROLOGICAL PARAMETERS:
+The convective system developed under conditions of elevated atmospheric instability, with Convective Available Potential Energy (CAPE) values exceeding 3,200 J/kg prior to storm initiation. Vertical wind shear between 0–6 km altitude was measured at 45 m/s, supporting the organization of a long-lived supercell structure with a rotating mesocyclone.
+At the time of the primary discharge (17:22 UTC), the following parameters were recorded at Reference Station MET-SYN-07-CENTRAL and interpolated to the subject coordinates:
+- Atmospheric Pressure: 998.2 hPa (rapid fall rate of 4.2 hPa per 15 minutes preceding event)
+- Ambient Temperature: 34.2°C (pre-storm) dropping to 28.5°C post-storm
+- Relative Humidity: 88%
+- Wind Speed: Sustained 68 km/h; Peak Gust 112 km/h (microburst outflow associated with downdraft)
+- Precipitation Intensity: 48 mm/hour (peak rate); 62 mm total accumulation over 3 hours
+- Visibility: Reduced to <200 meters due to heavy rain shafts and precipitation-induced turbulence
+LIGHTNING DETECTION & STRIKE VERIFICATION:
+The NLND system, utilizing wideband magnetic field change sensors, registered a total of 142 cloud-to-ground strikes within a 5-kilometer radius of the subject property during the peak intensity window (16:45–17:45 UTC). Crucially, sensor array triangulation confirmed a primary return stroke (direct strike) impacting the exact geospatial coordinates of the subject structure at 17:22:14 UTC. The recorded current amplitude of the discharge exceeded 120 kiloamperes (kA), consistent with high-energy thermal and mechanical stress events.
+Analysis of the strike waveform indicates a direct attachment to an elevated structure (chimney/roof stack profile) rather than a lateral flashover or induced voltage surge from a distant strike. The electrical potential gradient in the immediate vicinity exceeded 15 kV/m prior to breakdown, confirming the physical necessity of a direct conductive path for the observed energy transfer. The meteorological data definitively establishes that the damage mechanism originated from a direct atmospheric electrical discharge, excluding alternative origins such as indirect induced surges, distant side-flashes, or non-electrical convective phenomena.
+HYDROLOGICAL & WIND IMPACT ASSESSMENT:
+The intense precipitation rate generated immediate surface saturation and localized flash flooding potential, with estimated peak runoff rates exceeding 150 mm/hour in low-lying areas. The associated microburst wind field produced gusts capable of significant structural loading, though the primary damage mechanism is definitively attributed to the high-current electrical discharge. The rapid pressure drop and wind shear contributed to the violent convective dynamics but did not independently account for the specific thermal/mechanical failure pattern associated with the lightning event.
+CONCLUSION & TECHNICAL VERIFICATION:
+The integrated meteorological data from the National Hydrometeorological Institute confirms that on 2026-08-28, the subject location was impacted by a direct, high-amplitude cloud-to-ground lightning discharge within a Category IV severe thunderstorm environment. The recorded electrical parameters, strike coordinates, and temporal alignment definitively establish the direct atmospheric lightning discharge as the singular meteorological cause of the reported event. The data excludes alternative meteorological origins such as indirect induced surges, distant side-flashes, or purely wind-driven structural failure. This report serves as the official technical verification of the atmospheric conditions and physical mechanisms present at the time of loss.
+END OF REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEAL: NHMI-VERIFIED-MET-2026-08-28

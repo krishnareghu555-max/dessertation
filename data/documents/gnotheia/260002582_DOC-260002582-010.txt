@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002582
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Solid oak base kitchen cabinet (Household contents): Repair: materials €505.37, labor €153.26, disposal €91.37  --> €750.00
+  * Linen-blend kitchen towel set (Household contents): Replacement item value  --> €218.56
+  * Upholstered wooden dining chair (Household contents): Repair: materials €501.14, labor €110.47, disposal €162.72  --> €774.33
+  * Woven cotton floor runner (Household contents): Repair: materials €791.23, labor €258.78, disposal €67.94  --> €1,117.95
+  * Ceramic decorative vase (Household contents): Repair: materials €146.74, labor €24.60, disposal €48.53  --> €219.87
+
+Assessed total: €3,080.71
+VAT 20%: €616.14
+Total assessed: €3,696.85

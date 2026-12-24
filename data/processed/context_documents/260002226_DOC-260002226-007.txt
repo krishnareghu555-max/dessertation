@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-26
+- Claim ID: 260002226
+- Date of loss: 2026-08-04
+- Date reported: 2026-08-04
+- Risk: Atmospheric precipitation
+- Cause of loss: Rainwater through chimney vent causing electrical short circuit
+- Loss summary: Damage to House
+- Damage description: Rainwater through chimney vent causing electrical short circuit
+- Contact address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+- Contact phone: SYN-Phone+884 29 000029
+- Contact IBAN: VLT00 0000 0000 0000 0000 30
+Damaged items
+- Painted gypsum plasterboard ceiling panel (House / Atmospheric precipitation): REPAIR  Estimated cost: €1500
+- Internal rendered masonry wall surface (House / Atmospheric precipitation): REPAIR  Estimated cost: €7500
+- Surface-mounted PVC electrical wiring conduit (House / Atmospheric precipitation): REPAIR  Estimated cost: €450
+- Galvanized steel ventilation duct support bracket (House / Atmospheric precipitation): REPAIR  Estimated cost: €1500
+- Softwood timber skirting board (House / Atmospheric precipitation): REPAIR  Estimated cost: €300
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+I, SYN-Given-26 SYN-Family-26, submit claim 260002226 regarding damage at 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country. On Tuesday, August 4, 2026, heavy summer rain penetrated my chimney vent, saturating the chase and kitchen. This caused an electrical short circuit in the fixed wiring. The kitchen plasterboard ceiling panel sagged from water, the utility room masonry wall is stained, and the kitchen PVC wiring conduit swelled. The steel bracket inside the chase corroded, and the kitchen timber skirting board warped. I moved undamaged belongings and started drying immediately. Contact: SYN-Phone+884 29 000029. IBAN: VLT00 0000 0000 0000 0000 30.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

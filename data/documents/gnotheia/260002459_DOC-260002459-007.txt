@@ -1,0 +1,16 @@
+Invoice No. F260002459
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - South-facing basement reinforced concrete foundation wall (approx. 15 meters length) (House): Material €3,822.17, Labor €4,794.25, Disposal €1,383.58  ... €10,000.00
+  - Ground floor interior gypsum plasterboard lining (north corridor section, approx. 8 square meters) (House): Replacement item value  ... €12,000.00
+  - Subfloor treated timber joists (kitchen area, 12 units spanning 3.5 meters each) (House): Material €5,827.35, Labor €10,878.49, Disposal €3,294.16  ... €20,000.00
+  - External basement perimeter render coating (west elevation, approx. 20 square meters) (House): Material €2,826.71, Labor €4,152.45, Disposal €1,020.84  ... €8,000.00
+
+Subtotal: €50,000.00
+VAT 20%: €10,000.00
+Total: €60,000.00

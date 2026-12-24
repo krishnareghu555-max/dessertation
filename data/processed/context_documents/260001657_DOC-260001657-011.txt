@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001657
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * Exterior South Elevation Brickwork Pointing (House): Repair: materials €2,220.34, labor €4,182.19, disposal €957.47  --> €7,360.00
+  * Interior South Wall Plaster Surface (House): Repair: materials €1,887.96, labor €5,111.55, disposal €1,800.49  --> €8,800.00
+  * Over Ceiling Plaster Board Section (House): Repair: materials €1,339.90, labor €2,551.83, disposal €93.96  --> €3,985.69
+  * Solid Wood Parquet Flooring Strip (House): Repair: materials €2,853.13, labor €3,560.67, disposal €1,065.03  --> €7,478.83
+  * Timber Window Sill and Surround Trim (House): Repair: materials €448.59, labor €874.04, disposal €397.37  --> €1,720.00
+
+Assessed total: €29,344.52
+VAT 20%: €5,868.90
+Total assessed: €35,213.42

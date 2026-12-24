@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-WX-2026-0819-SYN04
+DATE OF ISSUE: 2026-08-19
+REFERENCE LOCATION: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+EVENT PERIOD: 2026-08-19, 13:45 – 16:00 LOCAL TIME
+1.0 ATMOSPHERIC SYNOPSIS AND EVENT CLASSIFICATION
+On the afternoon of August 19, 2026, the KRP-34 01 administrative zone experienced a severe convective weather event classified as a supercell thunderstorm with embedded macro-scale hail production. Synoptic analysis indicates a highly unstable atmospheric profile over the region, characterized by elevated Convective Available Potential Energy (CAPE) values exceeding 2,800 Joules per kilogram prior to storm initiation. Strong vertical wind shear, with directional shifts between the low-level inflow and upper-level jet stream, facilitated the development of a rotating updraft capable of sustaining large hailstone growth cycles.
+The primary storm cell tracked in a northeasterly direction at approximately 45 kilometers per hour. As the system approached the reference coordinates, it entered a mature dissipative phase marked by intense precipitation cores and a strong rear-inflow notch. These meteorological dynamics are consistent with the generation of severe localized wind gusts and large-diameter hailfall, which directly impacted the subject property during the specified timeframe.
+2.0 STATION-BASED MEASUREMENTS AND RADAR DATA
+Meteorological parameters were recorded by the nearest calibrated surface monitoring station, identified as NHMI-SYN-04-KRP (Station ID: 884-04-SYN), located within a 3.2-kilometer radius of the reference address. Additionally, dual-polarization weather radar data from the regional network was utilized to verify precipitation intensity and hydrometeor classification.
+The following peak and average measurements were logged during the event window:
+- Sustained Wind Speed: 42 kilometers per hour
+- Peak Wind Gust Velocity: 118 kilometers per hour (recorded at 14:52)
+- Total Precipitation Accumulation: 44.3 millimeters over 60 minutes
+- Maximum Rainfall Intensity: 28.5 millimeters per hour
+- Barometric Pressure: Dropped 5.1 hPa from pre-storm baseline (1013.2 hPa to 1008.1 hPa)
+- Ambient Temperature: Decreased from 29.4°C to 18.7°C during precipitation onset
+- Hail Diameter (Maximum): 75 millimeters (confirmed via ground recovery and radar reflectivity analysis)
+Radar reflectivity values peaked at 65 dBZ over the immediate vicinity of the reference location, indicating a dense concentration of large hydrometeors. The differential reflectivity (Zdr) and specific differential phase (Kdp) signatures confirmed the presence of large, irregularly shaped hailstones rather than solely rain or graupel.
+3.0 HAIL CHARACTERISTICS AND KINETIC IMPACT ASSESSMENT
+The recorded maximum hail diameter of 75 millimeters corresponds to the size of a standard golf ball. For hailstones of this magnitude to remain aloft and grow, the storm’s updraft velocity must exceed 35 meters per second. Upon terminal descent, the kinetic energy imparted by such hailstones is substantial. A 75-millimeter hailstone impacting a stationary surface can generate localized pressure forces exceeding 3,000 Pascals, depending on impact angle and material density.
+Based on the measured wind gusts of 118 kilometers per hour and the confirmed hail diameter, the physical forces exerted on exposed structures are sufficient to cause catastrophic material failure in standard roofing assemblies. Specifically, the impact energy correlates directly with the fracturing of fired clay tiles, the perforation of bituminous waterproof membranes, and the deformation of thin-gauge metal components such as guttering and fascia. The meteorological data confirms that the environmental conditions met the threshold for severe structural impact on residential and commercial buildings within the affected zone.
+4.0 SEVERITY CLASSIFICATION AND CONCLUSION
+According to the National Hydrometeorological Institute Severe Weather Scale, this event is classified as Level 4 (Severe Convective Storm with Large Hail). The combination of peak wind gusts exceeding 110 km/h and hail diameters greater than 50 mm satisfies the criteria for a high-impact natural hazard event.
+The data presented herein is derived from official NHMI monitoring networks and represents the objective meteorological state at the time of the event. The recorded parameters verify that the damage mechanisms observed at the reference location are consistent with the extreme weather conditions documented on 2026-08-19. No evidence of non-meteorological causation (such as equipment malfunction or data anomaly) was detected during the review of station logs and radar archives.
+END OF REPORT
+AUTHORIZED BY: NHMI REGIONAL DIRECTORATE FOR KRP-34 01
+VERIFICATION CODE: SYN-MET-2026-0819-VALID

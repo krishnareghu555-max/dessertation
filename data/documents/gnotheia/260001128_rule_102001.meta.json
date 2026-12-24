@@ -1,0 +1,10 @@
+{
+  "document_id": "260001128_rule_102001",
+  "claim_id": "260001128",
+  "polycontext_id": "2125",
+  "policy_id": "PZ-PHI-000000029",
+  "product": "PHI",
+  "doc_type": "claim_rule",
+  "rule_id": "102001",
+  "source_dataset": "GNOTHEIA_V2"
+}

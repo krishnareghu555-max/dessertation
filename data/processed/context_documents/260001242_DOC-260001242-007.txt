@@ -1,0 +1,17 @@
+Invoice No. F260001242
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Double-walled clay flue liner inside main chimney stack (House): Replacement item value  ... €8,000.00
+  - Timber roof truss assembly supporting rear gable slope (House): Material €6,335.73, Labor €11,019.62, Disposal €2,644.65  ... €20,000.00
+  - Plaster and lath ceiling finish spanning upper hallway corridor (House): Material €3,625.06, Labor €5,195.40, Disposal €1,179.54  ... €10,000.00
+  - Fired-clay brick chimney breast protruding through roofline (House): Material €2,258.04, Labor €4,407.64, Disposal €1,334.32  ... €8,000.00
+  - Softwood floor joists forming first-floor ceiling platform adjacent to hearth (House): Material €2,246.04, Labor €4,700.09, Disposal €387.79  ... €7,333.92
+
+Subtotal: €53,333.92
+VAT 20%: €10,666.78
+Total: €64,000.70

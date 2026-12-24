@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REF: NHMI-2026-0712-045
+DATE OF ISSUE: 2026-07-12
+REFERENCE LOCATION: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+ASSET REFERENCE: Insured Flat (Structural Exposure Assessment)
+METEOROLOGICAL OBSERVATIONS:
+On 2026-07-12, between 14:30 and 16:45 local time, automated monitoring station SYN-WS-10-04, located within the immediate vicinity of the reference coordinates, recorded a severe localized convective thunderstorm event. The primary synoptic feature was a stationary mesoscale convective system characterized by intense vertical development and prolonged precipitation duration.
+RECORDED MEASUREMENTS:
+- Peak Precipitation Intensity: 52.4 mm/hour (sustained for 45 minutes)
+- Total Accumulated Rainfall: 74.8 mm over the two-hour observation window
+- Wind Gusts: 68 km/h (Northwest quadrant)
+- Ambient Relative Humidity: 100% (Saturation)
+- Barometric Pressure: Rapid decline of 9 hPa preceding storm onset
+- Ambient Temperature: 26.4°C at onset, dropping to 21.8°C post-frontal passage
+HYDROLOGICAL IMPACT ASSESSMENT:
+The recorded atmospheric precipitation intensity significantly exceeded standard design thresholds for external building drainage and runoff management systems. Hydrological analysis indicates that rainfall volumes exceeding 45 mm/hour generate immediate surface water saturation on stairwell roofing structures. This excess water volume creates lateral hydrostatic pressure gradients, facilitating moisture tracking along vertical structural planes and potential ingress through shared boundary interfaces. The meteorological data confirms conditions fully capable of producing substantial water saturation of internal Insured Flat surfaces, including plastered partitions, suspended ceilings, and fixed flooring assemblies. Regional radar imagery confirms the storm cell remained directly overhead, sustaining the heavy precipitation load required for the observed physical water transfer.
+SEVERITY CLASSIFICATION:
+- Event Severity: HIGH (Excessive Convective Rainfall)
+- Structural Exposure Risk: ELEVATED
+- Classification Code: MET-TH-RA-04
+CONCLUSION:
+The observed weather parameters are technically consistent with the physical mechanism of atmospheric water ingress affecting the referenced Insured Flat. The scale of atmospheric exposure correlates with significant material saturation requiring remediation. No evidence of secondary hydrological anomalies, such as subsurface groundwater rise or internal plumbing pressure failures, was detected in the regional meteorological network. This report serves as a technical verification of the atmospheric conditions present at the time of material exposure.
+AUTHORIZED BY:
+NHMI Technical Division
+SYN-City-10 Regional Office
++884 102 4500

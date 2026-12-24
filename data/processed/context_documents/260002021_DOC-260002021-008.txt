@@ -1,0 +1,17 @@
+Invoice No. F260002021
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Engineered oak parquet flooring section (Flat): Material €1,222.33, Labor €2,598.86, Disposal €1,178.81  ... €5,000.00
+  - MDF skirting boards along hallway (Flat): Replacement item value  ... €200.00
+  - Timber internal door frame assembly (Flat): Material €221.17, Labor €393.65, Disposal €185.18  ... €800.00
+  - Plasterboard partition wall lining (Flat): Material €1,472.60, Labor €3,399.79, Disposal €1,127.61  ... €6,000.00
+  - Ceramic wall tiling adhesive bed (Flat): Material €1,505.59, Labor €3,235.72, Disposal €1,258.69  ... €6,000.00
+
+Subtotal: €18,000.00
+VAT 20%: €3,600.00
+Total: €21,600.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002716
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Bathroom East Wall Plasterboard Lining (Flat): Replacement item value  --> €5,500.00
+  * Hallway Parquet Flooring Installation (Flat): Repair: materials €1,497.33, labor €2,750.26, disposal €252.41  --> €4,500.00
+  * Bathroom Ceiling Plaster Coat (Flat): Repair: materials €1,014.53, labor €3,066.01, disposal €1,419.46  --> €5,500.00
+  * Internal Door Frame Timbers (Flat): Repair: materials €265.76, labor €353.70, disposal €116.54  --> €736.00
+  * Corridor Skirting Board Assembly (Flat): Repair: materials €37.66, labor €84.80, disposal €27.54  --> €150.00
+
+Assessed total: €16,386.00
+VAT 20%: €3,277.20
+Total assessed: €19,663.20

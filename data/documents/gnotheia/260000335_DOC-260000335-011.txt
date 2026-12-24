@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000335
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Clay Pantile Roof Covering (House): Replacement item value  --> €17,000.00
+  * Lead Valley Flashing (House): Repair: materials €2,249.20, labor €3,728.86, disposal €1,521.94  --> €7,500.00
+  * Bituminous Roof Underlay (House): Replacement item value  --> €19,500.00
+  * Timber Gable Bargeboard (House): Repair: materials €2,338.51, labor €4,683.99, disposal €817.50  --> €7,840.00
+  * Plasterboard Ceiling Lining (House): Repair: materials €2,946.45, labor €6,021.40, disposal €532.15  --> €9,500.00
+
+Assessed total: €61,340.00
+VAT 20%: €12,268.00
+Total assessed: €73,608.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000521
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-03-16
+
+Damage assessment:
+  * Primary timber roof rafter assembly (Outbuilding): Replacement item value  --> €7,500.00
+  * Exterior plywood wall sheathing panels (Outbuilding): Repair: materials €392.56, labor €845.08, disposal €157.36  --> €1,395.00
+  * Steel-reinforced entry door frame (Outbuilding): Repair: materials €187.00, labor €228.79, disposal €134.21  --> €550.00
+  * Double-glazed aluminum window unit (Outbuilding): Replacement item value  --> €750.00
+  * Hardwood floor joist framework (Outbuilding): Repair: materials €1,532.86, labor €2,318.07, disposal €649.07  --> €4,500.00
+  * Seamless aluminum gutter section (Outbuilding): Repair: materials €982.19, labor €2,161.26, disposal €756.55  --> €3,900.00
+
+Assessed total: €18,595.00
+VAT 20%: €3,719.00
+Total assessed: €22,314.00

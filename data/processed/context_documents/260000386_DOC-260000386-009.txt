@@ -1,0 +1,18 @@
+Invoice No. F260000386
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Solid oak freestanding bookcase (Household contents): Material €997.10, Labor €373.26, Disposal €69.93  ... €1,440.29
+  - Woven wool area rug (Household contents): Material €236.76, Labor €58.94, Disposal €54.30  ... €350.00
+  - Cotton quilted bedspread set (Household contents): Replacement item value  ... €561.89
+  - Upholstered fabric reading chair (Household contents): Material €434.81, Labor €186.86, Disposal €110.78  ... €732.45
+  - Hardwood storage trunk (Household contents): Material €451.65, Labor €94.42, Disposal €40.48  ... €586.55
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €139.72, Labor €397.04, Disposal €196.71  ... €733.47
+
+Subtotal: €4,404.65
+VAT 20%: €880.93
+Total: €5,285.58

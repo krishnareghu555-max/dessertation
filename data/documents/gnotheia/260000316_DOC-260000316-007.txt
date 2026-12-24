@@ -1,0 +1,17 @@
+Invoice No. F260000316
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Fixed-frame uPVC window glazing unit (House): Replacement item value  ... €2,000.00
+  - Side-lit entrance door insulated glass panel (House): Material €467.63, Labor €884.41, Disposal €147.96  ... €1,500.00
+  - Casement window outer pane (House): Material €596.62, Labor €1,111.48, Disposal €291.90  ... €2,000.00
+  - Rear elevation tempered glass window (House): Replacement item value  ... €2,000.00
+  - Roof-mounted glazed ventilation unit (House): Material €2,284.87, Labor €3,528.66, Disposal €710.71  ... €6,524.24
+
+Subtotal: €14,024.24
+VAT 20%: €2,804.85
+Total: €16,829.09

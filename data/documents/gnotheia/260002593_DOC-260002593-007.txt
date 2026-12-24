@@ -1,0 +1,18 @@
+Invoice No. F260002593
+Supplier: SYN-Contractor-56073
+Address: 129 SYN-Street-56073, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 056072
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Solid oak hallway storage bench with upholstered seat (Household contents): Replacement item value  ... €1,857.08
+  - Hand-knotted wool area rug, beige and charcoal pattern (Household contents): Material €238.95, Labor €79.04, Disposal €32.01  ... €350.00
+  - Cotton linen wardrobe panel curtains (Household contents): Material €243.39, Labor €88.37, Disposal €18.24  ... €350.00
+  - Leather-bound hardcover personal library collection (Household contents): Material €1,241.60, Labor €529.51, Disposal €96.89  ... €1,868.00
+  - Ceramic decorative display vase set (Household contents): Material €501.13, Labor €193.07, Disposal €128.42  ... €822.62
+  - Cashmere blend throw blankets (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €5,597.70
+VAT 20%: €1,119.54
+Total: €6,717.24

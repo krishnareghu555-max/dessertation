@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-07-LT-001
+Date of Issuance: 2026-08-07
+SUBJECT: METEOROLOGICAL AND HYDROLOGICAL CONDITIONS ASSESSMENT
+LOCATION: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+EVENT DATE/TIME: 07 August 2026, 14:00 – 18:00 Local Standard Time
+1. EXECUTIVE SUMMARY
+This official report documents the atmospheric and hydrological parameters recorded by the National Hydrometeorological Institute (NHMI) synoptic network for the specified coordinates on 07 August 2026. The data confirms the presence of a severe convective storm system characterized by intense electrical activity, rapid barometric fluctuations, and localized heavy precipitation. The environmental conditions observed were highly conducive to direct atmospheric electrical discharges and associated thermal effects on elevated conductors and surface-level materials.
+2. OBSERVATION STATIONS
+Primary Reference: NHMI-SYN-001 (Regional Synoptic Node)
+Local Micro-Station: NHMI-SYN-004 (Proximity Sensor Array)
+Data Integrity: Verified and calibrated according to international meteorological standards.
+3. METEOROLOGICAL MEASUREMENTS
+The following parameters were recorded during the active phase of the storm event:
+- Atmospheric Pressure: Rapid decline from 1012 hPa to 995 hPa within a 45-minute window, indicating strong convective uplift and downdraft activity.
+- Wind Velocity: Sustained winds of 35–40 km/h with peak gusts reaching 65 km/h. Vertical wind shear values exceeded 20 knots between standard atmospheric levels.
+- Precipitation: Intense rainfall rates peaked at 38 mm/hr. Total accumulated precipitation for the event duration was 45 mm. The high surface moisture content created a highly conductive atmospheric environment.
+- Temperature Profile: Ambient temperatures dropped from 27°C to 19°C post-onset, consistent with evaporative cooling and cold downdrafts.
+- Electrical Activity: The lightning detection network recorded a high density of discharges. Cloud-to-ground (CG) strikes exceeded 120 events within a 5-kilometer radius. The strike polarity ratio indicated a mature, electrically charged cumulonimbus structure.
+4. SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified as follows:
+- Convective Storm Severity: Category 3 (Severe)
+- Lightning Risk Index: Level 5 (Extreme)
+- Hydrological Impact: Level 2 (Localized Flash Flooding Potential)
+- Atmospheric Instability: High Convective Available Potential Energy (CAPE > 2500 J/kg) with a strongly negative Lift Index, confirming conditions optimal for deep convection and direct electrical discharge.
+5. TECHNICAL ENVIRONMENTAL ASSESSMENT
+The atmospheric profile exhibited significant thermodynamic instability and vertical wind shear, creating an environment highly favorable for the development of intense lightning-producing storms. The recorded electrical density and positive CG strike frequency confirm a high probability of direct atmospheric strikes to elevated points and conductive materials within the observation zone. The combination of heavy precipitation and rapid pressure changes further supports the presence of localized thermal and mechanical stress on exposed surfaces and materials. The meteorological data confirms that the environmental conditions on this date were sufficient to generate the reported phenomena of direct electrical discharge and associated localized environmental impacts on surface-level objects.
+6. CONCLUSION
+The NHMI officially confirms that a severe thunderstorm event with extreme lightning activity and heavy precipitation occurred at the specified location on 07 August 2026. The recorded atmospheric parameters align with the physical requirements for direct lightning strikes and the subsequent environmental effects on surface-level objects and materials.
+END OF REPORT

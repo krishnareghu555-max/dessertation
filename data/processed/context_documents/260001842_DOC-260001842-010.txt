@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001842
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Ground-floor load-bearing partition wall (Flat): Repair: materials €1,687.66, labor €4,090.86, disposal €1,721.48  --> €7,500.00
+  * Main entrance timber doorframe and threshold (Flat): Replacement item value  --> €4,500.00
+  * Internal plaster finish on ground floor walls (Flat): Repair: materials €2,282.83, labor €3,861.18, disposal €1,695.99  --> €7,840.00
+  * Floor screed and subfloor in entrance zone (Flat): Repair: materials €2,042.06, labor €4,077.31, disposal €840.63  --> €6,960.00
+  * Ground-floor window sill and sealing profile (Flat): Repair: materials €380.30, labor €606.91, disposal €112.79  --> €1,100.00
+
+Assessed total: €27,900.00
+VAT 20%: €5,580.00
+Total assessed: €33,480.00

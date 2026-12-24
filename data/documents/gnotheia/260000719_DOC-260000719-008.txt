@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-19
+- Policy ID: PZ-PHI-500000020
+- Claim ID: 260000719
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-04
+- Risk: Groundwater
+- Cause of loss: Groundwater accumulated in crawl space affecting the floor above
+- Loss summary: Damage to Household contents
+- Damage description: Groundwater accumulated in crawl space affecting the floor above
+- Contact address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+- Contact phone: SYN-Phone+884 22 000022
+- Contact IBAN: VLT00 0000 0000 0000 0000 23
+Damaged items
+- Solid oak dining chair set (Household contents / Groundwater): REPAIR  Estimated cost: €500
+- Thick wool area rug (Household contents / Groundwater): REPAIR  Estimated cost: €192
+- Fabric upholstered armchair (Household contents / Groundwater): REPAIR  Estimated cost: €600
+- Particle board storage cabinet (Household contents / Groundwater): REPLACEMENT  Estimated cost: €1200
+- Cotton blend curtains (Household contents / Groundwater): REPAIR  Estimated cost: €300
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+I, SYN-Given-19 SYN-Family-19 (Policy PZ-PHI-500000020), report a loss on 2026-08-03 at 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country. Groundwater accumulated in crawl space affecting the floor above, damaging my dining chairs, hallway rug, living room armchair, utility cabinet, and bedroom curtains. IMMEDIATE MITIGATING ACTION was taken; I moved items, removed water, and aired rooms. I confirm the damaged household contents are OWNED by me, the location is for PRIVATE RESIDENTIAL purposes, there are NO material risk increases, and I allow inspection.

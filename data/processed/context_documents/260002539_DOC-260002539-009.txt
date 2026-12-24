@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-17
+Station ID: NHMI-LWR-SYN02-A
+Location: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with High-Energy Cloud-to-Ground Discharge
+METEOROLOGICAL DATA: Automated monitoring recorded peak wind gusts of 46 km/h and localized rainfall intensity of 32 mm/hr between 14:30 and 16:00. The NHMI Lightning Detection Network (LDN) logged a confirmed direct cloud-to-ground (CG) strike at 15:42, with a measured current amplitude exceeding 30 kA. Rapid barometric pressure drop to 996 hPa preceded the event. Atmospheric shockwave propagation and localized electromagnetic pulse were consistent with a high-intensity direct impact at the specified location.
+SEVERITY ASSESSMENT: Category 4 (Extreme Electrical Hazard)
+AUTHORIZATION: Chief Meteorologist, NHMI Regional Operations Center.

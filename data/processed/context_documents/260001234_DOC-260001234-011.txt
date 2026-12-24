@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001234
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Built-in solid wood kitchen base unit carcasses (House): Replacement item value  --> €19,500.00
+  * Glazed ceramic wall tiling (House): Repair: materials €2,536.05, labor €5,499.76, disposal €1,464.19  --> €9,500.00
+  * Painted interior plaster partition walls (House): Repair: materials €1,776.66, labor €5,614.65, disposal €2,108.69  --> €9,500.00
+  * Varnished timber floor skirting boards (House): Repair: materials €4,150.09, labor €5,766.15, disposal €1,123.76  --> €11,040.00
+
+Assessed total: €49,540.00
+VAT 20%: €9,908.00
+Total assessed: €59,448.00

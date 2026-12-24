@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001112
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * External Service Cutout Box (House): Replacement item value  --> €7,680.00
+  * Fixed Internal Ring Circuit Wiring (House): Replacement item value  --> €750.00
+  * Wall-Mounted Double-Gang Socket Outlets (House): Repair: materials €25.30, labor €55.68, disposal €8.02  --> €89.00
+
+Assessed total: €10,004.00
+VAT 20%: €2,000.80
+Total assessed: €12,004.80

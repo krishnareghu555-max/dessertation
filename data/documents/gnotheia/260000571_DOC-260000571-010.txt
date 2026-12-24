@@ -1,0 +1,13 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Station ID: SYN-MET-04-KRP14
+Report Date: 2026-07-11
+Location: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm (Category 3)
+Observation Window: 14:00–18:00 Local Time
+Meteorological Measurements:
+- Total Precipitation: 42.5 mm
+- Peak Wind Gust: 88 km/h (Northwesterly)
+- Lightning Activity: 147 cloud-to-ground strikes within 5 km radius; peak electric field intensity > 12 kV/m.
+- Barometric Pressure: Rapid fall from 1008 hPa to 998 hPa.
+Summary: Automated monitoring confirms a localized severe thunderstorm with high electrostatic potential and frequent lightning discharges. Observed parameters exceed national thresholds for convective storm warnings.

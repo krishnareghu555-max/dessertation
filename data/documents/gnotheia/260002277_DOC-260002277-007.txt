@@ -1,0 +1,17 @@
+Invoice No. F260002277
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Fixed 1.5-meter oak-effect kitchen cabinet run (Flat): Replacement item value  ... €15,000.00
+  - Standard gypsum plasterboard partition wall (Flat): Material €1,653.09, Labor €3,542.18, Disposal €804.73  ... €6,000.00
+  - High-pressure laminate floor covering (Flat): Material €2,312.21, Labor €4,172.50, Disposal €1,515.29  ... €8,000.00
+  - Suspended mineral fiber acoustic ceiling (Flat): Material €2,105.32, Labor €3,432.70, Disposal €461.98  ... €6,000.00
+  - Solid pine internal door frame (Flat): Material €232.01, Labor €423.09, Disposal €144.90  ... €800.00
+
+Subtotal: €35,800.00
+VAT 20%: €7,160.00
+Total: €42,960.00

@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-WXR-2026-08-18-003
+Date of Issue: 2026-08-18
+Reporting Authority: Division of Convective Storm Analysis
+1. EVENT OVERVIEW
+On August 18, 2026, the National Hydrometeorological Institute (NHMI) confirmed the occurrence of a severe convective storm event affecting the SYN-City-03 region. This report provides the official meteorological verification of the atmospheric conditions prevailing at the time of the incident, specifically regarding the location coordinates: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. The analysis is based on data collected from automated synoptic stations and radar reflectivity profiles active during the event window.
+2. MONITORING STATION DATA
+Primary data was sourced from Station ID: NHMI-AUTO-SYN03-SEC01, located approximately 1.4 kilometers northwest of the subject coordinates. The station operated within full functional capacity throughout the event period. Time of Onset: 15:12 Local Time Duration of Peak Activity: 45 minutes Precipitation Intensity: Peak rate recorded at 48 millimeters per hour. Total accumulation for the event was 32 millimeters. Hail Characteristics: Radar and ground sensors detected hailstones with a maximum diameter of 3.8 centimeters. Wind Velocity: Sustained winds averaged 42 km/h, with peak gusts reaching 95 km/h from the North-Northwest sector. Atmospheric Instability: Convective Available Potential Energy (CAPE) values exceeded 2,500 J/kg prior to storm initiation, indicating a highly unstable atmospheric profile conducive to severe weather.
+3. SEVERITY CLASSIFICATION
+Based on the NHMI Standardized Severity Index (SSI) for convective events, this storm is classified as Level 4 (Severe). The classification is derived from the simultaneous occurrence of:
+1. Hail diameter exceeding the 2.5 cm threshold.
+2. Wind gusts surpassing 85 km/h.
+3. Precipitation rates exceeding local drainage capacity limits.
+4. HYDROMETEOROLOGICAL IMPACT ASSESSMENT
+The recorded meteorological parameters indicate a high-energy event capable of inflicting physical stress on residential environments. The specific combination of large-diameter hail and intense precipitation creates a dual-risk scenario. The hail impact parameters are consistent with the potential to compromise exterior building envelopes. Concurrently, the precipitation intensity (48 mm/hr) significantly exceeds the absorption and drainage thresholds typical for the urban zone.
+From a hydrological perspective, the rapid influx of water associated with these conditions, particularly when coupled with compromised exterior barriers due to hail impact, results in a high probability of water ingress. This ingress mechanism is the primary driver for damage to movable property and household contents located within the interior of the residence. The data confirms that the atmospheric conditions were sufficient to cause the reported loss scenario through natural weather forces.
+5. CERTIFICATION
+The NHMI certifies that the weather data presented herein is accurate and reflects the conditions on August 18, 2026. The recorded parameters of wind, hail, and precipitation verify the presence of a severe weather event capable of causing the described damage to household contents via water ingress and impact.
+Signed:
+Dr. A. V. Novak
+Chief Meteorologist, SYN-City-03 District
+National Hydrometeorological Institute

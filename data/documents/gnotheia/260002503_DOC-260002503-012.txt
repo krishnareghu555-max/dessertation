@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002503
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Moisture-resistant plasterboard lining on internal kitchen partition wall (House): Repair: materials €2,641.23, labor €6,093.02, disposal €765.75  --> €9,500.00
+  * Ceramic tile flooring and cementitious adhesive bed in hallway (House): Replacement item value  --> €7,500.00
+  * Built-in laminated particle board kitchen base cabinet unit (House): Replacement item value  --> €18,600.00
+  * Painted MDF skirting boards along living room perimeter (House): Repair: materials €62.23, labor €135.62, disposal €63.15  --> €261.00
+  * Timber floor joists and boarding beneath ground floor finish (House): Repair: materials €3,231.56, labor €6,106.88, disposal €1,821.56  --> €11,160.00
+
+Assessed total: €47,021.00
+VAT 20%: €9,404.20
+Total assessed: €56,425.20

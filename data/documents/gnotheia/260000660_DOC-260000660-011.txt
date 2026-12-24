@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000660
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Solid pine wall-mounted bookcase (Household contents): Repair: materials €1,098.92, labor €342.72, disposal €154.56  --> €1,596.20
+  * Hand-knotted wool area rug (Household contents): Replacement item value  --> €300.00
+  * Oak wooden dining sideboard (Household contents): Repair: materials €1,011.54, labor €361.05, disposal €362.29  --> €1,734.88
+  * Ceramic glazed floor vase (Household contents): Replacement item value  --> €7,602.63
+  * Linen upholstered sofa cushions (Household contents): Repair: materials €160.52, labor €22.49, disposal €16.99  --> €200.00
+
+Assessed total: €11,433.71
+VAT 20%: €2,286.74
+Total assessed: €13,720.45

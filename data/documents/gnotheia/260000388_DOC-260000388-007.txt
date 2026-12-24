@@ -1,0 +1,16 @@
+Invoice No. F260000388
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Solid pine dining chair (Household contents): Replacement item value  ... €799.69
+  - Woven cotton hallway runner (Household contents): Replacement item value  ... €1,936.48
+  - Brass-framed wall mirror (Household contents): Replacement item value  ... €758.65
+  - Ceramic kitchen storage jars (Household contents): Replacement item value  ... €286.01
+
+Subtotal: €3,780.83
+VAT 20%: €756.17
+Total: €4,537.00

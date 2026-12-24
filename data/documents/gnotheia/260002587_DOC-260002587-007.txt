@@ -1,0 +1,17 @@
+Invoice No. F260002587
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Three-seater charcoal-grey microfiber sofa (Household contents): Material €2,507.26, Labor €432.24, Disposal €426.67  ... €3,366.17
+  - Solid oak rectangular dining table (Household contents): Material €1,903.49, Labor €506.04, Disposal €517.18  ... €2,926.71
+  - Egyptian cotton sateen duvet cover set (Household contents): Replacement item value  ... €763.00
+  - Hand-woven wool hallway runner rug (Household contents): Material €209.03, Labor €89.80, Disposal €51.17  ... €350.00
+  - Laminated hardcover document storage box (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €7,555.88
+VAT 20%: €1,511.18
+Total: €9,067.06

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002408
+Assessor: SYN-Inspector-87993
+Address: 81 SYN-Street-87993, SYN-City-03, KRP-47 01, SYN-Country
+Property Address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 92 087992
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Concrete Plain Clay Roof Tiles (House): Repair: materials €4,646.39, labor €11,595.60, disposal €3,258.01  --> €19,500.00
+  * Double-Glazed uPVC Window Units (House): Replacement item value  --> €1,900.00
+  * Aluminum Rainwater Guttering System (House): Repair: materials €2,564.26, labor €3,162.08, disposal €1,633.66  --> €7,360.00
+  * Integrated Stone Patio Surfacing (House): Repair: materials €1,694.79, labor €3,142.45, disposal €694.31  --> €5,531.55
+
+Assessed total: €34,291.55
+VAT 20%: €6,858.31
+Total assessed: €41,149.86

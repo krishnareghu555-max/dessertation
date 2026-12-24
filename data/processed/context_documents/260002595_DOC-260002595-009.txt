@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002595
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Integrated stone countertop slab (House): Repair: materials €3,101.17, labor €4,074.76, disposal €324.07  --> €7,500.00
+  * Aluminum-framed retractable canopy (House): Repair: materials €2,347.39, labor €4,186.86, disposal €965.75  --> €7,500.00
+  * Exterior rendered facade panel (House): Repair: materials €288.28, labor €967.39, disposal €144.33  --> €1,400.00
+  * Tempered glass windbreak screen (House): Replacement item value  --> €6,880.00
+  * Composite decking platform boards (House): Repair: materials €1,250.70, labor €2,381.80, disposal €598.61  --> €4,231.11
+  * Roof valley gutter assembly (House): Repair: materials €3,255.61, labor €6,394.83, disposal €1,880.82  --> €11,531.26
+
+Assessed total: €39,042.37
+VAT 20%: €7,808.47
+Total assessed: €46,850.84

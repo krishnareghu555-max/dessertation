@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002235
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Galvanized steel roof ridge vent cowl (House): Replacement item value  --> €19,600.00
+  * Terracotta chimney stack cap (House): Replacement item value  --> €7,500.00
+  * Copper expansion flashing strip (House): Repair: materials €2,530.42, labor €3,151.61, disposal €1,197.97  --> €6,880.00
+  * Interlocking clay roof tiles (localized cluster) (House): Repair: materials €4,514.21, labor €9,817.48, disposal €3,668.31  --> €18,000.00
+  * Aluminum soffit ventilation panel (House): Repair: materials €553.57, labor €694.79, disposal €151.64  --> €1,400.00
+
+Assessed total: €53,380.00
+VAT 20%: €10,676.00
+Total assessed: €64,056.00

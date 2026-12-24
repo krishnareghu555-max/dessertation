@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT ID: NHMI-2026-0824-SYN-07-WND
+DATE OF ISSUANCE: 2026-08-24
+REFERENCE LOCATION: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+SUBJECT: Verification of Severe Thunderstorm Conditions and Wind Dynamics
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has conducted a technical review of meteorological data recorded on 24 August 2026, between the hours of 13:00 and 17:00 local time. The objective of this assessment is to verify the atmospheric conditions prevailing at the time of the reported incident involving damage to household contents at the specified address. The data confirms the occurrence of a severe convective storm cell characterized by extreme wind gusts, rapid barometric pressure drops, and intense precipitation, consistent with the reported mechanism of loss.
+2. SYNOPTIC SITUATION AND ATMOSPHERIC INSTABILITY
+On the afternoon of 24 August 2026, a highly unstable air mass was present over the central region of SYN-Country. Satellite imagery and upper-air soundings indicated a strong convergence zone moving southeastward from the border regions. The Convective Available Potential Energy (CAPE) values exceeded 2,500 J/kg, indicating a high potential for strong updrafts and severe downdrafts.
+Radar reflectivity data from the regional network (Station SYN-RAD-04) identified a supercell thunderstorm structure passing directly over the coordinates of SYN-City-07. The storm exhibited a hook echo signature, indicative of a mesocyclone, which typically generates localized wind events of extreme intensity. The storm cell remained active in the vicinity of the reported location for approximately forty-five minutes, maintaining a high degree of turbulence.
+3. LOCAL METEOROLOGICAL OBSERVATIONS
+Data was retrieved from the nearest automated surface observing station, designated as Station ID: SYN-MET-07-KRP, located within a 3.5-kilometer radius of the incident site. The following parameters were recorded during the peak of the storm event: **Wind Speed (Sustained):** 62 km/h (Direction: Southwest 240°) **Wind Gusts (Peak):** 108 km/h (Recorded at 15:42 local time) **Wind Gust Duration:** Sustained gusts exceeding 80 km/h persisted for 12 minutes. **Barometric Pressure:** Dropped rapidly from 1012 hPa to 994 hPa within a 30-minute window. **Precipitation Intensity:** 38 mm/hour recorded at the peak of the event. **Visibility:** Reduced to less than 500 meters due to heavy rain and blowing debris.
+The recorded peak gust of 108 km/h corresponds to Force 9 on the Beaufort Scale (Strong Gale), a classification associated with widespread structural damage, the uprooting of trees, and the ability to lift heavy, unsecured objects into the air.
+4. HAZARD ANALYSIS AND IMPACT CORRELATION
+The meteorological conditions recorded on this date created a high-risk environment for the displacement of external objects. The combination of extreme wind gusts and the low-pressure gradient created significant aerodynamic lift forces.
+Based on the wind dynamics, the storm possessed the kinetic energy necessary to propel unsecured external objects into a ballistic trajectory. The impact of such debris against residential structures can result in the immediate failure of glazing and building envelopes.
+Once the structural integrity of the building was compromised by the external impact, the storm dynamics facilitated the ingress of wind-driven rain and secondary debris. This ingress directly affected the interior environment. The recorded precipitation levels and wind velocity were sufficient to cause rapid saturation and physical displacement of household contents situated near the point of entry. The damage pattern described—specifically the water saturation and physical trauma to furniture, textiles, and shelving units—is fully consistent with the hydrological and aerodynamic forces measured during this event.
+5. SEVERITY CLASSIFICATION
+Based on the National Severe Weather Scale utilized by the NHMI, this event is classified as: **Category:** SEVERE THUNDERSTORM **Risk Level:** HIGH (Level 3) **Primary Hazard:** Extreme Wind Gusts and Debris Projection
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on 24 August 2026, a severe thunderstorm with destructive wind speeds and heavy precipitation affected the location at 47 SYN-Street-47, SYN-City-07. The meteorological data supports the occurrence of an event capable of generating airborne debris and subsequent structural breach, leading to the reported damage to household contents.
+Report Prepared By:
+Dr. L. Kováčik, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01, SYN-Country
+Phone: SYN-Phone+884 00 123456

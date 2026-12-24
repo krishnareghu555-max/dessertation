@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-14
+- Policy ID: PZ-PHI-500000015
+- Claim ID: 260000614
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-14
+- Risk: Overvoltage
+- Cause of loss: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Dishwasher base board and motor destroyed by overvoltage after warranty
+- Contact address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+- Contact phone: SYN-Phone+884 17 000017
+- Contact IBAN: VLT00 0000 0000 0000 0000 18
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Sony PlayStation 5 CFI-1215B (Electronic devices / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-14 SYN-Family-14, and I am submitting this claim under policy ID PZ-PHI-500000015 regarding a loss event that occurred on July 7, 2026. I am formally reporting this incident on July 14, 2026, for damage sustained at my primary residence located at 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country.
+On the afternoon of Tuesday, July 7, the property was fully occupied when a severe summer thunderstorm struck the area. The storm brought heavy rainfall and frequent cloud-to-ground lightning, which induced a dangerous overvoltage surge through the local utility grid. This electrical surge propagated directly into our home’s wiring and caused immediate, irreversible damage to several connected appliances and electronics.
+The most significant damage occurred to my dishwasher. To be precise, the dishwasher base board and motor destroyed by overvoltage after warranty. The unit is now completely non-functional, and the electrician confirmed the damage was total. Beyond the dishwasher, the surge also damaged general household contents and specific electronic devices, including my Sony PlayStation 5 CFI-1215B, which suffered moderate damage due to the overvoltage event.
+As soon as the incident occurred, I took immediate steps to limit the impact. I disconnected the affected equipment from the power source to prevent further destruction. I also arranged for a professional assessment, and a licensed electrician visited the site to verify the cause. The electrician confirmed that the damage resulted from an external transient overvoltage surge linked to the storm, ruling out any issues related to gradual wear or internal defects.
+- Miele WCR860 WCS washing machine: Estimated cost: €450
+- Panasonic NN-ST651M microwave oven: Estimated cost: €450
+- DeLonghi Magnifica S ECAM 22.110.B coffee machine: Estimated cost: €450
+- TP-Link Archer AX50 dual-band wireless router: Estimated cost: €450
+Declarations
+I confirm the following facts regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., disconnecting equipment).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

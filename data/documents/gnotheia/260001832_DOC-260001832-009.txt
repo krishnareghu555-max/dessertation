@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-09-02-SYN-05-WX
+DATE OF ISSUE: 2026-09-02
+LOCATION: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+REFERRING STATION: NHMI-SYN-05-02 (SYN-City-05 Central Observatory)
+1. EXECUTIVE SUMMARY
+This report provides a technical meteorological assessment of atmospheric conditions recorded on 2026-09-02 in the vicinity of the specified location. Data indicates the passage of a severe convective system characterized by high-velocity wind events and intense precipitation rates. These conditions are consistent with mechanical failure of vegetation (branch detachment) and rapid surface water saturation, creating a high-risk environment for damage to exposed and stored household contents.
+2. METEOROLOGICAL OBSERVATIONS Observation Period: Late Afternoon (14:00 – 18:00 Local Time) Weather Phenomenon: Severe Thunderstorm with Embedded Downburst Activity Atmospheric Pressure: 996 hPa (Rapidly Falling Trend) Temperature: 18°C (Surface), with significant vertical temperature gradient.
+3. WIND DATA ANALYSIS
+Station NHMI-SYN-05-02 recorded extreme wind parameters during the event window: Maximum Sustained Wind Speed: 54 km/h (Direction: North-Northwest). Peak Gust Velocity: 98 km/h. Wind Shear Index: High (>20 knots per 1,000 ft). Technical Assessment: The recorded peak gust of 98 km/h significantly exceeds the standard wind-loading threshold for mature deciduous branches (typically 60–70 km/h). Such velocity generates sufficient aerodynamic drag and torque to induce natural structural failure in vegetation, resulting in falling debris. This wind event directly correlates with the mechanical force required to displace objects and impact stored household contents.
+4. HYDROLOGICAL AND PRECIPITATION DATA Total Precipitation (Event Duration): 62 mm. Peak Intensity (1-Hour Interval): 45 mm/hour. Rainfall Type: Convective/Torrential. Technical Assessment: The precipitation rate of 45 mm/hour represents a high-intensity event capable of overwhelming standard drainage capacity and surface permeability. This volume of water creates immediate conditions for surface runoff and rapid moisture infiltration into non-hermetic storage areas. Such hydrological conditions are sufficient to cause saturation, water damage, and degradation of porous household contents, including textiles, paper, and wood products.
+5. CONCLUSION
+The meteorological data confirms that on 2026-09-02, the location was subjected to a severe weather event. The combination of peak wind gusts near 100 km/h and torrential rainfall exceeding 40 mm/hour constitutes a documented natural hazard. These specific atmospheric parameters provide the causal link for the detachment of natural objects (branches) and the subsequent water infiltration affecting household contents at the reported site.
+AUTHORIZED BY:
+Dr. H. V. Kolar, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-05 Operations Center

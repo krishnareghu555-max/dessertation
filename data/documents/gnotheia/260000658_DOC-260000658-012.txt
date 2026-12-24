@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000658
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Thick wool area rug (Household contents): Replacement item value  --> €364.00
+  * Solid wood dining table (Household contents): Repair: materials €1,767.60, labor €597.53, disposal €144.31  --> €2,509.44
+  * Cotton linen curtain set (Household contents): Replacement item value  --> €300.00
+  * Decorative ceramic floor vase (Household contents): Replacement item value  --> €11,474.66
+  * Upholstered armchair (Household contents): Repair: materials €759.39, labor €342.71, disposal €51.00  --> €1,153.10
+
+Assessed total: €15,801.20
+VAT 20%: €3,160.24
+Total assessed: €18,961.44

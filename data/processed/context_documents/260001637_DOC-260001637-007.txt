@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-31-SYN-10-40
+DATE OF ISSUE: 2026-07-31
+1. EVENT IDENTIFICATION
+Date of Incident: 2026-07-31
+Time Window: 15:20 – 16:45 Local Standard Time
+Reporting Coordinates: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+Affected Asset: Residential Flat Balcony Envelope
+2. PRIMARY MONITORING STATION DATA
+Reference Station ID: SYN-WS-10-040 (Urban Convective Microclimate Array)
+Calibration Status: Certified / Operational
+Recorded Meteorological Parameters:
+- Maximum Instantaneous Wind Gust: 118.4 km/h (Direction: NW)
+- Sustained Wind Speed (10-minute average): 72.5 km/h
+- Atmospheric Surface Pressure: 991.2 hPa (Rapid fall rate: -4.2 hPa/hr)
+- Precipitation Accumulation: 38.5 mm within 2-hour interval
+- Ambient Air Temperature: 27.8 °C
+- Relative Humidity: 89%
+- Visibility: Reduced to <200 meters due to heavy convective rainfall
+3. METEOROLOGICAL AND ATMOSPHERIC ANALYSIS
+The atmospheric conditions recorded on 2026-07-31 correspond to a severe localized convective thunderstorm cell. Thermodynamic profiling indicates high convective available potential energy (CAPE > 2500 J/kg), generating strong vertical updrafts followed by intense microburst downdrafts. The rapid barometric pressure decline and high wind shear created localized high-velocity wind gusts exceeding standard structural load thresholds for mature vegetation.
+Hydrological monitoring confirms antecedent soil saturation levels at 92% capacity in the immediate vicinity of the reporting coordinates. This saturation, combined with the lateral kinetic force exerted by the recorded wind gusts, significantly reduced the root-soil friction coefficient and increased the gravitational load on overhanging branches. The measured kinetic energy of the wind field is scientifically consistent with the detachment of mature, decay-compromised branches and subsequent impact upon the designated residential flat balcony structure.
+4. SEVERITY CLASSIFICATION
+- Wind Event Classification: Severe (Level 4 Hazard)
+- Storm Type: High-Impact Convective Cell with Downburst Characteristics
+- Peril Category: Natural Wind/Storm Event
+- Impact Confirmation: Meteorological parameters confirm sufficient force to induce structural failure of external vegetation impacting the flat envelope.
+5. OFFICIAL INSTITUTE STATEMENT
+The National Hydrometeorological Institute certifies that the recorded meteorological and hydrological data for 2026-07-31 at the specified coordinates constitute a severe natural weather event. The documented wind velocities, precipitation intensity, and atmospheric instability exceed established thresholds for high-velocity wind hazards and provide the technical basis for the reported natural peril incident.
+Authorized Signature:
+Dr. SYN-Meteo-Dir-01
+Chief Meteorologist, SYN-City-10 Regional Division
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)

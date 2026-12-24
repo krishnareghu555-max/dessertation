@@ -1,0 +1,18 @@
+Invoice No. F260001275
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Samsung QN90B Neo QLED 65-Inch Smart TV (Electronic devices): Replacement item value  ... €3,346.84
+  - Sony PlayStation 5 Disc Edition (Electronic devices): Replacement item value  ... €656.21
+  - Apple MacBook Pro 16-inch M2 Max (Electronic devices): Replacement item value  ... €2,468.28
+  - TP-Link Archer AX6000 Wi-Fi 6 Router (Electronic devices): Replacement item value  ... €582.44
+  - Dark charcoal grey velvet three-seater sofa (Household contents): Replacement item value  ... €3,500.00
+  - Hand-woven wool area rug (Household contents): Material €258.93, Labor €66.59, Disposal €24.48  ... €350.00
+
+Subtotal: €10,903.77
+VAT 20%: €2,180.75
+Total: €13,084.52

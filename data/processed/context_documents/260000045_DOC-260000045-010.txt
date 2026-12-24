@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000045
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Solid oak staircase newel post (House): Repair: materials €2,720.60, labor €4,066.38, disposal €713.02  --> €7,500.00
+  * Load-bearing interior masonry wall (House): Repair: materials €2,710.11, labor €5,390.76, disposal €1,399.13  --> €9,500.00
+  * Cast iron staircase balustrade (House): Repair: materials €2,336.66, labor €3,184.26, disposal €1,979.08  --> €7,500.00
+  * Reinforced plaster ceiling section (House): Repair: materials €1,778.14, labor €3,940.10, disposal €1,223.35  --> €6,941.59
+  * Timber floor joist assembly (House): Repair: materials €3,155.02, labor €6,725.28, disposal €1,519.70  --> €11,400.00
+
+Assessed total: €42,841.59
+VAT 20%: €8,568.32
+Total assessed: €51,409.91

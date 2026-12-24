@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001957
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Red Clay Roof Tiles (House): Replacement item value  --> €17,000.00
+  * Brick Chimney Stack (House): Repair: materials €1,787.55, labor €4,153.25, disposal €1,559.20  --> €7,500.00
+  * Bitumen Roof Underlayment (House): Repair: materials €4,713.62, labor €9,437.14, disposal €4,849.24  --> €19,000.00
+  * Plasterboard Ceiling Panel (House): Repair: materials €359.32, labor €963.25, disposal €77.43  --> €1,400.00
+  * Copper Rainwater Downpipe (House): Repair: materials €2,512.55, labor €3,153.10, disposal €1,834.35  --> €7,500.00
+
+Assessed total: €52,400.00
+VAT 20%: €10,480.00
+Total assessed: €62,880.00

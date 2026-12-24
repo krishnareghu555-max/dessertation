@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000311
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Red clay hip and valley roof tiles (House): Replacement item value  --> €18,600.00
+  * Brick chimney stack with concrete cap (House): Repair: materials €2,506.80, labor €3,997.07, disposal €376.13  --> €6,880.00
+  * Oak ceiling joist beams (House): Repair: materials €2,048.23, labor €5,398.97, disposal €582.82  --> €8,030.02
+  * White painted plasterboard partition wall (House): Repair: materials €616.50, labor €1,512.40, disposal €208.43  --> €2,337.33
+  * Seamless copper guttering run (House): Repair: materials €1,786.38, labor €3,720.10, disposal €1,993.52  --> €7,500.00
+
+Assessed total: €43,347.35
+VAT 20%: €8,669.47
+Total assessed: €52,016.82

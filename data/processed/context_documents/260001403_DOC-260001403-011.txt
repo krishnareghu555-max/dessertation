@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001403
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Fixed ceramic mosaic floor tiling (House): Replacement item value  --> €11,760.00
+  * Painted gypsum board wall paneling (House): Repair: materials €2,079.11, labor €5,235.00, disposal €2,185.89  --> €9,500.00
+  * Cast iron soil stack base connection (House): Repair: materials €2,008.80, labor €4,900.65, disposal €770.55  --> €7,680.00
+  * Hardwood composite skirting boards (House): Repair: materials €97.81, labor €140.63, disposal €22.56  --> €261.00
+  * Suspended ceiling plasterboard sheet (House): Repair: materials €2,331.92, labor €4,620.06, disposal €610.57  --> €7,562.55
+
+Assessed total: €36,763.55
+VAT 20%: €7,352.71
+Total assessed: €44,116.26

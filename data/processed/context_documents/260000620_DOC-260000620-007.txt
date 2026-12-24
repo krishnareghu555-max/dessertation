@@ -1,0 +1,16 @@
+Invoice No. F260000620
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €1,983.93, Labor €337.41, Disposal €605.37  ... €2,926.71
+  - Heavyweight cotton quilt set (Household contents): Replacement item value  ... €491.16
+  - Upholstered wingback reading chair (Household contents): Material €543.35, Labor €136.95, Disposal €49.97  ... €730.27
+  - Hardcover personal library collection (Household contents): Material €1,222.23, Labor €379.74, Disposal €234.47  ... €1,836.44
+
+Subtotal: €5,984.58
+VAT 20%: €1,196.92
+Total: €7,181.50

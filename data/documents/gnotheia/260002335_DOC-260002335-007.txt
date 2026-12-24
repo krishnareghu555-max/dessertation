@@ -1,0 +1,18 @@
+Invoice No. F260002335
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €1,942.67, Labor €757.91, Disposal €474.42  ... €3,175.00
+  - Hand-woven wool area rug (Household contents): Material €230.48, Labor €100.54, Disposal €18.98  ... €350.00
+  - Solid oak coffee table (Household contents): Material €2,176.00, Labor €415.88, Disposal €137.28  ... €2,729.16
+  - Cotton linen curtains (Household contents): Material €281.36, Labor €49.95, Disposal €18.69  ... €350.00
+  - Ceramic decorative floor vase (Household contents): Replacement item value  ... €13,937.35
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €439.19, Labor €617.36, Disposal €77.22  ... €1,133.77
+
+Subtotal: €21,675.28
+VAT 20%: €4,335.06
+Total: €26,010.34

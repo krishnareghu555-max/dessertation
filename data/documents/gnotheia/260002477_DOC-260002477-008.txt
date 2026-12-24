@@ -1,0 +1,18 @@
+Invoice No. F260002477
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - LG OLED55C3 55-inch OLED Smart Television (Electronic devices): Replacement item value  ... €1,667.70
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €1,234.48, Labor €220.78, Disposal €84.09  ... €1,539.35
+  - Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Replacement item value  ... €557.31
+  - Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  ... €678.89
+  - Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices): Material €96.19, Labor €9.62, Disposal €10.87  ... €116.68
+  - Household contents (Household contents): Material €1,444.55, Labor €231.68, Disposal €284.86  ... €1,961.09
+
+Subtotal: €6,521.02
+VAT 20%: €1,304.20
+Total: €7,825.22

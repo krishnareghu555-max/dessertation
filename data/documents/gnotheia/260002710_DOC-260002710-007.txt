@@ -1,0 +1,17 @@
+Invoice No. F260002710
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Copper main water supply pipe (House): Replacement item value  ... €500.00
+  - Ceramic floor tiling assembly (House): Replacement item value  ... €12,000.00
+  - Plasterboard interior partition wall (House): Material €3,869.58, Labor €5,001.13, Disposal €1,129.29  ... €10,000.00
+  - Solid wood door frame unit (House): Material €368.86, Labor €904.24, Disposal €226.90  ... €1,500.00
+  - Ceiling drywall panel system (House): Replacement item value  ... €1,500.00
+
+Subtotal: €25,500.00
+VAT 20%: €5,100.00
+Total: €30,600.00

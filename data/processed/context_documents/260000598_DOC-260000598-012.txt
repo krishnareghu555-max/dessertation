@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000598
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Solid Mahogany Dining Table (Household contents): Repair: materials €1,824.00, labor €775.47, disposal €41.25  --> €2,640.72
+  * Dark Green Velvet Armchair (Household contents): Replacement item value  --> €1,676.45
+  * Hand-Woven Wool Area Rug (Household contents): Repair: materials €248.57, labor €81.99, disposal €57.94  --> €388.50
+  * Teak Wood Coffee Table (Household contents): Repair: materials €1,090.23, labor €359.93, disposal €305.69  --> €1,755.85
+  * Silk Embroidered Wall Hanging (Household contents): Repair: materials €1,514.15, labor €611.17, disposal €8.76  --> €2,134.08
+  * Ceramic Decorative Vases (Household contents): Repair: materials €166.13, labor €79.16, disposal €4.71  --> €250.00
+
+Assessed total: €8,845.60
+VAT 20%: €1,769.12
+Total assessed: €10,614.72

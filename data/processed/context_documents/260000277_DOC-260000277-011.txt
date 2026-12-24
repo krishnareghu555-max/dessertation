@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000277
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * Internal plasterboard lining on north-east gable wall (House): Repair: materials €2,364.97, labor €6,000.36, disposal €1,134.67  --> €9,500.00
+  * Mineral wool cavity insulation within north-east gable wall (House): Replacement item value  --> €8,700.00
+  * Timber stud framing inside north-east gable wall (House): Repair: materials €3,125.53, labor €5,504.46, disposal €870.01  --> €9,500.00
+  * External lime-based render on upper section of north-west gable wall (House): Repair: materials €3,639.68, labor €5,609.91, disposal €250.41  --> €9,500.00
+  * Painted plaster finish on ceiling adjacent to north-east gable wall junction (House): Repair: materials €2,974.05, labor €4,694.03, disposal €1,231.92  --> €8,900.00
+
+Assessed total: €46,100.00
+VAT 20%: €9,220.00
+Total assessed: €55,320.00

@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0725-ATM-SYN04
+Date of Issuance: 2026-07-25
+Reference Location: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+EXECUTIVE SUMMARY
+This report provides a technical assessment of the meteorological and hydrological conditions recorded on 25 July 2026, affecting the reference location. Data confirms a severe convective weather system characterized by extreme atmospheric precipitation and high-velocity wind events. The recorded parameters are sufficient to establish the physical mechanism of water ingress and subsequent impact on property contents.
+OBSERVATIONAL DATA
+Automated Weather Station SYN-MET-04-A (located within a 500m radius of the reference coordinates) recorded the following parameters during the event window (13:00–16:00 Local Time):
+- Cumulative Precipitation: 48.5 mm in 120 minutes
+- Peak Intensity: 19.2 mm per 10-minute interval
+- Maximum Wind Gust: 98 km/h (directional shift 220° to 310°)
+- Minimum Barometric Pressure: 991 hPa
+- Ambient Temperature: 29.5°C decreasing to 21.0°C
+HYDROLOGICAL ASSESSMENT
+The rapid accumulation of precipitation significantly exceeded the local soil infiltration capacity, generating substantial surface runoff and localized hydrostatic pressure. High-velocity wind forcing directed precipitation laterally, increasing the kinetic energy of impinging water against vertical surfaces. This combination of volumetric rainfall and wind-driven pressure created conditions conducive to water migration through standard architectural interfaces and permeable boundaries.
+Subsurface hydrological monitoring indicates stable groundwater tables throughout the event period. There was no evidence of aquifer rise, subsurface saturation, or pluvial inundation exceeding standard drainage thresholds. The hydrological impact was strictly confined to atmospheric precipitation and surface runoff dynamics.
+SEVERITY CLASSIFICATION
+Based on NHMI Convective Storm Classification Standards, this event is designated as:
+- Severity Level: Severe Convective Storm – Category 3
+- Meteorological Hazard: Heavy Rainfall / Wind-Driven Precipitation
+- Estimated Return Period: 1 in 25 years for localized intensity
+TECHNICAL CONCLUSION
+The meteorological and hydrological data confirm that the physical conditions on 25 July 2026 were directly attributable to a severe atmospheric precipitation event. The measured precipitation volume, peak intensity, and wind parameters are scientifically sufficient to explain water ingress through building envelopes and subsequent damage to movable household contents. The loss mechanism aligns exclusively with atmospheric precipitation dynamics, with no contribution from groundwater rise, mechanical failure, or non-meteorological factors.
+Authorized by:
+Dr. L. Vorel
+Senior Hydrometeorologist
+National Hydrometeorological Institute (NHMI)
+Central Operations Division

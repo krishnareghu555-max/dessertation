@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT
+Report Reference: NHMI-SYN-2026-0711-087
+Date of Issue: 2026-07-11
+Location of Interest: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+This document constitutes the official meteorological and hydrological assessment issued by the National Hydrometeorological Institute regarding the severe convective weather event that occurred on 11 July 2026. The analysis is derived from automated surface observation networks, Doppler radar reflectivity data, and localized hydrometric sensors within the specified administrative zone. This report serves as the technical record of atmospheric conditions and is intended for use in conjunction with independent structural and environmental assessments.
+SYNOPTIC CONTEXT AND EVENT CHRONOLOGY
+During the late afternoon hours of 11 July 2026, a rapidly intensifying mesoscale convective system developed over the northern quadrant of SYN-Country. Thermodynamic profiling indicated elevated convective available potential energy (CAPE) values exceeding 2,400 J/kg, coupled with pronounced low-level wind shear. These atmospheric conditions facilitated the formation of a severe supercell thunderstorm complex that propagated southeastward, directly impacting the SYN-City-07 metropolitan area. Radar imagery confirmed the presence of a strong updraft core and a bounded weak echo region (BWER), indicative of severe storm dynamics capable of producing high-velocity wind gusts and intense precipitation.
+METEOROLOGICAL OBSERVATIONS AND STATION DATA
+Data recorded at the primary reference station (Station ID: SYN-MET-07-01), located within a 2.5-kilometer radius of the subject coordinates, documented the following parameters during the peak intensity window between 15:45 and 16:30 local time:
+- Sustained Surface Wind Speed: 58 km/h
+- Peak Gust Velocity: 92 km/h (recorded at 16:12)
+- 1-Hour Precipitation Accumulation: 48 mm
+- 3-Hour Precipitation Accumulation: 72 mm
+- Maximum Rainfall Intensity: 24 mm per 10-minute interval
+- Barometric Pressure Drop: 8 hPa over a 45-minute interval
+- Lightning Strike Density: 140 strikes per square kilometer within a 10-minute window
+Secondary mobile monitoring units deployed in the immediate vicinity corroborated these readings, noting localized wind gusts reaching 98 km/h along exposed topographical ridges. The wind profile exhibited significant vertical shear, with directional shifts exceeding 90 degrees between the surface layer and 3,000 meters altitude. This shear environment contributed to structural instability in mature vegetation and increased the likelihood of mechanical failure due to aerodynamic loading.
+HYDROLOGICAL CONDITIONS
+Concurrent with the meteorological event, rapid infiltration rates were recorded across the regional soil matrix. Antecedent soil moisture levels were already at 85% of field capacity prior to the onset of precipitation. The intense rainfall rate exceeded the maximum infiltration capacity of the local loamy soil strata. Hydrometric sensors indicated a temporary rise in shallow subsurface water tables by approximately 0.4 meters within a two-hour period. This rapid saturation significantly reduced soil shear strength and compromised root anchorage stability for mature deciduous and coniferous specimens. The hydrological data confirms that the storm generated sufficient surface runoff and subsurface saturation to create high-risk conditions for vegetation displacement.
+SEVERITY CLASSIFICATION
+Based on the integrated dataset, the event is classified under the National Severe Weather Scale as follows:
+- Convective Storm Severity: Category 3 (Severe)
+- Wind Hazard Classification: High-Risk Gust Event (>80 km/h sustained gusts)
+- Precipitation Intensity: Extreme Short-Duration Rainfall
+- Localized Impact Potential: Elevated
+The combination of peak gust velocities exceeding 90 km/h and rapid subsurface saturation created a high-probability environment for mechanical failure of exposed natural elements, including mature trees. The recorded meteorological parameters align with established thresholds for windthrow events and convective downburst activity.
+CONCLUSION
+The National Hydrometeorological Institute confirms that the weather conditions prevailing on 11 July 2026 at the specified coordinates constituted a severe meteorological event characterized by extreme wind gusts and intense precipitation. The atmospheric parameters recorded are consistent with events historically associated with significant structural and environmental impact. This report serves as the official technical record of the meteorological and hydrological parameters associated with the event.
+Dr. Elena V. Kolarova
+Senior Meteorologist & Hydrological Analyst
+National Hydrometeorological Institute (NHMI)
+Official Seal: [NHMI-SEAL-2026]

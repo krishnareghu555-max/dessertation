@@ -1,0 +1,17 @@
+Invoice No. F260002746
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Three-seater fabric sofa (Household contents): Replacement item value  ... €3,803.54
+  - Wool area rug (Household contents): Material €225.45, Labor €67.33, Disposal €57.22  ... €350.00
+  - Wooden shelving unit (Household contents): Material €565.36, Labor €87.18, Disposal €92.16  ... €744.70
+  - Cotton bedding set (Household contents): Material €513.50, Labor €129.11, Disposal €91.16  ... €733.77
+  - Leather suitcase (Household contents): Material €568.16, Labor €197.27, Disposal €142.59  ... €908.02
+
+Subtotal: €6,540.03
+VAT 20%: €1,308.01
+Total: €7,848.04

@@ -1,0 +1,19 @@
+Invoice No. F260001240
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Heavy solid wood dining table (Household contents): Material €2,446.00, Labor €376.53, Disposal €153.82  ... €2,976.35
+  - Thick hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Long-hanging cotton linen curtains (Household contents): Material €211.00, Labor €101.81, Disposal €37.19  ... €350.00
+  - Large glazed ceramic floor vase (Household contents): Material €2,644.60, Labor €1,168.95, Disposal €655.45  ... €4,469.00
+  - High-backed upholstered fabric armchair (Household contents): Material €1,233.05, Labor €450.18, Disposal €215.39  ... €1,898.62
+  - Open-frame wooden shelving unit (Household contents): Material €507.52, Labor €193.70, Disposal €80.61  ... €781.83
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €329.30, Labor €670.74, Disposal €120.46  ... €1,120.50
+
+Subtotal: €11,946.30
+VAT 20%: €2,389.26
+Total: €14,335.56

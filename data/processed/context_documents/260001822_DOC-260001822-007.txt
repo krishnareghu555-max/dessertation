@@ -1,0 +1,17 @@
+Invoice No. F260001822
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Hand-knotted wool area rug (Household contents): Material €228.56, Labor €103.22, Disposal €18.22  ... €350.00
+  - Solid pine wooden bookshelf (Household contents): Replacement item value  ... €1,443.79
+  - Cotton canvas storage trunks (Household contents): Material €365.36, Labor €169.15, Disposal €33.23  ... €567.74
+  - Ceramic decorative garden urns (Household contents): Replacement item value  ... €9,506.08
+  - Leather-bound reference books (Household contents): Material €115.57, Labor €25.08, Disposal €9.00  ... €149.65
+
+Subtotal: €12,017.26
+VAT 20%: €2,403.45
+Total: €14,420.71

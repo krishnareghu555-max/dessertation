@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0704-09-SYN
+DATE OF ISSUE: 2026-07-04
+SUBJECT LOCATION: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has conducted a technical review of the atmospheric conditions prevailing in the vicinity of the subject location on 2026-07-04. This report serves as an official verification of the meteorological parameters associated with the severe convective event recorded on this date. The analysis is based on data retrieved from the nearest automated synoptic monitoring station and corroborated by regional radar imagery. The findings confirm the occurrence of a high-intensity localized thunderstorm characterized by significant precipitation, strong wind gusts, and large-diameter hail formation. These atmospheric conditions are consistent with the physical mechanisms required to produce impact damage to exposed building structures.
+2. STATION IDENTIFICATION AND METHODOLOGY
+The primary data source for this assessment is the NHMI Automated Synoptic Station designated as STN-SYN-09-04. This station is located at geographical coordinates corresponding to the immediate vicinity of the subject location, ensuring high spatial relevance for the recorded data.
+The station is equipped with the following calibrated instrumentation:
+- Optical Disdrometer (Model: SYN-OPT-4) for particle size distribution analysis.
+- Cup Anemometer for wind speed and direction measurement.
+- Tipping Bucket Rain Gauge for precipitation accumulation.
+- Atmospheric Pressure Sensor for barometric trend analysis.
+Data validation protocols were applied to filter outliers. The reported values represent the maximum recorded intensities during the active phase of the storm system.
+3. METEOROLOGICAL EVENT ANALYSIS
+On the afternoon of 2026-07-04, a severe convective system developed over the region of SYN-City-09. The atmospheric conditions were marked by high instability, with Convective Available Potential Energy (CAPE) values exceeding 2,500 J/kg, providing the thermodynamic energy necessary for vigorous vertical development of storm clouds.
+3.1. Precipitation Characteristics
+The event began at approximately 13:45 local time. The system produced intense convective rainfall. The cumulative precipitation recorded at Station STN-SYN-09-04 during the two-hour active period was 52.4 millimeters. The peak hourly intensity reached 38.5 mm/hour. This rate of precipitation is classified as "Heavy" according to the NHMI precipitation intensity scale.
+3.2. Hail Formation and Impact Parameters
+A critical component of this event was the generation of hail. The optical disdrometer data, combined with ground-level visual confirmation, indicates the presence of hailstones with a maximum diameter of 45 millimeters.
+In meteorological terms, hailstones of this diameter correspond to the size of a standard golf ball. The kinetic energy associated with the terminal velocity of hailstones of this magnitude is sufficient to cause significant physical impact damage to exposed structural components and building envelopes. The hail duration lasted approximately 25 minutes. The density of the hailfall was recorded as high, indicating a concentrated downburst of solid precipitation.
+3.3. Wind Conditions
+Concurrent with the precipitation, the storm system generated strong wind gusts. The peak wind gust recorded by the anemometer at Station STN-SYN-09-04 was 94 km/h from the west-northwest sector. These wind speeds are classified as "Gale Force" under the Beaufort scale criteria utilized by the NHMI.
+4. SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified under the NHMI Severe Weather Scale as follows:
+- Storm Category: Severe Localized Thunderstorm (Category 2).
+- Hail Severity: Significant (Diameter > 40 mm).
+- Wind Severity: Strong Gusts (Speed > 90 km/h).
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-07-04, a severe thunderstorm with golf-ball-sized hail (approx. 45 mm diameter) and heavy rainfall occurred at the coordinates corresponding to the subject location. The recorded meteorological parameters—specifically the hail diameter and impact velocity—are physically consistent with the mechanisms capable of causing the type of structural impact damage reported in the vicinity.
+This report is restricted to meteorological and hydrological data verification.
+Authorized Signature:
+Dr. A. V. Kovač
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Atmospheric Monitoring
+SYN-City-09, SYN-Country

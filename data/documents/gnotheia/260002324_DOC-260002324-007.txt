@@ -1,0 +1,17 @@
+Invoice No. F260002324
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - Dark grey fabric armchair (Household contents): Replacement item value  ... €1,862.53
+  - Woven wool area rug (Household contents): Material €227.20, Labor €90.91, Disposal €31.89  ... €350.00
+  - Set of white cotton bath towels (Household contents): Replacement item value  ... €100.00
+  - Solid wood sideboard cabinet (Household contents): Material €1,027.71, Labor €461.06, Disposal €142.84  ... €1,631.61
+  - Collection of hardcover books (Household contents): Material €84.91, Labor €38.73, Disposal €24.04  ... €147.68
+
+Subtotal: €4,091.82
+VAT 20%: €818.36
+Total: €4,910.18

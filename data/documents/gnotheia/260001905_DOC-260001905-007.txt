@@ -1,0 +1,17 @@
+Invoice No. F260001905
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - South-facing living room double-glazed window unit (House): Replacement item value  ... €2,000.00
+  - East-facing kitchen secondary window pane (House): Material €437.66, Labor €1,120.59, Disposal €441.75  ... €2,000.00
+  - Rear patio sliding door fixed outer glass panel (House): Material €382.27, Labor €789.49, Disposal €328.24  ... €1,500.00
+  - Front entrance security door laminated glass insert (House): Material €474.74, Labor €859.36, Disposal €165.90  ... €1,500.00
+  - Dining room bay window central vertical pane (House): Material €777.08, Labor €980.10, Disposal €242.82  ... €2,000.00
+
+Subtotal: €9,000.00
+VAT 20%: €1,800.00
+Total: €10,800.00

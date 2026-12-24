@@ -1,0 +1,17 @@
+Invoice No. F260001773
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Furnishings and textiles (Household contents): Material €1,308.52, Labor €309.25, Disposal €296.08  ... €1,913.85
+  - Samsung QN90B 55-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €1,786.84
+  - Apple MacBook Pro 16-inch M2 Max (Space Gray) (Electronic devices): Replacement item value  ... €2,330.80
+  - Sony PlayStation 5 Digital Edition Console (Electronic devices): Replacement item value  ... €691.53
+  - LG Gram 16Z90Q Lightweight Laptop (Electronic devices): Material €1,883.95, Labor €217.53, Disposal €273.42  ... €2,374.90
+
+Subtotal: €9,097.92
+VAT 20%: €1,819.58
+Total: €10,917.50

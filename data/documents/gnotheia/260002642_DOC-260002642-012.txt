@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002642
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * Lenovo ThinkPad X1 Carbon Gen 11 Notebook Computer (Electronic devices): Replacement item value  --> €2,335.40
+  * Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Repair: materials €431.66, labor €47.95, disposal €58.43  --> €538.04
+  * Apple iPhone 15 Pro Smartphone (Electronic devices): Replacement item value  --> €1,506.00
+  * Household contents (Household contents): Repair: materials €828.29, labor €301.54, disposal €193.92  --> €1,323.75
+
+Assessed total: €9,133.38
+VAT 20%: €1,826.68
+Total assessed: €10,960.06

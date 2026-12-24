@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002994
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * LG OLED65C2 65-inch OLED Television (Electronic devices): Replacement item value  --> €3,638.70
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * Apple MacBook Pro 14-inch (M3 Chip) (Electronic devices): Replacement item value  --> €2,239.86
+  * Samsung Galaxy Watch 5 (Electronic devices): Replacement item value  --> €4,171.60
+  * Sonos Arc Smart Soundbar (Electronic devices): Replacement item value  --> €653.06
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €615.85
+
+Assessed total: €12,077.25
+VAT 20%: €2,415.45
+Total assessed: €14,492.70

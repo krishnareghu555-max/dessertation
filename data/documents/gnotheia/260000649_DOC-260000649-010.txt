@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000649
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Vertical Tongue-and-Groove Timber Cladding Panel (South Upper Wall) (House): Repair: materials €447.67, labor €666.83, disposal €285.50  --> €1,400.00
+  * Painted Softwood Fascia Board Segment (South Roof Edge) (House): Repair: materials €6,478.20, labor €9,688.60, disposal €1,998.74  --> €18,165.54
+  * Perforated Timber Soffit Vent Strip (South Eaves) (House): Repair: materials €631.15, labor €932.15, disposal €333.08  --> €1,896.38
+  * Structural Plywood Sheathing Layer (Behind South Cladding) (House): Repair: materials €2,710.63, labor €3,720.73, disposal €1,068.64  --> €7,500.00
+  * External Pine Window Frame Casing (Master Bedroom South Side) (House): Repair: materials €581.26, labor €1,103.53, disposal €215.21  --> €1,900.00
+
+Assessed total: €30,861.92
+VAT 20%: €6,172.38
+Total assessed: €37,034.30

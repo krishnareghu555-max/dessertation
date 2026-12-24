@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002882
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Large three-seater fabric sofa (Household contents): Repair: materials €2,617.75, labor €904.35, disposal €66.23  --> €3,588.33
+  * Wooden sideboard cabinet (Household contents): Repair: materials €1,108.95, labor €438.62, disposal €29.32  --> €1,576.89
+  * Thick woven wool area rug (Household contents): Replacement item value  --> €311.50
+  * Emergency plumber call-out service (Waterleakage expenses): Service: materials €426.79, labor €676.37, disposal €203.07  --> €1,306.23
+  * Professional water extraction service (Cleaning and drying property expenses): Service: materials €205.49, labor €547.65, disposal €346.95  --> €1,100.09
+
+Assessed total: €7,883.04
+VAT 20%: €1,576.61
+Total assessed: €9,459.65

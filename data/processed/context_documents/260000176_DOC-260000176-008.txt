@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT
+REPORT REFERENCE: NHMI-SWE-2026-0721-09-KRP49
+DATE OF ISSUE: 2026-07-21
+TIME OF ISSUE: 18:30 LOCAL TIME
+LOCATION OF RECORD:
+79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+PRIMARY MONITORING STATION:
+SYN-CITY09-AERO-04 (Convective Cell & Lightning Network Node)
+EXECUTIVE SUMMARY:
+Between 15:30 and 17:45 on 2026-07-21, the specified geographic coordinates were impacted by a severe localized convective storm system. This report details the atmospheric, electrical, and hydrological parameters recorded by NHMI monitoring infrastructure during the event window. The data indicates a high-intensity thunderstorm characterized by extreme electrical activity and rapid meteorological shifts.
+METEOROLOGICAL MEASUREMENTS:
+- PRECIPITATION: Total accumulation of 42.5 mm recorded within a 60-minute interval. Peak intensity reached 18.2 mm/hour at 16:15.
+- WIND VELOCITY: Sustained winds of 45-55 km/h. Maximum gust recorded at 85 km/h (Beaufort Force 8) at 16:22, originating from the southwest.
+- ATMOSPHERIC PRESSURE: Rapid barometric drop from 1015 hPa to 998 hPa between 15:45 and 16:30, indicative of a strong convective updraft core.
+- TEMPERATURE: Pre-storm ambient temperature of 28°C. Post-frontal drop to 19°C by 17:00.
+- LIGHTNING ACTIVITY: The regional lightning detection network recorded 1,240 cloud-to-ground (CG) and intra-cloud (IC) strikes within a 10-kilometer radius of the monitoring station. Peak strike density reached 45 events per square kilometer per minute at 16:18.
+- ELECTRICAL FIELD GRADIENT: Vertical electric field sensors registered peak values exceeding 15 kV/m, confirming extreme atmospheric charge separation conducive to high-energy discharges.
+SEVERITY CLASSIFICATION:
+Based on the NHMI Convective Storm Scale, this event is classified as LEVEL 4: SEVERE THUNDERSTORM WITH HIGH-IMPACT ELECTRICAL ACTIVITY. The lightning hazard rating for the affected zone during the peak window is designated as EXTREME.
+ENVIRONMENTAL & INFRASTRUCTURE CORRELATION:
+The combination of intense lightning density, rapid pressure differentials, and high atmospheric ionization created meteorological conditions highly conducive to transient voltage surges within local electrical distribution networks. The recorded parameters confirm a high probability of both direct and induced lightning strikes affecting residential structures and utility infrastructure in the immediate vicinity.
+Hydrological monitoring at the site confirms that all moisture accumulation was consistent with surface runoff from convective rainfall. No groundwater rise, subsurface saturation, or inundation events were recorded at the specified location during this event.
+CONCLUSION:
+The NHMI meteorological data conclusively verifies the occurrence of a severe convective storm with parameters exceeding national thresholds for lightning-induced infrastructure stress. The recorded atmospheric conditions fully support the presence of high-energy electrical discharges impacting the specified location on the date of record.
+AUTHORIZED SIGNATURE:
+Dr. A. V. Kovač
+Senior Meteorologist
+NHMI Regional Operations Center, SYN-City-09
+OFFICIAL SEAL APPLIED

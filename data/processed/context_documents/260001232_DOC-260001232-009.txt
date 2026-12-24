@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0704-SYN05
+Date of Issue: 2026-07-04
+SUBJECT: Assessment of Severe Convective Activity at Designated Coordinates
+LOCATION: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-MET-05-A (Regional Synoptic Node)
+SECONDARY VALIDATION: SYN-RADAR-05-NW (Doppler Weather Radar Array)
+EVENT CLASSIFICATION:
+Category III – High-Intensity Localized Thunderstorm with Prolonged Precipitation
+Temporal Window: Late Afternoon (14:00–18:30 Local Standard Time)
+METEOROLOGICAL OBSERVATIONS:
+Total accumulated precipitation recorded at 48.6 mm over a 110-minute interval (15:10–17:00 LST). Peak precipitation intensity reached 32.4 mm/hour at 15:45 LST. Maximum wind gusts measured at 85 km/h at 15:50 LST, with sustained winds averaging 42 km/h during the convective core. Barometric pressure exhibited a rapid decline from 1016 hPa to 1001 hPa within 40 minutes preceding the precipitation peak. Ambient temperature dropped from 25.1°C to 18.5°C during the downdraft phase.
+Secondary validation via SYN-RADAR-05-NW confirmed a stationary mesoscale convective system with reflectivity values exceeding 55 dBZ directly over the target coordinates. The system exhibited slow translational velocity (<5 km/h), significantly prolonging local exposure duration. Atmospheric instability indices (CAPE) peaked at 1850 J/kg, supporting vigorous vertical development and intense localized downbursts.
+HYDROLOGICAL AND ENVIRONMENTAL IMPACT ASSESSMENT:
+Surface runoff velocity exceeded standard urban drainage thresholds for the monitored sector. Soil moisture content reached saturation (>94% field capacity), significantly reducing infiltration capacity and elevating surface water retention potential. The recorded meteorological parameters generated substantial hydrostatic pressure differentials across external exposure zones.
+The intensity and duration of the precipitation event exceed the regional 25-year recurrence interval for localized convective storms. These atmospheric conditions are consistent with scenarios producing rapid moisture accumulation and elevated ingress potential across exposed structural envelopes and surrounding terrain. The event parameters indicate a high-energy weather system capable of overwhelming standard surface water management infrastructure and generating significant external moisture loading.
+CONCLUSION:
+This report confirms the occurrence of a severe meteorological event characterized by extreme precipitation rates, high wind gusts, and prolonged convective activity at the specified coordinates on 2026-07-04. The observed data aligns with standard technical classifications for high-severity convective activity. Financial implications of resulting environmental exposure are noted qualitatively as significant relative to regional norms; specific valuation remains outside the technical scope of this meteorological assessment.
+AUTHORIZED BY:
+Dr. M. Kováč
+Senior Meteorologist, Regional Sector 05
+National Hydrometeorological Institute (NHMI)

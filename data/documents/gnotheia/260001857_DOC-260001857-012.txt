@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001857
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,118.56, labor €220.15, disposal €218.79  --> €1,557.50
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Repair: materials €1,705.11, labor €186.27, disposal €121.75  --> €2,013.13
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Repair: materials €424.17, labor €123.50, disposal €35.32  --> €582.99
+  * LG Gram 17-inch Lightweight Notebook Computer (Electronic devices): Replacement item value  --> €2,604.70
+  * Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Repair: materials €304.05, labor €33.44, disposal €58.33  --> €395.82
+  * Xiaomi Mi Band 8 Fitness Tracker (Electronic devices): Repair: materials €273.69, labor €69.34, disposal €23.08  --> €366.11
+
+Assessed total: €10,367.45
+VAT 20%: €2,073.49
+Total assessed: €12,440.94

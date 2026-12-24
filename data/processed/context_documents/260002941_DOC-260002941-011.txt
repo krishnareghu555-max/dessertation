@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002941
+Assessor: SYN-Inspector-55824
+Address: 879 SYN-Street-55824, SYN-City-04, KRP-64 01, SYN-Country
+Property Address: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 23 055823
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * South-facing reinforced concrete foundation wall (House): Repair: materials €2,245.66, labor €4,267.30, disposal €2,287.04  --> €8,800.00
+  * Basement concrete floor slab (House): Repair: materials €2,904.41, labor €4,770.50, disposal €1,831.30  --> €9,506.21
+  * Perimeter sub-surface drainage pipe (House): Replacement item value  --> €350.00
+  * Internal load-bearing brick partition wall (House): Repair: materials €2,464.92, labor €4,980.38, disposal €2,054.70  --> €9,500.00
+
+Assessed total: €28,156.21
+VAT 20%: €5,631.24
+Total assessed: €33,787.45

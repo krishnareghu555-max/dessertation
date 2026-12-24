@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001882
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Furniture (Household contents): Replacement item value  --> €2,099.01
+  * Carpets (Household contents): Replacement item value  --> €3,084.40
+  * Clothing (Household contents): Replacement item value  --> €2,033.37
+  * Personal effects (Household contents): Replacement item value  --> €1,595.27
+  * Personal documents (Household contents): Replacement item value  --> €1,924.21
+
+Assessed total: €10,736.26
+VAT 20%: €2,147.25
+Total assessed: €12,883.51

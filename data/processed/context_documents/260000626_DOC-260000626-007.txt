@@ -1,0 +1,17 @@
+Invoice No. F260000626
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Basement reinforced concrete floor slab (House): Material €3,233.05, Labor €7,819.33, Disposal €947.62  ... €12,000.00
+  - External load-bearing brickwork wall (ground floor) (House): Material €2,960.99, Labor €4,704.70, Disposal €1,746.01  ... €9,411.70
+  - Interior lime plaster lining (hallway walls) (House): Replacement item value  ... €10,000.00
+  - Softwood floor joists (rear ground floor) (House): Material €3,815.83, Labor €6,811.17, Disposal €1,373.00  ... €12,000.00
+  - Fixed ceramic tile flooring (kitchen) (House): Material €607.90, Labor €1,095.08, Disposal €535.11  ... €2,238.09
+
+Subtotal: €45,649.79
+VAT 20%: €9,129.96
+Total: €54,779.75

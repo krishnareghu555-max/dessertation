@@ -1,0 +1,17 @@
+Invoice No. F260002426
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Three-seater charcoal-grey linen sofa (Household contents): Material €2,067.44, Labor €377.79, Disposal €360.88  ... €2,806.11
+  - Solid oak rectangular coffee table (Household contents): Material €1,384.23, Labor €625.81, Disposal €105.42  ... €2,115.46
+  - Tall glazed ceramic floor vase (Household contents): Replacement item value  ... €7,459.33
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Five-shelf wooden bookcase unit (Household contents): Material €1,052.96, Labor €182.86, Disposal €206.95  ... €1,442.77
+
+Subtotal: €14,173.67
+VAT 20%: €2,834.73
+Total: €17,008.40

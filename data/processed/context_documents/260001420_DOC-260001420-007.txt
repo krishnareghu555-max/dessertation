@@ -1,0 +1,16 @@
+Invoice No. F260001420
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-03-06
+Due Date: 2026-03-20
+
+Items:
+  - Western Red Cedar Carport Support Post (House): Replacement item value  ... €8,000.00
+  - Fiberglass Reinforced Vinyl Exterior Wall Siding (House): Material €2,932.78, Labor €5,423.05, Disposal €1,644.17  ... €10,000.00
+  - Steel Garage Door er Frame (House): Material €458.12, Labor €888.30, Disposal €153.58  ... €1,500.00
+  - Reinforced Concrete Foundation Slab Edge (House): Material €1,468.33, Labor €1,885.15, Disposal €692.74  ... €4,046.22
+
+Subtotal: €23,546.22
+VAT 20%: €4,709.24
+Total: €28,255.46

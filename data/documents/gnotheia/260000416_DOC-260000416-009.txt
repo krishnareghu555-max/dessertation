@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-25-SYN09-MET
+DATE OF ISSUE: 2026-08-25
+SUBJECT: Assessment of Severe Convective Weather Conditions
+LOCATION OF INTEREST:
+19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+1. EXECUTIVE SUMMARY
+On August 25, 2026, the National Hydrometeorological Institute (NHMI) recorded a high-intensity convective weather event affecting the municipality of SYN-City-09. This report provides a technical analysis of the atmospheric conditions, including wind velocity, precipitation accumulation, and hail dimensions, observed during the late afternoon hours. The data presented herein serves to establish the meteorological severity of the event in relation to the physical environment and built structures within the specified locality.
+2. OBSERVATIONAL DATA
+Primary meteorological data was acquired from the automated surface observation station designated `STN-SYN09-KRP29`, located in close proximity to the subject property. The station recorded the onset of a severe thunderstorm cell between 15:30 and 16:45 local time. The following parameters represent the peak conditions observed during the event window: Peak Wind Gust Velocity: 98 km/h (observed at 16:12) Sustained Wind Speed: 65 km/h Total Precipitation Accumulation: 54 mm (measured over a 45-minute interval) Peak Rainfall Intensity: 18 mm/hour Maximum Hailstone Diameter: 3.5 cm Barometric Pressure Drop: 4 hPa (rapid fall indicating strong updrafts)
+3. ATMOSPHERIC ANALYSIS
+Prior to the storm’s arrival, the atmospheric profile indicated extreme instability. The Convective Available Potential Energy (CAPE) values exceeded 2,500 J/kg, creating favorable thermodynamic conditions for the development of severe supercell-like structures. Vertical wind shear in the lower troposphere was sufficient to support organized rotation, which is a primary mechanism for the production of large-diameter hail.
+Radar reflectivity data from the regional synoptic network showed a core intensity exceeding 60 dBZ passing directly over the coordinates of 19 SYN-Street-19. This reflectivity level is consistent with heavy precipitation containing large hydrometeors. The rapid barometric pressure drop recorded at Station `STN-SYN09-KRP29` confirms the presence of a strong downdraft, which often accompanies severe hail events and contributes to high-velocity wind gusts at ground level.
+4. SEVERITY CLASSIFICATION
+Based on the aggregated observational data, the National Hydrometeorological Institute classifies the event of August 25, 2026, under the following severity categories: Hail Severity: Class 3 (Severe) – Defined by hailstones with diameters greater than 3.0 cm. Wind Severity: High Wind Warning Level – Defined by gusts exceeding 90 km/h. Precipitation Severity: Torrential Rainfall – Defined by accumulation rates exceeding 15 mm/hour.
+The combination of these factors constitutes a "Severe Thunderstorm with High-Impact Hail." The kinetic energy associated with hailstones of 3.5 cm diameter, combined with wind gusts near 100 km/h, is physically capable of causing significant structural impact to building envelopes, including the compromise of glazing and roofing materials. Furthermore, the intense precipitation volume exceeds the standard drainage capacity of residential catchment areas, creating a high probability of localized surface water ingress.
+5. CONCLUSION
+The meteorological record confirms that on August 25, 2026, the location at 19 SYN-Street-19, SYN-City-09, was subjected to a severe weather event characterized by destructive hail and torrential rainfall. The recorded parameters significantly exceed the thresholds for normal seasonal weather patterns in the KRP-29 region. The intensity of the convective activity supports the occurrence of substantial physical damage to exposed assets and building integrity.
+This report is issued for technical verification purposes only and reflects the official measurements of the National Hydrometeorological Institute.
+AUTHORIZED SIGNATURE:
+Dr. A. Novak
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01, SYN-Country

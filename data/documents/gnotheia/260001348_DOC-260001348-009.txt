@@ -1,0 +1,10 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE — OFFICIAL WEATHER EVENT REPORT
+REPORT DATE: 2026-08-09
+REFERENCE STATION: SYN-WS-5301
+REPORTING COORDINATES: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+EVENT CLASSIFICATION: SEVERE CONVECTIVE THUNDERSTORM WITH INTENSE LIGHTNING ACTIVITY
+METEOROLOGICAL OBSERVATIONS:
+During the late afternoon hours of 2026-08-09, a localized severe thunderstorm cell developed and passed directly over the reporting sector. Automated monitoring systems recorded peak gust winds of 26.4 m/s. Precipitation intensity reached 42.8 mm/hour over a continuous 12-minute interval. The regional lightning detection array registered 127 cloud-to-ground discharges within a 5-kilometer radius of the specified coordinates between 14:30 and 16:15 local time. A rapid barometric pressure fall of 3.8 hPa was logged concurrent with the storm core transit.
+TECHNICAL ASSESSMENT:
+The observed electrical discharge density and atmospheric instability parameters confirm a high-risk environment for grid-induced overvoltage events and electromagnetic pulse propagation across local infrastructure networks.
+END OF REPORT

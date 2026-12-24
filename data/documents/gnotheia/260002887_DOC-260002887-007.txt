@@ -1,0 +1,45 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0730-SYN10-ATM
+DATE OF ISSUANCE: 2026-07-30
+SUBJECT: Technical Assessment of Atmospheric Precipitation Event
+1. EVENT IDENTIFICATION AND LOCATION
+This report provides a technical analysis of meteorological conditions recorded at the specified coordinates on the date of the reported incident. The assessment is based on data collected from the nearest calibrated ground-based monitoring station and corroborated by regional radar telemetry.
+Target Location: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Event Date: 2026-07-30
+Event Window: 12:00 to 15:00 Local Time
+Primary Monitoring Station: SYN-WS-10-CORE (Station ID: 1045-X)
+Station Distance from Target: 1.2 kilometers
+2. QUANTITATIVE METEOROLOGICAL DATA
+During the defined event window, the monitoring station recorded atmospheric parameters indicative of a severe convective weather system. The data was sampled at one-minute intervals to capture peak intensities.
+Precipitation Metrics:
+- Total Accumulation (Event Window): 48.5 millimeters
+- Peak Hourly Intensity: 38.2 millimeters per hour
+- Maximum Instantaneous Rate (5-minute average): 52.0 millimeters per hour
+- Precipitation Type: Convective rainfall with high kinetic energy
+Wind Metrics:
+- Sustained Wind Speed: 35 kilometers per hour
+- Peak Gust Velocity: 88 kilometers per hour
+- Wind Direction: Variable, shifting rapidly from South-West to North-East during the storm core passage
+- Gust Duration: Multiple gust events exceeding 70 km/h recorded between 13:15 and 13:45
+Atmospheric Pressure and Stability:
+- Minimum Barometric Pressure: 996.5 hectopascals
+- Pressure Drop Rate: 4.2 hectopascals per hour during the storm onset
+- Atmospheric Instability Index (CAPE): 1,850 Joules per kilogram
+3. STORM MORPHOLOGY AND DYNAMICS
+The event was characterized by a localized, high-intensity thunderstorm cell with strong vertical development. Radar imagery confirms the presence of a well-defined updraft core, indicative of significant convective energy. The rapid pressure drop and high CAPE values suggest a highly unstable atmospheric column, which fueled the intense precipitation rates and wind gusts observed.
+The storm exhibited characteristics of a severe mesoscale convective system, including rapid intensification of rainfall and strong downdrafts. The wind field was turbulent, with significant directional shear. These conditions resulted in wind-driven rain, where precipitation vectors were forced horizontally at high velocities, increasing the likelihood of water penetration into enclosed spaces and the immediate exposure of objects in the vicinity.
+4. HYDROLOGICAL ASSESSMENT
+The recorded precipitation intensity significantly exceeded the typical surface absorption capacity for the region. The rapid accumulation of water on the ground surface created a high potential for surface runoff and localized pooling. The combination of high volumetric rainfall and wind-driven vectors suggests that the immediate environment experienced severe saturation.
+Under these conditions, the hydrostatic pressure exerted by accumulated water, combined with the kinetic impact of wind-driven rain, creates a high probability of water ingress into structures and the direct exposure of movable property. The environmental parameters are consistent with conditions capable of causing rapid saturation, waterlogging, and physical degradation of items located within the immediate perimeter of the reported coordinates.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded data, the National Hydrometeorological Institute classifies this event as follows:
+- Event Classification: Severe Thunderstorm with Extreme Precipitation Rates
+- Severity Level: High
+- Impact Potential: Significant
+The meteorological data confirms that on 2026-07-30, the target location was subjected to an intense atmospheric precipitation event. The recorded parameters, including peak rainfall intensity, wind gust velocities, and pressure instability, are sufficient to explain the potential for significant water accumulation and the subsequent exposure of household contents to water damage. The conditions align with the reported timeframe and nature of the incident.
+OFFICIAL SIGNATURE:
+Dr. Elena Voss
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

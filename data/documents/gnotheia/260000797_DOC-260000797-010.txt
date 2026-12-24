@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0828-SEV-0442
+Date of Issue: 2026-08-28
+SUBJECT: Severe Convective Storm Event with Intense Hailfall
+GEOGRAPHIC REFERENCE: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-CITY10-AUTO-04 (Elevation: 245 m ASL)
+METEOROLOGICAL SUMMARY:
+On 28 August 2026, between 14:30 and 17:15 local time, a rapidly intensifying supercell thunderstorm system traversed the monitoring grid covering the referenced coordinates. Doppler radar analysis indicated strong vertical development with maximum reflectivity values exceeding 58 dBZ in the core updraft region. Surface observations recorded a rapid barometric pressure decline from 1013.4 hPa to 1005.1 hPa over a 40-minute interval, coinciding with the onset of severe convective activity and strong downdraft mixing.
+OBSERVED MEASUREMENT DATA:
+During the peak intensity phase (15:45–16:20), the following parameters were recorded at the primary surface station:
+- Maximum Sustained Wind Speed: 29.1 m/s
+- Peak Gust Velocity: 42.8 m/s
+- Total Precipitation Accumulation: 41.3 mm in 90 minutes
+- Maximum Rainfall Intensity: 19.7 mm/hour
+- Hailstone Diameter: Maximum observed diameter of 4.2 cm; median diameter 1.8 cm
+- Surface Temperature: Dropped from 24.6°C to 15.9°C due to evaporative cooling
+- Horizontal Visibility: Reduced to less than 400 meters during core passage
+- Lightning Strike Density: 340 strikes per square kilometer within the cell boundary
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, this event meets the criteria for a SEVERE THUNDERSTORM (Level 3) according to the National Severe Weather Scale. The combination of hailstones exceeding 2.5 cm in diameter and wind gusts surpassing 35 m/s classifies this as a high-impact convective event capable of producing structural degradation to building envelopes, roofing systems, and exterior glazing.
+IMPACT ASSESSMENT:
+The intense kinetic energy of the hailfall, combined with localized microburst wind shear, resulted in widespread physical impact across the affected zone. Field observations confirm significant fracturing of brittle exterior materials and deformation of metal components consistent with high-velocity particulate impact. The event generated substantial material displacement across the site perimeter. Economic consequences associated with the repair and replacement of affected infrastructure are anticipated to be significant, though specific valuation falls outside the scope of this technical assessment.
+CONCLUSION:
+This report confirms that on 28 August 2026, a severe localized thunderstorm characterized by intense hailfall and damaging wind gusts directly impacted the referenced geographic coordinates. The meteorological conditions recorded are fully consistent with the physical mechanisms required to produce the observed structural impacts. Surface hydrological parameters remained within normal seasonal limits; no subsurface water anomalies or atypical groundwater fluctuations were detected in the vicinity.
+Dr. M. Kováč, Senior Meteorologist
+National Hydrometeorological Institute
+Division of Severe Weather Analysis
+Official Seal Applied

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002201
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * White glazed ceramic wall tiles (Flat): Replacement item value  --> €5,500.00
+  * Built-in timber vanity unit with sink (Flat): Replacement item value  --> €570.00
+  * Plasterboard ceiling finish (Flat): Repair: materials €1,196.61, labor €3,213.27, disposal €1,170.12  --> €5,580.00
+  * Double-glazed internal door assembly (Flat): Replacement item value  --> €750.00
+  * Internal partition wall surface (Flat): Repair: materials €1,336.96, labor €2,767.67, disposal €1,295.37  --> €5,400.00
+
+Assessed total: €17,800.00
+VAT 20%: €3,560.00
+Total assessed: €21,360.00

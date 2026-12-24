@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001556
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,424.53, labor €301.45, disposal €254.72  --> €1,980.70
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 16-inch M2 Max Laptop (Electronic devices): Repair: materials €1,529.25, labor €288.27, disposal €115.53  --> €1,933.05
+  * LG InstaView Door-in-Door Refrigerator Model GR-B207SBBLZ (Electronic devices): Repair: materials €1,125.79, labor €145.81, disposal €145.00  --> €1,416.60
+  * Denon AVR-X3800H Home Theater Receiver (Electronic devices): Replacement item value  --> €1,925.47
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Repair: materials €499.88, labor €86.16, disposal €29.81  --> €615.85
+
+Assessed total: €10,718.87
+VAT 20%: €2,143.77
+Total assessed: €12,862.64

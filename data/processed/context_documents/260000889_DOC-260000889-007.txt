@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-89
+- Policy ID: PZ-PBI-000000090
+- Claim ID: 260000889
+- Date of loss: 2026-07-12
+- Date reported: 2026-07-14
+- Risk: Storm
+- Cause of loss: Chimney stack collapse during high winds
+- Loss summary: Damage to House
+- Damage description: Chimney stack collapse during high winds
+- Contact address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+- Contact phone: SYN-Phone+884 92 000092
+- Contact IBAN: VLT00 0000 0000 0000 0000 93
+Damaged items
+- Collapsed Chimney Stack Brickwork (House / Storm): REPLACEMENT  Estimated cost: €5500
+- Plain Red Clay Roof Tiles (House / Storm): REPLACEMENT  Estimated cost: €20500
+- Gypsum Plasterboard Ceiling Panel (House / Storm): REPAIR  Estimated cost: €1200
+- Timber Fascia Board Section (House / Storm): REPAIR  Estimated cost: €8000
+- Internal Load-Bearing Wall Plaster Finish (House / Storm): REPAIR  Estimated cost: €3000
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage; Cleared dangerous debris from the affected area; Secured the property against further damage
+Claimant narrative
+Claimant: SYN-Given-11 SYN-Family-89
+Policy: PZ-PBI-000000090 | Claim: 260000889
+Date of Loss: 2026-07-12
+Location: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Damage Description: During a severe summer thunderstorm, high winds caused my chimney stack to collapse onto the rear roof. The impact shattered red clay tiles and snapped the timber fascia. Wind pressure and rain ingress soaked the living room gypsum ceiling and cracked the hallway wall plaster. I immediately cleared debris and covered the area to prevent further damage.
+Declarations: I confirm the following statements:
+- The building is owned by me.
+- The insured location is used for residential purposes.
+- There are no material increases in risk, changes in use, or long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow full inspection and have preserved damaged items for assessment.

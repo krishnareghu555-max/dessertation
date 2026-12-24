@@ -1,0 +1,23 @@
+OFFICIAL INCIDENT RESPONSE REPORT
+AGENCY: SYN-FIRE DEPARTMENT
+REPORT TYPE: FIRE SUPPRESSION AND OVERHAUL
+INCIDENT DATE: 2026-08-28
+INCIDENT LOCATION: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+INCIDENT LOG:
+CALL RECEIVED: 19:42 HRS
+DISPATCHED: 19:45 HRS
+ARRIVAL ON SCENE: 20:05 HRS
+CREW: ENGINE COMPANY 1 (3 PERSONNEL)
+EQUIPMENT DEPLOYED: 1x PUMPER UNIT, 2x 1.5-INCH ATTACK HOSES, 1x THERMAL IMAGING CAMERA, 1x FORCING TOOLS
+NARRATIVE:
+At 19:42 hours, dispatch received reports of heavy smoke and visible flame emanating from a residential structure at the above location. Engine Company 1 was immediately dispatched. Upon arrival at 20:05 hours, personnel observed significant smoke venting from the kitchen and utility area. Initial size-up indicated a Class A fire involving fixed structural elements and finishes, likely of electrical origin.
+Crew members entered the structure to conduct fire attack and search operations. The fire was located in the utility section adjacent to the kitchen. Investigation of the seat of the fire identified the electric boiler regulator as the point of origin. Evidence suggests the fire was initiated by a short-circuit resulting from a severe voltage surge following a period of power outage and restoration.
+The fire rapidly spread to the surrounding fixed building components. The extent of the damage was confined to the following specific items:
+1. Kitchen: The fixed 1.5-meter oak-effect kitchen cabinet run was fully involved in flames and destroyed. The high-pressure laminate floor covering in the kitchen sustained significant heat damage. The suspended mineral fiber acoustic ceiling in the kitchen was heavily compromised by smoke and heat.
+2. Corridor/Hallway: The fire spread to the corridor, causing severe damage to the standard gypsum plasterboard partition wall. Additionally, a solid pine internal door frame in the hallway exhibited moderate heat damage.
+TACTICAL ACTIONS:
+Upon confirming the seat of the fire, the crew deployed two 1.5-inch attack lines. Direct water application was utilized to suppress the flames within the kitchen and utility area. Once the main body of the fire was extinguished, the crew performed vertical ventilation to remove residual smoke and superheated gases from the structure.
+Following extinguishment, an overhaul operation was conducted. Personnel used thermal imaging cameras to scan the affected areas, specifically the wall cavities behind the damaged partition and the space behind the destroyed kitchen cabinets, to ensure no hidden fire extension remained. The electrical supply to the building was confirmed to be isolated prior to fire attack.
+CONCLUSION:
+The fire was fully extinguished, and the scene was declared secure at 21:45 hours. The property was left in a weather-tight condition to prevent further environmental damage. No injuries were reported to occupants or responding personnel. The cause is determined to be accidental, originating from an electrical failure within the fixed installation.
+END OF REPORT

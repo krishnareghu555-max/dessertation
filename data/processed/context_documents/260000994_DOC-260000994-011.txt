@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000994
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Engineered oak parquet flooring in ground floor living area (House): Replacement item value  --> €11,040.00
+  * Plasterboard partition wall lining in central hallway (House): Repair: materials €2,622.76, labor €6,291.70, disposal €385.54  --> €9,300.00
+  * Cast iron soil stack pipe segment near basement access (House): Repair: materials €121.64, labor €194.71, disposal €33.65  --> €350.00
+  * Suspended gypsum plaster ceiling panel in utility room (House): Repair: materials €295.69, labor €808.21, disposal €216.10  --> €1,320.00
+  * Solid hardwood interior door frame set in kitchen passage (House): Replacement item value  --> €1,400.00
+  * Medium-density fibreboard skirting board run along corridor (House): Replacement item value  --> €250.00
+
+Assessed total: €23,660.00
+VAT 20%: €4,732.00
+Total assessed: €28,392.00

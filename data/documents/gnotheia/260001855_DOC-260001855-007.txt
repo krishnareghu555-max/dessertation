@@ -1,0 +1,16 @@
+Invoice No. F260001855
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Kitchen ceramic floor tiling (House): Material €4,163.76, Labor €7,084.83, Disposal €751.41  ... €12,000.00
+  - Hallway wall plasterwork (House): Material €2,479.32, Labor €5,189.51, Disposal €2,331.17  ... €10,000.00
+  - Ground-floor wooden skirting boards (House): Material €3,908.82, Labor €5,259.00, Disposal €2,832.18  ... €12,000.00
+  - Internal soil pipe gaskets (House): Replacement item value  ... €400.00
+
+Subtotal: €34,400.00
+VAT 20%: €6,880.00
+Total: €41,280.00

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000736
+Assessor: SYN-Inspector-22138
+Address: 160 SYN-Street-22138, SYN-City-08, KRP-62 01, SYN-Country
+Property Address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 37 022137
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €713.40, labor €137.93, disposal €201.47  --> €1,052.80
+  * LG OLED55C2PUA 55-inch 4K OLED Smart TV (Electronic devices): Replacement item value  --> €1,660.17
+  * Sony PlayStation 5 Slim Disc Edition (Electronic devices): Repair: materials €497.15, labor €91.90, disposal €1.71  --> €590.76
+  * Apple MacBook Pro 14-inch (M3 Max) (Electronic devices): Repair: materials €1,790.57, labor €347.22, disposal €286.54  --> €2,424.33
+  * Google Nest Wi-Fi Pro System (Router + Points) (Electronic devices): Replacement item value  --> €526.68
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €635.32
+
+Assessed total: €6,890.06
+VAT 20%: €1,378.01
+Total assessed: €8,268.07

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000156
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Three-seater fabric sofa (Household contents): Repair: materials €2,738.20, labor €1,005.88, disposal €135.53  --> €3,879.61
+  * Solid wood dining table (Household contents): Replacement item value  --> €2,509.44
+  * Wool area rug (Household contents): Repair: materials €200.30, labor €72.89, disposal €34.81  --> €308.00
+  * Cotton bedding set (Household contents): Repair: materials €501.35, labor €141.20, disposal €88.84  --> €731.39
+  * Ceramic plant pot collection (Household contents): Repair: materials €201.52, labor €54.73, disposal €7.75  --> €264.00
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €624.47, labor €908.72, disposal €241.51  --> €1,774.70
+
+Assessed total: €9,467.14
+VAT 20%: €1,893.43
+Total assessed: €11,360.57

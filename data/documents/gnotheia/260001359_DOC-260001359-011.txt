@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001359
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * External load-bearing brickwork wall (Flat): Repair: materials €2,028.66, labor €2,587.88, disposal €883.46  --> €5,500.00
+  * Plasterboard internal partition walls (Flat): Repair: materials €2,036.86, labor €2,940.84, disposal €522.30  --> €5,500.00
+  * Cast iron soil stack and vent pipe (Flat): Repair: materials €101.02, labor €125.20, disposal €23.78  --> €250.00
+  * Solid wood floor joists and subflooring (Flat): Repair: materials €2,052.09, labor €4,835.68, disposal €792.23  --> €7,680.00
+  * Steel lintel over ground-floor window (Flat): Repair: materials €341.05, labor €612.82, disposal €198.13  --> €1,152.00
+
+Assessed total: €20,082.00
+VAT 20%: €4,016.40
+Total assessed: €24,098.40

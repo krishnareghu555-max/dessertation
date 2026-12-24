@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000105
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Three-Seater Grey Fabric Sofa (Household contents): Repair: materials €1,675.82, labor €524.08, disposal €415.21  --> €2,615.11
+  * Solid Oak Coffee Table (Household contents): Replacement item value  --> €2,456.24
+  * Guest's Decorative Wicker Chair (Household contents): Repair: materials €597.44, labor €65.46, disposal €67.47  --> €730.37
+  * Heavy Cotton Drapes (Household contents): Replacement item value  --> €464.65
+  * Woven Wool Area Rug (Household contents): Repair: materials €258.57, labor €98.42, disposal €24.51  --> €381.50
+
+Assessed total: €6,647.87
+VAT 20%: €1,329.57
+Total assessed: €7,977.44

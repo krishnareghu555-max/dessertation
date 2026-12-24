@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-6 SYN-Family-84
+- Policy ID: PZ-PBI-000000085
+- Claim ID: 260000384
+- Date of loss: 2026-07-06
+- Date reported: 2026-07-06
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Flat
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+- Contact phone: SYN-Phone+884 87 000087
+- Contact IBAN: VLT00 0000 0000 0000 0000 88
+Damaged items
+- Main Electrical Distribution Board (Flat / Overvoltage): REPAIR  Estimated cost: €2000
+- Hardwired Kitchen Island Power Circuits (Flat / Overvoltage): REPAIR  Estimated cost: €12500
+- Built-in Appliance Connection Terminals (Flat / Overvoltage): REPAIR  Estimated cost: €3700
+- Hallway Ceiling Light Fixture Junction Box (Flat / Overvoltage): REPAIR  Estimated cost: €3800
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claim Narrative:
+On July 6, 2026, a severe summer thunderstorm struck my flat at 87 SYN-Street-87. The resulting lightning overvoltage destroyed coffee machine internal electronics and heavily damaged fixed building infrastructure. The surge fried the main electrical distribution board in the utility cupboard and short-circuited the hardwired kitchen island power circuits. Burn marks appeared on the built-in appliance connection terminals in the kitchen, and the hallway ceiling light fixture junction box was also surge-damaged. I immediately disconnected power and arranged an assessment.
+Declarations:
+I confirm I own the building and premises. The property is used for its intended residential purpose. There have been no material risk increases or long-term unoccupancy. I took immediate mitigating action and allow inspection of the preserved damaged items.

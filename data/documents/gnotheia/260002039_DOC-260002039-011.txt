@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002039
+Assessor: SYN-Inspector-17802
+Address: 819 SYN-Street-17802, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Phone: SYN-Phone+884 01 017801
+Calculation Date: 2026-10-03
+
+Damage assessment:
+  * External lime-based render on south-facing elevation (House): Repair: materials €2,097.62, labor €4,796.31, disposal €546.07  --> €7,440.00
+  * Interior gypsum plasterboard lining on kitchen rear wall (House): Replacement item value  --> €8,700.00
+  * Painted drywall finish on adjacent hallway partition (House): Repair: materials €2,904.92, labor €3,715.68, disposal €1,299.40  --> €7,920.00
+  * Timber skirting boards along affected perimeter (House): Repair: materials €71.19, labor €133.47, disposal €45.34  --> €250.00
+  * Mineral wool insulation batts in rear wall cavity (House): Repair: materials €1,503.18, labor €2,108.97, disposal €727.07  --> €4,339.22
+
+Assessed total: €28,649.22
+VAT 20%: €5,729.84
+Total assessed: €34,379.06

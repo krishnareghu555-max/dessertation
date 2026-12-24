@@ -1,0 +1,19 @@
+Invoice No. F260002355
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Household contents (Household contents): Material €1,074.69, Labor €415.84, Disposal €195.59  ... €1,686.12
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Apple MacBook Pro 14-inch (M3 Chip, 2024 Model) (Electronic devices): Material €1,873.56, Labor €439.90, Disposal €118.53  ... €2,431.99
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  ... €677.90
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Denon AVR-X2800H Surround Sound Receiver (Electronic devices): Replacement item value  ... €1,891.38
+  - Netgear Nighthawk AX12 Wi-Fi 6 Router (Electronic devices): Material €444.01, Labor €79.70, Disposal €27.27  ... €550.98
+
+Subtotal: €10,480.98
+VAT 20%: €2,096.20
+Total: €12,577.18

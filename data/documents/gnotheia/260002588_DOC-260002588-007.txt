@@ -1,0 +1,18 @@
+Invoice No. F260002588
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Double-brick load-bearing basement wall (House): Material €2,918.41, Labor €5,308.12, Disposal €1,773.47  ... €10,000.00
+  - Solid timber floor joists supporting first-floor ceiling (House): Replacement item value  ... €12,000.00
+  - uPVC front entrance door with integrated glazing panel (House): Replacement item value  ... €1,500.00
+  - Steel reinforced window frames in living room (House): Material €628.92, Labor €1,147.43, Disposal €223.65  ... €2,000.00
+  - Internal plasterboard partition walls (House): Replacement item value  ... €10,000.00
+  - Roof truss structural supports (House): Material €5,713.72, Labor €11,816.59, Disposal €2,469.69  ... €20,000.00
+
+Subtotal: €55,500.00
+VAT 20%: €11,100.00
+Total: €66,600.00

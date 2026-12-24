@@ -1,0 +1,16 @@
+Invoice No. F260002809
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - Upholstered fabric armchair (Household contents): Material €1,596.92, Labor €277.33, Disposal €121.53  ... €1,995.78
+  - Solid wooden coffee table (Household contents): Material €662.01, Labor €259.40, Disposal €177.78  ... €1,099.19
+  - Woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Open shelving unit (Household contents): Material €579.96, Labor €150.75, Disposal €44.10  ... €774.81
+
+Subtotal: €4,219.78
+VAT 20%: €843.96
+Total: €5,063.74

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000060
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * 60x60cm polished porcelain floor tiling (Flat): Repair: materials €2,071.19, labor €4,214.03, disposal €834.78  --> €7,120.00
+  * Ceramic subway wall cladding (Flat): Repair: materials €1,544.25, labor €3,399.93, disposal €455.82  --> €5,400.00
+  * Built-in molded acrylic shower tray (Flat): Replacement item value  --> €1,104.00
+  * Internal PVC soil stack pipe (Flat): Replacement item value  --> €279.00
+  * Solid wood interior door casing (Flat): Repair: materials €130.49, labor €375.99, disposal €205.52  --> €712.00
+
+Assessed total: €14,615.00
+VAT 20%: €2,923.00
+Total assessed: €17,538.00

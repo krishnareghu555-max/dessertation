@@ -1,0 +1,17 @@
+Invoice No. F260002136
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Charcoal grey microfiber recliner sofa (Household contents): Replacement item value  ... €3,734.00
+  - Hand-knotted silk floral area rug (Household contents): Material €234.22, Labor €98.41, Disposal €17.37  ... €350.00
+  - Mahogany four-drawer bedside cabinet (Household contents): Material €1,207.34, Labor €524.04, Disposal €122.92  ... €1,854.30
+  - Heavyweight cotton blackout window curtains (Household contents): Replacement item value  ... €350.00
+  - Solid oak freestanding bookshelf unit (Household contents): Material €1,087.53, Labor €240.32, Disposal €85.28  ... €1,413.13
+
+Subtotal: €7,701.43
+VAT 20%: €1,540.29
+Total: €9,241.72

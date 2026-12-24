@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000104
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Beige fabric upholstered armchair (Household contents): Repair: materials €1,608.69, labor €543.95, disposal €18.44  --> €2,171.08
+  * Oak-finish wooden bookshelf (Household contents): Repair: materials €1,062.42, labor €260.95, disposal €66.47  --> €1,389.84
+  * Hand-woven cotton area rug (Household contents): Replacement item value  --> €332.50
+  * Upholstered storage ottoman (Household contents): Repair: materials €292.16, labor €70.23, disposal €77.14  --> €439.53
+  * Decorative ceramic vase set (Household contents): Repair: materials €190.97, labor €57.39, disposal €34.25  --> €282.61
+
+Assessed total: €4,615.55
+VAT 20%: €923.11
+Total assessed: €5,538.66

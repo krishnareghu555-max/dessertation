@@ -1,0 +1,17 @@
+Invoice No. F260000704
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Load-bearing Brickwork Wall Segment Behind Appliance (House): Replacement item value  ... €10,000.00
+  - Double-Glazed Exterior Window Unit with Aluminum Frame (House): Replacement item value  ... €2,000.00
+  - Fixed Plasterboard Ceiling Grid (House): Material €3,407.96, Labor €5,409.08, Disposal €1,182.96  ... €10,000.00
+  - Hardwood Parquet Flooring Strip (House): Material €2,752.76, Labor €4,555.53, Disposal €691.71  ... €8,000.00
+  - Timber-Framed Internal Access Door (House): Material €377.64, Labor €776.40, Disposal €345.96  ... €1,500.00
+
+Subtotal: €31,500.00
+VAT 20%: €6,300.00
+Total: €37,800.00

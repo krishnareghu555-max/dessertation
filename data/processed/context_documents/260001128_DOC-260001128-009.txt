@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001128
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Sony Bravia XR X90K 55-inch Full Array LED Smart TV (Electronic devices): Replacement item value  --> €504.72
+  * HP Pavilion Desktop PC 15-eh1xxx (Electronic devices): Replacement item value  --> €2,179.58
+  * Samsung QN65Q80C 65-inch QLED TV (Electronic devices): Repair: materials €2,291.91, labor €378.03, disposal €365.90  --> €3,035.84
+  * Apple MacBook Air M2 13-inch Laptop (Electronic devices): Replacement item value  --> €2,199.40
+  * Yamaha RX-V4A 7.2-Channel AV Receiver (Electronic devices): Repair: materials €1,024.12, labor €194.37, disposal €197.84  --> €1,416.33
+  * Household contents (Household contents): Repair: materials €845.00, labor €291.62, disposal €177.64  --> €1,314.26
+
+Assessed total: €10,650.13
+VAT 20%: €2,130.03
+Total assessed: €12,780.16

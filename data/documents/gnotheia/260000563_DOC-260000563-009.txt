@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0814-SYN06-01
+Station ID: SYN-WS-06-KRP-58
+Date of Issue: 14 August 2026
+Reporting Period: 14:00 – 18:00 Local Time
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM WITH DIRECT CLOUD-TO-GROUND DISCHARGE
+LOCATION OF IMPACT:
+66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+1. SYNOPTIC AND ATMOSPHERIC OVERVIEW
+On 14 August 2026, the region of SYN-City-06 experienced a period of extreme atmospheric instability characteristic of late-summer diurnal heating cycles. Pre-event atmospheric profiling indicated a deep, surface-based mixed layer with Convective Available Potential Energy (CAPE) values exceeding 3,400 J/kg. The lifted index reached -15, confirming a highly unstable environment conducive to the rapid vertical development of deep convective storms. A stationary frontal boundary to the northwest provided sustained moisture advection, with specific humidity mixing ratios peaking at 19 g/kg at the 850 hPa level, fueling intense convective activity.
+2. MESOSCALE RADAR ANALYSIS
+Between 14:30 and 16:00 local time, NHMI Doppler weather radar networks tracked the formation and intensification of a supercellular thunderstorm complex moving southeastward at approximately 48 km/h. At 15:51, radar reflectivity data indicated a core maximum of 74 dBZ directly over the reporting coordinates. This reflectivity signature corresponds to extreme precipitation intensity and updraft velocities exceeding 42 m/s. The radar velocity spectrum confirmed a tightly coupled mesocyclone, indicating a mature severe storm structure capable of producing high-energy electrical discharges and damaging wind gusts.
+3. LIGHTNING AND ELECTRICAL PARAMETERS
+The NHMI Lightning Detection Network (LDN) recorded a significant spike in electrical activity between 15:45 and 16:15. Within a 500-meter radius of the specified location, 28 cloud-to-ground (CG) discharges were logged. The primary discharge impacting the immediate vicinity was registered at 15:54:12 with a peak current amplitude of 82 kiloamperes (kA) and negative polarity. This magnitude exceeds the national statistical average for CG strikes by a factor of three and is meteorologically classified as an extreme direct atmospheric discharge. The strike geometry and energy profile confirm a direct connection from the storm's primary charge center to the ground level at the reported coordinates, consistent with a direct lightning strike event rather than secondary induction or equipment malfunction.
+4. SURFACE OBSERVATIONS AND CLASSIFICATION
+Coincident with the electrical discharge, surface meteorological stations recorded gusty winds reaching 76 km/h from the southwest, driven by the storm's microburst outflow. Precipitation intensity peaked at 58 mm/hour. Atmospheric pressure dropped rapidly by 5.2 hPa within a ten-minute interval, further corroborating the presence of a severe localized convective cell.
+OFFICIAL STATEMENT:
+Based on the integrated analysis of radar reflectivity, lightning detection parameters, and surface observations, the NHMI officially classifies the event at the specified location as a Severe Local Thunderstorm with a confirmed direct lightning strike. The atmospheric conditions and discharge characteristics are fully consistent with a primary meteorological lightning event of extreme energy impacting the ground level at the reported coordinates.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák
+Senior Meteorologist, NHMI Regional Division SYN-06

@@ -1,0 +1,12 @@
+Deposit Invoice No. ZF260001717
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Deposit payment for repair works after damage: €960.32
+
+Subtotal: €960.32
+VAT 20%: €192.06
+Total: €1,152.38

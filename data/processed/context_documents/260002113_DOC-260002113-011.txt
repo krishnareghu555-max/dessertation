@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002113
+Assessor: SYN-Inspector-60323
+Address: 383 SYN-Street-60323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Phone: SYN-Phone+884 22 060322
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Natural Slate Roofing Tiles (House): Repair: materials €2,288.01, labor €3,905.79, disposal €1,306.20  --> €7,500.00
+  * External Lime Render (House): Repair: materials €2,219.92, labor €3,804.91, disposal €935.17  --> €6,960.00
+  * Fixed Concrete Patio Pavers (House): Replacement item value  --> €7,500.00
+  * Polycarbonate Skylight Panel (House): Replacement item value  --> €1,440.00
+  * Cast Iron Fascia Guttering (House): Repair: materials €2,340.05, labor €4,172.28, disposal €987.67  --> €7,500.00
+
+Assessed total: €30,900.00
+VAT 20%: €6,180.00
+Total assessed: €37,080.00

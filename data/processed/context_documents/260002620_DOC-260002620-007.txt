@@ -1,0 +1,14 @@
+Invoice No. F260002620
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Apple MacBook Pro 16-inch M3 Max (Electronic devices): Material €584.95, Labor €51.03, Disposal €59.63  ... €695.61
+  - Household contents (Household contents): Material €1,062.41, Labor €411.32, Disposal €254.19  ... €1,727.92
+
+Subtotal: €2,423.53
+VAT 20%: €484.71
+Total: €2,908.24

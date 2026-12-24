@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000561
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Basement Concrete Floor Slab (House): Repair: materials €3,547.19, labor €6,177.81, disposal €1,075.00  --> €10,800.00
+  * North Facing Load-Bearing Foundation Wall (House): Repair: materials €3,715.95, labor €5,421.56, disposal €362.49  --> €9,500.00
+  * Ground Floor Internal Partition Wall Finishings (House): Repair: materials €4,139.72, labor €5,412.62, disposal €1,947.66  --> €11,500.00
+
+Assessed total: €31,800.00
+VAT 20%: €6,360.00
+Total assessed: €38,160.00

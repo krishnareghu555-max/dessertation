@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000516
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * EPDM Rubber Roof Waterproofing Membrane (Flat): Repair: materials €1,336.85, labor €2,152.60, disposal €1,010.55  --> €4,500.00
+  * Extruded Polystyrene Thermal Insulation Boards (Flat): Replacement item value  --> €1,900.00
+  * Reinforced Concrete Structural Roof Slab (Flat): Repair: materials €1,300.42, labor €2,778.47, disposal €421.11  --> €4,500.00
+  * Suspended Gypsum Plasterboard Ceiling System (Flat): Repair: materials €1,713.97, labor €3,376.13, disposal €549.90  --> €5,640.00
+  * Mineral Wool Acoustic Insulation Batts (Flat): Replacement item value  --> €1,900.00
+  * Painted Interior Partition Walls (Flat): Repair: materials €2,176.81, labor €2,954.80, disposal €508.39  --> €5,640.00
+
+Assessed total: €24,080.00
+VAT 20%: €4,816.00
+Total assessed: €28,896.00

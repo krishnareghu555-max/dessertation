@@ -1,0 +1,17 @@
+Invoice No. F260002289
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Rear strip foundation concrete beam (House): Material €2,427.63, Labor €3,760.07, Disposal €1,812.30  ... €8,000.00
+  - Vitrified clay soil stack pipe (House): Replacement item value  ... €400.00
+  - Reinforced concrete septic storage tank (House): Material €1,748.90, Labor €4,790.35, Disposal €1,460.75  ... €8,000.00
+  - External rendered masonry plinth (House): Material €2,364.48, Labor €4,973.29, Disposal €662.23  ... €8,000.00
+  - Internal cavity insulation board layer (House): Material €769.58, Labor €1,913.80, Disposal €706.79  ... €3,390.17
+
+Subtotal: €27,790.17
+VAT 20%: €5,558.03
+Total: €33,348.20

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001699
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * South façade painted brick wall section (House): Repair: materials €2,690.91, labor €5,489.18, disposal €1,319.91  --> €9,500.00
+  * Primary steel-composite front entrance door (House): Repair: materials €321.96, labor €751.78, disposal €326.26  --> €1,400.00
+  * Ground-floor aluminum-clad uPVC window units (House): Repair: materials €705.02, labor €960.40, disposal €234.58  --> €1,900.00
+  * East elevation rendered plaster wall surface (House): Repair: materials €1,122.50, labor €2,452.16, disposal €56.99  --> €3,631.65
+
+Assessed total: €16,431.65
+VAT 20%: €3,286.33
+Total assessed: €19,717.98

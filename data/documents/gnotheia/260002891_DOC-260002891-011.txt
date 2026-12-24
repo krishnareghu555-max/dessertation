@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002891
+Assessor: SYN-Inspector-6323
+Address: 329 SYN-Street-6323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 22 006322
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Heavy wool winter blankets (Household contents): Replacement item value  --> €300.00
+  * Thick cotton blackout curtains (Household contents): Repair: materials €298.01, labor €43.37, disposal €57.62  --> €399.00
+  * Leather-bound family photo albums (Household contents): Repair: materials €112.88, labor €38.52, disposal €1.95  --> €153.35
+  * Assorted silk scarves (Household contents): Replacement item value  --> €1,640.95
+  * Woven sisal floor mats (Household contents): Repair: materials €176.06, labor €52.21, disposal €16.73  --> €245.00
+
+Assessed total: €2,738.30
+VAT 20%: €547.66
+Total assessed: €3,285.96

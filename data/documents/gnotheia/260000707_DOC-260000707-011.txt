@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000707
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Beige linen fabric sofa (Household contents): Repair: materials €2,479.26, labor €385.70, disposal €763.65  --> €3,628.61
+  * Solid oak dining table (Household contents): Repair: materials €1,363.03, labor €558.54, disposal €280.63  --> €2,202.20
+  * White cotton bed linens set (Household contents): Replacement item value  --> €505.75
+  * Clear glass coffee table (Household contents): Replacement item value  --> €90.00
+  * Dark wool area rug (Household contents): Repair: materials €207.04, labor €42.66, disposal €54.80  --> €304.50
+
+Assessed total: €6,731.06
+VAT 20%: €1,346.21
+Total assessed: €8,077.27

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000465
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-07-22
+
+Damage assessment:
+  * North gable roof section (House): Replacement item value  --> €19,500.00
+  * Upper north exterior wall cladding (House): Repair: materials €3,758.27, labor €4,736.14, disposal €1,305.59  --> €9,800.00
+  * Main electrical distribution board enclosure (House): Replacement item value  --> €1,400.00
+  * First-floor north-facing window assembly (House): Replacement item value  --> €1,900.00
+  * Internal plasterboard partition wall (House): Repair: materials €2,953.79, labor €4,418.17, disposal €2,128.04  --> €9,500.00
+
+Assessed total: €42,100.00
+VAT 20%: €8,420.00
+Total assessed: €50,520.00

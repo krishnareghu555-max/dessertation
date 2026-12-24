@@ -1,0 +1,16 @@
+Invoice No. F260001774
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Tempered Polycarbonate Skylight Panel (House): Replacement item value  ... €1,500.00
+  - Aluminum Roof Ridge Flashing Strip (House): Material €5,142.76, Labor €11,820.30, Disposal €3,036.94  ... €20,000.00
+  - Moisture-Resistant Plasterboard Ceiling Sheet (House): Material €2,867.49, Labor €5,871.84, Disposal €1,260.67  ... €10,000.00
+  - Softwood Roof Rafter Beam (House): Material €1,860.60, Labor €3,071.55, Disposal €1,017.57  ... €5,949.72
+
+Subtotal: €37,449.72
+VAT 20%: €7,489.94
+Total: €44,939.66

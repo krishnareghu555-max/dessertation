@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000996
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * ASUS RT-AX88U Dual-Band Wireless Router (Electronic devices): Replacement item value  --> €569.97
+  * Apple MacBook Air 13-inch M2 Notebook Computer (Electronic devices): Repair: materials €1,872.89, labor €384.62, disposal €50.45  --> €2,307.96
+  * Stainless Steel Digital Microwave Oven (Household contents): Replacement item value  --> €1,977.59
+  * Three-Seater Beige Fabric Sofa (Household contents): Repair: materials €1,059.33, labor €253.55, disposal €151.55  --> €1,464.43
+
+Assessed total: €7,784.75
+VAT 20%: €1,556.95
+Total assessed: €9,341.70

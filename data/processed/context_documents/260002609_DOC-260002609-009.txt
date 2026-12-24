@@ -1,0 +1,43 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF SYNOPTIC METEOROLOGY AND CLIMATE ANALYSIS
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI/2026/08/SYN02/16-WIND
+DATE OF ISSUANCE: 2026-08-16
+SUBJECT: Verification of Atmospheric Conditions Conducive to Vegetation Failure
+1. EXECUTIVE SUMMARY
+This document constitutes an official technical assessment of meteorological parameters recorded at the coordinates associated with the reported incident. The analysis verifies the presence of severe convective phenomena capable of inducing mechanical failure in mature vegetation and subsequent impact on ground-level assets. This report restricts its scope strictly to atmospheric data and the physical correlation between weather conditions and the risk of falling biological matter.
+2. LOCATION AND TEMPORAL SCOPE
+TARGET LOCATION: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+EVENT DATE: 2026-08-16
+RECORDING PERIOD: 12:00 to 16:00 Local Standard Time
+3. TECHNICAL METEOROLOGICAL DATA
+Data was aggregated from the nearest automated surface observation network and radar verification systems.
+PRIMARY STATION IDENTIFIER: STN-SYN-CITY02-01
+DISTANCE TO EVENT SITE: < 2.5 km
+RECORDED PARAMETERS:
+A. WIND DYNAMICS
+- SUSTAINED WIND SPEED: 48 km/h (Direction: North-Northwest)
+- MAXIMUM PEAK GUST: 94 km/h
+- GUST FREQUENCY: 12 distinct gust events exceeding 70 km/h recorded between 13:15 and 14:45.
+- WIND LOAD CLASSIFICATION: Category 3 (Strong Gale / Storm Force)
+B. PRECIPITATION
+- TOTAL ACCUMULATION: 42.3 mm
+- MAXIMUM INTENSITY: 14.5 mm/hour (recorded at 13:45)
+- TYPE: Convective Thunderstorm Rainfall
+C. ATMOSPHERIC PRESSURE
+- MINIMUM SEA-LEVEL PRESSURE: 996 hPa
+- PRESSURE TENDENCY: Rapid fall (-4 hPa within 2 hours) indicative of deep convective instability.
+4. SEVERITY CLASSIFICATION AND RISK CORRELATION
+Based on World Meteorological Organization (WMO) standards and local hydrometeorological criteria, the event is classified as:
+CLASSIFICATION: SEVERE CONVECTIVE STORM (CODE: TH-3)
+SEVERITY LEVEL: HIGH
+RISK MECHANISM ANALYSIS:
+The recorded peak wind gusts of 94 km/h significantly exceed the structural load threshold for mature deciduous vegetation (typically 60-70 km/h for branch failure). Furthermore, the rapid accumulation of 42.3 mm of precipitation within a short timeframe indicates critical soil saturation, reducing root anchorage stability.
+These specific atmospheric conditions create a high-probability scenario for the detachment of large biomass (branches/trunks). The combination of high-velocity wind shear and saturated substrate is the primary physical driver for the risk mechanism of "Falling trees, poles and other objects."
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that severe meteorological conditions prevailed at the specified location on 2026-08-16. The recorded wind velocities and precipitation intensity provide sufficient physical force to explain the failure of vegetation and subsequent impact on stored household contents. The data is consistent with the reported weather context of a severe thunderstorm with strong gusts.
+AUTHORIZED SIGNATORY:
+Dr. SYN-Name-01
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

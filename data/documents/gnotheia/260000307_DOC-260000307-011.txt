@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000307
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Clay Pantile Roof Covering - South Slope (House): Replacement item value  --> €17,800.00
+  * Asphalt-Coated Roof Underlayment (House): Repair: materials €5,114.05, labor €11,079.68, disposal €2,206.27  --> €18,400.00
+  * Rigid Gypsum Plaster Ceiling Board - Master Bedroom (House): Repair: materials €2,418.95, labor €4,863.38, disposal €1,317.67  --> €8,600.00
+  * Internal Solid Wood Door Frame - Upper Hallway (House): Repair: materials €379.67, labor €830.30, disposal €215.03  --> €1,425.00
+
+Assessed total: €46,225.00
+VAT 20%: €9,245.00
+Total assessed: €55,470.00

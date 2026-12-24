@@ -1,0 +1,17 @@
+Invoice No. F260002162
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Heavy solid wood sideboard (Household contents): Material €1,161.31, Labor €296.12, Disposal €309.89  ... €1,767.32
+  - Large woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of premium cotton bath linens (Household contents): Replacement item value  ... €1,889.24
+  - Fabric upholstered guest armchair (Household contents): Material €1,397.54, Labor €354.53, Disposal €176.31  ... €1,928.38
+  - Emergency water extraction and drying service (Cleaning and drying property expenses): Service: Material €154.59, Labor €384.38, Disposal €171.47  ... €710.44
+
+Subtotal: €6,645.38
+VAT 20%: €1,329.08
+Total: €7,974.46

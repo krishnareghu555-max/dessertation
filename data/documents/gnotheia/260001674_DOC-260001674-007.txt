@@ -1,0 +1,17 @@
+Invoice No. F260001674
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Three-cushion beige fabric armchair (Household contents): Material €162.89, Labor €61.39, Disposal €25.72  ... €250.00
+  - Solid pine multi-tier bookcase (Household contents): Material €873.01, Labor €395.99, Disposal €119.16  ... €1,388.16
+  - Thick woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered rectangular storage ottoman (Household contents): Material €393.27, Labor €81.40, Disposal €25.33  ... €500.00
+  - Leather-bound personal document binders (Household contents): Material €1,463.41, Labor €257.67, Disposal €224.53  ... €1,945.61
+
+Subtotal: €4,433.77
+VAT 20%: €886.75
+Total: €5,320.52

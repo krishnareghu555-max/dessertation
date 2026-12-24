@@ -1,0 +1,18 @@
+Invoice No. F260001490
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Load-bearing cavity wall section (House): Material €3,666.49, Labor €5,767.43, Disposal €566.08  ... €10,000.00
+  - Double-glazed uPVC casement window unit (House): Replacement item value  ... €2,000.00
+  - External cementitious render coating panel (House): Material €448.38, Labor €833.25, Disposal €218.37  ... €1,500.00
+  - Solid timber composite exterior door assembly (House): Material €318.89, Labor €981.85, Disposal €199.26  ... €1,500.00
+  - Steel reinforced window lintel assembly (House): Material €620.49, Labor €950.55, Disposal €428.96  ... €2,000.00
+  - Reinforced concrete foundation sill beam segment (House): Material €590.90, Labor €1,556.52, Disposal €633.12  ... €2,780.54
+
+Subtotal: €19,780.54
+VAT 20%: €3,956.11
+Total: €23,736.65

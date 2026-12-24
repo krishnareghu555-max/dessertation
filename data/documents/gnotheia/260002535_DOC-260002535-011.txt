@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002535
+Assessor: SYN-Inspector-20614
+Address: 634 SYN-Street-20614, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 13 020613
+Calculation Date: 2026-03-16
+
+Damage assessment:
+  * Triple-pane tempered glass skylight panel (House): Replacement item value  --> €1,400.00
+  * Extruded aluminum skylight mounting frame (House): Repair: materials €1,988.97, labor €5,066.93, disposal €444.10  --> €7,500.00
+  * Moisture-resistant gypsum board ceiling tile (House): Repair: materials €2,968.03, labor €4,702.35, disposal €1,629.62  --> €9,300.00
+  * Mineral wool thermal insulation batts (House): Repair: materials €1,238.95, labor €1,495.33, disposal €665.72  --> €3,400.00
+  * Spruce wood framing stud (House): Repair: materials €1,974.51, labor €4,749.63, disposal €1,275.86  --> €8,000.00
+  * Bitumen waterproof membrane strip (House): Repair: materials €2,125.05, labor €4,454.02, disposal €920.93  --> €7,500.00
+
+Assessed total: €37,100.00
+VAT 20%: €7,420.00
+Total assessed: €44,520.00

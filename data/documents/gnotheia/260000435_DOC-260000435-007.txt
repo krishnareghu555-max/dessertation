@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT
+Report ID: NHMI-SYN-2026-0117-08
+Date of Issue: 2026-01-17
+Reporting Authority: National Hydrometeorological Institute, Central Synoptic Division
+1. EVENT IDENTIFICATION AND SCOPE
+This official report documents the atmospheric and hydro-meteorological conditions recorded on January 17, 2026, specifically during the late afternoon period. The assessment pertains to the geographic coordinates corresponding to the address: 38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country. The primary objective is to establish the meteorological parameters, precipitation characteristics, and thermal profiles that contributed to the reported environmental event affecting household contents within the specified locality. All data presented herein are derived from certified ground-based monitoring stations and validated remote sensing models.
+2. SYNOPTIC OVERVIEW
+On January 17, 2026, the regional atmospheric circulation was dominated by a stationary, deepening mid-latitude cyclonic system positioned over the northern sector of SYN-Country. This system facilitated a sustained advective flow of high-moisture air masses from the maritime sector, colliding with a dense, stable polar continental air mass residing over the terrestrial region. The resulting frontal boundary remained quasi-stationary over the reporting zone for approximately eighteen consecutive hours. Thermodynamic profiling indicates that the environmental lapse rate maintained temperatures near the freezing point throughout the lower troposphere, creating optimal conditions for persistent, high-intensity snowfall. The interaction between these air masses generated significant vertical instability, driving continuous condensation and precipitation generation.
+3. LOCALIZED METEOROLOGICAL MEASUREMENTS
+Data collected from the primary monitoring node, Station ID: SYN-MET-08-17, located within 2.5 kilometers of the subject location, recorded the following parameters during the critical event window (12:00 to 18:00 local time):
+- Air Temperature: Fluctuated between -1.2°C and +0.8°C, with a mean temperature of -0.3°C.
+- Precipitation Type: Continuous heavy snowfall with intermittent mixed precipitation phases.
+- Accumulated Precipitation (Water Equivalent): 145 millimeters over a twelve-hour period.
+- Snow Depth Accumulation: 78 centimeters of fresh snowfall recorded on exposed surfaces.
+- Snow Density: High-density wet snow, averaging 380 kg/m³, indicative of near-freezing formation temperatures.
+- Wind Speed: Sustained winds of 18 km/h with peak gusts reaching 34 km/h from the north-northwest quadrant.
+- Relative Humidity: Maintained at 96% to 100% saturation throughout the event duration.
+- Atmospheric Pressure: Steady decline from 1012 hPa to 998 hPa, confirming active cyclonic influence.
+4. PHENOMENOLOGICAL ANALYSIS
+The recorded thermal profile, characterized by temperatures oscillating immediately around the freezing threshold, confirms the presence of a pronounced freeze-thaw cycle. This thermal fluctuation is a critical meteorological factor, as it induces rapid phase changes in accumulated precipitation. The combination of high snow density, substantial water equivalent, and sustained accumulation rates generated exceptional gravitational loading on exposed horizontal surfaces. The wind direction and velocity further contributed to uneven snow distribution, exacerbating localized weight concentrations. The atmospheric conditions directly established the physical parameters for the "Weight of snow or ice" hazard classification. The moisture source was exclusively atmospheric, originating from the advective cyclonic system, with no evidence of subsurface hydrological anomalies or rising groundwater tables recorded at the site.
+5. CORRELATION TO REPORTED ENVIRONMENTAL CONDITIONS
+Based on the certified measurements, the meteorological environment on January 17, 2026, was characterized by extreme precipitation intensity and significant surface loading potential. The documented freeze-thaw activity and high-density snow accumulation created conditions conducive to water ingress events originating from above-ground atmospheric sources. These parameters align directly with the environmental mechanisms required to affect interior household contents through external atmospheric loading and subsequent meltwater intrusion. The data confirms that the atmospheric forces present were sufficient to generate the reported physical impact profile.
+6. SEVERITY CLASSIFICATION AND CONCLUSION
+The event is officially classified under the NHMI Severe Weather Scale as a Category IV Extreme Winter Precipitation Event. The combination of high-intensity snowfall, near-freezing thermal oscillation, and substantial surface loading constitutes a verified meteorological anomaly. This report certifies that the atmospheric conditions recorded at the specified location and time were consistent with the physical mechanisms associated with the weight of snow or ice and freeze-thaw induced water ingress. The National Hydrometeorological Institute attests to the accuracy of the presented synoptic data and its direct correlation to the environmental factors present at the time of the reported event.
+Authorized Signature:
+Dr. A. V. Novák, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Central Synoptic Division

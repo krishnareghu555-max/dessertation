@@ -1,0 +1,71 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-20
+- Policy ID: PZ-PHI-000000021
+- Claim ID: 260002420
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-04
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+- Contact phone: SYN-Phone+884 23 000023
+- Contact IBAN: VLT00 0000 0000 0000 0000 24
+Damaged items
+- Samsung QN90C 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1900
+- Apple MacBook Pro 16-inch (Model A2485) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1332
+- Sony PlayStation 5 Console (CFI-1000) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Styler Garment Care Cabinet (EG-S400) (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €450
+- Multi-functional Robotic Vacuum Cleaner (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €650
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+CLAIMANT INFORMATION
+Full Name: SYN-Given-20 SYN-Family-20
+Contact Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Contact Phone: SYN-Phone+884 23 000023
+Contact IBAN: VLT00 0000 0000 0000 0000 24
+POLICY INFORMATION
+Policy ID: PZ-PHI-000000021
+Claim ID: 260002420
+Coverage Status: Active at time of loss
+INCIDENT DETAILS
+Date of Loss: 2026-08-03
+Time of Loss: Evening
+Date Reported: 2026-08-04
+Property Occupied: Yes
+Risk Category: Overvoltage
+CAUSE OF LOSS
+Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously.
+WEATHER CONDITIONS
+Severe summer thunderstorm with intense lightning strikes and heavy rain.
+DESCRIPTION OF LOSS
+On the evening of August 3, 2026, a severe summer thunderstorm occurred in the area. Lightning struck near my residence, triggering a catastrophic power surge through the local electrical grid. This surge entered my home's electrical system and instantly destroyed multiple electronic devices and household appliances connected to the power outlets. A certified electrician confirmed that the cause was an external power surge from a nearby lightning strike affecting the grid. The damage was sudden and accidental.
+DAMAGED ITEMS
+I am reporting damage to the following items located within my private residence. All items were owned by me and used exclusively for personal purposes.
+1. Samsung QN90C 65-inch Neo QLED Smart TV
+Location: Living Room
+Damage Description: The television was surge-damaged and destroyed. The main control board and HDMI ports are completely fused due to the voltage spike. The screen displays permanent burn lines across the lower bezel. It is a total loss. Owned by the policyholder and used exclusively for private entertainment; no software or stored data loss is claimed.
+2. Apple MacBook Pro 16-inch (Model A2485)
+Location: Home Office
+Damage Description: The laptop was short-circuited and destroyed. The logic board and USB-C charging port are short-circuited and charred. The device is a total loss. Used solely for personal administration and leisure; the accidental nature of the lightning-induced failure is evident.
+3. Sony PlayStation 5 Console (CFI-1000)
+Location: Living Room
+Damage Description: The console was fried and destroyed. The power supply unit and motherboard are visibly fried with melted solder joints. The controller ports are non-functional. No business use or professional gaming activity associated with this item.
+4. Styler Garment Care Cabinet (EG-S400)
+Location: Master Bedroom Closet
+Damage Description: The unit is burnt and heavily damaged. The digital touch panel and internal heating element are destroyed due to the power surge. The unit is irreparable. Personal effects within were undamaged; no clothing or textile items are claimed separately.
+5. Multi-functional Robotic Vacuum Cleaner
+Location: Hallway
+Damage Description: The vacuum was short-circuited and destroyed while at its charging dock. The internal battery management system and navigation sensors are short-circuited. There is no evidence of animal interference or plant-related blockage contributing to the failure.
+MITIGATION ACTIONS
+Immediately after the incident, I disconnected all affected equipment from the power supply to prevent further damage. I have arranged for a professional assessment of the damage by a certified electrician.
+DECLARATIONS
+I confirm the following statements are true:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

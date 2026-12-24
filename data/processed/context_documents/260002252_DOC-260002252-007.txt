@@ -1,0 +1,17 @@
+Invoice No. F260002252
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Three-seater charcoal-grey fabric sofa (Household contents): Replacement item value  ... €3,897.78
+  - Solid oak rectangular dining table (Household contents): Material €2,062.87, Labor €682.05, Disposal €181.79  ... €2,926.71
+  - Wool-blend hallway runner rug (Household contents): Material €214.32, Labor €92.38, Disposal €43.30  ... €350.00
+  - Brown leather high-back armchair (Household contents): Replacement item value  ... €1,891.14
+  - White cotton quilted bedspread set (Household contents): Material €388.90, Labor €67.42, Disposal €106.50  ... €562.82
+
+Subtotal: €9,628.45
+VAT 20%: €1,925.69
+Total: €11,554.14

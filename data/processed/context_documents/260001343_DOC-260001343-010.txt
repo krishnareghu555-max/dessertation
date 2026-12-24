@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001343
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Basement External Retaining Wall (House): Repair: materials €2,091.50, labor €5,846.36, disposal €862.14  --> €8,800.00
+  * Ground Floor Reinforced Concrete Slab (House): Repair: materials €3,852.22, labor €5,581.84, disposal €1,725.94  --> €11,160.00
+  * Utility Room Load-Bearing Partition Wall (House): Repair: materials €1,845.92, labor €2,937.40, disposal €1,053.13  --> €5,836.45
+  * External Strip Foundation Footings (House): Repair: materials €1,678.28, labor €4,860.56, disposal €961.16  --> €7,500.00
+  * Hallway Plastered Ceiling Finish (House): Repair: materials €1,929.48, labor €2,809.81, disposal €1,429.27  --> €6,168.56
+
+Assessed total: €39,465.01
+VAT 20%: €7,893.00
+Total assessed: €47,358.01

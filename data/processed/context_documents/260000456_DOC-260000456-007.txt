@@ -1,0 +1,18 @@
+Invoice No. F260000456
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Upholstered three-seat fabric sofa (Household contents): Material €1,672.56, Labor €507.93, Disposal €383.92  ... €2,564.41
+  - Woven wool hallway runner rug (Household contents): Material €230.66, Labor €96.58, Disposal €22.76  ... €350.00
+  - Solid oak wooden bookcase (Household contents): Replacement item value  ... €1,471.82
+  - Cotton linen drapery set (Household contents): Material €1,271.74, Labor €490.27, Disposal €141.32  ... €1,903.33
+  - Personal leather-bound journal collection (Household contents): Replacement item value  ... €147.02
+  - Upholstered reading armchair (Household contents): Material €1,198.06, Labor €221.44, Disposal €125.11  ... €1,544.61
+
+Subtotal: €7,981.19
+VAT 20%: €1,596.24
+Total: €9,577.43

@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-90
+- Policy ID: PZ-PHI-000000091
+- Claim ID: 260002190
+- Date of loss: 2026-08-01
+- Date reported: 2026-08-02
+- Risk: Overvoltage
+- Cause of loss: Power surge from a nearby strike damaging electronics
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Power surge from a nearby strike damaging electronics
+- Contact address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+- Contact phone: SYN-Phone+884 93 000093
+- Contact IBAN: VLT00 0000 0000 0000 0000 94
+Damaged items
+- Samsung QN55Q80B 55-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1000
+- Apple MacBook Pro 16-inch M2 Max (Late 2023) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2600
+- Sony PlayStation 5 Slim Disc Edition (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €973
+- ASUS ROG Strix GT-AC5300 Tri-Band Gaming Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €750
+- Sonos Arc Ultra Premium Soundbar (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- home entertainment and computing (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-12 SYN-Family-90, submitting this claim under policy PZ-PHI-000000091 for loss event 260002190 regarding damage sustained at my residence located at 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country. On the evening of August 1, 2026, our home was fully occupied when we experienced an intense summer thunderstorm characterized by frequent cloud-to-ground lightning. A power surge from a nearby strike damaging electronics traveled through the local grid and entered our property, causing immediate and catastrophic overvoltage damage to multiple electronic devices and household contents.
+The surge instantly destroyed critical equipment across several rooms. In the living room, my Samsung QN55Q80B 55-inch Neo QLED Smart TV on the media console short-circuited and was destroyed, the Sony PlayStation 5 Slim in the corner cabinet suffered melted internal wiring and destroyed control boards, and the Sonos Arc soundbar on the television stand was scorched beyond repair. In my home office, the Apple MacBook Pro 16-inch resting on the wooden desk had its logic board and battery management system irreparably compromised by the overvoltage event. Additionally, the ASUS ROG Strix Tri-Band Gaming Router mounted on the hallway wall bracket was completely fused and destroyed. Beyond these specific units, various other home entertainment and computing equipment classified as household contents also sustained significant overvoltage damage.
+The property remains a private residence with no changes in use or material increase in risk. I have taken immediate mitigating action by arranging a professional assessment of the damage; a licensed independent electrician has already inspected the distribution board and confirmed the external lightning-originated surge vector. All damaged items have been preserved for inspection, and I fully allow access for verification.
+DECLARATIONS:
+- The damaged household contents are owned by the policyholder / permanent household members.
+- The insured location is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage, including arranging professional assessment.
+- I allow inspection of the premises and have preserved the damaged items for verification.
+Contact: SYN-Phone+884 93 000093 | IBAN: VLT00 0000 0000 0000 0000 94

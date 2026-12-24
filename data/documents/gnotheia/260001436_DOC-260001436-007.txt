@@ -1,0 +1,17 @@
+Invoice No. F260001436
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Large woven wool area rug (Household contents): Material €244.26, Labor €44.41, Disposal €61.33  ... €350.00
+  - Solid oak dining sideboard cabinet (Household contents): Material €746.39, Labor €105.46, Disposal €46.73  ... €898.58
+  - Upholstered linen reading chair (Household contents): Material €475.38, Labor €207.04, Disposal €71.64  ... €754.06
+  - Cardboard archival document box (Household contents): Material €109.43, Labor €31.37, Disposal €9.20  ... €150.00
+  - Natural fiber laundry storage basket (Household contents): Material €137.56, Labor €39.94, Disposal €22.50  ... €200.00
+
+Subtotal: €2,352.64
+VAT 20%: €470.53
+Total: €2,823.17

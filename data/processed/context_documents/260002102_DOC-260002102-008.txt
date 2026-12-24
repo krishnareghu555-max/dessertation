@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-2
+- Policy ID: PZ-PBI-000000003
+- Claim ID: 260002102
+- Date of loss: 2026-08-02
+- Date reported: 2026-08-05
+- Risk: Landslide, rockfall
+- Cause of loss: Flash flood and landslide compound event causing simultaneous water and debris damage
+- Loss summary: Damage to House
+- Damage description: Flash flood and landslide compound event causing simultaneous water and debris damage
+- Contact address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+- Contact phone: SYN-Phone+884 05 000005
+- Contact IBAN: VLT00 0000 0000 0000 0000 06
+Damaged items
+- Reinforced concrete load-bearing rear wall segment (House / Landslide, rockfall): REPAIR  Estimated cost: €5500
+- Perimeter strip foundation slab (southwest quadrant) (House / Landslide, rockfall): REPAIR  Estimated cost: €6000
+- Timber-framed glazed patio door assembly (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €1300
+- Plasterboard internal partition wall (utility corridor) (House / Landslide, rockfall): REPAIR  Estimated cost: €9500
+- Cast iron drainage downpipe cluster (House / Landslide, rockfall): REPAIR  Estimated cost: €4700
+- Brick veneer cladding panel (House / Landslide, rockfall): REPAIR  Estimated cost: €1500
+Incident details
+- Property occupied: True
+- Mitigation: Secured the area against further rockfall
+Claimant narrative
+I, SYN-Given-2 SYN-Family-2, am submitting this claim under Policy ID PZ-PBI-000000003 for Claim ID 260002102 regarding structural damage to my residence located at 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country. The loss event occurred on 2026-08-02 and was formally reported on 2026-08-05.
+On the late afternoon of August 2, 2026, our property was impacted by a severe summer thunderstorm that produced torrential rainfall. The intense precipitation rapidly saturated the adjacent hillside, triggering a sudden landslide and rockfall event. This natural hazard caused simultaneous structural impact and water damage to the building. Large falling boulders directly struck the reinforced concrete load-bearing rear wall segment along the garden boundary, causing deep vertical fissures and extensive surface spalling. The advancing landslide mass also undermined the perimeter strip foundation slab in the southwest quadrant, leading to localized soil erosion and minor uplift of the concrete footing.
+The force of the debris flow shattered the timber-framed glazed patio door assembly separating our living area from the rear terrace, warping the frame and allowing muddy water to ingress. Consequently, the plasterboard internal partition wall in the adjacent utility corridor became fully saturated, resulting in severe delamination and deformation. Additionally, the lateral earth pressure from the slide mechanically deformed the cast iron drainage downpipe cluster on the rear exterior, bending and partially detaching the pipes from their wall brackets. Finally, the high-velocity gravel stream from the initial rockfall phase scored and chipped the brick veneer cladding panel on the side elevation, loosening the mortar joints in the affected zone.
+Our home was occupied at the time of the incident. Immediately following the event, we secured the area against further rockfall to mitigate additional risk. A certified structural engineer has confirmed the natural origin of the landslide and verified the absence of any pre-existing instability. My contact number is SYN-Phone+884 05 000005 and my bank details are IBAN VLT00 0000 0000 0000 0000 06.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002148
+Assessor: SYN-Inspector-52848
+Address: 900 SYN-Street-52848, SYN-City-08, KRP-32 01, SYN-Country
+Property Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Phone: SYN-Phone+884 47 052847
+Calculation Date: 2026-07-22
+
+Damage assessment:
+  * Clay Pantile Roof Section (House): Replacement item value  --> €19,500.00
+  * Bitumen Roof Felt Underlayment (House): Repair: materials €7,082.51, labor €8,894.80, disposal €3,522.69  --> €19,500.00
+  * Plasterboard Ceiling Sheet (House): Repair: materials €2,175.78, labor €6,046.19, disposal €1,278.03  --> €9,500.00
+  * Painted Drywall Partition Wall (House): Repair: materials €2,031.97, labor €3,132.69, disposal €1,119.96  --> €6,284.62
+  * Timber Skirting Board (House): Repair: materials €85.56, labor €155.01, disposal €14.43  --> €255.00
+
+Assessed total: €55,039.62
+VAT 20%: €11,007.92
+Total assessed: €66,047.54

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001807
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-07-21
+
+Damage assessment:
+  * Cast iron septic inlet pipe (rear basement connection) (House): Replacement item value  --> €350.00
+  * Reinforced concrete foundation retaining wall (north-rear elevation) (House): Repair: materials €3,411.49, labor €4,762.37, disposal €1,326.14  --> €9,500.00
+  * Slab-on-grade basement floor (rear western quadrant) (House): Repair: materials €3,808.66, labor €6,480.12, disposal €1,211.22  --> €11,500.00
+  * Load-bearing brick masonry pier (rear porch corner) (House): Repair: materials €1,789.83, labor €4,671.80, disposal €1,218.37  --> €7,680.00
+  * Structural steel lintel (rear basement window well frame) (House): Repair: materials €561.83, labor €972.90, disposal €365.27  --> €1,900.00
+
+Assessed total: €30,930.00
+VAT 20%: €6,186.00
+Total assessed: €37,116.00

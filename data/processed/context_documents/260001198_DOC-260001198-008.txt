@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001198
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Reinforced concrete ground floor slab (Flat): Repair: materials €2,505.11, labor €3,861.09, disposal €960.04  --> €7,326.24
+  * Internal plasterboard partition wall (Flat): Repair: materials €1,354.31, labor €3,439.47, disposal €706.22  --> €5,500.00
+  * Timber-finished internal door frame (Flat): Repair: materials €258.80, labor €372.90, disposal €112.30  --> €744.00
+
+Assessed total: €13,570.24
+VAT 20%: €2,714.05
+Total assessed: €16,284.29

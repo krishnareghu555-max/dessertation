@@ -1,0 +1,10 @@
+{
+  "document_id": "DOC-260000028-011",
+  "claim_id": "260000028",
+  "polycontext_id": "2066",
+  "policy_id": "PZ-PHI-000000029",
+  "product": "PHI",
+  "doc_type": "context_document",
+  "document_type": "damage_calculation",
+  "source_dataset": "GNOTHEIA_V2"
+}

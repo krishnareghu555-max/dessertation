@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000487
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Load-bearing drywall partition wall between living room and hallway (Flat): Replacement item value  --> €5,400.00
+  * Suspended gypsum board ceiling assembly over central living area (Flat): Repair: materials €1,304.69, labor €2,967.30, disposal €1,308.01  --> €5,580.00
+  * Fixed wooden entry door frame leading into living room (Flat): Repair: materials €180.78, labor €422.47, disposal €146.75  --> €750.00
+  * Built-in floor-to-ceiling storage cabinetry integrated into west wall (Flat): Repair: materials €1,418.50, labor €4,300.25, disposal €1,781.25  --> €7,500.00
+  * Hardwood parquet flooring beneath primary ignition zone (Flat): Repair: materials €1,199.17, labor €2,345.65, disposal €705.18  --> €4,250.00
+
+Assessed total: €23,480.00
+VAT 20%: €4,696.00
+Total assessed: €28,176.00

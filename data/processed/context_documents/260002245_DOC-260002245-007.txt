@@ -1,0 +1,18 @@
+Invoice No. F260002245
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid teak wood extendable dining table (Household contents): Replacement item value  ... €2,882.62
+  - Set of four linen-upholstered dining chairs (Household contents): Replacement item value  ... €762.40
+  - Heavy cotton quilted bedspread set (Household contents): Replacement item value  ... €587.88
+  - Wooden freestanding wardrobe with brass hardware (Household contents): Replacement item value  ... €2,302.94
+  - Collection of ceramic decorative vases (Household contents): Replacement item value  ... €1,265.15
+
+Subtotal: €8,150.99
+VAT 20%: €1,630.20
+Total: €9,781.19

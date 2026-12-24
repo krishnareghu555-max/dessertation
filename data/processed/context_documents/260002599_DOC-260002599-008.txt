@@ -1,0 +1,58 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Policy ID: PZ-PHI-000000100
+- Claim ID: 260002599
+- Date of loss: 2026-07-11
+- Date reported: 2026-07-12
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2700
+- Sony PlayStation 5 Digital Edition (Electronic devices / Overvoltage): REPAIR  Estimated cost: €500
+- Apple MacBook Pro 14-inch M3 (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+- Bose SoundLink Revolve II Bluetooth Speaker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €302
+- Stainless steel countertop microwave oven (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €1100
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+CLAIMANT INFORMATION
+Full Name: SYN-Given-21 SYN-Family-99
+Policy ID: PZ-PHI-000000100
+Claim ID: 260002599
+Contact Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Contact Phone: SYN-Phone+884 02 000102
+Contact IBAN: VLT00 0000 0000 0000 0001 03
+INCIDENT DETAILS
+Date of Loss: 2026-07-11
+Date Reported: 2026-07-12
+Time of Day: Late afternoon
+Property Occupied: True
+Risk Category: Overvoltage
+Weather Conditions: Severe summer thunderstorm with intense lightning activity and heavy rainfall.
+CAUSE OF LOSS
+Lightning overvoltage damaged the main electrical entrance panel and distribution board.
+LOSS SUMMARY
+Damage to Electronic devices, Household contents.
+DAMAGE DESCRIPTION
+A catastrophic power surge entered the residence's electrical system during the thunderstorm. The overvoltage event instantly destroyed or severely damaged multiple plugged-in electronic devices and a connected household appliance located throughout the occupied private residence.
+DAMAGED ITEMS
+Samsung QN90B 65-inch Neo QLED Smart TV: Located in the Living room. Surge-damaged and destroyed. Internal power supply and mainboard completely fried due to sudden voltage spike from lightning-induced surge, rendering hardware inoperable.
+Sony PlayStation 5 Digital Edition: Located in the Living room. Short-circuited and heavily damaged. Motherboard short-circuited and control chips melted from overvoltage surge entering through the mains connection.
+Apple MacBook Pro 14-inch M3: Located in the Home office. Surge-damaged and destroyed. Logic board destroyed and charging port melted upon contact with surged electricity while connected to power adapter.
+Bose SoundLink Revolve II Bluetooth Speaker: Located in the Bedroom. Burned and heavily damaged. Battery compartment swollen and internal charging circuitry burnt out due to high-voltage transient passing through the USB-C charging cable.
+Stainless steel countertop microwave oven: Located in the Kitchen. Surge-damaged and destroyed. Internal control board fried and magnetron component shorted out as result of power surge traveling through the home's electrical wiring.
+MITIGATION ACTIONS
+Disconnected the affected equipment from power immediately. Arranged professional assessment of the damage by a licensed residential electrician.
+DECLARATIONS
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

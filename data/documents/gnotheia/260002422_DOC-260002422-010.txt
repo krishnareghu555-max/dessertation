@@ -1,0 +1,29 @@
+SITE INSPECTION REPORT
+INSPECTOR: SYN-Inspector-14591
+DATE: 2026-08-13
+LOCATION: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+PROPERTY STATUS:
+Residential structure. Occupied. Summer conditions. Severe thunderstorm with large hailstones recorded August 10, 2026. Hail impact on roof-mounted solar panels compromised electrical integrity. High-voltage surge propagated through household wiring. Certified building electrician verified surge origin. Inspection limited to damaged electronic devices connected to affected circuits.
+DAMAGE ASSESSMENT:
+Living Room:
+Item: Samsung QN90C 65-inch Neo QLED Smart TV.
+Condition: Heavily damaged.
+Details: Internal power supply and main processing board destroyed. Voltage spike transmitted through wall outlet. Burnt odor detected near rear ventilation. Screen glass remains intact. Unit fails to power on. No backlight response.
+Media Room:
+Item: Sony PlayStation 5 Slim Digital Edition Console.
+Condition: Destroyed.
+Details: Catastrophic failure of custom APU and power delivery system. Physical scorch marks visible near PSU compartment. Casing discoloration near power port. Device emits no lights. Overvoltage destruction confirmed.
+Home Study:
+Item: Apple MacBook Pro 14-inch M3 Pro Laptop.
+Condition: Moderately damaged.
+Details: Found at charging station. Logic board short-circuit. Screen flickers intermittently. Trackpad unresponsive. Keyboard backlit LEDs non-responsive. System fails to boot stable.
+Hallway:
+Item: Bose QuietComfort 45 Wireless Headphones.
+Condition: Lightly damaged.
+Details: Resting on shelf. Battery management chip failed. Device no longer holds charge. Intermittent audio dropouts observed. Physical casing intact. Irregular power flow source.
+Guest Bedroom:
+Item: LG OLED55C2 55-inch OLED Television.
+Condition: Heavily damaged.
+Details: T-Con board and panel drivers damaged. Surge-induced component failure. Rear panel connectors show arcing residue. Unit fails to display image. Serial number logged for ownership verification.
+SUMMARY:
+Damage consistent with electrical surge originating from hail-damaged solar array. Electrical panel checked; breakers tripped. No water intrusion damage to electronics noted. Damage restricted to electrical components. Inspection complete.

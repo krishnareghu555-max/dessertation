@@ -1,0 +1,13 @@
+Site Inspection Report
+Inspector: SYN-Inspector-60036
+Inspection Date: 2026-08-27
+Location: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+The subject property is a residential dwelling located at 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country. The residence was actively occupied at the time of the incident on August 24, 2026, and remains a lived-in home. A severe summer thunderstorm with intense lightning strikes impacted the area during the late afternoon. Physical inspection of the electrical infrastructure indicates a high-voltage surge backfed from the utility grid into the residence.
+The cause of loss is confirmed as follows: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics. This overvoltage event catastrophically impacted multiple electronic devices distributed throughout the home.
+Detailed damage assessment of the affected items is as follows:
+In the living room, the Samsung QN90B 65-inch Neo QLED Smart Television is destroyed. The mainboard is completely fried with visible carbon tracking across the PCB. The unit shows no power response despite a functional wall outlet.
+In the home office, the Apple MacBook Pro M2 14-inch laptop is heavily damaged. The logic board is short-circuited due to a voltage spike through the USB-C port. The battery compartment exhibits thermal swelling and scorch marks.
+In the media room, the Sony PlayStation 5 Disc Edition console is destroyed. The power supply unit is blown with a melted input connector. Internal capacitors are ruptured from excessive current draw.
+In the kitchen, the LG Gram 17-inch lightweight laptop is heavily damaged. Motherboard traces are visibly burnt near the DC jack. The screen remains intact, but the system fails POST entirely.
+In the bedroom, the Bose QuietComfort Ultra wireless headphones are moderately damaged. The internal amplifier board is overvoltage-damaged, and the lithium cell is swollen beyond safety tolerance.
+All damaged units were disconnected from power immediately following the incident. No water intrusion or structural damage was observed during the inspection. Photographs documenting the physical condition of each device and the electrical distribution panel have been recorded for reference.

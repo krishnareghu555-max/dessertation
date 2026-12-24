@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000704
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Load-bearing Brickwork Wall Segment Behind Appliance (House): Replacement item value  --> €9,700.00
+  * Double-Glazed Exterior Window Unit with Aluminum Frame (House): Replacement item value  --> €1,900.00
+  * Fixed Plasterboard Ceiling Grid (House): Repair: materials €2,793.07, labor €4,616.57, disposal €1,390.36  --> €8,800.00
+  * Hardwood Parquet Flooring Strip (House): Repair: materials €2,348.35, labor €4,118.28, disposal €1,033.37  --> €7,500.00
+  * Timber-Framed Internal Access Door (House): Repair: materials €402.46, labor €765.76, disposal €256.78  --> €1,425.00
+
+Assessed total: €29,325.00
+VAT 20%: €5,865.00
+Total assessed: €35,190.00

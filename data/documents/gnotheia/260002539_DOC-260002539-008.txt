@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-39
+- Policy ID: PZ-PBI-000000040
+- Claim ID: 260002539
+- Date of loss: 2026-08-17
+- Date reported: 2026-08-19
+- Risk: Direct lightning strike
+- Cause of loss: Nearby lightning strike caused a shockwave that shattered windows
+- Loss summary: Damage to House
+- Damage description: Nearby lightning strike caused a shockwave that shattered windows
+- Contact address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+- Contact phone: SYN-Phone+884 42 000042
+- Contact IBAN: VLT00 0000 0000 0000 0000 43
+Damaged items
+- uPVC Double-Glazed Casement Window (House / Direct lightning strike): REPLACEMENT  Estimated cost: €1400
+- Brick Chimney Stack and Flue Pot (House / Direct lightning strike): REPAIR  Estimated cost: €5500
+- Clay Pantile Roof Section (House / Direct lightning strike): REPLACEMENT  Estimated cost: €15500
+- Aluminum Fascia Board (House / Direct lightning strike): REPAIR  Estimated cost: €4600
+- Solid Timber External Front Door (House / Direct lightning strike): REPAIR  Estimated cost: €900
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-13 SYN-Family-39, submitting claim 260002539 under policy PZ-PBI-000000040. On August 17, 2026, a nearby lightning strike directly impacting the building caused a shockwave that shattered windows and severely damaged the house structure at 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country. I immediately disconnected affected systems and secured the property to prevent further loss.
+Declarations: I confirm I own this residential property, it remains continuously occupied for its intended purpose, and no material risks have increased. I allow full inspection and have preserved all damaged areas for documentation. This claim covers only the structural damage to the house from this direct lightning event.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001664
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Primary internal copper wiring bundle (House): Replacement item value  --> €750.00
+  * Electrical consumer unit enclosure (House): Repair: materials €350.21, labor €887.17, disposal €162.62  --> €1,400.00
+  * Plasterboard wall partition section (House): Repair: materials €2,355.98, labor €5,209.67, disposal €1,634.35  --> €9,200.00
+  * Timber floor joist assembly (House): Repair: materials €3,806.10, labor €5,575.33, disposal €2,018.57  --> €11,400.00
+  * External foundation brickwork section (House): Repair: materials €1,825.11, labor €3,090.36, disposal €761.33  --> €5,676.80
+
+Assessed total: €28,426.80
+VAT 20%: €5,685.36
+Total assessed: €34,112.16

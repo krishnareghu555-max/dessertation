@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000070
+Assessor: SYN-Inspector-92896
+Address: 988 SYN-Street-92896, SYN-City-06, KRP-68 01, SYN-Country
+Property Address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 95 092895
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Section of painted plasterboard partition wall (House): Replacement item value  --> €9,500.00
+  * Solid wood flooring boards (House): Repair: materials €2,154.57, labor €4,424.68, disposal €920.75  --> €7,500.00
+  * Internal wooden door frame assembly (House): Repair: materials €274.39, labor €821.83, disposal €303.78  --> €1,400.00
+  * Built-in kitchen cabinet carcasses (House): Repair: materials €4,109.26, labor €9,637.87, disposal €5,752.87  --> €19,500.00
+  * Plaster ceiling coving molding (House): Repair: materials €716.58, labor €1,616.27, disposal €138.79  --> €2,471.64
+
+Assessed total: €40,371.64
+VAT 20%: €8,074.33
+Total assessed: €48,445.97

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001576
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Structural ceramic floor tiles (Flat): Repair: materials €2,515.41, labor €3,956.75, disposal €1,027.84  --> €7,500.00
+  * Interior wall plaster coating (Flat): Repair: materials €2,095.21, labor €2,718.57, disposal €1,066.22  --> €5,880.00
+  * Vertical PVC soil drainage pipe (Flat): Replacement item value  --> €250.00
+  * Painted gypsum ceiling panel (Flat): Repair: materials €433.83, labor €816.37, disposal €204.80  --> €1,455.00
+  * Timber door jamb framing (Flat): Repair: materials €213.39, labor €477.58, disposal €59.03  --> €750.00
+
+Assessed total: €15,835.00
+VAT 20%: €3,167.00
+Total assessed: €19,002.00

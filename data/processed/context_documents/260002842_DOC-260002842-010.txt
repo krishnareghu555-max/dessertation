@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference Number: NHMI-2026-0727-LC-05
+Date of Issue: 2026-07-27
+Reporting Authority: Central Atmospheric Monitoring Division
+SUBJECT: SEVERE CONVECTIVE STORM WITH DIRECT LIGHTNING DISCHARGE
+OBSERVATION LOCATION:
+45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+PRIMARY MONITORING STATION:
+Station ID: SYN-CITY05-WS-04
+Elevation: 245 meters Above Sea Level (ASL)
+Network Affiliation: National Lightning Mapping & Radar Grid
+EXECUTIVE SUMMARY:
+This report documents the synoptic and mesoscale atmospheric conditions recorded on the evening of July 27, 2026, within the designated observation zone. Atmospheric analysis confirms the rapid development of a high-intensity supercell thunderstorm characterized by elevated convective available potential energy (CAPE), strong vertical wind shear, and a concentrated cloud-to-ground (CG) lightning discharge field. The recorded parameters satisfy the criteria for an extreme severe weather event, establishing the meteorological basis for direct atmospheric electrical impacts on surface structures.
+METEOROLOGICAL PARAMETERS & OBSERVATIONS:
+Pre-Event Atmospheric State (14:00–17:00 Local Time):
+- Surface Air Temperature: 32.4°C
+- Relative Humidity: 78%
+- Dew Point: 27.1°C
+- Atmospheric Pressure: 1008 hPa (Stable)
+Conditions indicated a highly unstable, moisture-saturated boundary layer conducive to rapid convective initiation.
+Peak Event Parameters (18:45–19:30 Local Time):
+- Maximum Wind Gust: 98 km/h (Northwesterly direction)
+- Sustained Wind Speed: 55 km/h
+- Precipitation Accumulation: 42.5 mm (1-hour duration)
+- Lightning Strike Density: 187 CG strikes per km² per hour
+- Peak Discharge Current: 145 kA (Positive polarity detected)
+- Cloud Base Height: 1,200 meters
+- Vertical Updraft Velocity: >35 m/s
+EVENT ANALYSIS:
+Integrated radar and lightning mapping network (LMN) data confirm a localized strike cluster centered within 500 meters of the observation coordinates. The storm exhibited a mature supercell structure with a well-defined mesocyclone. A significant positive cloud-to-ground discharge was logged at 18:52 Local Time, exhibiting peak current amplitudes and voltage gradients consistent with immediate structural impact potential. The electrical discharge originated from the upper anvil region, terminating on elevated vertical terrain features. Subsequent atmospheric pressure depression and rapid temperature decline confirmed the passage of the primary convective core.
+SEVERITY CLASSIFICATION:
+Based on the National Severe Weather Scale (NSWS), this event is classified as Category 4 (Extreme Convective Hazard). The combination of high CAPE values (>2,500 J/kg), intense localized lightning density, and peak discharge currents exceeding 100 kA confirms the presence of a direct atmospheric electrical hazard capable of causing immediate structural compromise to exposed vertical architectural elements.
+CONCLUSION:
+The National Hydrometeorological Institute verifies that the atmospheric conditions on July 27, 2026, constituted a severe convective storm event with a confirmed high-energy direct lightning discharge in the immediate vicinity of the reported location. The recorded meteorological parameters are consistent with the physical mechanisms required for direct atmospheric electrical impact on surface infrastructure.
+AUTHORIZED SIGNATURE:
+Dr. E. Kováč
+Senior Atmospheric Physicist
+National Hydrometeorological Institute

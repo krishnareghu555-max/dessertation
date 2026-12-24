@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0806-05
+Date of Issue: 2026-08-06
+Classification: Public / Technical Verification
+Subject: Severe Convective Storm Event - SYN-City-05 Sector
+Geographic Focus: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document constitutes an official technical assessment of atmospheric and hydro-meteorological conditions recorded on August 6, 2026. The report is issued pursuant to a formal request for climatological verification regarding a reported structural incident at the referenced geographic coordinates. All data presented herein is derived from calibrated instrumentation operated under the jurisdiction of the National Hydrometeorological Institute and adheres to World Meteorological Organization (WMO) observation standards. The purpose of this report is to establish the meteorological baseline for the specified date and location, confirming the presence of severe weather parameters capable of causing environmental impact.
+2. SYNOPTIC OVERVIEW
+On the afternoon of August 6, 2026, the broader region encompassing SYN-City-05 was influenced by a rapidly intensifying mesoscale convective system. Upper-level trough dynamics, combined with elevated low-level moisture advection from the southern quadrant, created an atmospheric environment highly conducive to severe thunderstorm development. Surface analysis indicated a steep pressure gradient across the KRP-21 sector, resulting in sustained periods of strong wind and intense precipitation. The convective cell exhibited a classic supercell structure with organized rotation, generating localized wind shear and heavy downpours.
+3. LOCAL METEOROLOGICAL MEASUREMENTS
+Primary data for this event was sourced from Automated Weather Station (AWS) SYN-WS-05-21, located approximately 1.2 kilometers from the site of interest. Additional validation was performed using mobile Doppler radar units and secondary anemometers deployed in the immediate vicinity. The following parameters were recorded during the peak event window (14:30 to 16:45 local time):
+- Sustained Wind Speed: Maximum recorded at 84 km/h (Beaufort Scale 8, Gale).
+- Peak Gust Velocity: 112 km/h recorded at 15:12 local time.
+- Precipitation Rate: Intense rainfall event with a maximum hourly accumulation of 42 mm. Total event precipitation reached 68 mm.
+- Atmospheric Pressure: Rapid barometric fall of 4.2 hPa observed over a 90-minute interval preceding peak wind speeds.
+- Temperature: Ambient temperature dropped from 28°C to 19°C during the storm passage, indicating a cold pool outflow associated with the convective cell.
+- Visibility: Reduced to less than 500 meters during peak precipitation intensity due to heavy rain and wind-driven debris.
+4. HYDROLOGICAL CONTEXT
+Antecedent soil moisture conditions were classified as "Very High" (Level 4 on the NHMI Soil Moisture Index) due to prolonged rainfall in the preceding 72-hour period. The rapid infiltration rate during the August 6 event exceeded the percolation capacity of the local soil profile, leading to complete surface saturation. Hydrological modeling indicates that the combination of saturated root zones and high-velocity wind loading significantly increased the probability of structural failure in mature arboreal vegetation. Local drainage infrastructure was observed operating at maximum capacity, contributing to temporary surface ponding in low-lying topographic areas. No evidence of flash flooding exceeding standard urban drainage design limits was recorded at the specific coordinates.
+5. SEVERITY CLASSIFICATION AND IMPACT ASSESSMENT
+Based on the recorded wind velocities and precipitation intensity, this event is officially classified as a "Severe Thunderstorm" (Category 2 on the National Severe Weather Scale). The peak gust velocity of 112 km/h exceeds the national threshold for "High Wind Warning" issuance. Meteorological analysis confirms that the atmospheric forces present were sufficient to cause significant mechanical stress to unanchored structures and mature vegetation. The observed damage pattern, characterized by wind-driven structural intrusion and debris displacement, is fully consistent with the recorded meteorological parameters. No anomalous atmospheric phenomena or non-meteorological factors were detected that would contradict the established data set.
+6. CONCLUSION
+The National Hydrometeorological Institute confirms that on August 6, 2026, between 14:30 and 16:45 local time, the geographic sector containing 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country, experienced a severe convective storm event. The recorded sustained winds exceeding 80 km/h, peak gusts surpassing 110 km/h, and intense precipitation align with standard meteorological profiles for high-impact wind and rain events. This report serves as the definitive technical record of atmospheric conditions for the specified date and location.
+Dr. Elena V. Kovač
+Senior Meteorological Analyst
+National Hydrometeorological Institute
+SYN-City-01, KRP-01, SYN-Country
+Official Contact: SYN-Phone+884 01 55001
+Authorized Digital Signature: NHMI-AUTH-2026

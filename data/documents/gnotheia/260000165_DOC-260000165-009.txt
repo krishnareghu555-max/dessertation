@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000165
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-07-31
+
+Damage assessment:
+  * Internal plasterboard partition wall (House): Repair: materials €2,822.07, labor €4,809.95, disposal €1,867.98  --> €9,500.00
+  * Ceramic tiled floor covering (House): Replacement item value  --> €10,920.00
+  * Copper hot-water distribution pipe (House): Replacement item value  --> €392.00
+  * Timber-framed sash window assembly (House): Repair: materials €466.92, labor €1,024.47, disposal €248.61  --> €1,740.00
+  * Gypsum plaster ceiling finish (House): Repair: materials €1,167.49, labor €2,017.90, disposal €820.08  --> €4,005.47
+
+Assessed total: €26,557.47
+VAT 20%: €5,311.49
+Total assessed: €31,868.96

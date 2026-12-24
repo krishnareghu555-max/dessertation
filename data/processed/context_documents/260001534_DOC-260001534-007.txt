@@ -1,0 +1,17 @@
+Invoice No. F260001534
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-03-16
+Due Date: 2026-03-30
+
+Items:
+  - Large beige wool area rug (Household contents): Material €249.15, Labor €73.13, Disposal €27.72  ... €350.00
+  - Three-seater fabric sofa (Household contents): Material €809.62, Labor €261.99, Disposal €113.34  ... €1,184.95
+  - Solid oak wooden bookcase (Household contents): Material €1,029.35, Labor €356.74, Disposal €85.73  ... €1,471.82
+  - Heavy cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Standard double bed mattress (Household contents): Replacement item value  ... €2,416.24
+
+Subtotal: €5,773.01
+VAT 20%: €1,154.60
+Total: €6,927.61

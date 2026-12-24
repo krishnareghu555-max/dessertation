@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002790
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Solid timber basement window frame (Flat): Replacement item value  --> €1,080.00
+  * Reinforced steel interior security door panel (Flat): Replacement item value  --> €1,395.00
+  * Load-bearing gypsum plaster wall section (Flat): Replacement item value  --> €5,640.00
+  * Hardwood flooring threshold strip (Flat): Replacement item value  --> €2,512.17
+
+Assessed total: €10,627.17
+VAT 20%: €2,125.43
+Total assessed: €12,752.60

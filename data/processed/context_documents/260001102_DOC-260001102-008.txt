@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001102
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Cast-iron submersible sump pump motor assembly (House): Replacement item value  --> €7,280.00
+  * Reinforced concrete foundation wall panel (House): Repair: materials €350.31, labor €875.31, disposal €109.38  --> €1,335.00
+  * Interior gypsum plasterboard cladding (House): Replacement item value  --> €7,500.00
+  * Timber structural support beams (House): Repair: materials €2,399.28, labor €4,098.71, disposal €862.01  --> €7,360.00
+  * Bituminous waterproofing membrane layer (House): Repair: materials €2,617.04, labor €4,366.64, disposal €296.32  --> €7,280.00
+
+Assessed total: €30,755.00
+VAT 20%: €6,151.00
+Total assessed: €36,906.00

@@ -1,0 +1,18 @@
+Invoice No. F260000994
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Engineered oak parquet flooring in ground floor living area (House): Replacement item value  ... €12,000.00
+  - Plasterboard partition wall lining in central hallway (House): Material €2,692.14, Labor €6,707.58, Disposal €600.28  ... €10,000.00
+  - Cast iron soil stack pipe segment near basement access (House): Material €138.52, Labor €222.19, Disposal €39.29  ... €400.00
+  - Suspended gypsum plaster ceiling panel in utility room (House): Material €334.89, Labor €917.86, Disposal €247.25  ... €1,500.00
+  - Solid hardwood interior door frame set in kitchen passage (House): Replacement item value  ... €1,500.00
+  - Medium-density fibreboard skirting board run along corridor (House): Replacement item value  ... €300.00
+
+Subtotal: €25,700.00
+VAT 20%: €5,140.00
+Total: €30,840.00

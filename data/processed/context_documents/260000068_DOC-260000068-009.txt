@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-68
+- Policy ID: PZ-PBI-000000069
+- Claim ID: 260000068
+- Date of loss: 2026-07-13
+- Date reported: 2026-07-20
+- Risk: Overvoltage
+- Cause of loss: Nearby lightning strike damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to House
+- Damage description: Nearby lightning strike damaged the main electrical entrance panel and distribution board
+- Contact address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+- Contact phone: SYN-Phone+884 71 000071
+- Contact IBAN: VLT00 0000 0000 0000 0000 72
+Damaged items
+- Main Electrical Entrance Cut-Out Box (House / Overvoltage): REPLACEMENT  Estimated cost: €4700
+- Primary Consumer Distribution Board (House / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Internal Copper Feeder Cable Run (House / Overvoltage): REPAIR  Estimated cost: €5500
+- Fixed Double Wall Socket Outlet (House / Overvoltage): REPAIR  Estimated cost: €55
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+On Monday afternoon, July 13, 2026, a severe summer thunderstorm caused a nearby lightning strike that damaged the main electrical entrance panel and distribution board of my house. I immediately cut the main power after observing smoke and sparking. A licensed electrician confirmed the overvoltage damage: the utility cupboard’s main cut-out box was fused, the hallway distribution board melted with shorted breakers, the internal wall cavity’s copper feeder cable was blistered, and a living room socket was burnt. As the legal owner and resident, I maintain the property in good repair. I took immediate mitigating action by arranging a professional assessment, and I allow inspection while preserving the damaged items for documentation.

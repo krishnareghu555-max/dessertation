@@ -1,0 +1,17 @@
+Invoice No. F260001890
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Carved oak storage sideboard (Household contents): Replacement item value  ... €1,775.23
+  - Woven wool wall tapestry (Household contents): Replacement item value  ... €2,236.32
+  - Set of brass candelabras (Household contents): Replacement item value  ... €293.82
+  - Ceramic decorative floor vase (Household contents): Replacement item value  ... €11,216.00
+  - Velvet upholstered accent chair (Household contents): Replacement item value  ... €768.10
+
+Subtotal: €16,289.47
+VAT 20%: €3,257.89
+Total: €19,547.36

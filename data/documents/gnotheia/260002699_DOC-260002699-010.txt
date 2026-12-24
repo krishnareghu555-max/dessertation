@@ -1,0 +1,16 @@
+Site Inspection Report
+Inspector Name: SYN-Inspector-53854
+Inspection Date: 2026-08-25
+Location: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+This report details the physical observations made regarding the property of SYN-Given-21 SYN-Family-99 following a reported loss event on August 21, 2026. The inspection was conducted to assess the physical condition of the property and the extent of damage to specific household contents.
+Incident Overview and Cause of Loss
+The property was occupied at the time of the loss and functions as a private residential dwelling. Evidence gathered indicates that on the evening of August 21, 2026, a severe summer thunderstorm with frequent cloud-to-ground lightning strikes impacted the vicinity. A lightning strike induced a high-voltage surge through the local utility grid. This overvoltage event traveled through the home’s electrical system, causing catastrophic failure of the external air conditioning unit. Specifically, lightning overvoltage destroyed the air conditioning control board in a multi-split system. This control board failure served as the primary point of entry for the surge into the domestic circuit, subsequently damaging multiple electronic devices connected to the power outlets.
+Physical Damage Assessment
+I inspected the interior of the residence and documented the following specific damages. All items listed below were verified to be owned by the claimant and are currently in the stated condition of damage.
+In the living room, a Samsung QN55Q80CAGXZA 55-inch Neo QLED 4K Smart TV was inspected. The device is heavily damaged. The display exhibits vertical white lines and backlight flickering. Upon physical examination, the internal power board and main logic board show distinct scorch marks and burnt components consistent with a high-voltage power surge.
+In the home office, a Dell XPS 8960 Desktop Tower was inspected. The device is destroyed. The motherboard is short-circuited and the CPU socket shows clear signs of arcing. The unit fails to power on due to total internal electrical failure.
+Also located in the home office, an HP LaserJet Pro MFP M404n was inspected. The device is heavily damaged. The main formatter board and power supply unit are burnt out. The printer displays a fatal error code related to electrical failure.
+In the master bedroom, a Sony PlayStation 5 Digital Edition (CFI-1215B) was inspected. The console is destroyed. The power supply unit and main logic board are fused internally due to the voltage spike. The unit emits a strong burning smell and refuses to boot.
+In the master bedroom charging station, an Apple iPhone 15 Pro was inspected. The device is heavily damaged. The battery management integrated circuit and charging port controller were destroyed by the surge traveling through the wall adapter. The device is dead on arrival.
+Conclusion
+The physical evidence observed at the site is consistent with a single overvoltage event originating from the air conditioning control board failure. No other alternate damage mechanisms or unrelated perils were observed.

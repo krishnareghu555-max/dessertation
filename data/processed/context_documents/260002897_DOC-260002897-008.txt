@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-97
+- Policy ID: PZ-PBI-000000098
+- Claim ID: 260002897
+- Date of loss: 2026-09-02
+- Date reported: 2026-09-05
+- Risk: Groundwater
+- Cause of loss: Nearby construction altered groundwater flow toward the property
+- Loss summary: Damage to House
+- Damage description: Nearby construction altered groundwater flow toward the property
+- Contact address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+- Contact phone: SYN-Phone+884 00 000100
+- Contact IBAN: VLT00 0000 0000 0000 0001 01
+Damaged items
+- Reinforced concrete basement floor slab (House / Groundwater): REPAIR  Estimated cost: €8000
+- Load-bearing masonry foundation wall (House / Groundwater): REPAIR  Estimated cost: €7000
+- Solid timber subfloor joist assembly (House / Groundwater): REPAIR  Estimated cost: €5000
+- Gypsum-based interior wall finish (House / Groundwater): REPAIR  Estimated cost: €5500
+- Cast iron soil stack base fitting (House / Groundwater): REPAIR  Estimated cost: €2300
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+I, SYN-Given-19 SYN-Family-97, am submitting this claim under policy number PZ-PBI-000000098, reference claim ID 260002897, regarding damage to my residential property located at 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country. The loss occurred on September 2, 2026.
+On the afternoon of that Wednesday, while the property was occupied, I discovered significant water accumulation within the basement. The weather conditions were consistent with early autumn, featuring cool temperatures and intermittent light mist, but the water intrusion was entirely subsurface and unrelated to surface precipitation. The cause of the loss is that nearby construction altered groundwater flow toward the property. This change in the local subsurface drainage patterns increased hydrostatic pressure against the foundation, forcing groundwater into the building envelope through the structural base and perimeter walls.
+Upon inspection, I identified damage to several structural and interior components. In the basement utility room, the reinforced concrete basement floor slab is water-damaged, showing surface spalling and widespread moisture staining caused by upward groundwater pressure. Along the northern perimeter, the load-bearing masonry foundation wall is heavily water-damaged, exhibiting acute water infiltration, visible efflorescence, and minor mortar erosion. Beneath the finished basement floor, the solid timber subfloor joist assembly is warped and heavily damaged, with structural beams displaying significant swelling and localized softening from prolonged saturation. In the eastern basement corridor, the gypsum-based interior wall finish is moderately water-stained, suffering from extensive bubbling and partial delamination driven by capillary action. Additionally, in the basement mechanical alcove, the cast iron soil stack base fitting is lightly damaged, showing accelerated exterior corrosion and minor joint degradation attributed to persistent groundwater exposure.
+I took immediate mitigating action to prevent further damage. I moved stored belongings to a dry place, started removing the standing water, and aired out the affected rooms. A licensed structural surveyor has reviewed the site and confirmed the damage is consistent with subsurface groundwater movement unrelated to surface runoff or plumbing failure.
+DECLARATIONS:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.
+For correspondence and settlement, please contact me at SYN-Phone+884 00 000100. Payments should be directed to IBAN VLT00 0000 0000 0000 0001 01.

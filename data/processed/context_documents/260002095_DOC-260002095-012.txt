@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002095
+Assessor: SYN-Inspector-84489
+Address: 573 SYN-Street-84489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 88 084488
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Cast Iron Rainwater Gutter Section (House): Replacement item value  --> €7,500.00
+  * Exterior Lime Render Cladding Panel (House): Repair: materials €322.27, labor €732.27, disposal €265.46  --> €1,320.00
+  * Timber Casement Window Frame Assembly (House): Repair: materials €629.32, labor €919.28, disposal €291.40  --> €1,840.00
+  * Clay Ridge Roof Tile Cluster (House): Replacement item value  --> €18,200.00
+  * Main Electrical Consumer Unit (House): Replacement item value  --> €1,400.00
+
+Assessed total: €30,260.00
+VAT 20%: €6,052.00
+Total assessed: €36,312.00

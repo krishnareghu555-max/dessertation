@@ -1,0 +1,17 @@
+Invoice No. F260002721
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - High-backed velvet lounge chair (Household contents): Replacement item value  ... €748.60
+  - Solid hardwood dining table (Household contents): Material €2,194.75, Labor €459.15, Disposal €143.16  ... €2,797.06
+  - Large woven area rug (Household contents): Replacement item value  ... €350.00
+  - Freestanding wooden bookshelf (Household contents): Material €1,187.91, Labor €191.40, Disposal €108.86  ... €1,488.17
+  - Heavy cotton blackout curtains (Household contents): Material €252.42, Labor €80.59, Disposal €16.99  ... €350.00
+
+Subtotal: €5,733.83
+VAT 20%: €1,146.77
+Total: €6,880.60

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000889
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Collapsed Chimney Stack Brickwork (House): Replacement item value  --> €7,500.00
+  * Plain Red Clay Roof Tiles (House): Replacement item value  --> €17,400.00
+  * Gypsum Plasterboard Ceiling Panel (House): Repair: materials €517.84, labor €674.52, disposal €247.64  --> €1,440.00
+  * Timber Fascia Board Section (House): Repair: materials €2,539.45, labor €4,548.52, disposal €412.03  --> €7,500.00
+  * Internal Load-Bearing Wall Plaster Finish (House): Repair: materials €832.44, labor €2,134.70, disposal €484.29  --> €3,451.43
+
+Assessed total: €37,291.43
+VAT 20%: €7,458.29
+Total assessed: €44,749.72

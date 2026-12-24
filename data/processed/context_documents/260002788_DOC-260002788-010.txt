@@ -1,0 +1,18 @@
+Invoice No. F260002788
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Upholstered three-seater sofa (Household contents): Replacement item value  ... €3,764.02
+  - Heavyweight cotton duvet set (Household contents): Material €363.62, Labor €63.57, Disposal €38.74  ... €465.93
+  - Solid oak sideboard (Household contents): Material €836.40, Labor €342.73, Disposal €242.66  ... €1,421.79
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic dinner service set (Household contents): Material €446.67, Labor €90.54, Disposal €33.62  ... €570.83
+  - Debris removal expenses (Debris removal expenses): Service: Material €150.01, Labor €198.68, Disposal €134.20  ... €482.89
+
+Subtotal: €7,055.46
+VAT 20%: €1,411.09
+Total: €8,466.55

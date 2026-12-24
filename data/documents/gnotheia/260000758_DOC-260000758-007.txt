@@ -1,0 +1,17 @@
+Invoice No. F260000758
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Main electrical distribution panel (House): Replacement item value  ... €1,500.00
+  - Double-gang wall socket outlet (House): Material €25.62, Labor €64.24, Disposal €10.14  ... €100.00
+  - Copper ring-main wiring cable (House): Material €283.31, Labor €461.37, Disposal €55.32  ... €800.00
+  - Light switch plate assembly (House): Material €35.18, Labor €53.74, Disposal €11.08  ... €100.00
+  - Junction box cover plate (House): Material €1,436.44, Labor €2,243.04, Disposal €925.54  ... €4,605.02
+
+Subtotal: €7,105.02
+VAT 20%: €1,421.00
+Total: €8,526.02

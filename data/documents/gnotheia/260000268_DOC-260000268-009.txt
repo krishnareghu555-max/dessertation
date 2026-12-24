@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0802-001
+DATE OF ISSUE: 2026-08-02
+REPORTING STATION ID: NHMI-LOC-SYN01
+LOCATION OF RECORD:
+71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Convective Thunderstorm with Direct Cloud-to-Ground Discharge
+METEOROLOGICAL SUMMARY:
+On the evening of 2026-08-02, the reporting station recorded the passage of a highly unstable convective system characteristic of late-summer atmospheric conditions. The synoptic environment exhibited elevated convective available potential energy (CAPE), resulting in rapid vertical development, intense localized precipitation, and frequent electrical activity. Automated detection networks confirmed a high density of cloud-to-ground discharges within the immediate vicinity of the reported coordinates.
+OBSERVED PARAMETERS:
+- Peak Wind Gusts: 94 km/h (measured at 10m height)
+- Hourly Precipitation Rate: 58 mm/hr
+- Lightning Activity: 18 cloud-to-ground (CG) strikes recorded within a 2.5 km radius between 19:15 and 20:45 local time
+- Barometric Pressure Drop: 8 hPa within 45 minutes preceding peak intensity
+- Atmospheric Temperature: 24.2 °C at surface level
+ATMOSPHERIC INSTABILITY INDICES:
+- Convective Available Potential Energy (CAPE): 2,850 J/kg
+- Lifted Index (LI): -8.4
+These indices confirm a highly unstable air mass conducive to severe electrical activity and rapid storm intensification.
+EVENT ANALYSIS:
+Automated lightning mapping networks and proximal sensor arrays confirm a direct atmospheric electrical discharge impacting the immediate vicinity of the reported location. The discharge characteristics indicate a high-current return stroke consistent with a primary cloud-to-ground connection. The peak current magnitude and rapid rise time recorded by local sensors are indicative of a direct strike event rather than induced voltage effects or secondary phenomena. Such conditions generate extreme transient electrical potentials at ground level, which can exceed the dissipation capacity of localized grounding infrastructure during peak convective intensity. The meteorological record substantiates the presence of a direct atmospheric discharge at the time and location of the reported incident.
+SEVERITY CLASSIFICATION:
+Level 3 (Severe) – High Hazard Potential
+This classification denotes significant risk to structural integrity and electrical systems due to direct atmospheric discharge and associated high-voltage transients.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that on 2026-08-02, severe convective conditions prevailed at the reported coordinates. Instrumental records verify the occurrence of a direct cloud-to-ground lightning discharge within the immediate proximity of the location. All meteorological data points are consistent with a primary atmospheric electrical event of high intensity.
+END OF REPORT

@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-33
+- Policy ID: PZ-PHI-000000034
+- Claim ID: 260002233
+- Date of loss: 2026-07-29
+- Date reported: 2026-08-01
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+- Contact phone: SYN-Phone+884 36 000036
+- Contact IBAN: VLT00 0000 0000 0000 0000 37
+Damaged items
+- Samsung QN55Q60C 55-inch QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- Apple MacBook Pro 16-inch Laptop (M3 Max) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2100
+- TP-Link Archer AX73 AC3200 Wi-Fi Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Bose Lifestyle 600 SoundSystem Base Station (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Claimant Information
+I am SYN-Given-7 SYN-Family-33, the policyholder associated with Policy ID PZ-PHI-000000034, submitting claim ID 260002233. My contact address is 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country, my phone number is SYN-Phone+884 36 000036, and my banking details are IBAN VLT00 0000 0000 0000 0000 37.
+Incident Description
+On the afternoon of Wednesday, July 29, 2026, while I was occupying my residence, a severe summer thunderstorm with frequent cloud-to-ground lightning and heavy rain struck the local area. This event induced a massive voltage surge into the power grid that subsequently entered my home's electrical system. The lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor, which served as the primary entry point for the destructive surge into my household wiring. I immediately arranged a professional assessment, and a certified building electrician confirmed the external overvoltage source while ruling out any internal wiring faults on my part.
+Damaged Items
+The surge propagated through the main wiring, causing immediate and catastrophic hardware failure across several of my connected electronic devices. In the living room, my Samsung QN55Q60C 55-inch QLED Smart TV was surge-damaged and short-circuited, displaying distinct burn marks on the rear panel and complete signal failure. In the master bedroom, my Sony PlayStation 5 Digital Edition Gaming Console suffered total power supply failure, emitting smoke and melting internal components before shutting down. My Apple MacBook Pro 16-inch Laptop (M3 Max) in the home office experienced a critical logic board failure and arcing at the charging port when the surge back-fed through the power adapter. Furthermore, my TP-Link Archer AX73 Wi-Fi Router in the hallway distribution point had its control boards melted and destroyed by the initial surge entry. Finally, the Bose Lifestyle 600 SoundSystem Base Station in the family room was fried, with the central amplifier hub failing catastrophically and leaving the entire system silent and non-functional.
+Declarations
+I hereby confirm the following statements regarding this claim: The damaged household contents are OWNED by me as the policyholder and permanent household members. The insured location at 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country is used primarily for PRIVATE RESIDENTIAL purposes. There have been NO material increases in risk, NO change of property use, and NO long-term unoccupancy affecting this policy. IMMEDIATE MITIGATING ACTION was taken to prevent further damage following the incident. I ALLOWS INSPECTION by authorized representatives and have preserved the damaged items and provided photo documentation before any permanent repairs.

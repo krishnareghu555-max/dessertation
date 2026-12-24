@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-4 SYN-Family-56
+- Policy ID: PZ-PBI-000000057
+- Claim ID: 260001456
+- Date of loss: 2026-08-16
+- Date reported: 2026-08-18
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to House
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+- Contact phone: SYN-Phone+884 59 000059
+- Contact IBAN: VLT00 0000 0000 0000 0000 60
+Damaged items
+- Main electrical distribution board assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- Fixed over copper cabling run (House / Overvoltage): REPAIR  Estimated cost: €8000
+- Wall-mounted socket outlet cluster (House / Overvoltage): REPAIR  Estimated cost: €80
+- External earthing rod connection point (House / Overvoltage): REPAIR  Estimated cost: €7500
+- Integrated heat pump control housing unit (House / Overvoltage): REPLACEMENT  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-4 SYN-Family-56, and I am writing to formally report damage to my home located at 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country. The incident occurred on Sunday, August 16, 2026, during a severe summer thunderstorm in the late afternoon. A lightning strike near the property induced a high-voltage surge that traveled through the external supply lines directly into our fixed electrical infrastructure. This sudden power spike left the entire house without stable electricity and caused extensive damage to our building systems. Most critically, lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor, rendering our heating system completely inoperable.
+When the surge entered the home, the main electrical distribution board in the utility cupboard blew out completely, with multiple circuit breakers fused shut and visible charring inside the panel. The primary copper wiring running along the hallway ceiling was also heavily damaged, as the excessive current caused the insulation to melt and compromised the structural integrity of the cable tray. In the kitchen, the built-in wall socket outlets show distinct black burn marks and the plastic casings are warped from the heat. Outside, the earthing rod connection point on the foundation wall is short-circuited, with the metal bracket warped by thermal shock. Additionally, the control housing unit for the heat pump in the mechanical room is completely fried, leaving the internal electronics non-functional.
+The sudden loss of power and heating left the home difficult to occupy, prompting me to report the loss on August 18, 2026, under policy reference PZ-PBI-000000057. Immediately after the storm, I ensured the property was safe and arranged for a licensed electrician to conduct a professional assessment of the damage. They verified the surge origin and confirmed there were no prior maintenance issues. We have preserved all damaged components and provided photographic documentation for your review.
+Declarations:
+I confirm that the building and business premises are owned by me, the policyholder. I confirm that the insured location is used primarily for its intended residential purpose as specified in the policy. I confirm that there have been no material increases in risk, no change of property use, and no long-term unoccupancy. I confirm that immediate mitigating action was taken to prevent further damage. I confirm that I allow inspection and have preserved the damaged items and provided photo documentation before any permanent repairs.

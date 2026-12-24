@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-2026-08-09-LG-08-01
+Issue Date: 2026-08-09
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND DIRECT CLOUD-TO-GROUND LIGHTNING DISCHARGE
+LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+EVENT TIMESTAMP: 2026-08-09, 16:42 – 17:15 LOCAL STANDARD TIME
+1. METEOROLOGICAL SUMMARY
+On the afternoon of 2026-08-09, the subject location experienced a severe summer thunderstorm characterized by intense convective development and high thermodynamic instability. Synoptic analysis indicates a frontal boundary interaction with a warm, moist air mass, creating conditions favorable for rapid vertical cloud growth and frequent electrical activity. Primary monitoring data confirms a direct atmospheric electrical discharge impacting the subject structure.
+2. INSTRUMENTATION AND DATA ACQUISITION
+Data was acquired from the following NHMI-certified monitoring nodes:
+- Primary Met Station: SYN-CITY08-AERO-01 (Elevation: 214 m a.s.l.)
+- Lightning Detection Network: LMA-SYN-08 (12-Node Triangulation Array)
+- Atmospheric Electric Field Mill: AEFM-SYN-08-EXT
+- Upper Air Radiosonde Launch: 15:00 Local Time
+3. MEASUREMENT DATA
+- Peak Gust Wind Speed: 31.2 m/s (Direction: NE)
+- Maximum 1-Hour Precipitation: 24.8 mm
+- Surface Pressure: Minimum 1002.4 hPa (Rapid fall rate of -3.2 hPa/min recorded 15 minutes prior to event)
+- Lightning Activity: 47 cloud-to-ground (CG) strokes recorded within a 5 km radius.
+- Strike Localization: LMA-SYN-08 time-difference-of-arrival algorithms confirm one high-current return stroke event localized to coordinates matching the subject property (±12 meters accuracy).
+- Estimated Peak Current: >30 kA (derived from magnetic field induction readings).
+- Thermodynamic Profile: Convective Available Potential Energy (CAPE) measured at 3,450 J/kg. Lifted Condensation Level at 850 hPa. Vertical wind shear >20 knots.
+4. SEVERITY CLASSIFICATION
+NHMI Severe Weather Scale: LEVEL 4 (EXTREME CONVECTIVE HAZARD)
+Lightning Threat Index: CRITICAL
+Convective Storm Severity Rating: HIGH
+5. PHYSICAL-METEOROLOGICAL CORRELATION
+The recorded parameters indicate a direct cloud-to-ground lightning discharge. The high peak current and precise strike localization are consistent with the reported physical effects on exterior conductive elements. The transient electromagnetic and thermal signatures align with established atmospheric physics models for direct lightning impacts. Interaction between the discharge channel and metallic exterior components generated localized plasma pathways, explaining subsequent thermal deformation and conductive path propagation within the subject structure. No secondary hydrological flooding, groundwater inundation, or indirect overvoltage events were recorded at the monitoring nodes.
+6. OFFICIAL DETERMINATION
+Based on the triangulated lightning detection data, atmospheric electric field measurements, and severe convective parameters, the NHMI confirms the occurrence of a direct lightning strike event at the subject location on 2026-08-09 between 16:42 and 17:15 local time. The event meets all technical criteria for a direct atmospheric electrical discharge under severe convective conditions.
+Authorized Signature:
+Dr. M. V. K.
+Senior Meteorologist, Convective Hazards Division
+National Hydrometeorological Institute (NHMI)

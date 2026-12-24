@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001625
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Solid oak entrance door frame assembly (Flat): Repair: materials €205.81, labor €428.68, disposal €115.51  --> €750.00
+  * Moisture-resistant pine bathroom door frame (Flat): Replacement item value  --> €750.00
+  * Hardwood kitchen doorway frame structure (Flat): Repair: materials €5,124.43, labor €7,186.04, disposal €2,089.53  --> €14,400.00
+  * Master bedroom timber door frame assembly (Flat): Repair: materials €230.25, labor €412.26, disposal €61.49  --> €704.00
+  * Secondary bedroom wooden door frame structure (Flat): Repair: materials €219.82, labor €406.22, disposal €123.96  --> €750.00
+
+Assessed total: €17,354.00
+VAT 20%: €3,470.80
+Total assessed: €20,824.80

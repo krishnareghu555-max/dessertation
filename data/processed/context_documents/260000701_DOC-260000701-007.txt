@@ -1,0 +1,40 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-1
+- Policy ID: PZ-PBI-000000002
+- Claim ID: 260000701
+- Date of loss: 2026-08-02
+- Date reported: 2026-08-04
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to Flat
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+- Contact phone: SYN-Phone+884 04 000004
+- Contact IBAN: VLT00 0000 0000 0000 0000 05
+Damaged items
+- Primary main distribution board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1500
+- Fixed kitchen circuit copper cabling (Flat / Overvoltage): REPAIR  Estimated cost: €18500
+- Living room double-gang wall socket assembly (Flat / Overvoltage): REPLACEMENT  Estimated cost: €90
+- Bathroom extractor fan hard-wired junction box (Flat / Overvoltage): REPAIR  Estimated cost: €4500
+- Bedroom ceiling rose and mounting plate (Flat / Overvoltage): REPAIR  Estimated cost: €2700
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Personal Identification and Policy Information
+I am SYN-Given-1 SYN-Family-1, the policyholder associated with Policy ID PZ-PBI-000000002. I am submitting this notification for Claim ID 260000701 regarding damage to my residential property. My registered contact address is 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country. For correspondence and payment processing, my contact phone number is SYN-Phone+884 04 000004 and my designated bank account is VLT00 0000 0000 0000 0000 05.
+Incident Date and Cause of Loss
+The loss event occurred on 2026-08-02 and was formally reported on 2026-08-04. The risk category for this incident is Overvoltage. The authoritative cause of loss is that lightning overvoltage damaged the main electrical entrance panel and distribution board. This event resulted in significant damage to the Flat (Overvoltage).
+Description of the Loss Event
+On the afternoon of August 2, 2026, while the Flat was occupied, a severe summer thunderstorm developed with frequent cloud-to-ground lightning discharges. Hot summer afternoon temperatures preceded the rapid onset of the storm. A high-voltage power surge entered the property’s fixed electrical system through the utility feed. This surge directly destroyed the main electrical entrance panel and distribution board. The overvoltage event subsequently compromised the Flat’s internal fixed wiring and electrical infrastructure. The damage is confined to the Flat and its fixed building components. The property was not undergoing renovations, and the Flat is used solely for residential purposes.
+Mitigation Actions Taken
+Upon discovering the electrical failure, I immediately disconnected the affected equipment from the power supply to prevent further escalation of damage. I promptly arranged for a certified building electrician to conduct a professional assessment of the damage. The inspection confirmed that the damage pattern is consistent with a direct lightning-induced power surge entering via the utility supply.
+Declarations
+I hereby confirm the following statements regarding this claim:
+- The building and business premises are owned by the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage, including disconnecting affected equipment and arranging professional assessment.
+- I allow inspection and have preserved damaged items and provided photo documentation before permanent repairs.
+This claim strictly pertains to overvoltage damage to the Flat and excludes software, data, common building parts, land, or damage due to lack of maintenance or intentional acts.

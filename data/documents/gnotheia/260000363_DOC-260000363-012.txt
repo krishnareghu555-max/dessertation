@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000363
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Main Service Entrance Cutout Box (House): Repair: materials €1,773.53, labor €3,867.44, disposal €1,859.03  --> €7,500.00
+  * Primary Consumer Unit Distribution Board (House): Replacement item value  --> €1,470.00
+  * Fixed Copper Feeder Cables (House): Repair: materials €2,795.49, labor €4,009.32, disposal €635.19  --> €7,440.00
+  * Integrated Surge Protection Device Module (House): Replacement item value  --> €7,920.00
+  * Wall-Mounted Isolating Switch Assembly (House): Repair: materials €2,184.37, labor €5,272.81, disposal €2,042.82  --> €9,500.00
+
+Assessed total: €33,830.00
+VAT 20%: €6,766.00
+Total assessed: €40,596.00

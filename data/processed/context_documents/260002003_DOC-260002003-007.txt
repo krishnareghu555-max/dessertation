@@ -1,0 +1,18 @@
+Invoice No. F260002003
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - LG OLED65C2 65-inch OLED Television (Electronic devices): Replacement item value  ... €3,011.66
+  - Sony PlayStation 5 Digital Edition Console (Electronic devices): Material €584.29, Labor €66.15, Disposal €41.09  ... €691.53
+  - ASUS ROG Strix G15 Gaming Laptop (Electronic devices): Replacement item value  ... €2,413.82
+  - Xiaomi Mi Scooter Essential Electric Kick Scooter (Electronic devices): Material €1,222.79, Labor €359.89, Disposal €171.04  ... €1,753.72
+  - W1 Front Load Washing Machine (Household contents): Material €884.49, Labor €258.91, Disposal €56.61  ... €1,200.01
+  - Wool Blend Area Rug (Household contents): Material €215.50, Labor €86.32, Disposal €48.18  ... €350.00
+
+Subtotal: €9,420.74
+VAT 20%: €1,884.15
+Total: €11,304.89

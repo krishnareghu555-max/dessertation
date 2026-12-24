@@ -1,0 +1,46 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference ID: NHMI-2026-0824-HAIL-SYN02
+Date of Issue: 2026-08-24
+Classification: Severe Convective Storm with Large Hail and Extreme Gust Front
+1. EVENT IDENTIFICATION
+Date/Time: 2026-08-24, 18:45–20:15 Local Time
+Location: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Event Type: Localized Severe Thunderstorm (LS) with Hail Core
+2. METEOROLOGICAL MEASUREMENTS & STATION DATA
+Primary Reference Station: SYN-MET-02 (Grid Reference: 48.20N, 18.75E)
+Secondary Validation: Mobile Mesonet Unit MMU-04 deployed at 1.2 km radius
+Atmospheric Pressure: Rapid barometric drop of 4.2 hPa recorded between 18:30 and 18:50
+Wind Parameters:
+Peak Gust Velocity: 98 km/h (Beaufort Scale Force 9)
+Sustained Wind Speed: 52 km/h
+Gust Front Orientation: Southwest to Northeast
+Note: Recorded peak velocities exceed standard design thresholds for lightweight roofing and external cladding components.
+Precipitation Data:
+Total Accumulation: 42 mm over a 45-minute interval
+Peak Intensity: 18 mm/min recorded at 19:12
+Type: Convective rainfall with high kinetic energy
+Hail Characteristics:
+Maximum Observed Diameter: 45 mm
+Particle Density: High concentration
+Estimated Terminal Velocity: 78 m/s
+Impact Assessment: Hailstone size and descent velocity indicate significant mechanical impact potential on exposed horizontal and vertical surfaces, including roofing materials, glazing units, and external render.
+3. RADAR & REMOTE SENSING ANALYSIS
+C-Band Doppler Radar (SYN-RADAR-01) confirmed a strong convective core passing directly over the specified coordinates.
+Peak Reflectivity Values: >65 dBZ
+Vertical Velocity Data: Intense updrafts measured at 35 m/s, consistent with the formation and suspension of large hailstones prior to descent.
+Echo Top Height: 12.4 km above ground level.
+4. SEVERITY CLASSIFICATION
+Based on the TORRO scale and national severe weather guidelines, this event is classified as:
+Hailstorm Severity: T8 (Severe)
+Wind Severity: Extreme Gust Front
+Overall Risk Rating: High Structural Impact Potential
+5. HYDROLOGICAL ASSESSMENT
+Groundwater monitoring stations (GW-SYN-02) report stable water tables with no anomalous rise in subsurface moisture levels. Precipitation was predominantly convective with rapid surface runoff characteristics. No flood, inundation, or groundwater saturation risk factors were identified at the site coordinates.
+6. CONCLUSION
+The recorded meteorological and hydrological parameters confirm a high-energy convective event characterized by large hailstones and extreme wind gusts. The observed conditions are consistent with widespread mechanical stress on building exteriors. This report provides an objective technical assessment of atmospheric conditions only and does not constitute an evaluation of structural integrity or liability.
+Authorized Signature:
+Dr. L. Varga
+Senior Meteorologist
+NHMI Division of Severe Weather Analysis
+SYN-Country

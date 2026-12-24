@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002217
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Painted gypsum board kitchen ceiling panel set (Flat): Repair: materials €455.93, labor €689.02, disposal €175.05  --> €1,320.00
+  * Timber-framed living room window assembly with glazing beads (Flat): Repair: materials €326.58, labor €575.05, disposal €198.37  --> €1,100.00
+  * Emulsion-painted drywall bedroom wall partition (Flat): Repair: materials €1,404.47, labor €2,587.05, disposal €1,108.48  --> €5,100.00
+  * Solid-core oak internal hallway door with ironmongery (Flat): Repair: materials €202.47, labor €412.19, disposal €145.34  --> €760.00
+  * Cast-iron bathroom extractor fan housing and duct collar (Flat): Repair: materials €326.64, labor €593.95, disposal €119.41  --> €1,040.00
+
+Assessed total: €9,320.00
+VAT 20%: €1,864.00
+Total assessed: €11,184.00

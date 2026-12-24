@@ -1,0 +1,16 @@
+Invoice No. F260000123
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Upholstered linen armchair (Household contents): Material €1,294.24, Labor €297.36, Disposal €320.66  ... €1,912.26
+  - Woven cotton hallway runner (Household contents): Replacement item value  ... €1,936.48
+  - Solid oak bedside cabinet (Household contents): Material €971.75, Labor €151.38, Disposal €111.89  ... €1,235.02
+  - Ceramic bathroom accessory caddy set (Household contents): Material €81.86, Labor €31.50, Disposal €6.64  ... €120.00
+
+Subtotal: €5,203.76
+VAT 20%: €1,040.75
+Total: €6,244.51

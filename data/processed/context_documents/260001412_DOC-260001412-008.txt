@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT ID: NHMI-2026-02-07-SYN05-ICE-INGRESS
+DATE OF ISSUE: 2026-02-07
+OBSERVATION STATION: STN-SYN-CITY05-01 (Primary Synoptic Node)
+LOCATION: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+EXECUTIVE SUMMARY:
+This document provides the technical meteorological and hydrological assessment regarding the severe winter storm event occurring on 2026-02-07. The analysis confirms a high-intensity precipitation event characterized by rapid snow accumulation followed by a sudden thermal anomaly, resulting in accelerated ablation and localized ice formation around exterior apertures.
+METEOROLOGICAL PARAMETERS:
+Data retrieved from Station STN-SYN-CITY05-01 indicates the following critical values during the event window (00:00 to 08:00 Local Time):
+- Precipitation: Total liquid equivalent of 58 mm recorded over a 12-hour period.
+- Snow Depth: Peak accumulation of 94 cm measured at 04:30.
+- Temperature Profile: Overnight minimum of -15°C rising sharply to +4.5°C by 07:00.
+- Wind Velocity: Sustained speeds of 42 km/h with gusts reaching 78 km/h during the accumulation phase.
+- Atmospheric Pressure: Low-pressure system center at 988 hPa.
+- Snow Density: Compacted layer analysis indicates 380 kg/m³.
+HYDROLOGICAL ANALYSIS & IMPACT MECHANISM:
+The rapid temperature gradient induced a phase transition from solid snowpack to liquid meltwater at an ablation rate exceeding 12 mm/hour. This thermal instability, combined with wind-driven deposition patterns and localized heat retention from the structure, facilitated the formation of dense ice accumulations around exterior window frames. The calculated surface load of approximately 35 kPa contributed to the weight of snow or ice parameter. The resulting hydrostatic pressure from the meltwater pool exceeded the drainage capacity of the immediate perimeter, creating ingress vectors into interior environments.
+ENVIRONMENTAL IMPACT ASSESSMENT:
+The meteorological conditions generated a high-risk environment for interior exposure. The ingress of meltwater introduced significant moisture saturation into indoor spaces. These conditions are consistent with mechanisms causing damage to hygroscopic materials, including warping of wooden structures, saturation of textile fibers, and degradation of paper-based products. The event is classified as a direct meteorological consequence of the weight of snow or ice and associated meltwater.
+SEVERITY CLASSIFICATION:
+- Event Type: Severe Winter Storm / Ice Accumulation
+- Risk Level: HIGH
+- Impact Radius: Localized (Immediate Vicinity of 15 SYN-Street-15)
+CONCLUSION:
+The NHMI confirms that the atmospheric conditions on 2026-02-07 were sufficient to cause the reported ice formation and subsequent water ingress. The data supports the conclusion that the environmental stressors originated from the weight of snow or ice and rapid thawing processes.

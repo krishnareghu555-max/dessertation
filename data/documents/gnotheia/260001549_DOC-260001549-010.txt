@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001549
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Slashed interior furnishings and textiles (Household contents): Repair: materials €1,601.80, labor €421.72, disposal €71.02  --> €2,094.54
+  * Smashed personal effects and decorative articles (Household contents): Replacement item value  --> €2,062.24
+  * Torn stored linens and soft goods (Household contents): Repair: materials €1,440.92, labor €283.84, disposal €318.04  --> €2,042.80
+  * Post-incident property sanitation services (Cleaning and drying property expenses): Service: materials €193.18, labor €579.79, disposal €204.36  --> €977.33
+  * textile restoration treatments (Cleaning and drying property expenses): Service: materials €332.52, labor €815.67, disposal €379.12  --> €1,527.31
+
+Assessed total: €8,704.22
+VAT 20%: €1,740.84
+Total assessed: €10,445.06

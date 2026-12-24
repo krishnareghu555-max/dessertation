@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002544
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Clay pantile roof section (rear slope) (House): Replacement item value  --> €19,500.00
+  * External cement render finish (first floor rear wall) (House): Repair: materials €4,709.12, labor €7,241.23, disposal €49.65  --> €12,000.00
+  * Softwood fascia board (rear gable perimeter) (House): Replacement item value  --> €7,360.00
+  * Bituminous roof underlayment membrane (House): Repair: materials €7,138.20, labor €11,213.80, disposal €1,148.00  --> €19,500.00
+  * UPVC double-glazed window unit (master bedroom) (House): Replacement item value  --> €1,980.00
+
+Assessed total: €60,340.00
+VAT 20%: €12,068.00
+Total assessed: €72,408.00

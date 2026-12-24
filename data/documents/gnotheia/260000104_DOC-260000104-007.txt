@@ -1,0 +1,17 @@
+Invoice No. F260000104
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Beige fabric upholstered armchair (Household contents): Material €1,452.45, Labor €432.16, Disposal €106.75  ... €1,991.36
+  - Oak-finish wooden bookshelf (Household contents): Material €1,132.64, Labor €246.98, Disposal €114.83  ... €1,494.45
+  - Hand-woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered storage ottoman (Household contents): Material €319.15, Labor €88.04, Disposal €65.42  ... €472.61
+  - Decorative ceramic vase set (Household contents): Material €212.45, Labor €64.41, Disposal €37.15  ... €314.01
+
+Subtotal: €4,622.43
+VAT 20%: €924.49
+Total: €5,546.92

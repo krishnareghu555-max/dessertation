@@ -1,0 +1,17 @@
+Invoice No. F260002246
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Solid Oak Front Entry Door (House): Replacement item value  ... €1,500.00
+  - Steel-Reinforced Door Frame Assembly (House): Replacement item value  ... €1,500.00
+  - Exterior Plaster Wall Surrounding Entrance (House): Replacement item value  ... €10,000.00
+  - Heavy-Duty Iron Hinge Set (House): Replacement item value  ... €3,715.72
+  - Stone Threshold Strip (House): Replacement item value  ... €7,682.26
+
+Subtotal: €24,397.98
+VAT 20%: €4,879.60
+Total: €29,277.58

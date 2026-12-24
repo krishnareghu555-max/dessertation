@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001081
+Assessor: SYN-Inspector-13947
+Address: 960 SYN-Street-13947, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 46 013946
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * Three-seat upholstered lounge chair (Household contents): Repair: materials €420.89, labor €124.36, disposal €123.15  --> €668.40
+  * Queen-size cotton mattress foundation (Household contents): Repair: materials €739.67, labor €285.17, disposal €241.57  --> €1,266.41
+  * Hand-woven wool area rug (Household contents): Replacement item value  --> €388.50
+  * Solid wood dining sideboard (Household contents): Repair: materials €540.16, labor €112.39, disposal €31.09  --> €683.64
+
+Assessed total: €3,006.95
+VAT 20%: €601.39
+Total assessed: €3,608.34

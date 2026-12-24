@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-100
+- Claim ID: 260001800
+- Date of loss: 2026-07-14
+- Date reported: 2026-07-15
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+- Contact phone: SYN-Phone+884 03 000103
+- Contact IBAN: VLT00 0000 0000 0000 0001 04
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Philips 3200 Series Fully Automatic Espresso Machine (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- LG OLED55C1 55-inch OLED Smart Television (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2100
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices / Overvoltage): REPAIR  Estimated cost: €350
+- Bosch Serie 6 Washing Machine WAN28281 (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1100
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-22 SYN-Family-100, and I am submitting this claim, reference number 260001800, regarding a significant loss event that occurred at my private residence located at 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country. Although I do not currently have access to my policy documents or the specific policy number, I am confident this incident falls within my active coverage period. The damage occurred on Tuesday, July 14, 2026, during the evening hours.
+At that time, we were experiencing a severe localized summer thunderstorm characterized by intense gusty winds and frequent cloud-to-ground lightning strikes. A direct lightning-induced surge traveled through the utility grid and entered the electrical wiring of our occupied home. The resulting power spike caused immediate and catastrophic damage to multiple electronic devices and household contents throughout the property. Specifically, lightning overvoltage destroyed coffee machine internal electronics, rendering the Philips 3200 Series Fully Automatic Espresso Machine on the kitchen countertop completely inoperable with a blacked-out control panel and visible scorch marks on the internal relay board.
+The surge simultaneously damaged other critical items in their respective locations. In the living room entertainment center, my LG OLED55C1 55-inch OLED Smart Television was fried, leaving the screen dark and the rear mainboard with fused capacitors and burn marks near the HDMI ports. On the kitchen island charging pad, my Samsung Galaxy S24 Ultra Smartphone short-circuited and was destroyed, with a swollen battery and vaporized motherboard traces; I am not claiming any value for lost software or stored data. In the master bedroom, the Sony WH-1000XM5 Wireless Noise Cancelling Headphones on the bedside table were burnt, with a fused internal amplifier chip. Additionally, the Bosch Serie 6 Washing Machine WAN28281, which was positioned on the home office desk, suffered heavy damage with a melted USB-C charging port and a charred connection board. General household contents also sustained moderate overvoltage damage.
+Immediately upon discovering the incident, I took mitigating action by disconnecting all affected equipment from power to prevent further harm and arranged for a professional assessment. A licensed residential electrician inspected the site and confirmed the damage originated from a sudden external overvoltage surge rather than internal wear or maintenance issues.
+Declarations: I confirm that all damaged household contents and electronic devices are owned by me or permanent household members, and this insured location is used primarily for private residential purposes. I certify that there have been no material increases in risk, no changes to the property use, and no periods of long-term unoccupancy leading up to the loss. Immediate mitigating actions were taken to limit further damage, and I fully allow inspection of the premises and preservation of all damaged items for your review. For any necessary correspondence or payments, you may reach me at SYN-Phone+884 03 000103 or use the IBAN VLT00 0000 0000 0000 0001 04.

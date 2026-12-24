@@ -1,0 +1,17 @@
+Invoice No. F260000070
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Section of painted plasterboard partition wall (House): Replacement item value  ... €10,000.00
+  - Solid wood flooring boards (House): Material €2,387.13, Labor €4,770.82, Disposal €842.05  ... €8,000.00
+  - Internal wooden door frame assembly (House): Material €353.75, Labor €911.23, Disposal €235.02  ... €1,500.00
+  - Built-in kitchen cabinet carcasses (House): Material €4,710.18, Labor €10,202.54, Disposal €5,087.28  ... €20,000.00
+  - Plaster ceiling coving molding (House): Material €715.99, Labor €1,668.77, Disposal €189.86  ... €2,574.62
+
+Subtotal: €42,074.62
+VAT 20%: €8,414.92
+Total: €50,489.54

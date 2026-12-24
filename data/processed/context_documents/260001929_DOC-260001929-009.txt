@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001929
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-10-03
+
+Damage assessment:
+  * Exterior l-cased door entry intercom panel (Flat): Replacement item value  --> €1,305.00
+  * Powder-coated steel external front door frame (Flat): Repair: materials €214.07, labor €383.12, disposal €152.81  --> €750.00
+  * Internal plasterboard wall partition behind entrance panel (Flat): Repair: materials €312.75, labor €527.12, disposal €140.13  --> €980.00
+  * Reinforced aluminum security letterbox flap assembly (Flat): Repair: materials €1,204.93, labor €2,294.84, disposal €558.62  --> €4,058.39
+  * Vinyl-clad exterior wall paneling surrounding entrance zone (Flat): Repair: materials €1,671.53, labor €3,496.67, disposal €771.80  --> €5,940.00
+
+Assessed total: €13,033.39
+VAT 20%: €2,606.68
+Total assessed: €15,640.07

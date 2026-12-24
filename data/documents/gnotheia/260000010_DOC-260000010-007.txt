@@ -1,0 +1,16 @@
+Invoice No. F260000010
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Double-Glazed Kitchen Window Unit (House): Replacement item value  ... €2,000.00
+  - Living Room Patio Door Fixed Panel (House): Material €409.01, Labor €953.67, Disposal €137.32  ... €1,500.00
+  - Bathroom High-Level Ventilation Window (House): Replacement item value  ... €2,000.00
+  - Balcony Access Door Aluminum Frame (House): Material €470.40, Labor €774.17, Disposal €255.43  ... €1,500.00
+
+Subtotal: €7,000.00
+VAT 20%: €1,400.00
+Total: €8,400.00

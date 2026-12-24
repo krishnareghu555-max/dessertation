@@ -1,0 +1,17 @@
+Invoice No. F260001949
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Exterior Brick Chimney Stack (House): Replacement item value  ... €8,000.00
+  - Clay Roof Tiles (House): Material €5,474.18, Labor €10,655.26, Disposal €3,870.56  ... €20,000.00
+  - Timber Ceiling Joists (House): Material €2,862.41, Labor €5,533.05, Disposal €1,604.54  ... €10,000.00
+  - Internal Plaster Partition Wall (House): Material €2,739.51, Labor €5,919.07, Disposal €1,341.42  ... €10,000.00
+  - Cast Iron Soil Pipe (House): Material €134.84, Labor €209.67, Disposal €55.49  ... €400.00
+
+Subtotal: €48,400.00
+VAT 20%: €9,680.00
+Total: €58,080.00

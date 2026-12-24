@@ -1,0 +1,15 @@
+Damage Calculation No. KS260002973
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Interior upholstery assemblies (Household contents): Repair: materials €1,404.94, labor €340.80, disposal €206.38  --> €1,952.12
+  * Woven textile floor coverings (Household contents): Replacement item value  --> €1,720.85
+  * Folded linen storage sets (Household contents): Repair: materials €603.06, labor €126.23, disposal €45.16  --> €774.45
+
+Assessed total: €4,447.42
+VAT 20%: €889.48
+Total assessed: €5,336.90

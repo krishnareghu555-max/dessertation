@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0809-KRP66-001
+Date of Issue: 2026-08-09
+Reporting Period: 2026-08-09, 14:00–18:00 Local Time
+Geographic Focus: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Primary Monitoring Station: SYN-CITY-10-AERO (ID: SC10-A-09)
+1. EXECUTIVE SUMMARY
+On August 9, 2026, the National Hydrometeorological Institute (NHMI) documented a severe convective weather system impacting the KRP-66 administrative region. The event was characterized by intense localized precipitation, strong gust winds, and high-frequency electrical discharge activity during the late afternoon hours. This report provides the official technical record of atmospheric and hydrological conditions relevant to the specified coordinates and timeframe. All data presented herein are derived from calibrated government monitoring networks and are intended for technical verification of environmental conditions only.
+2. SYNOPTIC AND ATMOSPHERIC CONDITIONS
+The meteorological environment preceding the event was defined by a deepening mid-level low-pressure trough moving across central SYN-Country. This system interacted with a stationary frontal boundary and a warm, moisture-laden air mass advecting from the south. Thermodynamic analysis indicates that the atmosphere was highly unstable, with a Lifted Index (LI) dropping below -5.5 and a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg by 14:00 local time. These parameters indicate a significant risk for severe thunderstorm development, including strong updrafts and intense electrical activity. Surface temperatures prior to storm initiation reached 33.4°C, with a dew point of 22.1°C, resulting in a high mixing ratio conducive to heavy precipitation formation.
+3. LOCALIZED METEOROLOGICAL OBSERVATIONS
+Between 15:30 and 17:15 local time, the primary monitoring station (SC10-A-09) and adjacent micro-climate sensors recorded the following parameters:
+- Precipitation: Cumulative rainfall totaled 52.3 mm within a 105-minute window. Peak intensity was recorded at 19.8 mm per 10 minutes at 16:08. Doppler radar reflectivity values in the immediate vicinity exceeded 55 dBZ, indicating heavy rain and possible hail formation.
+- Wind Dynamics: Sustained surface winds averaged 26 km/h. Maximum gust speeds peaked at 84 km/h at 16:14, with a directional shift from south-westerly to north-easterly during the downdraft phase.
+- Atmospheric Pressure: A rapid barometric drop of 4.8 hPa was observed between 15:00 and 15:45, followed by a sharp pressure recovery post-event.
+- Electrical Activity: The national lightning detection network registered 158 cloud-to-ground (CG) and intra-cloud (IC) strikes within a 5-kilometer radius of the reporting coordinates. Strike density peaked at 32 events per minute at 16:12. The high frequency of discharges indicates a strong electrostatic charge separation within the storm cells.
+4. HYDROLOGICAL AND SURFACE PARAMETERS
+While the primary impact was atmospheric, surface runoff measurements indicated rapid saturation of local drainage infrastructure. Soil moisture sensors at a depth of 10 cm recorded an increase from 34% to 71% within two hours. No fluvial flooding or riverine overflow was recorded in the immediate sector. However, rapid surface water accumulation was noted in low-lying urban zones, consistent with the high precipitation intensity and impermeable surface coverage typical of the KRP-66 region.
+5. EVENT SEVERITY CLASSIFICATION
+Based on the National Storm Severity Index (NSSI), this event is officially classified as a "Severe Localized Convective Storm" (Category 3). The classification is determined by the combination of peak wind gusts exceeding 80 km/h, rainfall intensity surpassing 15 mm per 10 minutes, and a high density of lightning strikes. These conditions represent extreme atmospheric disturbance capable of inducing secondary infrastructure stress through electromagnetic pulse (EMP) effects, wind loading, and rapid pressure differentials.
+6. OFFICIAL CERTIFICATION
+This report certifies that on August 9, 2026, the location at 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country was subjected to a severe thunderstorm event meeting the technical criteria outlined above. The data presented reflects the official meteorological record maintained by the NHMI and is valid for technical verification purposes.
+Prepared by: Dr. E. V. Koval, Senior Meteorologist
+Department of Convective Systems & Severe Weather
+National Hydrometeorological Institute (NHMI)
+Official Seal: NHMI-AUTH-2026-0809

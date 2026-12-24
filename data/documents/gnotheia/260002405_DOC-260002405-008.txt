@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-5
+- Policy ID: PZ-PHI-000000006
+- Claim ID: 260002405
+- Date of loss: 2026-07-13
+- Date reported: 2026-07-14
+- Risk: Atmospheric precipitation
+- Cause of loss: Wind-driven rain leaking around roof window in attic apartment
+- Loss summary: Damage to Household contents
+- Damage description: Wind-driven rain leaking around roof window in attic apartment
+- Contact address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+- Contact phone: SYN-Phone+884 08 000008
+- Contact IBAN: VLT00 0000 0000 0000 0000 09
+Damaged items
+- Solid pine dining table (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €1622
+- Thick wool pile area rug (Household contents / Atmospheric precipitation): REPLACEMENT  Estimated cost: €350
+- Upholstered linen reading chair (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €500
+- Hardwood freestanding bookcase (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €807
+- Cotton sateen bedding ensemble (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €650
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+I am SYN-Given-5 SYN-Family-5, policy PZ-PHI-000000006, submitting claim 260002405 for loss on 2026-07-13. During a severe summer thunderstorm, wind-driven rain leaking around roof window in attic apartment saturated my privately owned household contents. The water heavily damaged my solid pine dining table in the central living area, destroyed a thick wool rug in the sleeping alcove, soaked my linen reading chair near the eastern window, warped a hardwood bookcase against the southern partition, and stained my cotton bedding in the primary bedroom. I confirm this private residence had no material risk increase, and I immediately took mitigating action by relocating undamaged items and drying the area. I allow inspection of the preserved damaged items and confirm no business use or excluded items were involved.

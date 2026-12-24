@@ -1,0 +1,18 @@
+Invoice No. F260000509
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Household contents (Household contents): Material €801.87, Labor €299.74, Disposal €172.16  ... €1,273.77
+  - Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - LG OLED55C1 55-inch OLED TV (Electronic devices): Replacement item value  ... €1,684.64
+  - Apple MacBook Air M2 laptop (Electronic devices): Material €1,930.49, Labor €339.39, Disposal €127.74  ... €2,397.62
+  - Sony PlayStation 5 console (Electronic devices): Replacement item value  ... €681.21
+  - Bose SoundLink Max Bluetooth speaker (Electronic devices): Replacement item value  ... €548.21
+
+Subtotal: €8,124.80
+VAT 20%: €1,624.96
+Total: €9,749.76

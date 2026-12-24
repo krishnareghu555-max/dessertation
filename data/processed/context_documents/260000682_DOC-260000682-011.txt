@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000682
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * White cotton bath mat (Household contents): Replacement item value  --> €85.14
+  * Blue synthetic area rug (Household contents): Repair: materials €198.43, labor €73.23, disposal €74.84  --> €346.50
+  * Clear plastic shower curtain (Household contents): Replacement item value  --> €399.00
+  * Wooden toilet paper holder (Household contents): Replacement item value  --> €1,954.10
+  * Packaged paper hand towels (Household contents): Repair: materials €65.26, labor €19.46, disposal €5.28  --> €90.00
+
+Assessed total: €2,874.74
+VAT 20%: €574.95
+Total assessed: €3,449.69

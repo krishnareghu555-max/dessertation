@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001587
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Oak-effect laminate flooring panels in kitchen laundry zone (Flat): Repair: materials €513.05, labor €804.22, disposal €47.73  --> €1,365.00
+  * White-painted MDF skirting boards lining utility alcove (Flat): Repair: materials €47.78, labor €110.92, disposal €27.30  --> €186.00
+  * Drywall partition forming rear boundary of laundry area (Flat): Repair: materials €1,595.32, labor €2,458.73, disposal €445.95  --> €4,500.00
+  * Internal wooden doorframe threshold leading to hallway (Flat): Repair: materials €559.04, labor €849.09, disposal €110.93  --> €1,519.06
+  * Ceramic tile adhesive bed beneath splash zone (Flat): Repair: materials €1,375.92, labor €2,313.54, disposal €810.54  --> €4,500.00
+
+Assessed total: €12,070.06
+VAT 20%: €2,414.01
+Total assessed: €14,484.07

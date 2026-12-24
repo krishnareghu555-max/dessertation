@@ -1,0 +1,17 @@
+Invoice No. F260002291
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Fabric armchair (Household contents): Material €1,400.96, Labor €350.20, Disposal €137.67  ... €1,888.83
+  - Wooden coffee table (Household contents): Material €1,348.90, Labor €469.28, Disposal €146.40  ... €1,964.58
+  - Woven area rug (Household contents): Material €222.27, Labor €79.20, Disposal €48.53  ... €350.00
+  - Curtain panel set (Household contents): Replacement item value  ... €350.00
+  - Ceramic decorative vase (Household contents): Replacement item value  ... €12,787.36
+
+Subtotal: €17,340.77
+VAT 20%: €3,468.15
+Total: €20,808.92

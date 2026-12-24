@@ -1,0 +1,18 @@
+Site Inspection Report
+Inspector: SYN-Inspector-9750
+Inspection Date: 2026-09-01
+Location: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Subject: Assessment of damage to household electronic devices
+General Observations:
+The property is an occupied residential dwelling. The inspection was conducted to evaluate the physical extent of damage reported following the incident on 2026-08-24. The investigation confirms that the cause of loss is a lightning strike damaged roof-mounted solar panels and connected inverter. This event induced a catastrophic high-voltage power surge that backfed through the solar inverters into the home's internal electrical wiring. The damage is consistent with a sudden, severe electrical overload affecting multiple circuits simultaneously.
+Detailed Damage Assessment:
+Living Room:
+A Samsung QN65Q80C 65-inch QLED Smart TV is mounted on the wall above the media console. The device is destroyed. Upon inspection, the internal power supply module and main logic board are completely fused and charred by the voltage spike entering through the mains outlet. The screen remains black, and the unit is unresponsive.
+A Sony PlayStation 5 Slim Digital Edition Gaming Console is stored in the media cabinet. The console is destroyed. Internal components were obliterated by the high-voltage surge entering through both the HDMI connection to the TV and the power cable. The unit emits a distinct burning odor and fails to power on.
+A Denon AVR-X3800H Home Theater Receiver is positioned behind the TV stand. This unit is heavily damaged. The central control board and amplifier channels are burned out by the electrical overload. The display panel is dead, and the chassis vents exhibit clear signs of thermal stress.
+Home Office:
+A Dell XPS 8950 High-Performance Desktop Computer is located on the desk. The computer is destroyed. The motherboard and power supply unit suffered immediate short circuits due to the surge traveling through the wall socket. Visible burn marks and smoke residue are observed around the rear I/O ports and power inlet.
+Master Bedroom:
+An Apple iPhone 15 Pro Max Smartphone is found on the nightstand. The device is destroyed. The logic board was fried by overvoltage while the phone was connected via a USB hub to the affected circuit. The device has shut down permanently, and the battery has swollen dangerously.
+Conclusion:
+The physical evidence across all rooms confirms a single catastrophic electrical event originating from the exterior solar circuit. The damage to the electronic devices is extensive, with most units rendered completely non-functional due to internal component failure. Photographs were taken to document the charred circuit boards, smoke residue, and physical deformities of the damaged items.

@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REF: NHMI-2026-07-07-SYN10-ATM
+DATE OF REPORT: 2026-07-07
+EVENT DATE: 2026-07-07
+SUBJECT: Atmospheric Conditions Assessment
+LOCATION: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+STATION REFERENCE: SYN-10-MET (Primary Synoptic Station)
+1. EXECUTIVE SUMMARY
+This document provides a technical assessment of the meteorological and hydrological conditions recorded in the immediate vicinity of the subject property. The data confirms the occurrence of a severe localized convective weather system characterized by high-intensity precipitation and dynamic wind shear during the late afternoon hours.
+2. METEOROLOGICAL DATA RECORD
+The following parameters were captured by automated sensors at Station SYN-10-MET during the event window (14:00 – 19:00 Local Time): PRECIPITATION ACCUMULATION: 48.6 mm (Total) PEAK INTENSITY: 72 mm/hour (Recorded at 16:15) WIND SPEED (AVERAGE): 13.4 m/s WIND GUSTS (MAXIMUM): 25.1 m/s (Recorded at 16:22) WIND DIRECTION: South-Westerly shifting to North-Westerly ATMOSPHERIC PRESSURE: Rapid decline from 1014 hPa to 1005 hPa (Indicative of convective instability) VISIBILITY: Reduced to < 200 meters during peak precipitation
+3. EVENT CLASSIFICATION
+Based on the recorded intensity and duration, this event is classified as a Level 3 Severe Thunderstorm according to the NHMI Convective Scale. The atmospheric conditions were marked by significant thermal instability and a steep lapse rate, driving rapid vertical development of cumulonimbus clouds.
+4. HYDROLOGICAL ANALYSIS
+The precipitation data indicates a high-volume influx of water of strictly atmospheric origin. The combination of high precipitation rates and strong convective wind gusts resulted in wind-driven rain vectors, which significantly increased the kinetic energy of the falling water. The localized nature of the storm suggests that the hydrological load was concentrated over a short duration, creating conditions consistent with rapid surface saturation and potential water ingress through architectural vulnerabilities.
+While the primary mechanism was direct vertical precipitation from cloud mass, the intensity of the event and the wind-driven vectoring of the rainfall created a complex hydrodynamic environment. The recorded parameters are sufficient to support the physical possibility of water penetration through compromised external seals or joints due to the pressure differential created by the wind and rain.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on 2026-07-07, a severe weather event occurred at the specified coordinates. The recorded atmospheric pressure, wind velocity, and precipitation intensity were well above seasonal averages and represent a significant meteorological anomaly. The data is consistent with the physical requirements for water ingress driven by atmospheric precipitation and wind pressure.
+END OF REPORT

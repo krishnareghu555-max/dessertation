@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000943
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * PVC waste drainage pipe assembly (House): Replacement item value  --> €350.00
+  * ceramic tiled bathroom floor section (House): Repair: materials €4,232.35, labor €5,561.13, disposal €1,706.52  --> €11,500.00
+  * white painted plasterboard wall panel (House): Repair: materials €298.57, labor €777.20, disposal €324.23  --> €1,400.00
+  * built-in wooden vanity cabinet (House): Replacement item value  --> €7,500.00
+  * waterproof laminate flooring strip (House): Repair: materials €1,285.23, labor €2,468.42, disposal €842.38  --> €4,596.03
+
+Assessed total: €25,346.03
+VAT 20%: €5,069.21
+Total assessed: €30,415.24

@@ -1,0 +1,47 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Document Reference: NHMI-REP-2026-0826-010
+Classification: PUBLIC TECHNICAL RECORD
+EVENT IDENTIFICATION
+Event Type: Severe Convective Thunderstorm with High-Energy Electrical Discharge
+Date of Occurrence: 2026-08-26
+Report Issuance Date: 2026-08-26
+Primary Monitoring Station ID: NHMI-WS-SYN10-001
+Secondary Network Nodes: NHMI-LDN-04, NHMI-PRES-09
+GEOGRAPHIC PARAMETERS
+Administrative Location: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Coordinate Zone: Sector 10-North
+Observation Window: 14:15 to 16:45 Local Standard Time (LST)
+METEOROLOGICAL OBSERVATIONS
+Automated station NHMI-WS-SYN10-001 recorded the following peak and cumulative parameters during the event window:
+Precipitation:
+Total Accumulation: 48.6 mm over 120 minutes
+Peak Intensity: 22.4 mm per hour (recorded at 15:22 LST)
+Rainfall Type: Heavy convective showers with localized torrential bursts
+Wind Velocity:
+Sustained Speed: 42 km/h (WSW direction)
+Peak Gust: 84 km/h (recorded at 15:38 LST)
+Shear Profile: Low-level wind shear exceeding 20 knots between surface and 1.5 km altitude
+Lightning Activity:
+Total Cloud-to-Ground (CG) Flashes: 156 strikes within a 5-kilometer radius of the monitoring station
+Peak Stroke Current: 52 kiloamperes (kA)
+Discharge Frequency: 2.8 strikes per minute during peak convective phase
+Channel Structure: Multiple branching leaders observed via optical sensor array
+Atmospheric Pressure & Thermodynamics:
+Barometric Pressure: Rapid fall of 3.8 hPa within 45 minutes preceding peak intensity
+Temperature: 29.8°C pre-storm; dropped to 23.4°C post-front passage
+Convective Available Potential Energy (CAPE): 2,650 J/kg
+Instability Index: Extremely Unstable (Level 4)
+SYNOPTIC ANALYSIS
+The event was driven by a rapidly intensifying mesoscale convective system interacting with a stationary frontal boundary. High thermodynamic instability combined with strong vertical wind shear created optimal conditions for severe updrafts and charge separation within cumulonimbus clouds. The recorded lightning density and peak current values indicate a high-energy electrical environment consistent with direct or near-field strike potential.
+SEVERITY CLASSIFICATION
+According to NHMI Operational Guidelines (Section 4.2 - Convective Hazards):
+Official Classification: SEVERE THUNDERSTORM (Level 4)
+Electrical Hazard Rating: EXTREME
+Convective Hazard Rating: HIGH
+OFFICIAL STATEMENT
+The National Hydrometeorological Institute confirms that on 2026-08-26, a severe thunderstorm event occurred at the specified location. All recorded meteorological and hydrological parameters exceed the national thresholds for severe convective activity. The data presented herein is derived from calibrated instrumentation and validated by the regional lightning detection network.
+Dr. E. Varga
+Chief Meteorologist
+National Hydrometeorological Institute
+SYN-Country

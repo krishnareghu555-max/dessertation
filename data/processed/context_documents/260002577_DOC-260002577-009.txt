@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-77
+- Policy ID: PZ-PBI-500000078
+- Claim ID: 260002577
+- Date of loss: 2026-08-26
+- Date reported: 2026-08-28
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Flat
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+- Contact phone: SYN-Phone+884 80 000080
+- Contact IBAN: VLT00 0000 0000 0000 0000 81
+Damaged items
+- Main Electrical Distribution Board (Flat / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- Double-Gang Ceramic Wall Socket (Flat / Overvoltage): REPAIR  Estimated cost: €50
+- Fixed Internal Copper Wiring Loop (Flat / Overvoltage): REPLACEMENT  Estimated cost: €550
+- Living Room Ceiling Junction Box (Flat / Overvoltage): REPAIR  Estimated cost: €5000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-25 SYN-Family-77, and I hold policy ID PZ-PBI-500000078. I am submitting claim reference 260002577 regarding damage to my flat located at 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country. The loss occurred on the afternoon of Wednesday, August 26, 2026, during a violent localized summer thunderstorm characterized by frequent cloud-to-ground lightning and heavy rainfall. The air temperature was approximately 28 degrees Celsius when a powerful lightning strike induced a severe electrical overvoltage surge into the building’s power grid. This surge penetrated my flat’s electrical system, initially impacting the connection point for my coffee machine, and subsequently traveling through the fixed wiring to destroy critical building infrastructure.
+Upon discovering the electrical failure and visible damage, I immediately took mitigating action by disconnecting all affected equipment from the power supply to prevent further hazards. I also promptly arranged for a professional assessment of the damage. An independent certified building electrician inspected the fixed electrical installation and issued a technical assessment confirming the extent of the surge damage. The main electrical distribution board located in the hallway utility closet was found to be completely destroyed, exhibiting severe arcing marks and warping, with multiple circuit breakers fused together and melted shut from the excessive current. In the kitchen, the double-gang ceramic wall socket fixed to the north wall was heavily burned and charred black, with its internal copper contacts vaporized and the plastic surround cracked. Furthermore, a section of the fixed internal copper wiring loop running behind the kitchen wall insulation was severed and partially melted at two distinct points due to extreme thermal expansion. Finally, the living room ceiling junction box was moderately damaged, displaying deep scorch marks and discoloration on the terminal screws where the overvoltage wave propagated backward through the lighting circuitry. These four components constitute the entirety of the damage caused by this single lightning overvoltage event.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

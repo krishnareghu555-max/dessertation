@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL HYDRO-METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI/SYN/2026/07/22-FLOOD-07
+Date of Issuance: 2026-07-22
+Reporting Authority: Senior Hydrological Operations Division
+SUBJECT LOCATION:
+27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Primary Monitoring Node: NHMI-WEATHER-SYN07-02 (Precipitation/Atmospheric)
+Riverine Monitoring Station: NHMI-GAUGE-SYN07-RIV-01 (Fluvial Discharge/Stage)
+EVENT CLASSIFICATION:
+Flash Flood Event / Riverine Overflow / Hydro-Meteorological Extreme
+METEOROLOGICAL SYNOPSIS:
+On the afternoon of 22 July 2026, a severe convective weather system developed over the KRP-85 administrative region. Between 12:15 and 14:45 local time, Station NHMI-WEATHER-SYN07-02 recorded extreme precipitation rates characteristic of intense localized thunderstorms typical for late summer convective cycles. Total accumulated precipitation at the primary monitoring node reached 88.4 millimeters over a continuous 150-minute period. Peak precipitation intensity exceeded 42.0 millimeters per hour between 13:10 and 13:40. Concurrent atmospheric measurements indicated a rapid barometric pressure drop to 992.4 hectopascals, confirming high convective instability. Wind gusts were recorded at 28.5 meters per second from a westerly direction (240°), contributing to rapid surface runoff generation across the upstream catchment area.
+HYDROLOGICAL RESPONSE AND RIVERINE DYNAMICS:
+The intense precipitation event triggered a rapid hydrological response in the adjacent river system monitored by NHMI-GAUGE-SYN07-RIV-01. At 12:00, the river stage was recorded at 2.15 meters, significantly below the established bankfull threshold of 3.80 meters. Following the onset of peak precipitation, the hydrograph exhibited a steep rising limb indicative of high surface runoff coefficients. By 14:15, the river stage had risen to 4.25 meters, exceeding the bankfull capacity by 0.45 meters. This stage exceedance resulted in the overtopping of natural embankments and engineered levees along the lower reach of the channel.
+Discharge measurements at the primary gauge indicated a peak flow rate of 485.6 cubic meters per second (m³/s), representing a 310% increase over baseline summer flow conditions. The rapid rise in water volume created significant backwater effects, impeding normal drainage channels and causing surface water to migrate laterally into adjacent low-lying topographical zones. The hydraulic gradient shifted abruptly, forcing floodwaters to inundate areas typically classified as dry land, including the specific coordinates of the subject location.
+INUNDATION CHARACTERISTICS AT SUBJECT LOCATION:
+Topographical mapping and field telemetry confirm that the subject location at 27 SYN-Street-27 lies within a designated floodplain zone with a base elevation of 142.3 meters above sea level. During the peak of the event, the advancing flood wave reached an estimated depth of 0.85 meters relative to the ground surface at the property boundary. Water velocity estimates based on hydraulic modeling and debris transport observations indicate flow speeds between 1.2 and 1.8 meters per second during the initial surge phase. These velocities are sufficient to generate significant hydrodynamic forces against structural elements and movable contents within ground-level premises.
+The mechanism of inundation was identified as direct surface-water overflow from the adjacent river channel, compounded by localized pluvial flooding due to overwhelmed municipal drainage infrastructure. Hydrological survey data confirms no evidence of internal plumbing failure or subsurface groundwater seepage as the primary vector; the dominant mechanism was external fluvial overflow following embankment breach.
+SEVERITY CLASSIFICATION AND OFFICIAL DETERMINATION:
+Based on the observed parameters, the NHMI classifies this event as a Level 3 Hydrological Emergency (Critical Flood Risk). The combination of extreme short-duration precipitation, rapid river stage rise, and subsequent embankment overtopping constitutes a classic flash-flood hydrological signature. The physical conditions at the time of the event directly support the occurrence of rapid surface-water inundation affecting ground-level structures within the defined catchment area.
+This report serves as the official technical record of the meteorological and hydrological conditions prevailing at the subject location on 22 July 2026. All data presented herein have been verified through calibrated instrumentation and standard hydrological modeling protocols.
+AUTHORIZED SIGNATURE:
+Dr. J. Kováčik
+Senior Hydrological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-City-07 Operations Center
+Contact: SYN-Phone+884 01 22 33 44

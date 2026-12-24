@@ -1,0 +1,18 @@
+Invoice No. F260001470
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Apple MacBook Pro 14-inch M3 (Electronic devices): Material €1,810.12, Labor €511.67, Disposal €112.96  ... €2,434.75
+  - Sony PlayStation 5 Console (Electronic devices): Replacement item value  ... €681.21
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Google Nest Wi-Fi Point (Electronic devices): Material €1,146.30, Labor €136.07, Disposal €148.02  ... €1,430.39
+  - Household contents (Household contents): Material €1,514.87, Labor €345.98, Disposal €100.24  ... €1,961.09
+
+Subtotal: €9,750.05
+VAT 20%: €1,950.01
+Total: €11,700.06

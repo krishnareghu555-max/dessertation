@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL & HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0718-SYN10-04
+DATE OF ISSUE: 2026-07-18
+REPORTING AUTHORITY: Department of Convective Storm Analysis, NHMI Central Office
+1. EVENT IDENTIFICATION
+Date of Occurrence: 2026-07-18
+Time Window: 14:45 – 17:30 Local Standard Time (LST)
+Geographic Coordinates: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+Primary Monitoring Station: SYN-CITY-10-MET-01 (Automated Surface Observing System)
+Secondary Radar Coverage: SYN-RADAR-NORTH-03
+2. METEOROLOGICAL OBSERVATIONS
+At approximately 15:10 LST, a mature mesoscale convective system developed over the SYN-City-10 metropolitan sector. The system exhibited classic midsummer supercell characteristics, including rapid updraft intensification and significant moisture advection from the southern quadrant.
+Precipitation Data:
+- Peak Intensity: 52.4 mm/hour recorded at 15:28 LST.
+- Cumulative Total (2-hour window): 78.6 mm.
+- Distribution: Highly localized, with >85% of total volume falling within a 1.5 km radius of the reporting coordinates.
+Wind Data:
+- Sustained Speed: 38 km/h (Southwest quadrant).
+- Peak Gust: 104 km/h recorded at 15:32 LST.
+- Wind Shear: Significant low-level shear detected, contributing to localized downdraft convergence.
+Atmospheric Pressure:
+- Pre-event Minimum: 996.2 hPa (indicative of intense convective uplift).
+- Post-storm Spike: Rapid rise to 1008.4 hPa associated with cold pool outflow.
+3. HYDROLOGICAL ASSESSMENT
+The extreme precipitation rate significantly exceeded the infiltration capacity of the local soil matrix and the design capacity of the perimeter surface drainage infrastructure. Hydrological modeling and field telemetry confirm rapid surface water accumulation.
+- Maximum Observed Depth: 42 cm within the immediate footprint of the detached outbuilding structure.
+- Flow Dynamics: Stagnant hydrostatic loading observed rather than high-velocity fluvial flow. Water ingress occurred via threshold breaches and foundation seepage due to sustained positive pressure differential.
+- Runoff Classification: Category 2 Localized Flash Flood (Surface Water).
+4. SEVERITY CLASSIFICATION
+Based on the recorded parameters, this event is classified under the NHMI Convective Hazard Scale as follows:
+- Meteorological Severity: Level 3 (Severe Thunderstorm with Heavy Rainfall)
+- Hydrological Impact: Localized Surface Flooding – Significant Structural Exposure
+- Risk Factor: High probability of hydrostatic compromise to low-lying structures and surface-level access points.
+5. TECHNICAL CONCLUSION
+The data confirms a singular, intense convective weather event characterized by extreme short-duration rainfall and strong gust fronts. The resulting hydrological conditions created substantial hydrostatic pressure against perimeter boundaries, directly correlating with observed surface water ingress into the specified outbuilding. No evidence of upstream riverine overflow or prolonged saturation events was detected; the mechanism is strictly attributed to localized atmospheric precipitation and subsequent surface accumulation.
+Authorized Signature:
+Dr. V. Kovařík
+Senior Hydrometeorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-City-10 Operations Center

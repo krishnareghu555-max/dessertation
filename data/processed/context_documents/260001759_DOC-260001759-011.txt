@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001759
+Assessor: SYN-Inspector-49255
+Address: 304 SYN-Street-49255, SYN-City-05, KRP-81 01, SYN-Country
+Property Address: 62 SYN-Street-62, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 54 049254
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Reinforced masonry party wall section (House): Repair: materials €3,401.73, labor €4,537.75, disposal €1,560.52  --> €9,500.00
+  * Solid-core wooden front entry door frame (House): Repair: materials €412.52, labor €740.59, disposal €246.89  --> €1,400.00
+  * Spruce ceiling joists supporting upper floor (House): Repair: materials €2,018.31, labor €6,602.19, disposal €2,879.50  --> €11,500.00
+  * Timber-framed garage roof truss assembly (Outbuilding): Replacement item value  --> €7,200.00
+  * Steel-clad single-car garage door unit (Outbuilding): Replacement item value  --> €550.00
+
+Assessed total: €30,150.00
+VAT 20%: €6,030.00
+Total assessed: €36,180.00

@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT DATE: 2025-12-28
+REPORT REFERENCE: NHMI-WE-2025-1228-80SYN
+CLASSIFICATION: PUBLIC TECHNICAL ASSESSMENT
+SUBJECT: SEVERE WINTER STORM, SNOW ACCUMULATION, AND STRUCTURAL LOAD ANALYSIS
+1. EVENT LOCATION AND MONITORING STATIONS
+Primary Event Coordinates: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Primary Monitoring Station: SYN-WS-10A (SYN-City-10 Central Synoptic Observatory)
+Secondary Reference Station: SYN-WS-10C (Elevated Ridge Network)
+Data Validation: Automated quality control protocols applied per ISO 9001:2015 meteorological standards. All sensors calibrated within 72 hours prior to event onset.
+2. SYNOPTIC OVERVIEW
+On 28 December 2025, the region was subjected to a high-intensity winter weather system driven by a deepening mid-latitude cyclone interacting with a dense polar air mass. Between 18:00 and 23:59 local time, atmospheric conditions transitioned into a severe winter storm phase. The thermodynamic profile indicated a saturated, sub-freezing column extending from the surface to approximately 3,500 meters altitude. This configuration facilitated rapid deposition of high-density snowfall accompanied by strong low-level jet stream activity. The event was characterized by prolonged precipitation duration, significant temperature depression, and elevated wind shear, creating optimal conditions for rapid snow accumulation and increased structural loading on exterior architectural elements.
+3. RECORDED METEOROLOGICAL PARAMETERS
+The following measurements were recorded at the primary monitoring station (SYN-WS-10A) and corroborated by localized sensor networks within a 5-kilometer radius of the event coordinates:
+- Surface Air Temperature: -9.4°C (minimum), -6.2°C (average during event window)
+- Atmospheric Pressure: 992.1 hPa (falling trend of -3.2 hPa over 6 hours)
+- Relative Humidity: 96%–100% (saturated boundary layer)
+- Precipitation Rate: 8.5 mm/hour (liquid water equivalent)
+- Total Accumulated Precipitation: 51.0 mm (liquid water equivalent) over 6 hours
+- Snow Depth Increase: 72 cm recorded on level, unobstructed surfaces
+- Wind Speed (Sustained): 24.3 m/s (Beaufort Scale Force 8)
+- Wind Gusts: 37.8 m/s (Beaufort Scale Force 10)
+- Wind Direction: Northwest (315°) with frequent directional shifts of ±40°
+4. CRYOSPHERIC AND SNOW LOAD ANALYSIS
+Field sampling of fresh snowfall conducted post-event at 05:30 local time indicated a mean snow density of 285 kg/m³. This density classification corresponds to wet, heavy snow typical of temperatures near the freezing threshold combined with high humidity. The rapid accumulation rate, combined with wind-driven drifting, resulted in asymmetric load distribution on vertical structures.
+Calculated Static Snow Load:
+Based on a recorded accumulation of 72 cm and a mean density of 285 kg/m³, the estimated uniform static snow load on horizontal surfaces reached approximately 205 kg/m². Wind-induced drifts against leeward-facing vertical structures, such as chimney stacks and roof penetrations, generated localized pressure differentials exceeding 450 Pa. These dynamic forces significantly increased the effective weight and shear stress on unheated exterior structural components.
+5. STRUCTURAL FORCE ASSESSMENT
+The recorded meteorological parameters indicate that the environment exerted extreme static and dynamic loads on exterior building envelopes. The combination of high-density snow accumulation, sub-zero temperatures causing material contraction, and strong gusting winds created conditions sufficient to exceed standard mechanical tolerances for unheated vertical structures. The detachment of chimney covers and similar exterior architectural elements is fully consistent with the calculated snow load and wind shear forces documented during this event. No hydrological anomalies, surface flooding, or groundwater rise were recorded; the event remained strictly atmospheric and cryospheric in nature.
+6. SEVERITY CLASSIFICATION
+Based on the National Winter Storm Severity Index (NWSSI), this event is classified as:
+Level 4 – Severe Winter Storm with Extreme Accumulation and High Wind Load
+This classification denotes conditions where structural damage to exterior architectural elements is highly probable due to excessive snow weight and wind-induced stress.
+7. OFFICIAL CERTIFICATION
+The National Hydrometeorological Institute certifies that the meteorological and hydrological conditions recorded on 28 December 2025 at the specified coordinates were consistent with a severe winter storm capable of generating the structural forces described herein. The documented snow depth, density, wind velocity, and temperature profile provide sufficient technical basis to confirm that the environmental forces were adequate to cause the reported structural failure of exterior chimney components through weight of snow or ice and associated wind loading.
+AUTHORIZED SIGNATORY:
+Dr. A. V. Kovalenko
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Report Generated: 2025-12-28 14:30 CET

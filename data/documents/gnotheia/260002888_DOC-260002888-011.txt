@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002888
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Entrance Hall Furnishings and Textiles (Household contents): Replacement item value  --> €2,038.58
+  * Entryway Clothing and Personal Effects (Household contents): Repair: materials €1,116.24, labor €385.81, disposal €190.46  --> €1,692.51
+  * Living Room Furnishings and Textiles (Household contents): Repair: materials €676.15, labor €112.44, disposal €61.41  --> €850.00
+  * Front Foyer Furnishings and Textiles (Household contents): Repair: materials €240.97, labor €90.48, disposal €7.61  --> €339.06
+
+Assessed total: €4,920.15
+VAT 20%: €984.03
+Total assessed: €5,904.18

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002090
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Dark brown leather 3-seater sofa (Household contents): Replacement item value  --> €3,277.94
+  * Heavy cotton blackout curtain set (Household contents): Replacement item value  --> €318.50
+  * LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  --> €1,880.51
+  * Dell XPS 15 9530 Laptop (Electronic devices): Repair: materials €1,622.82, labor €188.64, disposal €300.97  --> €2,112.43
+  * Post-fire debris clearance and disposal service (Debris removal expenses): Service: materials €55.81, labor €75.81, disposal €40.38  --> €172.00
+
+Assessed total: €7,761.38
+VAT 20%: €1,552.28
+Total assessed: €9,313.66

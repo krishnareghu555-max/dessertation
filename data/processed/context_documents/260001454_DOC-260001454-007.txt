@@ -1,0 +1,17 @@
+Invoice No. F260001454
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Navy blue velvet accent chair (Household contents): Replacement item value  ... €765.45
+  - Large hand-painted ceramic floor vase (Household contents): Replacement item value  ... €6,862.22
+  - Solid walnut rectangular dining table (Household contents): Replacement item value  ... €965.39
+  - Wool patterned area rug (Household contents): Replacement item value  ... €350.00
+  - Set of polished brass wall sconces (Household contents): Replacement item value  ... €1,837.63
+
+Subtotal: €10,780.69
+VAT 20%: €2,156.14
+Total: €12,936.83

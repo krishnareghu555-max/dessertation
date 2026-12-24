@@ -1,0 +1,20 @@
+SYN-Inspector-43969
+2026-07-28
+Location: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Property Status: Occupied residential dwelling. Active household.
+Date of Loss: 2026-07-20. Late afternoon.
+Weather: Severe localized thunderstorm. Heavy rain. Frequent cloud-to-ground lightning strikes. Summer season.
+Incident Summary:
+Power surge entered property electrical system via utility connection. Voltage spike. Immediate failure of connected electronics and appliances. Attempted power isolation ineffective.
+Cause of Loss:
+Network router and backup power supply destroyed by power surge after warranty.
+Damage Assessment:
+Hallway network cabinet. ASUS RT-AX88U Pro Wi-Fi 6 Router. Condition: Destroyed. Damage type: Surge-damaged. Device emitted smoke immediately upon impact. Ceased functioning. Internal inspection confirms charred circuit boards. Plastic casing exhibits melting deformation localized around power input port. Significant physical damage.
+Home office. Behind desk. Yamaha RX-V6A 7.2ch AV Receiver. Condition: Destroyed. Damage type: Short-circuited. Unit failed catastrophically. Surge overwhelmed protection circuits. LCD screen cracked. Battery pack swollen. Internal wiring harness fused together. Significant physical damage.
+Living room. Wall-mounted. Samsung QN90B 65-inch Neo QLED Television. Condition: Heavily damaged. Damage type: Fried. TV powered off abruptly. Completely unresponsive. Diagnostic inspection reveals blown main power supply module. Burn marks visible inside rear access panel. Significant physical damage.
+Master bedroom. Resting on floor stand. Miele Complete C3 Cat&Dog Vacuum. Condition: Destroyed. Damage type: Burnt. Computer failed to boot post-surge. Motherboard exhibits visible scorching. Graphics card scorching consistent with high-voltage spikes. System unrecoverable. Significant physical damage.
+Kitchen. Countertop. iQ700 HM874G00C Microwave Oven. Condition: Moderately damaged. Damage type: Electrical-failure. Digital control panel display permanently dark. Buttons unresponsive. Internal transformer damaged by back-feed current from outlet. Moderate physical damage.
+Additional Observations:
+Empty space noted in utility area where backup power supply was previously located. Unit absent. No trace of device remaining.
+Electrical distribution board inspected. External grid surge origin confirmed. Affected equipment disconnected. Professional assessment arranged. No secondary structural damage observed. Rooms otherwise intact.
+End of report.

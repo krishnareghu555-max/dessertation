@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002776
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Engineered Oak Hardwood Flooring (House): Repair: materials €2,601.32, labor €4,253.71, disposal €824.97  --> €7,680.00
+  * Type X Gypsum Drywall Panels (House): Replacement item value  --> €1,400.00
+  * Exterior Grade Door Threshold Sealant (House): Repair: materials €492.09, labor €753.65, disposal €154.26  --> €1,400.00
+  * Ceramic Floor Tile Grout Joints (House): Repair: materials €1,872.32, labor €2,981.60, disposal €1,381.11  --> €6,235.03
+  * Interior Latex Paint Finish (House): Repair: materials €1,371.47, labor €2,859.97, disposal €1,348.56  --> €5,580.00
+
+Assessed total: €22,295.03
+VAT 20%: €4,459.01
+Total assessed: €26,754.04

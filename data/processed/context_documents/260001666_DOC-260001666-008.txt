@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-66
+- Policy ID: PZ-PHI-000000067
+- Claim ID: 260001666
+- Date of loss: 2026-08-08
+- Date reported: 2026-08-22
+- Risk: Waterleakage
+- Cause of loss: Leaking from a washing machine caused water damage
+- Loss summary: Damage to Household contents, Waterleakage expenses, Cleaning and drying property expenses
+- Damage description: Leaking from a washing machine caused water damage
+- Contact address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+- Contact phone: SYN-Phone+884 69 000069
+- Contact IBAN: VLT00 0000 0000 0000 0000 70
+Damaged items
+- kitchen appliances and utensils (Household contents / Waterleakage): REPAIR  Estimated cost:
+Expense claims
+- Waterleakage expenses (Waterleakage expenses / Waterleakage): Estimated cost: €1851
+- Cleaning and drying property expenses (Cleaning and drying property expenses / Waterleakage): Estimated cost: €879
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area; Started drying out the affected area
+Claimant narrative
+I am submitting a claim under policy PZ-PHI-000000067 for a loss that occurred on August 8, 2026. Leaking from a washing machine caused water damage at my private residence at 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country. This incident damaged my household contents, specifically kitchen appliances and utensils, and incurred waterleakage and cleaning expenses. I confirm these items are owned by me, there has been no material increase in risk or change in property use, and I took immediate action to move unaffected belongings and begin drying. I am explicitly claiming compensation for the damaged Household contents in addition to the associated expenses, and I authorize inspection of the preserved items and property.
+- Large enameled cast-iron Dutch oven: Estimated cost: €181
+- Set of stainless steel mixing bowls: Estimated cost: €195
+- Carbon steel wok with wooden handle: Estimated cost: €195
+- Copper-bottomed saucepan: Estimated cost: €195
+- Granite mortar and pestle set: Estimated cost: €195

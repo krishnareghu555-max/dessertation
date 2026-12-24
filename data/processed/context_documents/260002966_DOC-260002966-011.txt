@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002966
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-01-09
+
+Damage assessment:
+  * Solid oak dining chair (Household contents): Replacement item value  --> €679.59
+  * Hand-woven wool area rug (Household contents): Repair: materials €246.17, labor €105.24, disposal €37.09  --> €388.50
+  * Ceramic decorative vase (Household contents): Replacement item value  --> €11,782.71
+  * Cast iron garden bench (Household contents): Repair: materials €1,052.09, labor €305.42, disposal €72.33  --> €1,429.84
+
+Assessed total: €14,280.64
+VAT 20%: €2,856.13
+Total assessed: €17,136.77

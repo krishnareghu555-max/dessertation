@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000666
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-07-10
+
+Damage assessment:
+  * Kitchen suspended plasterboard ceiling tile (House): Repair: materials €3,378.14, labor €5,418.01, disposal €703.85  --> €9,500.00
+  * Fixed PVC-insulated copper cable run (House): Replacement item value  --> €6,960.00
+  * Internal brickwork chimney breast wall (House): Repair: materials €3,532.42, labor €5,112.10, disposal €1,155.48  --> €9,800.00
+  * Kitchen timber stud partition wall (House): Repair: materials €2,862.80, labor €4,527.35, disposal €1,462.11  --> €8,852.26
+  * Galvanized steel chimney flashing plate (House): Repair: materials €3,005.86, labor €3,827.19, disposal €666.95  --> €7,500.00
+
+Assessed total: €42,612.26
+VAT 20%: €8,522.45
+Total assessed: €51,134.71

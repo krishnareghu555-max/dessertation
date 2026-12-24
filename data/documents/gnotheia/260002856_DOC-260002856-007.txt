@@ -1,0 +1,18 @@
+Invoice No. F260002856
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Hand-tufted wool area rug (Household contents): Material €232.39, Labor €85.89, Disposal €31.72  ... €350.00
+  - Solid oak dining table with carved legs (Household contents): Replacement item value  ... €2,822.46
+  - High-back velvet upholstered armchair (Household contents): Replacement item value  ... €1,900.35
+  - Embroidered cotton duvet cover set (Household contents): Material €478.50, Labor €181.52, Disposal €86.18  ... €746.20
+  - Woven rattan storage trunk (Household contents): Material €414.15, Labor €116.79, Disposal €54.24  ... €585.18
+  - Set of hand-painted ceramic dinner plates (Household contents): Material €97.45, Labor €31.22, Disposal €21.33  ... €150.00
+
+Subtotal: €6,554.19
+VAT 20%: €1,310.84
+Total: €7,865.03

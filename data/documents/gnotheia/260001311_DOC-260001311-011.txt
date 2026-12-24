@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001311
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Three-Seater Uplifted Fabric Sofa (Household contents): Repair: materials €2,507.72, labor €698.25, disposal €638.43  --> €3,844.40
+  * Solid Wood Dining Table with Chairs (Household contents): Repair: materials €648.08, labor €285.77, disposal €100.22  --> €1,034.07
+  * Woven Cotton Hallway Runner (Household contents): Replacement item value  --> €2,033.30
+  * Velvet Accent Armchair (Household contents): Repair: materials €1,499.75, labor €311.12, disposal €45.93  --> €1,856.80
+  * Open-Shelving Storage Cabinet (Household contents): Repair: materials €330.15, labor €122.61, disposal €62.11  --> €514.87
+
+Assessed total: €9,283.44
+VAT 20%: €1,856.69
+Total assessed: €11,140.13

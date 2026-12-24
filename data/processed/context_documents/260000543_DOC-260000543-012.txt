@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000543
+Assessor: SYN-Inspector-9144
+Address: 153 SYN-Street-9144, SYN-City-04, KRP-04 01, SYN-Country
+Property Address: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 43 009143
+Calculation Date: 2026-03-09
+
+Damage assessment:
+  * Extruded aluminum rain gutter run (House): Repair: materials €2,052.19, labor €4,228.64, disposal €1,479.17  --> €7,760.00
+  * Galvanized steel fascia mounting bracket set (House): Replacement item value  --> €7,500.00
+  * Treated softwood fascia board panel (House): Repair: materials €473.74, labor €768.25, disposal €213.01  --> €1,455.00
+  * Roof edge timber support batten (House): Repair: materials €2,474.05, labor €3,820.34, disposal €1,146.31  --> €7,440.70
+  * Cast iron external downpipe lower section (House): Repair: materials €2,180.59, labor €4,543.42, disposal €775.99  --> €7,500.00
+
+Assessed total: €31,655.70
+VAT 20%: €6,331.14
+Total assessed: €37,986.84

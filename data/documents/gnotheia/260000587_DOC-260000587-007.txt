@@ -1,0 +1,17 @@
+Invoice No. F260000587
+Supplier: SYN-Contractor-17162
+Address: 179 SYN-Street-17162, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 017161
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Household contents (Household contents): Material €1,004.00, Labor €167.57, Disposal €248.07  ... €1,419.64
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Sony PlayStation 5 Disc Edition (Electronic devices): Replacement item value  ... €656.21
+  - Apple MacBook Air M2 13-inch Laptop (Electronic devices): Replacement item value  ... €2,499.32
+  - LG OLED55C1 55-inch OLED TV (Electronic devices): Replacement item value  ... €1,684.64
+
+Subtotal: €9,532.45
+VAT 20%: €1,906.49
+Total: €11,438.94

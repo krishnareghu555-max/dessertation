@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000549
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Clay roof tiles on southern slope (House): Repair: materials €6,191.14, labor €11,782.46, disposal €1,626.40  --> €19,600.00
+  * Rendered exterior wall panel above ground floor (House): Repair: materials €446.91, labor €914.05, disposal €39.04  --> €1,400.00
+  * Aluminum guttering run along north gable (House): Replacement item value  --> €7,280.00
+  * Wooden casement window frames on second floor (House): Repair: materials €545.40, labor €990.43, disposal €364.17  --> €1,900.00
+  * External front door surround and transom (House): Repair: materials €548.66, labor €638.08, disposal €298.26  --> €1,485.00
+
+Assessed total: €31,665.00
+VAT 20%: €6,333.00
+Total assessed: €37,998.00

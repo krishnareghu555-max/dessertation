@@ -1,0 +1,17 @@
+Invoice No. F260002516
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - North-facing asbestos-cement roofing sheets (Eternit) (House): Material €2,448.20, Labor €4,956.15, Disposal €595.65  ... €8,000.00
+  - South-east clay roof ridge tiles (House): Material €3,980.90, Labor €5,945.84, Disposal €1,528.04  ... €11,454.78
+  - Dormer window glazing unit (House): Replacement item value  ... €2,000.00
+  - External rendered masonry wall panel (House): Material €387.84, Labor €927.71, Disposal €184.45  ... €1,500.00
+  - Cast iron rainwater gutter brackets (House): Replacement item value  ... €8,000.00
+
+Subtotal: €30,954.78
+VAT 20%: €6,190.96
+Total: €37,145.74

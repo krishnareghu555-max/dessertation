@@ -1,0 +1,17 @@
+Invoice No. F260000923
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  ... €3,272.64
+  - Apple MacBook Pro 14-inch (M3 Max) (Electronic devices): Material €2,040.38, Labor €313.40, Disposal €115.62  ... €2,469.40
+  - Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  ... €699.48
+  - ASUS ROG Strix B650-A Gaming Motherboard System (Desktop PC) (Electronic devices): Replacement item value  ... €1,942.63
+  - Denon AVR-X3800H AV Receiver (Electronic devices): Replacement item value  ... €1,822.16
+
+Subtotal: €10,206.31
+VAT 20%: €2,041.26
+Total: €12,247.57

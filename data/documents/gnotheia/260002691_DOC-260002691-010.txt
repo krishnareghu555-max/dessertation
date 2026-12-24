@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0724-KRP54-04
+STATION ID: SYN-WS-04-NE / RADAR: SYN-RAD-04
+DATE OF ISSUE: 2026-07-24
+SUBJECT: Severe Convective Storm and High-Energy Atmospheric Discharge Event
+LOCATION: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+EVENT WINDOW: 14:00 – 18:30 Local Time (2026-07-24)
+SEVERITY CLASSIFICATION: HIGH (Class 4 Convective Storm)
+TECHNICAL ASSESSMENT:
+On July 24, 2026, the National Hydrometeorological Institute monitoring network recorded the rapid development and intensification of a severe convective storm system over the KRP-54 administrative region. The primary automated weather station, SYN-WS-04-NE, positioned in close proximity to the subject coordinates, logged extreme meteorological parameters consistent with a mature, high-instability thunderstorm cell. Environmental analysis indicates a pre-storm Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg, creating highly favorable conditions for violent updrafts and severe weather generation. Thermodynamic profiling further reveals a steep mid-level lapse rate of 9.5°C per kilometer, supporting strong vertical cloud development and sustained convective activity.
+Between 15:15 and 16:45, the station recorded peak wind gusts reaching 98 km/h from the southwest quadrant, accompanied by a rapid barometric pressure drop of 4.2 hPa within a 20-minute window. Total precipitation accumulation for the event exceeded 52 millimeters, with a maximum intensity rate of 38 mm per hour observed at 15:52. Doppler radar reflectivity data (SYN-RAD-04) showed a distinct core of intense convection with maximum reflectivity values exceeding 65 dBZ, indicating heavy rain and large hail potential within the storm’s core. Hydrological models project significant surface runoff potential due to the rapid precipitation intensity, though antecedent soil saturation levels were assessed as moderate.
+Atmospheric electrical activity was continuously monitored via the national lightning detection grid. At approximately 16:12, a high-energy atmospheric discharge event (direct lightning strike) was triangulated within a 50-meter radius of the subject property coordinates. The strike registered a peak current intensity exceeding 120 kA, consistent with a significant cloud-to-ground discharge capable of generating substantial localized thermal energy and electromagnetic impact. The storm system exhibited a slow translational speed of 15 km/h, prolonging exposure to severe weather conditions for the affected sector.
+Post-event meteorological analysis confirms the presence of a localized microburst and intense electromagnetic pulse associated with the direct strike. The recorded parameters align with a high-severity convective event characterized by frequent lightning, extreme wind shear, and heavy precipitation. This report strictly certifies the occurrence of the described atmospheric phenomena and does not constitute an assessment of structural integrity, liability, or coverage applicability.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák
+Senior Meteorologist, NHMI Regional Office KRP-54
+Contact: +884 555 0102

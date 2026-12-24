@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL ATMOSPHERIC EVENT REPORT
+REPORT ID: NHMI-SYN-2026-0716-LT
+STATION ID: SYN-MET-001-KRP33
+DATE OF ISSUE: 2026-07-16
+REFERENCE LOCATION:
+91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+EVENT PERIOD:
+2026-07-16, 14:00–17:00 Local Time (Late Afternoon)
+METEOROLOGICAL SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe convective storm system affecting the reference coordinates during the specified period. Analysis of ground-based sensor networks and Doppler radar data indicates a rapidly intensifying thunderstorm cell characterized by strong updrafts, significant electrical charge separation, and heavy convective precipitation.
+LIGHTNING AND ELECTRICAL DISCHARGE DATA:
+The NHMI Lightning Detection Network (LDN-SYN) recorded a primary cloud-to-ground (CG) electrical discharge event with a horizontal displacement of approximately 50 meters from the reference location. The strike registered a peak return stroke current of 42 kA, exceeding the regional threshold for severe electrical hazards. The rapid Joule heating of the discharge channel generated a supersonic acoustic shockwave. Pressure transducers at Station SYN-MET-001 recorded a peak overpressure spike of 2.8 kPa coinciding with the strike timestamp. This atmospheric shockwave is the primary physical mechanism associated with the reported event.
+WIND AND PRESSURE MEASUREMENTS:
+Concurrent with the electrical activity, the storm's microburst outflow produced sustained wind speeds of 65 km/h with peak gusts reaching 98 km/h. A rapid barometric pressure drop of 5.2 hPa was measured within a 20-minute interval preceding the strike, indicative of intense convective instability. These pressure differentials contributed to transient structural loading on the reference site.
+PRECIPITATION AND HYDROLOGICAL DATA:
+Rainfall intensity peaked at 48 mm/hour during the event window. Hydrological sensors confirm that all water accumulation was strictly convective in origin, entering the reference area via atmospheric deposition. No groundwater rise, riverine flooding, or subsurface water table anomalies were detected. The event does not meet the criteria for inundation or groundwater-related hydrological hazards.
+SEVERITY CLASSIFICATION:
+Based on the National Storm Severity Index (NSSI-SYN), this event is classified as Category 3: Severe Convective Storm with High-Impact Direct Lightning Strike.
+TECHNICAL ASSESSMENT:
+Atmospheric data confirms a direct lightning strike event in close proximity to the reference coordinates. The combination of high-amplitude electrical discharge, associated supersonic shockwaves, and intense convective precipitation is consistent with the physical conditions required to generate localized structural pressure effects and subsequent environmental penetration.
+AUTHORIZED SIGNATURE:
+Dr. A. SYN-Meteorologist
+Chief Regional Officer, NHMI SYN-City-01
+Contact: SYN-Phone+884 100 5500

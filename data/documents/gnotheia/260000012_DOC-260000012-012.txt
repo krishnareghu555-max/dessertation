@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000012
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Clay pantile roofing units (House): Replacement item value  --> €6,880.00
+  * Bituminous waterproof underlay membrane (House): Repair: materials €1,527.38, labor €4,063.17, disposal €1,909.45  --> €7,500.00
+  * Gypsum plasterboard ceiling lining (House): Replacement item value  --> €9,500.00
+  * Timber ceiling joist framework (House): Repair: materials €3,064.63, labor €4,895.60, disposal €1,439.77  --> €9,400.00
+  * Interior partition wall drywall cladding (House): Repair: materials €3,085.25, labor €5,287.39, disposal €1,527.36  --> €9,900.00
+  * External timber fascia boards (House): Repair: materials €2,406.99, labor €3,976.19, disposal €1,216.82  --> €7,600.00
+
+Assessed total: €50,780.00
+VAT 20%: €10,156.00
+Total assessed: €60,936.00

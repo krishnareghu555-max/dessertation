@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001545
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * South-facing living room double-glazed window unit (House): Replacement item value  --> €1,820.00
+  * Rear kitchen sliding patio door glazed panel (House): Repair: materials €419.57, labor €896.94, disposal €83.49  --> €1,400.00
+  * Master bedroom secondary internal glazing unit (House): Replacement item value  --> €7,500.00
+  * Front hallway side-light fixed glass panel (House): Replacement item value  --> €1,380.00
+  * East elevation conservatory roof lantern glazing assembly (House): Repair: materials €5,495.64, labor €10,163.44, disposal €3,740.92  --> €19,400.00
+
+Assessed total: €31,500.00
+VAT 20%: €6,300.00
+Total assessed: €37,800.00

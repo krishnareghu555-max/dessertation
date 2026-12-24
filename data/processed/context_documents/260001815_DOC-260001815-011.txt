@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001815
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-01-09
+
+Damage assessment:
+  * White uPVC Fascia Board (North Elevation) (House): Replacement item value  --> €7,440.00
+  * Silver Aluminum Soffit Panel (East Elevation) (House): Repair: materials €307.66, labor €942.96, disposal €189.38  --> €1,440.00
+  * Plastic Rainwater Gutter Section (West Elevation) (House): Repair: materials €2,015.50, labor €4,419.50, disposal €1,245.00  --> €7,680.00
+  * Timber Bargeboard Fragment (South Gable) (House): Repair: materials €1,377.78, labor €2,052.22, disposal €869.48  --> €4,299.48
+
+Assessed total: €20,859.48
+VAT 20%: €4,171.90
+Total assessed: €25,031.38

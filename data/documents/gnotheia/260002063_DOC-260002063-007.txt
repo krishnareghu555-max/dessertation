@@ -1,0 +1,17 @@
+Invoice No. F260002063
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - High-back velvet armchair (Household contents): Replacement item value  ... €1,841.79
+  - Hand-woven wool area rug (Household contents): Material €222.85, Labor €89.26, Disposal €37.89  ... €350.00
+  - Solid oak display cabinet (Household contents): Replacement item value  ... €1,881.10
+  - Heavy linen drapes (Household contents): Material €322.29, Labor €103.54, Disposal €42.11  ... €467.94
+  - Cotton kitchen towel set (Household contents): Material €159.76, Labor €32.44, Disposal €34.49  ... €226.69
+
+Subtotal: €4,767.52
+VAT 20%: €953.50
+Total: €5,721.02

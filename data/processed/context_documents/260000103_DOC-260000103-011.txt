@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000103
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Sony Bravia KD-65X90K 65-inch 4K Smart LED TV (Electronic devices): Replacement item value  --> €969.08
+  * Apple MacBook Pro 14-inch M3 Pro Laptop (Electronic devices): Repair: materials €2,224.90, labor €307.56, disposal €13.95  --> €2,546.41
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Replacement item value  --> €503.98
+  * PlayStation 5 Slim CUH-2000 Series Console (Electronic devices): Replacement item value  --> €594.47
+  * Nespresso Vertuo Next Coffee Machine charging module (Electronic devices): Repair: materials €524.22, labor €156.23, disposal €41.53  --> €721.98
+  * Canon EOS R50 Mirrorless Camera control electronics (Electronic devices): Replacement item value  --> €2,019.09
+
+Assessed total: €9,109.87
+VAT 20%: €1,821.97
+Total assessed: €10,931.84

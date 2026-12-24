@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0102-SYN08-WX
+Date of Issue: 2026-01-02
+Reporting Period: 04:00 to 14:00 UTC
+Location: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Primary Monitoring Station: SYN-MET-08-A (Synoptic Reference)
+EVENT CLASSIFICATION: Severe Blizzard with Critical Wet Snow Accumulation (Code: BLZ-EXT-01)
+METEOROLOGICAL SUMMARY:
+Between 04:00 and 14:00 UTC on 2026-01-02, the monitoring sector recorded a high-intensity winter storm system characterized by sustained heavy precipitation, strong convective wind patterns, and sub-zero ambient temperatures. Atmospheric conditions facilitated rapid accumulation of high-density snowpack on horizontal surfaces, creating critical static load conditions on residential infrastructure. The event profile indicates a severe hazard level with significant potential for structural degradation and asset loss due to extreme surface loading.
+MEASUREMENT DATA (STATION SYN-MET-08-A):
+- Air Temperature: -3.5 degrees Celsius to -1.8 degrees Celsius (Stable freezing profile)
+- Wind Speed: Sustained 48 km/h; Peak Gusts 82 km/h (North-Northwest vector)
+- Liquid Equivalent Precipitation: 44 mm over 10-hour period
+- Snow Depth Accumulation: 92 cm (Maximum recorded)
+- Snow Density: 395 kg/m3 (Indicative of heavy, cohesive wet snow)
+- Visibility: Reduced to less than 150 meters during peak intensity (Blizzard criteria met)
+- Relative Humidity: 94 percent to 98 percent
+HYDROLOGICAL AND SNOW LOAD ASSESSMENT:
+The recorded liquid-equivalent precipitation combined with elevated snow density resulted in an estimated surface snow load exceeding 1,350 kg/m2 on unheated structures. The near-freezing temperature range maintained snow in a saturated, adhesive state, preventing natural shedding and increasing the likelihood of sudden gravitational release or structural overload. Wind-driven drifts were observed near roof eaves and gutter systems, exacerbating localized weight distribution. No subsurface water table anomalies or groundwater rise events were recorded; hydrological stress was strictly atmospheric in origin.
+SEVERITY CLASSIFICATION:
+Level 5 (Extreme Hazard) — Conditions exceed standard design thresholds for residential snow retention.
+TECHNICAL CONCLUSION:
+The documented meteorological parameters confirm an extreme weather event characterized by excessive wet snow accumulation and high-velocity winds. These conditions directly correlate with critical structural loading and subsequent snow and ice mass displacement from elevated surfaces. The event profile supports the physical mechanism of roof-load failure and eave-gutter overflow leading to interior water intrusion.
+Authorized Signature:
+Dr. A. V. Kolar, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

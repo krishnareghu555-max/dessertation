@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000529
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Red Clay Pantile Roofing Sheets (House): Replacement item value  --> €7,500.00
+  * Painted Softwood Fascia Board (House): Replacement item value  --> €7,500.00
+  * Silver Anodized Aluminum Soffit Panel (House): Repair: materials €352.95, labor €747.83, disposal €219.22  --> €1,320.00
+  * Mineral Wool Loft Insulation Batts (House): Repair: materials €1,033.52, labor €1,607.94, disposal €333.54  --> €2,975.00
+
+Assessed total: €19,295.00
+VAT 20%: €3,859.00
+Total assessed: €23,154.00

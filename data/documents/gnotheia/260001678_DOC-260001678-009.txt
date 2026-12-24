@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-78
+- Claim ID: 260001678
+- Date of loss: 2026-07-20
+- Date reported: 2026-07-21
+- Risk: Overvoltage
+- Cause of loss: Network router and backup power supply destroyed by power surge after warranty
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Network router and backup power supply destroyed by power surge after warranty
+- Contact address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+- Contact phone: SYN-Phone+884 81 000081
+- Contact IBAN: VLT00 0000 0000 0000 0000 82
+Damaged items
+- ASUS RT-AX88U Pro Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Samsung QN90B 65-inch Neo QLED Television (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2900
+- Miele Complete C3 Cat&Dog Vacuum (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €800
+- iQ700 HM874G00C Microwave Oven (Household contents / Overvoltage): REPAIR  Estimated cost: €1400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Incident Narrative
+My name is SYN-Given-26 SYN-Family-78. I am submitting this claim regarding a loss that occurred at my residence on Monday, July 20, 2026. Late in the afternoon, while the property was occupied, a severe summer thunderstorm struck the region, bringing heavy rain and frequent cloud-to-ground lightning strikes. A sudden power surge entered the property's electrical system through the utility connection. The primary cause of loss was the destruction of my network router and backup power supply by this power surge, which occurred after the warranty period had expired.
+Damaged Items Description
+The overvoltage event caused immediate and catastrophic damage to several electronic devices and household contents throughout the home. In the hallway network cabinet, my ASUS RT-AX88U Pro Wi-Fi 6 Router was destroyed; it emitted smoke immediately, and the plastic casing melted around the power input port with charred internal circuit boards. In the home office, situated behind the desk, my Yamaha RX-V6A 7.2ch AV Receiver short-circuited as the surge overwhelmed its protection circuits, resulting in a cracked LCD screen, a swollen battery pack, and fused internal wiring. In the living room, my wall-mounted Samsung QN90B 65-inch Neo QLED Television powered off abruptly and became unresponsive due to a blown power supply module and burn marks inside the rear panel. Additionally, my Miele Complete C3 Cat&Dog Vacuum, resting on a floor stand in the master bedroom, was burnt and destroyed with visible scorching on the motherboard. Finally, in the kitchen, my iQ700 HM874G00C Microwave Oven on the countertop suffered electrical failure, leaving the digital control panel permanently dark.
+Mitigation and Contact Details
+Upon realizing the extent of the damage, I immediately disconnected the affected equipment from the power supply to prevent further harm. I have since arranged for a professional assessment by a certified residential electrician who inspected the distribution board and confirmed the external grid surge origin. I can be reached at 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country, or by phone at SYN-Phone+884 81 000081. For any reimbursement, please utilize my IBAN: VLT00 0000 0000 0000 0000 82.
+Declarations
+I confirm the following regarding this claim: The damaged household contents are owned by the policyholder or permanent household members. The insured location is used primarily for private residential purposes. There have been no material increases in risk, no change of property use, and no long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I allow inspection of the property and have preserved the damaged items and provided photo documentation.

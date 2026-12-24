@@ -1,0 +1,18 @@
+Invoice No. F260002170
+Supplier: SYN-Contractor-63503
+Address: 566 SYN-Street-63503, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 063502
+Issue Date: 2026-08-11
+Due Date: 2026-08-25
+
+Items:
+  - Grey Linen Blend Three-Seater Sofa (Household contents): Material €2,422.95, Labor €724.38, Disposal €560.07  ... €3,707.40
+  - Solid Oak Rectangular Dining Table (Household contents): Replacement item value  ... €2,926.71
+  - White Percale Cotton Duvet Set (Household contents): Replacement item value  ... €472.41
+  - Dark Navy Blue Wool Area Rug (Household contents): Material €269.75, Labor €58.59, Disposal €21.66  ... €350.00
+  - Black Leather Weekend Travel Bag (Household contents): Material €1,378.95, Labor €234.86, Disposal €288.33  ... €1,902.14
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €514.08, Labor €1,054.21, Disposal €152.01  ... €1,720.30
+
+Subtotal: €11,078.96
+VAT 20%: €2,215.79
+Total: €13,294.75

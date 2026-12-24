@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001345
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Clay hip-and-ridge tiling assembly (House): Replacement item value  --> €7,500.00
+  * Solid brick chimney stack (House): Repair: materials €2,118.65, labor €3,575.11, disposal €1,986.24  --> €7,680.00
+  * Incoming over service drop cable (House): Replacement item value  --> €7,360.00
+  * Fixed main consumer unit enclosure (House): Replacement item value  --> €1,290.00
+  * uPVC double-glazed sash window frame (House): Repair: materials €402.21, labor €1,010.62, disposal €487.17  --> €1,900.00
+
+Assessed total: €25,730.00
+VAT 20%: €5,146.00
+Total assessed: €30,876.00

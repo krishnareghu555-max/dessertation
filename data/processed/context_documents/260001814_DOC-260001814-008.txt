@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-09-01
+Reference ID: NHMI-2026-0901-SYN07-MET
+Subject: Hydrometeorological Conditions Assessment for SYN-City-07 Sector
+LOCATION AND EVENT PARAMETERS
+Monitored Area: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Event Window: 2026-09-01, 12:00 to 18:00 Local Standard Time
+Primary Phenomenon: Severe Autumn Convective Precipitation with High-Velocity Wind Gusts
+MEASUREMENT DATA AND METHODOLOGY
+Data acquired via ground-based rain gauge network (SYN-STN-07A, SYN-STN-07B) and corroborated by Doppler radar reflectivity scans from the regional weather surveillance center.
+Precipitation Accumulation: Total liquid equivalent measured at 42.5 mm over the defined event window. Intensity profiling indicates a sharp onset at 13:15, with peak intensity threshold exceeded, reaching 28.0 mm per hour at 14:32. Raindrop size distribution analysis confirms high kinetic energy characteristics typical of mature convective cells.
+Wind Dynamics: Sustained wind speeds averaged 18.5 m/s originating from the southwest quadrant. Maximum recorded gust velocity reached 34.2 m/s at 15:10, associated with the leading edge of the convective system.
+Atmospheric Pressure: Rapid barometric depression observed, falling from 1012 hPa to 1004 hPa within a two-hour period preceding peak precipitation, indicating strong vertical atmospheric instability.
+Humidity and Temperature: Relative humidity remained at saturation levels (>98%) throughout the active phase. Ambient air temperature stabilized at 16.5°C.
+SEVERITY CLASSIFICATION
+Pursuant to NHMI Technical Directive 2025-Rev1, the atmospheric conditions are formally classified as Category 3: Severe Convective Rainfall Event.
+The simultaneous occurrence of precipitation intensity exceeding 25 mm/hr and wind gusts surpassing 30 m/s constitutes a high-energy meteorological discharge.
+These parameters indicate significant kinetic energy transfer to the surface environment and elevated potential for rapid water accumulation.
+HYDROLOGICAL IMPACT ASSESSMENT
+Antecedent soil moisture indices for the SYN-City-07 region indicated near-saturation conditions prior to the event onset due to persistent cloud cover and light drizzle in the preceding 48 hours.
+The rapid precipitation rate, combined with saturated ground conditions and impervious surface coverage in the monitored sector, resulted in a critically reduced infiltration capacity.
+Consequently, immediate surface runoff generation, localized ponding, and elevated hydrostatic pressure potential against vertical structures were highly probable.
+Atmospheric forcing was the dominant driver of the observed hydrometeorological anomaly.
+DISCLAIMER
+This report provides a technical assessment of atmospheric and surface hydrological conditions only. It does not constitute structural analysis, liability determination, or causal verification of property damage. Data is provided strictly for environmental condition reference on the specified date.

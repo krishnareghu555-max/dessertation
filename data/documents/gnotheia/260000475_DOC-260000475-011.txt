@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000475
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * White Painted Gypsum Board Partition Wall (Living Room) (House): Repair: materials €1,846.37, labor €5,297.14, disposal €2,656.49  --> €9,800.00
+  * Light Oak Engineered Wood Flooring (Dining Area) (House): Replacement item value  --> €7,500.00
+  * White uPVC Composite Rear Entry Door (House): Repair: materials €261.62, labor €822.66, disposal €220.72  --> €1,305.00
+  * Internal Drywall Ceiling Panels (Ground Floor Corridor) (House): Repair: materials €551.36, labor €755.64, disposal €58.00  --> €1,365.00
+  * Ceramic Floor Tiling (Utility Room) (House): Repair: materials €2,792.77, labor €6,711.74, disposal €2,255.49  --> €11,760.00
+
+Assessed total: €31,730.00
+VAT 20%: €6,346.00
+Total assessed: €38,076.00

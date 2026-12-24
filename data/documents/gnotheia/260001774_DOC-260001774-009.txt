@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0815-SYN07-CONV
+DATE OF ISSUANCE: 2026-08-15
+REPORTING PERIOD: 2026-08-15, 12:00–17:00 LOCAL TIME
+1. EVENT OVERVIEW
+On 15 August 2026, a severe localized convective thunderstorm system developed over the administrative district of SYN-City-07. The storm cell exhibited rapid vertical development and intense microphysical processes, producing high-velocity wind gusts, heavy precipitation, and significant hailfall. The primary impact zone was centered on the geographic coordinates corresponding to 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country. This document provides the official technical assessment of the atmospheric and hydrological conditions recorded during the event window.
+2. METEOROLOGICAL OBSERVATIONS
+Data were acquired through the primary automated surface observing station (STN-ID: SYN-07-MET-01), located 1.4 km from the referenced location, and corroborated by dual-polarization radar scans (RAD-SYN07-CORE).
+- Peak Wind Gust: 124 km/h (northeastern quadrant) recorded at 14:18 local time.
+- Sustained Wind Speed: 72–85 km/h during the convective core passage.
+- Precipitation Accumulation: 47.6 mm measured within a 55-minute interval.
+- Hailfall Characteristics: Maximum hailstone diameter measured at 52 mm (±2 mm). Radar-derived hail intensity index reached H4 (Severe).
+- Atmospheric Pressure: Rapid barometric depression from 1005.1 hPa to 990.3 hPa between 13:25 and 14:10.
+- Thermodynamic Parameters: Convective Available Potential Energy (CAPE) peaked at 2,150 J/kg prior to initiation. Ambient temperature dropped from 30.2 °C to 22.8 °C post-storm.
+3. SEVERITY CLASSIFICATION
+In accordance with the NHMI Convective Storm Severity Scale (CSSS), the event parameters are classified as follows:
+- Storm Intensity: Category 3 (Severe Thunderstorm)
+- Hail Hazard Level: H4 (Large Hail – Confirmed Structural Impact Potential)
+- Wind Hazard Level: W3 (Damaging Gusts)
+- Precipitation Intensity: PI-3 (Heavy Convective Rainfall)
+4. HYDROLOGICAL ASSESSMENT
+The precipitation event was strictly convective in origin, driven by localized atmospheric instability. High-intensity rainfall generated temporary surface runoff exceeding local drainage capacity. Continuous monitoring of the regional aquifer network (HYDRO-NET-SYN07) and piezometric wells recorded no anomalous elevation in the groundwater table. There is no hydrological evidence of subsurface saturation, backflow, or groundwater inundation affecting the referenced location. The event is classified exclusively as atmospheric convective precipitation with associated hail impact, distinct from pluvial flooding or groundwater rise.
+5. CONCLUSION
+The meteorological and hydrological data confirm that a severe hail-producing thunderstorm impacted the vicinity of 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country on 15 August 2026. The recorded hailstone diameter of 52 mm and peak wind gusts of 124 km/h provide the necessary physical parameters to account for structural impact damage to exposed building elements. The event is classified as a severe convective storm with no groundwater or flood inundation component.
+AUTHORIZED BY:
+Dr. M. R. Novák
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

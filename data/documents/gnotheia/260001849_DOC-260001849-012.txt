@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001849
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Galvanized steel guttering section (front elevation) (House): Replacement item value  --> €7,500.00
+  * External rendered masonry surface (facade) (House): Repair: materials €2,513.48, labor €6,043.24, disposal €843.28  --> €9,400.00
+  * Hardwood fascia board strip (House): Repair: materials €2,533.11, labor €4,725.14, disposal €261.75  --> €7,520.00
+  * Aluminum casement window frame assembly (living room) (House): Repair: materials €594.00, labor €884.43, disposal €301.57  --> €1,780.00
+  * Copper downpipe connection joint (House): Replacement item value  --> €7,500.00
+
+Assessed total: €33,700.00
+VAT 20%: €6,740.00
+Total assessed: €40,440.00

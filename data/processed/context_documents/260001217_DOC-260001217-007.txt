@@ -1,0 +1,17 @@
+Invoice No. F260001217
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Mid-century modern beige linen sofa (Household contents): Replacement item value  ... €3,646.98
+  - Solid oak floor-standing bookcase (Household contents): Material €1,015.73, Labor €299.73, Disposal €144.68  ... €1,460.14
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Antique mahogany writing desk (Household contents): Material €1,397.96, Labor €496.71, Disposal €193.39  ... €2,088.06
+  - Cotton canvas storage trunks (Household contents): Replacement item value  ... €567.74
+
+Subtotal: €8,112.92
+VAT 20%: €1,622.58
+Total: €9,735.50

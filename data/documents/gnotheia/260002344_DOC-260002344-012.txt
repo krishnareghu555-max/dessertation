@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002344
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Porcelain-tiled bathroom floor (Flat): Replacement item value  --> €7,200.00
+  * Gypsum-board internal partition wall (Flat): Repair: materials €1,970.73, labor €2,619.79, disposal €909.48  --> €5,500.00
+  * White uPVC double-glazed window unit (Flat): Replacement item value  --> €1,100.00
+  * Solid wood internal access door (Flat): Repair: materials €244.29, labor €393.25, disposal €112.46  --> €750.00
+  * High-pressure laminate kitchen worktop surface (Flat): Repair: materials €3,480.46, labor €8,092.08, disposal €2,527.46  --> €14,100.00
+  * Cast iron waste drainage pipe section (Flat): Replacement item value  --> €250.00
+
+Assessed total: €28,900.00
+VAT 20%: €5,780.00
+Total assessed: €34,680.00

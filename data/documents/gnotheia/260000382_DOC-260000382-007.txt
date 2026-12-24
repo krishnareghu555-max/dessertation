@@ -1,0 +1,18 @@
+Invoice No. F260000382
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Clay-bonded roof tiling assembly (northeast quadrant, approximately 12 square meters) (House): Replacement item value  ... €20,000.00
+  - Gypsum plasterboard ceiling lining (master bedroom, upper floor, approximately 18 square meters) (House): Material €3,497.87, Labor €6,595.67, Disposal €1,906.46  ... €12,000.00
+  - Softwood-framed casement window assemblies (three units, master bedroom and adjacent study, upper floor) (House): Material €554.63, Labor €1,144.80, Disposal €300.57  ... €2,000.00
+  - Brick chimney stack structure (rear elevation, approximately 4 meters above roofline) (House): Material €2,356.14, Labor €5,160.04, Disposal €483.82  ... €8,000.00
+  - PVC-insulated copper electrical cabling run (upper floor internal walls, approximately 45 linear meters) (House): Material €3,305.43, Labor €6,344.95, Disposal €2,349.62  ... €12,000.00
+  - Solid hardwood interior door frame (main bedroom entryway) (House): Material €418.02, Labor €759.44, Disposal €322.54  ... €1,500.00
+
+Subtotal: €55,500.00
+VAT 20%: €11,100.00
+Total: €66,600.00

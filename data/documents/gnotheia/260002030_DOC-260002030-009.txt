@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL TECHNICAL METEOROLOGICAL ASSESSMENT REPORT
+Report Reference: NHMI-2026-LT-SYN-003
+Date of Issue: 2026-07-29
+Reporting Authority: Department of Atmospheric Physics and Hydrology
+SUBJECT: METEOROLOGICAL CONDITIONS AND LIGHTNING ACTIVITY ANALYSIS
+1. GENERAL INFORMATION
+This official document constitutes a technical assessment of atmospheric conditions and hydrometeorological phenomena recorded by the National Hydrometeorological Institute (NHMI). The assessment pertains to a specific weather event occurring on the date of 2026-07-29. The analysis is restricted strictly to meteorological observations, atmospheric physics, and environmental data relevant to the reported location.
+Reporting Location: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Reference Station ID: SYN-003 (Primary Monitoring Node)
+Event Classification: Severe Convective Storm with High-Energy Electrical Discharge
+2. SYNOPTIC AND ATMOSPHERIC CONDITIONS
+On the date of 2026-07-29, the region was under the influence of a highly unstable air mass characterized by elevated Convective Available Potential Energy (CAPE). Synoptic analysis indicates the presence of a localized low-pressure trough moving across the sector, interacting with warm, moist surface layers. This interaction generated significant vertical wind shear and thermal instability, creating favorable conditions for the development of severe thunderstorms.
+During the late afternoon hours, the atmospheric profile exhibited a rapid decrease in barometric pressure. The lapse rate in the lower troposphere exceeded the moist adiabatic limit, resulting in intense convective updrafts. These conditions facilitated the rapid vertical development of cumulonimbus clouds, which are the primary generators of severe electrical storms and associated hazardous weather phenomena.
+3. LOCAL METEOROLOGICAL MEASUREMENTS
+Data collected from Reference Station SYN-003, situated in close proximity to the reporting coordinates, provides the following quantitative measurements for the event period:
+A. Wind Velocity and Gusts
+The storm system was accompanied by strong surface winds. Sustained wind speeds reached 38 km/h. Peak gusts were recorded at 64 km/h, exceeding the threshold for severe wind activity. The wind direction was variable, indicative of the chaotic nature of the convective cell.
+B. Precipitation Intensity
+Heavy rainfall was associated with the convective system. The station recorded a precipitation intensity of 42 mm/hour during the peak of the storm. The rapid accumulation of moisture contributed to high relative humidity levels, approaching saturation in the immediate vicinity of the reporting location.
+C. Temperature and Pressure
+Ambient temperature remained elevated prior to the storm onset, fueling the convective energy. During the event, a rapid temperature drop of 6 degrees Celsius was recorded, consistent with the downdrafts associated with severe thunderstorms.
+4. ELECTRICAL ACTIVITY AND LIGHTNING ANALYSIS
+The primary focus of this assessment is the electrical activity associated with the storm. The NHMI lightning detection network recorded a high density of cloud-to-ground (CG) lightning strikes in the sector surrounding the reporting location.
+A. Strike Density and Frequency
+Between the hours of 14:00 and 17:00 local time, the network logged a total of 145 cloud-to-ground strikes within a 5-kilometer radius of the reference coordinates. This frequency classifies the event as a severe electrical storm.
+B. Direct Discharge Confirmation
+Sensor data confirms a high-energy direct lightning strike at the specific geolocation of the reporting site. The strike occurred during the peak intensity of the storm. The discharge was categorized as a positive cloud-to-ground (+CG) flash, which typically carries significantly higher current amplitude and energy than negative flashes.
+The recorded peak current for this specific discharge was estimated at 120 kiloamperes. Such high-energy electrical discharges generate immense thermal energy upon impact with the ground or immediate surroundings. The thermodynamic potential of this discharge is sufficient to cause instantaneous ignition of combustible materials and generate extreme localized heat fluxes.
+5. TECHNICAL DETERMINATION
+Based on the comprehensive analysis of the meteorological data, the NHMI confirms that the location at 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country was subjected to a severe weather event on 2026-07-29. The event was characterized by:
+1. Severe convective instability and high CAPE values.
+2. Strong wind gusts exceeding 60 km/h.
+3. A confirmed high-energy direct lightning strike with peak current amplitudes capable of inducing extreme thermal events and secondary ignition sources.
+The atmospheric conditions and the specific electrical discharge recorded are consistent with the physical mechanisms required to cause damage through direct impact and thermal transfer to objects located within the immediate environment of the reporting site.
+This report is issued for technical record-keeping purposes regarding the meteorological conditions of the event.
+Signed,
+Department of Atmospheric Physics
+National Hydrometeorological Institute (NHMI)
+SYN-City-03, KRP-27 01, SYN-Country

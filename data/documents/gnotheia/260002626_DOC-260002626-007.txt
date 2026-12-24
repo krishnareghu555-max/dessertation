@@ -1,0 +1,16 @@
+Invoice No. F260002626
+Supplier: SYN-Contractor-53237
+Address: 290 SYN-Street-53237, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 053236
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Mid-century Modern Walnut Finish Lounge Chair (Household contents): Material €588.17, Labor €102.89, Disposal €40.61  ... €731.67
+  - Heavyweight Wool Blend Area Rug (Household contents): Replacement item value  ... €350.00
+  - Four-piece Dark Oak Side Table Collection (Household contents): Material €1,473.90, Labor €288.87, Disposal €392.75  ... €2,155.52
+  - Thermal-insulated Double-layer Window Curtain Panels (Household contents): Material €256.22, Labor €72.78, Disposal €21.00  ... €350.00
+
+Subtotal: €3,587.19
+VAT 20%: €717.44
+Total: €4,304.63

@@ -1,0 +1,16 @@
+Invoice No. F260001910
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Four 50-foot coils of 1/2-inch type L copper water supply tubing (House): Replacement item value  ... €500.00
+  - Stack of 400 terracotta clay ridge cap roof tiles (House): Replacement item value  ... €20,000.00
+  - Fifty 10-foot lengths of rigid l electrical conduit (House): Replacement item value  ... €8,000.00
+  - Twelve sets of pre-assembled steel window sashes (House): Replacement item value  ... €2,000.00
+
+Subtotal: €30,500.00
+VAT 20%: €6,100.00
+Total: €36,600.00

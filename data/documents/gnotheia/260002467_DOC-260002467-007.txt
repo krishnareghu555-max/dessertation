@@ -1,0 +1,17 @@
+Invoice No. F260002467
+Supplier: SYN-Contractor-98623
+Address: 721 SYN-Street-98623, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 22 098622
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Set of four solid oak dining chairs (Household contents): Replacement item value  ... €797.43
+  - Large rectangular walnut coffee table (Household contents): Replacement item value  ... €2,854.66
+  - Heavy weave wool area rug (Household contents): Replacement item value  ... €350.00
+  - Pair of brass-finish wall sconces (Household contents): Replacement item value  ... €1,922.98
+  - Stack of folded cashmere throw blankets (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €6,275.07
+VAT 20%: €1,255.01
+Total: €7,530.08

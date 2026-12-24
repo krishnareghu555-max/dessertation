@@ -1,0 +1,19 @@
+Invoice No. F260000179
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - External load-bearing masonry wall section (House): Replacement item value  ... €10,000.00
+  - Interior gypsum board partition walls (House): Replacement item value  ... €10,000.00
+  - Timber floor joist assembly (House): Material €3,718.05, Labor €5,830.25, Disposal €2,451.70  ... €12,000.00
+  - Main building gas supply pipe (House): Replacement item value  ... €400.00
+  - Exterior double-glazed window unit (House): Replacement item value  ... €2,000.00
+  - Suspended ceiling grid system (House): Material €3,077.21, Labor €6,127.14, Disposal €795.65  ... €10,000.00
+  - Solid wood entrance door and frame (House): Material €385.79, Labor €807.32, Disposal €306.89  ... €1,500.00
+
+Subtotal: €45,900.00
+VAT 20%: €9,180.00
+Total: €55,080.00

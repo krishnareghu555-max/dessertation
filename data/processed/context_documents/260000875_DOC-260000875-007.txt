@@ -1,0 +1,17 @@
+Invoice No. F260000875
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Solid oak double-door wardrobe cabinet (Household contents): Replacement item value  ... €2,335.54
+  - Hand-woven wool blanket stack (Household contents): Replacement item value  ... €350.00
+  - Ceramic dinnerware service set (Household contents): Replacement item value  ... €590.08
+  - Pine wood upholstered armchair (Household contents): Replacement item value  ... €1,889.22
+  - Cotton patchwork quilt bundle (Household contents): Replacement item value  ... €464.80
+
+Subtotal: €5,629.64
+VAT 20%: €1,125.93
+Total: €6,755.57

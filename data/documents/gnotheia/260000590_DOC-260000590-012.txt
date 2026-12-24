@@ -1,0 +1,19 @@
+Invoice No. F260000590
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Solid mahogany dining table (Household contents): Replacement item value  ... €2,901.89
+  - Hand-knotted wool area rug (Household contents): Material €245.50, Labor €88.91, Disposal €15.59  ... €350.00
+  - Set of six upholstered linen dining chairs (Household contents): Replacement item value  ... €747.19
+  - Ceramic decorative vase collection (Household contents): Replacement item value  ... €14,278.22
+  - Personal leather-bound document archive box (Household contents): Material €108.68, Labor €22.39, Disposal €18.93  ... €150.00
+  - Wooden freestanding bookcase (Household contents): Material €960.96, Labor €355.43, Disposal €181.27  ... €1,497.66
+  - Debris removal expenses (Debris removal expenses): Service: Material €110.45, Labor €259.64, Disposal €129.91  ... €500.00
+
+Subtotal: €20,424.96
+VAT 20%: €4,084.99
+Total: €24,509.95

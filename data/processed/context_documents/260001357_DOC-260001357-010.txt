@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001357
+Assessor: SYN-Inspector-87127
+Address: 214 SYN-Street-87127, SYN-City-07, KRP-85 01, SYN-Country
+Property Address: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 26 087126
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * White ceramic close-coupled toilet fixture (House): Repair: materials €196.82, labor €644.78, disposal €258.40  --> €1,100.00
+  * Beige vinyl plank flooring (House): Replacement item value  --> €7,500.00
+  * Gypsum board wall paneling (House): Repair: materials €2,992.32, labor €4,856.29, disposal €1,051.39  --> €8,900.00
+  * Suspended plasterboard ceiling (House): Repair: materials €4,066.36, labor €5,063.97, disposal €369.67  --> €9,500.00
+  * Interior wall paint finish (House): Repair: materials €621.20, labor €1,746.02, disposal €570.98  --> €2,938.20
+  * PVC waste pipe joint connection (House): Repair: materials €94.70, labor €175.34, disposal €79.96  --> €350.00
+
+Assessed total: €30,288.20
+VAT 20%: €6,057.64
+Total assessed: €36,345.84

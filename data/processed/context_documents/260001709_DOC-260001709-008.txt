@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001709
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Solid Oak Engineered Wood Flooring (House): Repair: materials €2,048.25, labor €4,756.17, disposal €695.58  --> €7,500.00
+  * Internal Plasterboard Partition Wall (House): Replacement item value  --> €9,500.00
+  * Copper Cold Water Supply Pipe (House): Replacement item value  --> €445.00
+  * Wooden Skirting Boards (House): Repair: materials €85.10, labor €159.66, disposal €37.24  --> €282.00
+
+Assessed total: €17,727.00
+VAT 20%: €3,545.40
+Total assessed: €21,272.40

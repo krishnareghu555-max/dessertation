@@ -1,0 +1,17 @@
+Invoice No. F260001617
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Basement concrete foundation wall (House): Material €4,001.85, Labor €4,650.04, Disposal €1,348.11  ... €10,000.00
+  - Ground floor reinforced concrete slab (House): Replacement item value  ... €12,000.00
+  - Load-bearing masonry exterior walls (House): Material €3,222.54, Labor €4,890.00, Disposal €1,887.46  ... €10,000.00
+  - Internal structural timber framing (House): Material €1,955.01, Labor €4,320.84, Disposal €1,724.15  ... €8,000.00
+  - Interior partition drywall systems (House): Replacement item value  ... €8,000.00
+
+Subtotal: €48,000.00
+VAT 20%: €9,600.00
+Total: €57,600.00

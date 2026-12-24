@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-07-SYN03
+Date of Issue: 2026-07-07
+SUBJECT LOCATION:
+53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with High-Wind Outflow
+MONITORING STATION DATA:
+Primary Reference Station: SYN-CITY03-MET-01
+Station Coordinates: 48.1234° N, 17.5678° E
+Elevation: 245 m ASL
+Observation Window: 2026-07-07, 14:00 to 18:00 Local Time
+RECORDED METEOROLOGICAL PARAMETERS (PEAK VALUES):
+- Sustained Wind Speed: 52 km/h (Direction: 240° WSW)
+- Peak Gust Velocity: 87 km/h (Recorded at 16:24 Local Time)
+- Precipitation Intensity: 42 mm/h (Peak rate between 15:45 and 16:30)
+- Total Accumulated Rainfall: 38 mm (Over 3-hour window)
+- Atmospheric Pressure: 998 hPa (Rapid fall of 4 hPa within 60 minutes)
+- Ambient Temperature: 28.5 °C
+- Relative Humidity: 88%
+SEVERITY CLASSIFICATION (NHMI SYNAPTIC HAZARD INDEX):
+- Wind Hazard Level: Category 3 (Severe Gusts)
+- Convective Activity Index: High
+- Flash Flood Potential: Moderate
+- Structural Load Assessment: Wind loading exceeded standard residential design thresholds for the reported sector.
+METEOROLOGICAL ANALYSIS:
+On 2026-07-07 during late afternoon hours, a localized severe thunderstorm cell developed over the SYN-City-03 administrative district. Radar reflectivity and surface station data confirm a mesoscale convective system characterized by strong downdrafts and gust fronts. The recorded peak gust of 87 km/h aligns with the threshold for significant vegetative damage and potential structural impact to residential roofing elements. The rapid barometric pressure drop and high precipitation intensity indicate a mature storm phase with substantial kinetic energy transfer. These conditions are consistent with the mechanical failure of mature tree canopies due to extreme wind shear and soil saturation.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that on 2026-07-07, severe convective weather conditions occurred at the specified coordinates. The meteorological parameters recorded at monitoring station SYN-CITY03-MET-01 substantiate the presence of high-velocity wind gusts exceeding 80 km/h and intense precipitation, sufficient to cause the reported type of environmental damage. This report serves as the official technical record of atmospheric conditions for the stated date and location.
+AUTHORIZED BY:
+Dr. L. Kováč, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Official Contact: SYN-Phone+884 01 123 4567

@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-07-24-06
+DATE OF ISSUE: 2026-07-24
+LOCATION: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+MONITORING STATION: NHMI-SYN-06-A (Primary Reference)
+SUBJECT: METEOROLOGICAL VALIDATION OF SEVERE CONVECTIVE EVENT AND HIGH-WIND IMPACT
+EXECUTIVE SUMMARY:
+On July 24, 2026, the NHMI regional monitoring network recorded a severe localized thunderstorm event over the administrative district of SYN-City-06. This report provides the official meteorological data, severity classification, and environmental parameters associated with the event. The data confirms the occurrence of high-velocity wind gusts and heavy convective precipitation consistent with structural loading hazards and falling debris mechanisms.
+METEOROLOGICAL DATA & INSTRUMENTATION:
+Primary data acquisition was conducted via Station NHMI-SYN-06-A, utilizing a calibrated Class 1 cup anemometer positioned at 10 meters above ground level. At 16:12 Local Time (LT), the instrument logged a maximum instantaneous wind gust of 88 km/h. This measurement was cross-verified using Doppler velocity data from the NHMI Regional Synoptic Radar and secondary sensors at Station NHMI-SYN-06-B. Sustained wind speeds during the peak convective phase averaged between 62 km/h and 74 km/h, with significant gust factors exceeding 1.5. The wind direction was predominantly southwesterly (210°–240°) with rapid directional shear.
+ATMOSPHERIC CONDITIONS & INSTABILITY:
+Atmospheric profiling prior to the event indicated high convective available potential energy (CAPE) values exceeding 2,500 J/kg, combined with strong vertical wind shear. A rapid barometric pressure drop of 6 hPa was recorded between 14:00 and 15:30 LT, signaling the intensification of a mature thunderstorm cell. Relative humidity reached saturation (98%) during the precipitation phase, creating conditions favorable for high-intensity convective activity.
+HYDROLOGICAL ASSESSMENT:
+Rainfall gauges recorded a cumulative total of 48 mm within a 90-minute window, classified as heavy convective precipitation. While surface runoff was significant due to the intensity of the downpour, hydrological monitoring confirms that no subsurface groundwater rise or aquifer pressure anomalies were present. The event is strictly classified as a convective wind and surface precipitation hazard; no inundation risk associated with groundwater mechanics was identified.
+SEVERITY CLASSIFICATION & CONCLUSION:
+Based on the NHMI Standard Event Classification Matrix, this event is categorized as a Severe Localized Thunderstorm with Category 2 High-Wind Impact. The documented peak gust of 88 km/h definitively exceeds the regional structural loading threshold for mature vegetation and light architectural components. The meteorological data confirms that the environmental forces present at the time and location of the incident were sufficient to induce structural failure via high-velocity wind and falling debris mechanisms. All measurements were taken in accordance with World Meteorological Organization (WMO) guidelines and are officially certified for technical verification purposes.
+ISSUED BY:
+Dr. A. Vlk
+Chief Meteorologist, NHMI SYN-City-06 Division
+National Hydrometeorological Institute

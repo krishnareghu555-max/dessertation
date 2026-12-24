@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001530
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Reinforced concrete basement floor slab (House): Repair: materials €3,194.86, labor €6,428.33, disposal €1,296.81  --> €10,920.00
+  * Load-bearing masonry foundation wall (House): Repair: materials €2,985.37, labor €5,015.66, disposal €1,498.97  --> €9,500.00
+  * Solid timber subfloor joist assembly (House): Repair: materials €2,943.85, labor €3,505.16, disposal €1,050.99  --> €7,500.00
+  * Plaster-coated interior partition wall (House): Repair: materials €2,255.54, labor €6,066.08, disposal €1,078.38  --> €9,400.00
+  * Timber-framed exterior ground-floor window reveal (House): Repair: materials €782.65, labor €903.08, disposal €214.27  --> €1,900.00
+
+Assessed total: €39,220.00
+VAT 20%: €7,844.00
+Total assessed: €47,064.00

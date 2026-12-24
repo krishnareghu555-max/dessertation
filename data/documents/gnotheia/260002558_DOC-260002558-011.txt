@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002558
+Assessor: SYN-Inspector-19556
+Address: 575 SYN-Street-19556, SYN-City-06, KRP-88 01, SYN-Country
+Property Address: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+Phone: SYN-Phone+884 55 019555
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Engineered oak flooring in living area (House): Repair: materials €2,120.07, labor €4,153.76, disposal €1,226.17  --> €7,500.00
+  * Interior plasterboard wall panel (House): Repair: materials €300.43, labor €858.93, disposal €240.64  --> €1,400.00
+  * Painted pine skirting board (House): Repair: materials €85.18, labor €167.20, disposal €41.62  --> €294.00
+  * Fixed wooden cabinetry carcass (House): Repair: materials €1,667.66, labor €4,018.13, disposal €1,814.21  --> €7,500.00
+  * Interior door frame assembly (House): Repair: materials €320.50, labor €750.80, disposal €413.70  --> €1,485.00
+  * PVC-insulated electrical conduit run (House): Repair: materials €1,900.59, labor €4,977.60, disposal €241.81  --> €7,120.00
+
+Assessed total: €25,299.00
+VAT 20%: €5,059.80
+Total assessed: €30,358.80

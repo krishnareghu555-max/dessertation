@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002293
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * Reinforced Masonry Basement Exterior Wall Section (House): Repair: materials €3,231.47, labor €4,052.11, disposal €2,216.42  --> €9,500.00
+  * Structural Concrete Basement Floor Slab (House): Repair: materials €2,958.51, labor €5,504.44, disposal €3,037.05  --> €11,500.00
+  * Steel-Framed Basement Egress Window Assembly (House): Replacement item value  --> €1,900.00
+  * Timber Ceiling Joist Supports (House): Repair: materials €2,273.11, labor €4,721.62, disposal €1,905.27  --> €8,900.00
+  * Embedded PVC Electrical Conduit System (House): Repair: materials €2,390.65, labor €3,794.67, disposal €1,494.68  --> €7,680.00
+
+Assessed total: €39,480.00
+VAT 20%: €7,896.00
+Total assessed: €47,376.00

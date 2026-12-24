@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000968
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Polycarbonate skylight ventilation hatch cover (House): Replacement item value  --> €2,400.00
+  * Galvanized steel hatch mounting frame (House): Repair: materials €2,412.64, labor €3,741.35, disposal €1,346.01  --> €7,500.00
+  * Plasterboard ceiling panel (master bedroom) (House): Repair: materials €364.40, labor €745.88, disposal €329.72  --> €1,440.00
+  * Softwood roof rafters adjacent to hatch (House): Repair: materials €5,469.64, labor €10,380.45, disposal €3,649.91  --> €19,500.00
+  * Asphalt-saturated felt roof membrane (House): Repair: materials €5,444.30, labor €9,612.35, disposal €3,343.35  --> €18,400.00
+
+Assessed total: €49,240.00
+VAT 20%: €9,848.00
+Total assessed: €59,088.00

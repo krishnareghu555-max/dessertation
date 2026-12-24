@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL ATMOSPHERIC CONDITIONS REPORT
+Report Reference: NHMI-2026-08-22-KRP24-004
+Date of Issue: 2026-08-22
+Event Date: 2026-08-22
+Reporting Station: SYN-MET-04-KRP24 (Primary Synoptic Node)
+Geographic Coordinates: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+SEVERITY CLASSIFICATION:
+Event Category: Severe Convective Storm System
+Intensity Level: IV (High-Impact Thunderstorm)
+Warning Status: Active Red Alert – Electrical Hazard & Wind Gusts
+METEOROLOGICAL DATA SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a localized, high-intensity convective storm system over the specified reporting zone on 2026-08-22. Observations were recorded continuously via the SYN-MET-04-KRP24 automated synoptic station and corroborated by regional radar telemetry.
+Atmospheric parameters during the peak intensity window (14:45 – 16:30 local time) exceeded standard seasonal thresholds for the KRP-24 region. The event was characterized by rapid barometric depression, intense convective precipitation, and elevated electrical activity within the troposphere.
+PRIMARY MEASUREMENTS:
+- Barometric Pressure: Minimum recorded pressure of 992.4 hPa at 15:12, indicating a strong low-pressure core associated with the convective cell.
+- Wind Velocity: Sustained winds of 38 km/h with peak gusts reaching 74 km/h at 15:28. Gust direction was predominantly south-westerly, consistent with frontal progression.
+- Precipitation Rate: Maximum instantaneous rainfall intensity of 42.5 mm/hour recorded between 15:10 and 15:45. Total accumulated precipitation for the event duration exceeded 38 mm.
+- Lightning Activity: The integrated lightning detection network registered 147 cloud-to-ground (CG) strikes within a 5-kilometer radius of the reporting coordinates. Peak strike density occurred at 15:22, with a recorded frequency of 12 strikes per minute. Multiple high-current return strokes were logged, indicative of significant potential difference discharge.
+- Temperature & Humidity: Ambient temperature dropped from 28.4°C to 21.1°C during the storm passage. Relative humidity peaked at 96% prior to the main precipitation phase.
+TEMPORAL ANALYSIS:
+The convective system developed rapidly during the late afternoon hours. Initial instability was noted at 13:30, with rapid vertical development of cumulonimbus clouds observed by 14:15. The mature stage of the storm, producing the most intense meteorological parameters, persisted until approximately 16:45. Dissipation of the primary cell occurred by 17:30.
+OFFICIAL DETERMINATION:
+Based on the aggregated synoptic data, the NHMI certifies that the atmospheric conditions at 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country on 2026-08-22 were consistent with a severe thunderstorm event featuring high-frequency electrical discharges and strong convective currents. The recorded meteorological parameters confirm the presence of environmental factors capable of inducing significant electromagnetic transients and localized structural stress.
+This report serves as the official technical record of atmospheric conditions for the specified date and location.
+Authorized Signature:
+Dr. V. Kovařík
+Chief Meteorologist, KRP-24 Regional Division
+National Hydrometeorological Institute (NHMI)

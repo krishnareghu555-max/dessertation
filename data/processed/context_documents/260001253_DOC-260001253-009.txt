@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0817-SYN06-LTN
+Date of Issuance: 2026-08-17
+Reporting Authority: Department of Atmospheric Physics & Severe Weather Monitoring
+EVENT IDENTIFICATION
+Date of Event: 2026-08-17
+Peak Intensity Window: 16:30 – 17:15 Local Time
+Primary Impact Coordinates: 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN06-LN01 (Automated Surface Observing System)
+Secondary Verification: NHMI-Lightning-Mapping-Array (LMA) Sector 06
+METEOROLOGICAL CONDITIONS & OBSERVATIONS
+At approximately 16:45 local time, a severe multicell thunderstorm complex passed directly over the reporting coordinates. Atmospheric instability parameters indicated extreme convective potential, with a Convective Available Potential Energy (CAPE) index recorded at 3,450 J/kg. Surface-based observations from Station NHMI-SYN06-LN01 documented the following peak conditions during the event window:
+- Ambient Air Temperature: 34.2°C (elevated pre-storm thermal load)
+- Relative Humidity: 88%
+- Atmospheric Pressure: 1002.4 hPa (rapid barometric fall rate of -4.2 hPa/15min)
+- Wind Speed: Sustained 45 km/h with peak gusts reaching 98 km/h from the Northwest quadrant
+- Precipitation Accumulation: 42.5 mm recorded within a 60-minute interval
+- Visibility: Reduced to <150 meters due to heavy precipitation intensity exceeding 25 mm/hour
+LIGHTNING & ELECTRICAL DISCHARGE ANALYSIS
+The NHMI Lightning Detection Network registered a high-frequency discharge cluster centered on the reporting coordinates between 16:40 and 16:50. A total of 47 cloud-to-ground (CG) and intra-cloud (IC) strikes were logged within a 1-kilometer radius. Crucially, the LMA triangulation data confirms a direct positive-polarity cloud-to-ground discharge terminating at ground level at coordinates matching the reported location. The strike was characterized by a peak current amplitude exceeding 120 kiloamperes, consistent with high-energy direct atmospheric impacts capable of initiating rapid surface combustion. No significant geomagnetic storm activity was recorded that would interfere with detection accuracy.
+HYDROLOGICAL IMPACT ASSESSMENT
+Intense precipitation rates temporarily exceeded local soil infiltration capacity, resulting in localized surface runoff and minor ponding within the immediate vicinity. No regional riverine flooding or groundwater table anomalies were detected by the hydrological monitoring network for this sector.
+SEVERITY CLASSIFICATION & CONCLUSION
+Based on the integrated analysis of thermodynamic profiles, wind shear data, and high-resolution lightning mapping, the National Hydrometeorological Institute classifies this event as a "Severe Convective Thunderstorm – Direct Atmospheric Discharge Impact" under National Hazard Code NH-2026-08-LTN. The meteorological record confirms that the environmental conditions at the specified coordinates and time were fully consistent with a direct lightning strike originating from the convective storm cell.
+Authorized Signature:
+Dr. E. V. Koval, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 06 112233
+Verification Code: NHMI-VER-2026-0817-06

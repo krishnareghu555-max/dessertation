@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001813
+Assessor: SYN-Inspector-60323
+Address: 383 SYN-Street-60323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Phone: SYN-Phone+884 22 060322
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Tempered Safety Glass Rooflight Pane (1200mm x 800mm) (House): Replacement item value  --> €7,500.00
+  * Powder-Coated Aluminum Rooflight Frame (House): Repair: materials €1,907.81, labor €4,466.06, disposal €1,146.13  --> €7,520.00
+  * Moisture-Resistant Gypsum Board Ceiling Panel (House): Repair: materials €555.64, labor €784.22, disposal €60.14  --> €1,400.00
+  * Softwood Structural Ceiling Joist (House): Repair: materials €3,332.28, labor €5,113.54, disposal €1,054.18  --> €9,500.00
+  * EPDM Rubber Weatherproof Seal Strip (House): Replacement item value  --> €7,360.00
+
+Assessed total: €33,280.00
+VAT 20%: €6,656.00
+Total assessed: €39,936.00

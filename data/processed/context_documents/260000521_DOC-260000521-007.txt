@@ -1,0 +1,18 @@
+Invoice No. F260000521
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-03-19
+Due Date: 2026-04-02
+
+Items:
+  - Primary timber roof rafter assembly (Outbuilding): Replacement item value  ... €8,000.00
+  - Exterior plywood wall sheathing panels (Outbuilding): Material €404.36, Labor €898.95, Disposal €196.69  ... €1,500.00
+  - Steel-reinforced entry door frame (Outbuilding): Material €210.23, Labor €255.10, Disposal €134.67  ... €600.00
+  - Double-glazed aluminum window unit (Outbuilding): Replacement item value  ... €800.00
+  - Hardwood floor joist framework (Outbuilding): Material €1,726.84, Labor €2,593.03, Disposal €680.13  ... €5,000.00
+  - Seamless aluminum gutter section (Outbuilding): Material €932.41, Labor €2,172.00, Disposal €895.59  ... €4,000.00
+
+Subtotal: €19,900.00
+VAT 20%: €3,980.00
+Total: €23,880.00

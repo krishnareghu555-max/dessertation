@@ -1,0 +1,17 @@
+Invoice No. F260002097
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Aluminum-framed roof access hatch assembly (House): Replacement item value  ... €20,000.00
+  - Polycarbonate safety glazing panel (House): Replacement item value  ... €1,500.00
+  - Moisture-resistant gypsum board ceiling sheet (House): Material €2,615.74, Labor €6,003.45, Disposal €1,380.81  ... €10,000.00
+  - Painted pine tongue-and-groove boarding (House): Material €3,018.78, Labor €4,425.59, Disposal €555.63  ... €8,000.00
+  - Bitumen roofing felt underlayment (House): Material €2,531.37, Labor €3,815.68, Disposal €1,652.95  ... €8,000.00
+
+Subtotal: €47,500.00
+VAT 20%: €9,500.00
+Total: €57,000.00

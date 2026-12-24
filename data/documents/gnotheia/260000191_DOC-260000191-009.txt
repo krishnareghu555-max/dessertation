@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Date: 2026-02-19
+Reference ID: NHMI/SYN/2026/0219/KRP54-001
+Observation Location: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+EVENT CLASSIFICATION: EXTREME SNOW ACCUMULATION AND ICE LOAD
+SEVERITY LEVEL: HIGH (CATEGORY IV)
+EVENT WINDOW: 48-HOUR CONTINUOUS ACCUMULATION (17 FEB 2026 – 19 FEB 2026)
+PRIMARY METEOROLOGICAL OBSERVATIONS:
+Monitoring Station: NHMI-SYN-04-KRP54 (Elevation: 215 m ASL)
+Localized microclimate assessment confirms conditions at the reported coordinates.
+Temperature Profile:
+Sustained sub-zero conditions recorded. Minimum: -14.2°C (18 FEB, 05:30 UTC). Maximum: -1.8°C (19 FEB, 13:00 UTC). Mean 48-hour temperature: -8.5°C. Rapid refreezing cycles generated dense ice crusts within the snowpack.
+Precipitation Data:
+Total liquid water equivalent (LWE): 68.4 mm.
+Peak intensity: 12.3 mm/hr (18 FEB, 22:00–23:00).
+Measured snow depth at 06:00 UTC on 19 FEB: 92 cm.
+Snow characteristics: Wet, compacted matrix with internal ice lens formation.
+Wind Conditions:
+Predominantly calm. Average speed: 3.2 m/s. Maximum gusts: 8.1 m/s. Low wind shear permitted uninterrupted vertical accumulation on horizontal and low-slope roof planes.
+HYDROLOGICAL AND LOAD ANALYSIS:
+Calculated static snow load on horizontal surfaces at peak accumulation (19 FEB, 06:00):
+Estimated load: 3.4 kN/m² (approximately 345 kg/m²).
+Bulk density: 380 kg/m³.
+This load magnitude exceeds standard regional design thresholds for lightweight perimeter drainage systems by a factor of 2.8.
+Hydrological Assessment: Surface runoff was negligible due to frozen ground and continuous freezing temperatures. Meltwater generation was confined to localized areas where solar radiation briefly exceeded freezing thresholds, followed by immediate refreezing. This cycle increased the effective mass of the accumulation through ice bonding.
+Load Distribution: Non-uniform distribution observed due to roof geometry. Perimeter zones and drainage channels experienced concentrated loading exceeding the average horizontal plane calculation. Thermal contraction and ice adhesion stresses were significant, creating high tensile forces on attached fixtures.
+OFFICIAL CONCLUSION:
+NHMI confirms that on 19 FEB 2026, the location experienced exceptional meteorological conditions characterized by heavy wet snowfall, prolonged freezing temperatures, and high-density ice accumulation. The calculated static and dynamic loads on roof perimeter structures were consistent with extreme environmental stress. Data validates the presence of sufficient mass and mechanical force to induce displacement or failure of un-reinforced exterior drainage components.

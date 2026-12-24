@@ -1,0 +1,17 @@
+Invoice No. F260002357
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Grey linen fabric sofa (Household contents): Material €2,808.59, Labor €844.61, Disposal €185.30  ... €3,838.50
+  - Dark brown wooden coffee table (Household contents): Material €1,496.89, Labor €626.43, Disposal €203.39  ... €2,326.71
+  - Cream colored wool area rug (Household contents): Replacement item value  ... €350.00
+  - Hardcover encyclopedia set (Household contents): Replacement item value  ... €135.95
+  - White cotton duvet cover (Household contents): Material €200.24, Labor €94.18, Disposal €15.95  ... €310.37
+
+Subtotal: €6,961.53
+VAT 20%: €1,392.31
+Total: €8,353.84

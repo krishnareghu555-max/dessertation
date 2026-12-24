@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001447
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Reinforced concrete load-bearing wall section (House): Repair: materials €2,163.64, labor €4,685.14, disposal €2,051.22  --> €8,900.00
+  * Perimeter foundation footing segment (House): Replacement item value  --> €7,500.00
+  * Timber sub-floor joist assembly (House): Repair: materials €3,943.97, labor €6,698.71, disposal €857.32  --> €11,500.00
+  * External brickwork chimney stack base (House): Repair: materials €2,857.74, labor €4,150.26, disposal €752.00  --> €7,760.00
+  * Steel-framed external door er (House): Repair: materials €444.89, labor €671.16, disposal €218.95  --> €1,335.00
+
+Assessed total: €36,995.00
+VAT 20%: €7,399.00
+Total assessed: €44,394.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260003000
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Ceramic tiled flooring in kitchen (House): Replacement item value  --> €19,500.00
+  * Plasterboard wall panels along exterior foundation in hallway (House): Replacement item value  --> €1,400.00
+  * PVC main soil stack penetration seal at basement level (House): Replacement item value  --> €7,920.00
+  * Solid wood parquet flooring in dining area (House): Repair: materials €2,728.93, labor €4,302.78, disposal €468.29  --> €7,500.00
+  * Built-in wooden vanity cabinet base unit in master bathroom (House): Replacement item value  --> €6,880.00
+
+Assessed total: €43,200.00
+VAT 20%: €8,640.00
+Total assessed: €51,840.00

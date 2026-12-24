@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001177
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Load-bearing red brick masonry wall section (House): Repair: materials €2,383.76, labor €5,304.38, disposal €1,011.86  --> €8,700.00
+  * White uPVC double-glazed window assembly (House): Replacement item value  --> €1,900.00
+  * External cement-based render coating (House): Repair: materials €2,233.44, labor €4,549.80, disposal €716.76  --> €7,500.00
+  * Timber internal plasterboard partition wall (House): Repair: materials €1,035.55, labor €3,209.02, disposal €1,008.30  --> €5,252.87
+  * Cast iron rainwater downpipe section (House): Repair: materials €2,401.71, labor €4,155.07, disposal €943.22  --> €7,500.00
+
+Assessed total: €30,852.87
+VAT 20%: €6,170.57
+Total assessed: €37,023.44

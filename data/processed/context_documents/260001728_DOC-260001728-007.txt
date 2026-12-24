@@ -1,0 +1,17 @@
+Invoice No. F260001728
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Navy blue upholstered armchair (Household contents): Material €1,434.13, Labor €210.30, Disposal €298.35  ... €1,942.78
+  - Large hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak wooden sideboard (Household contents): Material €989.99, Labor €311.79, Disposal €230.14  ... €1,531.92
+  - White linen floor-to-ceiling curtains (Household contents): Material €237.01, Labor €60.86, Disposal €52.13  ... €350.00
+  - Tan leather ottoman (Household contents): Replacement item value  ... €500.00
+
+Subtotal: €4,674.70
+VAT 20%: €934.94
+Total: €5,609.64

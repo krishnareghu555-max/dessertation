@@ -1,0 +1,17 @@
+Invoice No. F260001315
+Supplier: SYN-Contractor-66152
+Address: 218 SYN-Street-66152, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 51 066151
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Solid oak kitchen worktop section (Household contents): Material €527.31, Labor €109.51, Disposal €163.18  ... €800.00
+  - Hand-woven natural jute area rug (Household contents): Replacement item value  ... €350.00
+  - Set of four upholstered linen dining chairs (Household contents): Material €532.83, Labor €84.96, Disposal €142.12  ... €759.91
+  - Stackable white ceramic dinner plate collection (Household contents): Material €117.39, Labor €18.68, Disposal €13.93  ... €150.00
+  - Hardcover culinary reference books (Household contents): Material €103.72, Labor €22.15, Disposal €15.52  ... €141.39
+
+Subtotal: €2,201.30
+VAT 20%: €440.26
+Total: €2,641.56

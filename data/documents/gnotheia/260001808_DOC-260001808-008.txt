@@ -1,0 +1,28 @@
+Site Inspection Report
+Inspector: SYN-Inspector-87993
+Inspection Date: 2026-08-19
+Location: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Property Type: Single-family residential dwelling.
+Occupancy Status at Loss: Occupied. Residents present during late afternoon event.
+Weather Context: Severe summer thunderstorm. Heavy rainfall. Frequent close-range lightning strikes. Peak heat conditions. No winter weather indicators present.
+Incident Summary:
+Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics. Surge originated externally via utility distribution lines. Independent licensed electrician verified grid-side origin. Ruled out internal fault, gradual wear, or software corruption. No damage to permanently installed building fixtures.
+Damage Assessment:
+Living Room.
+Sony Bravia XR A95K 65-inch OLED Television. Positioned against north wall. Main power supply unit and control board completely fried. Voltage spike impact confirmed. Screen entirely black. Unresponsive to remote or manual input. Acrid odor of burnt electronics present in immediate vicinity. Condition: destroyed.
+PlayStation 5 Digital Edition Gaming Console. Housed in media cabinet. Motherboard experienced immediate thermal destruction. Capacitor blowout observed. Triggered by abrupt grid voltage fluctuation. Rear housing vent shows minor soot residue. Condition: destroyed.
+Yamaha RX-V6A 7.2ch AV Receiver. Located adjacent to television setup. Overvoltage damage evident on internal circuitry. Power indicator LED non-functional. Internal fuses blown. Condition: moderately damaged.
+Home Office.
+Apple MacBook Pro 16-inch Laptop (Model A2941). Situated on primary work desk. Logic board exhibits catastrophic burn marks. Component melting visible. Result of simultaneous power rail overload. Surge bypassed connected power strip. Desk surface shows minor scorching near power adapter port. Condition: heavily damaged.
+Master Bedroom.
+Samsung QN90C Neo QLED 75-inch Smart Television. Positioned opposite bed frame. Internal T-Con board and backlight drivers obliterated. Excessive current flow confirmed. Cracked rear housing observed. Drywall adjacent to unit shows minor thermal discoloration but structurally sound. Total operational failure. Condition: destroyed.
+Hallway.
+TP-Link Deco XE75 Wi-Fi 6E Mesh Router System. Distributed across hallway and study area. Both nodes exhibit scorched Ethernet ports. Internal circuitry failure. Entire network infrastructure inoperable following grid backfeed. Mounting brackets intact. Condition: moderately damaged.
+Additional Observations:
+Electrical service panel inspected. Main breaker intact. Branch circuit breakers for affected circuits tripped. No signs of arcing within panel enclosure. Bus bar clean. Grounding rod connection verified intact.
+Solar panel inverter unit located in exterior utility closet. Unit destroyed. Internal components fused. Corroded connection points visible. Consistent with high-voltage surge entry point.
+No water intrusion damage observed on interior walls or flooring. Damage isolated to electronic devices connected to affected circuits.
+Stolen or removed items absent. Empty spaces where units previously mounted noted. No forced entry points observed.
+Mitigation actions noted: Affected equipment disconnected from power immediately post-event. Professional assessment arranged.
+Conclusion:
+Physical evidence confirms external lightning-induced grid surge. Damage pattern consistent with overvoltage event. All listed items assessed per stated conditions. Significant damage to electronic inventory. Inspection complete.

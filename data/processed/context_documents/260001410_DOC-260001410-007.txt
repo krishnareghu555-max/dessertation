@@ -1,0 +1,17 @@
+Invoice No. F260001410
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-08-06
+Due Date: 2026-08-20
+
+Items:
+  - navy blue woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - burgundy velvet recliner chair (Household contents): Replacement item value  ... €1,884.03
+  - solid oak rectangular coffee table (Household contents): Material €1,281.10, Labor €521.67, Disposal €208.04  ... €2,010.81
+  - cream colored linen drapery panel set (Household contents): Material €1,431.46, Labor €410.31, Disposal €98.48  ... €1,940.25
+  - dark stained hardwood storage cabinet (Household contents): Material €316.65, Labor €133.85, Disposal €22.92  ... €473.42
+
+Subtotal: €6,658.51
+VAT 20%: €1,331.70
+Total: €7,990.21

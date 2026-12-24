@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002089
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Load-bearing plastered wall (Eastern face) (Flat): Repair: materials €1,731.16, labor €3,120.09, disposal €648.75  --> €5,500.00
+  * Front double-glazed window pane assembly (Flat): Replacement item value  --> €1,100.00
+  * Plastered ceiling surface (Central corridor) (Flat): Repair: materials €2,019.23, labor €3,226.04, disposal €514.73  --> €5,760.00
+  * Timber-framed interior door leaf (Primary bedroom) (Flat): Repair: materials €231.22, labor €353.00, disposal €165.78  --> €750.00
+  * Drywall partition section (Utility zone divider) (Flat): Repair: materials €432.37, labor €761.53, disposal €286.97  --> €1,480.87
+
+Assessed total: €14,590.87
+VAT 20%: €2,918.17
+Total assessed: €17,509.04

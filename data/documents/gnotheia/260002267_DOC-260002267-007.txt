@@ -1,0 +1,18 @@
+Invoice No. F260002267
+Supplier: SYN-Contractor-98623
+Address: 721 SYN-Street-98623, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 22 098622
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Upholstered wooden dining chairs (Household contents): Replacement item value  ... €748.91
+  - Woven natural fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton blackout window treatments (Household contents): Material €1,309.90, Labor €409.80, Disposal €82.00  ... €1,801.70
+  - Glazed ceramic table lamp (Household contents): Material €467.31, Labor €90.17, Disposal €31.02  ... €588.50
+  - Hardcover reference library (Household contents): Material €113.64, Labor €28.62, Disposal €7.12  ... €149.38
+  - Oak veneer coffee table (Household contents): Material €1,162.79, Labor €213.83, Disposal €322.28  ... €1,698.90
+
+Subtotal: €5,337.39
+VAT 20%: €1,067.48
+Total: €6,404.87

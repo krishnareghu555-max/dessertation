@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002999
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Ridge line clay roof tiles (House): Replacement item value  --> €19,500.00
+  * Exposed brick chimney stack (House): Repair: materials €2,727.25, labor €3,635.70, disposal €1,137.05  --> €7,500.00
+  * Internal attic timber rafters (House): Repair: materials €2,152.92, labor €3,524.67, disposal €1,822.41  --> €7,500.00
+  * Master bedroom plasterboard ceiling panels (House): Repair: materials €247.37, labor €738.55, disposal €349.08  --> €1,335.00
+  * Wall-mounted main fuse box enclosure (House): Replacement item value  --> €9,600.00
+
+Assessed total: €45,435.00
+VAT 20%: €9,087.00
+Total assessed: €54,522.00

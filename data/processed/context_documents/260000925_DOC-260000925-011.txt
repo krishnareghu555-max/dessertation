@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000925
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Heavy-duty wooden workbench (Household contents): Replacement item value  --> €867.59
+  * Woven outdoor area rug (Household contents): Repair: materials €241.77, labor €118.73, disposal €7.00  --> €367.50
+  * Set of l gardening hand tools (Household contents): Repair: materials €119.08, labor €27.79, disposal €3.13  --> €150.00
+  * Canvas storage bags for seasonal decor (Household contents): Replacement item value  --> €2,115.58
+  * Plastic storage bins containing linens (Household contents): Repair: materials €98.55, labor €22.64, disposal €16.81  --> €138.00
+
+Assessed total: €3,638.67
+VAT 20%: €727.73
+Total assessed: €4,366.40

@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-24 SYN-Family-24
+- Policy ID: PZ-PBI-500000025
+- Claim ID: 260002624
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-08
+- Risk: Groundwater
+- Cause of loss: Perimeter drainage overwhelmed during sustained rainfall causing groundwater ingress
+- Loss summary: Damage to House
+- Damage description: Perimeter drainage overwhelmed during sustained rainfall causing groundwater ingress
+- Contact address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+- Contact phone: SYN-Phone+884 27 000027
+- Contact IBAN: VLT00 0000 0000 0000 0000 28
+Damaged items
+- Rendered Masonry Interior Walls (House / Groundwater): REPAIR  Estimated cost: €6500
+- Suspended Timber Floor Joists (House / Groundwater): REPAIR  Estimated cost: €10500
+- Fixed Vinyl Sheet Flooring (House / Groundwater): REPLACEMENT  Estimated cost: €7000
+- Solid Wood Exterior Door Frame (House / Groundwater): REPAIR  Estimated cost: €1000
+- Cast Iron Internal Drainage Pipe (House / Groundwater): REPAIR  Estimated cost: €250
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+My name is SYN-Given-24 SYN-Family-24, and I am submitting this claim under policy ID PZ-PBI-500000025, reference claim ID 260002624, regarding damage to my property located at 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country. The loss event occurred on July 7, 2026.
+On that Tuesday afternoon, the area was hit by a severe localized thunderstorm with continuous heavy rainfall that rapidly saturated the surrounding soil. By late afternoon, the hydrostatic pressure against the foundation became critical. The loss was caused by the perimeter drainage being overwhelmed during sustained rainfall causing groundwater ingress. This surge forced water through micro-fractures in the foundation walls and breached the perimeter sealant, leading to significant flooding in the basement level.
+Upon inspecting the damage, I found multiple structural and fixed building components affected. In the Basement Storage Area, the lower forty centimeters of the rendered masonry interior walls in the north-west corner are saturated, showing clear signs of efflorescence and minor cracking. In the Basement Utility Room, the fixed vinyl sheet flooring has completely warped and delaminated from the subfloor due to extended contact with standing water. Also in that utility room, a vertical segment of the cast iron internal drainage pipe connected to the sink is showing accelerated corrosion and leakage at a joint, exacerbated by the sudden shift in hydraulic pressure.
+Moving to the Basement Hallway, the solid wood exterior door frame housing the access door to the rear garden has swollen significantly, warping the oak grain and causing the door to jam shut. Additionally, looking up into the suspended ceiling void directly above the flooded zone, two of the suspended timber floor joists are heavily damaged; they exhibit swelling and softening at their mid-sections, which slightly compromises their structural integrity due to moisture migration.
+As soon as I identified the initial seepage, I took immediate action. I moved stored belongings to a dry place, started manually removing the standing water, and aired out the affected rooms to mitigate further moisture absorption. An independent structural engineer later verified the hydrostatic pressure origin.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs
+For verification or further questions, please contact me at SYN-Phone+884 27 000027. My associated banking reference is VLT00 0000 0000 0000 0000 28.

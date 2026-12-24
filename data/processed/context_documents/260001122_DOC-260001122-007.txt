@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-17-LT-05
+DATE OF REPORT: 2026-08-17
+LOCATION OF EVENT:
+25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+1. EVENT CLASSIFICATION
+Classification: Severe Convective Thunderstorm with Direct Lightning Impact.
+Severity Level: HIGH (Category 4).
+Primary Hazard: Atmospheric Electrical Discharge.
+2. METEOROLOGICAL DATA AND OBSERVATIONS
+Monitoring Station ID: NHMI-SYN-05-LOCAL
+Observation Window: 18:00 – 22:00 Local Time.
+On the evening of August 17, 2026, the region experienced a severe summer thunderstorm characterized by high convective instability and rapid intensification. The following meteorological parameters were recorded at the time of the incident:
+- Maximum Wind Gust: 105 km/h (Direction: 315° North-West).
+- Precipitation Rate: 60 mm per hour.
+- Cumulative Precipitation (2-hour): 95 mm.
+- Atmospheric Pressure: Rapid drop of 7 hPa within 30 minutes.
+- Lightning Density: Extreme. 52 cloud-to-ground (CG) discharges recorded within 5km.
+3. LIGHTNING IMPACT ANALYSIS
+Meteorological monitoring networks confirmed a direct lightning strike (Cloud-to-Ground discharge) impacting the property coordinates at 20:15 Local Time. The discharge originated from the base of the cumulonimbus cell and terminated on the roof-mounted solar panel array.
+This direct atmospheric impact generated a high-energy transient voltage surge and electromagnetic pulse (EMP) that propagated through the building’s electrical distribution system. The surge exceeded the breakdown voltage of connected equipment, resulting in the immediate destruction of the electronic devices located within the residence.
+4. STORM DYNAMICS AND PHYSICS
+The thunderstorm exhibited classic severe characteristics, including strong updrafts and significant charge separation within the cloud structure. The direct strike introduced a massive current impulse into the local environment. The physical mechanism of damage was identified as a conductive surge traveling from the point of impact through the electrical wiring, causing thermal and electrical failure of the electronic devices. This confirms the causal link between the direct lightning strike and the destruction of the electronic devices.
+5. OFFICIAL DETERMINATION
+The National Hydrometeorological Institute certifies that the damage to the household electronic devices was caused by a direct lightning strike associated with a severe thunderstorm. The atmospheric conditions and physical impact data confirm the event as a primary meteorological hazard.
+Authorized by:
+Dr. L. Horváth
+Chief Meteorologist, NHMI

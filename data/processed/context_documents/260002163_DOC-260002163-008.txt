@@ -1,0 +1,18 @@
+Invoice No. F260002163
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Household contents (Household contents): Material €764.39, Labor €305.04, Disposal €68.23  ... €1,137.66
+  - Samsung QE65Q80B 65-inch QLED Smart Television (Electronic devices): Replacement item value  ... €3,327.52
+  - Apple MacBook Pro 16-inch Laptop (M3 Chip) (Electronic devices): Material €1,897.90, Labor €228.43, Disposal €165.42  ... €2,291.75
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  ... €677.90
+  - Google Nest Audio Smart Speaker (Electronic devices): Material €322.84, Labor €47.60, Disposal €18.77  ... €389.21
+  - Dell XPS 15 9530 Laptop (Electronic devices): Replacement item value  ... €2,483.12
+
+Subtotal: €10,307.16
+VAT 20%: €2,061.43
+Total: €12,368.59

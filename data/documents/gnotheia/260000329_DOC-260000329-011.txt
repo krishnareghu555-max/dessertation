@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000329
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Aluminum roller shutter assembly (front facade) (House): Replacement item value  --> €8,800.00
+  * Composite roller shutter housing (kitchen elevation) (House): Repair: materials €5,135.40, labor €11,872.96, disposal €1,191.64  --> €18,200.00
+  * Clay roof tile cluster (south-facing slope) (House): Repair: materials €5,097.99, labor €11,436.52, disposal €762.25  --> €17,296.76
+  * Rendered masonry surface (side elevation) (House): Repair: materials €1,183.88, labor €3,000.25, disposal €918.05  --> €5,102.18
+  * Tempered glass dormer skylight (attic access) (House): Repair: materials €2,325.21, labor €3,845.33, disposal €1,589.46  --> €7,760.00
+
+Assessed total: €57,158.94
+VAT 20%: €11,431.79
+Total assessed: €68,590.73

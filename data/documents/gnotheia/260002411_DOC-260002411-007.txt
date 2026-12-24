@@ -1,0 +1,17 @@
+Invoice No. F260002411
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Oatmeal-colored canvas garden armchair (Household contents): Replacement item value  ... €1,994.05
+  - Teak-finish wooden outdoor dining table (Household contents): Material €1,968.30, Labor €623.45, Disposal €123.49  ... €2,715.24
+  - Sheer cream cotton-blend curtains (Household contents): Replacement item value  ... €350.00
+  - Dark gray woven polyethylene outdoor rug (Household contents): Material €261.06, Labor €61.34, Disposal €27.60  ... €350.00
+  - Resin-wicker garden storage ottoman (Household contents): Replacement item value  ... €500.00
+
+Subtotal: €5,909.29
+VAT 20%: €1,181.86
+Total: €7,091.15

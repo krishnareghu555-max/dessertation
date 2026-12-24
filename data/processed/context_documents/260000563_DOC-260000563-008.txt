@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-63
+- Claim ID: 260000563
+- Date of loss: 2026-08-14
+- Date reported: 2026-08-15
+- Risk: Direct lightning strike
+- Cause of loss: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Loss summary: Damage to House
+- Damage description: Lightning conductor system failed causing the strike to damage the building instead of being safely grounded
+- Contact address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+- Contact phone: SYN-Phone+884 66 000066
+- Contact IBAN: VLT00 0000 0000 0000 0000 67
+Damaged items
+- Terracotta plain clay roof tiling course (House / Direct lightning strike): REPLACEMENT  Estimated cost: €15000
+- Red brick chimney stack masonry (House / Direct lightning strike): REPAIR  Estimated cost: €6500
+- External sand-cement render finish (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- Fixed oak kitchen base cabinet carcass (House / Direct lightning strike): REPAIR  Estimated cost: €16000
+- Timber-framed double-glazed sash window unit (House / Direct lightning strike): REPAIR  Estimated cost: €1100
+- Main consumer unit enclosure and fuse panel assembly (House / Direct lightning strike): REPLACEMENT  Estimated cost: €1000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-11 SYN-Family-63, and I am submitting this claim, reference number 260000563, regarding significant damage to my home located at 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country. The incident occurred on the afternoon of Friday, 14 August 2026, during a severe summer thunderstorm characterized by intense cloud-to-ground discharges and gusty winds. While our property was occupied, a direct lightning strike impacted the south elevation of the house. Post-event engineering analysis confirmed that the existing lightning conductor system failed mechanically. Specifically, the lightning conductor system failed causing the strike to damage the building instead of being safely grounded, which allowed the discharge to arc directly onto the building fabric and initiate localized flashover and thermal shock across multiple structural components.
+The damage is extensive and affects several key areas of the house. Starting from the highest point, a continuous row of terracotta plain clay roof tiling along the south-facing roof ridge in the roof structure was completely shattered and destroyed by the extreme impact. Directly beneath the strike zone on the exterior south wall, approximately four square metres of external sand-cement render finish is severely burned, blistered, and charred. Moving inside, the upper section of the red brick chimney stack masonry penetrating the kitchen ceiling is heavily cracked and spalled due to the rapid heating. Within the kitchen, the fixed oak kitchen base cabinet carcass adjacent to the rear wall is moderately charred and carbonised from the radiant heat. In the living room, the primary timber-framed double-glazed sash window unit on the south facade suffered heavy thermal shock, resulting in a warped frame and spontaneously broken glass panes. Finally, in the hallway utility cupboard, the main consumer unit enclosure and fuse panel assembly was completely destroyed, with melted covers and burnt terminals from the high-energy voltage surge that travelled through the supply cables.
+Immediately following the strike, I took mitigating action by disconnecting the affected equipment from the power supply to prevent further electrical hazards and arranged for a professional assessment of the structural damage. Regarding my policy documentation, I do not currently know my policy number and cannot locate my policy documents at this moment, so I am unable to provide that specific reference right now.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

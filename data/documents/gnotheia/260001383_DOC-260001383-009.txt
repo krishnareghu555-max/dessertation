@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001383
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Main Electrical Distribution Board Assembly (Wall-Mounted l Enclosure) (House): Replacement item value  --> €1,400.00
+  * Double-Pole Circuit Breaker Unit (DIN-Rail Mounted) (House): Replacement item value  --> €7,040.00
+  * Fixed Sheathed Copper Wiring Run (2.5mm² Armored Cable) (House): Repair: materials €287.78, labor €446.89, disposal €17.33  --> €752.00
+  * Surface-Mounted Socket Outlet Assembly (Triple-Gang Ceramic Base) (House): Repair: materials €26.22, labor €59.82, disposal €3.96  --> €90.00
+  * Recessed Lighting Junction Box (Plastic Housing with Brass Terminals) (House): Repair: materials €2,624.03, labor €4,186.10, disposal €689.87  --> €7,500.00
+  * Ground Fault Protection Relay Module (Fixed Installation Component) (House): Replacement item value  --> €7,280.00
+
+Assessed total: €24,062.00
+VAT 20%: €4,812.40
+Total assessed: €28,874.40

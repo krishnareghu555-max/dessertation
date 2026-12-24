@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000509
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €831.27, labor €346.86, disposal €108.38  --> €1,286.51
+  * Samsung Galaxy S24 Ultra smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch OLED TV (Electronic devices): Replacement item value  --> €1,667.79
+  * Apple MacBook Air M2 laptop (Electronic devices): Repair: materials €1,737.42, labor €305.34, disposal €115.10  --> €2,157.86
+  * Sony PlayStation 5 console (Electronic devices): Replacement item value  --> €742.52
+  * Bose SoundLink Max Bluetooth speaker (Electronic devices): Replacement item value  --> €482.42
+
+Assessed total: €8,091.96
+VAT 20%: €1,618.39
+Total assessed: €9,710.35

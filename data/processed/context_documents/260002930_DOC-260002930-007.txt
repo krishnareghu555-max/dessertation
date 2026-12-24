@@ -1,0 +1,17 @@
+Invoice No. F260002930
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Painted gypsum plasterboard wall partition (Flat): Material €1,748.58, Labor €3,049.53, Disposal €1,201.89  ... €6,000.00
+  - Timber tongue-and-groove floorboards (Flat): Material €1,291.59, Labor €2,538.88, Disposal €1,169.53  ... €5,000.00
+  - Interior painted brickwork surface (Flat): Material €887.64, Labor €1,330.99, Disposal €226.23  ... €2,444.86
+  - Wooden door frame and architrave assembly (Flat): Material €302.40, Labor €363.82, Disposal €133.78  ... €800.00
+  - skirting board trim (Flat): Material €45.62, Labor €123.68, Disposal €30.70  ... €200.00
+
+Subtotal: €14,444.86
+VAT 20%: €2,888.97
+Total: €17,333.83

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002775
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Kitchen interior drywall partition separating cooking area from hallway (House): Repair: materials €7,576.81, labor €10,378.12, disposal €1,545.07  --> €19,500.00
+  * Double-glazed aluminum-framed patio window adjacent to storage location (House): Replacement item value  --> €1,860.00
+  * Laminate flooring overlay installed directly on subfloor in kitchen zone (House): Repair: materials €2,289.79, labor €6,954.86, disposal €1,326.07  --> €10,570.72
+  * Exterior wooden entry door leading from kitchen corridor (House): Repair: materials €420.67, labor €802.30, disposal €177.03  --> €1,400.00
+  * Suspended acoustic ceiling tile grid in adjacent utility room (House): Repair: materials €667.89, labor €1,584.85, disposal €599.91  --> €2,852.65
+
+Assessed total: €36,183.37
+VAT 20%: €7,236.67
+Total assessed: €43,420.04

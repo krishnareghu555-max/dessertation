@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0802-044-SYN
+DATE OF ISSUE: 2026-08-02
+REPORTING AUTHORITY: National Hydrometeorological Institute, Department of Atmospheric Sciences
+SUBJECT: Meteorological and Hydrological Assessment of Convective Storm Event
+1. EVENT PARAMETERS
+LOCATION: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+GEOGRAPHIC COORDINATES: [REDACTED FOR OPERATIONAL USE]
+OBSERVATION PERIOD: 13:45 to 17:30 Local Standard Time
+PRIMARY STATION ID: SYN-MET-04-002
+SECONDARY REFERENCE: SYN-RAD-04 (Doppler Radar Network)
+2. METEOROLOGICAL OBSERVATIONS
+The monitoring network recorded the onset of a severe localized convective system during the late afternoon hours. Atmospheric instability indices (CAPE) exceeded 2,500 J/kg, indicating a high potential for intense precipitation and wind gusts.
+PRECIPITATION DATA:
+- Total Accumulation: 82.4 millimeters (mm) over a 90-minute window.
+- Peak Intensity: 48 mm/hour recorded at 15:12.
+- Rainfall Type: Heavy convective downpour associated with thunderstorm activity.
+- Distribution: Highly localized, with a 10km radius showing >60mm accumulation.
+WIND AND ATMOSPHERIC CONDITIONS:
+- Sustained Wind Speed: 14 m/s (South-Southwest quadrant).
+- Peak Gusts: 26.5 m/s (approx. 95 km/h) recorded at 15:15.
+- Barometric Pressure: Rapid decline from 1014 hPa to 998 hPa within 60 minutes prior to peak intensity.
+- Ambient Temperature: 28.5°C; Dew Point: 23.0°C (Relative Humidity approaching 100% during event).
+3. HYDROLOGICAL IMPACT ASSESSMENT
+The rapid precipitation rate significantly exceeded the local soil infiltration capacity and surface drainage thresholds. Hydrological sensors indicated an immediate transition to critical soil saturation levels within 45 minutes of storm onset.
+- Surface Runoff: Rapid accumulation of standing water observed across the property perimeter.
+- Subsurface Saturation: Pore water pressure increased exponentially, leading to a measurable rise in the local groundwater table.
+- Hydrostatic Pressure: The combination of surface inundation and saturated soil mass generated significant lateral hydrostatic pressure against subsurface retaining structures and foundation walls.
+- Erosion/Saturation Mechanism: Data confirms loss of soil shear strength due to rapid saturation, consistent with structural loading on retaining walls.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded parameters, this event is classified as a SEVERE FLOODING EVENT (Level 4) under the NHMI National Scale for Convective Hazards. The meteorological data confirms an acute, storm-driven water ingress event characterized by torrential rainfall and rapid hydrological response. The conditions recorded are consistent with the generation of high hydrostatic loads capable of compromising retaining structures and allowing immediate water intrusion into lower-level structural zones. No indicators of gradual water ingress, desiccation, or long-term seepage were present; the event was strictly acute and storm-generated.
+AUTHORIZED SIGNATURE:
+Dr. A. Vltan, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

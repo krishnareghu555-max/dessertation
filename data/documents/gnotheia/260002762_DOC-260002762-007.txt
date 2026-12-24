@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-62
+- Policy ID: PZ-PBI-500000063
+- Claim ID: 260002762
+- Date of loss: 2026-08-25
+- Date reported: 2026-08-28
+- Risk: Backflow waste
+- Cause of loss: Sewage backflow was prevented by a valve but the system was damaged by pressure
+- Loss summary: Damage to House
+- Damage description: Sewage backflow was prevented by a valve but the system was damaged by pressure
+- Contact address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+- Contact phone: SYN-Phone+884 65 000065
+- Contact IBAN: VLT00 0000 0000 0000 0000 66
+Damaged items
+- Cast-iron soil stack joint in basement corridor (House / Backflow waste): REPLACEMENT  Estimated cost: €4500
+- Plasterboard partition lining behind kitchen sink area (House / Backflow waste): REPAIR  Estimated cost: €23500
+- Timber skirting board run along hallway adjacent to burst pipe (House / Backflow waste): REPAIR  Estimated cost: €250
+- Ceramic tile bedding layer on utility room floor (House / Backflow waste): REPAIR  Estimated cost: €9000
+- PVC vent pipe elbow near roof ridge (House / Backflow waste): REPAIR  Estimated cost: €1700
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+I, SYN-Given-10 SYN-Family-62, submit this claim under policy PZ-PBI-500000063 for my house at 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country. On 2026-08-25, sewage backflow was prevented by a valve but the system was damaged by pressure. This destroyed the cast-iron stack joint in the basement corridor, heavily damaged the kitchen partition and utility room floor bedding, warped hallway skirting, and cracked the roof vent elbow. I immediately stopped using drains and contained the water.
+Declarations: I own this residential house; there are no material risk increases or long-term unoccupancy; immediate mitigating action was taken; I allow inspection and have preserved the damage.

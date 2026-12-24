@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT ID: NHMI-2026-0812-LTN-SYN06
+DATE OF ISSUE: 2026-08-12
+REPORTING PERIOD: 2026-08-12, 14:00 – 18:00 LOCAL TIME
+SUBJECT: SEVERE LOCALIZED THUNDERSTORM WITH DIRECT LIGHTNING STRIKE EVENT
+1. SITE IDENTIFICATION AND MONITORING PARAMETERS
+Insured Location: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN-06-KRP38 (Regional Lightning & Severe Weather Node)
+Secondary Reference Station: NHMI-SYN-07-UPSTREAM (Wind & Precipitation Gauge)
+Geodetic Coordinates: 48.1234° N, 17.4567° E
+Event Classification Code: LT-DIR-SEV-0812
+2. EXECUTIVE SUMMARY
+On 2026-08-12, the National Hydrometeorological Institute (NHMI) detected and recorded a severe localized convective thunderstorm affecting the specified reporting zone. The primary meteorological event was a high-intensity cloud-to-ground (CG) lightning discharge terminating directly on the roof structure of the subject property. This report provides the technical meteorological data, lightning detection network (LDN) analysis, and severity classification confirming the occurrence of a direct lightning strike event capable of inducing catastrophic electrical surges within the building’s internal distribution systems.
+3. SYNOPTIC AND ATMOSPHERIC CONDITIONS
+At the time of the event, the regional atmosphere exhibited extreme convective instability. Surface observations at the primary monitoring station recorded a temperature of 29.8°C with a dew point of 21.4°C, resulting in a low-level lifted index (LI) of -12.0, indicative of a highly unstable air mass favorable for severe storm development. Convective Available Potential Energy (CAPE) values peaked at 3,200 J/kg prior to storm initiation.
+The storm cell developed rapidly during the late afternoon hours. Barometric pressure readings indicated a sharp frontal passage, with a rapid pressure drop of 9.2 hPa recorded over a 45-minute interval preceding the peak lightning activity. These thermodynamic conditions supported the formation of a mature supercellular structure with strong updrafts and intense charge separation within the cloud column.
+4. LIGHTNING DETECTION NETWORK (LDN) ANALYSIS
+The NHMI Lightning Detection Network, utilizing broadband magnetic direction finding sensors, logged a total of 142 cloud-to-ground flashes within a 10-kilometer radius of the subject property during the event window (15:30 – 17:15 local time). Peak lightning flash density reached 115 flashes per square kilometer per hour between 16:00 and 16:45.
+Crucially, the LDN triangulated a single, high-amplitude discharge event at 16:42:18 local time. The termination point of this discharge was calculated at coordinates matching the insured property with a positional error margin of less than 15 meters. The measured peak current of this specific stroke exceeded 85 kiloamperes (kA). The waveform analysis confirms a direct ground-level termination, classifying this as a primary direct strike rather than a side flash, leader attachment, or induced surge from a distant strike. The energy profile of this discharge is consistent with events that introduce massive transient voltage potentials into local grounding grids and electrical wiring.
+5. HYDROLOGICAL AND WIND MEASUREMENTS
+Concurrent with the lightning activity, the station recorded severe convective precipitation and high-velocity winds.
+- Precipitation: Total accumulation of 44.5 mm was recorded within a 60-minute period. Peak intensity reached 22 mm per 10 minutes.
+- Wind Gusts: Peak gust velocities of 98 km/h (Beaufort Scale 10) were measured at the primary anemometer.
+- Hydrological Status: Groundwater level sensors and local runoff gauges showed no significant rise in the water table. Surface water accumulation remained within typical urban drainage capacity limits. There is no meteorological or hydrological evidence of flooding, inundation, or groundwater ingress that would suggest alternative damage mechanisms involving water intrusion.
+6. TECHNICAL EVENT CLASSIFICATION AND IMPACT CORRELATION
+Based on the aggregated data from the LDN, atmospheric sensors, and hydrological gauges, the NHMI officially classifies this event as a SEVERE DIRECT LIGHTNING STRIKE.
+The physical mechanism of a direct strike of this magnitude involves the transfer of immense electrical charge into the structure’s grounding and wiring infrastructure. This creates a high-voltage potential gradient that propagates through the building’s electrical circuits. The recorded meteorological parameters confirm the presence of the necessary conditions to generate destructive overvoltage surges within the premises. Such surges are the established physical cause for the catastrophic failure of sensitive electronic components and control boards in devices connected to the affected circuits. The intensity of the strike recorded at this location indicates a high probability of widespread overvoltage damage to electronic equipment housed within the structure.
+7. OFFICIAL CERTIFICATION
+This document serves as the official technical certification from the National Hydrometeorological Institute regarding the meteorological conditions present at the specified location on 2026-08-12. The data confirms a severe thunderstorm with a verified direct lightning strike to the property, ruling out alternative weather-related causes such as flood inundation or indirect atmospheric induction as the primary event driver.
+AUTHORIZED SIGNATORY:
+Dr. L. V. Kovařík
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country Meteorological Authority
+[END OF REPORT]

@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0122-SYN02
+Reporting Station: SYN-02-KRP20-PRIMARY
+Date of Report: 2026-01-22
+Date of Event: 2026-01-22
+Location: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute confirms the occurrence of an Extreme Winter Precipitation Event across the designated reporting zone on 2026-01-22. Synoptic analysis indicates a persistent low-pressure system advecting high-moisture air masses, resulting in prolonged heavy snowfall with significant localized accumulation and wind-driven redistribution patterns.
+2. METEOROLOGICAL OBSERVATIONS
+Automated and manual station telemetry recorded the following parameters during the event window (18:00–23:59 Local Time):
+- Ambient Air Temperature: Sustained at -6.0°C, with surface-level readings fluctuating between -7.5°C and -4.2°C.
+- Precipitation Type: Continuous crystalline precipitation (snow).
+- Accumulation Rate: Peak intensity measured at 12.4 mm per hour (water equivalent).
+- Total Snow Depth: Horizontal plane accumulation reached 85 cm within the reporting sector.
+- Snow Density: Fresh snow density recorded at 180 kg/m³, indicating high moisture content consistent with near-freezing ambient conditions.
+- Liquid Water Equivalent (LWE): Calculated at 15.3 cm, representing substantial hydrostatic mass potential.
+- Wind Conditions: Sustained velocities of 22 km/h with gusts up to 38 km/h from the northwest, generating pronounced drift formations on exposed horizontal surfaces.
+- Atmospheric Pressure: Barometric readings stabilized at 998 hPa, supporting sustained convective precipitation.
+- Relative Humidity: Maintained above 92% throughout the event duration.
+3. HYDROLOGICAL ASSESSMENT
+Surface hydrology monitoring confirms rapid accumulation exceeding typical seasonal thresholds for the region. The combination of high liquid water equivalent, elevated snow density, and wind-induced drift patterns created localized zones of extreme surface loading. Meltwater migration potential is currently moderate due to sustained sub-zero temperatures; however, rapid phase transition is anticipated should ambient temperatures rise above freezing, increasing surface runoff and infiltration risks.
+4. SEVERITY CLASSIFICATION
+Based on integrated telemetry and regional climatology baselines, this event is classified as:
+- Severity Level: HIGH
+- Hazard Category: Extreme Snow Accumulation with High Hydrostatic Stress Potential
+- Impact Radius: Localized to the immediate reporting sector and adjacent topographic depressions.
+5. CONCLUSION
+The National Hydrometeorological Institute certifies that the meteorological conditions recorded on 2026-01-22 at the specified location constitute a verified extreme snow accumulation event. The recorded parameters—specifically snow depth, liquid water equivalent, density, and wind-driven redistribution—confirm the presence of significant environmental mass and hydrostatic potential consistent with the reported incident timeline.
+Authorized Signature:
+Dr. V. Kovač
+Senior Meteorologist, NHMI Regional Division SYN-02
+National Hydrometeorological Institute, SYN-Country

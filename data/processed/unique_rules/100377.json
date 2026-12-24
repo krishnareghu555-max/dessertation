@@ -1,0 +1,856 @@
+{
+  "rule_id": "100377",
+  "text": "It is prohibited that Cleaning and drying property expenses include costs for cleaning pre-existing dirt or contamination not caused by the covered loss.",
+  "associations": [
+    {
+      "document_id": "260000029_rule_100377",
+      "claim_id": "260000029",
+      "polycontext_id": "1083",
+      "policy_id": "PZ-PHI-000000030",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000036_rule_100377",
+      "claim_id": "260000036",
+      "polycontext_id": "859",
+      "policy_id": "PZ-PHI-000000037",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000042_rule_100377",
+      "claim_id": "260000042",
+      "polycontext_id": "1584",
+      "policy_id": "PZ-PHI-000000043",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000091_rule_100377",
+      "claim_id": "260000091",
+      "polycontext_id": "78",
+      "policy_id": "PZ-PHI-000000092",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000127_rule_100377",
+      "claim_id": "260000127",
+      "polycontext_id": "110",
+      "policy_id": "PZ-PHI-000000028",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000164_rule_100377",
+      "claim_id": "260000164",
+      "polycontext_id": "1405",
+      "policy_id": "PZ-PHI-000000065",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000177_rule_100377",
+      "claim_id": "260000177",
+      "polycontext_id": "1964",
+      "policy_id": "PZ-PHI-000000078",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000194_rule_100377",
+      "claim_id": "260000194",
+      "polycontext_id": "754",
+      "policy_id": "PZ-PHI-000000095",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000242_rule_100377",
+      "claim_id": "260000242",
+      "polycontext_id": "112",
+      "policy_id": "PZ-PHI-000000043",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000264_rule_100377",
+      "claim_id": "260000264",
+      "polycontext_id": "647",
+      "policy_id": "PZ-PHI-000000065",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000386_rule_100377",
+      "claim_id": "260000386",
+      "polycontext_id": "425",
+      "policy_id": "PZ-PHI-000000087",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000422_rule_100377",
+      "claim_id": "260000422",
+      "polycontext_id": "541",
+      "policy_id": "PZ-PHI-000000023",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000428_rule_100377",
+      "claim_id": "260000428",
+      "polycontext_id": "1272",
+      "policy_id": "PZ-PHI-000000029",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000489_rule_100377",
+      "claim_id": "260000489",
+      "polycontext_id": "1174",
+      "policy_id": "PZ-PHI-000000090",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000537_rule_100377",
+      "claim_id": "260000537",
+      "polycontext_id": "542",
+      "policy_id": "PZ-PHI-000000038",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000559_rule_100377",
+      "claim_id": "260000559",
+      "polycontext_id": "1089",
+      "policy_id": "PZ-PHI-000000060",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000659_rule_100377",
+      "claim_id": "260000659",
+      "polycontext_id": "332",
+      "policy_id": "PZ-PHI-000000060",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000664_rule_100377",
+      "claim_id": "260000664",
+      "polycontext_id": "2073",
+      "policy_id": "PZ-PHI-000000065",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000676_rule_100377",
+      "claim_id": "260000676",
+      "polycontext_id": "1348",
+      "policy_id": "PZ-PHI-000000077",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000681_rule_100377",
+      "claim_id": "260000681",
+      "polycontext_id": "868",
+      "policy_id": "PZ-PHI-000000082",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000717_rule_100377",
+      "claim_id": "260000717",
+      "polycontext_id": "956",
+      "policy_id": "PZ-PHI-000000018",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000723_rule_100377",
+      "claim_id": "260000723",
+      "polycontext_id": "1694",
+      "policy_id": "PZ-PHI-000000024",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000774_rule_100377",
+      "claim_id": "260000774",
+      "polycontext_id": "334",
+      "policy_id": "PZ-PHI-000000075",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000781_rule_100377",
+      "claim_id": "260000781",
+      "polycontext_id": "115",
+      "policy_id": "PZ-PHI-000000082",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000811_rule_100377",
+      "claim_id": "260000811",
+      "polycontext_id": "1662",
+      "policy_id": "PZ-PHI-000000012",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000841_rule_100377",
+      "claim_id": "260000841",
+      "polycontext_id": "1020",
+      "policy_id": "PZ-PHI-000000042",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000946_rule_100377",
+      "claim_id": "260000946",
+      "polycontext_id": "2004",
+      "policy_id": "PZ-PHI-000000047",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000954_rule_100377",
+      "claim_id": "260000954",
+      "polycontext_id": "762",
+      "policy_id": "PZ-PHI-000000055",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000959_rule_100377",
+      "claim_id": "260000959",
+      "polycontext_id": "286",
+      "policy_id": "PZ-PHI-000000060",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001006_rule_100377",
+      "claim_id": "260001006",
+      "polycontext_id": "651",
+      "policy_id": "PZ-PHI-000000007",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001025_rule_100377",
+      "claim_id": "260001025",
+      "polycontext_id": "1139",
+      "policy_id": "PZ-PHI-000000026",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001115_rule_100377",
+      "claim_id": "260001115",
+      "polycontext_id": "508",
+      "policy_id": "PZ-PHI-000000016",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001137_rule_100377",
+      "claim_id": "260001137",
+      "polycontext_id": "510",
+      "policy_id": "PZ-PHI-000000038",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001185_rule_100377",
+      "claim_id": "260001185",
+      "polycontext_id": "1485",
+      "policy_id": "PZ-PHI-000000086",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001240_rule_100377",
+      "claim_id": "260001240",
+      "polycontext_id": "1182",
+      "policy_id": "PZ-PHI-000000041",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001254_rule_100377",
+      "claim_id": "260001254",
+      "polycontext_id": "735",
+      "policy_id": "PZ-PHI-000000055",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001301_rule_100377",
+      "claim_id": "260001301",
+      "polycontext_id": "1062",
+      "policy_id": "PZ-PHI-000000002",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001363_rule_100377",
+      "claim_id": "260001363",
+      "polycontext_id": "2199",
+      "policy_id": "PZ-PHI-000000064",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001428_rule_100377",
+      "claim_id": "260001428",
+      "polycontext_id": "373",
+      "policy_id": "PZ-PHI-000000029",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001476_rule_100377",
+      "claim_id": "260001476",
+      "polycontext_id": "1979",
+      "policy_id": "PZ-PHI-000000077",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001528_rule_100377",
+      "claim_id": "260001528",
+      "polycontext_id": "1831",
+      "policy_id": "PZ-PHI-000000029",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001536_rule_100377",
+      "claim_id": "260001536",
+      "polycontext_id": "628",
+      "policy_id": "PZ-PHI-000000037",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001543_rule_100377",
+      "claim_id": "260001543",
+      "polycontext_id": "374",
+      "policy_id": "PZ-PHI-000000044",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001549_rule_100377",
+      "claim_id": "260001549",
+      "polycontext_id": "1147",
+      "policy_id": "PZ-PHI-000000050",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001666_rule_100377",
+      "claim_id": "260001666",
+      "polycontext_id": "1389",
+      "policy_id": "PZ-PHI-000000067",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001723_rule_100377",
+      "claim_id": "260001723",
+      "polycontext_id": "768",
+      "policy_id": "PZ-PHI-000000024",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001751_rule_100377",
+      "claim_id": "260001751",
+      "polycontext_id": "2088",
+      "policy_id": "PZ-PHI-000000052",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001838_rule_100377",
+      "claim_id": "260001838",
+      "polycontext_id": "842",
+      "policy_id": "PZ-PHI-000000039",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001888_rule_100377",
+      "claim_id": "260001888",
+      "polycontext_id": "444",
+      "policy_id": "PZ-PHI-000000089",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001931_rule_100377",
+      "claim_id": "260001931",
+      "polycontext_id": "311",
+      "policy_id": "PZ-PHI-000000032",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001940_rule_100377",
+      "claim_id": "260001940",
+      "polycontext_id": "345",
+      "policy_id": "PZ-PHI-000000041",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001988_rule_100377",
+      "claim_id": "260001988",
+      "polycontext_id": "1907",
+      "policy_id": "PZ-PHI-000000089",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002018_rule_100377",
+      "claim_id": "260002018",
+      "polycontext_id": "1766",
+      "policy_id": "PZ-PHI-000000019",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002031_rule_100377",
+      "claim_id": "260002031",
+      "polycontext_id": "2265",
+      "policy_id": "PZ-PHI-000000032",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002035_rule_100377",
+      "claim_id": "260002035",
+      "polycontext_id": "560",
+      "policy_id": "PZ-PHI-000000036",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002091_rule_100377",
+      "claim_id": "260002091",
+      "polycontext_id": "935",
+      "policy_id": "PZ-PHI-000000092",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002162_rule_100377",
+      "claim_id": "260002162",
+      "polycontext_id": "2093",
+      "policy_id": "PZ-PHI-000000063",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002205_rule_100377",
+      "claim_id": "260002205",
+      "polycontext_id": "1954",
+      "policy_id": "PZ-PHI-000000006",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002265_rule_100377",
+      "claim_id": "260002265",
+      "polycontext_id": "604",
+      "policy_id": "PZ-PHI-000000066",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002313_rule_100377",
+      "claim_id": "260002313",
+      "polycontext_id": "2211",
+      "policy_id": "PZ-PHI-000000014",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002326_rule_100377",
+      "claim_id": "260002326",
+      "polycontext_id": "480",
+      "policy_id": "PZ-PHI-000000027",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002327_rule_100377",
+      "claim_id": "260002327",
+      "polycontext_id": "1730",
+      "policy_id": "PZ-PHI-000000028",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002330_rule_100377",
+      "claim_id": "260002330",
+      "polycontext_id": "1008",
+      "policy_id": "PZ-PHI-000000031",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002386_rule_100377",
+      "claim_id": "260002386",
+      "polycontext_id": "1397",
+      "policy_id": "PZ-PHI-000000087",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002500_rule_100377",
+      "claim_id": "260002500",
+      "polycontext_id": "176",
+      "policy_id": "PZ-PHI-000000101",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002524_rule_100377",
+      "claim_id": "260002524",
+      "polycontext_id": "974",
+      "policy_id": "PZ-PHI-000000025",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002548_rule_100377",
+      "claim_id": "260002548",
+      "polycontext_id": "1771",
+      "policy_id": "PZ-PHI-000000049",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002560_rule_100377",
+      "claim_id": "260002560",
+      "polycontext_id": "1041",
+      "policy_id": "PZ-PHI-000000061",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002615_rule_100377",
+      "claim_id": "260002615",
+      "polycontext_id": "206",
+      "policy_id": "PZ-PHI-000000016",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002621_rule_100377",
+      "claim_id": "260002621",
+      "polycontext_id": "976",
+      "policy_id": "PZ-PHI-000000022",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002665_rule_100377",
+      "claim_id": "260002665",
+      "polycontext_id": "2059",
+      "policy_id": "PZ-PHI-000000066",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002682_rule_100377",
+      "claim_id": "260002682",
+      "polycontext_id": "854",
+      "policy_id": "PZ-PHI-000000083",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002730_rule_100377",
+      "claim_id": "260002730",
+      "polycontext_id": "236",
+      "policy_id": "PZ-PHI-000000031",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002752_rule_100377",
+      "claim_id": "260002752",
+      "polycontext_id": "749",
+      "policy_id": "PZ-PHI-000000053",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002817_rule_100377",
+      "claim_id": "260002817",
+      "polycontext_id": "1164",
+      "policy_id": "PZ-PHI-000000018",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002843_rule_100377",
+      "claim_id": "260002843",
+      "polycontext_id": "2219",
+      "policy_id": "PZ-PHI-000000044",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002847_rule_100377",
+      "claim_id": "260002847",
+      "polycontext_id": "486",
+      "policy_id": "PZ-PHI-000000048",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002855_rule_100377",
+      "claim_id": "260002855",
+      "polycontext_id": "1469",
+      "policy_id": "PZ-PHI-000000056",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002882_rule_100377",
+      "claim_id": "260002882",
+      "polycontext_id": "1551",
+      "policy_id": "PZ-PHI-000000083",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002895_rule_100377",
+      "claim_id": "260002895",
+      "polycontext_id": "2064",
+      "policy_id": "PZ-PHI-000000096",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002910_rule_100377",
+      "claim_id": "260002910",
+      "polycontext_id": "643",
+      "policy_id": "PZ-PHI-000000011",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002917_rule_100377",
+      "claim_id": "260002917",
+      "polycontext_id": "389",
+      "policy_id": "PZ-PHI-000000018",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002960_rule_100377",
+      "claim_id": "260002960",
+      "polycontext_id": "242",
+      "policy_id": "PZ-PHI-000000061",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002974_rule_100377",
+      "claim_id": "260002974",
+      "polycontext_id": "2028",
+      "policy_id": "PZ-PHI-000000075",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002977_rule_100377",
+      "claim_id": "260002977",
+      "polycontext_id": "1267",
+      "policy_id": "PZ-PHI-000000078",
+      "product": "PHI",
+      "doc_type": "claim_rule",
+      "rule_id": "100377",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  ]
+}

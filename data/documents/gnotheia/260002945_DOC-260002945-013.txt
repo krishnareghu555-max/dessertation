@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002945
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,547.28, labor €346.64, disposal €86.78  --> €1,980.70
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 16-inch M2 Max (Space Black) (Electronic devices): Repair: materials €1,396.75, labor €219.28, disposal €160.22  --> €1,776.25
+  * Sony PlayStation 5 Digital Edition CFI-2000 (Electronic devices): Replacement item value  --> €625.73
+  * TP-Link Archer AX73 AC3000 Wi-Fi Router (Electronic devices): Replacement item value  --> €633.35
+  * HP LaserJet Pro MFP M428fdw Multifunction Printer (Electronic devices): Replacement item value  --> €1,891.33
+
+Assessed total: €9,754.56
+VAT 20%: €1,950.91
+Total assessed: €11,705.47

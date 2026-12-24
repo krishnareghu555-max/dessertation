@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001192
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Woven cotton bathroom rug set (Household contents): Replacement item value  --> €357.00
+  * Solid pine folding laundry basket (Household contents): Repair: materials €123.96, labor €41.05, disposal €30.99  --> €196.00
+  * Upholstered guest armchair (Household contents): Repair: materials €1,087.27, labor €469.54, disposal €55.04  --> €1,611.85
+  * Ceramic decorative wall vases (Household contents): Repair: materials €122.44, labor €40.05, disposal €17.51  --> €180.00
+
+Assessed total: €2,344.85
+VAT 20%: €468.97
+Total assessed: €2,813.82

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001090
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Samsung QN85B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €3,488.06
+  * Lenovo Legion 5 Pro gaming laptop (Electronic devices): Repair: materials €1,466.64, labor €410.71, disposal €232.84  --> €2,110.19
+  * ASUS RT-AX88U dual-band wireless router (Electronic devices): Replacement item value  --> €569.97
+  * Stainless steel freestanding washing hine (Household contents): Replacement item value  --> €1,365.62
+  * Automatic drip coffee maker with glass carafe (Household contents): Replacement item value  --> €90.00
+
+Assessed total: €7,623.84
+VAT 20%: €1,524.77
+Total assessed: €9,148.61

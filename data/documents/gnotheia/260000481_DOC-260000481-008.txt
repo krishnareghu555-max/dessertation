@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Date: 2026-07-06
+Reference ID: NHMI-2026-0706-SYN04-HAIL-01
+Subject: Severe Convective Storm and Hailfall Event Assessment
+REPORTING LOCATION:
+84 SYN-Street-84, SYN-City-04, KRP-84 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Thunderstorm with Extreme Hailfall and Secondary Water Ingress
+METEOROLOGICAL DATA AND STATION READINGS:
+Primary Monitoring Station: SYN-CITY04-MET-01 (Distance: <1.5 km from reporting location)
+Radar Verification: Mobile Doppler Node SYN-RAD-04
+Observation Window: 14:00–17:00 Local Time (Peak intensity: 15:22–15:45)
+Recorded Parameters (Peak Intensity):
+- Maximum Sustained Wind: 72 km/h
+- Peak Wind Gust: 98 km/h (South-Westerly direction)
+- Precipitation Rate: 42 mm/hr (Cumulative event total: 68 mm)
+- Hailstone Diameter: 45–50 mm (Confirmed via ground survey and radar reflectivity analysis)
+- Atmospheric Pressure: Rapid drop of -8 hPa over 25 minutes (Indicative of strong convective updrafts)
+- Lightning Activity: 12 strikes/km² density during peak convective phase
+SEVERITY CLASSIFICATION AND ANALYSIS:
+Based on the recorded parameters, this event is classified under NHMI Severity Category IV: Extreme Localized Impact. The convective system exhibited intense vertical development, producing hailstones significantly exceeding standard precipitation thresholds. The kinetic energy associated with 50 mm hailstones at terminal velocity is meteorologically sufficient to compromise exterior weather barriers and glazing assemblies.
+Hydrological monitoring confirms that the primary water source was direct atmospheric precipitation. Piezometric readings from local groundwater monitoring wells (SYN-AQU-04A, SYN-AQU-04B) remained stable at baseline levels throughout the event window. No rise in the groundwater table or subsurface hydrological anomaly was detected. Consequently, the event is strictly categorized as a surface-level atmospheric weather hazard.
+IMPACT CORRELATION:
+The recorded meteorological intensity is fully consistent with the reported damage pathway. The combination of high-velocity hail impact and subsequent heavy rainfall facilitated rapid water infiltration through compromised exterior points. This atmospheric pathway directly correlates with the saturation and subsequent damage to movable household contents located beneath the affected zones. The event confirms a direct causal link between the severe weather parameters and the resulting environmental exposure of interior assets.
+CONCLUSION:
+The National Hydrometeorological Institute verifies that on 2026-07-06, the reporting location experienced a severe localized thunderstorm producing extreme hailfall. The documented meteorological parameters are scientifically consistent with the reported damage mechanism affecting household contents via secondary water ingress. The event is confirmed as a direct atmospheric weather hazard with no contributory groundwater factors.
+Authorized Signature:
+Dr. Elena V. Novák
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

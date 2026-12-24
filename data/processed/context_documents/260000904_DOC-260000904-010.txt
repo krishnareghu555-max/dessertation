@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000904
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Grey linen fabric sofa (Household contents): Repair: materials €1,156.81, labor €354.37, disposal €280.54  --> €1,791.72
+  * White cotton kitchen curtains (Household contents): Repair: materials €238.42, labor €73.36, disposal €34.72  --> €346.50
+  * Stainless steel countertop microwave oven (Household contents): Replacement item value  --> €2,078.72
+  * Samsung QN85A 85-inch Neo QLED TV (Electronic devices): Replacement item value  --> €3,374.30
+  * Dell XPS 13 9310 laptop computer (Electronic devices): Repair: materials €1,646.18, labor €104.36, disposal €302.19  --> €2,052.73
+
+Assessed total: €9,643.97
+VAT 20%: €1,928.79
+Total assessed: €11,572.76

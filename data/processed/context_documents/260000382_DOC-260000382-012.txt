@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000382
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * Clay-bonded roof tiling assembly (northeast quadrant, approximately 12 square meters) (House): Replacement item value  --> €19,000.00
+  * Gypsum plasterboard ceiling lining (master bedroom, upper floor, approximately 18 square meters) (House): Repair: materials €2,938.33, labor €6,057.82, disposal €2,503.85  --> €11,500.00
+  * Softwood-framed casement window assemblies (three units, master bedroom and adjacent study, upper floor) (House): Repair: materials €483.56, labor €1,037.42, disposal €319.02  --> €1,840.00
+  * Brick chimney stack structure (rear elevation, approximately 4 meters above roofline) (House): Repair: materials €2,140.47, labor €4,803.11, disposal €556.42  --> €7,500.00
+  * PVC-insulated copper electrical cabling run (upper floor internal walls, approximately 45 linear meters) (House): Repair: materials €3,321.45, labor €6,180.58, disposal €1,997.97  --> €11,500.00
+  * Solid hardwood interior door frame (main bedroom entryway) (House): Repair: materials €355.33, labor €684.98, disposal €359.69  --> €1,400.00
+
+Assessed total: €52,740.00
+VAT 20%: €10,548.00
+Total assessed: €63,288.00

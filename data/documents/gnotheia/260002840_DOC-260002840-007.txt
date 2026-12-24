@@ -1,0 +1,17 @@
+Invoice No. F260002840
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Solid oak dining table (Household contents): Replacement item value  ... €1,896.21
+  - Six cushioned wooden dining chairs (Household contents): Replacement item value  ... €728.63
+  - Heavy wool area rug (Household contents): Replacement item value  ... €350.00
+  - Decorative ceramic floor vase (Household contents): Replacement item value  ... €7,003.70
+  - Primary exterior door lock assembly (Lock cylinder replacement expenses): Service: Material €207.76, Labor €249.49, Disposal €42.75  ... €500.00
+
+Subtotal: €10,478.54
+VAT 20%: €2,095.71
+Total: €12,574.25

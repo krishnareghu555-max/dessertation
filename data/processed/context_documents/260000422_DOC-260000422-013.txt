@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000422
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,318.17, labor €455.64, disposal €206.89  --> €1,980.70
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Apple MacBook Pro 14-inch M3 Space Gray (Electronic devices): Repair: materials €1,587.14, labor €461.09, disposal €115.50  --> €2,163.73
+  * Sony PlayStation 5 Slim Digital Edition (Electronic devices): Replacement item value  --> €644.97
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €253.43, labor €907.00, disposal €220.69  --> €1,381.12
+
+Assessed total: €9,017.72
+VAT 20%: €1,803.54
+Total assessed: €10,821.26

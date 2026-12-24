@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Date: 2026-02-09
+Location: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Monitoring Station ID: SYN-WS-04-24
+METEOROLOGICAL OBSERVATIONS:
+From 2026-02-07 12:00 through 2026-02-09 06:00 local time, Station SYN-WS-04-24 recorded a continuous severe winter storm event. Ambient air temperature reached -8°C during peak accumulation. Total fresh snowfall depth measured 45 cm over a 36-hour duration. Average wind speed was 12 km/h from the northwest, facilitating uniform snow drift distribution across exposed surfaces. Hydrological sensors confirmed stable ground saturation with no concurrent surface inundation or groundwater rise.
+SEVERITY CLASSIFICATION:
+HIGH — Acute snow load event. Meteorological parameters confirm rapid structural stress potential consistent with regional design threshold exceedance for unheated auxiliary structures.

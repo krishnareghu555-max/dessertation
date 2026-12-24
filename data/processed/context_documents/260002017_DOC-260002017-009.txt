@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-07-15-SYN10
+REPORT DATE: 2026-07-15
+SUBJECT: SEVERE CONVECTIVE WEATHER EVENT AND ATMOSPHERIC CONDITIONS
+REPORTING COORDINATES: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+1. EVENT CLASSIFICATION AND SUMMARY
+On 15 July 2026, the National Hydrometeorological Institute documented a severe localized convective weather system affecting the reporting sector. The event is classified under the National Severe Weather Scale as Level 3: Intense Thunderstorm with Elevated Electrical Discharge Density. Monitoring stations within the immediate vicinity recorded parameters exceeding standard operational thresholds for the reporting period.
+2. METEOROLOGICAL MEASUREMENTS AND OBSERVATIONS
+Data was aggregated from primary reference station SYN-WS-10-04, located within a 2.5-kilometer radius of the reporting coordinates. The following parameters were logged between 14:15 and 17:45 local time:
+- Maximum Instantaneous Wind Gust: 88.4 km/h (direction: 240 degrees)
+- Accumulated Precipitation: 34.7 mm recorded within a 45-minute interval
+- Atmospheric Pressure: Rapid barometric depression observed, dropping from 1014.2 hPa to 993.8 hPa prior to storm onset
+- Ambient Temperature: Peak reading of 33.9 degrees Celsius preceding convective development; rapid cooling of 6.2 degrees Celsius observed during active precipitation phase
+- Lightning Activity: Integrated lightning detection network registered 164 cloud-to-ground discharges within a 5-kilometer radius of the reporting location. Peak electrical field intensity exceeded 12.5 kV/m, indicating highly active intra-cloud and cloud-to-ground charge separation.
+3. ATMOSPHERIC ANALYSIS
+The weather event was characterized by strong vertical wind shear and elevated convective available potential energy (CAPE > 2,400 J/kg). The rapid pressure drop and high discharge frequency confirm the presence of a mature supercell structure with intense updraft dynamics. No hydrological flooding or surface water accumulation exceeding standard drainage capacity was recorded at the reporting coordinates.
+4. OFFICIAL CERTIFICATION
+This report certifies that the recorded meteorological data accurately reflects the atmospheric conditions present at the specified location and time. The data is sourced from calibrated government monitoring equipment and is provided for technical verification purposes only.
+AUTHORIZED SIGNATORY:
+DR. SYN-KOVAČIK
+SENIOR METEOROLOGIST, NHMI REGIONAL DIVISION

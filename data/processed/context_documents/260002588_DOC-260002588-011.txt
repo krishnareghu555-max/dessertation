@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002588
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Double-brick load-bearing basement wall (House): Repair: materials €2,487.95, labor €4,550.49, disposal €1,561.56  --> €8,600.00
+  * Solid timber floor joists supporting first-floor ceiling (House): Replacement item value  --> €11,500.00
+  * uPVC front entrance door with integrated glazing panel (House): Replacement item value  --> €1,305.00
+  * Steel reinforced window frames in living room (House): Repair: materials €602.73, labor €1,047.95, disposal €129.32  --> €1,780.00
+  * Internal plasterboard partition walls (House): Replacement item value  --> €9,200.00
+  * Roof truss structural supports (House): Repair: materials €5,329.55, labor €11,382.94, disposal €2,787.51  --> €19,500.00
+
+Assessed total: €51,885.00
+VAT 20%: €10,377.00
+Total assessed: €62,262.00

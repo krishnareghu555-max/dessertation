@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000662
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * terry cotton bath mat (Household contents): Replacement item value  --> €76.27
+  * woven seagrass laundry basket (Household contents): Replacement item value  --> €150.00
+  * linen shower curtain (Household contents): Repair: materials €304.94, labor €48.91, disposal €38.15  --> €392.00
+  * hardcover literature volume set (Household contents): Repair: materials €709.69, labor €138.04, disposal €165.08  --> €1,012.81
+  * ceramic decorative accent vase (Household contents): Repair: materials €161.06, labor €71.03, disposal €19.11  --> €251.20
+  * wool blend throw blanket (Household contents): Repair: materials €244.19, labor €73.80, disposal €0.51  --> €318.50
+
+Assessed total: €2,200.78
+VAT 20%: €440.16
+Total assessed: €2,640.94

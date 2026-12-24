@@ -1,0 +1,31 @@
+OFFICIAL INCIDENT RESPONSE REPORT
+DEPARTMENT: SYN-FIRE-BRIGADE-04
+REPORT REFERENCE: FB-2026-0807-TRAC-01
+DATE OF INCIDENT: 2026-08-07
+INCIDENT DATA:
+LOCATION: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+CALL RECEIVED: 16:45
+ARRIVAL ON SCENE: 17:02
+WEATHER CONDITIONS: Severe heatwave; ambient temperature exceeding 35°C; extremely dry.
+CREW DEPLOYMENT:
+UNIT: Engine Company 4
+PERSONNEL: Officer J. Novak, Firefighter A. Hanzel, Firefighter B. Kollar.
+EQUIPMENT UTILIZED:
+- Water Tender (12,000L capacity)
+- Foam Concentrate (AFFF)
+- Thermal Imaging Camera (TIC)
+- Positive Pressure Ventilation (PPV) Fan
+- Personal Protective Equipment (Turnout Gear)
+INCIDENT NARRATIVE AND ACTIONS TAKEN:
+Upon dispatch, the responding unit was advised of a vehicle fire in an agricultural field adjacent to a residential property. Upon arrival at 17:02, the crew observed heavy black smoke drifting from the field into the dwelling at the subject address. The primary fire origin was identified as an agricultural tractor located approximately 15 meters from the property boundary line.
+The vehicle was fully engulfed in flames, specifically centered around the radiator and cooler assembly. Investigation indicates a mechanical failure in the cooling system precipitated by extreme ambient heat conditions, leading to spontaneous ignition.
+Fire spread analysis determined that wind currents carried superheated smoke, soot, and embers across the property line. These airborne particulates infiltrated the main dwelling through open ground-floor windows. Interior assessment via Thermal Imaging Camera revealed elevated temperatures and significant smoke accumulation throughout the ground floor, including the living room, home office, family room, and kitchen areas.
+IMMEDIATE OPERATIONAL ACTIONS:
+1. Perimeter established to ensure public safety and prevent unauthorized access.
+2. Direct water stream applied to the tractor engine block to suppress combustion and cool the metal chassis.
+3. Foam application utilized to blanket the vehicle and prevent re-ignition.
+4. Positive Pressure Ventilation deployed to extract smoke and lower temperatures within the residential structure.
+5. Interior examination confirmed that the smoke infiltration caused significant thermal and chemical damage to sensitive electronic equipment located within the affected rooms. Visual inspection revealed melted components and charred casings on televisions, computers, and gaming consoles situated in the living areas and offices.
+ASSESSMENT:
+The agricultural tractor is a total loss due to fire. The residential structure sustained no physical structural damage to the building shell. However, extensive smoke and heat infiltration resulted in severe damage to movable household contents, specifically electronic devices. The scene was rendered safe and handed over to the property owner at 18:45.
+OFFICER SIGNATURE: J. Novak, SYN-Fire-Brigade-04

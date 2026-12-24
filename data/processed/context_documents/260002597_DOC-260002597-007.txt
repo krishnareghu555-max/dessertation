@@ -1,0 +1,17 @@
+Invoice No. F260002597
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Solid oak executive writing desk (Household contents): Replacement item value  ... €1,368.38
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Pair of brass ornamental bookends (Household contents): Replacement item value  ... €1,891.02
+  - Ceramic glazed display vase (Household contents): Replacement item value  ... €13,275.97
+  - Upholstered velvet reading armchair (Household contents): Replacement item value  ... €1,936.26
+
+Subtotal: €18,821.63
+VAT 20%: €3,764.33
+Total: €22,585.96

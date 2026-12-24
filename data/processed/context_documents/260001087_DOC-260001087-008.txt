@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001087
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-07-22
+
+Damage assessment:
+  * Mid-century modern velvet armchair (Household contents): Replacement item value  --> €1,975.44
+  * Hand-woven wool area rug (Household contents): Repair: materials €299.12, labor €61.91, disposal €27.47  --> €388.50
+  * Solid oak floor-standing bookcase (Household contents): Repair: materials €681.04, labor €291.94, disposal €32.40  --> €1,005.38
+  * Egyptian cotton sateen bedding set (Household contents): Replacement item value  --> €871.72
+  * Porcelain stoneware dinner collection (Household contents): Repair: materials €1,934.50, labor €743.41, disposal €45.75  --> €2,723.66
+
+Assessed total: €6,964.70
+VAT 20%: €1,392.94
+Total assessed: €8,357.64

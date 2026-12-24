@@ -1,0 +1,17 @@
+Invoice No. F260002956
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - 3-seater beige linen sofa (Household contents): Replacement item value  ... €3,655.72
+  - Wool blend geometric pattern area rug (Household contents): Material €230.29, Labor €88.51, Disposal €31.20  ... €350.00
+  - Solid oak rectangular coffee table (Household contents): Material €2,133.73, Labor €666.18, Disposal €137.04  ... €2,936.95
+  - Heavyweight grey cotton blackout curtains (Household contents): Material €205.97, Labor €39.03, Disposal €48.06  ... €293.06
+  - White ceramic stoneware dinner service set (Household contents): Material €363.04, Labor €131.97, Disposal €31.20  ... €526.21
+
+Subtotal: €7,761.94
+VAT 20%: €1,552.39
+Total: €9,314.33

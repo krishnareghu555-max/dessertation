@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-12
+- Policy ID: PZ-PHI-000000013
+- Claim ID: 260002312
+- Date of loss: 2026-07-27
+- Date reported: 2026-07-28
+- Risk: Overvoltage
+- Cause of loss: Faulty internal wiring causing structural damage from localized overvoltage and overheating
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Faulty internal wiring causing structural damage from localized overvoltage and overheating
+- Contact address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+- Contact phone: SYN-Phone+884 15 000015
+- Contact IBAN: VLT00 0000 0000 0000 0000 16
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €4287
+- Apple MacBook Pro 14-inch Laptop (M3 Chip) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2947
+- Mid-century style velvet upholstered armchair (Household contents / Overvoltage): REPAIR  Estimated cost: €1500
+- Solid oak rectangular dining table (Household contents / Overvoltage): REPAIR  Estimated cost: €800
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+Incident Overview
+I am SYN-Given-12 SYN-Family-12, the policyholder under policy PZ-PHI-000000013, submitting claim 260002312 regarding a loss that occurred on the evening of Monday, July 27, 2026, at my primary residence located at 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country. We were occupying the property when a severe summer thunderstorm struck our area, bringing heavy rain and frequent lightning strikes. At that moment, a critical failure occurred within our home’s electrical system. The root cause was faulty internal wiring causing structural damage from localized overvoltage and overheating. This failure sent a sudden, high-voltage surge through the affected circuits, instantly destroying connected electronics and damaging nearby household furnishings. As soon as I noticed the smoke and heard the electrical fault, I took immediate action by disconnecting the affected equipment from power to prevent further damage.
+Damaged Items
+The overvoltage surge directly impacted four specific items within the home. In the living room, my Samsung QN90B 65-inch Neo QLED Smart Television was completely destroyed; the display panel went entirely black and visible charring surrounds the input ports from the voltage spike. Also situated in the living room, directly adjacent to the compromised wall outlet, my mid-century style velvet upholstered armchair sustained burn damage, showing distinct circular scorch marks and singeing on the fabric consistent with electrical arcing. In my home office, the Apple MacBook Pro 14-inch laptop resting on my desk short-circuited upon impact; the internal logic board failed and the battery thermally deformed due to the instantaneous surge. Finally, in the dining room near the compromised junction box, my solid oak rectangular dining table developed significant heat warping and discoloration across the tabletop surface directly above the overheating wiring cavity.
+Declarations
+I confirm that all damaged household contents described above are owned by me or permanent members of my household and are kept at this address for personal use. I declare that this insured location is used exclusively for private residential purposes and has not been converted to commercial use. There have been no material increases in risk, no changes to the property’s intended use, and no periods of long-term unoccupancy leading up to the loss. I took immediate mitigating action by cutting power to the affected circuits the moment the incident began to limit further damage. I fully allow inspection of the property and have preserved all damaged items alongside photographic documentation pending further assessment. I can be contacted regarding this claim at SYN-Phone+884 15 000015, and settlement may be directed to my account VLT00 0000 0000 0000 0000 16 held at SYN-Bank-1.

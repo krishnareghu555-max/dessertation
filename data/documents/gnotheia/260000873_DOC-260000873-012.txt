@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000873
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-02-03
+
+Damage assessment:
+  * Tempered safety glass pane (fixed skylight unit) (House): Replacement item value  --> €6,960.00
+  * Aluminum structural mounting frame (House): Repair: materials €2,350.07, labor €4,153.33, disposal €996.60  --> €7,500.00
+  * Gypsum plasterboard ceiling sheet (House): Repair: materials €3,365.69, labor €4,363.41, disposal €1,170.90  --> €8,900.00
+  * Softwood timber roof rafter (House): Repair: materials €4,798.63, labor €8,884.22, disposal €3,717.15  --> €17,400.00
+  * Mineral wool thermal insulation batts (House): Replacement item value  --> €3,400.00
+
+Assessed total: €44,160.00
+VAT 20%: €8,832.00
+Total assessed: €52,992.00

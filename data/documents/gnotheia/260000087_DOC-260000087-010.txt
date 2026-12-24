@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000087
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Main uPVC waste pipe gooseneck assembly (Flat): Replacement item value  --> €276.00
+  * Fixed ceramic tile floor surfacing (Flat): Repair: materials €2,964.59, labor €3,571.73, disposal €503.68  --> €7,040.00
+  * Cementitious bonded floor screed (Flat): Repair: materials €2,255.97, labor €4,083.67, disposal €1,160.36  --> €7,500.00
+  * Interior partition wall plaster finish (Flat): Repair: materials €1,384.35, labor €2,867.22, disposal €1,388.43  --> €5,640.00
+
+Assessed total: €20,456.00
+VAT 20%: €4,091.20
+Total assessed: €24,547.20

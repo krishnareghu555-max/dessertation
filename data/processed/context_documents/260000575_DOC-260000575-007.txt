@@ -1,0 +1,17 @@
+Invoice No. F260000575
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Mid-century modern fabric accent chair (Household contents): Material €577.51, Labor €145.37, Disposal €43.27  ... €766.15
+  - Large woven wool hallway runner (Household contents): Replacement item value  ... €1,923.97
+  - Solid oak freestanding bookcase (Household contents): Material €1,033.04, Labor €332.03, Disposal €75.22  ... €1,440.29
+  - Egyptian cotton duvet cover set (Household contents): Material €600.79, Labor €96.87, Disposal €47.63  ... €745.29
+  - Ceramic decorative bowl set (Household contents): Material €74.34, Labor €20.24, Disposal €5.42  ... €100.00
+
+Subtotal: €4,975.70
+VAT 20%: €995.14
+Total: €5,970.84

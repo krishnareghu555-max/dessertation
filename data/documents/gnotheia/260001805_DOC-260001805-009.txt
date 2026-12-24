@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0831-SYN08-MET
+Date of Issue: 2026-08-31
+Reporting Period: 2026-08-31, 12:00 – 18:00 Local Time
+1. EXECUTIVE SUMMARY
+This report provides the official technical assessment of the meteorological and hydrological conditions observed on 31 August 2026, impacting the locality of 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country. Data collected from primary surface observation stations, Doppler radar networks, and lightning mapping arrays confirm the occurrence of a severe, highly electrified convective thunderstorm complex. The event exhibited extreme atmospheric instability, intense precipitation rates, and a high density of high-current cloud-to-ground discharges. The observed parameters are consistent with a localized severe weather event capable of exerting significant mechanical and electrical stress upon surface structures.
+2. SYNOPTIC AND MESOSCALE ENVIRONMENT
+On the date of the event, the regional synoptic pattern was characterized by a deepening low-pressure trough moving across central SYN-Country, interacting with a stagnant warm front. Surface temperatures reached peak diurnal values exceeding 32°C, while dew point temperatures remained elevated near 24°C, resulting in a precipitable water content (PWC) anomaly of +18% relative to the 30-year climatological mean for the region. This thermodynamic setup generated a Convective Available Potential Energy (CAPE) value exceeding 3,200 J/kg, indicating an environment highly favorable for the development of strong updrafts and severe convective storms. Low-level wind shear values between 0–1 km altitude were measured at approximately 25 knots, promoting organized storm cell rotation and longevity.
+3. LOCAL OBSERVATIONAL DATA (STATION SYN-OBS-08A)
+Primary meteorological data was recorded at the certified surface station SYN-OBS-08A, located within a 1.2-kilometer radius of the reported event coordinates. The following measurements were logged during the peak intensity window (14:15 – 15:45 Local Time):
+- Barometric Pressure: A rapid pressure tendency was recorded, with a drop of 12 hPa over a 45-minute interval, followed by a sharp rebound indicative of a localized microburst or downburst outflow.
+- Wind Speed and Direction: Sustained winds averaged 48 km/h from the southwest, with peak gusts reaching 98 km/h. The wind profile exhibited significant gustiness and rapid directional shifts consistent with a mature supercell outflow boundary.
+- Precipitation: Total accumulated rainfall for the event was measured at 47.6 mm. Peak intensity reached 22 mm per hour between 14:30 and 14:45. Raindrop size distribution analysis indicated a high proportion of large-diameter hydrometeors, suggesting strong updrafts capable of supporting heavy precipitation loads.
+- Temperature and Humidity: Ambient temperature dropped rapidly from 32.4°C to 21.8°C due to evaporative cooling associated with the heavy rainfall and downdrafts. Relative humidity spiked to 98% during the peak precipitation phase.
+4. ATMOSPHERIC ELECTRICITY AND LIGHTNING METRICS
+The National Lightning Detection Network (NLDN) recorded a significant increase in electrical activity over the SYN-City-08 sector. Between 13:00 and 16:00, the cloud-to-ground (CG) lightning strike density reached 42 strikes per square kilometer per hour. 
+Critical electrical parameters relevant to the event include:
+- Peak Current Magnitude: Multiple return strokes were recorded with peak currents exceeding 80 kA. One discharge event in the immediate vicinity registered a preliminary stroke current estimate of 115 kA, indicating a high-energy direct strike potential.
+- Charge Transfer: The total charge transfer for the dominant storm cell was measured at approximately 250 Coulombs.
+- Strike Proximity Analysis: Radar-located strike data confirms a high concentration of CG discharges within a 500-meter radius of the reported coordinates. The electrical environment exhibited extreme potential gradient conditions, creating a high probability of upward streamer initiation from elevated structures.
+5. HYDROLOGICAL AND SURFACE CONDITIONS
+Prior to the event, soil moisture indices for the region were already elevated due to antecedent rainfall. The intense precipitation rate of 22 mm/hr exceeded the local soil infiltration capacity, resulting in rapid surface runoff generation. Localized ponding and temporary surface saturation were observed across the urban grid. While no major riverine flooding occurred, the rapid accumulation of surface water contributed to increased hydrostatic load on subsurface drainage systems and structural foundations.
+6. SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the integrated analysis of observational data, the event is classified under the following official NHMI severity indices:
+- Thunderstorm Severity Index: Level 4 (Severe)
+- Lightning Hazard Level: Extreme (High-Energy Discharge)
+- Wind Gust Severity: Moderate-Severe (Microburst potential confirmed)
+- Precipitation Intensity: Heavy (Localized flash flood potential)
+The combination of extreme CAPE, high peak lightning currents, and rapid pressure fluctuations created a meteorological environment characterized by severe physical stressors. The recorded atmospheric electrical parameters are fully consistent with the occurrence of a high-energy direct lightning discharge event. The mechanical forces generated by the wind gusts and pressure differentials, combined with the extreme electrical potential, present a clear causal meteorological pathway for the reported structural and environmental impacts.
+7. CONCLUSION
+The National Hydrometeorological Institute confirms that on 31 August 2026, a severe, highly electrified thunderstorm impacted the specified location. The recorded meteorological and hydrological parameters—including peak lightning currents exceeding 100 kA, wind gusts near 100 km/h, and rapid pressure fluctuations—constitute a severe weather event of significant magnitude. These conditions are scientifically consistent with the mechanisms required to produce high-energy direct strike impacts and associated structural stress.
+Authorized by:
+Dr. E. V. SYN-Name
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 00 12345678
+Report End.

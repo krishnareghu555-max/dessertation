@@ -1,0 +1,17 @@
+Invoice No. F260001646
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Internal plasterboard partition wall between kitchen and living room (Flat): Material €1,882.41, Labor €3,615.45, Disposal €502.14  ... €6,000.00
+  - uPVC casement window assembly in primary cooking area (Flat): Replacement item value  ... €1,200.00
+  - Timber-framed front entry door jamb and threshold (Flat): Material €191.61, Labor €541.72, Disposal €66.67  ... €800.00
+  - Suspended lightweight acoustic ceiling grid in corridor (Flat): Material €2,045.84, Labor €3,429.84, Disposal €524.32  ... €6,000.00
+  - Ceramic tile flooring installation in central food preparation zone (Flat): Material €1,041.28, Labor €2,798.50, Disposal €1,160.22  ... €5,000.00
+
+Subtotal: €19,000.00
+VAT 20%: €3,800.00
+Total: €22,800.00

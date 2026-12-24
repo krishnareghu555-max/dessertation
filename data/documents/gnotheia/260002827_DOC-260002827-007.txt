@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-27
+- Policy ID: PZ-PBI-500000028
+- Claim ID: 260002827
+- Date of loss: 2026-07-06
+- Date reported: 2026-07-07
+- Risk: Backflow waste
+- Cause of loss: Sewage backed up through utility room drains
+- Loss summary: Damage to House
+- Damage description: Sewage backed up through utility room drains
+- Contact address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+- Contact phone: SYN-Phone+884 30 000030
+- Contact IBAN: VLT00 0000 0000 0000 0000 31
+Damaged items
+- Reinforced concrete floor slab (House / Backflow waste): REPAIR  Estimated cost: €11500
+- Load-bearing brick masonry wall base (House / Backflow waste): REPAIR  Estimated cost: €8000
+- Cast iron soil stack connection (House / Backflow waste): REPLACEMENT  Estimated cost: €8000
+- Cementitious tile adhesive layer (House / Backflow waste): REPAIR  Estimated cost: €9000
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains; Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+My name is SYN-Given-1 SYN-Family-27, and I am submitting this claim under policy ID PZ-PBI-500000028 for claim reference 260002827. The incident occurred at my residence located at 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country. I can be reached at SYN-Phone+884 30 000030, and my bank details for settlement are IBAN VLT00 0000 0000 0000 0000 31.
+On Monday, July 6, 2026, during a hot and dry summer afternoon, sewage unexpectedly backed up through the utility room drains. I reported the loss the following day on July 7, 2026. The property was occupied at the time. The backflow caused substantial structural damage to the house within that specific room. The reinforced concrete floor slab became heavily saturated with raw sewage, compromising its surface layers. The lower section of the load-bearing brick masonry wall was contaminated by stagnant effluent, causing the plaster to delaminate and requiring the bricks to be cleaned. The primary cast iron soil stack connection corroded and suffered joint separation, which contributed to the pressurized backflow. Furthermore, the cementitious tile adhesive layer beneath the flooring was chemically compromised and softened by prolonged contact with the sewage, necessitating its complete removal.
+Upon discovering the overflow, I immediately stopped using the affected drains to prevent further backup. I contained the spilled water, began cleaning the affected area, and moved all undamaged belongings away from the utility room to protect them from contamination.
+I declare and confirm that I am the legal owner of this residential house and that it is used primarily for its intended residential purpose. There have been no material increases in risk, no changes to the property’s use, and no periods of long-term unoccupancy. Immediate mitigating action was taken to prevent further damage. I fully allow inspection of the property and have preserved the damaged structural elements and provided photographic documentation before any permanent repairs are undertaken.

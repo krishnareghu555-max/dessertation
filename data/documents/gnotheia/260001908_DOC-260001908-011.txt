@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001908
+Assessor: SYN-Inspector-87993
+Address: 81 SYN-Street-87993, SYN-City-03, KRP-47 01, SYN-Country
+Property Address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 92 087992
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Heavy-duty integrated garage door operator motor assembly mounted to ceiling beams (House): Replacement item value  --> €1,290.00
+  * Primary electrical distribution board control relay module installed in utility room (House): Repair: materials €466.05, labor €570.24, disposal €373.71  --> €1,410.00
+  * Internal fixed copper wiring branch circuit running between the distribution board and the garage sector (House): Repair: materials €169.40, labor €454.15, disposal €112.45  --> €736.00
+  * Wall-mounted residual current device (RCD) protective switch unit (House): Replacement item value  --> €9,500.00
+
+Assessed total: €12,936.00
+VAT 20%: €2,587.20
+Total assessed: €15,523.20

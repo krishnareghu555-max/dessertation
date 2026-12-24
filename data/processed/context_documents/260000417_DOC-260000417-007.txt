@@ -1,0 +1,18 @@
+Invoice No. F260000417
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - External cast iron gas supply pipeline (House): Replacement item value  ... €8,000.00
+  - Red brick load-bearing exterior wall (House): Material €2,561.44, Labor €6,649.34, Disposal €789.22  ... €10,000.00
+  - Solid oak floor joists (House): Replacement item value  ... €12,000.00
+  - Internal partition plasterboard wall (House): Replacement item value  ... €10,000.00
+  - uPVC double-glazed window unit (House): Replacement item value  ... €2,000.00
+  - Ceramic tiled flooring surface (House): Material €1,931.00, Labor €4,349.94, Disposal €1,719.06  ... €8,000.00
+
+Subtotal: €50,000.00
+VAT 20%: €10,000.00
+Total: €60,000.00

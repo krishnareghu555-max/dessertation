@@ -1,0 +1,39 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-96
+- Policy ID: PZ-PHI-000000097
+- Claim ID: 260000996
+- Date of loss: 2026-08-14
+- Date reported: 2026-08-17
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+- Contact phone: SYN-Phone+884 99 000099
+- Contact IBAN: VLT00 0000 0000 0000 0001 00
+Damaged items
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1200
+- ASUS RT-AX88U Dual-Band Wireless Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+- Apple MacBook Air 13-inch M2 Notebook Computer (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2300
+- Stainless Steel Digital Microwave Oven (Household contents / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Three-Seater Beige Fabric Sofa (Household contents / Overvoltage): REPAIR  Estimated cost: €950
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Details
+My name is SYN-Given-18 SYN-Family-96, and I am submitting this claim under policy number PZ-PHI-000000097 with reference claim ID 260000996. The loss occurred at my primary residence located at 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country. For correspondence regarding this matter, please contact me via phone at SYN-Phone+884 99 000099 or use my registered banking details ending in VLT00 0000 0000 0000 0001 00.
+Incident Description
+On the evening of Friday, August 14, 2026, a severe summer thunderstorm brought intense cloud-to-ground lightning strikes and heavy rainfall to the vicinity of my home. A direct lightning strike induced a high-voltage surge into the local utility grid that propagated into my property. This event resulted in lightning overvoltage damaged the main electrical entrance panel and distribution board, causing an immediate and catastrophic power spike throughout the house. The surge instantly destroyed multiple plugged-in electronic devices and caused thermal damage to adjacent household furnishings.
+Description of Damage
+The overvoltage event caused widespread destruction to my privately owned household contents. In the living room, my LG OLED television short-circuited, burning out its internal circuitry and leaving permanent vertical white lines across the screen. Also in the living room, conductive sparks ejected from the overloaded wall socket scorched the fabric of my three-seater beige sofa, leaving distinct circular burn holes on the armrest and front cushion. In the hallway cabinet, my ASUS wireless router was destroyed with a heavily charred circuit board and melted Ethernet ports. My Apple MacBook Air, plugged into a bedroom outlet at the time of the strike, suffered a fried power supply and motherboard with a cracked charging brick. Finally, in the kitchen, the digital control system of my stainless steel microwave oven fused completely, leaving the display black and the internal board visibly charred.
+Mitigation and Professional Assessment
+Immediately following the incident, I disconnected all affected equipment from power to prevent further damage. I subsequently arranged for a certified building electrician to inspect the distribution board, who confirmed the external overvoltage origin of the damage and ruled out internal wiring defects or gradual wear.
+Declarations
+I hereby confirm the following statements regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

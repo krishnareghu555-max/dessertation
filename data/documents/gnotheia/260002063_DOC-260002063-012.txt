@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002063
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * High-back velvet armchair (Household contents): Replacement item value  --> €2,007.55
+  * Hand-woven wool area rug (Household contents): Repair: materials €247.40, labor €99.15, disposal €41.95  --> €388.50
+  * Solid oak display cabinet (Household contents): Replacement item value  --> €2,144.45
+  * Heavy linen drapes (Household contents): Repair: materials €370.74, labor €133.41, disposal €24.62  --> €528.77
+  * Cotton kitchen towel set (Household contents): Repair: materials €155.18, labor €32.09, disposal €32.62  --> €219.89
+
+Assessed total: €5,289.16
+VAT 20%: €1,057.83
+Total assessed: €6,346.99

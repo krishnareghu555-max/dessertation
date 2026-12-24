@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000596
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Rendered finish on lower-level perimeter wall (Flat): Repair: materials €2,043.26, labor €2,682.00, disposal €774.74  --> €5,500.00
+  * Reinforced concrete ground-floor slab (Flat): Repair: materials €1,664.05, labor €3,953.87, disposal €1,742.08  --> €7,360.00
+  * Bituminous external cavity tanking membrane (Flat): Repair: materials €1,493.25, labor €2,509.65, disposal €497.10  --> €4,500.00
+  * Gypsum plasterboard interior partition wall (Flat): Replacement item value  --> €5,500.00
+  * Steel-framed basement access door surround (Flat): Repair: materials €188.60, labor €409.01, disposal €162.39  --> €760.00
+
+Assessed total: €23,620.00
+VAT 20%: €4,724.00
+Total assessed: €28,344.00

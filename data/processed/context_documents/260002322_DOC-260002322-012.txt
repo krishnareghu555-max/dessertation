@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002322
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-10-04
+
+Damage assessment:
+  * Terracotta plain clay roof tiles (House): Repair: materials €4,831.78, labor €11,074.94, disposal €2,293.28  --> €18,200.00
+  * Softwood roof rafter beams (House): Replacement item value  --> €17,400.00
+  * White uPVC double-glazed casement window (House): Replacement item value  --> €1,900.00
+  * Exterior cement-based render coating (House): Repair: materials €2,031.31, labor €4,012.70, disposal €1,455.99  --> €7,500.00
+  * Aluminum box gutter and fascia trim assembly (House): Repair: materials €1,547.59, labor €3,793.30, disposal €2,159.11  --> €7,500.00
+
+Assessed total: €52,500.00
+VAT 20%: €10,500.00
+Total assessed: €63,000.00

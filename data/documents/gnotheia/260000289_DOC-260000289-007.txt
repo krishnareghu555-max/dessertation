@@ -1,0 +1,17 @@
+Invoice No. F260000289
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - Solid oak dining chair (Household contents): Material €529.83, Labor €137.44, Disposal €63.47  ... €730.74
+  - Woven jute area rug (Household contents): Material €239.43, Labor €47.62, Disposal €62.95  ... €350.00
+  - Cotton linen kitchen curtain panel (Household contents): Replacement item value  ... €350.00
+  - Bamboo chop block (Household contents): Material €1,365.22, Labor €341.87, Disposal €270.88  ... €1,977.97
+  - Wooden storage stool (Household contents): Material €338.88, Labor €54.51, Disposal €23.59  ... €416.98
+
+Subtotal: €3,825.69
+VAT 20%: €765.14
+Total: €4,590.83

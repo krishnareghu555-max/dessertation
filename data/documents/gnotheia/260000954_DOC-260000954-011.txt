@@ -1,0 +1,14 @@
+Invoice No. F260000954
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - kitchen appliances and utensils (Household contents): Material €264.16, Labor €66.51, Disposal €19.33  ... €350.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €419.29, Labor €792.04, Disposal €244.07  ... €1,455.40
+
+Subtotal: €1,805.40
+VAT 20%: €361.08
+Total: €2,166.48

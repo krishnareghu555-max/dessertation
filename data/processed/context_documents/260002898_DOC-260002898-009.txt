@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002898
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Water-swollen oak parquet flooring (House): Repair: materials €2,235.91, labor €3,573.15, disposal €1,470.94  --> €7,280.00
+  * Compromised concrete foundation footing (House): Repair: materials €1,829.88, labor €4,928.94, disposal €201.18  --> €6,960.00
+  * Water-stained interior plasterboard wall paneling (House): Repair: materials €2,386.26, labor €5,413.98, disposal €1,699.76  --> €9,500.00
+  * Rotten timber window sill casing (House): Replacement item value  --> €1,740.00
+  * Corroded galvanized steel drain pipe assembly (House): Repair: materials €111.90, labor €237.88, disposal €42.22  --> €392.00
+
+Assessed total: €25,872.00
+VAT 20%: €5,174.40
+Total assessed: €31,046.40

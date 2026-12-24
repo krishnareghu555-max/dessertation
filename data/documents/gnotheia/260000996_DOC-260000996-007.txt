@@ -1,0 +1,17 @@
+Invoice No. F260000996
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - ASUS RT-AX88U Dual-Band Wireless Router (Electronic devices): Replacement item value  ... €553.37
+  - Apple MacBook Air 13-inch M2 Notebook Computer (Electronic devices): Material €1,939.82, Labor €351.58, Disposal €112.72  ... €2,404.12
+  - Stainless Steel Digital Microwave Oven (Household contents): Replacement item value  ... €1,831.10
+  - Three-Seater Beige Fabric Sofa (Household contents): Material €1,089.49, Labor €253.61, Disposal €166.62  ... €1,509.72
+
+Subtotal: €8,001.57
+VAT 20%: €1,600.31
+Total: €9,601.88

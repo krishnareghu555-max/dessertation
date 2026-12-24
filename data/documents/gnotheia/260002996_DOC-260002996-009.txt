@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-07-09-SYN09-WEA
+Issuing Authority: NHMI Regional Monitoring Center, SYN-City-09
+Date of Issue: 2026-07-09
+Reporting Station ID: SYN-OBS-09-89 (Proximate Operational Node)
+Event Coordinates: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Localized Convective Storm with High-Velocity Wind Gusts and Intense Precipitation
+METEOROLOGICAL OBSERVATIONS:
+On 2026-07-09, beginning at approximately 18:45 local time, Station SYN-OBS-09-89 recorded the rapid development of a severe convective system within the immediate vicinity of the reporting coordinates. Atmospheric pressure exhibited a sharp decline of 9 hPa over a 45-minute interval, indicative of strong vertical updraft activity and localized thermodynamic instability.
+WIND PARAMETERS:
+Sustained wind speeds reached 68 km/h from the northwest quadrant. Peak gust velocities were recorded at 122 km/h between 19:15 and 19:45. These measurements were obtained using calibrated anemometric sensors positioned at standard regulatory height. The recorded gust intensity significantly exceeds the regional baseline threshold for wind-borne particulate transport and is consistent with atmospheric conditions capable of propelling lightweight debris across open residential perimeters.
+PRECIPITATION DATA:
+Total accumulated rainfall for the event duration was 48 millimeters. Peak precipitation intensity reached 22 millimeters per hour during the period of maximum wind activity. The rapid accumulation rate exceeded typical surface absorption capacity, resulting in immediate surface saturation and elevated runoff potential in the immediate vicinity of the reporting address.
+HYDROLOGICAL CONTEXT:
+Hydrological monitoring at the time of the event confirmed that all moisture accumulation was of strictly atmospheric origin. No subsurface hydrological anomalies, riverine flooding, or groundwater table elevation were detected within the SYN-City-09 monitoring network. The observed water ingress potential was exclusively the result of convective rainfall and wind-driven surface water displacement.
+SEVERITY ASSESSMENT:
+Based on the recorded parameters, the event is classified as a Level 3 Severe Weather Hazard. The combination of peak gust velocities exceeding 120 km/h and high-intensity convective rainfall created an environment conducive to the mechanical displacement of objects and rapid water penetration into residential zones. The meteorological data confirms the presence of a storm event possessing sufficient kinetic energy and hydrological volume to impact exposed or semi-exposed movable household contents within the specified location.
+The wind speed values reported herein represent the maximum recorded readings from the nearest operational meteorological node. While micro-climatic variations may exist at the precise point of impact, the station data conclusively establishes the occurrence of severe storm conditions exceeding standard environmental baselines for the date and location.
+CERTIFIED BY:
+Dr. SYN-Meteorologist-09
+Senior Atmospheric Physicist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

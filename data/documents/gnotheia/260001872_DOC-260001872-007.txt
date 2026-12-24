@@ -1,0 +1,16 @@
+Invoice No. F260001872
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Blue fabric wingback armchair (Household contents): Material €1,162.15, Labor €339.76, Disposal €322.22  ... €1,824.13
+  - Wool-blend area rug (Household contents): Material €245.62, Labor €72.65, Disposal €31.73  ... €350.00
+  - Oak-finish wooden nightstand (Household contents): Replacement item value  ... €547.05
+  - Cotton sateen bed linen set (Household contents): Material €161.06, Labor €59.29, Disposal €31.77  ... €252.12
+
+Subtotal: €2,973.30
+VAT 20%: €594.66
+Total: €3,567.96

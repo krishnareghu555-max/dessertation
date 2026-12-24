@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference Number: NHMI-2026-LT-0816-SYN09
+Date of Issue: 2026-08-16
+Reporting Authority: Storm Analysis & Lightning Detection Division, NHMI, SYN-Country
+SUBJECT: SEVERE CONVECTIVE STORM EVENT WITH HIGH-FREQUENCY LIGHTNING DISCHARGE
+1. EVENT OVERVIEW
+On 2026-08-16, between 15:30 and 17:45 local time, the NHMI automated monitoring network recorded a localized severe convective storm system traversing the KRP-09 administrative sector. The event is officially classified as a High-Intensity Electrical Storm (HI-ES) accompanied by microburst wind activity. The primary reporting coordinates for this assessment are 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country. Atmospheric instability parameters, including a Convective Available Potential Energy (CAPE) index exceeding 3,200 J/kg, established optimal conditions for rapid vertical cloud development and frequent cloud-to-ground (CG) lightning discharges during the late afternoon window.
+2. METEOROLOGICAL MEASUREMENTS
+Synoptic data collected from the nearest calibrated station (Station ID: SYN-MET-09-PRIMARY, located 1.2 km from reporting coordinates) logged the following peak parameters during the event duration:
+- Maximum Gust Wind Speed: 98 km/h (Direction: NW 310°)
+- Sustained Wind Speed: 62 km/h
+- Total Accumulated Precipitation: 42.5 mm
+- Peak Rainfall Intensity: 28 mm/hour
+- Minimum Barometric Pressure: 998.4 hPa
+- Ambient Air Temperature: 28.4°C (pre-frontal), dropping to 19.1°C post-front passage
+- Relative Humidity: Increased from 45% to 96% within 15 minutes
+3. LIGHTNING ACTIVITY METRICS
+The NHMI wide-area lightning detection array recorded a significant concentration of electrical discharge activity directly overlying the reporting sector. The following electrical parameters were verified:
+- Total Cloud-to-Ground Strikes (3km radius): 147 events
+- Peak Strike Density: 24 strikes per square kilometer per minute
+- Average Peak Current Amplitude: 42 kA
+- Closest Recorded Strike Proximity: < 200 meters from the specified reporting coordinates
+These metrics confirm a direct high-energy electrical environment. The proximity and amplitude of the recorded discharges indicate a substantial probability of induced electromagnetic transients and conductive overvoltage surges propagating through fixed external infrastructure and grounding systems.
+4. HYDROLOGICAL CONTEXT
+Soil moisture sensors in the vicinity indicated pre-event saturation levels at 88%. The rapid precipitation intensity generated immediate surface runoff, classified as a Type II hydrograph response. While no fluvial flooding was recorded at the street level, the elevated ground conductivity resulting from soil saturation typically exacerbates the lateral propagation of lightning-induced ground currents.
+5. SEVERITY CLASSIFICATION & CONCLUSION
+Based on the aggregated synoptic and electrical data, the NHMI assigns this event a Severity Index of 7.8/10 (Category: Extreme Electrical Hazard). The measured parameters confirm that the atmospheric conditions on 2026-08-16 were sufficient to generate destructive electrical surges and wind-loading forces exceeding standard residential design tolerances. This report serves as the official technical verification of the meteorological parameters present at the time of the reported incident.
+AUTHORIZED BY:
+Dr. A. V. Novák
+Senior Lead Meteorologist, Storm Analysis Division
+National Hydrometeorological Institute (NHMI), SYN-Country

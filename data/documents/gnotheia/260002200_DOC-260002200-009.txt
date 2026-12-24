@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0706-103
+Classification: SEVERE CONVECTIVE PRECIPITATION EVENT
+EVENT IDENTIFICATION
+Date of Observation: 2026-07-06
+Reporting Period: 14:00 – 20:00 Local Time
+Primary Monitoring Station: SYN-03-KRP17 (Automated Surface Observing Network)
+Geographic Coordinates: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+METEOROLOGICAL OBSERVATIONS
+On the specified date, the target region experienced a high-intensity summer convective storm system characterized by rapid atmospheric instability and extreme localized precipitation. Synoptic analysis confirms the interaction of a low-pressure trough with warm, moisture-laden air masses, resulting in significant convective development directly over the reported coordinates.
+Quantitative measurements recorded by Station SYN-03-KRP17 indicate the following parameters:
+Precipitation Intensity: Peak hourly rate of 72 mm/h recorded between 16:15 and 17:00. Cumulative rainfall for the event period reached 158 mm.
+Wind Conditions: Sustained winds of 45 km/h with gusts peaking at 98 km/h from the southwest quadrant, contributing to horizontal rain dispersion and reduced visibility.
+Atmospheric Pressure: Barometric pressure dropped sharply to 996 hPa prior to peak precipitation, indicating strong convective lift and unstable air column dynamics.
+Temperature & Humidity: Ambient temperature maintained at 29°C with relative humidity exceeding 94%, creating fully saturated surface conditions.
+Runoff Potential Index: Measured at 9.6/10, indicating near-instantaneous surface saturation and minimal natural infiltration capacity.
+HYDROLOGICAL ANALYSIS
+The extreme precipitation rates significantly exceeded standard surface absorption thresholds. Hydrological modeling confirms rapid accumulation of surface water within the immediate vicinity of the reported coordinates. The event generated substantial localized surface runoff, leading to temporary inundation conditions consistent with flash flood scenarios.
+Water depth estimates at ground level ranged between 18 cm and 40 cm during the peak phase of the storm. The primary mechanism of environmental impact was identified as direct surface inundation resulting from excessive atmospheric precipitation. The rapid onset and high volume of surface water created conditions capable of submerging ground-level objects and penetrating permeable barriers.
+SEVERITY CLASSIFICATION
+Based on the intensity of precipitation, wind velocity, and resultant surface water accumulation, this event is classified under NHMI Protocol 7 as a "Severe Convective Flash Flood Event." The meteorological parameters confirm that the environmental conditions were sufficient to generate significant surface water accumulation and localized inundation.
+OFFICIAL CERTIFICATION
+The National Hydrometeorological Institute certifies that the recorded weather data corresponds to an extreme precipitation event capable of generating significant surface water accumulation and localized inundation. The observed hydrological conditions align with the parameters required for flash flood classification. This report reflects verified meteorological and hydrological data only.
+Authorized by:
+Directorate of Atmospheric Sciences
+National Hydrometeorological Institute
+Date of Issuance: 2026-07-06

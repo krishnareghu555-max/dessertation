@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002951
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-07-22
+
+Damage assessment:
+  * Main Fused Distribution Board Assembly (House): Replacement item value  --> €1,470.00
+  * Dual-Gang Ceramic-Backed Wall Socket Outlet (House): Replacement item value  --> €90.00
+  * Fixed Internal Copper Cabling Run (Kitchen Branch Circuit) (House): Repair: materials €7,126.73, labor €9,791.44, disposal €881.83  --> €17,800.00
+  * Underfloor Heating Manifold Control Unit (House): Replacement item value  --> €860.00
+  * External IP-Rated Weatherproof Socket Enclosure (House): Repair: materials €18.69, labor €53.92, disposal €17.39  --> €90.00
+
+Assessed total: €20,310.00
+VAT 20%: €4,062.00
+Total assessed: €24,372.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000678
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Reinforced masonry rear load-bearing wall (House): Repair: materials €1,734.73, labor €5,182.62, disposal €2,582.65  --> €9,500.00
+  * Concrete foundation retaining beam (House): Replacement item value  --> €7,500.00
+  * uPVC double-glazed patio door frame assembly (House): Repair: materials €327.20, labor €874.77, disposal €198.03  --> €1,400.00
+  * External cast iron soil stack pipe (House): Repair: materials €136.04, labor €189.36, disposal €34.60  --> €360.00
+  * Ground floor concrete screed layer (House): Repair: materials €3,373.30, labor €5,103.26, disposal €2,323.44  --> €10,800.00
+
+Assessed total: €29,560.00
+VAT 20%: €5,912.00
+Total assessed: €35,472.00

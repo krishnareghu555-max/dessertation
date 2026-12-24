@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+Report Date: 2026-07-25
+Event Date: 2026-07-25
+Reference ID: NHMI-2026-07-25-SYN05-FLOOD-01
+SUBJECT: Technical Assessment of Atmospheric and Fluvial Conditions at Designated Coordinates
+1. LOCATION AND MONITORING STATIONS
+Primary Fluvial Gauge: NHMI-SYN05-KRP01-RIVER
+Secondary Atmospheric Station: NHMI-SYN05-WEATHER-01
+Geospatial Reference: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Topographical Elevation: 142 meters above mean sea level
+2. METEOROLOGICAL PARAMETERS (19:00 - 23:00 LOCAL TIME)
+Atmospheric monitoring between 19:00 and 23:00 local time on 2026-07-25 recorded a high-intensity convective system consistent with severe summer thunderstorm activity.
+- Total Accumulated Precipitation: 87.3 millimeters (mm) within a four-hour observation window.
+- Peak Hourly Intensity: 34.2 mm/hour recorded at 20:15 local time.
+- Wind Conditions: Sustained speeds of 28 kilometers per hour (km/h) with peak gusts reaching 76 km/h from the southwest quadrant.
+- Barometric Pressure: Rapid decline from 1012 hectopascals (hPa) to 996 hPa preceding peak precipitation.
+- Ambient Temperature: Stable at 23.5 degrees Celsius.
+- Visibility: Reduced to less than 400 meters during peak convective activity due to rainfall density.
+3. HYDROLOGICAL PARAMETERS AND FLUVIAL DYNAMICS
+Hydrological monitoring at the adjacent River SYN-Flow-05 gauge station (ID: RIV-SYN05-04) documented a rapid hydrograph response directly correlated with the observed precipitation event.
+- Initial Water Level: 1.2 meters above normal base flow at 18:30 local time.
+- Peak Water Level: 4.9 meters above normal base flow recorded at 22:45 local time.
+- Volumetric Flow Rate: Increased from 12.5 cubic meters per second (m³/s) to 48.7 m³/s.
+- Embankment Status: Gauge data and field reconnaissance confirm exceedance of the designated floodplain threshold. Physical overtopping of the primary riverine embankment was observed at multiple coordinate points corresponding to the subject location.
+- Water Characteristics: Elevated turbidity and suspended sediment load consistent with rapid surface runoff and soil displacement.
+4. EVENT CLASSIFICATION AND SEVERITY
+Based on integrated atmospheric and fluvial data, this event is classified under NHMI Protocol as a "Level 4: Severe Pluvial-Fluvial Inundation Event." The rapid transition from intense convective precipitation to critical riverine overflow created conditions consistent with widespread structural inundation in low-lying zones.
+5. TECHNICAL CONCLUSION
+The recorded meteorological and hydrological data confirm that environmental conditions on 2026-07-25 met the technical criteria for a natural flood event driven by extreme precipitation and subsequent riverine breach. The magnitude of the hydrological event indicates substantial potential for property inundation and environmental disruption at the referenced coordinates during the late evening hours.
+AUTHORIZED SIGNATORY: Dr. A. V. K., Chief Hydrologist, NHMI-SYN05 Sector
+END OF REPORT

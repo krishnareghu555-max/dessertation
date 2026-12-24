@@ -1,0 +1,10 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-29
+Station ID: NHMI-SYN-07-LT
+Location: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+EVENT CLASSIFICATION: Severe Localized Summer Thunderstorm with Intense Lightning Activity (SLT-ILA)
+METEOROLOGICAL DATA:
+Automated monitoring at 16:45 UTC confirmed rapid convective development. Peak precipitation intensity: 52 mm/h. Maximum sustained wind gusts: 78 km/h. Lightning detection networks recorded 187 cloud-to-ground strikes within a 2 km radius during a 45-minute interval. Peak discharge current exceeded 115 kA, indicating a high-energy transient electromagnetic field.
+TECHNICAL ASSESSMENT:
+Atmospheric conditions confirm a severe electrostatic discharge event. Measured parameters align with mechanisms capable of inducing catastrophic overvoltage transients in local low-voltage electrical distribution grids.

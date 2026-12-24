@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001698
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Ceramic Wall Tile Strip (Lower Level) (House): Replacement item value  --> €9,500.00
+  * PVC Waste Pipe Segment (House): Repair: materials €129.04, labor €223.99, disposal €38.97  --> €392.00
+  * Timber Skirting Board (South Wall) (House): Replacement item value  --> €9,700.00
+  * Vinyl Composite Flooring Panels (House): Replacement item value  --> €1,335.00
+  * Plasterboard Wall Lining (Behind Sink Area) (House): Repair: materials €3,064.14, labor €4,437.87, disposal €1,997.99  --> €9,500.00
+
+Assessed total: €30,427.00
+VAT 20%: €6,085.40
+Total assessed: €36,512.40

@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0717-SYN05-TH
+Date of Issuance: 2026-07-17
+Reporting Period: 2026-07-17, 14:00 – 17:30 Local Time
+Subject Location: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN-05-ALPHA (Grid Sector 4-7)
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Intense Precipitation and Strong Gust Front
+METEOROLOGICAL DATA SUMMARY:
+Atmospheric conditions on the date of record indicate the development of a highly unstable air mass over the SYN-City-05 metropolitan sector. Radar reflectivity data and ground-based telemetry from Station NHMI-SYN-05-ALPHA confirm the passage of a mature supercell structure during the late afternoon hours. Thermodynamic profiling indicates a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg, supporting the development of strong updrafts and subsequent violent downdrafts.
+Key Recorded Parameters:
+- Cumulative Precipitation: 52.4 mm recorded over a 180-minute window.
+- Peak Rainfall Intensity: 24.8 mm/hour, sustained for 22 minutes between 15:18 and 15:40 local time.
+- Wind Velocity: Sustained winds of 58 km/h with peak gusts reaching 82 km/h (Beaufort Scale Force 9) at 15:35. Wind direction shifted rapidly from south-southwest to west-northwest during the downdraft phase.
+- Barometric Pressure: A rapid pressure drop of 5.1 hPa was recorded over 45 minutes preceding the onset of peak precipitation.
+- Lightning Activity: 142 cloud-to-ground and intra-cloud strikes detected within a 5-kilometer radius of the subject location.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The recorded precipitation intensity significantly exceeded standard drainage capacity thresholds for the local urban catchment area. Hydrological analysis indicates that the rapid accumulation of surface runoff created elevated water levels along exterior boundaries. The resulting microburst-like wind field contributed to the rapid displacement of rainwater across the subject property's perimeter.
+The combination of high-intensity rainfall and strong directional wind gusts generated conditions capable of overwhelming typical drainage infrastructure, resulting in overflow. These atmospheric parameters established a high-risk environment for water ingress through ground-level openings, directly affecting the immediate interior environment and exposed household contents.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that a severe thunderstorm event occurred at the specified coordinates on 2026-07-17. The measured meteorological variables—specifically the peak rainfall intensity, wind gust velocity, and rapid pressure fluctuation—meet the technical criteria for a severe convective weather event. The recorded conditions are consistent with the physical mechanisms required to produce rapid surface water accumulation, drainage overflow, and subsequent water ingress affecting vulnerable items within the affected zone.
+Authorized Signature:
+Dr. A. V. Korpai
+Senior Meteorologist, NHMI Regional Division SYN-05

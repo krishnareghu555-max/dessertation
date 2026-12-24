@@ -1,0 +1,17 @@
+Invoice No. F260000131
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Dark-stained hardwood hallway console table (Household contents): Replacement item value  ... €2,957.08
+  - Woven natural-fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton-linen textile bath set (Household contents): Replacement item value  ... €1,864.82
+  - Solid pine wooden folding chair (Household contents): Material €458.58, Labor €196.95, Disposal €129.57  ... €785.10
+  - Hardbound printed reference volumes (Household contents): Material €655.63, Labor €248.76, Disposal €44.75  ... €949.14
+
+Subtotal: €6,906.14
+VAT 20%: €1,381.23
+Total: €8,287.37

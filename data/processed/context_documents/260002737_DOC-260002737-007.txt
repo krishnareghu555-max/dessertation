@@ -1,0 +1,17 @@
+Invoice No. F260002737
+Supplier: SYN-Contractor-98071
+Address: 169 SYN-Street-98071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 098070
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Built-in Electric Cooktop Supply Conduit and Junction Box (Flat): Replacement item value  ... €5,000.00
+  - Kitchen Suspended Plasterboard Ceiling Section (Flat): Material €2,059.42, Labor €3,083.81, Disposal €856.77  ... €6,000.00
+  - Internal Partition Wall between Kitchen and Dining Area (Flat): Material €1,288.20, Labor €3,732.41, Disposal €979.39  ... €6,000.00
+  - Fixed Melamine Base Cabinetry Run (Flat): Replacement item value  ... €5,000.00
+  - Ceramic Wall Tiling in Food Preparation Zone (Flat): Material €1,650.90, Labor €3,180.56, Disposal €1,168.54  ... €6,000.00
+
+Subtotal: €28,000.00
+VAT 20%: €5,600.00
+Total: €33,600.00

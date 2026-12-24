@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002388
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Suspended plasterboard ceiling system in kitchen (House): Replacement item value  --> €9,500.00
+  * Load-bearing brickwork partition in utility room (House): Repair: materials €2,671.99, labor €4,418.90, disposal €409.11  --> €7,500.00
+  * Internal stud partition walls separating living areas (House): Replacement item value  --> €9,500.00
+  * Subfloor hardwood joist framework in hallway (House): Repair: materials €1,324.76, labor €4,414.11, disposal €1,761.13  --> €7,500.00
+  * Roof truss timber supports adjacent to chimney breast (House): Repair: materials €4,872.30, labor €6,674.12, disposal €1,584.26  --> €13,130.68
+  * Primary gas supply copper pipe run along exterior façade (House): Replacement item value  --> €522.00
+
+Assessed total: €47,652.68
+VAT 20%: €9,530.54
+Total assessed: €57,183.22

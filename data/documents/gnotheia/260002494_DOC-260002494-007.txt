@@ -1,0 +1,17 @@
+Invoice No. F260002494
+Supplier: SYN-Contractor-20873
+Address: 893 SYN-Street-20873, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 020872
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Fixed waterproof acrylic shower pan with integrated drain assembly (Flat): Replacement item value  ... €1,200.00
+  - Glazed ceramic floor tile installation with underlying cement mortar bed (Flat): Material €1,721.67, Labor €4,667.81, Disposal €1,610.52  ... €8,000.00
+  - Gypsum plasterboard ceiling partition separating the bathroom from the bedroom below (Flat): Material €1,893.07, Labor €3,167.87, Disposal €939.06  ... €6,000.00
+  - Painted timber skirting board running along the bathroom perimeter walls (Flat): Material €1,287.25, Labor €3,895.59, Disposal €817.16  ... €6,000.00
+  - Treated plywood sub-flooring supporting the bathroom floor finish (Flat): Replacement item value  ... €8,000.00
+
+Subtotal: €29,200.00
+VAT 20%: €5,840.00
+Total: €35,040.00

@@ -1,0 +1,17 @@
+Invoice No. F260002633
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Solid oak rectangular dining table with six upholstered side chairs (Household contents): Material €2,231.59, Labor €570.60, Disposal €165.98  ... €2,968.17
+  - Hand-woven wool area rug measuring two meters by three meters (Household contents): Replacement item value  ... €468.27
+  - Brass-based ceramic table lamp with pleated fabric shade (Household contents): Replacement item value  ... €597.93
+  - Wooden wall-mounted coat rack with l hooks (Household contents): Material €200.96, Labor €35.85, Disposal €13.19  ... €250.00
+  - Cotton-linen duvet cover and matching pillowcase set (Household contents): Material €356.81, Labor €63.31, Disposal €55.39  ... €475.51
+
+Subtotal: €4,759.88
+VAT 20%: €951.98
+Total: €5,711.86

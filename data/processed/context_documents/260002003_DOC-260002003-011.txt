@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002003
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * LG OLED65C2 65-inch OLED Television (Electronic devices): Replacement item value  --> €3,373.06
+  * Sony PlayStation 5 Digital Edition Console (Electronic devices): Repair: materials €528.50, labor €41.53, disposal €59.26  --> €629.29
+  * ASUS ROG Strix G15 Gaming Laptop (Electronic devices): Replacement item value  --> €2,365.54
+  * Xiaomi Mi Scooter Essential Electric Kick Scooter (Electronic devices): Repair: materials €1,138.33, labor €337.67, disposal €154.96  --> €1,630.96
+  * W1 Front Load Washing Machine (Household contents): Repair: materials €818.98, labor €206.28, disposal €102.75  --> €1,128.01
+  * Wool Blend Area Rug (Household contents): Repair: materials €191.93, labor €77.10, disposal €42.47  --> €311.50
+
+Assessed total: €9,438.36
+VAT 20%: €1,887.67
+Total assessed: €11,326.03

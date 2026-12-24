@@ -1,0 +1,17 @@
+Invoice No. F260000752
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Tempered glass balcony balustrade panel (Flat): Replacement item value  ... €1,500.00
+  - Powder-coated steel safety railing system (Flat): Material €1,453.53, Labor €2,664.06, Disposal €882.41  ... €5,000.00
+  - External rendered masonry wall section (Flat): Material €2,162.34, Labor €3,539.38, Disposal €298.28  ... €6,000.00
+  - Aluminum-framed sliding patio door glazing (Flat): Material €235.86, Labor €441.02, Disposal €123.12  ... €800.00
+  - Porcelain ceramic balcony floor tiles (Flat): Material €2,479.56, Labor €4,640.67, Disposal €879.77  ... €8,000.00
+
+Subtotal: €21,300.00
+VAT 20%: €4,260.00
+Total: €25,560.00

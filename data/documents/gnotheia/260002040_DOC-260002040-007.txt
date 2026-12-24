@@ -1,0 +1,16 @@
+Invoice No. F260002040
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Household contents (Household contents): Material €866.02, Labor €192.18, Disposal €78.75  ... €1,136.95
+  - Household contents (Household contents): Material €1,344.40, Labor €484.76, Disposal €131.93  ... €1,961.09
+  - Household contents (Household contents): Material €462.95, Labor €130.72, Disposal €31.52  ... €625.19
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €754.84, Labor €983.72, Disposal €217.63  ... €1,956.19
+
+Subtotal: €5,679.42
+VAT 20%: €1,135.88
+Total: €6,815.30

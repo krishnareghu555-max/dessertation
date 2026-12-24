@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000061
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Upholstered linen lounge chair (Household contents): Repair: materials €609.08, labor €142.48, disposal €53.59  --> €805.15
+  * Solid oak display cabinet (Household contents): Repair: materials €1,683.29, labor €236.82, disposal €179.04  --> €2,099.15
+  * Hand-knotted wool area rug (Household contents): Repair: materials €188.38, labor €89.90, disposal €21.72  --> €300.00
+  * Heavyweight cotton blackout drapes (Household contents): Repair: materials €316.88, labor €65.62, disposal €111.09  --> €493.59
+  * Glass-topped wooden side table (Household contents): Repair: materials €65.19, labor €23.44, disposal €4.37  --> €93.00
+
+Assessed total: €3,790.89
+VAT 20%: €758.18
+Total assessed: €4,549.07

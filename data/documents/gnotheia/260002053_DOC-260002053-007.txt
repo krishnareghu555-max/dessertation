@@ -1,0 +1,17 @@
+Invoice No. F260002053
+Supplier: SYN-Contractor-60141
+Address: 201 SYN-Street-60141, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 060140
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - 3-seater grey fabric sofa (Household contents): Replacement item value  ... €3,629.50
+  - large hand-woven area rug (Household contents): Replacement item value  ... €350.00
+  - solid oak dining sideboard (Household contents): Material €1,170.94, Labor €279.15, Disposal €225.21  ... €1,675.30
+  - floor-length cotton window curtains (Household contents): Replacement item value  ... €350.00
+  - set of white ceramic dinner plates (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €6,154.80
+VAT 20%: €1,230.96
+Total: €7,385.76

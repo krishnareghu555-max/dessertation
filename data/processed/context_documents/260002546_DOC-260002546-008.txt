@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+Report Reference: NHMI-2026-0811-SYN09-FL
+Date of Issue: 2026-08-11
+Subject Location: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+1. EVENT CLASSIFICATION AND SUMMARY
+On August 11, 2026, between 18:00 and 21:00 local standard time, the National Hydrometeorological Institute monitored a severe convective weather system impacting the SYN-City-09 sector. Atmospheric analysis confirms the development of a high-energy supercell thunderstorm characterized by rapid vertical development, intense precipitation cores, and localized flash flooding. This report details the quantifiable meteorological and hydrological parameters recorded at the time of the event.
+2. METEOROLOGICAL OBSERVATIONS
+Data aggregated from the regional automated observation network (AON) and national radar systems indicates extreme atmospheric instability.
+- Precipitation: Primary monitoring station SYN-RAIN-09A, located 1.4 km northwest of the subject coordinates, recorded a cumulative rainfall total of 88.6 mm over a 95-minute duration. Peak precipitation intensity reached 46.2 mm/hour at 19:18. Secondary station SYN-RAIN-09B confirmed spatial consistency with a total of 82.1 mm.
+- Wind Dynamics: Barometric pressure exhibited a rapid depression from 1014 hPa to 996 hPa. Anemometers at SYN-WIND-09C registered sustained wind speeds of 68 km/h, with a maximum gust velocity of 118 km/h recorded at 19:25, oriented from the southwest quadrant.
+- Convective Parameters: Convective Available Potential Energy (CAPE) values exceeded 3,200 J/kg prior to initiation. Dew point temperatures remained elevated at 19°C, supporting high atmospheric moisture loading.
+3. HYDROLOGICAL PARAMETERS AND SURFACE RUNOFF
+The intensity and duration of the precipitation event significantly exceeded the infiltration capacity of the local soil matrix.
+- Soil Saturation: Hydrological sensors indicated immediate transition to field capacity (>98% saturation) across the affected grid cells by 19:00.
+- Surface Water Accumulation: Distributed hydrological modeling for the SYN-City-09 watershed indicates a rapid surge in surface runoff. Estimated localized surface water depth at ground level exceeded 40 cm within a 1.5 km radius of the subject location between 19:30 and 20:45.
+- Drainage Overload: The rate of inflow surpassed the design capacity of local surface drainage infrastructure, resulting in temporary ponding and uncontrolled flow across lower-elevation terrain.
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded parameters, this event is officially classified as a SEVERE THUNDERSTORM - CATEGORY 3 (Convective) and FLASH FLOOD WARNING - LEVEL 2 (Localized Inundation). The National Hydrometeorological Institute confirms that the atmospheric and hydrological conditions present at the specified coordinates on August 11, 2026, were sufficient to generate rapid, high-volume surface water accumulation consistent with flash flooding mechanisms.
+Authorized by:
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

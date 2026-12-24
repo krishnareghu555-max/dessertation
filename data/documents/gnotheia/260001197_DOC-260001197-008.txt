@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001197
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-07-17
+
+Damage assessment:
+  * Solid Oak Bookcase Assembly (Household contents): Repair: materials €1,053.14, labor €251.27, disposal €172.41  --> €1,476.82
+  * Wool Area Rug (Household contents): Replacement item value  --> €308.00
+  * Fabric Upholstered Reading Chair (Household contents): Replacement item value  --> €657.30
+  * Wooden Storage Chest (Household contents): Repair: materials €1,463.40, labor €431.39, disposal €300.99  --> €2,195.78
+  * Glass-Front Decorative Cabinet (Household contents): Repair: materials €56.58, labor €26.02, disposal €7.40  --> €90.00
+  * Archival Record Containers (Household contents): Repair: materials €1,397.20, labor €211.99, disposal €413.19  --> €2,022.38
+
+Assessed total: €6,750.28
+VAT 20%: €1,350.06
+Total assessed: €8,100.34

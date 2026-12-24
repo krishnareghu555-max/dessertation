@@ -1,0 +1,18 @@
+Invoice No. F260000433
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Solid oak sideboard (Household contents): Material €1,248.70, Labor €216.58, Disposal €315.28  ... €1,780.56
+  - Hand-woven wool area rug (Household contents): Material €230.99, Labor €83.11, Disposal €35.90  ... €350.00
+  - Heavy cotton linen curtains (Household contents): Replacement item value  ... €350.00
+  - Upholstered wingback armchair (Household contents): Material €1,357.17, Labor €242.83, Disposal €376.00  ... €1,976.00
+  - Ceramic display vases (Household contents): Replacement item value  ... €13,057.00
+  - Leather-bound document folios (Household contents): Material €487.64, Labor €87.67, Disposal €60.51  ... €635.82
+
+Subtotal: €18,149.38
+VAT 20%: €3,629.88
+Total: €21,779.26

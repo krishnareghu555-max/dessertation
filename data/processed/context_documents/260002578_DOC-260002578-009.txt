@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002578
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Textile Floor Covering (Household contents): Repair: materials €1,201.16, labor €548.41, disposal €157.50  --> €1,907.07
+  * Decorative Ceramic Vessel (Household contents): Replacement item value  --> €1,995.65
+  * Wooden Storage Furniture (Household contents): Repair: materials €975.97, labor €231.03, disposal €144.13  --> €1,351.13
+  * Window Treatment Fabric (Household contents): Repair: materials €1,310.47, labor €416.97, disposal €319.38  --> €2,046.82
+
+Assessed total: €7,300.67
+VAT 20%: €1,460.13
+Total assessed: €8,760.80

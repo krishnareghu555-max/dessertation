@@ -1,0 +1,17 @@
+Invoice No. F260001932
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Wicker outdoor armchair (Household contents): Material €1,297.32, Labor €436.72, Disposal €90.09  ... €1,824.13
+  - Glass-topped l bistro table (Household contents): Replacement item value  ... €100.00
+  - Cotton outdoor throw pillows (Household contents): Material €137.69, Labor €47.58, Disposal €14.73  ... €200.00
+  - Iron garden stool (Household contents): Material €372.19, Labor €65.21, Disposal €54.20  ... €491.60
+  - Large ceramic floor planter (Household contents): Material €224.65, Labor €45.22, Disposal €15.71  ... €285.58
+
+Subtotal: €2,901.31
+VAT 20%: €580.26
+Total: €3,481.57

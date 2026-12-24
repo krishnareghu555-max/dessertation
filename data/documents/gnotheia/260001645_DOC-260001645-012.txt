@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001645
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Samsung Galaxy Tab S9 FE+ 12.4-inch WiFi Tablet (Electronic devices): Replacement item value  --> €1,239.26
+  * Sony WH-1000XM5 Wireless Over-Ear Headphones (Electronic devices): Repair: materials €196.23, labor €57.88, disposal €24.89  --> €279.00
+  * LG OLED55C3 55-inch 4K Smart Television (Electronic devices): Replacement item value  --> €1,531.02
+  * Apple Watch Series 9 GPS + Cellular 45mm Aluminum Case (Electronic devices): Repair: materials €432.55, labor €101.20, disposal €24.18  --> €557.93
+  * Bose SoundLink Flex Portable Bluetooth Speaker (Electronic devices): Repair: materials €355.26, labor €113.44, disposal €6.27  --> €474.97
+
+Assessed total: €4,082.18
+VAT 20%: €816.44
+Total assessed: €4,898.62

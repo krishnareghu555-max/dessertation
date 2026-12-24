@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002687
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * three-seater beige fabric sofa (Household contents): Repair: materials €3,080.81, labor €527.39, disposal €230.52  --> €3,838.72
+  * wool area rug with geometric design (Household contents): Replacement item value  --> €378.00
+  * solid oak dining table (Household contents): Repair: materials €1,277.05, labor €310.65, disposal €248.89  --> €1,836.59
+  * hardcover reference books (Household contents): Repair: materials €84.66, labor €39.40, disposal €16.80  --> €140.86
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €614.62, labor €847.25, disposal €333.50  --> €1,795.37
+
+Assessed total: €7,989.54
+VAT 20%: €1,597.91
+Total assessed: €9,587.45

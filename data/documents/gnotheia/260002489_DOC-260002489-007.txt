@@ -1,0 +1,16 @@
+Invoice No. F260002489
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Charcoal grey chenille two-seater sofa (Household contents): Material €2,789.65, Labor €477.31, Disposal €661.49  ... €3,928.45
+  - Natural jute area rug (Household contents): Replacement item value  ... €350.00
+  - Assorted seasonal clothing in wicker hamper (Household contents): Material €143.96, Labor €20.20, Disposal €35.84  ... €200.00
+  - Leather-bound personal photo albums (Household contents): Replacement item value  ... €142.58
+
+Subtotal: €4,621.03
+VAT 20%: €924.21
+Total: €5,545.24

@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+REPORT REFERENCE: NHMI-2026-09-01-SYN03-43
+ISSUING AUTHORITY: Department of Synoptic Analysis and Local Hazard Assessment
+STATION ID: SYN-WS-03-KRP (SYN-City-03 Central Observatory)
+REPORT DATE: 2026-09-01
+SUBJECT: Atmospheric and Hydrological Conditions at 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+1. SYNOPSIS AND EVENT CLASSIFICATION
+On 2026-09-01, between 12:00 and 18:00 local time, the national monitoring network recorded a severe autumn convective precipitation event across the KRP-97 administrative zone. The atmospheric configuration was characterized by a rapidly deepening low-pressure system interacting with a stationary cold front, resulting in high atmospheric instability and significant barometric gradient forces. The event is officially classified under NHMI Standard 4.2 as a "High-Intensity Wind-Driven Rain Hazard" with a localized severity index of 3.8 on the 0–5 hazard scale.
+2. PRECIPITATION METRICS
+Automated rain gauges at the primary reference station (SYN-WS-03-KRP) and secondary micro-stations within the immediate vicinity of the reported coordinates recorded sustained heavy precipitation. The peak hourly accumulation reached 34.2 mm at 14:45 local time. The 12-hour total precipitation depth measured 98.5 mm. Rainfall intensity exceeded the threshold for "Extreme" classification (>25 mm/h) for a continuous period of 140 minutes. Drop size distribution analysis indicates a high kinetic energy profile, consistent with heavy convective showers rather than stratiform drizzle.
+3. WIND AND AERODYNAMIC FORCES
+Concurrent with the precipitation peak, anemometers recorded sustained wind speeds of 21.5 m/s (77 km/h) with transient gusts reaching 38.2 m/s (137 km/h) from a north-westerly quadrant (315°). The high wind velocity generated significant dynamic pressure against vertical building surfaces. Computational fluid dynamics modeling of the local microclimate indicates a positive pressure differential of approximately 450 Pa on windward facades and a corresponding negative pressure (suction) of -280 Pa on leeward and recessed architectural features, such as communal stairwells and vertical shafts. These aerodynamic conditions create a high-risk environment for forced moisture ingress through compromised external seals, joints, or non-hermetic envelope components.
+4. HYDROLOGICAL CONDITIONS AND SURFACE RUNOFF
+Soil moisture sensors indicate rapid saturation of the topsoil layers, reaching 100% field capacity by 13:30. This saturation resulted in immediate generation of surface runoff. However, piezometric monitoring confirms no rise in the local groundwater table. Subsurface hydrostatic pressure remained stable, and no evidence of upward water migration or subsurface flooding was detected. The hydrological impact is strictly limited to atmospheric precipitation and wind-driven surface water accumulation.
+5. TECHNICAL CONCLUSION
+The meteorological and hydrological data confirm that the physical conditions at the specified coordinates were consistent with severe wind-driven rain exposure. The combination of extreme precipitation intensity, high-velocity gusts, and significant pressure differentials across building envelopes provides a verified atmospheric basis for water ingress events affecting vertical structures and adjacent interior spaces. The observed parameters align with standard patterns for structural envelope compromise during high-energy convective storms. No subsurface inundation or groundwater-related mechanisms were present.
+END OF REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-City-03 Regional Office

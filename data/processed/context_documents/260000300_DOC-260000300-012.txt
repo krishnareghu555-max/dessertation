@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000300
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Solid teak rectangular garden dining table (Household contents): Replacement item value  --> €2,489.35
+  * Woven wicker garden lounge chair set (Household contents): Replacement item value  --> €847.09
+  * Outdoor cotton-blend seat cushion collection (Household contents): Repair: materials €139.12, labor €57.91, disposal €35.47  --> €232.50
+  * Cedar wood outdoor storage chest (Household contents): Repair: materials €873.64, labor €148.58, disposal €74.06  --> €1,096.28
+  * Cast iron bistro side table (Household contents): Repair: materials €1,285.95, labor €344.00, disposal €57.38  --> €1,687.33
+
+Assessed total: €6,352.55
+VAT 20%: €1,270.51
+Total assessed: €7,623.06

@@ -1,0 +1,17 @@
+Invoice No. F260001261
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Main Electrical Distribution Board (Flat): Replacement item value  ... €1,500.00
+  - Built-in Dishwasher Control Module and Base Assembly (Flat): Replacement item value  ... €5,000.00
+  - Under-counter Kitchen Power Outlet Cluster (Flat): Material €35.41, Labor €58.17, Disposal €6.42  ... €100.00
+  - Internal Copper Wiring Run (Circuit 4) (Flat): Material €265.74, Labor €492.47, Disposal €41.79  ... €800.00
+  - Wall-Mounted Double Socket Outlet (Living Room) (Flat): Material €19.97, Labor €43.75, Disposal €16.28  ... €80.00
+
+Subtotal: €7,480.00
+VAT 20%: €1,496.00
+Total: €8,976.00

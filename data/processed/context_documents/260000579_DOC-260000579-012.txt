@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000579
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Main Consumer Unit Distribution Board (Flat): Replacement item value  --> €1,400.00
+  * Fixed Copper Wiring Runs (Kitchen Circuit) (Flat): Repair: materials €207.41, labor €396.55, disposal €140.04  --> €744.00
+  * Recessed Double Socket Outlet Assemblies (Living Room) (Flat): Replacement item value  --> €70.00
+  * Fixed Ceiling Light Junction Boxes (Flat): Repair: materials €1,350.54, labor €2,894.02, disposal €855.44  --> €5,100.00
+  * Internal Earthing Conductor Strip (Flat): Replacement item value  --> €4,500.00
+
+Assessed total: €11,814.00
+VAT 20%: €2,362.80
+Total assessed: €14,176.80

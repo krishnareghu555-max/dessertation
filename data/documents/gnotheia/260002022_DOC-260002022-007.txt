@@ -1,0 +1,40 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-COUNTRY
+OFFICIAL METEOROLOGICAL EVENT VALIDATION REPORT
+REPORT ID: NHMI-2026-08-31-LTN-05-SYN
+DATE OF ISSUE: 2026-08-31
+CLASSIFICATION: PUBLIC TECHNICAL RECORD
+SUBJECT: METEOROLOGICAL ANALYSIS OF SEVERE CONVECTIVE EVENT AFFECTING COORDINATES NEAR 25 SYN-STREET-25
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) of SYN-Country hereby issues this technical assessment regarding the atmospheric conditions recorded on August 31, 2026. This report validates the presence of a severe localized convective storm system affecting the region surrounding the reference location: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country. The data confirms that during the late evening hours of the event date, the area was subjected to extreme atmospheric instability characterized by high-frequency electrical discharge and intense convective activity. The meteorological parameters recorded are consistent with conditions capable of causing direct atmospheric impact on surface-level environments and domestic contents situated within the affected zone.
+2. EVENT IDENTIFICATION AND LOCATION DATA
+EVENT DATE: 2026-08-31
+EVENT WINDOW: 19:00 – 22:00 Local Time
+PRIMARY REFERENCE STATION: SYN-Station-05-North (ID: 48201)
+SECONDARY REFERENCE STATION: SYN-Station-05-South (ID: 48202)
+COORDINATES: 48.5° N, 18.2° E (Approximate centroid relative to 25 SYN-Street-25)
+The reference location falls within the designated Zone 5 of the National Lightning Protection Grid. During the specified event window, the NHMI monitoring network detected a distinct supercell structure moving across the SYN-City-05 municipality.
+3. METEOROLOGICAL DATA ANALYSIS
+A. ATMOSPHERIC INSTABILITY AND THERMODYNAMICS
+At the onset of the event (18:30), the Convective Available Potential Energy (CAPE) index recorded at SYN-Station-05-North exceeded 3,500 J/kg. This value indicates a highly unstable atmosphere with significant buoyant energy available for vertical development of storm clouds. The Lifted Index (LI) dropped to -9.0, confirming strong upward motion potential. Surface temperatures were recorded at 28.5°C with a dew point of 22.0°C, resulting in a high moisture content conducive to the formation of heavy precipitation and electrical charge separation within the cloud structure.
+B. LIGHTNING ACTIVITY AND ELECTRICAL DISCHARGE
+The primary meteorological hazard identified was intense electrical activity. The NHMI Lightning Detection Network (LDN) recorded a total of 142 Cloud-to-Ground (CG) strikes within a 10-kilometer radius of the reference location during the three-hour event window.
+- Peak Lightning Density: 18 strikes per square kilometer occurred between 20:15 and 20:45.
+- Strike Magnitude: Multiple positive polarity ground strikes were detected, which are typically associated with higher energy transfer and greater potential for surface-level impact compared to negative polarity strikes.
+- Proximity Analysis: A direct CG strike was registered at coordinates 48.502° N, 18.201° E, placing the discharge point within 150 meters of the reference address at 25 SYN-Street-25.
+C. WIND AND PRECIPITATION PARAMETERS
+The convective system generated significant gust fronts.
+- Maximum Wind Gust: 88 km/h recorded at SYN-Station-05-North at 20:30.
+- Mean Wind Speed: Sustained winds of 45 km/h were maintained throughout the event window.
+- Precipitation Rate: Radar data indicates a peak rainfall intensity of 35 mm/hour. Cumulative precipitation at the reference station reached 42 mm within two hours.
+4. IMPACT ASSESSMENT ON SURFACE ENVIRONMENT
+Based on the recorded meteorological data, the NHMI confirms that the atmospheric conditions were sufficient to cause direct physical impact on the immediate surface environment. The combination of high-energy positive lightning strikes and severe wind gusts created a hazard profile capable of affecting the external and internal environments of residential structures.
+The meteorological forces were directed vertically and laterally toward the ground level. The high frequency of Cloud-to-Ground strikes indicates that the electrical potential difference between the storm base and the surface was critical. This validates the plausibility of a direct atmospheric discharge impacting the immediate vicinity of the reference location. The intensity of the storm cell is classified as Category 3 (Severe) according to the National Storm Severity Scale of SYN-Country.
+5. CONCLUSION
+The National Hydrometeorological Institute confirms that on August 31, 2026, during the late evening, a severe thunderstorm with high-intensity lightning activity occurred at the location of 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country. The meteorological data supports the existence of a direct lightning strike event in the immediate proximity of the site. The atmospheric conditions recorded—specifically the CAPE index, lightning density, and wind velocity—are consistent with the mechanism required to cause damage to surface-level assets and domestic contents via direct electrical discharge and associated convective forces.
+This report is limited to the verification of meteorological phenomena and does not constitute an assessment of structural integrity or property valuation.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01
+Senior Meteorologist
+National Hydrometeorological Institute
+SYN-Country

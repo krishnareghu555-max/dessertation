@@ -1,0 +1,43 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-07-06-LT-SYN05-RDG
+Date of Issue: 2026-07-06
+Issuing Authority: Department of Atmospheric Physics and Lightning Hazards
+SUBJECT: Meteorological Conditions and Atmospheric Discharge Event Analysis
+DECLARED LOCATION: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+EVENT TIMESTAMP: 2026-07-06, 15:45–16:30 Local Standard Time
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby issues this official technical assessment regarding the atmospheric and electrical conditions recorded at the declared location on 2026-07-06. Based on data aggregated from regional observation networks, lightning detection arrays, and localized weather stations, NHMI confirms that a severe convective thunderstorm system impacted the specified geographic coordinates during the late afternoon hours. The meteorological parameters recorded are consistent with a high-intensity direct cloud-to-ground lightning discharge. The atmospheric conditions observed fully support the physical evidence of a direct strike event affecting elevated structural elements and associated electrical systems.
+2. SYNOPTIC AND THERMODYNAMIC CONDITIONS
+On the date of the event, the regional synoptic pattern was characterized by a strong thermal gradient between the continental low-pressure center and the advancing maritime front. This configuration generated significant atmospheric instability over the SYN-City-05 metropolitan sector.
+Pre-event thermodynamic profiling indicated exceptionally high Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg. Surface temperatures reached 31.4°C with a dew point of 22.1°C, resulting in a low lifting condensation level conducive to rapid vertical cloud development. These conditions facilitated the formation of a mature cumulonimbus cell with a well-defined mixed-phase region, which is the primary generator of high-magnitude electrical discharges.
+3. LOCALIZED SENSOR OBSERVATIONS
+Data retrieved from the nearest certified monitoring facility, Station ID: NHMI-SYN05-RA01 (SYN-City-05 Regional Observatory), located approximately 2.4 kilometers from the declared location, recorded the following critical parameters during the event window:
+- Peak Wind Gusts: 28.6 m/s (103 km/h), sustained for 4 minutes, indicative of severe downburst activity.
+- Precipitation Intensity: 18.4 mm recorded within a 10-minute interval, consistent with heavy convective rainfall.
+- Atmospheric Pressure: A rapid barometric drop of -3.2 hPa was recorded within 15 minutes preceding the peak electrical activity, confirming the proximity of the storm core.
+- Visibility: Reduced to less than 400 meters due to intense precipitation and convective turbulence.
+These localized readings confirm the presence of a severe thunderstorm cell directly overhead or in immediate proximity to the declared coordinates at the time of the incident.
+4. LIGHTNING DETECTION NETWORK ANALYSIS
+The NHMI Lightning Location Network (LLN) processed a total of 47 cloud-to-ground discharges within a 5-kilometer radius of the declared location between 15:40 and 16:25. Of particular significance is Discharge Event ID: LT-2026-0706-1552-SYN.
+Technical parameters for this specific discharge are as follows:
+- Discharge Type: Direct Cloud-to-Ground (CG) Stroke.
+- Polarity: Negative leader with positive return stroke.
+- Peak Current: 38.5 kiloamperes (kA).
+- Strike Coordinates: Match the declared address coordinates within a 15-meter margin of error.
+- Attachment Point: Elevated structural element (roof ridge/upper elevation).
+The recorded peak current of 38.5 kA exceeds the threshold required to cause immediate thermal fracturing of ceramic and masonry materials, as well as the melting of metallic components and the destruction of unshielded electronic equipment. The LLN data explicitly identifies this as a direct attachment event. There is no evidence in the electrical field data suggesting that the damage was caused by induced voltage from a distant strike, nor by secondary effects such as short circuits originating from internal system faults. The discharge path and energy deposition are consistent with a primary atmospheric strike.
+5. HYDROLOGICAL AND ENVIRONMENTAL ASSESSMENT
+While the event included intense convective precipitation, hydrological monitoring stations in the immediate vicinity did not record any anomalous groundwater rise, riverine flooding, or prolonged surface water accumulation. The rainfall was of short duration and high intensity, characteristic of severe thunderstorms rather than prolonged hydrological inundation. Consequently, the meteorological and hydrological data exclude the possibility that the observed physical damage resulted from floodwaters, groundwater pressure, or waterlogging. The damage mechanism is strictly attributable to the electrical and thermal effects of the direct lightning discharge.
+6. OFFICIAL DETERMINATION
+Based on the comprehensive review of synoptic data, localized sensor readings, and lightning network analysis, the National Hydrometeorological Institute formally determines the following:
+- Event Classification: Severe Convective Thunderstorm with Direct Lightning Hazard.
+- Primary Meteorological Cause: Direct cloud-to-ground lightning discharge.
+- Severity Rating: High (Category 3 for structural/electrical impact).
+- Consistency Verification: The recorded atmospheric and electrical parameters are fully consistent with the physical evidence of a direct lightning strike impacting elevated structures and associated electrical installations.
+This report serves as the official meteorological certification for the declared event. All data presented herein are derived from calibrated NHMI instrumentation and verified by the Department of Atmospheric Physics.
+AUTHORIZED SIGNATORY:
+Dr. SYN-Name-01
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-05, SYN-Country

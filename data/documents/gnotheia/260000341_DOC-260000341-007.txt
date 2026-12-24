@@ -1,0 +1,18 @@
+Invoice No. F260000341
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Replacement item value  ... €2,425.07
+  - Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  ... €677.90
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €1,127.62, Labor €341.57, Disposal €70.16  ... €1,539.35
+  - Philips Hue White Ambiance Smart Bridge Hub (Electronic devices): Replacement item value  ... €549.95
+  - Household contents (Household contents): Material €570.43, Labor €177.54, Disposal €104.26  ... €852.23
+
+Subtotal: €7,747.76
+VAT 20%: €1,549.55
+Total: €9,297.31

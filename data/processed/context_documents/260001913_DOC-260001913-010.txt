@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001913
+Assessor: SYN-Inspector-60323
+Address: 383 SYN-Street-60323, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+Phone: SYN-Phone+884 22 060322
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * External Kitchen Sliding Patio Door Glass Pane (House): Replacement item value  --> €1,335.00
+  * Adjacent External Casement Window Glass Pane (House): Repair: materials €657.59, labor €946.22, disposal €296.19  --> €1,900.00
+  * Over Roof Light Glass Panel (House): Repair: materials €536.14, labor €830.50, disposal €73.36  --> €1,440.00
+
+Assessed total: €4,675.00
+VAT 20%: €935.00
+Total assessed: €5,610.00

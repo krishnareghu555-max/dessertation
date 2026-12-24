@@ -1,0 +1,17 @@
+Invoice No. F260002950
+Supplier: SYN-Contractor-99310
+Address: 409 SYN-Street-99310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 099309
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Thick woven wool area rug (Household contents): Material €281.75, Labor €43.20, Disposal €25.05  ... €350.00
+  - Solid oak wooden chop block (Household contents): Material €1,229.95, Labor €478.95, Disposal €246.64  ... €1,955.54
+  - Decorative ceramic fruit bowl (Household contents): Replacement item value  ... €100.00
+  - Set of linen tea towels (Household contents): Material €70.13, Labor €11.03, Disposal €18.84  ... €100.00
+  - Natural rattan storage basket (Household contents): Material €132.56, Labor €44.90, Disposal €22.54  ... €200.00
+
+Subtotal: €2,705.54
+VAT 20%: €541.11
+Total: €3,246.65

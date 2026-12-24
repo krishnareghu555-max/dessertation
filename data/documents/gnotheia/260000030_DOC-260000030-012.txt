@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000030
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Clay roof tiles on north-facing slope (House): Replacement item value  --> €19,500.00
+  * Timber ceiling joists in master bedroom (House): Repair: materials €2,959.09, labor €5,043.15, disposal €1,597.76  --> €9,600.00
+  * Double-glazed uPVC window in upstairs hallway (House): Repair: materials €512.65, labor €1,127.28, disposal €260.07  --> €1,900.00
+  * Plasterboard internal partition wall in living room (House): Repair: materials €3,028.01, labor €4,164.15, disposal €1,378.95  --> €8,571.11
+  * Copper downpipe along east façade (House): Repair: materials €2,093.70, labor €3,982.48, disposal €1,423.82  --> €7,500.00
+  * Hardwood parquet flooring on upper landing (House): Repair: materials €1,972.44, labor €3,026.21, disposal €1,801.35  --> €6,800.00
+
+Assessed total: €53,871.11
+VAT 20%: €10,774.22
+Total assessed: €64,645.33

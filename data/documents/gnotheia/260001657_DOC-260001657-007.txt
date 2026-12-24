@@ -1,0 +1,17 @@
+Invoice No. F260001657
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Exterior South Elevation Brickwork Pointing (House): Material €2,337.35, Labor €4,498.83, Disposal €1,163.82  ... €8,000.00
+  - Interior South Wall Plaster Surface (House): Material €2,161.37, Labor €5,817.10, Disposal €2,021.53  ... €10,000.00
+  - Over Ceiling Plaster Board Section (House): Material €1,312.71, Labor €2,633.18, Disposal €249.57  ... €4,195.46
+  - Solid Wood Parquet Flooring Strip (House): Material €2,564.19, Labor €3,282.61, Disposal €1,414.20  ... €7,261.00
+  - Timber Window Sill and Surround Trim (House): Material €537.04, Labor €1,026.59, Disposal €436.37  ... €2,000.00
+
+Subtotal: €31,456.46
+VAT 20%: €6,291.29
+Total: €37,747.75

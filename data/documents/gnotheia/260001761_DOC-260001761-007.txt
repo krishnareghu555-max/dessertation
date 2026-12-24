@@ -1,0 +1,17 @@
+Invoice No. F260001761
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Upholstered blue-linen fabric armchair (Household contents): Material €1,342.28, Labor €392.88, Disposal €261.58  ... €1,996.74
+  - Solid pine open-shelf bookcase (Household contents): Replacement item value  ... €1,424.81
+  - Woven geometric-pattern cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Distressed brown-leather storage chest (Household contents): Material €1,309.42, Labor €519.43, Disposal €106.44  ... €1,935.29
+  - Set of two solid-oak dining chairs (Household contents): Material €556.99, Labor €174.08, Disposal €44.91  ... €775.98
+
+Subtotal: €6,482.82
+VAT 20%: €1,296.56
+Total: €7,779.38

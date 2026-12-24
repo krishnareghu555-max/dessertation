@@ -1,0 +1,17 @@
+Invoice No. F260000135
+Supplier: SYN-Contractor-37660
+Address: 697 SYN-Street-37660, SYN-City-10, KRP-16 01, SYN-Country
+Phone: SYN-Phone+884 59 037659
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Hand-woven natural linen window curtain panels (Household contents): Replacement item value  ... €350.00
+  - Stainless steel flatware cutlery set (Household contents): Material €425.04, Labor €141.98, Disposal €28.28  ... €595.30
+  - Glazed white ceramic floor vase (Household contents): Material €1,575.42, Labor €311.08, Disposal €267.50  ... €2,154.00
+  - Sony Bravia KD-65X90K 65-inch 4K LED Smart Television (Electronic devices): Material €536.96, Labor €136.74, Disposal €34.70  ... €708.40
+  - Apple MacBook Pro 14-inch M2 Processor Notebook Computer (Electronic devices): Material €986.57, Labor €296.95, Disposal €61.99  ... €1,345.51
+
+Subtotal: €5,153.21
+VAT 20%: €1,030.64
+Total: €6,183.85

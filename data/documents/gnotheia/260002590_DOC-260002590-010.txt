@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002590
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Tempered glass rooflight pane (House): Replacement item value  --> €7,280.00
+  * uPVC window frame surround (House): Repair: materials €622.27, labor €875.20, disposal €422.53  --> €1,920.00
+  * Gypsum plasterboard ceiling sheet (House): Repair: materials €2,250.15, labor €4,909.81, disposal €1,740.04  --> €8,900.00
+  * Painted timber door sill (House): Repair: materials €368.67, labor €775.97, disposal €255.36  --> €1,400.00
+  * External brickwork render (House): Repair: materials €1,562.38, labor €2,497.35, disposal €179.30  --> €4,239.03
+
+Assessed total: €23,739.03
+VAT 20%: €4,747.81
+Total assessed: €28,486.84

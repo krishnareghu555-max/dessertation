@@ -1,0 +1,17 @@
+Invoice No. F260000323
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Reinforced concrete basement retaining wall section (north-west elevation) (House): Material €3,053.98, Labor €5,549.72, Disposal €1,396.30  ... €10,000.00
+  - Plasterboard interior partition wall lining (ground floor central corridor) (House): Replacement item value  ... €12,000.00
+  - Softwood tongue-and-groove subfloor boarding (main living area) (House): Material €2,385.87, Labor €4,395.11, Disposal €1,219.02  ... €8,000.00
+  - Timber internal door frame assembly with architrave (master bedroom) (House): Material €386.48, Labor €993.95, Disposal €119.57  ... €1,500.00
+  - External sand-lime brick masonry base course with cement render (south elevation) (House): Material €1,278.90, Labor €2,017.63, Disposal €623.50  ... €3,920.03
+
+Subtotal: €35,420.03
+VAT 20%: €7,084.01
+Total: €42,504.04

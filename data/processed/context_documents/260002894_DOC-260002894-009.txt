@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-23-SYN07-LGHT
+Date of Issue: 2026-07-23
+Reporting Authority: NHMI Regional Synoptic Division, SYN-City-07
+EVENT IDENTIFICATION
+Date of Occurrence: 2026-07-23
+Time Window: 15:15 – 18:00 Local Standard Time
+Geographic Reference Point: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with Intense Cloud-to-Ground Lightning Activity
+OBSERVATION NETWORK
+Primary Data Source: Synoptic Station SYN-07-MET-01 (Elevation: 215 m a.s.l.)
+Secondary Sources: SYN-LDN (Lightning Detection Network), SYN-RADAR-KRP75 Doppler Array
+Calibration Status: All instruments verified and operational prior to event window.
+METEOROLOGICAL MEASUREMENTS
+Atmospheric Instability:
+- Surface-Based Convective Available Potential Energy (CAPE): Peaked at 2,940 J/kg at 14:45, indicating extreme convective potential.
+- Lifting Condensation Level (LCL): 850 meters.
+- Storm Relative Helicity (SRH): 185 m²/s².
+Thermodynamic Parameters:
+- Maximum Dry-Bulb Temperature: 34.8°C recorded at 14:30.
+- Dew Point: 22.4°C.
+- Atmospheric Pressure: Rapid fall observed, minimum of 996.2 hPa at 16:10, correlating with the mature stage of the convective cell.
+Precipitation and Wind:
+- Accumulated Rainfall: 48.5 mm over a 120-minute period.
+- Peak Rainfall Intensity: 22 mm/hr at 16:25.
+- Maximum Wind Gust: 92 km/h from 255° at 16:35, associated with downburst outflow from the primary thunderstorm cell.
+Lightning Activity Analysis:
+- Total Cloud-to-Ground (CG) Strikes: 1,450 discharges recorded within a 10-kilometer radius of the geographic reference point between 15:30 and 17:45.
+- Peak Strike Density: 24 strikes per minute per square kilometer at 16:40.
+- Peak Current Magnitude: Multiple return strokes exceeding 80 kA detected, with a maximum recorded amplitude of 115 kA at 16:42.
+- Polarity: Predominantly negative charge transfer, consistent with standard severe thunderstorm morphology.
+SEVERITY CLASSIFICATION AND TECHNICAL ASSESSMENT
+Based on the recorded parameters, the event is classified as a Category 5 Severe Thunderstorm on the NHMI Local Convective Scale. The combination of elevated CAPE values, rapid pressure drops, and extremely high-frequency high-current lightning discharges created a severe electromagnetic transient environment. The measured lightning current amplitudes and spatial density are technically consistent with the generation of high-voltage surges capable of inducing overvoltage transients in low-voltage distribution networks and unshielded electrical infrastructure within the affected radius.
+The atmospheric conditions recorded at Station SYN-07-MET-01 confirm the presence of an intense, localized convective system with parameters exceeding national thresholds for severe weather warnings. All data presented herein have been cross-verified against radar reflectivity and lightning mapping arrays.
+AUTHORIZATION
+Dr. J. Novák
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-07 Regional Office
+Contact: SYN-Phone+884 100 5500

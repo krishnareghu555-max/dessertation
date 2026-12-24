@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001922
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-07-28
+
+Damage assessment:
+  * HP Spectre x360 14-inch Laptop (Electronic devices): Replacement item value  --> €2,324.83
+  * Samsung QLED 65-inch QN90A Television (Electronic devices): Repair: materials €1,609.45, labor €466.35, disposal €171.23  --> €2,247.03
+  * Apple MacBook Pro 16-inch Laptop (Model A2485) (Electronic devices): Replacement item value  --> €2,123.71
+  * ASUS ROG Strix GT-AX11000 Wireless Router (Electronic devices): Replacement item value  --> €628.29
+  * Sony PlayStation 5 Console (Electronic devices): Replacement item value  --> €742.52
+
+Assessed total: €8,066.38
+VAT 20%: €1,613.28
+Total assessed: €9,679.66

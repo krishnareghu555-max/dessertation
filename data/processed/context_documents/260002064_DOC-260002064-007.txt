@@ -1,0 +1,17 @@
+Invoice No. F260002064
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Three-Seater Linen-Upholstered Armchair with Tufted Backrest (Household contents): Material €1,331.64, Labor €502.63, Disposal €109.67  ... €1,943.94
+  - Solid Oak Double Bed Frame with High Panel board (Household contents): Material €647.86, Labor €265.62, Disposal €70.66  ... €984.14
+  - Hand-Woven Wool Area Rug with Geometric Border (Household contents): Replacement item value  ... €350.00
+  - Tall Free-Standing Wooden Wardrobe with Sliding Doors (Household contents): Material €1,679.42, Labor €543.32, Disposal €106.14  ... €2,328.88
+  - Extendable Solid Wood Dining Table with Six Matching Chairs (Household contents): Material €139.22, Labor €33.79, Disposal €26.99  ... €200.00
+
+Subtotal: €5,806.96
+VAT 20%: €1,161.39
+Total: €6,968.35

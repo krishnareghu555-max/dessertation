@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0717-STR-LTN
+DATE OF ISSUE: 2026-07-17
+REPORTING AUTHORITY: Department of Atmospheric Physics and Hydrology
+SUBJECT: SEVERE CONVECTIVE STORM AND LIGHTNING ACTIVITY ASSESSMENT
+1. EVENT IDENTIFICATION
+This report certifies the occurrence of a severe meteorological event characterized by high-intensity convective activity and frequent cloud-to-ground lightning discharges. The event was localized in the vicinity of the coordinates corresponding to 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country. The primary temporal window of the event was during the evening hours of 2026-07-17, specifically between 18:30 and 20:15 Local Standard Time.
+2. METEOROLOGICAL MEASUREMENTS AND DATA
+Data has been compiled from the nearest operational monitoring station, designated as Station ID: STN-SYN10-04, located approximately 2.5 kilometers from the subject location. The following parameters were recorded during the peak intensity of the storm system:
+- Precipitation Intensity: 42.8 mm/hour recorded at peak velocity. Total accumulation for the event duration reached 85.4 mm.
+- Wind Speed: Sustained winds of 45 km/h with gusts reaching 92 km/h, indicative of strong downdrafts associated with mature cumulonimbus clouds.
+- Atmospheric Pressure: Rapid barometric drop of 4.2 hPa observed within a 30-minute interval, confirming significant convective instability.
+- Temperature: Ambient temperature recorded at 24°C with a dew point of 19°C, resulting in a high convective available potential energy (CAPE) environment exceeding 1,800 J/kg.
+3. LIGHTNING ACTIVITY ANALYSIS
+The NHMI Lightning Detection Network (LDN) logged a high density of electrical discharges in the immediate vicinity of the reported location.
+- Total Strikes: 124 cloud-to-ground (CG) and intra-cloud (IC) discharges were recorded within a 5-kilometer radius of the subject address.
+- Proximity: Three direct or near-miss strikes were detected within a 500-meter perimeter of the subject location during the critical timeframe.
+- Current Magnitude: Peak return stroke currents were estimated between 30 kA and 45 kA. These high-amplitude discharges are sufficient to induce severe electromagnetic transients (surge voltages) on nearby low-voltage power distribution grids and communication lines.
+4. HYDROLOGICAL IMPACT
+The rapid accumulation of precipitation resulted in immediate surface saturation. While no structural flooding was reported at the specific coordinates, the hydrological conditions contributed to a temporary rise in the local water table and increased soil conductivity, which can exacerbate the grounding effects of lightning strikes.
+5. SEVERITY CLASSIFICATION
+Based on the recorded parameters, this event is classified under the NHMI Severity Scale as:
+- Category: SEVERE THUNDERSTORM (Class 4)
+- Hazard Level: HIGH RISK ELECTRICAL DISCHARGE
+6. TECHNICAL CONCLUSION
+The meteorological data confirms that the atmospheric conditions on 2026-07-17 were conducive to extreme electrical activity. The recorded lightning density and current magnitudes are scientifically consistent with the generation of overvoltage transients on local utility infrastructure. This report serves as the official technical verification of the external weather hazard responsible for the environmental conditions at the subject location.
+AUTHORIZED SIGNATURE:
+Dr. [Name Redacted], Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

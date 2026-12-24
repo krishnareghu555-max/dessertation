@@ -1,0 +1,17 @@
+Invoice No. F260000913
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Solid oak double-door wardrobe (Household contents): Replacement item value  ... €1,822.71
+  - Hand-woven wool hallway runner rug (Household contents): Replacement item value  ... €350.00
+  - Velvet upholstered armchair (Household contents): Replacement item value  ... €1,874.82
+  - Glass-topped side table (Household contents): Replacement item value  ... €100.00
+  - Ceramic vase collection (Household contents): Replacement item value  ... €6,584.72
+
+Subtotal: €10,732.25
+VAT 20%: €2,146.45
+Total: €12,878.70

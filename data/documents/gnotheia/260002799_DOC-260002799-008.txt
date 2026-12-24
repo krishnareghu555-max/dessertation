@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REF: NHMI-2026-0731-LTN-SYN02-01
+DATE OF ISSUE: 2026-07-31
+REPORT TYPE: Technical Meteorological Assessment
+SUBJECT: Verification of Atmospheric Conditions and Lightning Discharge Event at 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+1. EXECUTIVE SUMMARY
+On July 31, 2026, the National Hydrometeorological Institute (NHMI) recorded a severe convective weather event affecting the SYN-City-02 region. This report serves to document the specific meteorological parameters, atmospheric instability indices, and lightning discharge data relevant to the incident reported at the coordinates of 102 SYN-Street-102. The data confirms the occurrence of a high-intensity thunderstorm characterized by a direct Cloud-to-Ground (CG) lightning strike impacting the reported structure.
+2. ATMOSPHERIC CONDITIONS AND STATION DATA
+Data was aggregated from the primary regional monitoring station (Station ID: SYN-MET-0042), located 2.4 kilometers from the incident site, as well as automated lightning detection sensors covering the KRP-10 grid sector.
+During the critical timeframe of 15:00 to 17:00 local time, the following atmospheric parameters were recorded: Convective Available Potential Energy (CAPE): Values exceeded 2,800 J/kg, indicating extreme atmospheric instability conducive to rapid vertical cloud growth and severe storm development. Temperature: Surface temperatures peaked at 29°C prior to the storm onset. Relative Humidity: Rapidly increased to 94% during the downdraft phase. Wind Speed: Sustained winds reached 45 km/h, with peak gusts recorded at 88 km/h during the microburst phase. Precipitation: A localized rainfall intensity of 40 mm per hour was measured, contributing to high soil saturation.
+3. LIGHTNING DISCHARGE ANALYSIS
+The NHMI Lightning Detection Network (LDN) provides real-time mapping of electrical discharges within the atmosphere. For the event on July 31, 2026, the network detected a significant concentration of electrical activity centered on the SYN-City-02 coordinates. Strike Density: A localized strike density of 14 Cloud-to-Ground (CG) flashes per square kilometer was recorded within a 500-meter radius of the subject property. Specific Discharge Event: At 16:44:12 local time, the LDN registered a Class 1 return stroke terminating directly at the geographic coordinates of the reported structure. Amplitude and Energy: The discharge was measured at a peak current of 65 kA (kiloamperes). This amplitude is consistent with the thermal and mechanical damage patterns typically observed in direct lightning strike events.
+The trajectory analysis confirms that the lightning channel originated from the base of the cumulonimbus cloud and terminated directly on the highest structural point of the subject building. This confirms the mechanism of loss as a Direct Lightning Strike, distinct from indirect effects such as side-flashes or induced surges.
+4. HYDROLOGICAL CONTEXT
+While the primary impact mechanism was electrical, the accompanying hydrological data indicates significant surface runoff potential. The rapid precipitation rate combined with the high humidity levels created a saturated environment. However, the structural damage reported is physically consistent with the thermal energy transfer from the lightning discharge (exceeding 30,000 Kelvin at the strike point) rather than hydrostatic pressure or flooding.
+5. CONCLUSION AND CLASSIFICATION
+Based on the verified sensor data and atmospheric modeling, the National Hydrometeorological Institute certifies that on July 31, 2026, a severe thunderstorm event occurred at the specified location. The meteorological evidence confirms a direct lightning strike impact. The event parameters align strictly with the physical characteristics of a direct electrical discharge.
+This report is issued for technical verification purposes only.
+Dr. A. Novak
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

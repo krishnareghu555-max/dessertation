@@ -1,0 +1,17 @@
+Invoice No. F260000941
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-07-22
+Due Date: 2026-08-05
+
+Items:
+  - large hand-woven wool area rug (Household contents): Material €276.43, Labor €52.01, Disposal €21.56  ... €350.00
+  - solid oak dining chair set (Household contents): Material €476.53, Labor €192.46, Disposal €78.20  ... €747.19
+  - cotton sateen bedding ensemble (Household contents): Replacement item value  ... €1,902.14
+  - ceramic floor-standing display piece (Household contents): Replacement item value  ... €1,930.72
+  - upholstered linen accent chair (Household contents): Material €438.19, Labor €197.10, Disposal €113.23  ... €748.52
+
+Subtotal: €5,678.57
+VAT 20%: €1,135.71
+Total: €6,814.28

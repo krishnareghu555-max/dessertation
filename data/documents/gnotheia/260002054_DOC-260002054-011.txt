@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002054
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Copper water supply pipe section (Flat): Replacement item value  --> €325.50
+  * Reinforced steel security door hinges (Flat): Replacement item value  --> €712.00
+  * Solid oak internal door frame (Flat): Replacement item value  --> €696.00
+  * Brass bathroom door handle assembly (Flat): Replacement item value  --> €750.00
+
+Assessed total: €2,483.50
+VAT 20%: €496.70
+Total assessed: €2,980.20

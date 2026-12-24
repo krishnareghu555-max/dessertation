@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002485
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED TV (Electronic devices): Replacement item value  --> €3,328.89
+  * Apple MacBook Pro 16-inch M3 Max (Electronic devices): Replacement item value  --> €2,598.88
+  * ASUS ROG Strix G15 Gaming Laptop (Electronic devices): Repair: materials €1,149.95, labor €293.18, disposal €48.91  --> €1,492.04
+  * Netgear Nighthawk X10 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €639.48
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Replacement item value  --> €452.40
+  * home entertainment and computing (Household contents): Repair: materials €793.61, labor €103.51, disposal €50.24  --> €947.36
+
+Assessed total: €10,217.23
+VAT 20%: €2,043.45
+Total assessed: €12,260.68

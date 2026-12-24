@@ -1,0 +1,17 @@
+Invoice No. F260002004
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Hand-carved solid mahogany sideboard with brass hardware (Household contents): Replacement item value  ... €1,675.82
+  - Hand-woven Persian-style wool area rug measuring eight by ten feet (Household contents): Replacement item value  ... €150.00
+  - Set of twelve lead-free crystal wine glasses with cut-glass patterns (Household contents): Replacement item value  ... €180.94
+  - Leather-bound vintage encyclopedia set consisting of twenty volumes (Household contents): Replacement item value  ... €13,743.23
+  - Polished sterling silver tea service set including teapot and sugar bowl (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €15,849.99
+VAT 20%: €3,170.00
+Total: €19,019.99

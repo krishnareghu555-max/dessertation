@@ -1,0 +1,17 @@
+Invoice No. F260000119
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - LG OLED55C1 55-inch 4K Smart TV (Electronic devices): Replacement item value  ... €1,743.30
+  - Sony PlayStation 5 Console (CFI-1200B) (Electronic devices): Replacement item value  ... €693.04
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €1,068.55, Labor €314.27, Disposal €156.53  ... €1,539.35
+  - Solid oak dining chairs (set of 4) (Household contents): Material €570.92, Labor €187.73, Disposal €37.84  ... €796.49
+  - Woven wool area rug (Household contents): Material €241.67, Labor €89.61, Disposal €18.72  ... €350.00
+
+Subtotal: €5,122.18
+VAT 20%: €1,024.44
+Total: €6,146.62

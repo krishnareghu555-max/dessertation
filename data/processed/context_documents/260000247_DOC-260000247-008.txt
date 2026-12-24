@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-47
+- Policy ID: PZ-PBI-000000048
+- Claim ID: 260000247
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-22
+- Risk: Atmospheric precipitation
+- Cause of loss: Rainwater entering through a damaged window frame or wall joint
+- Loss summary: Damage to House
+- Damage description: Rainwater entering through a damaged window frame or wall joint
+- Contact address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+- Contact phone: SYN-Phone+884 50 000050
+- Contact IBAN: VLT00 0000 0000 0000 0000 51
+Damaged items
+- Internal plasterboard wall lining behind the kitchen window reveal (House / Atmospheric precipitation): REPLACEMENT  Estimated cost: €1300
+- Painted masonry finish on the load-bearing wall beneath the window (House / Atmospheric precipitation): REPAIR  Estimated cost: €1200
+- Fixed internal timber window sill (House / Atmospheric precipitation): REPAIR  Estimated cost: €2100
+- Exposed timber stud framework within the affected wall section (House / Atmospheric precipitation): REPAIR  Estimated cost: €7000
+- External rendering patch on the south-west elevation surrounding the window frame (House / Atmospheric precipitation): REPAIR  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Covered the affected area to limit further water entering; Moved undamaged belongings away from the affected area
+Claimant narrative
+Claimant: SYN-Given-21 SYN-Family-47, Policy PZ-PBI-000000048.
+Incident: On 2026-08-21, rainwater entered my property at 50 SYN-Street-50, SYN-City-10 through a damaged window frame joint.
+Damage: The kitchen plasterboard is water-soaked and destroyed; the painted masonry is stained; the timber sill is warped; exposed studs are mildewed; and external rendering is cracked.
+Mitigation: I covered the affected area and moved belongings to prevent further water ingress.
+Declarations: I confirm I own the building and use it for residence. There is no material increase in risk. Immediate mitigation was performed. I allow inspection and have preserved evidence.

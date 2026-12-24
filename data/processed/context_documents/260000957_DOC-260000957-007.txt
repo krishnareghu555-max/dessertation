@@ -1,0 +1,16 @@
+Invoice No. F260000957
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Hallway runner carpet made of synthetic fibers (Household contents): Replacement item value  ... €2,857.32
+  - Storage chest containing seasonal cotton linens (Household contents): Replacement item value  ... €1,840.60
+  - Hardcover reference books collection (Household contents): Material €101.83, Labor €30.00, Disposal €6.91  ... €138.74
+  - Solid wood bedside cabinet (Household contents): Replacement item value  ... €1,805.67
+
+Subtotal: €6,642.33
+VAT 20%: €1,328.47
+Total: €7,970.80

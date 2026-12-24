@@ -1,0 +1,17 @@
+Invoice No. F260002885
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €2,086.34, Labor €356.68, Disposal €143.94  ... €2,586.96
+  - Upholstered velvet three-seater sofa (Household contents): Material €911.73, Labor €277.09, Disposal €201.69  ... €1,390.51
+  - Tall wooden free-standing bookcase (Household contents): Replacement item value  ... €1,413.28
+  - Large ceramic floor vase (Household contents): Replacement item value  ... €11,469.10
+  - Glass-topped coffee table with l frame (Household contents): Material €79.80, Labor €14.79, Disposal €5.41  ... €100.00
+
+Subtotal: €16,959.85
+VAT 20%: €3,391.97
+Total: €20,351.82

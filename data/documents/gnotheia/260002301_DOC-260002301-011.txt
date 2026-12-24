@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002301
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Load-bearing interior partition wall section (House): Replacement item value  --> €9,200.00
+  * Engineered oak hardwood flooring system (House): Replacement item value  --> €7,500.00
+  * Double-glazed uPVC casement window units (House): Repair: materials €734.13, labor €875.56, disposal €290.31  --> €1,900.00
+  * Plasterboard suspended ceiling assembly (House): Replacement item value  --> €9,500.00
+  * Solid-core wooden front entry door and frame (House): Repair: materials €387.70, labor €798.73, disposal €283.57  --> €1,470.00
+  * Fixed base cabinet carcasses (kitchen block) (House): Replacement item value  --> €19,500.00
+
+Assessed total: €49,070.00
+VAT 20%: €9,814.00
+Total assessed: €58,884.00

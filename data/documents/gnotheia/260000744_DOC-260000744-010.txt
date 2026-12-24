@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000744
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,831.20
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,447.61, labor €198.00, disposal €109.25  --> €1,754.86
+  * TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices): Replacement item value  --> €538.49
+  * Canon EOS R6 Mirrorless Camera Body (Electronic devices): Repair: materials €1,800.14, labor €307.75, disposal €82.81  --> €2,190.70
+  * Household contents (Household contents): Repair: materials €1,386.06, labor €209.16, disposal €385.48  --> €1,980.70
+
+Assessed total: €8,878.94
+VAT 20%: €1,775.79
+Total assessed: €10,654.73

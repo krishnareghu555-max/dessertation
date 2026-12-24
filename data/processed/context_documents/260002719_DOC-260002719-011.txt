@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002719
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Copper water supply pipe assembly (House): Replacement item value  --> €450.00
+  * Engineered wood flooring substrate (House): Repair: materials €2,224.49, labor €3,738.89, disposal €1,536.62  --> €7,500.00
+  * Interior drywall partition panel (House): Repair: materials €385.33, labor €737.85, disposal €346.82  --> €1,470.00
+  * Ceramic floor tiling installation (House): Repair: materials €2,658.32, labor €6,252.09, disposal €1,649.59  --> €10,560.00
+  * Steel water heater mounting bracket (House): Replacement item value  --> €6,880.00
+
+Assessed total: €26,860.00
+VAT 20%: €5,372.00
+Total assessed: €32,232.00

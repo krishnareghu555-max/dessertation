@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001378
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-08-04
+
+Damage assessment:
+  * Ceramic-tiled kitchen floor (Flat): Repair: materials €1,469.55, labor €3,636.36, disposal €2,094.09  --> €7,200.00
+  * Plasterboard partition wall (Flat): Repair: materials €1,638.71, labor €2,511.09, disposal €1,350.20  --> €5,500.00
+  * Solid-core interior door (Flat): Repair: materials €258.87, labor €362.29, disposal €128.84  --> €750.00
+  * Copper cold-water supply pipe (Flat): Replacement item value  --> €304.50
+  * Suspended corridor ceiling grid (Flat): Repair: materials €1,271.69, labor €2,854.05, disposal €1,374.26  --> €5,500.00
+
+Assessed total: €19,254.50
+VAT 20%: €3,850.90
+Total assessed: €23,105.40

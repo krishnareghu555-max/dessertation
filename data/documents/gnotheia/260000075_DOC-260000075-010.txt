@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000075
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Three-Seater Fabric Sofa (Household contents): Repair: materials €3,100.42, labor €674.58, disposal €209.34  --> €3,984.34
+  * Wool Blend Area Rug (Household contents): Replacement item value  --> €311.50
+  * Solid Oak Coffee Table (Household contents): Repair: materials €1,266.90, labor €514.30, disposal €302.96  --> €2,084.16
+  * Cotton Duvet Set (Household contents): Repair: materials €341.16, labor €79.82, disposal €91.68  --> €512.66
+  * Ceramic Decorative Bowl (Household contents): Replacement item value  --> €90.00
+  * Wooden Bookcase (Household contents): Repair: materials €1,015.94, labor €220.19, disposal €147.26  --> €1,383.39
+
+Assessed total: €8,366.05
+VAT 20%: €1,673.21
+Total assessed: €10,039.26

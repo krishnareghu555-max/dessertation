@@ -1,0 +1,18 @@
+Invoice No. F260001299
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Household contents (Household contents): Material €919.48, Labor €195.20, Disposal €111.47  ... €1,226.15
+  - Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  ... €3,346.84
+  - Sony PlayStation 5 Disc Edition Console (Electronic devices): Replacement item value  ... €679.70
+  - Lenovo Legion 5i 16-inch Gaming Laptop (Electronic devices): Material €1,372.36, Labor €258.02, Disposal €145.65  ... €1,776.03
+  - Apple AirPods Pro 2nd Generation Wireless Earbuds (Electronic devices): Material €369.23, Labor €52.32, Disposal €26.21  ... €447.76
+  - Bose SoundLink Revolve+ II Portable Bluetooth Speaker (Electronic devices): Replacement item value  ... €334.28
+
+Subtotal: €7,810.76
+VAT 20%: €1,562.15
+Total: €9,372.91

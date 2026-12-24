@@ -1,0 +1,17 @@
+Invoice No. F260000625
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Fabric three-seater sofa (Household contents): Replacement item value  ... €3,986.70
+  - Solid oak dining table (Household contents): Material €1,962.94, Labor €613.82, Disposal €406.01  ... €2,982.77
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton blackout curtains (Household contents): Material €203.24, Labor €85.78, Disposal €60.98  ... €350.00
+  - Glass-fronted display cabinet (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €7,769.47
+VAT 20%: €1,553.89
+Total: €9,323.36

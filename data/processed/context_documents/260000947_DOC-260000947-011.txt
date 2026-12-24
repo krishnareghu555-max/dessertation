@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000947
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Terracotta chimney crown cap (House): Replacement item value  --> €7,600.00
+  * Masonry brick flue surround (House): Repair: materials €2,180.39, labor €3,665.18, disposal €1,654.43  --> €7,500.00
+  * Softwood roof rafter assembly (House): Repair: materials €4,533.24, labor €10,997.42, disposal €3,969.34  --> €19,500.00
+  * Plasterboard ceiling paneling (House): Repair: materials €3,413.18, labor €5,058.25, disposal €1,028.57  --> €9,500.00
+  * Timber support beam (House): Repair: materials €2,267.01, labor €4,422.14, disposal €672.08  --> €7,361.23
+
+Assessed total: €51,461.23
+VAT 20%: €10,292.25
+Total assessed: €61,753.48

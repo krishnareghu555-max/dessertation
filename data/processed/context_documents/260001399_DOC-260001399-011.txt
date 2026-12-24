@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001399
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Solid wood utility storage cupboard (Household contents): Replacement item value  --> €1,816.66
+  * Heavy-duty rubber floor matting (Household contents): Repair: materials €1,442.17, labor €276.66, disposal €276.82  --> €1,995.65
+  * Woven wool hallway runner (Household contents): Repair: materials €1,013.25, labor €217.77, disposal €74.03  --> €1,305.05
+  * Cotton duvet cover set (Household contents): Repair: materials €404.05, labor €98.45, disposal €123.03  --> €625.53
+  * Plastic laundry sorting baskets (Household contents): Repair: materials €109.22, labor €29.40, disposal €11.38  --> €150.00
+  * Debris removal expenses (Debris removal expenses): Service: materials €116.91, labor €130.55, disposal €69.58  --> €317.04
+
+Assessed total: €6,209.93
+VAT 20%: €1,241.99
+Total assessed: €7,451.92

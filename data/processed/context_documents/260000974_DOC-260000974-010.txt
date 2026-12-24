@@ -1,0 +1,12 @@
+Site Inspection Report
+Inspector Name: SYN-Inspector-95200
+Inspection Date: 2026-08-05
+Location: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+This report documents the physical condition of the property located at 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country following the loss event on 2026-07-30. The subject property is an occupied residential dwelling. On the date of the incident, a severe summer thunderstorm with heavy rain and frequent lightning strikes impacted the area. Physical evidence and resident testimony confirm that a lightning strike occurred near the structure, resulting in a massive electrical power surge that traveled through the home’s wiring system.
+The inspection identified significant damage to household contents and electronic devices consistent with an external overvoltage event.
+In the living room, a Sony Bravia XR-65A95K 65-inch OLED TV is destroyed. The main power supply board and logic board were completely fried upon impact of the surge, rendering the screen black and unresponsive. Distinct charring and burn marks are visible on the rear input panel. Also located in the living room, a Sonos Arc Soundbar is destroyed; internal amplifier circuits are burnt out, the unit emits no audio, and scorch marks are present on the AC inlet connector.
+In the master bedroom, a Samsung QN65Q80C 65-inch QLED TV is destroyed. The internal power supply unit short-circuited instantly during the surge. Dense smoke residue is observed inside the chassis vents, and the unit fails to power on.
+In the home office, an Apple MacBook Pro (14-inch, M2 chip) is destroyed. The motherboard was destroyed when the surge traveled up the USB-C power cable. The laptop shows clear signs of melted solder points and is permanently non-functional.
+In the hallway, a Xiaomi Mi Electric Scooter Pro 2 is heavily damaged. Stored and plugged into charge at the time of the incident, the battery management system and controller board were damaged by the voltage spike. The controller board is short-circuited.
+Additionally, the primary cause of loss is confirmed as lightning overvoltage destroyed coffee machine internal electronics. The coffee machine control unit is destroyed and the device is non-functional.
+The physical damage across all inspected areas is consistent with high-voltage electrical failure. No other unrelated structural or environmental damage was observed.

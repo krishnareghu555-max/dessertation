@@ -1,0 +1,17 @@
+Invoice No. F260001480
+Supplier: SYN-Contractor-77034
+Address: 111 SYN-Street-77034, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 077033
+Issue Date: 2026-07-20
+Due Date: 2026-08-03
+
+Items:
+  - Hand-carved teak wood garden dining table (Household contents): Replacement item value  ... €2,752.97
+  - Set of six woven rattan garden chairs (Household contents): Replacement item value  ... €793.06
+  - Heavy-gauge aluminum garden parasol frame (Household contents): Material €1,371.09, Labor €455.21, Disposal €162.98  ... €1,989.28
+  - Cast iron decorative garden bird bath (Household contents): Material €1,165.72, Labor €404.11, Disposal €236.83  ... €1,806.66
+  - Large plastic multi-compartment storage container (Household contents): Replacement item value  ... €1,852.71
+
+Subtotal: €9,194.68
+VAT 20%: €1,838.94
+Total: €11,033.62

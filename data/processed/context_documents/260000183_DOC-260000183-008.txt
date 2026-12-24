@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-02-18-SYN06-KRP
+Monitoring Station ID: SYN-STN-06-KRP-01
+Date of Observation: 2026-02-18
+Reporting Period: 03:00 – 11:00 Local Time
+Location of Interest: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+EVENT CLASSIFICATION: Extreme Snow Accumulation & Structural Load Hazard (Class IV)
+SUMMARY OF METEOROLOGICAL CONDITIONS:
+The National Hydrometeorological Institute confirms that on 2026-02-18, the reporting zone experienced severe winter precipitation characterized by rapid snow accumulation and sustained sub-zero temperatures. Monitoring data from Station SYN-STN-06-KRP-01, located within a 2.5 km radius of the subject property, indicates meteorological parameters consistent with a high-severity snow load event. These conditions created an external environmental overload exceeding standard structural design thresholds for residential roofing systems in this climatic zone.
+QUANTITATIVE MEASUREMENT DATA:
+- Air Temperature: Sustained mean of -9.4°C; minimum recorded -14.2°C during the accumulation window.
+- Precipitation Rate: Intense convective snowfall averaging 7.2 mm/hr liquid equivalent over a six-hour period.
+- Total Liquid Equivalent: 43.2 mm recorded between 03:00 and 09:00.
+- Snow Depth: Station measurement of 185 cm; topographical modeling indicates localized drift accumulation exceeding 210 cm on north-facing structures.
+- Wind Velocity: Consistent low-speed flow averaging 4.1 km/h from the northeast. Calm wind conditions prevented snow shedding, facilitating maximum load retention on horizontal surfaces.
+- Estimated Surface Load: Calculated snow load intensity reached 3.4 kPa/m² on unobstructed flat planes, significantly surpassing regional baseline design loads.
+HYDROLOGICAL AND ENVIRONMENTAL ASSESSMENT:
+Hydrological sensors confirm no elevation in the local groundwater table and no surface flooding conditions were present during the event period. The primary mechanism of water ingress was identified as meltwater seepage occurring subsequent to structural envelope compromise. A minor thermal fluctuation post-event allowed limited precipitation infiltration through breached exterior walls and roof assemblies. No subsurface hydrological anomalies were detected.
+TECHNICAL CONCLUSION:
+The recorded meteorological data establishes that the structural failure at the subject location was the direct result of acute environmental snow load. Conditions were uniform across the entire reporting zone, confirming an external weather-driven event rather than localized structural deficiency or maintenance-related deterioration. The rapid accumulation profile and sustained sub-zero temperatures align with the defined parameters for a Class IV Snow Load Hazard.
+Authorized Signature:
+Dr. J. Kovařík
+Senior Lead Meteorologist
+National Hydrometeorological Institute (NHMI)

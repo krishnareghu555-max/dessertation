@@ -1,0 +1,46 @@
+OFFICIAL INCIDENT RESPONSE REPORT
+DEPARTMENT: SYN-CITY FIRE BRIGADE, DISTRICT 06
+REPORT TYPE: STRUCTURAL EXPLOSION AND HAZARD MITIGATION
+INCIDENT REFERENCE: EXP-2026-0811-06A
+INCIDENT DATE: 2026-08-11
+CALL RECEIVED: 14:23
+ARRIVAL ON SCENE: 14:38
+LOCATION: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+PROPERTY TYPE: Residential Flat (Single-Family Dwelling Unit)
+PERSONNEL ASIGNED:
+- Capt. J. Kováč (Incident Commander)
+- Lt. M. Novák (Operations Officer)
+- FF P. Horváth (Ventilation & Gas Control)
+- FF L. Szabó (Search & Stabilization)
+Total Personnel: 4
+APPARATUS & EQUIPMENT DEPLOYED:
+- Engine Company 6-A (Water Supply & Primary Attack)
+- Hazardous Materials Unit 6-B (Gas Detection & Containment)
+- Ladder Truck 6-C (Overhaul & Structural Assessment)
+- Portable Multi-Gas Detectors
+- Thermal Imaging Cameras (TIC)
+- Structural Shoring Kit
+- Forced Entry & Stabilization Tools
+INCIDENT NARRATIVE:
+At 14:23 hours, the District 06 dispatch center received multiple emergency calls reporting a loud explosive event followed by visible smoke emanating from a residential flat at the recorded address. Dispatch immediately alerted the nearest available engine company, ladder company, and hazardous materials unit.
+Upon arrival at 14:38 hours, Incident Commander Capt. Kováč conducted a 360-degree exterior size-up. Initial observations indicated significant overpressure damage localized to the kitchen area of the affected flat. The primary double-glazed kitchen window unit had been completely blown outward, with glass fragments scattered across the exterior walkway. The exterior façade showed no signs of fire involvement, but the interior layout suggested a violent internal pressure release. There were no visible flames, but residual smoke and steam were venting through compromised ceiling panels and wall coverings.
+Due to the potential for structural instability and residual hazardous gases, Lt. Novák established a safety perimeter and restricted access to emergency personnel only. Crew members donned full structural firefighting personal protective equipment (PPE) and self-contained breathing apparatus (SCBA) prior to entry.
+The operations team entered the flat via the main hallway, which remained structurally intact. Thermal imaging scans revealed elevated temperatures in the kitchen sector, consistent with a recent high-energy thermal event, but no active fire was present. The crew proceeded with extreme caution due to the compromised state of the kitchen’s load-bearing wall coverings and ceiling assemblies.
+Upon reaching the kitchen, the operations team identified the origin of the incident. A pressure vessel, integrated into a domestic home canning setup, had catastrophically failed. The vessel showed clear signs of rupture due to excessive internal pressure (overpressure), rather than external impact or implosion. The resulting pressure wave had propagated through the room, causing severe structural damage. Specific damage patterns observed included:
+- Complete destruction of the kitchen ceiling plasterboard panel assembly.
+- Shattering of ceramic wall tiling on the rear kitchen wall.
+- Warping and fracturing of built-in solid wood cabinetry.
+- Cracking and displacement of porcelain floor tiling.
+The Incident Commander confirmed that the event was a mechanical failure of a pressure-containing device, resulting in an overpressure explosion. There was no evidence of combustion chamber involvement, sonic boom activity, or targeted blasting. The failure was isolated to the domestic pressure vessel and did not involve the primary building gas supply lines, though a minor leak was detected near the rupture site.
+MITIGATION ACTIONS TAKEN:
+1. Hazard Isolation: FF Horváth successfully located and manually shut off the primary gas supply valve to the affected flat to prevent secondary ignition or further pressure buildup.
+2. Ventilation: Controlled vertical and horizontal ventilation was initiated to clear residual smoke, steam, and potential toxic byproducts from the rupture.
+3. Structural Stabilization: The crew deployed temporary shoring to support the compromised kitchen ceiling and wall sections to prevent collapse during the overhaul phase.
+4. Scene Security: All undamaged personal belongings in adjacent rooms were moved away from the affected zone to prevent secondary water or debris damage. The area was declared unsafe for civilian re-entry.
+5. Handover: Following the completion of stabilization and hazard mitigation, the scene was secured and formally handed over to municipal structural engineering inspectors for a detailed safety assessment.
+OUTCOME:
+The incident was brought under control with no injuries or fatalities reported. The explosion was confirmed as a result of overpressure within a domestic pressure vessel. The property sustained severe structural damage to the kitchen and surrounding areas, rendering the unit temporarily uninhabitable. The scene remains secured pending further engineering evaluation.
+REPORT PREPARED BY:
+Capt. J. Kováč
+Incident Commander, District 06
+SYN-CITY FIRE BRIGADE

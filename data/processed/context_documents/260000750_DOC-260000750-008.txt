@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-18-SYN03-LT
+Date of Issue: 2026-08-18
+Reporting Period: 2026-08-18 14:00 UTC to 20:00 UTC
+EVENT LOCATION: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-WS-03A (Synoptic Weather Station)
+SEVERITY CLASSIFICATION: Severe Convective Storm (Category III) – High Electrical Hazard
+EXECUTIVE SUMMARY:
+On 2026-08-18, the national monitoring network recorded the rapid development of a severe mesoscale convective system affecting the SYN-City-03 sector. The event was characterized by intense localized electrical activity, high-velocity wind gusts, and heavy precipitation. The meteorological parameters observed at the primary station and surrounding automated sensors confirm the occurrence of a high-energy atmospheric discharge event in close proximity to the specified coordinates.
+METEOROLOGICAL OBSERVATIONS:
+Between 15:30 and 17:15 local time, the primary synoptic station (SYN-WS-03A) logged significant deviations from baseline atmospheric conditions. The following data points were recorded:
+- Barometric Pressure: Rapid decline from 1012.4 hPa to 998.1 hPa over a 45-minute interval, indicating strong low-pressure inflow and vertical instability.
+- Temperature: Ambient temperature dropped from 28.4°C to 19.2°C, consistent with a cold pool downdraft associated with mature thunderstorm cells.
+- Relative Humidity: Reached saturation levels of 98% prior to precipitation onset.
+- Wind Velocity: Sustained winds averaged 32 km/h, with peak gusts recorded at 78 km/h from the southwest quadrant.
+- Precipitation: Cumulative rainfall of 42.6 mm was measured over a 90-minute period. Peak intensity reached 18.4 mm per 10-minute interval at 16:12 local time.
+ELECTRICAL ACTIVITY ASSESSMENT:
+The primary hazard associated with this event was intense cloud-to-ground (CG) lightning. The national lightning detection array recorded 1,240 CG strikes within a 10-kilometer radius of the reporting location between 15:45 and 17:00 local time. A direct strike was detected at a radial distance of approximately 180 meters from the specified coordinates at 16:04:22 local time. The discharge registered a peak current amplitude of 42 kA, classified as a high-intensity return stroke. This event generated a transient electromagnetic pulse (EMP) consistent with the physical parameters required to induce overvoltage propagation through nearby infrastructure, indicating potential for secondary system stress.
+HYDROLOGICAL IMPACT:
+Surface runoff was significant due to antecedent soil saturation. Localized surface water accumulation and drainage system overload were recorded within the urban sector. No riverine flooding or groundwater table anomalies were detected at the regional monitoring gauges.
+CONCLUSION:
+Based on the integrated data from the national monitoring network, the meteorological conditions on 2026-08-18 meet the official criteria for a Severe Convective Storm with High Electrical Hazard. The recorded lightning density, peak current amplitude, and proximity of the primary discharge event confirm the presence of an extreme atmospheric electrical discharge event at the specified location. This report serves as the official technical verification of the meteorological parameters associated with the observed event.
+AUTHORIZED BY:
+Dr. J. Kováč, Senior Meteorologist
+NHMI Central Division, SYN-City-01
+[Official Seal]

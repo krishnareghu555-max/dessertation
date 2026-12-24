@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-12
+- Policy ID: PZ-PBI-000000013
+- Claim ID: 260002212
+- Date of loss: 2026-08-17
+- Date reported: 2026-08-19
+- Risk: Fire
+- Cause of loss: Heavy rain caused water ingress through the chimney vent, which short-circuited the extractor hood motor
+- Loss summary: Damage to House
+- Damage description: Heavy rain caused water ingress through the chimney vent, which short-circuited the extractor hood motor
+- Contact address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+- Contact phone: SYN-Phone+884 15 000015
+- Contact IBAN: VLT00 0000 0000 0000 0000 16
+Damaged items
+- Plastered ceiling surface above kitchen cooking zone (House / Fire): REPAIR  Estimated cost: €10500
+- Dry-lined interior wall panel adjacent to chimney stack (House / Fire): REPAIR  Estimated cost: €1100
+- Fixed electrical wiring trunking embedded in kitchen partition wall (House / Fire): REPLACEMENT  Estimated cost: €450
+- Brickwork chimney breast facade inside kitchen (House / Fire): REPAIR  Estimated cost: €3600
+- Thermal insulation batts behind rear kitchen wall cavity (House / Fire): REPAIR  Estimated cost: €7500
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+Incident Narrative:
+I, SYN-Given-12 SYN-Family-12, am submitting this claim under policy PZ-PBI-000000013 regarding substantial damage to my residential property at 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country. On the evening of Monday, August 17, 2026, while I was present at home, a severe summer thunderstorm brought intense rainfall and gusty winds that overwhelmed the exterior defenses. Heavy rain caused water ingress through the chimney vent, which short-circuited the extractor hood motor. This sudden electrical fault ignited a localized fire that rapidly spread heat and smoke throughout the kitchen area. I immediately acted to extinguish the flames, secure the building against further weather exposure, and ensure the safety of the occupants. Emergency responders and a certified building electrician attended the scene, confirming the electrical origin of the ignition.
+Damage Description:
+The fire and resulting heat caused extensive damage to the fixed building structures within the kitchen. The plastered ceiling surface directly above the cooking zone is heavily charred and warped, with multiple panels requiring complete removal and replacement. The dry-lined interior wall panel adjacent to the chimney stack is burned, exhibiting deep scorch marks and blistered finishes extending upward from the hob level. The fixed electrical wiring trunking embedded in the kitchen partition wall near the vent is melted and destroyed, compromising the entire branch circuit and requiring full rewiring. Additionally, the brickwork chimney breast facade inside the kitchen shows significant heat damage with spalled mortar joints, and the thermal insulation batts behind the rear kitchen wall cavity have been carbonized and compressed by the sustained high temperatures.
+Declarations:
+I hereby confirm the following declarations regarding this loss: The building and business premises are owned by me as the policyholder. The insured location is used primarily for its intended residential purpose as specified in the policy. There have been no material increases in risk, no change of property use, and no long-term unoccupancy prior to this event. Immediate mitigating action was taken to prevent further damage upon discovery of the incident. I allow inspection of the property and have preserved the damaged items and provided comprehensive photo documentation before any permanent repairs are undertaken. For further correspondence or settlement processing, I can be reached at SYN-Phone+884 15 000015, and payments may be directed to IBAN VLT00 0000 0000 0000 0000 16.

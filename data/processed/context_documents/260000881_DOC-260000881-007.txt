@@ -1,0 +1,17 @@
+Invoice No. F260000881
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Upholstered fabric reading chair (Household contents): Material €479.71, Labor €187.21, Disposal €65.53  ... €732.45
+  - Woven cotton area rug (Household contents): Material €211.56, Labor €81.63, Disposal €56.81  ... €350.00
+  - Solid pine wooden shelving unit (Household contents): Material €485.08, Labor €194.39, Disposal €114.76  ... €794.23
+  - Personal hardcover document binder set (Household contents): Replacement item value  ... €1,940.45
+  - Knitted wool throw blanket (Household contents): Material €234.46, Labor €82.87, Disposal €32.67  ... €350.00
+
+Subtotal: €4,167.13
+VAT 20%: €833.43
+Total: €5,000.56

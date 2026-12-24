@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-07-06-SYN06-SEV
+Date of Issue: 2026-07-06
+Subject: Severe Convective Storm and Large Hail Event — SYN-City-06 Region
+1. EVENT OVERVIEW
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe localized convective storm system impacting the KRP-48 administrative district on July 6, 2026. The event was actively monitored by the regional synoptic network between 14:00 and 17:00 local time. Primary meteorological impacts included intense precipitation, damaging wind gusts, and the formation of large hailstones within mature cumulonimbus cells.
+2. MONITORING STATION DATA
+Primary Reference Station: SYN-MET-0048-KRP
+Station Location: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Elevation: 215 meters above sea level
+Recorded Meteorological Parameters (Peak Values):
+- Maximum Sustained Wind Speed: 62 km/h
+- Peak Wind Gust: 98 km/h (measured at 10m height)
+- Maximum Hailstone Diameter: 3.8 cm
+- Hourly Precipitation Rate: 42 mm/hour
+- Total Accumulated Rainfall: 28.5 mm
+- Minimum Barometric Pressure: 1002 hPa
+- Pre-Storm Temperature: 29.4°C
+- Peak Storm Temperature: 21.1°C
+3. RADAR AND ATMOSPHERIC ANALYSIS
+Doppler weather radar imagery captured a high-reflectivity core exceeding 65 dBZ, indicating dense hydrometeor concentration within the updraft region. Vertical velocity analysis confirmed strong updrafts exceeding 25 m/s, which supported the growth of hailstones to the recorded diameter before terminal fall velocity was reached. The storm cell exhibited a classic supercell structure with a well-defined mesocyclone, moving from southwest to northeast across the reporting zone.
+4. SEVERITY CLASSIFICATION
+In accordance with the National Severe Weather Scale (NSWS), this event is officially classified as follows:
+- Hail Category: Class 3 (Large Hail — capable of significant structural and surface damage)
+- Wind Category: Moderate Gale
+- Convective Intensity: Severe Thunderstorm
+5. HYDROLOGICAL CONTEXT
+The rapid precipitation intensity significantly exceeded local soil infiltration capacity. Hydrological sensors recorded immediate surface runoff generation and elevated flow rates in local drainage systems. While no regional flash flood warning was activated, the volume and intensity of rainfall are consistent with localized water accumulation around building perimeters and low-lying structural elements.
+6. TECHNICAL CONCLUSION
+The NHMI verifies that the atmospheric conditions recorded on July 6, 2026, in the vicinity of 36 SYN-Street-36, constitute a severe meteorological event. The documented parameters regarding wind velocity, precipitation volume, and hailstone dimensions exceed standard thresholds for minor weather anomalies and are technically consistent with the potential for physical damage to exposed building envelopes and surface structures.
+Authorized Signature:
+Dr. SYN-Name-01
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

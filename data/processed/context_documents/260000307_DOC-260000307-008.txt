@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-7
+- Policy ID: PZ-PBI-000000008
+- Claim ID: 260000307
+- Date of loss: 2026-07-15
+- Date reported: 2026-07-17
+- Risk: Storm
+- Cause of loss: Roof tiles blown off causing water ingress to rooms below
+- Loss summary: Damage to House
+- Damage description: Roof tiles blown off causing water ingress to rooms below
+- Contact address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+- Contact phone: SYN-Phone+884 10 000010
+- Contact IBAN: VLT00 0000 0000 0000 0000 11
+Damaged items
+- Clay Pantile Roof Covering - South Slope (House / Storm): REPLACEMENT  Estimated cost: €15000
+- Asphalt-Coated Roof Underlayment (House / Storm): REPAIR  Estimated cost: €19000
+- Rigid Gypsum Plaster Ceiling Board - Master Bedroom (House / Storm): REPAIR  Estimated cost: €9500
+- Internal Solid Wood Door Frame - Upper Hallway (House / Storm): REPAIR  Estimated cost: €1200
+Incident details
+- Property occupied: True
+- Mitigation: Covered the damaged area to prevent further weather damage; Cleared dangerous debris from the affected area
+Claimant narrative
+On 15 July 2026, a severe summer thunderstorm with high winds struck my home at 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country. The storm blew off multiple clay roof tiles on the south slope, allowing heavy rain to penetrate the roof underlayment and cause water ingress into the rooms below. This resulted in water damage to the master bedroom ceiling and warping to the upper hallway door frame. I immediately covered the breach and cleared debris to prevent further damage.
+Declarations:
+- The building is owned by me and used solely for residential purposes.
+- There have been no material increases in risk, changes in property use, or long-term unoccupancy.
+- Immediate mitigating action was taken to limit further damage.
+- I allow inspection and have preserved the damaged items for assessment.

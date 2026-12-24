@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001097
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-09-25
+
+Damage assessment:
+  * Sub-slab High-Density Polyethylene (HDPE) Cable Conduit Run (House): Replacement item value  --> €7,840.00
+  * Cast-Iron Embedded Wall Junction Box Assembly (House): Repair: materials €2,637.90, labor €4,489.31, disposal €2,372.79  --> €9,500.00
+  * External Foundation Waterproofing Membrane Section (House): Repair: materials €2,719.29, labor €3,399.08, disposal €1,481.63  --> €7,600.00
+  * Steel Armored Cabling Support Framework (House): Repair: materials €2,377.83, labor €4,497.02, disposal €625.15  --> €7,500.00
+
+Assessed total: €32,440.00
+VAT 20%: €6,488.00
+Total assessed: €38,928.00

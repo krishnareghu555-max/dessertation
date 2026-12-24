@@ -1,0 +1,16 @@
+Invoice No. F260001784
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Rear brick chimney stack (House): Replacement item value  ... €8,000.00
+  - North slope slate roof tiles (House): Replacement item value  ... €20,000.00
+  - Softwood attic floor joists (House): Material €3,884.05, Labor €6,206.29, Disposal €1,909.66  ... €12,000.00
+  - Hallway gypsum plaster lining (House): Material €1,641.42, Labor €3,052.41, Disposal €801.38  ... €5,495.21
+
+Subtotal: €45,495.21
+VAT 20%: €9,099.04
+Total: €54,594.25

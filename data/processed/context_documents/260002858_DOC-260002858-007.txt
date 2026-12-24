@@ -1,0 +1,17 @@
+Invoice No. F260002858
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Clay Pantile Roof Units (House): Replacement item value  ... €20,000.00
+  - Synthetic Roof Underlayment (House): Replacement item value  ... €20,000.00
+  - Softwood Fascia Board (House): Material €2,312.19, Labor €5,096.72, Disposal €591.09  ... €8,000.00
+  - Structural Spruce Rafters (House): Material €1,786.65, Labor €4,702.19, Disposal €380.51  ... €6,869.35
+  - Cast Iron Rainwater Downpipe (House): Material €2,393.88, Labor €4,202.85, Disposal €1,403.27  ... €8,000.00
+
+Subtotal: €62,869.35
+VAT 20%: €12,573.87
+Total: €75,443.22

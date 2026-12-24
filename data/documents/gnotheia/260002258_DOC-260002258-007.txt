@@ -1,0 +1,19 @@
+Invoice No. F260002258
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Exterior Load-Bearing Brick Wall (House): Replacement item value  ... €10,000.00
+  - Timber Roof Truss Framework (House): Material €5,704.81, Labor €10,999.60, Disposal €3,295.59  ... €20,000.00
+  - Internal Plasterboard Partition Wall (House): Replacement item value  ... €10,000.00
+  - Fixed Double-Glazed Window Unit (House): Replacement item value  ... €2,000.00
+  - Reinforced Concrete Floor Slab (House): Material €4,222.78, Labor €6,734.44, Disposal €1,042.78  ... €12,000.00
+  - External Rendered Block Work Wall (Outbuilding): Material €1,004.09, Labor €2,088.84, Disposal €907.07  ... €4,000.00
+  - Corrugated l Roof Cladding (Outbuilding): Replacement item value  ... €8,000.00
+
+Subtotal: €66,000.00
+VAT 20%: €13,200.00
+Total: €79,200.00

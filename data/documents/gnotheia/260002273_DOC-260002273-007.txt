@@ -1,0 +1,18 @@
+Invoice No. F260002273
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Solid timber exterior back door (House): Replacement item value  ... €1,500.00
+  - Steel-reinforced door frame assembly (House): Replacement item value  ... €1,500.00
+  - Multi-point security locking mechanism (House): Replacement item value  ... €8,000.00
+  - Double-glazed rear window unit (House): Replacement item value  ... €2,000.00
+  - Interior plasterboard wall partition (House): Replacement item value  ... €10,000.00
+  - Wooden threshold strip (House): Replacement item value  ... €8,000.00
+
+Subtotal: €31,000.00
+VAT 20%: €6,200.00
+Total: €37,200.00

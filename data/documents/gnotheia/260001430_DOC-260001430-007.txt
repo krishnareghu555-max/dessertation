@@ -1,0 +1,14 @@
+Invoice No. F260001430
+Supplier: SYN-Contractor-70848
+Address: 918 SYN-Street-70848, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 070847
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - home entertainment and computing (Household contents): Replacement item value  ... €953.35
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €63.22, Labor €82.35, Disposal €33.84  ... €179.41
+
+Subtotal: €1,132.76
+VAT 20%: €226.55
+Total: €1,359.31

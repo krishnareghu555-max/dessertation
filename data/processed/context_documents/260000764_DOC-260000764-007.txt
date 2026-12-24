@@ -1,0 +1,17 @@
+Invoice No. F260000764
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Handcrafted Oak Dining Table (Household contents): Replacement item value  ... €2,877.94
+  - Velvet Upholstered Armchair (Household contents): Replacement item value  ... €1,874.82
+  - Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Pine Storage Bookcase (Household contents): Replacement item value  ... €1,474.45
+  - Cotton Duvet Set (Household contents): Replacement item value  ... €488.25
+
+Subtotal: €7,065.46
+VAT 20%: €1,413.09
+Total: €8,478.55

@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001793
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-01-16
+
+Damage assessment:
+  * Roof covering assembly composed of dark grey asphalt composite shingles (House): Repair: materials €5,953.84, labor €11,504.98, disposal €2,041.18  --> €19,500.00
+  * Structural timber rafters supporting the pitched roof framework (House): Repair: materials €6,504.71, labor €11,555.57, disposal €1,439.72  --> €19,500.00
+  * Interior ceiling finish consisting of white painted gypsum board panels (House): Replacement item value  --> €1,395.00
+  * rain gutter system installed along the northern eaves (House): Repair: materials €2,448.37, labor €4,256.00, disposal €795.63  --> €7,500.00
+  * Mineral wool thermal insulation batts installed between roof joists (House): Replacement item value  --> €19,500.00
+  * Internal wall cladding made of moisture-resistant plasterboard sheets (House): Repair: materials €577.50, labor €1,151.94, disposal €510.08  --> €2,239.52
+
+Assessed total: €69,634.52
+VAT 20%: €13,926.90
+Total assessed: €83,561.42

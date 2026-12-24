@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT
+Report ID: NHMI-2026-0703-SYN06-HAIL
+Issuance Date: 2026-07-03
+1. EVENT IDENTIFICATION
+This technical report documents the atmospheric and hydrological parameters of a severe convective event impacting the vicinity of 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country. The event occurred on July 3, 2026, during the late afternoon period, with peak intensity recorded between 16:20 and 16:45 local time.
+2. METEOROLOGICAL OBSERVATIONS
+Data was acquired via automated synoptic station NHMI-SYN06-03 (Elevation: 215 m a.s.l.), located 1.4 km from the subject coordinates, and corroborated by Doppler radar NHMI-DOP-07.
+- Maximum Sustained Wind: 65 km/h
+- Peak Wind Gust: 118 km/h (North-Northwest quadrant)
+- Hailstone Diameter: 48 mm (maximum recorded)
+- Precipitation Volume: 32 mm within a 20-minute interval
+- Barometric Pressure: Rapid drop of 4.2 hPa observed prior to onset
+- Cloud Base Height: Estimated 650 meters above ground level
+3. SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified as a Level 3 Severe Thunderstorm according to the National Convective Hazard Scale. The combination of hailstones exceeding 40 mm in diameter and wind gusts surpassing 100 km/h constitutes a high-impact convective hazard capable of causing significant kinetic damage to exposed exterior assets.
+4. LOCALIZED IMPACT ASSESSMENT
+Radar reflectivity analysis confirms a concentrated core of high-intensity precipitation and hail directly over the reported site. The meteorological conditions were sufficient to cause immediate physical damage to unshielded outdoor structures and movable objects. The recorded hail size and wind velocity align with damage patterns affecting glass surfaces, synthetic textiles, metal fixtures, and untreated wood materials situated in open patio or outdoor kitchen zones. Hydrological monitoring indicates rapid surface runoff consistent with high-intensity rainfall; no anomalies in groundwater levels or prolonged inundation were detected at the location.
+5. CONCLUSION
+The official meteorological record confirms a singular, intense thunderstorm event characterized by large hail and high winds. The physical parameters of the storm are consistent with the reported mechanism of damage to outdoor household contents. This document serves as the authoritative technical assessment of the atmospheric conditions.

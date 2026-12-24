@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002602
+Assessor: SYN-Inspector-59630
+Address: 689 SYN-Street-59630, SYN-City-10, KRP-06 01, SYN-Country
+Property Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Phone: SYN-Phone+884 29 059629
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * South-facing basement concrete block load-bearing wall (House): Repair: materials €3,031.17, labor €5,609.60, disposal €1,259.23  --> €9,900.00
+  * Reinforced concrete basement floor slab (House): Repair: materials €4,472.36, labor €5,394.60, disposal €1,053.04  --> €10,920.00
+  * Exterior basement foundation waterproofing membrane (House): Replacement item value  --> €7,920.00
+  * Interior gypsum plasterboard partition wall (hallway) (House): Repair: materials €3,214.91, labor €5,412.81, disposal €872.28  --> €9,500.00
+  * Solid wood flooring planks (bedroom) (House): Repair: materials €1,739.83, labor €4,870.00, disposal €890.17  --> €7,500.00
+
+Assessed total: €45,740.00
+VAT 20%: €9,148.00
+Total assessed: €54,888.00

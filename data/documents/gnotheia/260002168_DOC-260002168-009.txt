@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-KRP93-2026-07-17-01
+REPORT DATE: 2026-07-17
+EVENT DATE: 2026-07-17
+LOCATION: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+MONITORING STATION ID: SYN-MET-01-KRP93
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with High-Impact Lightning Activity
+METEOROLOGICAL SUMMARY:
+Between 15:30 and 19:00 local time on 2026-07-17, the NHMI automated observation network recorded a severe convective weather system impacting the KRP-93 administrative sector. The event was characterized by rapid atmospheric instability, intense precipitation, strong wind gusts, and frequent direct lightning discharges. Radar and surface station data confirm the presence of a mature convective cell passing within 3 kilometers of the reported coordinates.
+QUANTITATIVE MEASUREMENTS:
+- WIND: Sustained winds of 45 km/h with peak gusts reaching 98 km/h at 17:12. Gust factors exceeded standard convective thresholds.
+- PRECIPITATION: Accumulated rainfall of 42 mm recorded within a 60-minute interval. Peak intensity reached 18 mm/hour at 17:15.
+- LIGHTNING ACTIVITY: The regional lightning detection network logged 127 cloud-to-ground (CG) strikes within a 5-km radius of the site. Peak strike density was 8.4 strikes/km²/min. First-stroke current magnitudes averaged 35 kA, with three recorded events exceeding 50 kA.
+- ATMOSPHERIC PRESSURE: A rapid pressure drop of 4.2 hPa was observed over a 20-minute period preceding storm onset.
+- RADAR REFLECTIVITY: Peak reflectivity values of 65 dBZ were recorded, indicating heavy precipitation cores and strong updraft velocities.
+SEVERITY CLASSIFICATION:
+Based on the combined parameters of wind velocity, precipitation intensity, and lightning frequency, this event is classified as SEVERE (Level 3) under the NHMI Convective Storm Guidelines. The high density of direct lightning strikes and elevated peak current magnitudes indicate a significant potential for atmospheric electrical discharge and associated transient voltage surges in the immediate vicinity.
+TECHNICAL CONCLUSION:
+The meteorological data confirms a localized severe thunderstorm event with exceptional electrical activity at the specified location and time. The recorded parameters are consistent with atmospheric conditions capable of generating high-energy electrical transients. This report serves as the official technical record of the weather conditions prevailing on the date of the event.
+AUTHORIZED SIGNATURE:
+Dr. J. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

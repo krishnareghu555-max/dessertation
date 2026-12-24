@@ -1,0 +1,17 @@
+Invoice No. F260001336
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Clay ridge and hip tiles on the southern roof slope (House): Material €6,363.67, Labor €11,123.55, Disposal €2,512.78  ... €20,000.00
+  - Fiberglass reinforced plastic skylight unit above the central staircase (House): Replacement item value  ... €8,000.00
+  - Rendered exterior wall surface on the western elevation (House): Material €3,020.85, Labor €5,208.03, Disposal €1,771.12  ... €10,000.00
+  - Wooden fascia boards along the rear roofline (House): Material €1,468.27, Labor €2,607.92, Disposal €883.90  ... €4,960.09
+  - Copper guttering run on the eastern gable end (House): Material €1,148.94, Labor €3,582.42, Disposal €334.04  ... €5,065.40
+
+Subtotal: €48,025.49
+VAT 20%: €9,605.10
+Total: €57,630.59

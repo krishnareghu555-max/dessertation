@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-0825-SYN06-ATM
+Date of Issue: 2026-08-25
+Reference Location: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+Monitoring Station: NHMI-SYN06-ATM (Primary Synoptic Grid)
+Observation Window: 14:00 - 18:30 Local Time
+SYNOPTIC OVERVIEW:
+On 25 August 2026, the regional atmospheric configuration was dominated by a highly unstable warm-sector air mass interacting with an intensifying low-pressure system. Vertical wind shear and elevated Convective Available Potential Energy (CAPE) values exceeded 2,900 J/kg, creating optimal thermodynamic conditions for severe supercell development and intense convective precipitation. The event manifested as a localized high-impact mesoscale convective system during the late afternoon hours.
+MEASURED METEOROLOGICAL PARAMETERS:
+Automated surface observing systems and secondary radar telemetry recorded the following peak values during the event window:
+- Maximum Gust Wind Speed: 96.4 km/h (Direction: 240° WSW)
+- Sustained Wind Speed: 64.8 km/h
+- Hourly Precipitation Accumulation: 41.2 mm
+- 15-Minute Peak Intensity: 19.8 mm (Recorded at 16:15 LT)
+- Barometric Pressure: Minimum of 997.8 hPa at onset; post-event stabilization at 1005.2 hPa
+- Ambient Temperature: 25.4°C (pre-event) dropping to 19.6°C during downdraft phase
+SEVERITY CLASSIFICATION:
+Based on the National Convective Storm Severity Index (NCSSI), this event is classified as follows:
+- Severity Level: 4 (Severe)
+- Event Type: High-Impact Thunderstorm with Embedded Microbursts
+- Hazard Classification: Extreme Wind Gusts / Torrential Precipitation
+TECHNICAL ASSESSMENT:
+The recorded wind speeds and precipitation intensities significantly exceed the 90th percentile thresholds for the region during the late-summer season. The combination of high-velocity gust fronts and torrential rainfall rates generated substantial hydrodynamic pressure and wind-driven precipitation vectors. These atmospheric conditions are consistent with severe convective events capable of inducing rapid water ingress through compromised building envelopes and causing significant structural and environmental impact. The meteorological data confirms the presence of extreme weather parameters sufficient to support high-impact loss scenarios associated with atmospheric precipitation and wind forces.
+DATA INTEGRITY:
+All measurements were verified via automated telemetry cross-checks and secondary radar confirmation. This report certifies the occurrence of the stated severe weather parameters at the referenced coordinates and time.
+Authorized Signature:
+Dr. V. K. Novák, Senior Meteorologist
+National Hydrometeorological Institute

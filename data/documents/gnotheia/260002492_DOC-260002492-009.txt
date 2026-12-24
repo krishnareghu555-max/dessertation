@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL ASSESSMENT REPORT
+REFERENCE: NHMI-SYN-2026-0807-05
+REPORT DATE: 2026-08-07
+LOCATION OF RECORD: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+MONITORING STATION: SYN-MET-05-A (Grid Ref: 48.2N, 18.1E - Synthetic Coordinates)
+EVENT CLASSIFICATION: Severe Localized Convective Thunderstorm (SLCT)
+EXECUTIVE SUMMARY:
+This report documents the atmospheric and hydrological conditions recorded at the specified coordinates during the afternoon hours of 2026-08-07. The National Hydrometeorological Institute (NHMI) confirms the occurrence of a high-intensity, short-duration convective storm system consistent with severe summer thunderstorm parameters. The primary meteorological driver was identified as intense atmospheric precipitation. The recorded conditions are consistent with parameters capable of generating significant surface water ingress into structures, resulting in potential exposure of movable assets.
+METEOROLOGICAL MEASUREMENTS:
+Between 13:45 and 15:30 local time, automated weather station SYN-MET-05-A recorded the following critical parameters:
+- Total Accumulated Precipitation: 42.5 mm within a 90-minute window.
+- Peak Intensity: 28.4 mm/hour recorded at 14:12.
+- Maximum Wind Gust: 94 km/h (Direction: SW), sustained for 18 seconds.
+- Barometric Pressure: Rapid drop of 6.2 hPa observed between 13:30 and 14:00.
+- Lightning Activity: 14 localized strikes detected within a 3km radius of the monitoring grid.
+- Ambient Temperature: 29.4°C, with a rapid post-storm cooling of 6.8°C.
+HYDROLOGICAL ASSESSMENT:
+Surface runoff models indicate a rapid saturation of the immediate soil profile due to the high precipitation intensity exceeding local infiltration rates. Hydrological sensors registered a temporary rise in surface water levels of approximately 15 cm in adjacent low-lying drainage channels. Groundwater monitoring wells (SYN-GW-05-1) showed no significant rise in the water table, effectively ruling out subsurface inundation or groundwater flooding as contributing factors. The hydrological impact was strictly confined to surface-level water accumulation resulting directly from atmospheric discharge.
+SEVERITY CLASSIFICATION:
+Based on the recorded intensity, duration, and localized nature of the convective activity, the event is classified under NHMI Standard Category III: Severe Localized Convective Event. The atmospheric conditions recorded confirm the presence of severe precipitation capable of generating structural exposure risks through surface water penetration.
+OFFICIAL CERTIFICATION:
+This assessment is issued by the National Hydrometeorological Institute (NHMI) as an official record of atmospheric and hydrological conditions. The data confirms the presence of severe atmospheric precipitation at the recorded coordinates on the stated date and time.
+AUTHORIZED SIGNATORY:
+Dr. V. SYN-Officer
+Senior Meteorologist / Hydrological Division
+NHMI Central Registry, SYN-Country

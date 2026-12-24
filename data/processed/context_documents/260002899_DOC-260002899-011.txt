@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002899
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-07-23
+
+Damage assessment:
+  * Red brick chimney stack masonry (House): Repair: materials €1,590.23, labor €3,715.74, disposal €1,814.03  --> €7,120.00
+  * Interior lime plaster lining of chimney breast (House): Replacement item value  --> €7,760.00
+  * Structural timber beam above fireplace opening (House): Repair: materials €1,701.28, labor €5,032.08, disposal €1,106.64  --> €7,840.00
+  * Natural slate roof tiling around chimney flashing (House): Repair: materials €5,447.34, labor €10,074.35, disposal €1,992.47  --> €17,514.16
+  * Solid oak floorboards adjacent to hearth (House): Repair: materials €975.66, labor €1,418.78, disposal €821.62  --> €3,216.06
+
+Assessed total: €43,450.22
+VAT 20%: €8,690.04
+Total assessed: €52,140.26

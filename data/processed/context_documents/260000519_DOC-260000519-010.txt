@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000519
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Tempered glass staircase balustrade panel (House): Repair: materials €458.71, labor €727.81, disposal €213.48  --> €1,400.00
+  * Double-glazed front entrance door outer pane (House): Replacement item value  --> €1,425.00
+  * Sliding patio door fixed side glass panel (House): Repair: materials €454.47, labor €728.34, disposal €217.19  --> €1,400.00
+  * Conservatory roof glazing sheet (House): Repair: materials €476.45, labor €1,568.97, disposal €361.92  --> €2,407.34
+
+Assessed total: €6,632.34
+VAT 20%: €1,326.47
+Total assessed: €7,958.81

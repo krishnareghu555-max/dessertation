@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001109
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-03-09
+
+Damage assessment:
+  * Aluminum Rain Gutter Run (Southern Elevation) (House): Repair: materials €1,833.78, labor €3,949.63, disposal €1,716.59  --> €7,500.00
+  * Vinyl Soffit Paneling Assembly (House): Replacement item value  --> €6,960.00
+  * Wooden Fascia Board Section (House): Repair: materials €2,035.69, labor €4,073.16, disposal €931.15  --> €7,040.00
+  * External Copper Downspout Connection (House): Replacement item value  --> €7,500.00
+  * Roof Perimeter Sealant Strip (House): Repair: materials €1,114.75, labor €1,633.97, disposal €854.35  --> €3,603.07
+
+Assessed total: €32,603.07
+VAT 20%: €6,520.61
+Total assessed: €39,123.68

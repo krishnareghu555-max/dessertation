@@ -1,0 +1,15 @@
+Invoice No. F260002145
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Basement concrete floor slab (House): Material €4,648.48, Labor €6,337.03, Disposal €1,014.49  ... €12,000.00
+  - Main basement floor drain assembly (House): Replacement item value  ... €12,000.00
+  - Basement interior wall plaster finish (House): Material €2,100.93, Labor €5,883.80, Disposal €2,015.27  ... €10,000.00
+
+Subtotal: €34,000.00
+VAT 20%: €6,800.00
+Total: €40,800.00

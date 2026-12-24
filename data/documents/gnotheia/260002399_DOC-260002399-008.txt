@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Policy ID: PZ-PHI-000000100
+- Claim ID: 260002399
+- Date of loss: 2026-08-22
+- Date reported: 2026-08-23
+- Risk: Theft
+- Cause of loss: Electronic device stolen from a parked vehicle at the insured property
+- Loss summary: Damage to Household contents
+- Damage description: household items device stolen from a parked vehicle at the insured property
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- Three-seater charcoal grey fabric sofa (Household contents / Theft): REPLACEMENT  Estimated cost: €3500
+- Solid oak rectangular dining table (Household contents / Theft): REPLACEMENT  Estimated cost: €2400
+- Hand-woven cream wool area rug (Household contents / Theft): REPLACEMENT  Estimated cost: €400
+- Set of four padded linen dining chairs (Household contents / Theft): REPLACEMENT  Estimated cost: €500
+- Ceramic blue-glazed decorative vase (Household contents / Theft): REPLACEMENT  Estimated cost: €7500
+Incident details
+- Property occupied: False
+- no signs of forced entry: True
+- Mitigation: Compiled a list of the missing belongings; Reported the theft to the police
+Claimant narrative
+On the warm summer evening of August 22, 2026, while my residence at 102 SYN-Street-102 was unoccupied, unauthorized individuals used a key to gain access to my vehicle parked on the property. There was no forced entry or damage to the vehicle locks. Upon inspecting the car the following morning, I discovered that several household items stored inside had been stolen. Specifically, a charcoal grey fabric sofa from the rear cargo area, a solid oak dining table from the cabin, a hand-woven cream wool rug from the trunk, four padded linen dining chairs from the passenger area, and a ceramic blue-glazed vase from the glovebox were all missing. A neighbor had observed unfamiliar movement near the driveway that evening. I immediately compiled a list of the missing items and reported the theft to the police.

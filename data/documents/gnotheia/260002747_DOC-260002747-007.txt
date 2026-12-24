@@ -1,0 +1,17 @@
+Invoice No. F260002747
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Braided natural-fiber area rug (Household contents): Replacement item value  ... €350.00
+  - Solid pine utility shelving unit (Household contents): Material €579.73, Labor €103.94, Disposal €53.54  ... €737.21
+  - Set of embroidered cotton bath towels (Household contents): Material €68.94, Labor €25.51, Disposal €5.55  ... €100.00
+  - Decorative ceramic wall clock (Household contents): Material €272.91, Labor €45.73, Disposal €62.82  ... €381.46
+  - Foldable wicker laundry basket (Household contents): Replacement item value  ... €200.00
+
+Subtotal: €1,768.67
+VAT 20%: €353.73
+Total: €2,122.40

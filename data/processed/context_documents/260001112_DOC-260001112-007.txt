@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0709-SYN05-LT
+Date of Issuance: 2026-07-09
+Reporting Authority: Division of Convective Meteorology & Lightning Detection
+Classification: PUBLIC RECORD – TECHNICAL ASSESSMENT
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND LIGHTNING ACTIVITY ASSESSMENT
+1. EVENT PARAMETERS
+Date of Event: 2026-07-09
+Active Time Window: 14:15 – 16:45 Local Time
+Reference Location: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN05-MAIN (Elevation: 245m ASL)
+2. METEOROLOGICAL OBSERVATIONS
+On the specified date, the reference region was impacted by a rapidly intensifying convective thunderstorm system. Atmospheric instability indices indicated a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg, supporting strong updrafts and significant vertical cloud development.
+Precipitation Analysis:
+The NHMI-SYN05-MAIN tipping-bucket rain gauge recorded a cumulative total of 48.6 millimeters within a 90-minute interval. Peak precipitation intensity reached 22.4 mm/hour at 15:05. Doppler radar reflectivity data confirmed a core intensity exceeding 55 dBZ, consistent with heavy convective rainfall and localized hail formation.
+Wind Field Measurements:
+Sustained surface wind speeds averaged 42 km/h. Anemometer data captured a maximum peak gust of 88 km/h at 15:22, associated with the downdraft outflow boundary. Wind direction shifted from southeasterly to northwesterly, indicating a classic thunderstorm gust front passage.
+Lightning Activity & Electromagnetic Assessment:
+The NHMI Automated Lightning Detection Network (ALDN) registered 1,450 total discharges within a 10-kilometer radius of the reference coordinates between 14:30 and 16:00. Notably, a high-current cloud-to-ground (CG) strike was detected at a horizontal distance of 0.7 kilometers from the reference property at 15:12:45. This discharge recorded a peak current amplitude of 45 kiloamperes.
+3. SEVERITY CLASSIFICATION
+Based on the NHMI Convective Storm Severity Index (CSSI), this event is classified as LEVEL 4 (SEVERE). This classification is assigned when peak wind gusts exceed 75 km/h and/or when high-density lightning activity occurs within 2 kilometers of populated zones.
+4. TECHNICAL SUMMARY
+The recorded meteorological conditions confirm a high-energy convective environment. The proximity of the detected high-amplitude lightning discharge, combined with a rapid barometric pressure drop of 4.5 hPa over 40 minutes, indicates a significant transient electromagnetic field. These atmospheric parameters are technically consistent with induced overvoltage surges affecting local electrical distribution infrastructure and fixed building installations.
+This report certifies the occurrence, timing, and intensity of the described meteorological event. All data has been validated against calibrated NHMI ground instrumentation and regional detection networks.
+AUTHORIZED SIGNATURE:
+Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

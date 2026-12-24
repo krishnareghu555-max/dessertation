@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-08-02-04-LTG
+Date of Issue: 2026-08-02
+Reference Location: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+EVENT CLASSIFICATION
+Type: Severe Localized Thunderstorm with High-Frequency Cloud-to-Ground Discharges
+Severity Index: MET-SEV-04 (Intense Convective Activity)
+TEMPORAL AND SPATIAL PARAMETERS
+Observation Window: 2026-08-02, 13:00 to 17:30 Local Time
+Primary Impact Period: 15:45 to 16:20 Local Time
+Monitoring Station Alpha: SYN-WS-04-Primary (Atmospheric Sensor Array)
+Monitoring Station Beta: SYN-LDN-04 (Lightning Detection Network Node)
+METEOROLOGICAL OBSERVATIONS AND MEASUREMENTS
+Temperature: Pre-storm ambient temperature peaked at 32.4°C at 14:30. A rapid thermal drop of 6.2°C was recorded within 15 minutes of convective onset at 15:50.
+Atmospheric Pressure: Barometric pressure declined from 1013.2 hPa to 1004.8 hPa during the storm development phase, indicating significant low-pressure cell formation.
+Wind Velocity: Peak gust velocity reached 24.5 m/s (approximately 88 km/h) from the southwest quadrant at 16:05. Sustained wind speeds averaged 12.3 m/s throughout the active period.
+Precipitation: Cumulative rainfall totaled 28.4 mm over a 35-minute interval. Maximum intensity peaked at 4.2 mm/min.
+Electrical Activity: The Lightning Detection Network registered 47 distinct cloud-to-ground (CG) discharges within a 3-kilometer radius of the reference coordinates between 15:40 and 16:25. The closest recorded strike occurred at a distance of 0.8 km from the reference point, with an estimated peak current intensity of 32 kA.
+Visibility: Horizontal visibility reduced to less than 200 meters during peak convective activity due to heavy precipitation and atmospheric turbulence.
+SEVERITY ANALYSIS AND METEOROLOGICAL CONTEXT
+The event corresponds to a classic thermodynamic instability profile characterized by high surface temperatures and elevated moisture content, resulting in a steep environmental lapse rate. These conditions facilitated rapid vertical cloud development and severe electrical charge separation. Observed parameters exceed the regional threshold for "Severe Convective Weather" as defined by NHMI Standard Operating Protocol 2026-03. The frequency, proximity, and current intensity of the recorded cloud-to-ground discharges confirm a high-energy electrical environment capable of inducing significant electromagnetic transients in local infrastructure. Hydrological monitoring confirms that while precipitation was intense, it remained localized and convective; no regional flooding thresholds were breached.
+CONCLUSION
+The National Hydrometeorological Institute confirms the occurrence of a severe localized thunderstorm with intense electrical activity at the specified coordinates on 2026-08-02. All recorded atmospheric, barometric, and electrical parameters are consistent with a high-intensity convective weather event.
+Dr. SYN-Meteorologist-04
+Senior Atmospheric Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

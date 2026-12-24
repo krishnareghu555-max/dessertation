@@ -1,0 +1,86 @@
+{
+  "rule_id": "100172",
+  "text": "It is prohibited that the insurance covers damage caused by collapse of a structure.",
+  "associations": [
+    {
+      "document_id": "260000353_rule_100172",
+      "claim_id": "260000353",
+      "polycontext_id": "1854",
+      "policy_id": "PZ-PBI-000000054",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260000648_rule_100172",
+      "claim_id": "260000648",
+      "polycontext_id": "86",
+      "policy_id": "PZ-PBI-000000049",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001027_rule_100172",
+      "claim_id": "260001027",
+      "polycontext_id": "502",
+      "policy_id": "PZ-PBI-000000028",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001525_rule_100172",
+      "claim_id": "260001525",
+      "polycontext_id": "340",
+      "policy_id": "PZ-PBI-000000026",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260001820_rule_100172",
+      "claim_id": "260001820",
+      "polycontext_id": "804",
+      "policy_id": "PZ-PBI-000000021",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002194_rule_100172",
+      "claim_id": "260002194",
+      "polycontext_id": "1641",
+      "policy_id": "PZ-PBI-000000095",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002281_rule_100172",
+      "claim_id": "260002281",
+      "polycontext_id": "411",
+      "policy_id": "PZ-PBI-000000082",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    },
+    {
+      "document_id": "260002784_rule_100172",
+      "claim_id": "260002784",
+      "polycontext_id": "358",
+      "policy_id": "PZ-PBI-000000085",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100172",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  ]
+}

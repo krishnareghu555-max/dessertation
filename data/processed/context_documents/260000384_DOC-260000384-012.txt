@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000384
+Assessor: SYN-Inspector-16263
+Address: 279 SYN-Street-16263, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 62 016262
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Repair: materials €508.90, labor €877.42, disposal €98.68  --> €1,485.00
+  * Hardwired Kitchen Island Power Circuits (Flat): Repair: materials €4,611.99, labor €6,923.45, disposal €1,964.56  --> €13,500.00
+  * Built-in Appliance Connection Terminals (Flat): Repair: materials €1,775.24, labor €2,793.16, disposal €381.60  --> €4,950.00
+  * Hallway Ceiling Light Fixture Junction Box (Flat): Repair: materials €1,801.87, labor €3,142.91, disposal €395.22  --> €5,340.00
+
+Assessed total: €25,275.00
+VAT 20%: €5,055.00
+Total assessed: €30,330.00

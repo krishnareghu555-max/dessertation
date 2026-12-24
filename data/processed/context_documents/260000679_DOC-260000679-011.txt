@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000679
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,404.69, labor €319.79, disposal €190.41  --> €1,914.89
+  * Breville BES870XL Barista Express Espresso Machine (Electronic devices): Replacement item value  --> €724.32
+  * Samsung QN90A 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €3,658.13
+  * ASUS RT-AX88U Pro Gaming Wi-Fi Router (Electronic devices): Repair: materials €431.04, labor €88.84, disposal €46.87  --> €566.75
+  * Dell XPS 15 9520 Laptop Computer (Electronic devices): Replacement item value  --> €2,271.01
+  * Panasonic NN-ST651M Countertop Microwave Oven (Electronic devices): Repair: materials €1,256.87, labor €158.22, disposal €31.32  --> €1,446.41
+
+Assessed total: €10,581.51
+VAT 20%: €2,116.30
+Total assessed: €12,697.81

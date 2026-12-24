@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0830-LG-04
+Date of Issue: 2026-08-30
+Subject: Severe Convective Storm & Direct Lightning Strike Assessment
+Location of Interest: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+1. SYNOPSIS
+This report provides a technical assessment of atmospheric conditions recorded on 2026-08-30 in the vicinity of the specified coordinates. The analysis confirms the occurrence of a severe localized thunderstorm characterized by high-intensity convective activity and direct terrestrial lightning discharges.
+2. ATMOSPHERIC INSTABILITY PROFILE
+Thermodynamic soundings from the nearest upper-air station indicate a highly unstable air mass. Mixed-layer CAPE values exceeded 3,800 J/kg, while the Lifted Index reached -12. These parameters denote a strong potential for rapid vertical development and severe convective storms. Significant vertical wind shear, averaging 25 knots between the surface and 6 km altitude, supported the organization of a long-lived supercell structure.
+3. LOCALIZED METEOROLOGICAL OBSERVATIONS
+Primary ground-level data were acquired by Automated Weather Station (AWS) ID: SYN-AWS-04-KRP, situated 2.4 km from the subject site. At 15:42 local time, the station registered a rapid mesoscale pressure trough, with a fall of 4.5 hPa in 12 minutes. Concurrently, peak wind gusts were measured at 102 km/h, consistent with a strong downburst or microburst event associated with the mature storm phase. Convective rainfall intensity peaked at 48 mm per 10-minute interval.
+4. LIGHTNING DISCHARGE ANALYSIS
+The NHMI Lightning Detection Network (LDN) monitored a dense cluster of electrical activity centered on the subject location between 15:35 and 16:05. A total of 156 cloud-to-ground (CG) strokes were recorded within a 5-km radius. Critical analysis of the waveform data reveals that 84% of these discharges were negative polarity first-return strokes, which is the definitive signature of direct energy transfer from the cloud base to the surface. The peak channel current for the strike cluster nearest to the subject coordinates was calculated at 195 kiloamperes (kA). This current magnitude is well within the range capable of inducing immediate thermal ignition, structural fracturing, and localized fire initiation upon impact with building components. No evidence of induced voltage spikes from distant discharges or secondary electrical faults was detected in the primary atmospheric data stream.
+5. SEVERITY CLASSIFICATION
+Based on the integrated parameters of peak current density, negative polarity dominance, and concurrent severe convective indicators, the event is classified as a Class III Severe Thunderstorm with Direct Lightning Hazard. The meteorological record definitively supports the physical mechanism of a direct, high-energy cloud-to-ground strike impacting the subject structure.
+Dr. E. Kováč
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-19-SYN02
+Date of Issue: 2026-08-19
+Subject: Convective Storm and Lightning Activity Assessment
+Location: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+1. EVENT OVERVIEW
+On 2026-08-19, between 14:00 and 18:00 local time, the National Hydrometeorological Institute (NHMI) recorded a period of intense convective activity affecting the KRP-10 administrative sector. This technical report provides an objective assessment of the atmospheric conditions, precipitation intensity, wind dynamics, and lightning discharge frequency associated with the reported incident at the specified coordinates.
+2. STATION DATA AND MEASUREMENTS
+Primary monitoring was conducted via automated synoptic station STN-SYN02-KRP10 (Grid Ref: 48.12N, 18.05E), located approximately 1.2 km from the subject property. Supplementary radar and lightning detection network data corroborate the following measurements:
+- Time of Peak Intensity: 15:45 – 16:15 CET
+- Atmospheric Pressure: Rapid barometric decline from 1012 hPa to 998 hPa within a 45-minute window, indicating a strong convective downdraft and mesoscale low-pressure development.
+- Temperature: Ambient temperature decreased from 28.5°C to 19.2°C due to evaporative cooling associated with the storm front passage.
+- Precipitation: Hourly rainfall reached 42 mm, with peak intensity of 85 mm/hour recorded at 15:52. Cumulative rainfall for the event exceeded 65 mm.
+- Wind Dynamics: Sustained winds averaged 18 m/s, with peak gusts reaching 32 m/s (115 km/h). Gust direction shifted rapidly from southwest to north-northwest, consistent with a mature squall line.
+- Lightning Activity: The NHMI Lightning Detection Network recorded a high density of cloud-to-ground (CG) discharges. A total of 47 CG strikes were logged within a 5 km radius of the subject property during the peak window (15:30–16:30). Strike density peaked at 12.5 CG/km²/hour. Multiple strikes were registered within 200 meters of the subject coordinates.
+3. SEVERITY CLASSIFICATION
+Based on the measured parameters, the event is classified under NHMI Standard Code CONV-SEV-4 (Extreme Convective Activity). The combination of high wind gusts (>30 m/s), heavy precipitation (>40 mm/h), and elevated cloud-to-ground lightning density (>10 strikes/km²/h) meets the criteria for a severe thunderstorm with significant potential for structural impact.
+4. TECHNICAL ASSESSMENT OF DISCHARGE ACTIVITY
+The lightning detection network confirms a high probability of direct atmospheric discharge in the immediate vicinity of the subject property. The spatial distribution of recorded strikes indicates a concentrated discharge pattern along the storm’s leading edge. The electromagnetic signature and strike density are consistent with conditions capable of producing direct impact events on elevated structures, including residential rooftops and adjacent vegetation. The recorded data indicates standard convective breakdown mechanisms rather than isolated indirect induction patterns.
+5. CONCLUSION
+The NHMI confirms that on 2026-08-19, severe meteorological conditions prevailed at the location of 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country. The recorded wind speeds, precipitation rates, and high-density cloud-to-ground lightning activity provide objective scientific evidence supporting the occurrence of a severe convective storm. The atmospheric data is consistent with the physical mechanisms required for direct lightning impact and wind-induced structural stress.
+Authorized by:
+Dr. SYN-Meteorologist
+Head of Convective Analysis Division
+National Hydrometeorological Institute (NHMI)

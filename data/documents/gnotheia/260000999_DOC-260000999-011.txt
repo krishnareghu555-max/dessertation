@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000999
+Assessor: SYN-Inspector-53854
+Address: 907 SYN-Street-53854, SYN-City-04, KRP-74 01, SYN-Country
+Property Address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+Phone: SYN-Phone+884 53 053853
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Kitchen Window Assembly (Flat): Replacement item value  --> €1,068.00
+  * Load-Bearing Partition Wall Section (Flat): Repair: materials €1,633.24, labor €2,952.58, disposal €994.18  --> €5,580.00
+  * Ceiling Plaster Finish (Flat): Repair: materials €1,782.83, labor €3,140.20, disposal €576.97  --> €5,500.00
+  * Interior Access Door Frame (Flat): Repair: materials €219.78, labor €432.50, disposal €97.72  --> €750.00
+  * Gas Supply Line Joint (Flat): Replacement item value  --> €4,800.00
+  * Floor Tile Surface Area (Flat): Repair: materials €2,131.29, labor €4,163.56, disposal €1,205.15  --> €7,500.00
+
+Assessed total: €25,198.00
+VAT 20%: €5,039.60
+Total assessed: €30,237.60

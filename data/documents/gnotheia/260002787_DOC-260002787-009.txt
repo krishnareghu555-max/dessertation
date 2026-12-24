@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0820-SYN10-WX-01
+Date of Issue: 2026-08-20
+Classification: SEVERE CONVECTIVE STORM (SCS) — LEVEL 3
+1. EVENT IDENTIFICATION AND GEOGRAPHIC REFERENCE
+The National Hydrometeorological Institute (NHMI) has completed an atmospheric analysis of a severe convective weather event affecting the designated region. This technical document records the meteorological parameters and environmental conditions observed during the incident window.
+Reference Location: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Event Date: 2026-08-20
+Primary Event Window: 16:30 – 17:15 Local Time
+Monitoring Station ID: SYN-MET-10 (Primary Reference), SYN-RAD-DOP-04 (Mobile Profiler)
+2. METEOROLOGICAL OBSERVATIONS AND DATA LOG
+During the specified timeframe, the atmospheric environment exhibited characteristics consistent with a rapidly intensifying supercell thunderstorm. The following quantitative measurements were recorded by NHMI-certified instrumentation within the immediate hazard radius:
+- Wind Velocity: Peak instantaneous gusts were recorded at 78 km/h (Direction: 245°). Sustained winds averaged 55 km/h during the core passage.
+- Precipitation Intensity: Maximum rainfall rate reached 42 mm per hour. Total accumulated precipitation over the event window was measured at 38 mm.
+- Precipitation Type: Heavy liquid rain accompanied by localized hail activity. Maximum hailstone diameter recorded was 14 mm.
+- Barometric Pressure: A rapid pressure drop of 4.2 hPa was logged within a 15-minute interval prior to peak wind onset, indicating strong downdraft activity.
+- Visibility: Reduced to approximately 400 meters at peak intensity due to heavy precipitation and particulate suspension.
+3. ATMOSPHERIC DYNAMICS AND SEVERITY CLASSIFICATION
+The event was classified as a Level 3 Severe Convective Storm based on the combination of peak wind gusts exceeding 75 km/h and intense precipitation rates. Radar reflectivity data indicated a strong updraft core with significant wind shear, creating conditions conducive to dynamic structural loading on exposed vertical surfaces. The rapid pressure gradient and microburst potential associated with the downdraft were primary drivers of the recorded wind speeds.
+Regarding wind velocity determination, measurements were derived from the nearest calibrated reference station and corroborated by mobile Doppler radar return. While direct telemetry at the precise structure coordinates was not active, the spatial resolution of the convective cell and the contiguous nature of the wind field confirm that the location was fully exposed to the recorded gust envelope.
+4. HYDROLOGICAL IMPACT ASSESSMENT (ATMOSPHERIC)
+The intense atmospheric precipitation generated significant surface hydrological loading. Rapid saturation of exterior surfaces was observed, leading to potential water ingress through compromised exterior barriers. This event is strictly characterized as atmospheric precipitation and convective wind loading; no subsurface groundwater rise or fluvial inundation was detected in the monitoring data.
+5. OFFICIAL CONCLUSION
+The NHMI confirms that on 2026-08-20, a severe meteorological event occurred at the referenced coordinates. The combination of peak wind gusts near 78 km/h, heavy rainfall, and hail constitutes a high-severity convective storm capable of causing structural damage to exposed architectural elements. The data presented herein reflects the atmospheric conditions prevailing at the time of the incident.
+Authorized Signature:
+Dr. SYN-Name-10
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

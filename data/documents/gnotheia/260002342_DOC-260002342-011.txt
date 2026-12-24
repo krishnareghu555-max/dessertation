@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002342
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Timber stud wall framing assembly (House): Repair: materials €2,048.46, labor €5,364.64, disposal €1,986.90  --> €9,400.00
+  * Clay pantile roofing sheeting (House): Repair: materials €2,094.21, labor €3,108.65, disposal €1,677.14  --> €6,880.00
+  * Gypsum board interior partition panel (House): Replacement item value  --> €1,400.00
+  * Hardwood flooring substrate planks (House): Replacement item value  --> €7,500.00
+  * uPVC casement window sash unit (House): Replacement item value  --> €1,900.00
+
+Assessed total: €27,080.00
+VAT 20%: €5,416.00
+Total assessed: €32,496.00

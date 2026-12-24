@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-47
+- Policy ID: PZ-PBI-000000048
+- Claim ID: 260002447
+- Date of loss: 2026-08-04
+- Date reported: 2026-08-05
+- Risk: Direct lightning strike
+- Cause of loss: Lightning traveled along metal guttering causing damage to the facade and window frames
+- Loss summary: Damage to House
+- Damage description: Lightning traveled along metal guttering causing damage to the facade and window frames
+- Contact address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+- Contact phone: SYN-Phone+884 50 000050
+- Contact IBAN: VLT00 0000 0000 0000 0000 51
+Damaged items
+- Cast iron rainwater guttering section (rear elevation) (House / Direct lightning strike): REPLACEMENT  Estimated cost: €5000
+- Rendered brickwork cladding panel (north gable end) (House / Direct lightning strike): REPAIR  Estimated cost: €900
+- Softwood soffit boarding strip (under-eaves) (House / Direct lightning strike): REPAIR  Estimated cost: €8000
+- Steel-reinforced timber window frame assembly (ground floor study) (House / Direct lightning strike): REPAIR  Estimated cost: €1500
+- Clay tile roofing ridge cap (impact zone vicinity) (House / Direct lightning strike): REPAIR  Estimated cost: €4800
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Details: I am SYN-Given-21 SYN-Family-47, submitting this claim under Policy ID PZ-PBI-000000048, referenced as Claim ID 260002447, for damage to my primary residence at 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country. My contact number is SYN-Phone+884 50 000050, and my designated payment details are IBAN VLT00 0000 0000 0000 0000 51.
+Incident Overview: The loss occurred on the evening of Tuesday, 2026-08-04, while the property was occupied. During a severe summer thunderstorm characterized by intense convective activity, heavy rainfall, and strong gusty winds, a direct lightning strike impacted the exterior of the building. The precise cause of loss is that lightning traveled along metal guttering causing damage to the facade and window frames. The electrical discharge followed the metallic conductor system, generating extreme thermal shock and localized combustion that fractured adjacent building elements and deformed fixed window assemblies.
+Damage Description: The structural damage is confined to specific building components. Approximately two meters of the cast iron rainwater guttering section on the rear elevation suffered catastrophic structural failure and is now shattered and destroyed. On the north gable end, the rendered brickwork cladding panel is cracked and heavily damaged, exhibiting deep longitudinal fissures where the plaster layer delaminated from the underlying brick substrate. Beneath the southern eaves, the softwood soffit boarding strip is burned and moderately damaged, showing significant charring along the upper edges from an electrical arc that initiated a brief localized flash fire. Furthermore, the steel-reinforced timber window frame assembly in the ground floor study is warped and heavily damaged, displaying visible distortion of the embedded steel reinforcement bars. Lastly, a continuous row of clay tile roofing ridge caps situated directly above the primary strike vector on the roof ridge line are shattered and moderately damaged by the concussive force of the atmospheric discharge.
+Mitigation Actions: Immediately upon discovering the extent of the loss, I took mitigating action by disconnecting the affected equipment from power and arranging a professional assessment of the damage. I have ensured that all damaged items remain preserved and accessible for inspection, and I have provided comprehensive photographic documentation prior to any permanent repairs.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

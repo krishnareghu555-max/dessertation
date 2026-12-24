@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-40
+- Policy ID: PZ-PHI-000000041
+- Claim ID: 260002240
+- Date of loss: 2026-07-23
+- Date reported: 2026-07-24
+- Risk: Atmospheric precipitation
+- Cause of loss: Rainwater entered through a roof vent that lost its cap
+- Loss summary: Damage to Household contents
+- Damage description: Rainwater entered through a roof vent that lost its cap
+- Contact address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+- Contact phone: SYN-Phone+884 43 000043
+- Contact IBAN: VLT00 0000 0000 0000 0000 44
+Damaged items
+- Navy Blue Fabric Sofa (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €3900
+- Hand-Woven Wool Area Rug (Household contents / Atmospheric precipitation): REPLACEMENT  Estimated cost: €400
+- Solid Oak Sideboard (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €900
+- Cotton Bedding Set (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €550
+- Velvet Accent Chair (Household contents / Atmospheric precipitation): REPAIR  Estimated cost: €173
+Incident details
+- Property occupied: True
+- Mitigation: Covered the affected area to limit further water entering; Moved undamaged belongings away from the affected area
+Claimant narrative
+I am reporting a loss on July 23, 2026, where rainwater entered through a roof vent that lost its cap during a summer thunderstorm at my residence, 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country. The ingress heavily damaged my navy blue fabric sofa and hand-woven wool area rug in the living room, warped the solid oak sideboard along the wall, stained my cotton bedding set in the master bedroom, and dampened the velvet accent chair near the living room window. I took immediate mitigating action by covering the affected area and relocating undamaged belongings. I confirm these household contents are owned by me, the property is used strictly for private residential purposes with no material increase in risk, and I allow inspection of the preserved damaged items.

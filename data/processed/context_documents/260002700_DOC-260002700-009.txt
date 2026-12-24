@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002700
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-03-23
+
+Damage assessment:
+  * Aluminum Rain Gutter System Section (House): Repair: materials €2,802.41, labor €4,725.29, disposal €392.30  --> €7,920.00
+  * Fiber Cement Soffit Paneling (House): Replacement item value  --> €7,500.00
+  * Wooden Fascia Boarding Strip (House): Repair: materials €2,164.22, labor €4,873.27, disposal €882.51  --> €7,920.00
+  * Steel External Downspout Assembly (House): Repair: materials €2,626.50, labor €3,833.13, disposal €1,060.37  --> €7,520.00
+  * Asphalt Shingle Roof Covering Area (House): Repair: materials €4,430.53, labor €8,924.31, disposal €3,660.66  --> €17,015.50
+  * Plywood Roof Sheathing Substrate (House): Repair: materials €780.22, labor €1,364.75, disposal €191.81  --> €2,336.78
+  * Exterior Brickwork Pointing Mortar (House): Repair: materials €728.47, labor €1,097.75, disposal €338.40  --> €2,164.62
+
+Assessed total: €52,376.90
+VAT 20%: €10,475.38
+Total assessed: €62,852.28

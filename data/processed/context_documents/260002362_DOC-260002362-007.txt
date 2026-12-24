@@ -1,0 +1,13 @@
+Invoice No. F260002362
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Household contents (Household contents): Material €1,509.35, Labor €325.89, Disposal €125.85  ... €1,961.09
+
+Subtotal: €1,961.09
+VAT 20%: €392.22
+Total: €2,353.31

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001164
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Solid oak dining table (Household contents): Repair: materials €2,174.48, labor €678.68, disposal €248.92  --> €3,102.08
+  * Wool-blend hallway runner rug (Household contents): Repair: materials €298.20, labor €67.37, disposal €33.43  --> €399.00
+  * Pine wooden bookcase (Household contents): Repair: materials €993.41, labor €309.28, disposal €20.32  --> €1,323.01
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €482.41, labor €900.96, disposal €264.49  --> €1,647.86
+
+Assessed total: €6,471.95
+VAT 20%: €1,294.39
+Total assessed: €7,766.34

@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-98
+- Policy ID: PZ-PHI-500000099
+- Claim ID: 260001798
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-08
+- Risk: Robbery
+- Cause of loss: Robbery in the building stairwell with personal items taken by force
+- Loss summary: Damage to Household contents
+- Damage description: Robbery in the building stairwell with personal items taken by force
+- Contact address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+- Contact phone: SYN-Phone+884 01 000101
+- Contact IBAN: VLT00 0000 0000 0000 0001 02
+Damaged items
+- Dark brown leather tote bag (Household contents / Robbery): REPLACEMENT  Estimated cost: €150
+- Key ring containing main entrance keys (Household contents / Robbery): REPLACEMENT  Estimated cost: €1800
+- Fabric wallet with cash and cards (Household contents / Robbery): REPLACEMENT  Estimated cost: €350
+- Wool blend winter coat (Household contents / Robbery): REPLACEMENT  Estimated cost: €700
+- Silver pendant necklace (Household contents / Robbery): REPLACEMENT  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- no signs of forced entry: True
+- Mitigation: Reported the robbery to the police; Compiled a list of the missing belongings
+Claimant narrative
+Incident Narrative:
+On the evening of July 7, 2026, I was intercepted in the building stairwell by an individual who used physical force to seize my personal belongings. There was no forced entry into my residence; the door was simply unlocked. I immediately reported the robbery to the police and am submitting this claim for the loss of household contents.
+Declarations:
+- Damaged household contents are owned by me.
+- Location used for private residential purposes.
+- No material risk increase or change of use.
+- Immediate mitigating action taken.
+- I allow inspection and have preserved evidence.
+- No keys were stolen and no key theft is involved in this claim.

@@ -1,0 +1,18 @@
+Invoice No. F260002313
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Solid oak hardwood dining table (Household contents): Material €1,668.52, Labor €402.50, Disposal €431.95  ... €2,502.97
+  - Woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Fabric upholstered armchair (Household contents): Material €1,261.01, Labor €330.04, Disposal €283.57  ... €1,874.62
+  - Light wood freestanding wardrobe (Household contents): Material €454.15, Labor €85.46, Disposal €124.59  ... €664.20
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €503.08, Labor €649.17, Disposal €347.38  ... €1,499.63
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €218.41, Labor €691.74, Disposal €268.52  ... €1,178.67
+
+Subtotal: €8,070.09
+VAT 20%: €1,614.02
+Total: €9,684.11

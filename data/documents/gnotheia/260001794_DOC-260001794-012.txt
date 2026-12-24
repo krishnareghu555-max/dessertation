@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001794
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-09-28
+
+Damage assessment:
+  * Three-seater fabric sofa (Household contents): Replacement item value  --> €3,879.61
+  * Solid wood coffee table (Household contents): Replacement item value  --> €2,861.72
+  * Cotton quilt set (Household contents): Repair: materials €339.83, labor €60.34, disposal €36.40  --> €436.57
+  * Ceramic floor lamp (Household contents): Replacement item value  --> €556.63
+  * Wicker lounge chair (Household contents): Repair: materials €573.06, labor €97.06, disposal €24.67  --> €694.79
+
+Assessed total: €8,429.32
+VAT 20%: €1,685.86
+Total assessed: €10,115.18

@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL ATMOSPHERIC EVENT RECORD
+REPORT REFERENCE: NHMI-2026-08-10-SYN07-KRP55
+DATE OF ISSUANCE: 2026-08-10
+CLASSIFICATION: PUBLIC TECHNICAL RECORD
+SEVERITY LEVEL: SC-4 (SEVERE CONVECTIVE STORM)
+SUBJECT: METEOROLOGICAL AND HYDROLOGICAL PARAMETERS FOR SEVERE THUNDERSTORM EVENT
+GEOGRAPHIC REFERENCE:
+REPORTED SECTOR: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+MONITORING STATION ID: SYN-AMS-07-KRP55
+STATION TYPE: AUTOMATED METEOROLOGICAL SYNTHESIS UNIT (CLASS A)
+ELEVATION: 245 MSL
+OBSERVATION WINDOW: 14:00 TO 19:00 LOCAL TIME
+EXECUTIVE SUMMARY:
+This document constitutes the official technical record of atmospheric and hydrological conditions observed by the National Hydrometeorological Institute on 2026-08-10. The data presented herein has been acquired, processed, and validated in accordance with World Meteorological Organization (WMO) standards. The report details the physical parameters of a severe convective weather system characterized by rapid barometric depression, extreme precipitation intensity, high-velocity wind gusts, and frequent high-amplitude cloud-to-ground electrical discharges. All measurements reflect objective instrument readings and are intended to provide a verified meteorological baseline for the specified geographic sector.
+ATMOSPHERIC PRESSURE AND THERMODYNAMIC CONDITIONS:
+Between 14:00 and 18:30 local time, the monitoring station recorded a significant and rapid decrease in sea-level pressure, indicative of intense convective development and strong vertical motion within the troposphere. Baseline pressure at 14:00 was recorded at 1013.2 hPa. By 16:15, pressure had dropped to a minimum of 998.7 hPa, representing a total pressure gradient of 14.5 hPa over a two-hour and fifteen-minute interval. This rate of depression exceeds the threshold for severe convective instability. Ambient air temperature at station level fluctuated between 24.5°C and 29.8°C prior to the main convective cell passage. Relative humidity reached a peak of 96% immediately preceding the onset of heavy precipitation. Dew point temperatures remained consistently above 19.5°C, confirming a high absolute moisture content within the air mass, which is a prerequisite for the development of deep, electrically active convection.
+WIND FIELD CHARACTERISTICS AND STRUCTURAL LOADING POTENTIAL:
+Anemometric sensors at Station SYN-AMS-07-KRP55 registered sustained wind speeds averaging 42 km/h during the event period. Peak gust velocities reached 114 km/h at 16:22 local time. Wind direction exhibited rapid veering, shifting from southeasterly to northwesterly within a twelve-minute interval, consistent with the rear-flank downdraft dynamics typical of organized severe thunderstorms. The calculated gust factor (ratio of peak gust to mean wind speed) was 2.58, indicating highly turbulent boundary layer conditions. Based on these measurements, the aerodynamic wind loading potential during the peak interval exceeded standard design thresholds for temporary architectural elements and lightweight structures within the immediate vicinity.
+PRECIPITATION INTENSITY AND HYDROLOGICAL IMPACT:
+Rainfall accumulation over the three-hour observation window totaled 84.3 mm. The maximum one-minute rainfall intensity reached 18.7 mm/min at 16:18. These values classify the event as an extreme precipitation episode according to local hydrological classification tables. Soil saturation levels, monitored via proximal capacitance probes at a depth of 50 cm, indicated a rapid transition from field capacity to near-saturation within forty minutes of the storm onset. This rapid saturation significantly reduced soil infiltration rates, thereby increasing surface runoff potential and the likelihood of localized ponding, although no flash flood warnings were issued for the specific micro-catchment area.
+ELECTRICAL ACTIVITY AND LIGHTNING DISCHARGE DATA:
+The primary meteorological feature of this event was the intense electrical activity associated with the convective core. The station’s lightning detection network, utilizing wideband electromagnetic sensors with a detection efficiency of 92%, recorded a total of 412 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reporting coordinates between 15:30 and 17:00. The peak discharge density occurred at 16:15, with a rate of 38 CG strikes per square kilometer per hour. Current amplitude measurements for individual strokes ranged from 15 kA to 95 kA, with a mean stroke current of 42 kA. Positive polarity strokes accounted for 4.2% of the total count, with peak currents exceeding 120 kA. The spatial distribution of strikes indicates a concentrated core of electrical activity directly overlying the reported geographic sector during the late afternoon period.
+SEVERE WEATHER CLASSIFICATION AND DATA INTEGRITY:
+Based on the integrated analysis of pressure gradients, wind gust magnitudes, precipitation intensity, and electrical discharge density, this event meets the criteria for a "Severe Convective Storm" under NHMI Classification Code SC-4. All data points included in this report were validated through automated quality control algorithms and cross-referenced with redundant sensor arrays. No instrument malfunction, calibration drift, or data gaps were identified during the critical observation window. The measurements presented are final and represent the official atmospheric record for the specified date and location.
+CONCLUSION:
+The National Hydrometeorological Institute confirms the occurrence of a severe thunderstorm event characterized by extreme precipitation, high-velocity wind gusts, and intense cloud-to-ground electrical activity on 2026-08-10 in the vicinity of 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country. This report provides the technical meteorological baseline for the observed atmospheric conditions and contains no assessment of property damage, liability, or insurance coverage applicability.
+AUTHORIZED SIGNATORY:
+Dr. [Redacted], Senior Atmospheric Physicist
+National Hydrometeorological Institute
+SYN-City-01, SYN-Country

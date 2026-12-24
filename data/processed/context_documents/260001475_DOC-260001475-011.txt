@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001475
+Assessor: SYN-Inspector-35522
+Address: 557 SYN-Street-35522, SYN-City-02, KRP-50 01, SYN-Country
+Property Address: 78 SYN-Street-78, SYN-City-08, KRP-42 01, SYN-Country
+Phone: SYN-Phone+884 21 035521
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Green velvet upholstered armchair (Household contents): Replacement item value  --> €1,822.87
+  * Solid oak coffee table (Household contents): Repair: materials €1,696.94, labor €734.86, disposal €24.44  --> €2,456.24
+  * Beige wool area rug (Household contents): Repair: materials €222.26, labor €77.04, disposal €43.70  --> €343.00
+  * Pine wood hallway console table (Household contents): Repair: materials €2,181.41, labor €545.67, disposal €299.50  --> €3,026.58
+  * Cotton printed duvet cover set (Household contents): Repair: materials €480.28, labor €119.28, disposal €114.42  --> €713.98
+  * Ceramic decorative mantel clock (Household contents): Replacement item value  --> €372.84
+
+Assessed total: €8,735.51
+VAT 20%: €1,747.10
+Total assessed: €10,482.61

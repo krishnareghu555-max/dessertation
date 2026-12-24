@@ -1,0 +1,17 @@
+Invoice No. F260000511
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Built-In Tempered Glass Bathroom Shelf (Flat): Replacement item value  ... €5,000.00
+  - Frosted Glass Vanity Cabinet Door Panel (Flat): Material €415.15, Labor €759.18, Disposal €325.67  ... €1,500.00
+  - Wall-Mounted Glass Medicine Cabinet Mirror (Flat): Material €1,514.16, Labor €3,776.58, Disposal €709.26  ... €6,000.00
+  - Ceramic Floor Tiling Section Beneath Vanity (Flat): Material €604.95, Labor €1,320.44, Disposal €248.28  ... €2,173.67
+  - Glass Splashback Panel Behind Sink (Flat): Material €542.83, Labor €789.88, Disposal €167.29  ... €1,500.00
+
+Subtotal: €16,173.67
+VAT 20%: €3,234.73
+Total: €19,408.40

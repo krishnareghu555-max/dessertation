@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002383
+Assessor: SYN-Inspector-94612
+Address: 706 SYN-Street-94612, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 11 094611
+Calculation Date: 2026-09-29
+
+Damage assessment:
+  * Timber-framed plasterboard wall lining (Flat): Repair: materials €2,143.16, labor €2,680.51, disposal €676.33  --> €5,500.00
+  * Gypsum plaster skim coating (Flat): Replacement item value  --> €4,850.00
+  * Fixed vinyl composite flooring (Flat): Repair: materials €1,446.62, labor €2,467.99, disposal €335.39  --> €4,250.00
+  * Timber skirting board assembly (Flat): Repair: materials €67.87, labor €111.79, disposal €18.34  --> €198.00
+  * Internal timber door jamb (Flat): Repair: materials €209.04, labor €402.24, disposal €132.72  --> €744.00
+
+Assessed total: €15,542.00
+VAT 20%: €3,108.40
+Total assessed: €18,650.40

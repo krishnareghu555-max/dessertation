@@ -1,0 +1,17 @@
+Invoice No. F260000186
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Dark teal linen 3-seat sofa (Household contents): Material €2,365.84, Labor €970.19, Disposal €521.93  ... €3,857.96
+  - Hand-woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Solid pine wall-mounted coat rack (Household contents): Material €170.76, Labor €67.38, Disposal €11.86  ... €250.00
+  - Heavyweight cotton sateen bedding set (Household contents): Replacement item value  ... €789.27
+  - Glass-front display cabinet (Household contents): Material €68.30, Labor €17.85, Disposal €13.85  ... €100.00
+
+Subtotal: €5,347.23
+VAT 20%: €1,069.45
+Total: €6,416.68

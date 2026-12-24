@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000264
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-08-06
+
+Damage assessment:
+  * Heavy velvet armchair (Household contents): Repair: materials €1,417.65, labor €319.01, disposal €173.81  --> €1,910.47
+  * Solid oak sideboard (Household contents): Repair: materials €1,461.72, labor €397.59, disposal €32.17  --> €1,891.48
+  * Thick wool area rug (Household contents): Repair: materials €249.91, labor €51.82, disposal €62.27  --> €364.00
+  * Heavy linen curtains (Household contents): Repair: materials €199.39, labor €83.20, disposal €35.91  --> €318.50
+  * Ceramic floor vase (Household contents): Repair: materials €360.39, labor €71.64, disposal €41.10  --> €473.13
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €196.75, labor €337.24, disposal €198.04  --> €732.03
+
+Assessed total: €5,689.61
+VAT 20%: €1,137.92
+Total assessed: €6,827.53

@@ -1,0 +1,18 @@
+Invoice No. F260001523
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Hand-woven rattan dining chair (Household contents): Material €1,487.61, Labor €336.56, Disposal €175.83  ... €2,000.00
+  - Tempered glass-topped rectangular dining table (Household contents): Replacement item value  ... €100.00
+  - Sun-resistant synthetic fabric seat cushions (Household contents): Material €195.03, Labor €40.13, Disposal €14.84  ... €250.00
+  - Polished stainless steel serving tray (Household contents): Material €108.30, Labor €34.80, Disposal €6.90  ... €150.00
+  - Solid teak wood garden storage bench (Household contents): Material €1,021.98, Labor €372.99, Disposal €71.59  ... €1,466.56
+  - Printed paper decorative placemats (Household contents): Replacement item value  ... €1,931.91
+
+Subtotal: €5,898.47
+VAT 20%: €1,179.69
+Total: €7,078.16

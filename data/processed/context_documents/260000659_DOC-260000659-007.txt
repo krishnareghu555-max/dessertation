@@ -1,0 +1,17 @@
+Invoice No. F260000659
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-08-10
+Due Date: 2026-08-24
+
+Items:
+  - Solid oak butcher block countertop insert (Household contents): Material €148.84, Labor €39.56, Disposal €11.60  ... €200.00
+  - Hand-woven linen dish towel set (Household contents): Replacement item value  ... €100.00
+  - Collection of hardbound culinary reference books (Household contents): Material €107.10, Labor €14.37, Disposal €19.84  ... €141.31
+  - Bamboo utensil organizer with wooden tools (Household contents): Material €99.62, Labor €31.21, Disposal €19.17  ... €150.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €202.19, Labor €567.13, Disposal €186.77  ... €956.09
+
+Subtotal: €1,547.40
+VAT 20%: €309.48
+Total: €1,856.88

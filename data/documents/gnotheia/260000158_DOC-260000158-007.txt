@@ -1,0 +1,16 @@
+Invoice No. F260000158
+Supplier: SYN-Contractor-47527
+Address: 574 SYN-Street-47527, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 047526
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Basement North Wall Plaster Finish (House): Material €2,284.10, Labor €5,934.60, Disposal €1,781.30  ... €10,000.00
+  - Foundation Perimeter Waterproofing Membrane (House): Material €2,431.79, Labor €4,535.23, Disposal €1,032.98  ... €8,000.00
+  - Ground Floor Fixed Timber Skirting Boards (House): Material €2,920.43, Labor €7,692.35, Disposal €1,387.22  ... €12,000.00
+  - Internal Concrete Floor Screed (House): Material €2,635.20, Labor €3,706.36, Disposal €988.84  ... €7,330.40
+
+Subtotal: €37,330.40
+VAT 20%: €7,466.08
+Total: €44,796.48

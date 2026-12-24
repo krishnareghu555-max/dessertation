@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001656
+Assessor: SYN-Inspector-55866
+Address: 921 SYN-Street-55866, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 65 055865
+Calculation Date: 2026-07-15
+
+Damage assessment:
+  * Large Ornate Wall Mirror (Household contents): Replacement item value  --> €784.20
+  * Persian-Style Wool Area Rug (Household contents): Repair: materials €264.05, labor €57.75, disposal €10.70  --> €332.50
+  * Fabric Upholstered Armchair (Household contents): Repair: materials €1,372.08, labor €168.50, disposal €296.55  --> €1,837.13
+  * Wooden Entertainment Console (Household contents): Repair: materials €1,699.45, labor €315.24, disposal €76.38  --> €2,091.07
+  * Glass Display Shelving Unit (Household contents): Repair: materials €69.23, labor €15.79, disposal €4.98  --> €90.00
+
+Assessed total: €5,134.90
+VAT 20%: €1,026.98
+Total assessed: €6,161.88

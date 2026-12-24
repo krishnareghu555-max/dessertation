@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000247
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Internal plasterboard wall lining behind the kitchen window reveal (House): Replacement item value  --> €1,900.00
+  * Painted masonry finish on the load-bearing wall beneath the window (House): Repair: materials €357.42, labor €1,140.52, disposal €302.06  --> €1,800.00
+  * Fixed internal timber window sill (House): Repair: materials €522.03, labor €950.36, disposal €427.61  --> €1,900.00
+  * Exposed timber stud framework within the affected wall section (House): Repair: materials €1,826.08, labor €4,196.84, disposal €565.25  --> €6,588.17
+  * External rendering patch on the south-west elevation surrounding the window frame (House): Repair: materials €552.00, labor €856.36, disposal €491.64  --> €1,900.00
+
+Assessed total: €14,088.17
+VAT 20%: €2,817.63
+Total assessed: €16,905.80

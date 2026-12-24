@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001262
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * External lime-based render coating (House): Repair: materials €2,595.87, labor €4,331.21, disposal €572.92  --> €7,500.00
+  * Internal gypsum plaster finish (House): Repair: materials €1,868.99, labor €4,979.88, disposal €651.13  --> €7,500.00
+  * Decorative emulsion paint layer (House): Repair: materials €875.84, labor €2,797.56, disposal €1,426.60  --> €5,100.00
+  * Timber base skirting boards (House): Repair: materials €92.08, labor €154.11, disposal €20.81  --> €267.00
+  * Suspended ceiling acoustic panels (House): Repair: materials €422.59, labor €783.38, disposal €194.03  --> €1,400.00
+
+Assessed total: €21,767.00
+VAT 20%: €4,353.40
+Total assessed: €26,120.40

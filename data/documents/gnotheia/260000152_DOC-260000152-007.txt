@@ -1,0 +1,17 @@
+Invoice No. F260000152
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Bundle of currency notes (Household contents): Replacement item value  ... €5,500.00
+  - Gold wristwatch (Household contents): Replacement item value  ... €11,459.65
+  - Silver jewelry set (Household contents): Replacement item value  ... €7,533.62
+  - Leather-bound document folio (Household contents): Replacement item value  ... €1,837.83
+  - Vintage fountain pen (Household contents): Replacement item value  ... €9,787.23
+
+Subtotal: €36,118.33
+VAT 20%: €7,223.67
+Total: €43,342.00

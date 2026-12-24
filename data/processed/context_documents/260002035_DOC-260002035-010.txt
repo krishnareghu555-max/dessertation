@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0716-08-FL-01
+Date of Issue: 2026-07-16
+Reporting Authority: KRP-62 01 Regional Meteorological Directorate
+LOCATION OF RECORD:
+38 SYN-Street-38, SYN-City-08, KRP-62 01, SYN-Country
+EVENT CLASSIFICATION:
+Extreme Localized Cloudburst / Convective Flash Flood
+SUMMARY OF METEOROLOGICAL CONDITIONS:
+On July 16, 2026, a severe, highly localized convective storm cell developed over the KRP-62 01 administrative sector. The event was characterized by extreme precipitation intensity, rapid atmospheric instability, and significant wind shear. The storm initiated at approximately 11:45 local time and dissipated by 13:30 local time. The meteorological parameters recorded at the time of the event indicate conditions consistent with a critical-scale cloudburst.
+STATION DATA AND MEASUREMENTS (Primary Station: NHMI-SYN-08-62):
+- Precipitation Intensity: Peak hourly rate recorded at 52.4 mm/hr at 12:15. Cumulative precipitation over the 90-minute event window totaled 128.6 mm.
+- Wind Velocity: Peak gust velocity measured at 78 km/h from a south-westerly quadrant (240°) at 12:05. Sustained winds averaged 35 km/h during peak convective activity.
+- Atmospheric Pressure: A rapid barometric depression of 5.1 hPa was recorded within a 40-minute pre-storm interval, indicating strong convective uplift.
+- Temperature: Ambient air temperature peaked at 29.1°C prior to storm onset, providing high convective available potential energy (CAPE).
+RADAR AND HYDROLOGICAL ANALYSIS:
+Doppler radar reflectivity data confirmed a concentrated precipitation core exceeding 65 dBZ directly over the reported coordinates. The rainfall rate significantly exceeded the maximum design capacity of local surface drainage infrastructure and the soil infiltration rate for the urban zone. Hydrological modeling indicates a rapid generation of surface runoff with a localized peak flow coefficient exceeding 0.85.
+INUNDATION MECHANISM:
+The hydrological impact was driven exclusively by atmospheric precipitation and subsequent surface water accumulation. Monitoring confirms rapid street-level water rise and direct inundation of ground-floor property zones. The event meets the national technical definition of a flash flood originating from an intense convective cloudburst. No data indicates the involvement of groundwater table rise, riverine overflow, or subsurface water migration. The inundation was a direct result of surface water exceeding drainage thresholds.
+OFFICIAL DETERMINATION:
+The National Hydrometeorological Institute certifies that an extreme cloudburst and flash flood event occurred at the specified location on July 16, 2026. The meteorological and hydrological data confirm that the inundation was caused by intense, short-duration atmospheric precipitation. This report serves as the official technical record of the weather and hydrological conditions for the referenced date and location.

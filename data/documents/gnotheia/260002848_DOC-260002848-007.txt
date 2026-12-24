@@ -1,0 +1,17 @@
+Invoice No. F260002848
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - 3-seater woven-fabric sofa (Household contents): Material €2,274.93, Labor €922.05, Disposal €476.60  ... €3,673.58
+  - Large wool-blend area rug (Household contents): Material €224.93, Labor €106.40, Disposal €18.67  ... €350.00
+  - Heavy cotton blackout curtains (Household contents): Material €226.81, Labor €65.40, Disposal €57.79  ... €350.00
+  - Solid wood dining table with six chairs (Household contents): Material €1,625.60, Labor €362.25, Disposal €110.38  ... €2,098.23
+  - Down-filled quilt set with linen casing (Household contents): Replacement item value  ... €488.11
+
+Subtotal: €6,959.92
+VAT 20%: €1,391.98
+Total: €8,351.90

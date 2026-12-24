@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000284
+Assessor: SYN-Inspector-16263
+Address: 279 SYN-Street-16263, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 62 016262
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Main Electrical Distribution Board (House): Replacement item value  --> €1,485.00
+  * Primary Copper Feeder Wiring (House): Repair: materials €240.71, labor €330.42, disposal €178.87  --> €750.00
+  * Built-in Wall Socket Outlet (House): Repair: materials €24.08, labor €50.75, disposal €15.17  --> €90.00
+  * Residual Current Device (RCD) Module (House): Replacement item value  --> €7,500.00
+
+Assessed total: €9,825.00
+VAT 20%: €1,965.00
+Total assessed: €11,790.00

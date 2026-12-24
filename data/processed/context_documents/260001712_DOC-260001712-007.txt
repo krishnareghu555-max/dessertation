@@ -1,0 +1,17 @@
+Invoice No. F260001712
+Supplier: SYN-Contractor-91193
+Address: 284 SYN-Street-91193, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 091192
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Thick absorbent cotton bath mat (Household contents): Replacement item value  ... €75.14
+  - Open-weave wicker storage basket (Household contents): Replacement item value  ... €200.00
+  - Solid pine folding step stool (Household contents): Material €619.87, Labor €99.64, Disposal €48.67  ... €768.18
+  - Set of plush terry-cloth towels (Household contents): Replacement item value  ... €100.00
+  - Fabric-upholstered magazine holding stand (Household contents): Material €204.42, Labor €62.84, Disposal €32.74  ... €300.00
+
+Subtotal: €1,443.32
+VAT 20%: €288.66
+Total: €1,731.98

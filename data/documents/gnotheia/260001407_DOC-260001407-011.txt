@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001407
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Solid Wood Dining Chair (Household contents): Repair: materials €655.13, labor €122.14, disposal €46.67  --> €823.94
+  * Woven Wool Area Rug (Household contents): Repair: materials €269.50, labor €97.17, disposal €14.83  --> €381.50
+  * Ceramic Decorative Vase (Household contents): Replacement item value  --> €5,393.93
+  * Leather-Bound Book Collection (Household contents): Repair: materials €103.47, labor €13.71, disposal €35.69  --> €152.87
+  * Cotton Throw Blanket (Household contents): Repair: materials €219.18, labor €63.10, disposal €22.22  --> €304.50
+
+Assessed total: €7,056.74
+VAT 20%: €1,411.35
+Total assessed: €8,468.09

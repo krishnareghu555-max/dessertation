@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001818
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Tempered glass window pane (Flat): Replacement item value  --> €1,100.00
+  * Oak wood window frame (Flat): Replacement item value  --> €1,100.00
+  * Steel window locking latch (Flat): Replacement item value  --> €1,176.00
+  * Granite external window sill (Flat): Replacement item value  --> €1,176.00
+  * Gypsum board interior wall panel (Flat): Replacement item value  --> €1,400.00
+
+Assessed total: €5,952.00
+VAT 20%: €1,190.40
+Total assessed: €7,142.40

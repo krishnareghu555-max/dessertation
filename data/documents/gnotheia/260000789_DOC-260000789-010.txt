@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000789
+Assessor: SYN-Inspector-44286
+Address: 330 SYN-Street-44286, SYN-City-06, KRP-98 01, SYN-Country
+Property Address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+Phone: SYN-Phone+884 85 044285
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Dark grey velvet lounge chair (Household contents): Replacement item value  --> €725.43
+  * Solid oak dining table (Household contents): Repair: materials €1,848.25, labor €399.38, disposal €352.37  --> €2,600.00
+  * White linen duvet cover set (Household contents): Repair: materials €564.94, labor €180.26, disposal €66.83  --> €812.03
+  * Heavy cotton blackout curtains (Household contents): Repair: materials €172.37, labor €62.89, disposal €62.24  --> €297.50
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €243.99, labor €511.24, disposal €218.39  --> €973.62
+
+Assessed total: €5,408.58
+VAT 20%: €1,081.72
+Total assessed: €6,490.30

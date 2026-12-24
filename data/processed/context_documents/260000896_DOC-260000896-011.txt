@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000896
+Assessor: SYN-Inspector-54216
+Address: 270 SYN-Street-54216, SYN-City-06, KRP-08 01, SYN-Country
+Property Address: 99 SYN-Street-99, SYN-City-09, KRP-89 01, SYN-Country
+Phone: SYN-Phone+884 15 054215
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Gypsum drywall partition panel (House): Repair: materials €252.87, labor €746.34, disposal €350.79  --> €1,350.00
+  * Solid timber flooring plank assembly (House): Replacement item value  --> €7,520.00
+  * Plasterboard ceiling sheet (House): Repair: materials €2,413.04, labor €5,913.88, disposal €1,173.08  --> €9,500.00
+  * Painted MDF baseboard molding (House): Replacement item value  --> €7,760.00
+  * Interior wall emulsion coating (House): Repair: materials €3,009.27, labor €5,610.84, disposal €879.89  --> €9,500.00
+
+Assessed total: €35,630.00
+VAT 20%: €7,126.00
+Total assessed: €42,756.00

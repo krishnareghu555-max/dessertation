@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-17-LTG-089
+Date of Issue: 2026-08-17
+SUBJECT: METEOROLOGICAL ASSESSMENT OF SEVERE THUNDERSTORM ACTIVITY
+LOCATION: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+EXECUTIVE SUMMARY:
+On 17 August 2026, between 14:45 and 17:30 local time, a localized severe convective storm system impacted the SYN-City-02 administrative sector. The event was characterized by intense atmospheric instability, heavy precipitation, and a high density of cloud-to-ground electrical discharges. This report provides the official meteorological and hydrological data recorded during the event window relevant to the subject coordinates.
+MONITORING STATION DATA:
+Primary measurements were obtained from Automated Weather Station (AWS) ID: SYN-AWS-02-KRP, located at a bearing of 045 degrees and a distance of 3.1 kilometers from the subject property. Data was cross-referenced with regional lightning detection arrays and Doppler radar reflectivity scans.
+MEASURED PARAMETERS:
+- Precipitation: Total accumulation of 44.2 millimeters within a 90-minute period. Peak rainfall intensity reached 21.5 mm/hour at 15:50 local time.
+- Wind Speed: Sustained winds averaged 42 km/h. Peak gusts recorded at 78 km/h (Beaufort Scale Force 7) at 16:05.
+- Lightning Activity: The regional detection network logged 156 cloud-to-ground (CG) strikes within a 5-kilometer radius of the subject coordinates during the event duration. Peak strike density occurred at 16:15.
+- Atmospheric Pressure: A rapid barometric decline of 4.8 hPa was recorded prior to storm onset.
+- Temperature: Ambient temperature dropped from 29.1°C to 20.4°C during the convective phase.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event satisfies the National Hydrometeorological Institute criteria for a "Severe Local Thunderstorm" (Classification Code: SLT-3). The high frequency of cloud-to-ground discharges and associated electromagnetic field intensities are scientifically consistent with conditions capable of inducing significant transient voltage surges within low-voltage electrical distribution networks.
+CONCLUSION:
+The official meteorological record confirms that extreme electrical storm conditions were present at the specified location and time. The documented lightning strike density and atmospheric instability provide the necessary physical basis for external grid-induced overvoltage events affecting residential electrical infrastructure.
+AUTHORIZED SIGNATURE:
+Dr. E. Kováč
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,17 @@
+Invoice No. F260002410
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-10-04
+Due Date: 2026-10-18
+
+Items:
+  - Large solid oak rectangular dining table (Household contents): Replacement item value  ... €2,776.04
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - High-back upholstered fabric armchair (Household contents): Replacement item value  ... €1,896.13
+  - Silver candelabra set (Household contents): Replacement item value  ... €287.15
+  - Heavy velvet window drapes (Household contents): Replacement item value  ... €494.00
+
+Subtotal: €5,803.32
+VAT 20%: €1,160.66
+Total: €6,963.98

@@ -1,0 +1,16 @@
+Invoice No. F260002157
+Supplier: SYN-Contractor-10574
+Address: 584 SYN-Street-10574, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 010573
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Built-in ceramic cooktop glass cooking surface (House): Replacement item value  ... €8,000.00
+  - Fixed glass splashback panel behind cooktop (House): Material €479.13, Labor €794.69, Disposal €226.18  ... €1,500.00
+  - Glass door panel of built-under oven (House): Material €429.93, Labor €800.17, Disposal €269.90  ... €1,500.00
+  - Upper kitchen cupboard glass display door (House): Material €458.05, Labor €862.72, Disposal €179.23  ... €1,500.00
+
+Subtotal: €12,500.00
+VAT 20%: €2,500.00
+Total: €15,000.00

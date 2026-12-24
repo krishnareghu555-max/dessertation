@@ -1,0 +1,17 @@
+Invoice No. F260000197
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Three-seat charcoal microfiber sectional sofa (Household contents): Material €1,858.37, Labor €711.02, Disposal €245.65  ... €2,815.04
+  - Hand-woven Persian-style wool area rug (Household contents): Material €276.96, Labor €52.56, Disposal €20.48  ... €350.00
+  - Solid oak four-poster bed frame (Household contents): Material €725.65, Labor €284.88, Disposal €96.26  ... €1,106.79
+  - Heavyweight cotton blackout curtain set (Household contents): Replacement item value  ... €350.00
+  - Leather-bound encyclopaedia collection box set (Household contents): Replacement item value  ... €150.00
+
+Subtotal: €4,771.83
+VAT 20%: €954.37
+Total: €5,726.20

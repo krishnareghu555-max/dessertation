@@ -1,0 +1,17 @@
+Invoice No. F260001503
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Ruptured PVC waste pipe gooseneck assembly (Flat): Replacement item value  ... €300.00
+  - Ceramic-tiled bathroom floor surface (Flat): Material €2,866.27, Labor €4,624.57, Disposal €509.16  ... €8,000.00
+  - Drywall partition wall adjacent to toilet (Flat): Material €1,635.74, Labor €3,695.80, Disposal €668.46  ... €6,000.00
+  - Vinyl composite kitchen flooring (Flat): Material €3,134.42, Labor €4,817.43, Disposal €636.00  ... €8,587.85
+  - Plasterboard ceiling section above bathroom (Flat): Material €1,393.11, Labor €3,380.22, Disposal €1,226.67  ... €6,000.00
+
+Subtotal: €28,887.85
+VAT 20%: €5,777.57
+Total: €34,665.42

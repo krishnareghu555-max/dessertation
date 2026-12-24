@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-20 SYN-Family-72
+- Policy ID: PZ-PBI-000000073
+- Claim ID: 260000472
+- Date of loss: 2026-07-05
+- Date reported: 2026-07-06
+- Risk: Waterleakage
+- Cause of loss: Toilet overflow caused water damage to bathroom and below
+- Loss summary: Damage to House
+- Damage description: Toilet overflow caused water damage to bathroom and below
+- Contact address: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+- Contact phone: SYN-Phone+884 75 000075
+- Contact IBAN: VLT00 0000 0000 0000 0000 76
+Damaged items
+- Ceramic floor tiling assembly (House / Waterleakage): REPAIR  Estimated cost: €7000
+- Gypsum board partition wall panel (House / Waterleakage): REPLACEMENT  Estimated cost: €2000
+- Plasterboard ceiling sheet (House / Waterleakage): REPAIR  Estimated cost: €9000
+- Wooden skirting board run (House / Waterleakage): REPAIR  Estimated cost: €170
+- PVC soil drainage pipe joint (House / Waterleakage): REPLACEMENT  Estimated cost: €300
+Incident details
+- Property occupied: True
+- Mitigation: Stopped the source of the leak and contained the spreading water; Moved undamaged belongings away from the affected area
+Claimant narrative
+On the afternoon of July 5, 2026, at my residence at 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country, a toilet overflow caused significant water damage to the main bathroom and the area below. The clear, warm summer weather was typical when the incident occurred. The flooding heavily damaged the ceramic floor tiling and warped the wooden skirting boards in the main bathroom. Additionally, the water destroyed the gypsum board partition wall separating the bathroom from the hallway. The leak penetrated the ceiling structure, ruining the plasterboard ceiling sheet in the lower-level room. A technician confirmed the cause was a compromised PVC soil drainage pipe joint behind the toilet. I confirm I own the residence, there have been no risk changes, and I immediately stopped the leak, moved items, and allow inspection.

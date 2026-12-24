@@ -1,0 +1,35 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-90
+- Policy ID: PZ-PHI-000000091
+- Claim ID: 260002390
+- Date of loss: 2026-08-21
+- Date reported: 2026-08-22
+- Risk: Overvoltage
+- Cause of loss: Garage door motor unrepairable after overvoltage damage post-warranty
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Garage door motor unrepairable after overvoltage damage post-warranty
+- Contact address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+- Contact phone: SYN-Phone+884 93 000093
+- Contact IBAN: VLT00 0000 0000 0000 0000 94
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Samsung QN90B 65-inch Class Neo QLED 4K Smart Television (Model: QA65QN90BATXXH) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3100
+- Apple MacBook Pro 14-inch Laptop (Model: MRX13LL/A, M2 Pro Chip) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1900
+- Sony PlayStation 5 Standard Edition Console (Model: CFI-1215B01) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €650
+- TP-Link Archer AX73 Wi-Fi 6 Wireless Router (Model: V3.0) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-12 SYN-Family-90, and I am formally submitting this claim under Policy ID PZ-PHI-000000091 concerning the significant loss that occurred at my private residence located at 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country. I am filing this report on August 22, 2026, to document the damage event that transpired on Saturday, August 21, 2026. Our property serves exclusively as a private dwelling, and I confirm that the single date of loss falls squarely within the active coverage period of my policy, with no commercial use or changes in occupancy affecting the premises.
+On that Saturday afternoon, as the day transitioned from late afternoon into early evening around 17:45 local time, our region was subjected to intense summer weather conditions. A severe summer thunderstorm moved through SYN-City-03, characterized by frequent cloud-to-ground lightning strikes and heavy rain showers. During the height of this storm, a high-voltage power surge traveled through the local utility grid and penetrated our occupied home. The electrical spike was sudden and powerful, instantly frying multiple connected electronic devices and systems throughout the residence. I recall hearing a distinct electrical crackle followed by the immediate shutdown of several appliances, which alerted me to the severity of the situation.
+The documented cause of this loss is the garage door motor being unrepairable after overvoltage damage post-warranty. The surge critically compromised the motor’s internal circuitry, leaving it completely inoperable. Beyond the garage system, the electrical fault caused widespread destruction to our electronic devices and household contents. In the living room entertainment center, my Samsung QN90B 65-inch Class Neo QLED 4K Smart Television was surge-damaged and destroyed. The main logic board and display driver integrated circuits were completely short-circuited and charred by the voltage spike, rendering the screen permanently black with visible burn marks on the rear input panel. Also situated in the living room, specifically inside the media cabinet, my Sony PlayStation 5 Standard Edition Console was burnt and heavily damaged. The power supply unit melted internally and the motherboard traces are carbonized, preventing any boot-up sequence, with a distinct burnt odor emanating from the ventilation grills.
+Moving to the home office, I discovered my Apple MacBook Pro 14-inch Laptop resting on the desk where it had been plugged into a wall outlet. It was short-circuited and destroyed. The internal logic board suffered catastrophic failure due to the overvoltage, with the battery swelling slightly from thermal stress and all ports showing clear signs of arcing. Furthermore, mounted on a shelf in the hallway, my TP-Link Archer AX73 Wi-Fi 6 Wireless Router was melted and moderately damaged. The internal circuitry was fused by the power surge, causing the plastic housing to warp and discolor near the power port, with all LED indicators permanently dead. General household contents throughout the home also sustained moderate overvoltage damage as a result of this event.
+Immediately upon realizing the extent of the electrical fault, I took decisive mitigating action. I disconnected all affected equipment from the power supply to prevent any further damage or potential fire hazards. Following this, I arranged for a licensed residential electrician to conduct a thorough professional assessment. The electrician inspected our distribution board and confirmed distinctive overvoltage burn patterns consistent with a lightning-induced grid surge. I have preserved all damaged items in their current state and have compiled comprehensive photo documentation to support this claim.
+DECLARATIONS:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

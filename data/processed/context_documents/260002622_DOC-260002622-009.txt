@@ -1,0 +1,12 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-30 | Reference: NHMI-2026-0830-005
+MONITORING ZONE: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+PRIMARY REFERENCE STATION: SYN-STN-005 (Local Microclimate Node)
+OBSERVATIONS:
+On 2026-08-30, between 14:00 and 18:00 local time, a severe convective thunderstorm cell impacted the designated monitoring coordinates. Automated anemometry recorded sustained winds averaging 42 km/h with a verified peak gust velocity of 78 km/h at 15:42. Concurrent radar and tipping-bucket rain gauge data indicate intense localized precipitation exceeding 28 mm/hour during the peak intensity window.
+SEVERITY CLASSIFICATION:
+Level 3: Severe Convective Wind and Precipitation Event.
+TECHNICAL NOTE:
+Wind speed parameters were directly measured and validated at the incident coordinates, satisfying standard meteorological verification protocols. Conditions confirm acute high-velocity wind loading potential.
+END OF REPORT.

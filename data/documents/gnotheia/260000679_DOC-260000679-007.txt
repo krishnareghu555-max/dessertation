@@ -1,0 +1,43 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-79
+- Policy ID: PZ-PHI-000000080
+- Claim ID: 260000679
+- Date of loss: 2026-07-18
+- Date reported: 2026-07-19
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed coffee machine internal electronics
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Lightning overvoltage destroyed coffee machine internal electronics
+- Contact address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+- Contact phone: SYN-Phone+884 82 000082
+- Contact IBAN: VLT00 0000 0000 0000 0000 83
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- Breville BES870XL Barista Express Espresso Machine (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €550
+- Samsung QN90A 65-inch Neo QLED Smart Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3000
+- ASUS RT-AX88U Pro Gaming Wi-Fi Router (Electronic devices / Overvoltage): REPAIR  Estimated cost: €550
+- Dell XPS 15 9520 Laptop Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+- Panasonic NN-ST651M Countertop Microwave Oven (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1300
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+CLAIMANT INFORMATION
+Full Name: SYN-Given-1 SYN-Family-79
+Policy ID: PZ-PHI-000000080
+Claim ID: 260000679
+Date of Loss: 2026-07-18
+Contact Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Contact Phone: SYN-Phone+884 82 000082
+Contact IBAN: VLT00 0000 0000 0000 0000 83
+NARRATIVE OF LOSS
+I am submitting this claim to report damage to my household contents and electronic devices caused by a severe weather event at my primary residence. On Saturday, July 18, 2026, during the late afternoon, my home at 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country was impacted by a severe summer thunderstorm. The weather conditions involved intense lightning discharges and heavy rainfall, which generated a powerful electrical disturbance that entered my domestic electrical system.
+The lightning overvoltage destroyed coffee machine internal electronics immediately. My Breville BES870XL Barista Express Espresso Machine, located on the countertop in my kitchen, short-circuited and is now destroyed. The surge did not stop there; it traveled through my home’s wiring, causing extensive damage to other personal electronic devices. My Samsung QN90A television, wall-mounted in the living room, is fried and the screen is completely unresponsive. In my home office, my ASUS router suffered melted wiring and heavy damage. My Dell laptop, kept in the bedroom, was destroyed with distinct burn marks on the motherboard. Furthermore, my Panasonic microwave in the kitchen has destroyed control boards and is non-functional.
+I was present in the home when the incident occurred. Upon realizing the surge was affecting my devices, I took immediate action by disconnecting the affected equipment from power to prevent further damage. I subsequently arranged for a professional assessment by a licensed residential electrician, who inspected the distribution board and confirmed that a lightning-induced overvoltage surge was the sole cause of the failure. All damaged items are movable electronics and household contents that I own personally. I confirm that there are no assertions regarding the building structure or permanent fixtures; the loss is strictly limited to the household contents and electronic devices listed above.
+DECLARATIONS
+- The damaged household contents are OWNED by the policyholder / permanent household members
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

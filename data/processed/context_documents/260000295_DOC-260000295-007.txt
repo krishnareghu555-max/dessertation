@@ -1,0 +1,18 @@
+Invoice No. F260000295
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - High-backed dark green linen sofa (Household contents): Replacement item value  ... €3,931.98
+  - Solid oak rectangular coffee table (Household contents): Material €1,929.63, Labor €818.36, Disposal €142.94  ... €2,890.93
+  - Heavy white cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Hand-painted ceramic fruit bowl (Household contents): Replacement item value  ... €100.00
+  - Thick wool pile area rug (Household contents): Material €213.77, Labor €70.09, Disposal €66.14  ... €350.00
+  - Debris removal expenses (Debris removal expenses): Service: Material €163.81, Labor €206.21, Disposal €106.27  ... €476.29
+
+Subtotal: €8,099.20
+VAT 20%: €1,619.84
+Total: €9,719.04

@@ -1,0 +1,17 @@
+Invoice No. F260002652
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Navy blue upholstered lounge chairs (Household contents): Material €580.30, Labor €128.01, Disposal €44.81  ... €753.12
+  - Beige natural fiber hallway runner (Household contents): Replacement item value  ... €1,931.12
+  - Solid oak double-door wardrobe (Household contents): Material €1,185.21, Labor €317.62, Disposal €276.46  ... €1,779.29
+  - White cotton quilted bedspread (Household contents): Material €289.06, Labor €43.33, Disposal €18.86  ... €351.25
+  - Glass-topped rectangular coffee table (Household contents): Material €72.81, Labor €17.45, Disposal €9.74  ... €100.00
+
+Subtotal: €4,914.78
+VAT 20%: €982.96
+Total: €5,897.74

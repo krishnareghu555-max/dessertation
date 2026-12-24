@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI/2026/0709/SYN02-82-LT
+REPORT DATE: 2026-07-09
+LOCATION OF OBSERVATION:
+82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+GEOGRAPHIC REFERENCE: [GRID SYN-02-82]
+PRIMARY MONITORING STATION: NHMI-SYN02-82A (Automated Synoptic & Lightning Detection Node)
+EVENT CLASSIFICATION:
+SEVERE LOCALIZED THUNDERSTORM WITH INTENSE LIGHTNING ACTIVITY AND DOWNBURST WINDS
+OFFICIAL WARNING LEVEL: 3 (SEVERE)
+METEOROLOGICAL SUMMARY:
+On 2026-07-09, between 14:15 and 16:45 local time, the NHMI monitoring network recorded the rapid development of a high-intensity convective cell directly over the specified coordinates. Atmospheric instability parameters indicated extreme potential for severe weather, with a Convective Available Potential Energy (CAPE) index exceeding 3,200 J/kg. The event was characterized by intense electrification, heavy precipitation, and destructive wind gusts.
+ATMOSPHERIC STABILITY INDICES:
+Lifted Index (LI): -9.2 (Highly Unstable)
+K-Index: 42 (Severe Thunderstorm Potential)
+Total Totals (TT) Index: 58
+These values confirm a highly unstable air mass conducive to severe electrified convection and rapid vertical development.
+PRECIPITATION DATA:
+Total accumulated rainfall over the event duration: 48.5 mm.
+Peak intensity rate: 22.4 mm per hour, recorded at 15:32.
+Rainfall type: Heavy stratiform and convective downpour.
+WIND MEASUREMENTS:
+Sustained wind speed: 42 km/h (South-Southwest direction).
+Peak wind gust: 98.5 km/h, recorded at 15:38.
+Gust classification: Severe microburst/downburst associated with the mature thunderstorm core. The rapid pressure fall from 1008 hPa to a minimum of 994 hPa confirms a strong downdraft signature.
+LIGHTNING ACTIVITY:
+Total detected discharges within 5 km radius: 142.
+Cloud-to-Ground (CG) strikes: 24.
+Closest CG strike to property coordinates: 320 meters (Northeast bearing).
+Estimated peak current of closest strike: 82 kA.
+Electromagnetic pulse intensity at ground level: Extreme.
+Data was corroborated by the regional lightning mapping array (LMA) and ground-based interferometry sensors, confirming a direct high-current discharge in immediate proximity to the site.
+OFFICIAL DETERMINATION:
+The National Hydrometeorological Institute confirms that on 2026-07-09, a severe convective storm with extreme lightning activity and destructive wind gusts occurred at the specified location. The recorded electrical discharge parameters, strike proximity, and peak current values are meteorologically consistent with the generation of high-voltage transients and electromagnetic surges affecting surface-level infrastructure and fixed electrical networks.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

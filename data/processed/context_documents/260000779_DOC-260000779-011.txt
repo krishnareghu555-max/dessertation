@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000779
+Assessor: SYN-Inspector-90799
+Address: 889 SYN-Street-90799, SYN-City-09, KRP-89 01, SYN-Country
+Property Address: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 98 090798
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * Primary Copper Service Entrance Conductors (House): Repair: materials €1,769.29, labor €4,347.08, disposal €1,383.63  --> €7,500.00
+  * Interior Gypsum Board Partition Wall (House): Repair: materials €2,925.47, labor €4,794.13, disposal €1,780.40  --> €9,500.00
+  * Steel-Mounted Distribution Board Enclosure (House): Replacement item value  --> €1,440.00
+  * Painted Timber Floor Skirting Moldings (House): Repair: materials €1,480.97, labor €2,706.18, disposal €1,385.31  --> €5,572.46
+  * Plastered Ceiling Underlay (House): Repair: materials €2,075.89, labor €4,783.19, disposal €2,340.92  --> €9,200.00
+
+Assessed total: €33,212.46
+VAT 20%: €6,642.49
+Total assessed: €39,854.95

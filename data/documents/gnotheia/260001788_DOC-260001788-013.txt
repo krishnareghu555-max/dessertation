@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001788
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Terracotta hexagonal ridge vent cap (House): Replacement item value  --> €7,360.00
+  * Galvanized steel box ventilator cowl (House): Repair: materials €1,675.45, labor €3,561.54, disposal €1,723.01  --> €6,960.00
+  * Architectural standing seam flashing panel (House): Repair: materials €360.84, labor €838.13, disposal €201.03  --> €1,400.00
+  * Asphalt-saturated fiberglass roofing underlayment (House): Repair: materials €2,401.02, labor €4,191.88, disposal €1,327.10  --> €7,920.00
+  * Copper half-round rain leader elbow (House): Repair: materials €2,205.31, labor €3,482.55, disposal €1,912.14  --> €7,600.00
+  * Pressure-treated timber fascia board section (House): Repair: materials €2,370.70, labor €3,823.68, disposal €1,432.46  --> €7,626.84
+
+Assessed total: €38,866.84
+VAT 20%: €7,773.37
+Total assessed: €46,640.21

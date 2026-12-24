@@ -1,0 +1,17 @@
+Invoice No. F260001392
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-07-28
+Due Date: 2026-08-11
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Hand-woven wool hallway runner (Household contents): Replacement item value  ... €6,447.33
+  - Set of four leather-upholstered lounge chairs (Household contents): Replacement item value  ... €776.52
+  - Brass-finished standing floor lamp (Household contents): Replacement item value  ... €589.02
+  - Antique wooden sideboard cabinet (Household contents): Replacement item value  ... €11,734.13
+
+Subtotal: €22,473.71
+VAT 20%: €4,494.74
+Total: €26,968.45

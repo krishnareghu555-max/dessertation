@@ -1,0 +1,15 @@
+Invoice No. F260001281
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Upholstered Fabric Sofa (Household contents): Replacement item value  ... €3,974.16
+  - Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Leather Winter Coat (Household contents): Replacement item value  ... €1,397.92
+
+Subtotal: €5,722.08
+VAT 20%: €1,144.42
+Total: €6,866.50

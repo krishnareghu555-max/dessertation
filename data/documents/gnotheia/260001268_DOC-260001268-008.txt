@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001268
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-07-21
+
+Damage assessment:
+  * Reinforced concrete foundation wall (rear elevation) (House): Repair: materials €2,736.89, labor €5,301.65, disposal €1,461.46  --> €9,500.00
+  * Load-bearing brick retaining wall segment (House): Repair: materials €2,730.05, labor €4,566.27, disposal €1,203.68  --> €8,500.00
+  * Timber-framed exterior cladding panels (House): Repair: materials €457.80, labor €842.46, disposal €99.74  --> €1,400.00
+  * Ceramic tile flooring (ground floor utility room) (House): Repair: materials €2,265.86, labor €2,969.64, disposal €1,209.56  --> €6,445.06
+  * Steel sash window frame assembly (House): Repair: materials €566.95, labor €1,039.55, disposal €293.50  --> €1,900.00
+
+Assessed total: €27,745.06
+VAT 20%: €5,549.01
+Total assessed: €33,294.07

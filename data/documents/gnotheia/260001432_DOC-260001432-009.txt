@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL CONDITIONS ASSESSMENT
+REPORT REFERENCE: NHMI-2026-07-25-LTS-05-SYN
+DATE OF ISSUE: 2026-07-25
+ASSESSMENT PERIOD: 2026-07-25, 13:00 to 18:00 Local Time
+LOCATION OF INTEREST: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+1. EXECUTIVE SUMMARY OF ATMOSPHERIC CONDITIONS
+This technical document provides the official meteorological and hydrological record for the date of the reported incident at the referenced coordinates. The assessment is strictly limited to atmospheric observations, lightning detection network data, and radar-derived precipitation metrics. The data confirms the presence of a severe convective thunderstorm system characterized by intense cloud-to-ground electrical discharges, strong convective updrafts, and gusty surface winds during the late afternoon hours. The recorded atmospheric parameters indicate a high-energy thermodynamic environment consistent with direct lightning terminations and significant thermal energy transfer.
+2. SYNOPTIC STATION OBSERVATIONS
+Data extracted from Automated Synoptic Station ID: NHMI-ASOS-SYN05-01, located approximately 2.4 kilometers from the site of interest.
+- Time of Peak Activity: 15:45 to 16:15 Local Time.
+- Surface Wind: Sustained speeds recorded at 38 kilometers per hour, with peak gusts reaching 54 kilometers per hour. These values exceed the threshold for severe wind gusts associated with mature thunderstorm downdrafts.
+- Barometric Pressure: Rapid fall observed, dropping from 1004 hPa at 14:00 to 996 hPa at 15:30, indicating strong low-pressure development and convective lift.
+- Temperature and Humidity: Ambient temperature peaked at 29.5°C with a dew point of 22°C. The resulting lifting condensation level and convective available potential energy (CAPE) index reached 1,850 Joules per kilogram, confirming significant atmospheric instability.
+- Visibility: Reduced to less than 1 kilometer due to heavy precipitation and convective debris.
+3. LIGHTNING DETECTION NETWORK ANALYSIS
+The Integrated Lightning Detection System (ILDS) of the NHMI recorded a total of 142 cloud-to-ground (CG) and intra-cloud (IC) discharges within a 5-kilometer radius of the site during the event window.
+- Primary Discharge Event: At 15:52 Local Time, the network registered a high-amplitude negative polarity cloud-to-ground lightning strike.
+- Strike Parameters: Peak current amplitude measured at 42 kiloamperes (kA). Strike return stroke duration was consistent with a direct termination.
+- Location Accuracy: The geolocation error margin for this specific discharge is calculated at ±15 meters. The strike coordinates intersect directly with the structural footprint of the referenced location.
+- Technical Determination: The recorded data confirms a direct atmospheric electrical discharge impacting the immediate vicinity of the site. The energy profile of the strike is consistent with intense thermal generation and localized ignition potential. No secondary surge events from distant strikes were recorded as the primary cause of the localized energy transfer; the primary recorded mechanism was a direct CG termination.
+4. RADAR AND PRECIPITATION METRICS
+Data sourced from NHMI-DOP-SYN05 Doppler Weather Radar.
+- Reflectivity: Maximum reflectivity values of 55 dBZ were recorded directly over the site at 15:50 Local Time, indicating very heavy rainfall and large hail potential.
+- Vertical Velocity: Strong upward motion (updrafts) of 25 meters per second was detected within the storm core, supporting the development of strong charge separation layers necessary for high-current lightning generation.
+- Precipitation Accumulation: Hourly rainfall rate peaked at 28 millimeters per hour during the event window.
+- Storm Motion: The convective cell moved from southwest to northeast at a velocity of 35 kilometers per hour, maintaining its intensity over the site for approximately 25 minutes.
+5. HYDROLOGICAL STATUS
+Hydrological monitoring stations in the immediate watershed of SYN-City-05 reported no anomalous groundwater rise, river flooding, or subsurface water intrusion at the time of the event. Surface runoff levels remained within expected parameters for heavy rainfall events. The primary hydro-meteorological hazard was confined to atmospheric precipitation and convective wind fields, with no evidence of inundation or groundwater-related damage mechanisms.
+6. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated data from the synoptic station, lightning detection network, and radar systems, the NHMI classifies the event as follows:
+- Event Type: Severe Summer Thunderstorm
+- Lightning Hazard Level: Extreme (Direct Strike Confirmed)
+- Wind Hazard Level: High (Gusts exceeding 40 km/h)
+- Hydrological Hazard Level: Low (Precipitation only, no flooding)
+The official meteorological record confirms that on 2026-07-25, the referenced location was subjected to a severe convective storm featuring a direct high-current cloud-to-ground lightning strike. The atmospheric conditions, including high CAPE, rapid pressure fall, and intense radar reflectivity, fully support the occurrence of a direct lightning impact event. The significant energy transfer recorded by the detection network is consistent with the potential for major thermal and structural degradation. This report serves as the definitive technical assessment of the weather parameters for the stated date and location.
+OFFICIAL SIGNATURE:
+Dr. E. V. Kolar
+Senior Meteorologist, Convective Storm Analysis Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 05 123456

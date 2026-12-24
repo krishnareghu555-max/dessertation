@@ -1,0 +1,17 @@
+Invoice No. F260000207
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Asbestos-cement roofing sheet (rear slope) (House): Replacement item value  ... €8,000.00
+  - Traditional clay plain roof tiles (House): Material €5,573.98, Labor €12,956.65, Disposal €1,469.37  ... €20,000.00
+  - Lead valley flashing assembly (House): Material €2,063.03, Labor €5,146.14, Disposal €790.83  ... €8,000.00
+  - Cast iron rainwater  and hopper (House): Material €1,836.68, Labor €4,745.86, Disposal €1,417.46  ... €8,000.00
+  - Roof ridge ventilator casing (House): Replacement item value  ... €20,000.00
+
+Subtotal: €64,000.00
+VAT 20%: €12,800.00
+Total: €76,800.00

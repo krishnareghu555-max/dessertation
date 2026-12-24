@@ -1,0 +1,17 @@
+Invoice No. F260002103
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Ceramic Table Lamp with Linen Shade (Household contents): Material €427.48, Labor €73.95, Disposal €61.71  ... €563.14
+  - Wooden Mantel Clock (Household contents): Material €217.55, Labor €82.83, Disposal €63.03  ... €363.41
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Dell XPS 15 9530 Laptop Computer (Electronic devices): Material €1,418.06, Labor €356.35, Disposal €211.21  ... €1,985.62
+  - TP-Link Archer AX73 Wi-Fi Router (Electronic devices): Replacement item value  ... €552.92
+
+Subtotal: €5,168.35
+VAT 20%: €1,033.67
+Total: €6,202.02

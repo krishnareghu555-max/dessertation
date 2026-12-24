@@ -1,0 +1,17 @@
+Invoice No. F260000262
+Supplier: SYN-Contractor-96998
+Address: 95 SYN-Street-96998, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 096997
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - External Rendered Plaster Finish (Flat): Material €1,263.24, Labor €2,906.17, Disposal €830.59  ... €5,000.00
+  - Mineral Wool Insulation Board (Flat): Material €793.71, Labor €1,047.17, Disposal €159.12  ... €2,000.00
+  - Load-Bearing Brick Substrate (Flat): Material €726.76, Labor €1,490.21, Disposal €438.78  ... €2,655.75
+  - External Window Frame Sealant (Flat): Material €293.43, Labor €715.96, Disposal €190.61  ... €1,200.00
+  - Balcony Railing Mounting Brackets (Flat): Material €1,154.08, Labor €1,953.20, Disposal €682.97  ... €3,790.25
+
+Subtotal: €14,646.00
+VAT 20%: €2,929.20
+Total: €17,575.20

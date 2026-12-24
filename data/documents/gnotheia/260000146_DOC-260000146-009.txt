@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+Report Reference: NHMI-2026-0808-49L
+Station ID: SYN-09-RAD-01 / LDN-SYN09
+Date of Issue: 2026-08-08
+Assessment Period: 2026-08-08, 14:00 - 18:00 Local Time
+Subject: Severe Convective Storm and Atmospheric Electrical Activity Assessment
+Location: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+EXECUTIVE SUMMARY:
+This document provides a technical analysis of meteorological conditions recorded on 2026-08-08 in the vicinity of the specified coordinates. Instrumental data confirms the occurrence of an intense severe thunderstorm complex characterized by heavy precipitation, strong wind gusts, and high-frequency cloud-to-ground electrical discharges. The atmospheric parameters recorded during the late afternoon period indicate a highly unstable environment conducive to direct atmospheric electrical discharge events.
+METEOROLOGICAL MEASUREMENTS:
+Precipitation: Automated rain gauges at Station SYN-09-PREC recorded cumulative rainfall of 44.2 mm over a 105-minute window. Peak intensity reached 19.5 mm/hour between 15:35 and 16:05, consistent with mature cumulonimbus precipitation cores.
+Wind: Anemometers registered sustained winds averaging 11.8 m/s. Maximum gusts peaked at 26.4 m/s (approximately 95 km/h) at 15:52, indicative of localized downburst dynamics associated with the convective cell.
+Atmospheric Pressure: Surface pressure exhibited a rapid drop from 1013 hPa to 1005 hPa during the storm's peak intensity, confirming strong convective uplift and low-level inflow.
+Lightning Activity: The local lightning detection network (LDN-SYN09) registered 162 cloud-to-ground (CG) strokes within a 5-kilometer radius of the assessment site between 14:45 and 17:30. Peak stroke density reached 31 CG strikes per square kilometer per hour at 16:01.
+Electrical Field: Vertical electric field measurements at the nearest monitoring mast (Station SYN-09-ELEC) exceeded -180 kV/m at 15:58. This threshold signifies imminent atmospheric breakdown and a high probability of direct surface termination.
+EVENT CLASSIFICATION AND ANALYSIS:
+Based on the recorded parameters, the event is classified as a Severe Thunderstorm (Level 3) according to the NHMI Convective Hazard Scale. The combination of elevated CAPE values (estimated >1900 J/kg), intense updraft velocities, and extreme vertical electric field gradients confirms that the atmospheric environment was highly conducive to direct lightning impact. The spatial distribution of CG strikes indicates a concentrated core of electrical activity directly overlying the assessment coordinates during the late afternoon period.
+CONCLUSION:
+The meteorological data unequivocally supports the presence of a severe convective storm with a high density of cloud-to-ground lightning strikes impacting the immediate vicinity of the reported location on 2026-08-08. The recorded electrical field intensities and strike density align with conditions where direct atmospheric electrical discharge to elevated structures is a statistically probable and physically consistent outcome.
+Dr. Elena Voss
+Senior Meteorologist, Convective Hazards Division
+National Hydrometeorological Institute (NHMI)

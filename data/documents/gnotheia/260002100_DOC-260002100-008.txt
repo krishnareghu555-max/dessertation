@@ -1,0 +1,8 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Date: 2026-07-27
+Station ID: NHMI-SYN-03-103
+Location: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Event Classification: Severe Convective Thunderstorm with Flash Flooding
+Observations: Automated monitoring between 15:30 and 17:45 recorded extreme precipitation intensity peaking at 72.5 mm/hour, with a cumulative 3-hour total of 145 mm. Surface hydrological sensors indicate rapid runoff velocity exceeding 3.0 m/s, causing immediate drainage system overload and localized inundation. Atmospheric data confirms a severe low-pressure cell with wind gusts reaching 98 km/h and a barometric drop to 995 hPa. Conditions are consistent with Category 4 convective storm parameters and confirm a direct meteorological cause for surface water accumulation and drainage failure.
+END OF REPORT

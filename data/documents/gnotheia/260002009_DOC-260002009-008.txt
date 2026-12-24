@@ -1,0 +1,27 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-9
+- Policy ID: PZ-PBI-500000010
+- Claim ID: 260002009
+- Date of loss: 2026-08-17
+- Date reported: 2026-08-31
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Loss summary: Damage to House
+- Damage description: Lightning overvoltage damaged the main electrical entrance panel and distribution board
+- Contact address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+- Contact phone: SYN-Phone+884 12 000012
+- Contact IBAN: VLT00 0000 0000 0000 0000 13
+Damaged items
+- Main Electrical Distribution Panel Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €2000
+- Fixed Circuit Protection Breaker Bank (House / Overvoltage): REPLACEMENT  Estimated cost: €7000
+- Internal Copper Supply Wiring Run (House / Overvoltage): REPAIR  Estimated cost: €440
+- Wall-Mounted Ceramic Power Outlet (House / Overvoltage): REPAIR  Estimated cost: €110
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+My name is SYN-Given-9 SYN-Family-9, and I am submitting this claim regarding my property insurance policy, ID PZ-PBI-500000010, under claim reference 260002009. The loss occurred at my residential address, 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country, on the evening of August 17, 2026. On that day, a severe summer thunderstorm with intense lightning activity and heavy rainfall impacted the area. A direct lightning strike occurred near the property, which induced a massive high-voltage surge through the local utility grid that traveled directly into my home.
+The primary impact of this event was that lightning overvoltage damaged the main electrical entrance panel and distribution board. Immediately following the storm, I observed that the main electrical distribution panel assembly in the hallway utility cupboard was completely destroyed; the enclosure is warped, the internal busbars are fused together, and the protective cover is shattered from the explosive discharge. Inside this panel, the fixed circuit protection breaker bank was also melted and destroyed, with multiple thermal-magnetic units showing deformed plastic casings and terminal connections welded shut by the excessive current. The surge further compromised the internal copper supply wiring run fixed within the interior walls; the PVC insulation along a two-meter stretch is heavily blistered and burnt, exposing oxidized conductors. Additionally, a wall-mounted ceramic power outlet in the living area was moderately damaged, with its rear contact mechanism carbonized and short-circuited.
+Upon discovering the damage, I took immediate mitigating action by disconnecting the affected equipment from the power supply to prevent any further hazard. A certified electrician later confirmed that the destruction was caused solely by an external grid surge originating from the nearby lightning strike.
+Regarding the required declarations for this claim, I confirm that the building and business premises are owned by me as the policyholder. The insured location is used primarily for its intended residential purpose as specified in the policy. There have been no material increases in risk, no change of property use, and no periods of long-term unoccupancy prior to this event. Immediate mitigating action was taken to prevent further damage, as described above. Finally, I allow full inspection of the property and have preserved the damaged items while providing photo documentation prior to any permanent repairs. For settlement processing or further correspondence, please contact me at SYN-Phone+884 12 000012 or use my banking details: IBAN VLT00 0000 0000 0000 0000 13 with SYN-Bank-1.

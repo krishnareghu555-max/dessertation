@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002084
+Assessor: SYN-Inspector-16263
+Address: 279 SYN-Street-16263, SYN-City-03, KRP-37 01, SYN-Country
+Property Address: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 62 016262
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Red clay roofing tiles (House): Replacement item value  --> €7,500.00
+  * Treated pine rafter beams (House): Repair: materials €2,470.33, labor €4,236.49, disposal €793.18  --> €7,500.00
+  * Load-bearing brickwork (House): Repair: materials €2,590.02, labor €4,724.86, disposal €445.12  --> €7,760.00
+  * Double-glazed timber casement window (House): Replacement item value  --> €1,800.00
+  * Gypsum plasterboard ceiling panels (House): Repair: materials €547.35, labor €649.04, disposal €203.61  --> €1,400.00
+
+Assessed total: €25,960.00
+VAT 20%: €5,192.00
+Total assessed: €31,152.00

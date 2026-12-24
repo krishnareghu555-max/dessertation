@@ -1,0 +1,18 @@
+Invoice No. F260001399
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Solid wood utility storage cupboard (Household contents): Replacement item value  ... €1,713.83
+  - Heavy-duty rubber floor matting (Household contents): Material €1,356.28, Labor €247.78, Disposal €278.63  ... €1,882.69
+  - Woven wool hallway runner (Household contents): Material €1,032.87, Labor €180.85, Disposal €131.69  ... €1,345.41
+  - Cotton duvet cover set (Household contents): Material €377.88, Labor €107.44, Disposal €88.56  ... €573.88
+  - Plastic laundry sorting baskets (Household contents): Material €146.08, Labor €40.53, Disposal €13.39  ... €200.00
+  - Debris removal expenses (Debris removal expenses): Service: Material €113.53, Labor €128.53, Disposal €91.67  ... €333.73
+
+Subtotal: €6,049.54
+VAT 20%: €1,209.91
+Total: €7,259.45

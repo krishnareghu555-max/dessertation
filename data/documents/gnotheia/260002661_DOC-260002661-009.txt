@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002661
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Load-bearing brick partition wall behind kitchen cabinetry (House): Repair: materials €2,607.85, labor €4,655.04, disposal €2,237.11  --> €9,500.00
+  * Plastered suspended ceiling assembly over kitchen area (House): Replacement item value  --> €9,500.00
+  * Double-glazed uPVC sash window facing front elevation (House): Replacement item value  --> €1,740.00
+  * Internal wooden door frame separating kitchen and hallway (House): Repair: materials €337.21, labor €817.10, disposal €285.69  --> €1,440.00
+  * Rigid copper gas supply pipe embedded in wall cavity (House): Replacement item value  --> €9,800.00
+  * Ceramic tiled floor covering in immediate blast radius (House): Repair: materials €3,343.17, labor €5,324.29, disposal €1,892.54  --> €10,560.00
+
+Assessed total: €42,540.00
+VAT 20%: €8,508.00
+Total assessed: €51,048.00

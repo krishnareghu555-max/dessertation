@@ -1,0 +1,17 @@
+Invoice No. F260000471
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Sony PlayStation 5 Slim Gaming Console (Electronic devices): Replacement item value  ... €667.29
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Hand-woven wool floor runner (Household contents): Material €2,151.25, Labor €785.99, Disposal €451.06  ... €3,388.30
+  - Decorative ceramic vase set (Household contents): Material €1,197.34, Labor €430.38, Disposal €80.83  ... €1,708.55
+
+Subtotal: €9,006.75
+VAT 20%: €1,801.35
+Total: €10,808.10

@@ -1,0 +1,17 @@
+Invoice No. F260002868
+Supplier: SYN-Contractor-99698
+Address: 797 SYN-Street-99698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 099697
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Solid oak extending dining table (Household contents): Material €1,794.27, Labor €864.47, Disposal €281.11  ... €2,939.85
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered linen armchair (Household contents): Material €1,328.25, Labor €499.93, Disposal €84.08  ... €1,912.26
+  - Hardwood shelving unit (Household contents): Material €605.55, Labor €128.84, Disposal €38.62  ... €773.01
+  - Cotton blackout curtain set (Household contents): Material €265.34, Labor €51.67, Disposal €32.99  ... €350.00
+
+Subtotal: €6,325.12
+VAT 20%: €1,265.02
+Total: €7,590.14

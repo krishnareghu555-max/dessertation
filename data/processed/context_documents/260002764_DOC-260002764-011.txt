@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002764
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,847.20
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  --> €739.99
+  * Apple MacBook Pro 14-inch M3 Pro Laptop Computer (Electronic devices): Repair: materials €1,838.74, labor €107.77, disposal €173.48  --> €2,119.99
+  * Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Replacement item value  --> €1,874.69
+  * Bose Smart Soundbar 900 Home Theater System (Electronic devices): Replacement item value  --> €519.81
+  * Logitech MX Keys Advanced Wireless Illuminated Keyboard (Electronic devices): Repair: materials €423.84, labor €63.31, disposal €26.12  --> €513.27
+
+Assessed total: €8,614.95
+VAT 20%: €1,722.99
+Total assessed: €10,337.94

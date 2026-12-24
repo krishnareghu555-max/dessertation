@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0820-SYN-10-WIND-RPT-0042
+REPORT DATE: 2026-08-20
+STATION IDENTIFIER: SYN-WS-10-040
+LOCATION: 40 SYN-Street-40, SYN-City-10, KRP-76 01, SYN-Country
+EVENT CLASSIFICATION: SEVERE CONVECTIVE THUNDERSTORM WITH HIGH-WIND OUTFLOW
+1. SYNOPSIS AND DATA SOURCES
+This technical assessment documents the atmospheric and hydro-meteorological conditions recorded at the specified coordinates on the date of the incident. Data has been extracted from the primary synoptic monitoring station (SYN-WS-10-040) and corroborated by regional Doppler radar networks. All anemometric and pluviometric instruments were operational and calibrated according to World Meteorological Organization (WMO) standards at the time of the event. This report is strictly limited to the quantification of meteorological phenomena and does not constitute an assessment of structural integrity or property valuation.
+2. TEMPORAL AND ATMOSPHERIC PARAMETERS
+The severe weather event occurred during the late afternoon hours, specifically between 14:15 and 16:45 local time. The synoptic environment was characterized by a rapidly intensifying convective cell associated with an unstable air mass and elevated convective available potential energy (CAPE).
+WIND METRICS:
+- Sustained Wind Speed: 84 km/h (measured at standard 10-meter height).
+- Peak Gust Velocity: 102 km/h.
+- Wind Direction: Predominantly North-Northwest (NNW).
+- Turbulence Index: High. Significant vertical wind shear was observed, contributing to erratic surface-level airflow.
+PRECIPITATION METRICS:
+- Rainfall Intensity: Peak rate of 48 mm/hour recorded at 15:30.
+- Total Accumulation: 42 mm over a 120-minute period.
+- Droplet Characteristics: Consistent with heavy convective rain, indicating high kinetic energy transfer upon surface impact.
+BAROMETRIC AND VISIBILITY DATA:
+- Atmospheric Pressure: Rapid fall observed, dropping from 1012 hPa to a minimum of 996 hPa within a 90-minute window.
+- Visibility: Reduced to less than 400 meters during peak precipitation intensity.
+3. SEVERITY CLASSIFICATION AND IMPACT ASSESSMENT
+Based on the recorded parameters, this event is classified as a LEVEL 3 SEVERE WEATHER EVENT according to NHMI national standards. The combination of high-velocity winds and intense, high-kinetic-energy rainfall creates conditions conducive to wind-driven water penetration and the displacement of unsecured objects. The recorded gust velocities exceed standard thresholds for minor atmospheric disturbances and are consistent with phenomena capable of affecting exposed items and facilitating moisture ingress into interior spaces.
+4. CONCLUSION
+The National Hydrometeorological Institute confirms that a significant meteorological event characterized by severe wind and heavy precipitation occurred at the referenced coordinates on 2026-08-20. The measured values align with the reported timeframe and are sufficient to account for weather-related impacts on unsecured assets.
+AUTHORIZED SIGNATURE:
+Dr. L. Kováč
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 100 5500
+Office: SYN-Bank-1 Administrative Plaza, SYN-City-10

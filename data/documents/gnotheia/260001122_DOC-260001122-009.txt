@@ -1,0 +1,19 @@
+Damage Calculation No. KS260001122
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Apple iMac 27-inch (Late 2020) (Electronic devices): Replacement item value  --> €1,940.21
+  * Samsung RF28R7351SR French Door Refrigerator (Electronic devices): Repair: materials €929.56, labor €199.38, disposal €138.02  --> €1,266.96
+  * Sony STR-DH790 AV Receiver (Electronic devices): Replacement item value  --> €1,986.09
+  * Netgear Nighthawk RAXE300 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €536.00
+  * Miele Complete C3 Cat&Dog Vacuum (Electronic devices): Replacement item value  --> €708.30
+  * Microsoft Xbox Series X damaged (Electronic devices): Repair: materials €533.95, labor €135.43, disposal €40.08  --> €709.46
+
+Assessed total: €8,611.82
+VAT 20%: €1,722.36
+Total assessed: €10,334.18

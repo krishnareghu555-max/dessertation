@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001249
+Assessor: SYN-Inspector-52898
+Address: 950 SYN-Street-52898, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 97 052897
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Clay pantile roofing units (House): Repair: materials €2,449.26, labor €3,814.64, disposal €616.10  --> €6,880.00
+  * Bituminous underlayment membrane (House): Repair: materials €2,519.24, labor €3,679.19, disposal €1,301.57  --> €7,500.00
+  * Aluminum ridge cap (House): Repair: materials €1,748.58, labor €3,757.29, disposal €1,534.13  --> €7,040.00
+  * UPVC guttering system (House): Repair: materials €2,264.29, labor €3,679.00, disposal €1,256.71  --> €7,200.00
+  * Painted timber fascia boards (House): Repair: materials €1,289.52, labor €2,339.63, disposal €589.64  --> €4,218.79
+
+Assessed total: €32,838.79
+VAT 20%: €6,567.76
+Total assessed: €39,406.55

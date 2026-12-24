@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001905
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * South-facing living room double-glazed window unit (House): Replacement item value  --> €1,820.00
+  * East-facing kitchen secondary window pane (House): Repair: materials €381.24, labor €1,045.12, disposal €473.64  --> €1,900.00
+  * Rear patio sliding door fixed outer glass panel (House): Repair: materials €377.75, labor €742.90, disposal €259.35  --> €1,380.00
+  * Front entrance security door laminated glass insert (House): Repair: materials €466.75, labor €814.98, disposal €113.27  --> €1,395.00
+  * Dining room bay window central vertical pane (House): Repair: materials €740.95, labor €933.37, disposal €225.68  --> €1,900.00
+
+Assessed total: €8,395.00
+VAT 20%: €1,679.00
+Total assessed: €10,074.00

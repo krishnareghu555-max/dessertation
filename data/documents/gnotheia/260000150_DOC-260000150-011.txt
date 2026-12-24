@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000150
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Shattered polycarbonate entrance canopy sheeting (House): Replacement item value  --> €6,880.00
+  * Bent aluminum canopy mounting brackets (House): Repair: materials €1,963.14, labor €4,030.70, disposal €1,506.16  --> €7,500.00
+  * Dislodged clay roof tiles (House): Repair: materials €3,794.05, labor €9,694.30, disposal €4,218.96  --> €17,707.31
+  * Cracked exterior render patch (House): Repair: materials €2,058.23, labor €4,269.75, disposal €552.02  --> €6,880.00
+  * Warped solid wood front door frame (House): Repair: materials €439.03, labor €788.39, disposal €172.58  --> €1,400.00
+
+Assessed total: €40,367.31
+VAT 20%: €8,073.46
+Total assessed: €48,440.77

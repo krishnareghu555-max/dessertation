@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI/2026/0722/SYN-09-EXT
+DATE OF REPORT: 2026-07-22
+REPORTING STATION: SYN-CITY09-MET (Primary Surface Observatory)
+SUBJECT LOCATION: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute classifies the weather event occurring on the afternoon of 22 July 2026 as a Level 4 (Extreme) Convective Storm System. Atmospheric instability parameters, including a Convective Available Potential Energy (CAPE) index of 2850 J/kg and a lifted index of -12, indicated a high probability of severe localized precipitation and rapid hydrological response.
+2. METEOROLOGICAL OBSERVATIONS
+Between 13:45 and 16:30 local time, Station SYN-CITY09-MET recorded the following parameters:
+- Precipitation Intensity: Peak rate of 86.2 mm/hour recorded at 14:52.
+- Cumulative Rainfall: 345 mm over the active storm duration.
+- Wind Conditions: Sustained speeds of 44 km/h with maximum gusts reaching 82 km/h.
+- Atmospheric Pressure: Rapid barometric drop from 1014 hPa to 996 hPa within 40 minutes of onset.
+Doppler radar analysis confirms a stationary mesoscale convective cell directly overlying the subject coordinates. Reflectivity values exceeded 65 dBZ, confirming the extreme density of hydrometeors and prolonged exposure to torrential rainfall rates.
+3. HYDROLOGICAL IMPACT ASSESSMENT
+Soil moisture monitoring networks indicate that local soil permeability thresholds were exceeded within 35 minutes of storm onset. Saturation levels at a depth of 50 cm reached 98%, leading to immediate cessation of infiltration and generation of high-volume surface runoff. The rapid accumulation of saturated soil mass behind the subject property’s rear elevation created extreme hydrostatic loading conditions. The reduction in soil shear strength due to saturation, combined with the weight of the retained earth, generated lateral forces that exceeded the structural integrity limits of the retaining barrier. Hydrological modeling confirms that the pressure differential across the barrier was sufficient to cause catastrophic structural yielding and subsequent soil slumping into the adjacent built environment.
+4. CONCLUSION
+The recorded meteorological and hydrological data provide definitive evidence that the structural compromise observed at the subject location was directly precipitated by extreme convective rainfall, rapid soil saturation, and subsequent hydrostatic pressure overload. The event parameters significantly exceed standard historical baselines for the region.
+AUTHORIZED BY:
+Dr. M. Kováč
+Senior Hydrologist, Regional Division SYN-09
+National Hydrometeorological Institute (NHMI)

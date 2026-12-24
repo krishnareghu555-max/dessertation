@@ -1,0 +1,13 @@
+Invoice No. F260000997
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Electrical installation (House): Material €2,646.34, Labor €4,675.02, Disposal €678.64  ... €8,000.00
+
+Subtotal: €8,000.00
+VAT 20%: €1,600.00
+Total: €9,600.00

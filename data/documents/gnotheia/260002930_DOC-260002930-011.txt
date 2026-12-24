@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002930
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Painted gypsum plasterboard wall partition (Flat): Repair: materials €1,765.92, labor €2,908.56, disposal €825.52  --> €5,500.00
+  * Timber tongue-and-groove floorboards (Flat): Repair: materials €1,217.37, labor €2,321.45, disposal €961.18  --> €4,500.00
+  * Interior painted brickwork surface (Flat): Repair: materials €826.83, labor €1,259.02, disposal €259.01  --> €2,344.86
+  * Wooden door frame and architrave assembly (Flat): Repair: materials €301.79, labor €357.11, disposal €91.10  --> €750.00
+  * skirting board trim (Flat): Repair: materials €43.74, labor €112.64, disposal €23.62  --> €180.00
+
+Assessed total: €13,274.86
+VAT 20%: €2,654.97
+Total assessed: €15,929.83

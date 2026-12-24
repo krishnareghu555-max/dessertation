@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000414
+Assessor: SYN-Inspector-57311
+Address: 368 SYN-Street-57311, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country
+Phone: SYN-Phone+884 10 057310
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Solid Oak Rectangular Dining Table (Household contents): Repair: materials €1,014.17, labor €223.54, disposal €46.11  --> €1,283.82
+  * Three-Seater Fabric Sofa (Household contents): Repair: materials €2,117.74, labor €370.46, disposal €287.13  --> €2,775.33
+  * Solid Pine Double Wardrobe (Household contents): Repair: materials €1,276.53, labor €331.77, disposal €289.86  --> €1,898.16
+  * Sony Bravia XR-65X90K 65-inch LED Smart Television (Electronic devices): Replacement item value  --> €790.44
+  * Dell XPS 13 Plus Laptop Computer (Electronic devices): Repair: materials €1,663.57, labor €148.18, disposal €158.11  --> €1,969.86
+
+Assessed total: €8,717.61
+VAT 20%: €1,743.52
+Total assessed: €10,461.13

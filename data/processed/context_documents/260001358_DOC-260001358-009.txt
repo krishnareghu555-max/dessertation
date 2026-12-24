@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-City-01 Regional Meteorological Center
+Official Meteorological & Hydrological Assessment
+REPORT ID: NHMI-MET-2026-07-13-001
+DATE OF ISSUE: 2026-07-13
+EVENT DATE: 2026-07-13
+SITE OF INTEREST: 61 SYN-Street-61, SYN-City-01, KRP-23 01, SYN-Country
+MONITORING STATION DATA:
+Primary Reference Station: NHMI-SYN-01
+Station Location: 2.4 km Northwest of Site of Interest
+Observation Window: 12:00 to 18:00 Local Time
+METEOROLOGICAL MEASUREMENTS:
+- Total Accumulated Precipitation: 84.5 mm
+- Peak Hourly Rainfall Intensity: 42.3 mm/hr (Recorded at 14:15)
+- Sustained Wind Speed: 35 km/h (Northwest)
+- Peak Wind Gusts: 78 km/h
+- Atmospheric Pressure: 998 hPa (Rapid Fall)
+HYDROLOGICAL ASSESSMENT:
+On the afternoon of 2026-07-13, the region was affected by a severe convective thunderstorm system characterized by prolonged heavy downpours. Data from Station NHMI-SYN-01 confirms rapid precipitation accumulation, with peak intensities exceeding 40 mm per hour. These meteorological conditions generated substantial surface runoff across the local watershed. Hydrological monitoring indicates that local drainage infrastructure capacity was exceeded by approximately 120%, resulting in uncontrolled surface water flow and localized ponding in low-lying zones adjacent to the site.
+SEVERITY CLASSIFICATION:
+Event Severity: HIGH HYDROLOGICAL LOAD
+Impact Classification: Surface Runoff & Threshold Breach
+Technical Note: The recorded precipitation rates and drainage exceedance levels are consistent with rapid surface water accumulation capable of breaching standard garage thresholds. The primary mechanism identified is external hydrological loading leading to water ingress into ground-level storage areas. The weather data does not indicate structural failure of the building envelope; the conditions are specific to surface water saturation of stored materials and household contents.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that the weather conditions on 2026-07-13 constitute a significant convective rainfall event with associated high-volume surface runoff. The measured precipitation intensity and confirmed drainage exceedance provide the necessary meteorological basis for the ingress of floodwater into the specified location, consistent with the saturation and destruction of stored household items and materials.
+END OF REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-City-01 Regional Office

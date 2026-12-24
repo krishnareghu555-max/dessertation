@@ -1,0 +1,17 @@
+Invoice No. F260000985
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-02
+Due Date: 2026-09-16
+
+Items:
+  - Reinforced concrete load-bearing wall section (House): Material €3,634.07, Labor €5,498.27, Disposal €867.66  ... €10,000.00
+  - Cast iron soil stack pipe segment (House): Replacement item value  ... €400.00
+  - Steel-framed fire-rated access door (House): Material €522.99, Labor €800.11, Disposal €176.90  ... €1,500.00
+  - Plasterboard drywall partition wall (House): Replacement item value  ... €10,000.00
+  - Recessed aluminum bulk ceiling panel assembly (House): Material €598.46, Labor €715.66, Disposal €185.88  ... €1,500.00
+
+Subtotal: €23,400.00
+VAT 20%: €4,680.00
+Total: €28,080.00

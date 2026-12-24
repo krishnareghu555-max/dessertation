@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-28-SEV-05
+Date of Issuance: 2026-08-28
+SUBJECT: Convective Storm Analysis and Lightning Activity Verification
+LOCATION: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+MONITORING STATION: SYN-MET-05A (Primary Surface & Lightning Mapping Array)
+EXECUTIVE SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe localized convective storm event over the SYN-City-05 sector on 2026-08-28. Synoptic analysis indicates a highly unstable atmospheric profile with Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg during the late afternoon hours, creating conditions favorable for intense electrical discharge.
+LIGHTNING AND ELECTRICAL ACTIVITY:
+The NHMI Lightning Location System (LLS) recorded a total of 487 cloud-to-ground (CG) discharges within a 3-kilometer radius of the specified coordinates between 14:15 and 17:30 local time. Peak discharge density occurred at 15:42. Triangulation data confirms a concentrated cluster of high-amplitude negative polarity strikes directly over the reporting location. Estimated peak currents for the primary discharges ranged between 25 kA and 48 kA. These high-current parameters are physically consistent with direct atmospheric discharges possessing sufficient energy density to initiate thermal ignition upon structural impact. Ground-based electric field mill sensors recorded rapid polarity reversals and peak field intensities exceeding 8 kV/m immediately prior to the primary discharge cluster. The lightning mapping array (LMA) detected intra-cloud discharge propagation extending vertically to 12 kilometers, indicating a mature and electrically active updraft. No significant overhead transmission line fault patterns were detected that would indicate indirect electrical coupling as the primary energy mechanism.
+PRECIPITATION AND WIND PARAMETERS:
+Surface precipitation gauges recorded a cumulative rainfall depth of 52.4 mm over a 90-minute duration. Maximum rainfall intensity peaked at 14.2 mm/min at 15:50. Dual-polarization radar detected a high-reflectivity core exceeding 60 dBZ moving directly over the site. Wind measurements at the 10-meter standard height recorded gusts reaching 92 km/h (25.6 m/s), associated with the leading convective gust front. Barometric pressure experienced a rapid drop from 1014 hPa to 1002 hPa within a 45-minute window.
+SEVERITY CLASSIFICATION:
+Based on the Integrated Severe Weather Index (ISWI), the event is classified as Level 3 (Severe Thunderstorm with High-Impact Potential). The combination of high-current CG lightning density, extreme convective instability, and localized wind shear confirms meteorological conditions fully consistent with direct lightning impact phenomena. The recorded parameters align with the physical characteristics required for direct atmospheric discharge interaction with ground-level structures.
+CERTIFICATION:
+This report contains verified technical data from official NHMI monitoring networks. All measurements adhere to World Meteorological Organization (WMO) standards.
+Dr. A. V. Kolarik
+Senior Meteorologist
+National Hydrometeorological Institute

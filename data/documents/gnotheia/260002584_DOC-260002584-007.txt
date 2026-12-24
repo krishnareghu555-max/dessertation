@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT VERIFICATION REPORT
+REPORT REFERENCE: NHMI-2026-08-20-SYN07A
+DATE OF ISSUE: 2026-08-20
+CLASSIFICATION: OFFICIAL GOVERNMENT RECORD
+SUBJECT: Verification of Atmospheric Parameters for Severe Convective Event
+EVENT DATE/TIME: 2026-08-20, 14:00 – 18:00 Local Time
+LOCATION: 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute (NHMI) officially confirms the occurrence of a Severe Localized Thunderstorm characterized by intense convective precipitation and strong gusty winds within the specified geographic coordinates on the date of record. This event is classified under the NHMI Regional Hazard Scale as Category 3 (Severe Convective Activity).
+2. PRIMARY MONITORING STATION DATA
+Reference Station ID: SYN-STN-07-KRP05
+Station Status: Fully Operational
+Data Integrity: Verified via automated telemetry and manual cross-check
+3. MEASURED METEOROLOGICAL PARAMETERS
+- Total Precipitation Accumulation: 48.5 mm recorded within the 4-hour event window.
+- Peak Precipitation Intensity: 32.0 mm/hour observed at 15:45 Local Time.
+- Sustained Wind Speed: 42 km/h (South-West quadrant).
+- Maximum Wind Gust: 88 km/h recorded at 16:10 Local Time.
+- Radar Reflectivity Factor (Z): Peak values of 55 dBZ detected in the immediate vicinity, indicating heavy rain and high liquid water content.
+- Vertical Wind Shear: 40 knots between surface and 6km altitude, supporting organized storm cell structure.
+- Atmospheric Pressure: Rapid barometric fall of 4.2 hPa noted prior to storm onset.
+- Temperature: Sharp drop of 6.5°C concurrent with the precipitation peak.
+4. ATMOSPHERIC CONDITIONS ASSESSMENT
+Synoptic analysis indicates the development of a highly unstable air mass characterized by elevated Convective Available Potential Energy (CAPE) exceeding 2,500 J/kg. This thermodynamic instability facilitated rapid vertical cloud development and subsequent intense downdrafts. The recorded precipitation was stratiform-embedded within a dominant convective core, resulting in prolonged periods of high-intensity rainfall rather than intermittent showers.
+The combination of extreme precipitation rates and high-velocity wind gusts generated significant dynamic pressure and kinetic energy transfer. The measured hydrometeorological parameters confirm that the atmospheric forcing mechanisms on 2026-08-20 produced precipitation volumes and wind forces well beyond normal seasonal variations for the region. These conditions are technically consistent with the physical requirements for severe atmospheric water ingress and wind-driven precipitation impact on exposed and semi-exposed surfaces and contents.
+5. CERTIFICATION
+This report certifies the accuracy of the recorded meteorological data as maintained in the NHMI Central Archive. The measurements reflect the objective atmospheric state at the time of the event and are provided strictly for technical verification of the weather conditions.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Meteorologist-04
+Senior Atmospheric Analyst
+National Hydrometeorological Institute (NHMI)
+SYN-Country

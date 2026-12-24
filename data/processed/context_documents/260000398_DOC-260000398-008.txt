@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI) — OFFICIAL WEATHER EVENT REPORT
+Reference: NHMI-2026-08-24-LTN
+Location: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Date/Time: 2026-08-24, 14:45–17:15 Local Time
+Monitoring Station: SYN-MET-01
+Severity Classification: Severe Convective Storm with High Electrical Activity (Category 3)
+METEOROLOGICAL DATA:
+- Peak Precipitation Rate: 46.8 mm/hour
+- Maximum Wind Gusts: 102 km/h
+- Lightning Activity: 158 cloud-to-ground strikes within a 5-kilometer radius
+- Barometric Pressure: Rapid decline to 992 hPa
+- Atmospheric Potential Gradient: Significantly elevated, indicating high probability of induced electrical transients.
+SUMMARY:
+A severe localized thunderstorm cell developed during the late afternoon. Continuous heavy rainfall and frequent high-energy lightning discharges were recorded. Atmospheric conditions confirm a high risk of external electrical surges entering local infrastructure via conductive pathways.

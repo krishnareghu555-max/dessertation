@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001516
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Reinforced load-bearing basement wall panel (House): Repair: materials €340.82, labor €837.24, disposal €96.94  --> €1,275.00
+  * Timber-framed insulated basement access door (House): Replacement item value  --> €1,425.00
+  * Cast-concrete stair tread assembly (House): Repair: materials €2,344.25, labor €3,925.23, disposal €1,330.52  --> €7,600.00
+  * Steel-framed vinyl-clad basement window unit (House): Replacement item value  --> €1,900.00
+  * Copper domestic water supply riser pipe (House): Replacement item value  --> €435.00
+
+Assessed total: €12,635.00
+VAT 20%: €2,527.00
+Total assessed: €15,162.00

@@ -1,0 +1,17 @@
+Invoice No. F260002189
+Supplier: SYN-Contractor-33315
+Address: 348 SYN-Street-33315, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 14 033314
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Reinforced Concrete Foundation Slab (Outbuilding): Replacement item value  ... €4,000.00
+  - External Timber Load-Bearing Wall Frame (Outbuilding): Material €1,110.40, Labor €2,331.30, Disposal €558.30  ... €4,000.00
+  - Wooden Roof Truss Assembly (Outbuilding): Material €1,153.80, Labor €1,389.29, Disposal €389.23  ... €2,932.32
+  - Fiber Cement Exterior Cladding Boards (Outbuilding): Replacement item value  ... €4,000.00
+  - Interior Wood Chipboard Floor Decking (Outbuilding): Material €576.80, Labor €950.39, Disposal €181.73  ... €1,708.92
+
+Subtotal: €16,641.24
+VAT 20%: €3,328.25
+Total: €19,969.49

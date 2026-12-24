@@ -1,0 +1,17 @@
+Invoice No. F260002079
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Load-bearing red brick rear wall (House): Replacement item value  ... €10,000.00
+  - Fixed copper gas distribution pipe (House): Replacement item value  ... €400.00
+  - Interior gypsum board partition wall (House): Material €3,361.94, Labor €5,717.14, Disposal €920.92  ... €10,000.00
+  - Engineered oak hardwood flooring (House): Material €2,283.53, Labor €4,732.50, Disposal €983.97  ... €8,000.00
+  - Steel-framed uPVC rear exit door (House): Replacement item value  ... €1,500.00
+
+Subtotal: €29,900.00
+VAT 20%: €5,980.00
+Total: €35,880.00

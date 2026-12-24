@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REF: NHMI-2026-08-10-SYN05
+LOCATION OF INTEREST: 75 SYN-Street-75, SYN-City-05, KRP-21 01, SYN-Country
+DATE OF OBSERVATION: 2026-08-10
+REPORTING STATION: SYN-STN-05 (Synthetic City Central Observatory)
+EVENT CLASSIFICATION: Severe Convective Thunderstorm with High-Impact Wind Gusts
+METEOROLOGICAL SUMMARY:
+On August 10, 2026, the region surrounding SYN-City-05 was subjected to a localized severe convective storm system. Atmospheric analysis indicates Convective Available Potential Energy (CAPE) values exceeding 1,500 J/kg, creating a highly unstable environment conducive to rapid vertical development of cumulonimbus clouds. Vertical wind shear between the surface and 6km altitude was measured at 20 knots, supporting the organization of a discrete supercell structure.
+OBSERVED MEASUREMENTS:
+Data collected by Station SYN-STN-05 between 12:00 and 16:00 local time recorded the following parameters:
+1. WIND VELOCITY: - Sustained Wind Speed: 42 km/h (Force 6) - Peak Gust Velocity: 96 km/h (Force 9) - Wind Direction: North-Northwest (335°) - Analysis: The recorded peak gust of 96 km/h exceeds the standard aerodynamic retention threshold for temporary construction fixtures, scaffolding planks, and unsecured steel beams. The wind vector corresponds directly to the trajectory of debris impact observed at the subject location.
+2. PRECIPITATION: - Hourly Intensity Peak: 28 mm/hr - Total Accumulated Rainfall: 45 mm - Analysis: Intense rainfall accompanied the wind event, contributing to surface saturation. However, the primary mechanical force responsible for the displacement of external materials was identified as dynamic wind loading rather than hydrostatic pressure.
+3. ATMOSPHERIC PRESSURE: - Rapid Barometric Drop: 4 hPa within 30 minutes prior to peak intensity.
+EVENT CORRELATION:
+The National Hydrometeorological Institute certifies that the atmospheric conditions on August 10, 2026, constituted a severe weather event. The combination of high-velocity wind gusts (96 km/h) and intense convective activity is meteorologically consistent with the dislodgement of lightweight construction materials from adjacent structures.
+The recorded wind parameters provide the physical mechanism for the displacement of external objects, which subsequently impacted the property at 75 SYN-Street-75. The data confirms that the weather conditions were sufficient to cause the described damage to household contents via the entry of dislodged materials.
+AUTHORIZED BY:
+Dr. A. SYN-Name
+Senior Meteorologist
+National Hydrometeorological Institute
+SYN-City-05, SYN-Country

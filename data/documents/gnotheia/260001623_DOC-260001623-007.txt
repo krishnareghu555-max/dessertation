@@ -1,0 +1,18 @@
+Invoice No. F260001623
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Mid-century three-seater linen-upholstered sofa (Household contents): Material €2,180.93, Labor €848.33, Disposal €543.15  ... €3,572.41
+  - Solid oak dining table with six matching chairs (Household contents): Material €545.56, Labor €256.20, Disposal €107.70  ... €909.46
+  - Large hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Tall wooden wardrobe containing seasonal outerwear (Household contents): Material €1,458.10, Labor €508.11, Disposal €351.01  ... €2,317.22
+  - Complete set of ceramic dinner service and storage crockery (Household contents): Material €386.39, Labor €75.21, Disposal €113.00  ... €574.60
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €667.75, Labor €771.63, Disposal €210.41  ... €1,649.79
+
+Subtotal: €9,373.48
+VAT 20%: €1,874.70
+Total: €11,248.18

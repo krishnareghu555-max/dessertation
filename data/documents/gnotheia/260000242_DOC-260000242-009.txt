@@ -1,0 +1,17 @@
+Invoice No. F260000242
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-07-21
+Due Date: 2026-08-04
+
+Items:
+  - Large hand-woven blue wool area rug (Household contents): Material €241.74, Labor €74.78, Disposal €33.48  ... €350.00
+  - Solid oak dining side chair (Household contents): Material €564.67, Labor €139.04, Disposal €42.00  ... €745.71
+  - Heavyweight cotton quilted bedspread (Household contents): Replacement item value  ... €582.31
+  - Ceramic decorative wall plaque (Household contents): Material €484.73, Labor €183.22, Disposal €132.05  ... €800.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €130.82, Labor €411.38, Disposal €173.28  ... €715.48
+
+Subtotal: €3,193.50
+VAT 20%: €638.70
+Total: €3,832.20

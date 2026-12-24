@@ -1,0 +1,16 @@
+Invoice No. F260002031
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-10-03
+Due Date: 2026-10-17
+
+Items:
+  - Living area upholstered seating group (Household contents): Material €1,089.98, Labor €441.32, Disposal €280.72  ... €1,812.02
+  - Hallway floor textile runner (Household contents): Replacement item value  ... €1,802.10
+  - Wall finishes in the entry area (Household contents): Material €801.60, Labor €232.49, Disposal €176.57  ... €1,210.66
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €377.29, Labor €876.73, Disposal €245.98  ... €1,500.00
+
+Subtotal: €6,324.78
+VAT 20%: €1,264.96
+Total: €7,589.74

@@ -1,0 +1,17 @@
+Invoice No. F260002416
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Reinforced concrete foundation apron strip (House): Material €2,315.14, Labor €4,290.50, Disposal €1,394.36  ... €8,000.00
+  - Granite entrance stairway assembly (House): Replacement item value  ... €8,000.00
+  - Exterior masonry veneer lower course bricks (House): Material €2,379.86, Labor €4,580.33, Disposal €1,039.81  ... €8,000.00
+  - Basement perimeter waterproofing membrane (House): Replacement item value  ... €8,000.00
+  - Structural grade-beam concrete cap (House): Material €2,108.03, Labor €4,012.02, Disposal €1,879.95  ... €8,000.00
+
+Subtotal: €40,000.00
+VAT 20%: €8,000.00
+Total: €48,000.00

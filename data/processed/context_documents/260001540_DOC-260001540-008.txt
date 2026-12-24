@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-14 SYN-Family-40
+- Claim ID: 260001540
+- Date of loss: 2026-07-31
+- Date reported: 2026-08-02
+- Risk: Direct lightning strike
+- Cause of loss: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Loss summary: Damage to House
+- Damage description: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Contact address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+- Contact phone: SYN-Phone+884 43 000043
+- Contact IBAN: VLT00 0000 0000 0000 0000 44
+Damaged items
+- Primary roof truss assembly (spruce wood) (House / Direct lightning strike): REPAIR  Estimated cost: €12500
+- Gypsum plasterboard ceiling lining (House / Direct lightning strike): REPAIR  Estimated cost: €12000
+- Internal load-bearing masonry partition (House / Direct lightning strike): REPAIR  Estimated cost: €3900
+- Solid oak interior door casing (House / Direct lightning strike): REPLACEMENT  Estimated cost: €1600
+- Built-in copper waste pipe run (House / Direct lightning strike): REPAIR  Estimated cost: €400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Secured the property against further damage
+Claimant narrative
+On the afternoon of July 31, 2026, a severe summer thunderstorm struck my home at 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country. A direct lightning strike ignited a fire in the roof structure that spread to the upper floor. The resulting blaze heavily charred the primary roof trusses and left the gypsum plasterboard ceilings and internal masonry partitions significantly smoke-damaged. The solid oak door casing on the landing was also destroyed. I immediately disconnected the affected equipment from power and secured the property against further damage.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by me.
+- The insured location is used primarily for its intended RESIDENTIAL purpose.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- I ALLOW INSPECTION and have preserved damaged items / provided photo documentation.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001773
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Furnishings and textiles (Household contents): Repair: materials €1,434.02, labor €357.57, disposal €294.51  --> €2,086.10
+  * Samsung QN90B 55-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €1,590.29
+  * Apple MacBook Pro 16-inch M2 Max (Space Gray) (Electronic devices): Replacement item value  --> €2,027.80
+  * Sony PlayStation 5 Digital Edition Console (Electronic devices): Replacement item value  --> €629.29
+  * LG Gram 16Z90Q Lightweight Laptop (Electronic devices): Repair: materials €1,712.39, labor €189.12, disposal €259.65  --> €2,161.16
+
+Assessed total: €8,494.64
+VAT 20%: €1,698.93
+Total assessed: €10,193.57

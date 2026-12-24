@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-SYN02-20260816-MET-01
+DATE OF ISSUE: 2026-08-16
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND HAIL EVENT ANALYSIS
+LOCATION: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+EXECUTIVE SUMMARY
+On 16 August 2026, the National Hydrometeorological Institute (NHMI) confirmed the occurrence of a severe localized convective storm system affecting the administrative district of SYN-City-02. The event was characterized by rapid intensification of atmospheric instability, resulting in extreme precipitation rates, high-velocity wind gusts, and significant hailfall. This report details the meteorological and hydrological parameters recorded at the time of the incident.
+METEOROLOGICAL MEASUREMENTS
+Data was collected via the NHMI automated monitoring network, specifically station ID: STN-SYN02-PRIMARY, located within a 500-meter radius of the subject property coordinates.
+1. Precipitation Intensity:
+Between 14:15 and 14:45 local time, rainfall intensity peaked at 48.5 millimeters per hour. Total accumulation for the event hour exceeded 42 millimeters. This rate significantly exceeded the standard infiltration capacity of the local soil profile, leading to immediate surface runoff and potential saturation of exterior drainage systems.
+2. Hailfall Parameters:
+The storm produced a dense concentration of hailstones. Radar reflectivity and ground-level sensor data indicate a modal hailstone diameter of 32 millimeters, with maximum observed stones reaching 38 millimeters. The kinetic energy associated with hailstones of this magnitude is sufficient to cause structural fracture to exterior metal and polymer casings typically found on residential infrastructure.
+3. Wind Velocity:
+Sustained wind speeds reached 65 km/h, with peak gusts recorded at 112 km/h from the west-southwest. These gusts contributed to the turbulent trajectory of precipitation and debris, increasing the impact velocity of falling hail.
+4. Atmospheric Conditions:
+Convective Available Potential Energy (CAPE) values prior to the event exceeded 2,800 J/kg, indicating a highly unstable atmosphere conducive to severe storm development. Surface temperature was recorded at 33.5°C with a dew point of 22.0°C.
+SEVERITY CLASSIFICATION
+Based on the National Meteorological Hazard Scale, this event is classified as Level 4: Severe Convective Storm.
+IMPACT ANALYSIS
+The combination of high-impact hail and intense rainfall created a high-risk environment for exterior structures. The recorded hail size is consistent with the mechanism required to fracture external equipment casings, potentially compromising their watertight integrity. The subsequent heavy rainfall would have penetrated any compromised exterior barriers, resulting in significant water intrusion into interior spaces.
+CONCLUSION
+The National Hydrometeorological Institute confirms that on 16 August 2026, severe weather conditions capable of causing structural damage and water intrusion occurred at the specified location. The meteorological data supports the plausibility of damage to exterior units and subsequent interior water damage due to the specific characteristics of the hail and rainfall event.
+END OF REPORT

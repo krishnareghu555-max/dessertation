@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002065
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-09-16
+
+Damage assessment:
+  * Fixed tempered glass splashback panel (House): Replacement item value  --> €1,400.00
+  * Stainless steel splashback retaining brackets (House): Repair: materials €2,247.87, labor €4,210.81, disposal €1,061.32  --> €7,520.00
+  * Painted drywall backing section (House): Repair: materials €2,107.36, labor €4,382.84, disposal €1,429.80  --> €7,920.00
+  * Timber floor skirting board (House): Repair: materials €1,351.36, labor €2,914.91, disposal €1,498.88  --> €5,765.15
+  * Silicone adhesive sealing strip (House): Repair: materials €2,400.95, labor €3,113.02, disposal €1,686.03  --> €7,200.00
+
+Assessed total: €29,805.15
+VAT 20%: €5,961.03
+Total assessed: €35,766.18

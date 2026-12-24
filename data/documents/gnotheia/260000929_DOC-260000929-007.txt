@@ -1,0 +1,17 @@
+Invoice No. F260000929
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Utility room ceramic tile floor surface (House): Material €3,402.56, Labor €6,146.07, Disposal €2,451.37  ... €12,000.00
+  - Lower drywall paneling on north interior wall (House): Material €2,027.28, Labor €6,308.10, Disposal €1,664.62  ... €10,000.00
+  - PVC floor drain assembly and trap seal (House): Replacement item value  ... €12,000.00
+  - Adjacent corridor vinyl sheet flooring (House): Material €2,846.46, Labor €3,588.33, Disposal €1,565.21  ... €8,000.00
+  - Painted wooden baseboard trim around utility perimeter (House): Material €2,030.26, Labor €4,118.86, Disposal €1,850.88  ... €8,000.00
+
+Subtotal: €50,000.00
+VAT 20%: €10,000.00
+Total: €60,000.00

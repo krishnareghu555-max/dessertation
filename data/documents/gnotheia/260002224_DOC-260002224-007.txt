@@ -1,0 +1,17 @@
+Invoice No. F260002224
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Rear reinforced concrete foundation wall (House): Material €3,439.61, Labor €5,793.60, Disposal €766.79  ... €10,000.00
+  - Eastern exterior masonry load-bearing wall (House): Material €3,280.73, Labor €6,205.16, Disposal €514.11  ... €10,000.00
+  - Basement concrete floor slab (House): Material €1,342.13, Labor €2,487.17, Disposal €453.31  ... €4,282.61
+  - Exterior timber-framed sliding patio door frame (House): Material €362.52, Labor €1,050.59, Disposal €86.89  ... €1,500.00
+  - Rear roof fascia board (House): Material €3,154.20, Labor €4,233.39, Disposal €1,755.91  ... €9,143.50
+
+Subtotal: €34,926.11
+VAT 20%: €6,985.22
+Total: €41,911.33

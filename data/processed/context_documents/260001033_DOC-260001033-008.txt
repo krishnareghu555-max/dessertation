@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001033
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-08-28
+
+Damage assessment:
+  * Solid oak rectangular dining table (Household contents): Repair: materials €1,126.02, labor €203.35, disposal €162.97  --> €1,492.34
+  * Full-size New Zealand wool area rug (Household contents): Repair: materials €282.59, labor €43.42, disposal €34.49  --> €360.50
+  * Leather-upholstered club armchair (Household contents): Repair: materials €532.47, labor €122.20, disposal €183.06  --> €837.73
+  * Ceramic artisanal floor vase (Household contents): Replacement item value  --> €9,720.74
+  * Cotton-linen blend duvet cover set (Household contents): Repair: materials €282.75, labor €110.84, disposal €52.00  --> €445.59
+
+Assessed total: €12,856.90
+VAT 20%: €2,571.38
+Total assessed: €15,428.28

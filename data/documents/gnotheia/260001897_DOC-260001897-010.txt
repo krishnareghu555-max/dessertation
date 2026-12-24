@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001897
+Assessor: SYN-Inspector-9750
+Address: 759 SYN-Street-9750, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 100 SYN-Street-100, SYN-City-10, KRP-96 01, SYN-Country
+Phone: SYN-Phone+884 49 009749
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Front Entrance Reinforced Safety Glass Panel (House): Replacement item value  --> €1,305.00
+  * Side Garden Access Tempered Glass Sheet (House): Replacement item value  --> €7,360.00
+  * Rear Hallway Fixed Window Pane (House): Repair: materials €454.45, labor €1,012.44, disposal €373.11  --> €1,840.00
+  * Storm Door l Impact Frame (House): Repair: materials €450.21, labor €736.72, disposal €133.07  --> €1,320.00
+  * Exterior Door Threshold Seal Gasket (House): Repair: materials €529.68, labor €755.91, disposal €114.41  --> €1,400.00
+
+Assessed total: €13,225.00
+VAT 20%: €2,645.00
+Total assessed: €15,870.00

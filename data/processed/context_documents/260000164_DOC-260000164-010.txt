@@ -1,0 +1,19 @@
+Damage Calculation No. KS260000164
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Solid wood dining table (Household contents): Repair: materials €1,963.07, labor €528.09, disposal €18.28  --> €2,509.44
+  * Cotton percale duvet cover set (Household contents): Replacement item value  --> €746.28
+  * Upholstered wingback armchair (Household contents): Repair: materials €1,342.36, labor €252.52, disposal €183.52  --> €1,778.40
+  * Hand-woven jute area rug (Household contents): Replacement item value  --> €308.00
+  * Painted pine wardrobe (Household contents): Repair: materials €1,065.44, labor €382.84, disposal €216.51  --> €1,664.79
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €318.65, labor €445.79, disposal €205.78  --> €970.22
+  * Cleaning and drying property expenses (Cleaning and drying property expenses): Service: materials €217.96, labor €385.40, disposal €110.72  --> €714.08
+
+Assessed total: €8,691.21
+VAT 20%: €1,738.24
+Total assessed: €10,429.45

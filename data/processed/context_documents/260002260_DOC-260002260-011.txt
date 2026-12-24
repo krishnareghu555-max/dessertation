@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002260
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Terracotta clay hip-and-ridge roof tiles (House): Replacement item value  --> €19,500.00
+  * Red-brick chimney stack with clay flue liner (House): Repair: materials €2,352.19, labor €3,727.97, disposal €1,419.84  --> €7,500.00
+  * Lead-covered roof valley flashing (House): Replacement item value  --> €18,600.00
+  * Main fixed electrical distribution board and terminal busbars (House): Replacement item value  --> €1,400.00
+  * Softwood load-bearing roof purlin (House): Repair: materials €3,786.96, labor €10,391.09, disposal €5,321.95  --> €19,500.00
+
+Assessed total: €66,500.00
+VAT 20%: €13,300.00
+Total assessed: €79,800.00

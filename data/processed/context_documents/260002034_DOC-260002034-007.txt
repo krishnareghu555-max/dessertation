@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-8 SYN-Family-34
+- Policy ID: PZ-PBI-000000035
+- Claim ID: 260002034
+- Date of loss: 2026-08-12
+- Date reported: 2026-08-13
+- Risk: Waterleakage
+- Cause of loss: Mechanical water filter burst under water pressure causing pressurized spray that saturated the lower floor
+- Loss summary: Damage to House
+- Damage description: Mechanical water filter burst under water pressure causing pressurized spray that saturated the lower floor
+- Contact address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+- Contact phone: SYN-Phone+884 37 000037
+- Contact IBAN: VLT00 0000 0000 0000 0000 38
+Damaged items
+- Solid oak parquet flooring (House / Waterleakage): REPAIR  Estimated cost: €7000
+- Gypsum plasterboard ceiling panel (House / Waterleakage): REPLACEMENT  Estimated cost: €1300
+- Internal partition wall plaster finish (House / Waterleakage): REPAIR  Estimated cost: €11500
+- Varnished wooden skirting boards (House / Waterleakage): REPAIR  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Started drying out the affected area
+Claimant narrative
+On Wednesday, August 12, 2026, during a hot, sunny summer afternoon, the mechanical water filter in my plumbing burst under pressure, releasing a pressurized spray that saturated the lower floor while we occupied the home. A certified emergency plumber attended immediately. The structural damage includes heavily warped solid oak parquet flooring in the central hallway, a destroyed gypsum plasterboard ceiling in the adjacent utility room, softened internal partition wall plaster along the main corridor, and swollen varnished wooden skirting boards in the hallway. I started drying the area right away. I confirm the building is owned by me, used for residential purposes, with no material increase in risk or long-term vacancy, and I allow inspection of the preserved damaged items.

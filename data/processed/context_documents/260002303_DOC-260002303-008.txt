@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002303
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Charcoal grey fabric 3-seater sofa (Household contents): Replacement item value  --> €3,845.64
+  * Solid oak rectangular dining table (Household contents): Repair: materials €2,088.39, labor €812.69, disposal €201.23  --> €3,102.31
+  * Navy blue velvet armchair (Household contents): Repair: materials €1,024.35, labor €210.20, disposal €326.42  --> €1,560.97
+  * White ceramic tripod floor lamp (Household contents): Replacement item value  --> €656.73
+  * Cotton sateen bedspread set (Household contents): Repair: materials €306.48, labor €76.91, disposal €77.59  --> €460.98
+
+Assessed total: €9,626.63
+VAT 20%: €1,925.33
+Total assessed: €11,551.96

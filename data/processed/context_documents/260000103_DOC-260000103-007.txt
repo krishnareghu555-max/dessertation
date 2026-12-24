@@ -1,0 +1,19 @@
+Invoice No. F260000103
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-17
+Due Date: 2026-10-01
+
+Items:
+  - Sony Bravia KD-65X90K 65-inch 4K Smart LED TV (Electronic devices): Replacement item value  ... €969.08
+  - Apple MacBook Pro 14-inch M3 Pro Laptop (Electronic devices): Material €2,130.04, Labor €195.56, Disposal €122.87  ... €2,448.47
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+  - Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Replacement item value  ... €586.02
+  - PlayStation 5 Slim CUH-2000 Series Console (Electronic devices): Replacement item value  ... €691.24
+  - Nespresso Vertuo Next Coffee Machine charging module (Electronic devices): Material €571.15, Labor €157.64, Disposal €64.59  ... €793.38
+  - Canon EOS R50 Mirrorless Camera control electronics (Electronic devices): Replacement item value  ... €2,268.64
+
+Subtotal: €9,296.18
+VAT 20%: €1,859.24
+Total: €11,155.42

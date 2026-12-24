@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000822
+Assessor: SYN-Inspector-14591
+Address: 605 SYN-Street-14591, SYN-City-01, KRP-33 01, SYN-Country
+Property Address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 90 014590
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Solid oak potting bench (Household contents): Replacement item value  --> €1,949.69
+  * Large woven jute rug (Household contents): Repair: materials €273.00, labor €81.93, disposal €5.57  --> €360.50
+  * Cast iron skillet set (Household contents): Repair: materials €753.72, labor €105.56, disposal €179.27  --> €1,038.55
+  * Leather tool chest (Household contents): Repair: materials €1,367.80, labor €484.21, disposal €176.45  --> €2,028.46
+  * Aluminum extension ladder (Household contents): Replacement item value  --> €429.72
+
+Assessed total: €5,806.92
+VAT 20%: €1,161.38
+Total assessed: €6,968.30

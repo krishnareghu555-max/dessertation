@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-WX-2026-07-14-022
+Date of Issue: 2026-07-14
+Issuing Authority: Department of Severe Weather Analysis, NHMI
+SUBJECT: Intense Convective Precipitation and Flash Flood Event
+REPORTING PERIOD: 14 July 2026, 15:00 – 18:00 Local Time
+AFFECTED SITE: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+EXECUTIVE SUMMARY:
+This report documents the hydrometeorological conditions responsible for the severe weather event affecting the subject site. Analysis of synoptic, radar, and ground-based sensor data confirms the occurrence of an extreme localized thunderstorm complex producing rainfall intensities that exceeded regional design thresholds for urban drainage infrastructure.
+METEOROLOGICAL OBSERVATIONS:
+Data sourced from automated synoptic station SYN-STN-02-14A and the national Doppler radar network RDN-SYN-02 indicate a rapidly intensifying mesoscale convective system. Between 15:45 and 16:30, the subject zone experienced peak convective activity.
+- One-hour accumulated precipitation: 98.2 mm
+- Maximum rainfall intensity: 124 mm/hour (recorded at 16:14)
+- Peak wind gusts: 92 km/h (North-Northwest quadrant)
+- Lightning activity: 210 cloud-to-ground and intra-cloud discharges within a 5 km radius
+- Rapid barometric depression: 5.8 hPa drop in 25 minutes, indicative of strong updraft dynamics.
+Dual-polarization radar data confirmed large hail cores (>20 mm diameter) co-located with the heaviest rainfall bands. Antecedent soil moisture index was elevated at 78% field capacity prior to the event, significantly reducing infiltration potential.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The extreme precipitation rate resulted in immediate soil saturation and a runoff coefficient exceeding 0.85 for the immediate urbanized catchment. Surface water accumulation outpaced the discharge capacity of municipal drainage conduits, generating uncontrolled overland flow. Hydrological modeling of the terrain elevation data indicates that the subject property, situated in a localized topographic depression, experienced rapid inundation. Estimated maximum flood depth at the property boundary reached 0.9 meters, with hydrodynamic pressures sufficient to compromise standard residential barriers. The event duration of significant inundation is estimated at 45 minutes before recession began.
+SEVERITY CLASSIFICATION:
+Based on NHMI Standard Operating Procedure 4.2, this event is classified as a SEVERE FLASH FLOOD (Level 3). The primary loss mechanism is identified as direct surface water intrusion resulting from atmospheric precipitation overload. The event parameters are consistent with high-impact convective storms known to generate substantial structural and interior damage to low-lying residential assets. The meteorological record confirms that the conditions necessary for flash flooding were fully established and sustained at the reported coordinates.
+CERTIFICATION:
+This document represents the official technical assessment of meteorological and hydrological conditions by the National Hydrometeorological Institute. All data has been validated against primary sensor logs and is restricted to authorized technical review.
+[END OF REPORT]

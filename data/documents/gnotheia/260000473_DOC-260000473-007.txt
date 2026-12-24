@@ -1,0 +1,17 @@
+Invoice No. F260000473
+Supplier: SYN-Contractor-21726
+Address: 747 SYN-Street-21726, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 25 021725
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Heavy wool area rug (Household contents): Material €266.92, Labor €62.32, Disposal €20.76  ... €350.00
+  - Linen drapery panels (Household contents): Replacement item value  ... €1,915.44
+  - Solid oak dining chair (Household contents): Material €565.71, Labor €120.71, Disposal €44.32  ... €730.74
+  - Cotton throw blankets (Household contents): Material €228.42, Labor €79.91, Disposal €41.67  ... €350.00
+  - Ceramic decorative vase set (Household contents): Replacement item value  ... €7,761.38
+
+Subtotal: €11,107.56
+VAT 20%: €2,221.51
+Total: €13,329.07

@@ -1,0 +1,39 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-10
+- Policy ID: PZ-PBI-000000011
+- Claim ID: 260002610
+- Date of loss: 2026-07-19
+- Date reported: 2026-07-26
+- Risk: Groundwater
+- Cause of loss: Seasonal groundwater rise caused recurring damp issues
+- Loss summary: Damage to House
+- Damage description: Seasonal groundwater rise caused recurring damp issues
+- Contact address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+- Contact phone: SYN-Phone+884 13 000013
+- Contact IBAN: VLT00 0000 0000 0000 0000 14
+Damaged items
+- Rendered concrete basement perimeter wall (House / Groundwater): REPAIR  Estimated cost: €8500
+- Structural timber ground floor joists (House / Groundwater): REPAIR  Estimated cost: €13000
+- Plaster finish on ground-floor hallway walls (House / Groundwater): REPAIR  Estimated cost: €11500
+- Rubberized underlay beneath vinyl flooring (House / Groundwater): REPLACEMENT  Estimated cost: €6500
+- Steel support beam near rear entrance (House / Groundwater): REPAIR  Estimated cost: €10000
+Incident details
+- Property occupied: True
+- Mitigation: Moved stored belongings to a dry place; Started removing the standing water; Aired out the affected rooms
+Claimant narrative
+CLAIMANT INFORMATION AND POLICY DETAILS
+I, SYN-Given-10 SYN-Family-10, am submitting this claim under policy number PZ-PBI-000000011, referenced as claim ID 260002610. My insured residential property is located at 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. For all correspondence regarding this matter, please contact me at SYN-Phone+884 13 000013. Any applicable settlement should be directed to my bank account ending in VLT00 0000 0000 0000 0000 14.
+LOSS EVENT DESCRIPTION
+On the afternoon of Sunday, July 19, 2026, my home suffered significant water ingress. This event occurred during a warm summer period following several days of regional rainfall, which had significantly elevated the local water table. The cause of loss is specifically identified as seasonal groundwater rise caused recurring damp issues. This was not a result of surface flooding, roof leaks, or broken pipes, but rather hydrostatic pressure infiltration from the rising groundwater table acting against the foundation slab and basement walls. A certified structural engineer confirmed this pattern is consistent with seasonal groundwater movement.
+PROPERTY DAMAGE OVERVIEW
+The rising groundwater has resulted in verifiable damage to five specific building components. In the basement, the lower section of the north-facing rendered concrete perimeter wall is heavily water-damaged, exhibiting extensive efflorescence, cracking, and localized spalling. On the ground floor, the structural timber ground floor joists beneath the kitchen area are moderately damaged, showing visible swelling and moisture saturation along the bottom flanges due to capillary action. The plaster finish on the ground-floor hallway walls is heavily damaged, with widespread blistering and partial detachment driven by upward moisture migration. In the utility room, the rubberized underlay beneath the vinyl flooring is completely destroyed, found fully saturated and delaminated from direct seepage through micro-fractures. Additionally, a horizontal steel support beam near the rear entrance in the ground-floor corridor is moderately damaged, displaying advanced surface rust and pitting from prolonged exposure to the elevated humidity.
+MITIGATION ACTIONS
+Upon discovering the water ingress on July 19, 2026, I immediately took steps to limit further deterioration. I moved stored belongings to a dry place, started removing the standing water, and thoroughly aired out the affected rooms to reduce moisture levels.
+DECLARATIONS
+By submitting this claim, I confirm the following:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

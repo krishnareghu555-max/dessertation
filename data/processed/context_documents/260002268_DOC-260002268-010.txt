@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002268
+Assessor: SYN-Inspector-99606
+Address: 705 SYN-Street-99606, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 05 099605
+Calculation Date: 2026-09-23
+
+Damage assessment:
+  * Large grey wool area rug (Household contents): Replacement item value  --> €339.50
+  * Three-seater brown fabric sofa (Household contents): Repair: materials €1,032.45, labor €254.13, disposal €206.94  --> €1,493.52
+  * Solid oak wooden side table (Household contents): Repair: materials €1,269.09, labor €270.77, disposal €287.52  --> €1,827.38
+  * Decorative blue ceramic vase (Household contents): Replacement item value  --> €9,013.46
+  * Set of cotton velvet throw pillows (Household contents): Repair: materials €115.85, labor €28.69, disposal €5.46  --> €150.00
+
+Assessed total: €12,823.86
+VAT 20%: €2,564.77
+Total assessed: €15,388.63

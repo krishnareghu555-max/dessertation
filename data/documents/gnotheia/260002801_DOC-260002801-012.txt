@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002801
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * rendered brickwork façade panel (House): Repair: materials €388.55, labor €819.58, disposal €191.87  --> €1,400.00
+  * UPVC window frames and sills (House): Repair: materials €456.18, labor €1,242.13, disposal €201.69  --> €1,900.00
+  * solid timber rear door frame (House): Repair: materials €543.70, labor €693.84, disposal €162.46  --> €1,400.00
+  * limestone foundation plinth (House): Repair: materials €1,910.14, labor €4,826.00, disposal €763.86  --> €7,500.00
+
+Assessed total: €12,200.00
+VAT 20%: €2,440.00
+Total assessed: €14,640.00

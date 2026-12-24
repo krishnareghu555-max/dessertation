@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-16 SYN-Family-16
+- Policy ID: PZ-PBI-500000017
+- Claim ID: 260002416
+- Date of loss: 2026-07-20
+- Date reported: 2026-07-27
+- Risk: Flood
+- Cause of loss: Floodwater damaged the driveway and entrance area
+- Loss summary: Damage to House
+- Damage description: Floodwater damaged the driveway and entrance area
+- Contact address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+- Contact phone: SYN-Phone+884 19 000019
+- Contact IBAN: VLT00 0000 0000 0000 0000 20
+Damaged items
+- Reinforced concrete foundation apron strip (House / Flood): REPAIR  Estimated cost: €8000
+- Granite entrance stairway assembly (House / Flood): REPLACEMENT  Estimated cost: €6000
+- Exterior masonry veneer lower course bricks (House / Flood): REPAIR  Estimated cost: €7000
+- Basement perimeter waterproofing membrane (House / Flood): REPLACEMENT  Estimated cost: €5500
+- Structural grade-beam concrete cap (House / Flood): REPAIR  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Started drying out the affected area
+Claimant narrative
+I, SYN-Given-16 SYN-Family-16 (Policy PZ-PBI-500000017), report flood damage to my home at 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country. On July 20, 2026, a severe summer thunderstorm caused torrential rain that overwhelmed drainage, flooding the driveway and entrance area. The floodwaters undermined the reinforced concrete foundation apron, washed away support for the granite entrance stairs, eroded south wall masonry, stripped the basement waterproofing membrane, and cracked the structural grade beam due to settlement. I immediately began removing standing water and drying the affected areas. I declare that I own the building, it is used primarily for residential purposes, there have been no material increases in risk or changes in use, I took immediate mitigating action, and I allow inspection while preserving damaged items for documentation.

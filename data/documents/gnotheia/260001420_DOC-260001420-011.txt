@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001420
+Assessor: SYN-Inspector-20297
+Address: 317 SYN-Street-20297, SYN-City-07, KRP-75 01, SYN-Country
+Property Address: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+Phone: SYN-Phone+884 96 020296
+Calculation Date: 2026-03-03
+
+Damage assessment:
+  * Western Red Cedar Carport Support Post (House): Replacement item value  --> €7,500.00
+  * Fiberglass Reinforced Vinyl Exterior Wall Siding (House): Repair: materials €2,783.14, labor €5,114.71, disposal €1,502.15  --> €9,400.00
+  * Steel Garage Door er Frame (House): Repair: materials €406.14, labor €833.01, disposal €200.85  --> €1,440.00
+  * Reinforced Concrete Foundation Slab Edge (House): Repair: materials €1,436.13, labor €1,825.44, disposal €582.34  --> €3,843.91
+
+Assessed total: €22,183.91
+VAT 20%: €4,436.78
+Total assessed: €26,620.69

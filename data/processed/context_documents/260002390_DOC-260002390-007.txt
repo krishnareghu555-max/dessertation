@@ -1,0 +1,17 @@
+Invoice No. F260002390
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Household contents (Household contents): Material €1,460.12, Labor €382.75, Disposal €118.22  ... €1,961.09
+  - Samsung QN90B 65-inch Class Neo QLED 4K Smart Television (Model: QA65QN90BATXXH) (Electronic devices): Replacement item value  ... €3,124.23
+  - Apple MacBook Pro 14-inch Laptop (Model: MRX13LL/A, M2 Pro Chip) (Electronic devices): Replacement item value  ... €2,352.85
+  - Sony PlayStation 5 Standard Edition Console (Model: CFI-1215B01) (Electronic devices): Material €527.55, Labor €123.96, Disposal €33.99  ... €685.50
+  - TP-Link Archer AX73 Wi-Fi 6 Wireless Router (Model: V3.0) (Electronic devices): Material €452.59, Labor €92.46, Disposal €42.52  ... €587.57
+
+Subtotal: €8,711.24
+VAT 20%: €1,742.25
+Total: €10,453.49

@@ -1,0 +1,45 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF OPERATIONAL METEOROLOGY AND HYDROLOGY
+OFFICIAL EVENT REPORT: ATMOSPHERIC PRECIPITATION ANALYSIS
+REPORT IDENTIFIER: NHMI-2026-08-23-ATM-SYN09-003
+ISSUANCE DATE: 2026-08-23
+TIME OF ISSUANCE: 18:45 LOCAL TIME
+CLASSIFICATION: TECHNICAL METEOROLOGICAL ASSESSMENT
+SUBJECT:
+Meteorological and Hydrological Conditions Impacting Designated Structure
+LOCATION: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+EVENT DATE/TIME: 2026-08-23, 14:30–17:45 LOCAL TIME
+PRIMARY PHENOMENON: SEVERE CONVECTIVE THUNDERSTORM WITH LOCALIZED FLASH PRECIPITATION
+1. SYNOPSIS OF METEOROLOGICAL CONDITIONS
+On 2026-08-23, a highly unstable synoptic pattern developed across the central region of SYN-Country, characterized by elevated convective available potential energy (CAPE) values exceeding 2,800 J/kg. A cold frontal boundary moved rapidly through the SYN-City-09 sector during the late afternoon hours, triggering intense localized convective activity. The NHMI operational monitoring network detected the formation of a discrete mesoscale convective system (MCS) that produced extreme precipitation rates and strong convective outflow winds. This report documents the quantitative atmospheric data recorded during the event window relevant to the reporting location.
+2. PRIMARY STATION OBSERVATIONS AND DATA INTEGRITY
+Data utilized for this assessment originates from the NHMI-certified primary weather station designated as SYN-WS-09-003, located within a 1.2-kilometer radius of the subject property coordinates. All instrumentation underwent standard calibration protocols prior to the event period.
+Precipitation Measurements:
+- Peak Intensity: 48.6 millimeters per hour recorded at 15:42 local time.
+- Cumulative Total: 72.4 millimeters accumulated over a three-hour window (14:30–17:30).
+- Measurement Method: Dual-sensor tipping-bucket pluviometer with automated overflow detection. Data quality flags indicate no sensor obstruction or malfunction during the peak event period.
+Wind and Pressure Parameters:
+- Maximum Wind Gust: 96.8 kilometers per hour from the southwest, recorded at 15:38 local time.
+- Mean Sustained Wind Speed: 42.5 kilometers per hour during the peak convective phase.
+- Barometric Pressure: Rapid pressure fall of 6.2 hPa observed within a 45-minute interval, consistent with the passage of a severe thunderstorm downdraft.
+3. RADAR AND REMOTE SENSING ANALYSIS
+NHMI C-band dual-polarization Doppler radar networks confirmed the presence of a high-intensity precipitation core directly overlying the reporting coordinates between 15:30 and 16:15 local time. Reflectivity values (Z) exceeded 58 dBZ, indicating heavy rain rates and large hydrometeor sizes. Attenuation correction algorithms were applied to account for signal loss within the core, confirming that the actual precipitation intensity at ground level matched or slightly exceeded the raw station readings. The spatial distribution of the radar echo confirms a highly localized downpour event rather than widespread stratiform rainfall.
+4. HYDROLOGICAL ASSESSMENT AND GROUNDWATER STATUS
+To differentiate the mechanism of water ingress, the NHMI Hydrological Division reviewed concurrent data from regional groundwater monitoring wells (SYN-GW-09-A and SYN-GW-09-B) and surface water gauges.
+- Groundwater Levels: Monitoring piezometers recorded stable water tables with no anomalous rise during the event period. The depth to groundwater remained consistent with long-term seasonal averages, indicating no upward hydraulic pressure or saturation from below.
+- Surface Runoff: High precipitation intensity exceeded the localized infiltration capacity of the urban surface, resulting in rapid surface accumulation.
+- Exclusion of Inundation Risk: No rise in adjacent river levels or subsurface water tables was detected that would satisfy the technical criteria for inundation or flood risk. The water source is definitively identified as direct atmospheric deposition.
+5. SEVERITY CLASSIFICATION AND CAUSAL ATTRIBUTION
+Based on the recorded parameters, the NHMI classifies this event as:
+SEVERITY LEVEL 3: SEVERE CONVECTIVE EVENT
+Criteria Met: Precipitation rate > 30 mm/hr, wind gusts > 80 km/h, localized flash precipitation potential.
+Technical Attribution:
+The quantitative data confirms that the primary driver of water transfer to the affected structure was direct atmospheric precipitation. The extreme precipitation rate and associated wind-driven rain generated sufficient hydrostatic pressure to overcome external barrier thresholds. The mechanism aligns with the technical definition of atmospheric precipitation impact, where the cause of loss was the direct action of rainwater from a convective system. No evidence supports alternative mechanisms such as groundwater rise, internal plumbing failure, or excluded inundation events.
+6. CONCLUSION
+This official NHMI report verifies that on 2026-08-23, the location at 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country was subjected to a severe convective thunderstorm event producing extreme localized rainfall. The recorded meteorological and hydrological data confirm the atmospheric origin of the water ingress and exclude groundwater or inundation-based causes. This technical assessment is issued for the purpose of verifying environmental conditions associated with the reported structural event.
+AUTHORIZED SIGNATURE:
+Dr. E. V. Novák
+Senior Meteorologist, Operational Division
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 123 456789
+Reference: NHMI-Tech-Report-2026-0823

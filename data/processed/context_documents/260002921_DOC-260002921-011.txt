@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002921
+Assessor: SYN-Inspector-52850
+Address: 902 SYN-Street-52850, SYN-City-10, KRP-46 01, SYN-Country
+Property Address: 24 SYN-Street-24, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 49 052849
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Three-seater fabric armchair with solid wood legs (Household contents): Replacement item value  --> €2,122.62
+  * Hand-knotted wool area rug (Household contents): Repair: materials €206.64, labor €72.34, disposal €21.02  --> €300.00
+  * Solid oak rectangular coffee table (Household contents): Repair: materials €986.66, labor €201.14, disposal €313.68  --> €1,501.48
+  * Heavyweight cotton blackout curtains (Household contents): Repair: materials €213.01, labor €79.62, disposal €43.37  --> €336.00
+  * Ceramic decorative urn pair (Household contents): Repair: materials €252.87, labor €60.72, disposal €7.31  --> €320.90
+  * Leather-bound hardcover book collection (Household contents): Repair: materials €94.65, labor €34.02, disposal €6.95  --> €135.62
+
+Assessed total: €4,716.62
+VAT 20%: €943.32
+Total assessed: €5,659.94

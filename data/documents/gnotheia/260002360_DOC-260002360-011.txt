@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002360
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-07-21
+
+Damage assessment:
+  * Front Elevation Double-Glazed Window Unit (House): Replacement item value  --> €1,720.00
+  * Rear Garden Patio Door Fixed Side Panel (House): Repair: materials €379.01, labor €721.44, disposal €299.55  --> €1,400.00
+  * Kitchen External Casement Window Lower Sash (House): Replacement item value  --> €1,900.00
+  * Living Room Bay Window Central Pane (House): Repair: materials €668.94, labor €933.53, disposal €337.53  --> €1,940.00
+  * Exterior Aluminum Window Frame Sealant System (House): Repair: materials €467.70, labor €1,025.77, disposal €406.53  --> €1,900.00
+
+Assessed total: €8,860.00
+VAT 20%: €1,772.00
+Total assessed: €10,632.00

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000326
+Assessor: SYN-Inspector-3505
+Address: 508 SYN-Street-3505, SYN-City-05, KRP-31 01, SYN-Country
+Property Address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 04 003504
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Reinforced concrete foundation retaining wall (rear elevation) (House): Repair: materials €2,692.82, labor €6,331.54, disposal €775.64  --> €9,800.00
+  * Load-bearing masonry wall (rear ground floor facade) (House): Repair: materials €2,950.55, labor €5,155.34, disposal €2,629.14  --> €10,735.03
+  * Timber floor joist assembly (rear ground floor) (House): Repair: materials €3,724.65, labor €6,376.63, disposal €1,298.72  --> €11,400.00
+  * External perimeter drainage pi system (House): Replacement item value  --> €7,500.00
+  * Interior plaster finish and skirting profiles (rear rooms) (House): Repair: materials €1,054.66, labor €2,284.24, disposal €574.92  --> €3,913.82
+
+Assessed total: €43,348.85
+VAT 20%: €8,669.77
+Total assessed: €52,018.62

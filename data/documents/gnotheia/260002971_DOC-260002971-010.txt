@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002971
+Assessor: SYN-Inspector-62725
+Address: 787 SYN-Street-62725, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 74 SYN-Street-74, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 24 062724
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Reinforced concrete foundation slab (House): Repair: materials €2,330.21, labor €4,291.71, disposal €1,058.08  --> €7,680.00
+  * Load-bearing external brick masonry wall (House): Repair: materials €3,064.29, labor €5,163.29, disposal €1,272.42  --> €9,500.00
+  * Interior partition wall plaster finish (House): Repair: materials €1,397.01, labor €2,498.90, disposal €373.88  --> €4,269.79
+  * Ground floor reinforced concrete slab (House): Repair: materials €4,654.06, labor €5,376.87, disposal €689.02  --> €10,719.95
+
+Assessed total: €32,169.74
+VAT 20%: €6,433.95
+Total assessed: €38,603.69

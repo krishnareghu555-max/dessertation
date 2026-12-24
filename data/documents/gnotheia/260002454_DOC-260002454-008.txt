@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-54
+- Policy ID: PZ-PHI-000000055
+- Claim ID: 260002454
+- Date of loss: 2026-07-29
+- Date reported: 2026-08-05
+- Risk: Backflow waste
+- Cause of loss: Category 3 sewage contamination from public sewer requiring specialized disinfection
+- Loss summary: Damage to Household contents
+- Damage description: Category 3 sewage contamination from public sewer requiring specialized disinfection
+- Contact address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+- Contact phone: SYN-Phone+884 57 000057
+- Contact IBAN: VLT00 0000 0000 0000 0000 58
+Damaged items
+- Heavy wool area rug (Household contents / Backflow waste): REPLACEMENT  Estimated cost: €200
+- Upholstered fabric sofa (Household contents / Backflow waste): REPLACEMENT  Estimated cost: €3500
+- Solid wood dining table (Household contents / Backflow waste): REPAIR  Estimated cost: €1604
+- Cotton bedding set (Household contents / Backflow waste): REPLACEMENT  Estimated cost: €900
+- Ceramic kitchenware collection (Household contents / Backflow waste): REPLACEMENT  Estimated cost: €1900
+Incident details
+- Property occupied: True
+- Mitigation: Contained the backed-up water and started cleaning; Moved undamaged belongings away from the affected area
+Claimant narrative
+Claim Narrative:
+On July 29, 2026, intense summer rainfall overwhelmed municipal drainage, causing Category 3 sewage from the public sewer to backflow into my residence at 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country. The contamination destroyed my living room rug and sofa, heavily damaged the dining room table, and ruined bedroom bedding and kitchen ceramics. I immediately contained the water, moved safe items, and confirmed the external source with a plumber. I am submitting this claim for these household contents, which require specialized disinfection.
+Declarations:
+- Damaged contents are owned by the policyholder.
+- Property is used for private residential purposes.
+- No material increase in risk or change of use.
+- Immediate mitigating action was taken.
+- Inspection is allowed and evidence preserved.

@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF SYNOPTIC ANALYSIS AND SEVERE WEATHER MONITORING
+OFFICIAL METEOROLOGICAL ASSESSMENT REPORT
+REFERENCE NO: NHMI-2026-08-10-SYN04-WIND
+DATE OF ISSUE: 2026-08-10
+SUBJECT: Quantitative Atmospheric Analysis and Wind Hazard Assessment
+LOCATION OF INTEREST:
+64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This report presents a technical analysis of the meteorological conditions recorded on August 10, 2026, in the vicinity of the subject location. The purpose of this assessment is to quantify the atmospheric parameters associated with the severe convective event that occurred during the afternoon hours. The analysis focuses specifically on wind dynamics, convective intensity, and the physical forces exerted by the weather system, which are relevant to the displacement of overhead objects and structural stress.
+2. ATMOSPHERIC DYNAMICS AND STORM CLASSIFICATION
+On the date of the event, the regional atmospheric profile exhibited characteristics of a highly unstable air mass conducive to severe convection. Thermodynamic analysis indicates that Convective Available Potential Energy (CAPE) values exceeded 2,800 Joules per kilogram in the hours preceding the storm. This high energy environment, combined with strong vertical wind shear (estimated at 45 knots between the surface and 6,000 feet), facilitated the development of a deep, moist convection system.
+The event is classified by the NHMI as a "Severe Multicellular Thunderstorm" with embedded microburst potential. The storm system was driven by a strong low-pressure trough moving across SYN-Country, resulting in a rapid drop in barometric pressure at the subject location. Pressure readings indicated a decrease of 5 hPa within a 40-minute window, a rate of change consistent with the passage of a violent convective core.
+3. WIND VELOCITY AND AERODYNAMIC FORCES
+The primary meteorological hazard factor identified during this event was extreme wind velocity. Data retrieved from the nearest automated synoptic station, designated SYN-MET-04 (located within the same municipal grid as the subject address), provides the following critical measurements:
+- Sustained Wind Speed: 68 kilometers per hour (km/h)
+- Peak Gust Speed: 102 kilometers per hour (km/h)
+- Gust Duration: Multiple gusts exceeding 90 km/h were recorded between 14:45 and 15:20 local time.
+- Wind Direction: Rapidly shifting from North-Northwest to South-Southwest, indicating turbulent flow fields.
+These wind speeds generate significant dynamic pressure. A gust of 100 km/h exerts a pressure load of approximately 600 Pascals on a perpendicular surface. For overhead objects, vegetation, or structural components, this aerodynamic force creates substantial uplift and shear stress. The recorded peak gusts are well within the threshold required to cause the failure of unsecured objects, the snapping of mature branches, or the displacement of heavy materials due to wind loading.
+4. PRECIPITATION AND HYDROMETEOR IMPACT
+Concurrent with the wind event, the station recorded intense precipitation rates. The maximum intensity reached 48 millimeters per hour. While the primary mechanism of damage in this assessment is aerodynamic, the presence of heavy rain and potential hail acts as a secondary physical factor. The accumulation of hydrometeors on overhead surfaces increases the mass of the object, thereby lowering the wind speed threshold required for gravitational failure. The rapid descent of precipitation within the downdraft core of the thunderstorm contributes to the violent downward force characteristic of microbursts.
+5. SEVERITY CLASSIFICATION AND HAZARD LEVEL
+Based on the integrated data from wind, pressure, and convective intensity, the NHMI assigns the following classification to the event at the subject location:
+- Event Type: Severe Convective Storm with High Wind Hazard
+- Severity Code: SC-III (Level 3: Significant Structural Stress)
+- Wind Hazard Rating: Critical for Overhead Objects
+The meteorological parameters confirm that the atmospheric conditions were sufficient to cause the collapse or displacement of overhead materials. The combination of peak gusts exceeding 100 km/h and the violent downdrafts associated with the thunderstorm core creates a high-probability scenario for falling objects.
+6. CONCLUSION
+In conclusion, the National Hydrometeorological Institute confirms that on August 10, 2026, the location at 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country, was subjected to a severe weather event characterized by extreme wind gusts and intense convection. The recorded atmospheric data provides a scientific basis for the occurrence of wind-driven displacement of objects. The physical forces exerted by the storm, specifically the aerodynamic loading and dynamic pressure, are consistent with the mechanisms required to cause the failure of overhead structures or the dislodging of large organic matter.
+Signed,
+Chief Meteorologist
+Department of Synoptic Analysis
+National Hydrometeorological Institute (NHMI)

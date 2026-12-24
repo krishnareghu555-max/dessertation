@@ -1,0 +1,44 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-1 SYN-Family-1
+- Policy ID: PZ-PBI-000000002
+- Claim ID: 260000901
+- Date of loss: 2026-08-22
+- Date reported: 2026-08-25
+- Risk: Overvoltage
+- Cause of loss: Power surge from nearby lightning damaged electronics and appliances
+- Loss summary: Damage to House
+- Damage description: Power surge from nearby lightning damaged electronics and appliances
+- Contact address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+- Contact phone: SYN-Phone+884 04 000004
+- Contact IBAN: VLT00 0000 0000 0000 0000 05
+Damaged items
+- Primary Electrical Distribution Board Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- Fixed Internal Copper Wiring Circuits (House / Overvoltage): REPAIR  Estimated cost: €700
+- Built-in Appliance Control Conduit System (House / Overvoltage): REPAIR  Estimated cost: €8500
+- Grounding Rod Termination Assembly (House / Overvoltage): REPAIR  Estimated cost: €3900
+- Secondary Circuit Breaker Enclosure (House / Overvoltage): REPAIR  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Full Name: SYN-Given-1 SYN-Family-1
+Policy ID: PZ-PBI-000000002
+Claim ID: 260000901
+Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 04 000004
+IBAN: VLT00 0000 0000 0000 0000 05
+Date of Loss: 2026-08-22
+Description of the Incident:
+On the afternoon of Saturday, August 22, 2026, while our house was occupied, a severe summer thunderstorm developed in the area. A lightning strike occurred very close to our property, inducing a high-voltage electrical spike that traveled through the local utility grid and entered the home’s fixed wiring. The resulting event was a power surge from nearby lightning that damaged the building's hardwired electrical infrastructure.
+Details of Damage:
+The power surge from nearby lightning damaged electronics and appliances that are permanently integrated into the structure. In the ground-floor utility cupboard, the Primary Electrical Distribution Board Assembly was surge-fried and completely destroyed, exhibiting catastrophic arc tracking and melted breaker handles. Directly adjacent to it within the same utility cupboard, the Secondary Circuit Breaker Enclosure melted and suffered irreversible warping of its trip levers. Throughout the interior walls and load-bearing partitions, the Fixed Internal Copper Wiring Circuits serving general lighting zones were short-circuited and heavily damaged, with extensive insulation melting and conductor charring. In the kitchen, the Built-in Appliance Control Conduit System was burnt and moderately damaged, showing scorched terminations and deformed mounting brackets. Finally, at the foundation exterior perimeter, the Grounding Rod Termination Assembly shows corrosion and surface pitting, confirming it safely discharged the transient current away from the living space.
+Mitigation Actions Taken:
+Immediately upon discovering the electrical failure, I isolated affected systems from the main power supply to prevent further hazards. I subsequently arranged for a licensed building electrician to conduct a professional assessment of the damage to the fixed installation.
+Declarations:
+I confirm the following regarding this claim:
+- The HOUSE is owned by me, the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to isolate affected systems and prevent further damage.
+- I allow inspection of the property and have preserved the damaged components and provided photo documentation prior to any permanent repairs.

@@ -1,0 +1,20 @@
+Site Inspection Report
+Inspector: SYN-Inspector-53598
+Inspection Date: 2026-09-04
+Location: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+Property Overview:
+The subject property is a residential dwelling located at 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country. The inspection confirms the property is actively occupied and maintained as a private residence. The assessment focuses on physical damage to the building structure and fixed electrical infrastructure following the incident reported on 2026-09-01.
+Incident Context and Cause:
+On-site investigation and physical evidence confirm the cause of loss is Network router and backup power supply destroyed by power surge after warranty. This primary failure triggered a significant overvoltage event that propagated directly into the House's fixed electrical system. External weather records and site conditions align with heavy autumn rainfall, intermittent lightning strikes, and strong wind gusts that disrupted regional power transmission, resulting in a grid-induced voltage spike entering the building.
+Damage Assessment:
+A detailed visual and technical inspection of the affected building components was conducted. The following damage to the House was documented:
+1. Main Electrical Distribution Board (Utility Cupboard):
+Located within the Utility Cupboard, the central circuit-breaker panel and fuse assembly exhibit severe surge-damaged characteristics. Physical inspection reveals that internal copper busbars have fused together, and three molded-case circuit breakers are blown by the voltage spike. The overall condition of this component is assessed as heavily damaged.
+2. Fixed Copper Wiring Run (Living Room Circuit) (Living Room Ceiling Void):
+Inspected within the Living Room Ceiling Void, this concealed twin-and-earth cabling running through the plasterboard ceiling void above the lounge seating area shows extensive melted wiring. The PVC insulation is melted completely, and the conductors are short-circuited against the structural joist brackets. The condition of this wiring run is assessed as destroyed.
+3. Wall-Mounted Socket Outlet Assembly (Kitchen Ring Final) (Kitchen):
+Located in the Kitchen, the double-gang electrical socket unit fixed to the kitchen skirting wall displays distinct burn marks on outlets. The ceramic backbox is fractured from thermal shock, and the brass live and neutral terminals are burnt black and fused to the earth link. The condition of this assembly is assessed as heavily damaged.
+4. Hallway Lighting Control Junction Box (Hallway):
+Located in the Hallway, the surface-mounted plastic enclosure housing terminal blocks for the corridor downlighter circuit is short-circuited. The casing is warped and partially melted, with internal wire ferrules scorched and electrically bonded together. The condition of this junction box is assessed as moderately damaged.
+Conclusion:
+The observed damage is strictly confined to the fixed electrical infrastructure of the House, consistent with a high-voltage surge event. No evidence of pre-existing maintenance neglect, intentional damage, or commercial usage was identified. Mitigation measures, including the disconnection of affected circuits, have been implemented to ensure safety. The physical condition of the remaining building structure is unaffected by this incident.

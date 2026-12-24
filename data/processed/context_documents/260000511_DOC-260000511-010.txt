@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000511
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Built-In Tempered Glass Bathroom Shelf (Flat): Replacement item value  --> €4,500.00
+  * Frosted Glass Vanity Cabinet Door Panel (Flat): Repair: materials €427.31, labor €735.77, disposal €236.92  --> €1,400.00
+  * Wall-Mounted Glass Medicine Cabinet Mirror (Flat): Repair: materials €1,288.50, labor €3,241.08, disposal €630.42  --> €5,160.00
+  * Ceramic Floor Tiling Section Beneath Vanity (Flat): Repair: materials €621.74, labor €1,270.09, disposal €151.42  --> €2,043.25
+  * Glass Splashback Panel Behind Sink (Flat): Repair: materials €478.45, labor €726.63, disposal €234.92  --> €1,440.00
+
+Assessed total: €14,543.25
+VAT 20%: €2,908.65
+Total assessed: €17,451.90

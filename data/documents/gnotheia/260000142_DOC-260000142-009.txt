@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-2026-07-25-SYN05-45
+Date of Issue: 2026-07-25
+Reporting Station: NHMI-SYN05-45 (Primary Surface Observatory)
+EVENT SUMMARY
+On 2026-07-25, between 14:30 and 16:45 local time, a severe convective thunderstorm system impacted the vicinity of 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country. The event was characterized by intense localized downdrafts, high-velocity wind gusts, and large-diameter hail, consistent with a supercellular microburst configuration.
+METEOROLOGICAL MEASUREMENTS
+Continuous monitoring at Station NHMI-SYN05-45 recorded the following parameters during the peak intensity window (15:12–15:48):
+- Peak Wind Gust: 118 km/h (sustained for 4 seconds), with a mean 1-minute gust speed of 92 km/h.
+- Wind Direction: Variable, shifting rapidly from 240° to 315° during downdraft onset.
+- Precipitation Intensity: 48.5 mm accumulated over a 60-minute period; peak hourly rate reached 32 mm/hr.
+- Hailstone Diameter: Maximum observed diameter of 38 mm; median size 18 mm.
+- Barometric Pressure: Rapid depression of 14 hPa recorded within a 25-minute interval preceding peak winds.
+- Visibility: Reduced to <200 meters during maximum precipitation and hailfall.
+SEVERITY CLASSIFICATION
+Based on the recorded wind speeds, hail dimensions, and pressure gradient, the event is classified under the NHMI Severe Convective Storm Scale as Category SCS-4 (Severe). This classification denotes atmospheric conditions capable of inflicting significant structural stress on residential buildings, particularly affecting roof assemblies, exterior cladding, and drainage infrastructure. The localized downdraft mechanics indicate a high probability of wind-driven impact on elevated structural components.
+HYDROLOGICAL IMPACT ASSESSMENT
+The rapid precipitation rate and surface runoff potential exceeded standard urban drainage thresholds for the designated zone. Soil saturation levels reached critical capacity within the immediate 500-meter radius, increasing the likelihood of water ingress into loft-level spaces of affected structures. The hydrological profile confirms surface-driven water accumulation rather than subsurface groundwater elevation.
+CERTIFICATION
+This report constitutes the official meteorological record for the specified location and timeframe. Data has been verified against automated surface observing systems and radar reflectivity logs. All measurements reflect ambient atmospheric conditions and are provided for technical assessment purposes only.
+Authorized Signature:
+Dr. L. Kováč
+Chief Meteorologist, Regional Division SYN-05
+National Hydrometeorological Institute (NHMI)
+SYN-Country

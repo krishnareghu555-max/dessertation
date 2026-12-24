@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000698
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Walnut hardwood floorboards (Household contents): Repair: materials €1,259.04, labor €465.66, disposal €122.49  --> €1,847.19
+  * Wool area rug (Household contents): Repair: materials €185.25, labor €88.64, disposal €34.11  --> €308.00
+  * Fabric-upholstered recliner chair (Household contents): Repair: materials €231.44, labor €38.87, disposal €71.07  --> €341.38
+  * Solid oak dining table (Household contents): Repair: materials €284.68, labor €56.71, disposal €15.97  --> €357.36
+
+Assessed total: €2,853.93
+VAT 20%: €570.79
+Total assessed: €3,424.72

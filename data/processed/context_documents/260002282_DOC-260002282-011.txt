@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002282
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Terracotta Roof Ridge Tiles (House): Replacement item value  --> €19,600.00
+  * Solid Softwood Ceiling Joists (House): Repair: materials €2,246.82, labor €4,398.97, disposal €1,854.21  --> €8,500.00
+  * Plasterboard Interior Partition Walls (House): Repair: materials €2,462.50, labor €3,666.76, disposal €990.63  --> €7,119.89
+  * Engineered Hardwood Flooring Panels (House): Repair: materials €251.28, labor €765.01, disposal €383.71  --> €1,400.00
+  * Double-Glazed Fixed Sash Windows (House): Replacement item value  --> €1,900.00
+
+Assessed total: €38,519.89
+VAT 20%: €7,703.98
+Total assessed: €46,223.87

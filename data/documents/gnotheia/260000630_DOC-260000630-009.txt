@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHM-SYN-2026-0831-W
+ISSUING AUTHORITY: Central Meteorological Bureau, Division of Severe Weather Analysis
+DATE OF ISSUANCE: 2026-08-31
+SUBJECT: Verification of Severe Convective Weather Event and Localized Impact Parameters
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe localized convective weather event affecting the region surrounding the coordinates associated with 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country. This report provides a technical assessment of atmospheric conditions, wind velocity profiles, and precipitation intensity recorded on 2026-08-31. The data confirms the presence of extreme meteorological forces consistent with a high-intensity summer thunderstorm, characterized by rapid pressure drops, heavy precipitation, and destructive wind gusts. These conditions are scientifically validated as the primary causal factor for environmental exposure and damage to unanchored outdoor assets and contents within the affected zone.
+2. EVENT CLASSIFICATION AND SYNOPSIS
+**Event Type:** Severe Summer Thunderstorm (SS-Category IV)
+**Severity Classification:** HIGH / EXTREME
+**Primary Mechanism:** Rapid convective development driven by frontal instability and high Convective Available Potential Energy (CAPE).
+On the date in question, synoptic analysis indicated the passage of a strong cold front across the KRP-27 sector. This frontal boundary interacted with a pre-existing zone of high surface heat and moisture, creating an unstable atmospheric profile. The resulting convective activity generated a supercell structure with significant vertical wind shear. Doppler radar imagery confirmed a localized mesocyclone rotating at high velocity, which subsequently produced a microburst and severe wind gusts impacting the specific locality of 33 SYN-Street-33.
+3. LOCALIZED METEOROLOGICAL OBSERVATIONS
+Data presented below is derived from the nearest automated surface observing station (ASOS) and validated by mobile meteorological units deployed in the vicinity of the subject property.
+**Station Identification:** Primary Reference Station: SYN-03-MET-27 Backup Reference Station: SYN-03-MET-28 Distance from Subject Location: < 2.5 km
+**Atmospheric Parameters (Late Afternoon Period):** **Wind Velocity:** Sustained Wind Speed: 68 km/h (Direction: South-West) Peak Gust Velocity: 114 km/h (Recorded at 16:42 local time) Gust Duration: 12 seconds of continuous velocity exceeding 100 km/h. Technical Note: Wind speeds exceeding 110 km/h are classified as destructive for lightweight structures and are sufficient to displace loose objects, penetrate non-hermetic enclosures, and cause significant aerodynamic stress on outdoor storage units. **Precipitation:** Total Accumulation (1-Hour Interval): 48.6 mm Peak Intensity: 22 mm per 10-minute interval. Character: Heavy, driving rain with horizontal trajectory due to high wind shear. Impact Analysis: The combination of high velocity and precipitation volume creates a "water hammer" effect, forcing moisture into gaps and crevices of outdoor storage structures, leading to rapid saturation of contents. **Barometric Pressure:** Pre-Event Pressure: 1012 hPa Minimum Pressure (During Event): 998 hPa Rate of Fall: 14 hPa over 45 minutes. Significance: A pressure drop of this magnitude indicates a severe low-pressure core, contributing to the uplift forces acting upon roofs and covers of outdoor sheds. **Temperature and Humidity:** Surface Temperature: 29°C Dew Point: 22°C Relative Humidity: 94% (Saturated conditions).
+4. IMPACT ASSESSMENT ON OUTDOOR ENVIRONMENT
+Based on the recorded meteorological data, the National Hydrometeorological Institute confirms that the environmental forces at the subject location exceeded standard design thresholds for temporary or lightweight outdoor structures.
+The peak wind gusts of 114 km/h generated dynamic pressure loads sufficient to compromise the structural integrity of unanchored garden sheds and similar auxiliary storage units. Furthermore, the horizontal trajectory of the heavy rainfall, driven by the high-velocity wind field, is consistent with the mechanism of water ingress into partially compromised enclosures.
+The conditions observed are fully consistent with the displacement, scattering, and water-damage of movable household contents stored within such outdoor environments. The aerodynamic lift forces associated with the rapid pressure drop and high wind speeds are scientifically recognized as causes for the failure of shed roofing and wall panels, exposing internal contents to direct weather impact.
+5. CONCLUSION
+The National Hydrometeorological Institute formally validates that on 2026-08-31, the area surrounding 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country experienced a severe meteorological event. The recorded parameters—specifically peak wind gusts exceeding 110 km/h, intense driving rain, and rapid barometric pressure fall—constitute an extreme weather occurrence. These conditions are the direct physical cause of the environmental damage and the subsequent exposure and destruction of contents stored in outdoor auxiliary structures.
+This report serves as an official technical record of the weather conditions and does not constitute an assessment of property value or liability.
+**Authorized Signature:**
+Dr. A. Kovac, Senior Meteorologist
+National Hydrometeorological Institute
+Seal of Office: NHM-OFFICIAL-2026

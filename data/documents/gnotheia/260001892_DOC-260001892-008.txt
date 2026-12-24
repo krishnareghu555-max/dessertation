@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-SYN-2026-0727-05
+Date of Issue: 2026-07-27
+SUBJECT: Atmospheric Conditions and Severe Weather Classification
+LOCATION AND STATION DATA:
+Reporting Coordinates: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Primary Observation Station: LS-SYN05-KRP61 (Automated Surface Observing System)
+Secondary Reference: Regional Lightning Detection Array Node 4
+Reporting Period: 2026-07-27, 13:00 to 18:00 Local Standard Time
+SYNOPTIC OVERVIEW:
+On the date specified, a highly unstable convective weather system traversed the reporting region. The atmospheric setup was characterized by elevated Convective Available Potential Energy (CAPE) values exceeding 2,800 J/kg, combined with strong low-level wind shear and a rapidly advancing cold frontal boundary. These conditions facilitated the development of severe multicell thunderstorms with intense electrical activity and heavy precipitation.
+LOCALIZED METEOROLOGICAL MEASUREMENTS:
+Automated sensors at the designated station recorded the following peak parameters during the event window:
+1. Electrical Activity: The National Lightning Detection Network logged 64 cloud-to-ground (CG) discharges within a 3-kilometer radius of the reporting coordinates between 15:15 and 16:10. Peak current intensity for detected strikes exceeded 48 kiloamperes (kA). The temporal distribution indicates a concentrated burst of direct electrical discharge activity consistent with a mature severe thunderstorm phase.
+2. Precipitation: Hourly rainfall totals reached 46.2 millimeters between 15:30 and 16:30. Intensity peaked at 18.5 mm per 10-minute interval, indicating heavy convective downpour.
+3. Wind and Pressure: Peak wind gusts of 96 kilometers per hour were recorded at 15:45, coinciding with the passage of the primary storm outflow boundary. Barometric pressure exhibited a rapid fall of 3.8 hectopascals (hPa) within a 25-minute window prior to storm onset, confirming the approach of a low-pressure convective core.
+4. Temperature: Ambient temperature dropped from 31.2°C to 22.4°C over a 40-minute period following the arrival of the cold downdraft.
+SEVERITY CLASSIFICATION:
+Based on the recorded electrical, precipitation, and wind parameters, the event is classified under Severity Category IV: Severe Convective Storm with High Electrical Hazard. The observed lightning density and peak current values significantly exceed national baseline thresholds for lightning warning level 3. The atmospheric data confirms the presence of conditions capable of producing direct surface impacts associated with severe thunderstorm activity.
+This report serves as a technical verification of the meteorological environment at the specified location and time.
+Dr. A. K. Varga
+Senior Meteorologist
+NHMI Regional Operations Center
+SYN-City-05, SYN-Country

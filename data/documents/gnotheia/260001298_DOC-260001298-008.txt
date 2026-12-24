@@ -1,0 +1,17 @@
+Invoice No. F260001298
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Rear slate roof tiling (House): Replacement item value  ... €20,000.00
+  - Structural timber rafters (House): Material €2,749.21, Labor €4,257.64, Disposal €993.15  ... €8,000.00
+  - External brick masonry wall (House): Material €2,972.71, Labor €5,712.32, Disposal €1,314.97  ... €10,000.00
+  - Internal plasterboard ceiling (House): Material €3,486.96, Labor €5,386.47, Disposal €1,126.57  ... €10,000.00
+  - guttering assembly (House): Replacement item value  ... €8,000.00
+
+Subtotal: €56,000.00
+VAT 20%: €11,200.00
+Total: €67,200.00

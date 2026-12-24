@@ -1,0 +1,17 @@
+Invoice No. F260001211
+Supplier: SYN-Contractor-24801
+Address: 825 SYN-Street-24801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 024800
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €2,730.44, Labor €699.14, Disposal €313.24  ... €3,742.82
+  - Solid oak dining table (Household contents): Material €920.80, Labor €336.43, Disposal €236.57  ... €1,493.80
+  - Canvas landscape painting (Household contents): Replacement item value  ... €12,644.86
+  - Set of white ceramic dinner plates (Household contents): Replacement item value  ... €150.00
+  - Cotton bed linen set (Household contents): Material €429.85, Labor €90.93, Disposal €29.63  ... €550.41
+
+Subtotal: €18,581.89
+VAT 20%: €3,716.38
+Total: €22,298.27

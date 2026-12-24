@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0720-LT-0892-SYN
+Date of Issue: 2026-07-20
+Subject: Atmospheric Conditions and Geophysical Phenomena Assessment
+Location of Interest: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document constitutes the official meteorological and hydrological assessment issued by the National Hydrometeorological Institute (NHMI) regarding the severe weather event recorded on 2026-07-20. The analysis is restricted strictly to atmospheric observations, lightning network data, and hydrological measurements captured within the designated geographic sector. The purpose of this report is to establish the objective environmental conditions and geophysical mechanisms present at the time of the incident, providing a scientific basis for the classification of the weather-related hazard.
+2. SYNOPTIC AND LOCAL ATMOSPHERIC CONDITIONS
+On the evening of 2026-07-20, the regional synoptic pattern exhibited extreme convective instability driven by a localized low-pressure trough interacting with high ambient thermal energy. Primary data was acquired from Automated Weather Station SYN-WS-08-A, located approximately 2.4 kilometers from the site of interest, and corroborated by the NHMI Regional Lightning Detection Array.
+Between 18:00 and 21:00 local time, atmospheric conditions deteriorated rapidly. Ambient air temperature at ground level peaked at 34.8°C prior to storm onset, contributing to elevated Convective Available Potential Energy (CAPE) values exceeding 2,400 J/kg. Surface barometric pressure demonstrated a sharp decline from 1008.2 hPa at 17:30 to 996.5 hPa at 19:45, indicating the rapid intensification of a mature thunderstorm cell. Relative humidity fluctuated between 42% and 88%, with a sudden spike to saturation levels coinciding with the arrival of the precipitation core.
+Wind observations recorded sustained speeds of 45 km/h with peak gusts reaching 88 km/h at 20:12 local time. These wind shear parameters are consistent with a severe supercell thunderstorm structure capable of producing intense localized damage.
+3. LIGHTNING NETWORK AND GEOPHYSICAL ANALYSIS
+The NHMI Lightning Detection Network (LDN) logged a total of 142 cloud-to-ground (CG) discharges within a 5-kilometer radius of the site of interest between 19:30 and 20:45. Of critical significance is the high-current discharge event recorded at 20:14:32 local time.
+Technical parameters for this specific discharge event are as follows:
+- Strike Classification: Cloud-to-Ground (CG), Negative Polarity
+- Peak Current: 128 kiloamperes (kA)
+- Charge Transfer: 45 Coulombs
+- Strike Location Coordinates: Within a 3-meter radial tolerance of the property centroid (roof structure)
+- Impact Type: Direct Contact
+The magnitude of the recorded current (128 kA) significantly exceeds the threshold for structural ignition and thermal damage. The LDN triangulation data confirms that this was a primary direct strike event, physically impacting the upper elevation of the structure. The event profile is distinct from induced low-voltage surges, side flashes, or internal electrical system failures. The geophysical data confirms that the primary energy transfer mechanism was a direct atmospheric discharge, consistent with the observed thermal and structural impact patterns.
+4. HYDROLOGICAL ASSESSMENT AND PRECIPITATION DATA
+Concurrent with the electrical activity, the sector experienced intense convective rainfall. Station SYN-WS-08-A recorded a cumulative precipitation total of 52 millimeters over a 60-minute window. The peak rainfall intensity reached 14 millimeters per minute between 20:10 and 20:15.
+Hydrological monitoring indicates that while surface runoff was significant due to the high intensity of the downpour, there was no sustained inundation, riverine overflow, or anomalous rise in the local groundwater table. Soil moisture sensors in the vicinity registered saturation at the surface layer only. Consequently, the hydrological data excludes flood-related mechanisms, groundwater intrusion, or prolonged waterlogging as contributing factors to the event profile. The primary environmental hazard is classified strictly as severe convective electrical activity.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated meteorological and geophysical data, the National Hydrometeorological Institute classifies this event as follows:
+- Storm Severity: Level 4 (Severe Thunderstorm with Extreme Wind and Lightning)
+- Lightning Hazard: Extreme (Direct Strike Confirmed)
+- Primary Mechanism: Direct Cloud-to-Ground Electrical Discharge
+In conclusion, the official NHMI record confirms that on the evening of 2026-07-20, the location at 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country was subjected to a severe meteorological event characterized by a direct, high-current lightning strike. The atmospheric and geophysical parameters recorded are scientifically consistent with a primary ignition source resulting from direct lightning impact, with no evidence of hydrological inundation or indirect electrical surges as the primary causative agents.
+END OF REPORT
+Authorized Signature:
+Dr. SYN-Name-01
+Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

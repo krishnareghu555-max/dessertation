@@ -1,0 +1,9 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-24
+Event Date: 2026-08-24
+Location: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Reference Station: SYN-STA-03-LT
+On 2026-08-24 between 17:00 and 20:00 local time, Station SYN-STA-03-LT recorded a severe convective thunderstorm event. Peak sustained winds reached 24 m/s with gusts to 32 m/s from the southwest. Accumulated precipitation totaled 48 mm within a 90-minute window. Lightning detection networks confirmed 142 cloud-to-ground strikes within a 5-kilometer radius of the reporting coordinates, with peak discharge frequency at 18:42. Barometric pressure dropped rapidly to 998 hPa. Atmospheric electrical field intensity exceeded 200 kV/m immediately preceding strike clusters.
+CLASSIFICATION: Severe Thunderstorm (Level 3)
+This meteorological dataset confirms intense localized convective activity and high-frequency lightning discharge consistent with reported infrastructure stress at the specified coordinates.

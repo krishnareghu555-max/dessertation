@@ -1,0 +1,17 @@
+Invoice No. F260000986
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Bathroom Ceramic Tile Flooring (Flat): Material €1,360.25, Labor €3,258.83, Disposal €380.92  ... €5,000.00
+  - Kitchen Vinyl Composite Flooring (Flat): Replacement item value  ... €15,000.00
+  - Internal PVC Soil Stack Pipe Section (Flat): Replacement item value  ... €300.00
+  - Hallway Plaster Wall Finish (Flat): Material €1,366.98, Labor €3,395.20, Disposal €1,237.82  ... €6,000.00
+  - Cast Iron Bathtub Surround Panel (Flat): Material €404.69, Labor €802.23, Disposal €293.08  ... €1,500.00
+
+Subtotal: €27,800.00
+VAT 20%: €5,560.00
+Total: €33,360.00

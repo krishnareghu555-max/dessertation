@@ -1,0 +1,24 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report No.: NHMI-2026-0801-LT06
+Date of Issue: 2026-08-01
+SUBJECT: Severe Convective Storm Event – Lightning Surge Correlation
+REFERENCE LOCATION: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+PRIMARY MONITORING STATION: SYN-CITY06-MET-01
+EXECUTIVE SUMMARY:
+On the evening of 2026-08-01, between 18:45 and 20:30 local time, the reference coordinates were subjected to an intense, localized convective thunderstorm complex. The event was characterized by rapid vertical development, high electrical charge separation, and frequent cloud-to-ground (CG) lightning discharges. This report provides verified atmospheric measurements and severity classification for the specified period.
+METEOROLOGICAL MEASUREMENTS:
+- Precipitation: Peak intensity of 42 mm/hour recorded at 19:12; cumulative total of 68 mm over the event duration.
+- Wind Field: Sustained speeds of 58 km/h with peak gusts reaching 89 km/h at 19:28, consistent with downburst microburst activity.
+- Lightning Activity: Automated detection network recorded 312 cloud-to-ground strikes within a 5-kilometer radius. Strike density peaked at 45 CG strikes per minute at 19:15.
+- Atmospheric Instability: Convective Available Potential Energy (CAPE) exceeded 2,800 J/kg; Lifted Index reached -12, indicating extreme instability conducive to severe electrification.
+- Electrical Potential: Localized ground-level potential gradient spikes exceeded 3,000 V/m, creating high-risk conditions for induced overvoltage surges in fixed distribution networks.
+SEVERITY CLASSIFICATION:
+Event classified under NHMI Severe Weather Protocol Level 3 (High Impact Convective Storm). The combination of high CG strike density, elevated potential gradients, and microburst wind shear meets the criteria for a "Severe Lightning & Surge Hazard Event."
+IMPACT ASSESSMENT (METEOROLOGICAL):
+The recorded parameters confirm a high-probability environment for external overvoltage propagation into residential electrical grids. Frequent near-field lightning strikes and ground potential rise are physically consistent with mechanisms that induce transient voltage spikes in fixed wiring systems. No hydrological flooding or groundwater inundation was observed; all measured impacts stem from atmospheric electrical discharge and convective wind shear.
+CONCLUSION:
+This report certifies that meteorological conditions at the specified coordinates on 2026-08-01 were consistent with a severe, lightning-dominant thunderstorm capable of inducing external electrical surges in building infrastructure. Data is sourced from calibrated NHMI monitoring networks and is available for technical verification.
+AUTHORIZED SIGNATURE:
+Dr. E. V. Koval, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

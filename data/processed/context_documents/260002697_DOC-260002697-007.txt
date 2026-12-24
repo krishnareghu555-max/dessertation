@@ -1,0 +1,17 @@
+Invoice No. F260002697
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - General living area furniture and soft furnishings (Household contents): Replacement item value  ... €1,868.20
+  - Master bedroom textile and slee arrangements (Household contents): Replacement item value  ... €1,862.84
+  - Personal effects stored in hallway closets (Household contents): Replacement item value  ... €1,169.14
+  - Kitchen cabinetry contents and utensils (Household contents): Replacement item value  ... €2,293.80
+  - Cost of replacing main entrance lock cylinder (Lock cylinder replacement expenses): Service: Material €330.46, Labor €323.64, Disposal €138.57  ... €792.67
+
+Subtotal: €7,986.65
+VAT 20%: €1,597.33
+Total: €9,583.98

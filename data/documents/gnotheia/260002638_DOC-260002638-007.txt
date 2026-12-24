@@ -1,0 +1,13 @@
+Invoice No. F260002638
+Supplier: SYN-Contractor-10053
+Address: 63 SYN-Street-10053, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 010052
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Food stores (Household contents): Material €1,376.77, Labor €450.83, Disposal €125.55  ... €1,953.15
+
+Subtotal: €1,953.15
+VAT 20%: €390.63
+Total: €2,343.78

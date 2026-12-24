@@ -1,0 +1,16 @@
+Invoice No. F260002417
+Supplier: SYN-Contractor-34698
+Address: 732 SYN-Street-34698, SYN-City-08, KRP-82 01, SYN-Country
+Phone: SYN-Phone+884 97 034697
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Oversized cognac leather recliner chair (Household contents): Replacement item value  ... €1,905.34
+  - Large hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining table (Household contents): Material €798.36, Labor €316.39, Disposal €264.12  ... €1,378.87
+  - King-size down-alternative comforter set (Household contents): Replacement item value  ... €478.76
+
+Subtotal: €4,112.97
+VAT 20%: €822.59
+Total: €4,935.56

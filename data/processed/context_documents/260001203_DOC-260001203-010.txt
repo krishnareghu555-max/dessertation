@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001203
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * Load-bearing brickwork section of rear elevation (House): Repair: materials €2,613.27, labor €4,245.99, disposal €980.74  --> €7,840.00
+  * Double-glazed aluminum casement window unit (House): Replacement item value  --> €1,980.00
+  * Rendered cement plaster finish on first floor (House): Repair: materials €2,305.04, labor €3,695.11, disposal €2,159.85  --> €8,160.00
+  * Timber fascia board along rear gutter line (House): Repair: materials €2,382.52, labor €3,211.71, disposal €1,525.77  --> €7,120.00
+
+Assessed total: €25,100.00
+VAT 20%: €5,020.00
+Total assessed: €30,120.00

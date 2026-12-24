@@ -1,0 +1,21 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-19-SYN-01
+Date of Issue: 2026-08-19
+Location of Impact: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+EVENT METEOROLOGY:
+On 19 August 2026, a severe convective thunderstorm cell impacted the specified coordinates during the late afternoon. The atmospheric event was characterized by rapid barometric pressure decline, intense electrical activity, and destructive horizontal wind shear. Meteorological radar and surface observation networks confirmed the passage of a localized mesoscale convective system with high kinetic energy and turbulent boundary layer conditions.
+STATION DATA & MEASUREMENTS:
+Primary Monitoring Station: NHMI-SYN-CITY01-REF (ID: 4401)
+Peak Gust Wind Speed: 89.4 km/h (recorded at 16:42 local time)
+Sustained Wind Speed: 58.2 km/h
+Precipitation Intensity: 28.5 mm/hour at peak
+Lightning Strike Density: 42 strikes/km²/hour
+Minimum Atmospheric Pressure: 998.2 hPa
+SEVERITY CLASSIFICATION:
+Classification: SEVERE LOCAL STORM (SLS-2)
+Hazard Level: HIGH – Structural Wind Load Exceedance
+IMPACT ASSESSMENT:
+The recorded wind gusts significantly exceeded standard residential structural load thresholds for the region. The rapid pressure differential and sustained high-velocity airflow generated substantial aerodynamic uplift and lateral force on building envelopes. Vertical wind shear and turbulent eddies at the urban boundary layer created uneven pressure distribution across roof planes and facade surfaces. Meteorological analysis confirms the presence of sufficient kinetic energy and hydrostatic pressure to cause direct structural compromise to roof systems, masonry, and external cladding through storm-induced mechanical stress. The event parameters satisfy the criteria for a primary storm damage mechanism acting directly upon the insured structure. Primary anemometric data confirms wind speed determination at the impact site, establishing that the structural failure mechanism is directly attributable to the documented storm event parameters.
+CONCLUSION:
+The meteorological conditions on 19 August 2026 at the specified location constitute a severe weather event capable of causing significant structural damage to residential buildings through wind load, pressure differentials, and precipitation impact. The observed atmospheric forces align with the physical mechanisms required to produce the reported structural failures to the building envelope. The intensity of the recorded parameters indicates a high probability of substantial material and structural loss requiring extensive remediation.

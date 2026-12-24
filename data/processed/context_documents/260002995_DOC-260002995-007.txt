@@ -1,0 +1,13 @@
+Invoice No. F260002995
+Supplier: SYN-Contractor-51083
+Address: 134 SYN-Street-51083, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 82 051082
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Window lintels (Flat): Material €277.41, Labor €675.58, Disposal €247.01  ... €1,200.00
+
+Subtotal: €1,200.00
+VAT 20%: €240.00
+Total: €1,440.00

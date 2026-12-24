@@ -1,0 +1,44 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-17
+- Policy ID: PZ-PHI-000000018
+- Claim ID: 260002117
+- Date of loss: 2026-08-24
+- Date reported: 2026-08-27
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+- Contact phone: SYN-Phone+884 20 000020
+- Contact IBAN: VLT00 0000 0000 0000 0000 21
+Damaged items
+- Samsung QN55Q80B 55-inch Neo QLED 4K Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Apple MacBook Pro 14-inch M2 Pro laptop (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1400
+- Sony PlayStation 5 Slim Disc Edition (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+- TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €450
+- Bose SoundLink Revolve+ II Bluetooth Speaker (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €450
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+Claimant Information
+My full name is SYN-Given-17 SYN-Family-17. My policy number is PZ-PHI-000000018 and my claim reference is 260002117. My contact address is 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country. My contact phone number is SYN-Phone+884 20 000020 and my bank account is VLT00 0000 0000 0000 0000 21.
+Description of Loss
+The loss occurred on 2026-08-24 during the late afternoon on a Monday. A severe summer thunderstorm with heavy rainfall produced a direct lightning strike approximately 100 meters from my property. This event induced a high-voltage power surge through the local utility grid. The lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor, which served as the primary entry point for the surge into my home’s internal electrical wiring. This overvoltage event subsequently propagated through the circuitry, causing immediate failure to multiple connected electronic devices. The risk category is Overvoltage, resulting in damage to electronic devices.
+Damaged Items
+I am reporting damage to five specific electronic devices located within my residence.
+In the living room entertainment center, my Samsung QN55Q80B 55-inch Neo QLED 4K Smart TV was surge-damaged and destroyed. The main control board and T-Con panel are completely fried with visible scorch marks on the rear chassis. Serial number: SN-Q80-99281.
+On the study desk, my Apple MacBook Pro 14-inch M2 Pro laptop short-circuited and is heavily damaged. The logic board short-circuited instantly upon impact of the voltage spike, and the device emits a smoke odor from the CPU socket area. Serial number: C02XGJHJHD2F.
+In the bedroom gaming station, my Sony PlayStation 5 Slim Disc Edition is fried and destroyed. The internal power supply unit was destroyed by the sudden overvoltage event, showing melted components around the AC input connector. Serial number: 9890181234567.
+Mounted in the hallway utility closet, my TP-Link Archer AX73 Wi-Fi 6 Router is burnt and destroyed. The PCB and WAN port circuitry were burnt beyond repair due to the surge backfeeding through the internet line interface, with smoke residue present on the casing. Serial number: TL-AAX73-44921.
+Kept on the kitchen counter, my Bose SoundLink Revolve+ II Bluetooth Speaker is short-circuited and moderately damaged. The internal Class-D amplifier and battery management system were destroyed by the voltage spike transmitted through the USB charger cable. Serial number: BLT-REV-88102.
+Mitigation and Inspection
+I have arranged a professional assessment of the damage by a certified residential electrician, who inspected the distribution board and confirmed external lightning-induced surge propagation. I have preserved all damaged items and provided photo documentation. I allow inspection of the property and the damaged items at any time.
+Declarations
+I confirm the following statements are true:
+- The damaged household contents are owned by me as the policyholder.
+- The insured location at 20 SYN-Street-20 is used primarily for private residential purposes.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy prior to this loss.
+- Immediate mitigating action was taken to prevent further damage following the incident.
+- I allow inspection and have preserved the damaged items and documentation for review.

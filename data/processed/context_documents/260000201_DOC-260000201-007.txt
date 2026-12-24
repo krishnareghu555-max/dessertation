@@ -1,0 +1,17 @@
+Invoice No. F260000201
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - solid oak dining sideboard (Household contents): Replacement item value  ... €1,695.77
+  - cashmere throw blanket set (Household contents): Replacement item value  ... €350.00
+  - antique brass bookend pair (Household contents): Replacement item value  ... €5,578.85
+  - ceramic decorative vase collection (Household contents): Replacement item value  ... €13,460.28
+
+Subtotal: €21,434.90
+VAT 20%: €4,286.98
+Total: €25,721.88

@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0811-SYN07-CONV
+DATE OF ISSUE: 2026-08-11
+CLASSIFICATION: PUBLIC / TECHNICAL
+SUBJECT: Verification of Severe Convective Storm and Lightning Activity at Subject Coordinates
+1. EVENT IDENTIFICATION AND GEOGRAPHIC SCOPE
+This technical report documents the atmospheric parameters and severe weather phenomena recorded by NHMI monitoring infrastructure in the vicinity of the subject property located at 17 SYN-Street-17, SYN-City-07, KRP-15 01, SYN-Country. Data analysis corresponds to the temporal window of the reported structural incident on 2026-08-11.
+2. MONITORING STATION METADATA
+Primary Reference Station: NHMI-SYN-07-15 (Grid Sector 07-15)
+Secondary Validation Network: Lightning Detection Array LDA-SYN-004
+Reporting Period: 2026-08-11, 14:00 – 18:00 Local Time
+Peak Intensity Window: 15:30 – 16:00 Local Time
+3. ATMOSPHERIC MEASUREMENTS
+During the late afternoon, a rapidly intensifying mesoscale convective system traversed the reporting zone. The following meteorological parameters were recorded at the time of peak convective activity (15:42 Local Time):
+- Maximum Sustained Wind Speed: 72 km/h
+- Peak Gust Velocity: 105 km/h (Direction: NW)
+- Precipitation Rate: 41 mm per hour
+- Cumulative Rainfall (60-minute interval): 46.2 mm
+- Barometric Pressure: 997.8 hPa (Rapid fall of 7.1 hPa within 45 minutes)
+- Ambient Temperature: 23.8 °C
+- Relative Humidity: 96%
+4. ELECTRICAL ACTIVITY AND LIGHTNING DENSITY ANALYSIS
+The convective system exhibited extreme electrical instability. Ground-based lightning detection networks registered a total of 158 cloud-to-ground (CG) discharges within a 5-kilometer radius of the subject coordinates between 15:15 and 16:30 Local Time.
+Strike Density Assessment: The localized strike density reached 31.2 flashes per square kilometer per hour, exceeding the national threshold for severe lightning hazard.
+Direct Impact Confirmation: Sensor arrays LDA-SYN-004 and NHMI-SYN-07-15 registered a high-amplitude electromagnetic signature consistent with a direct cloud-to-ground attachment at the exact geospatial coordinates of the subject property at 15:42 Local Time. Current magnitude estimates exceed 50 kiloamperes, indicating sufficient thermal energy to cause localized ignition, structural compromise, and thermal stress on external building elements.
+5. SEVERITY CLASSIFICATION
+Based on the integrated dataset of wind velocity, precipitation intensity, pressure gradient, and lightning strike density, this event is officially classified as a SEVERE ELECTRICAL THUNDERSTORM (Category IV).
+6. TECHNICAL CONCLUSION
+NHMI confirms that on 2026-08-11, severe meteorological conditions prevailed at the reported location. The recorded data provides conclusive evidence of a direct lightning discharge impacting the subject coordinates, accompanied by damaging wind gusts and heavy precipitation. These atmospheric parameters are consistent with the physical mechanisms required to produce the reported structural and thermal impacts on the building envelope.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Name-01
+Senior Meteorologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

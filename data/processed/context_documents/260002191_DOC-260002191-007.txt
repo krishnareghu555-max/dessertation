@@ -1,0 +1,16 @@
+Invoice No. F260002191
+Supplier: SYN-Contractor-79125
+Address: 204 SYN-Street-79125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 079124
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - High-density oak-effect laminate flooring panels in central hallway (House): Material €511.18, Labor €848.43, Disposal €140.39  ... €1,500.00
+  - Matte walnut-finish engineered wood flooring boards in master bedroom (House): Material €1,562.01, Labor €4,629.65, Disposal €1,808.34  ... €8,000.00
+  - Textured grey vinyl composite flooring sheets in ground-floor landing (House): Material €3,853.77, Labor €6,901.49, Disposal €1,244.74  ... €12,000.00
+  - Light-colored ceramic mosaic tiling grout and substrate in en-suite bathroom (House): Material €1,254.35, Labor €1,987.52, Disposal €830.16  ... €4,072.03
+
+Subtotal: €25,572.03
+VAT 20%: €5,114.41
+Total: €30,686.44

@@ -1,0 +1,18 @@
+Invoice No. F260002654
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Heavy-duty steel-and-wood garden tool cabinet with multiple drawers (Household contents): Replacement item value  ... €1,930.72
+  - Stack of twelve large corrugated cardboard moving boxes containing archived personal correspondence (Household contents): Replacement item value  ... €193.93
+  - Woven natural-fiber laundry sorting basket set with removable plastic liners (Household contents): Material €137.22, Labor €36.13, Disposal €26.65  ... €200.00
+  - High-density foam rubber fitness training mat rolled and secured with velcro straps (Household contents): Material €158.32, Labor €57.97, Disposal €33.71  ... €250.00
+  - Painted solid-oak freestanding coat rack with eight curved hooks (Household contents): Material €170.09, Labor €49.57, Disposal €30.34  ... €250.00
+  - Transparent polypropylene storage bin with locking latches holding seasonal outerwear (Household contents): Material €99.06, Labor €28.22, Disposal €22.72  ... €150.00
+
+Subtotal: €2,974.65
+VAT 20%: €594.93
+Total: €3,569.58

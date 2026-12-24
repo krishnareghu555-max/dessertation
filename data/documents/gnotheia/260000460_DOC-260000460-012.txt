@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000460
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Ceramic tiled flooring section (House): Replacement item value  --> €7,500.00
+  * Internal partition wall plaster finish (House): Replacement item value  --> €9,500.00
+  * Rigid copper water supply pipeline (House): Replacement item value  --> €425.00
+  * Timber door frame assembly (House): Repair: materials €392.92, labor €753.44, disposal €253.64  --> €1,400.00
+  * Ceiling plaster coating (House): Repair: materials €2,851.84, labor €4,236.93, disposal €1,289.56  --> €8,378.33
+
+Assessed total: €27,203.33
+VAT 20%: €5,440.67
+Total assessed: €32,644.00

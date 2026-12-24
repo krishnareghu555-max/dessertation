@@ -1,0 +1,37 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-18 SYN-Family-70
+- Claim ID: 260001470
+- Date of loss: 2026-08-03
+- Date reported: 2026-08-10
+- Risk: Overvoltage
+- Cause of loss: Power surge from nearby lightning destroyed household appliances with electronic components
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Power surge from nearby lightning destroyed household appliances with electronic components
+- Contact address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+- Contact phone: SYN-Phone+884 73 000073
+- Contact IBAN: VLT00 0000 0000 0000 0000 74
+Damaged items
+- LG OLED55C1 55-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €936
+- Apple MacBook Pro 14-inch M3 (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2500
+- Sony PlayStation 5 Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €900
+- Google Nest Wi-Fi Point (Electronic devices / Overvoltage): REPAIR  Estimated cost: €850
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+I am submitting this narrative to document the loss event that occurred at my insured residence. My name is SYN-Given-18 SYN-Family-70, and I am the policyholder associated with Claim ID 260001470. I am providing this account regarding the damage sustained on August 3, 2026. Please note that I do not currently have access to my policy documents and therefore cannot provide a policy number at this time.
+On the evening of Monday, August 3, 2026, my property was occupied when we experienced a severe weather event. The weather conditions were consistent with a heavy summer thunderstorm, characterized by intense rainfall and frequent, loud lightning discharges. During this storm, a lightning strike occurred in close proximity to my home. This strike caused a significant power surge to enter the electrical grid and travel into my residence. The mechanism of loss was a power surge from nearby lightning that destroyed household appliances with electronic components.
+Upon inspecting the property the following day, I identified that the surge had caused catastrophic damage to several electronic devices and household contents. In the living room, my LG OLED55C1 55-inch OLED Television was completely destroyed; the voltage spike entered through the HDMI input, frying the main screen panel and destroying the internal logic board. Also located in the living room media cabinet, my Sony PlayStation 5 Console suffered total failure; the power supply unit had melted, and the mainboard shows clear signs of catastrophic component failure.
+In the home office, the damage was equally severe. My Apple MacBook Pro 14-inch M3 was situated on the desk and was connected to a charger. The surge traveled down the charging cable, causing the motherboard to short-circuit instantly. The device is heavily damaged and non-functional. In the master bedroom, my Samsung Galaxy S24 Ultra Smartphone was charging on the nightstand. The backfeed from the wall outlet ruined the internal circuitry, causing the battery to swell significantly.
+Further inspection revealed damage in the hallway, where my Google Nest Wi-Fi Point is mounted on the wall. The router unit completely failed and stopped broadcasting signal following the electrical spike, with visible burn marks on the outlet. Beyond these specific electronic devices, other household contents throughout the residence were also moderately damaged by this overvoltage event.
+As soon as the power fluctuations became apparent and the storm passed, I took immediate mitigating action. I disconnected all affected equipment from the power source to prevent further damage. A certified electrician later confirmed that the surge originated from the external grid via the meter box.
+For any further verification or communication regarding this claim, you may contact me at my address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country. My phone number is SYN-Phone+884 73 000073. For settlement purposes, my banking details are IBAN VLT00 0000 0000 0000 0000 74.
+Declarations:
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., water shut-off, item relocation).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

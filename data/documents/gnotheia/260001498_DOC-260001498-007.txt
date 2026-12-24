@@ -1,0 +1,17 @@
+Invoice No. F260001498
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-02-19
+Due Date: 2026-03-05
+
+Items:
+  - Asphalt shingle roofing units on south-facing slope (House): Material €2,097.49, Labor €4,179.09, Disposal €1,723.42  ... €8,000.00
+  - Wooden roof rafters in central attic span (House): Material €6,314.83, Labor €12,357.08, Disposal €1,328.09  ... €20,000.00
+  - Interior gypsum board ceiling panels in master bedroom (House): Material €390.28, Labor €875.20, Disposal €234.52  ... €1,500.00
+  - Plywood roof decking sheets beneath shingles (House): Material €7,038.77, Labor €10,155.52, Disposal €2,805.71  ... €20,000.00
+  - Aluminum gutter downspout assembly along east facade (House): Material €1,487.71, Labor €2,111.13, Disposal €545.42  ... €4,144.26
+
+Subtotal: €53,644.26
+VAT 20%: €10,728.85
+Total: €64,373.11

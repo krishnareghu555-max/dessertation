@@ -1,0 +1,16 @@
+{
+  "rule_id": "100098",
+  "text": "It is prohibited that bicycles are insured as Items in a garage at an address other than the insured building.",
+  "associations": [
+    {
+      "document_id": "260000408_rule_100098",
+      "claim_id": "260000408",
+      "polycontext_id": "986",
+      "policy_id": "PZ-PBI-000000009",
+      "product": "PBI",
+      "doc_type": "claim_rule",
+      "rule_id": "100098",
+      "source_dataset": "GNOTHEIA_V2"
+    }
+  ]
+}

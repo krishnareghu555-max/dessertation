@@ -1,0 +1,17 @@
+Invoice No. F260002338
+Supplier: SYN-Contractor-10053
+Address: 63 SYN-Street-10053, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 010052
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Solid oak three-shelf freestanding bookcase (Household contents): Material €985.72, Labor €356.97, Disposal €101.25  ... €1,443.94
+  - Hand-blown cobalt blue glass floor vase (Household contents): Replacement item value  ... €100.00
+  - Glass-door wooden curio cabinet (Household contents): Replacement item value  ... €100.00
+  - Thick woven sisal hallway runner (Household contents): Material €1,139.52, Labor €457.84, Disposal €100.56  ... €1,697.92
+  - Velvet-upholstered wingback armchair (Household contents): Material €356.94, Labor €111.22, Disposal €53.76  ... €521.92
+
+Subtotal: €3,863.78
+VAT 20%: €772.76
+Total: €4,636.54

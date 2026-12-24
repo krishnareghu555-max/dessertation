@@ -1,0 +1,17 @@
+Invoice No. F260000682
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - White cotton bath mat (Household contents): Replacement item value  ... €74.68
+  - Blue synthetic area rug (Household contents): Material €206.62, Labor €85.38, Disposal €58.00  ... €350.00
+  - Clear plastic shower curtain (Household contents): Replacement item value  ... €350.00
+  - Wooden toilet paper holder (Household contents): Replacement item value  ... €1,897.18
+  - Packaged paper hand towels (Household contents): Material €72.51, Labor €21.63, Disposal €5.86  ... €100.00
+
+Subtotal: €2,771.86
+VAT 20%: €554.37
+Total: €3,326.23

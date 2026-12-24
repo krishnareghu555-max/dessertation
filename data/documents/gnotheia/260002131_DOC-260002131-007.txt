@@ -1,0 +1,16 @@
+Invoice No. F260002131
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak wooden sideboard (Household contents): Replacement item value  ... €1,713.31
+  - Premium cotton-linen duvet set (Household contents): Replacement item value  ... €484.49
+  - Decorative ceramic vase collection (Household contents): Replacement item value  ... €10,425.80
+
+Subtotal: €12,973.60
+VAT 20%: €2,594.72
+Total: €15,568.32

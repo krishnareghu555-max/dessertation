@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000423
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Structural Spruce Floor Joist Array (Southern Perimeter) (House): Repair: materials €2,340.45, labor €5,103.75, disposal €2,755.80  --> €10,200.00
+  * 18mm Grade A Plywood Subfloor Panels (House): Repair: materials €425.57, labor €673.16, disposal €296.27  --> €1,395.00
+  * Heavy-Duty Polyethylene Vapor Barrier Membrane (House): Replacement item value  --> €7,500.00
+  * Interior Load-Bearing Partition Wall Studwork Base Plates (House): Repair: materials €2,478.40, labor €5,256.89, disposal €1,764.71  --> €9,500.00
+  * Foundation Perimeter Weep Hole Gratings (House): Repair: materials €1,893.73, labor €4,198.62, disposal €1,347.65  --> €7,440.00
+
+Assessed total: €36,035.00
+VAT 20%: €7,207.00
+Total assessed: €43,242.00

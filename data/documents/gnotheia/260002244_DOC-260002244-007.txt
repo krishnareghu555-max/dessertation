@@ -1,0 +1,17 @@
+Invoice No. F260002244
+Supplier: SYN-Contractor-89846
+Address: 935 SYN-Street-89846, SYN-City-06, KRP-18 01, SYN-Country
+Phone: SYN-Phone+884 45 089845
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Large solid wood dining table (Household contents): Material €1,972.63, Labor €680.67, Disposal €143.47  ... €2,796.77
+  - Three-seat fabric sofa (Household contents): Replacement item value  ... €3,869.66
+  - Tall freestanding wooden wardrobe (Household contents): Material €798.73, Labor €180.29, Disposal €138.27  ... €1,117.29
+  - Heavy woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Glass-fronted display cabinet (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €8,233.72
+VAT 20%: €1,646.74
+Total: €9,880.46

@@ -1,0 +1,17 @@
+Invoice No. F260000363
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Main Service Entrance Cutout Box (House): Material €1,984.83, Labor €4,184.31, Disposal €1,830.86  ... €8,000.00
+  - Primary Consumer Unit Distribution Board (House): Replacement item value  ... €1,500.00
+  - Fixed Copper Feeder Cables (House): Material €2,846.08, Labor €4,193.04, Disposal €960.88  ... €8,000.00
+  - Integrated Surge Protection Device Module (House): Replacement item value  ... €8,000.00
+  - Wall-Mounted Isolating Switch Assembly (House): Material €2,316.17, Labor €5,560.05, Disposal €2,123.78  ... €10,000.00
+
+Subtotal: €35,500.00
+VAT 20%: €7,100.00
+Total: €42,600.00

@@ -1,0 +1,18 @@
+Invoice No. F260001700
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - LG OLED65C3 65-inch OLED Television (Electronic devices): Replacement item value  ... €3,386.32
+  - Apple MacBook Pro 14-inch M3 Max Laptop (Electronic devices): Replacement item value  ... €2,396.72
+  - Bose SoundLink Flex Bluetooth Speaker (Electronic devices): Material €446.64, Labor €89.55, Disposal €49.83  ... €586.02
+  - Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Replacement item value  ... €1,267.99
+  - Solid Oak Dining Table (Household contents): Material €803.50, Labor €281.58, Disposal €54.44  ... €1,139.52
+  - High-Density Memory Foam Mattress (Household contents): Material €142.37, Labor €50.90, Disposal €42.94  ... €236.21
+
+Subtotal: €9,012.78
+VAT 20%: €1,802.56
+Total: €10,815.34

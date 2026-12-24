@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000353
+Assessor: SYN-Inspector-714
+Address: 714 SYN-Street-714, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 56 SYN-Street-56, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 13 000713
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Ceramic mosaic floor tiling (Flat): Replacement item value  --> €7,500.00
+  * Partition wall plaster finish (Flat): Repair: materials €1,688.54, labor €2,651.86, disposal €1,059.60  --> €5,400.00
+  * Fixed upper kitchen cabinetry (Flat): Replacement item value  --> €13,050.00
+  * Timber door frame assembly (Flat): Repair: materials €213.90, labor €439.45, disposal €96.65  --> €750.00
+  * Plaster ceiling cornice (Flat): Replacement item value  --> €5,160.00
+
+Assessed total: €31,860.00
+VAT 20%: €6,372.00
+Total assessed: €38,232.00

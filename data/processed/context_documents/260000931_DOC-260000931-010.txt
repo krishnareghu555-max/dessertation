@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000931
+Assessor: SYN-Inspector-96919
+Address: 16 SYN-Street-96919, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 34 SYN-Street-34, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 18 096918
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Samsung QN65Q80B 65-inch Neo QLED Smart Television (Electronic devices): Replacement item value  --> €3,252.05
+  * Sony WH-1000XM5 wireless noise-canceling headphones (Electronic devices): Repair: materials €213.18, labor €33.92, disposal €2.90  --> €250.00
+  * Philips Hue Bridge v2 smart lighting controller (Electronic devices): Replacement item value  --> €1,778.79
+  * Hand-knotted wool area rug (Household contents): Repair: materials €225.96, labor €48.85, disposal €25.19  --> €300.00
+  * Solid walnut wooden dining table (Household contents): Repair: materials €676.09, labor €120.33, disposal €11.47  --> €807.89
+
+Assessed total: €6,388.73
+VAT 20%: €1,277.75
+Total assessed: €7,666.48

@@ -1,0 +1,17 @@
+Invoice No. F260001282
+Supplier: SYN-Contractor-63801
+Address: 864 SYN-Street-63801, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 00 063800
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Rear load-bearing brick wall section (Flat): Material €2,504.76, Labor €3,153.00, Disposal €342.24  ... €6,000.00
+  - Reinforced concrete window frame and sill (Flat): Replacement item value  ... €1,200.00
+  - Interior gypsum plaster finish on rear partition wall (Flat): Material €2,064.53, Labor €2,867.97, Disposal €1,067.50  ... €6,000.00
+  - Ceramic tile flooring section (Flat): Material €1,289.97, Labor €2,721.99, Disposal €988.04  ... €5,000.00
+  - Solid wood door frame assembly (Flat): Material €212.72, Labor €430.40, Disposal €156.88  ... €800.00
+
+Subtotal: €19,000.00
+VAT 20%: €3,800.00
+Total: €22,800.00

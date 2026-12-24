@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-23 SYN-Family-23
+- Policy ID: PZ-PHI-500000024
+- Claim ID: 260000923
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-08
+- Risk: Overvoltage
+- Cause of loss: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics
+- Contact address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+- Contact phone: SYN-Phone+884 26 000026
+- Contact IBAN: VLT00 0000 0000 0000 0000 27
+Damaged items
+- Samsung QN90B 65-inch Neo QLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €3000
+- Apple MacBook Pro 14-inch (M3 Max) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1900
+- Sony PlayStation 5 Digital Edition (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €384
+- ASUS ROG Strix B650-A Gaming Motherboard System (Desktop PC) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1300
+- Denon AVR-X3800H AV Receiver (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Policyholder Details
+I am SYN-Given-23 SYN-Family-23, submitting this claim under policy number PZ-PHI-500000024 for claim reference 260000923. My contact address is 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country, and I can be reached at SYN-Phone+884 26 000026. For any reimbursement related to this loss, please use the account VLT00 0000 0000 0000 0000 27.
+Incident Description
+On Tuesday, July 7, 2026, during a severe summer thunderstorm characterized by intense lightning and heavy rain, a catastrophic overvoltage event occurred at my occupied residence. The loss was caused by a lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics. This high-voltage spike entered via the municipal supply and traveled through our internal wiring, instantly destroying multiple high-value electronic devices across several rooms. I immediately took mitigating action by disconnecting all affected equipment from power to prevent further damage and arranged for a licensed building electrician to perform a professional assessment. The electrician confirmed external grid-induced overvoltage signatures and explicitly ruled out any internal wiring degradation or gradual wear as contributing factors.
+Damaged Items Narrative
+The surge caused total destruction to several key household electronics. In the living room, my Samsung QN90B 65-inch Neo QLED Smart TV was surge-fried; the main display and T-Con board are completely black with distinct burn marks around the rear power input. Also located in the living room, the Denon AVR-X3800H AV Receiver serving as our central audio hub was destroyed, with its amplifier sections blown and localized melting visible on the rear speaker terminals. In the guest bedroom, my Sony PlayStation 5 Digital Edition was fried; the power regulation module melted internally, emitting a burnt plastic odor and failing to power on. In the study, my custom ASUS ROG Strix desktop tower was destroyed, with both the graphics card and power supply unit showing catastrophic arcing damage on the PCB traces. Regarding the Apple MacBook Pro 14-inch found in the home office, although it sustained short-circuit damage, I am explicitly excluding it from this claim as it was temporarily provided by a visiting IT consultant and does not meet the ownership requirement. All remaining claimed items are verified as household-owned electronics damaged solely by this grid surge.
+Declarations
+I hereby confirm the following statements regarding this claim: The damaged household contents are OWNED by the policyholder / permanent household members. The insured location is used primarily for PRIVATE RESIDENTIAL purposes. There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy. IMMEDIATE MITIGATING ACTION was taken to prevent further damage. The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

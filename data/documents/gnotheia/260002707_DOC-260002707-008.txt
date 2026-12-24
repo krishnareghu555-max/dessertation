@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-7 SYN-Family-7
+- Policy ID: PZ-PHI-000000008
+- Claim ID: 260002707
+- Date of loss: 2026-07-19
+- Date reported: 2026-07-26
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+- Contact phone: SYN-Phone+884 10 000010
+- Contact IBAN: VLT00 0000 0000 0000 0000 11
+Damaged items
+- Samsung QN65Q80C Neo QLED 4K Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1650
+- Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Lenovo ThinkPad E14 Gen 4 Business Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+- Apple MacBook Air M2 Notebook Computer (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+I am SYN-Given-7 SYN-Family-7, submitting claim 260002707 under policy PZ-PHI-000000008. On the afternoon of July 19, 2026, a severe summer thunderstorm caused lightning-induced overvoltage that destroyed the heat pump EEV regulator and fan motor at my home, 10 SYN-Street-10, SYN-City-10. This surge also destroyed a Samsung TV in the living room, a PlayStation 5 in the bedroom, a ThinkPad laptop in the kitchen, a router in the hallway, and a MacBook Air in the home office. I took immediate mitigating action by disconnecting the equipment. I declare that the damaged household contents are owned by me, the property is used for private residential purposes with no increase in risk, and I allow inspection of the preserved damaged items.

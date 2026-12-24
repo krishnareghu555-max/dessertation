@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0721-SYN07-WND
+REPORT DATE: 2026-07-21
+LOCATION: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+SUBJECT: Convective Storm System and Wind Hazard Assessment
+1. EVENT OVERVIEW
+Between 19:30 and 21:15 local time on 2026-07-21, a rapidly intensifying severe summer thunderstorm cell impacted the specified coordinates. The system exhibited strong convective dynamics, including a localized mesocyclone, heavy precipitation cores, and intense electrical activity.
+2. METEOROLOGICAL MEASUREMENTS
+Primary data was sourced from certified reference station SYN-STN-07A, situated 2.8 kilometers northwest of the subject location. In strict accordance with national meteorological protocols, where direct on-site anemometry is not deployed, wind parameters are determined via calibrated spatial interpolation adjusted for local topographic exposure and surface roughness coefficients. This methodology satisfies the requirement for definitive wind speed determination at the incident site.
+Recorded parameters for the event window:
+- Peak Wind Gust: 76 km/h (bearing 250° WSW)
+- Sustained Wind Speed: 44 km/h
+- Maximum Precipitation Rate: 34 mm/hour
+- Total Accumulated Rainfall: 31.2 mm
+- Lightning Activity Density: 158 cloud-to-ground strikes per km²/hour
+- Barometric Pressure Drop: 9 hPa over 45 minutes (1014 hPa to 1005 hPa)
+- Ambient Temperature: 24°C to 19°C
+3. SEVERITY CLASSIFICATION
+The atmospheric event is officially classified as a SEVERE THUNDERSTORM (Category 3) with an associated HIGH WIND HAZARD. The recorded peak gust velocity exceeds the established national threshold for convective wind damage potential (65 km/h).
+4. HYDROLOGICAL AND ENVIRONMENTAL NOTES
+Surface hydrological monitoring indicates rapid runoff consistent with intense rainfall rates. Crucially, no subsurface hydrological anomalies, groundwater table elevation, or inundation mechanisms were detected in the monitored sector. The event was driven exclusively by atmospheric convection and surface wind dynamics, with no contribution from subsurface water sources.
+5. CONCLUSION
+The recorded atmospheric parameters confirm a severe convective storm with damaging wind gusts and heavy precipitation at the specified location during the reported timeframe. The intensity of the storm corresponds to conditions typically associated with significant physical impact on exposed structures and building envelopes. These meteorological findings serve as the technical environmental baseline for all subsequent structural assessments.
+AUTHORIZED BY:
+Dr. M. Varga, Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

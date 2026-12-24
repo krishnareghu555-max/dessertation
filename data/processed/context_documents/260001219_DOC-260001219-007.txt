@@ -1,0 +1,40 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-19
+- Policy ID: PZ-PHI-000000020
+- Claim ID: 260001219
+- Date of loss: 2026-08-21
+- Date reported: 2026-09-04
+- Risk: Theft
+- Cause of loss: Valuables stolen during a property viewing by someone posing as a prospective buyer
+- Loss summary: Damage to Household contents
+- Damage description: Valuables stolen during a property viewing by someone posing as a prospective buyer
+- Contact address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+- Contact phone: SYN-Phone+884 22 000022
+- Contact IBAN: VLT00 0000 0000 0000 0000 23
+Damaged items
+- Solid oak rectangular dining table (Household contents / Theft): REPLACEMENT  Estimated cost: €3700
+- Hand-knotted wool hallway runner rug (Household contents / Theft): REPLACEMENT  Estimated cost: €400
+- Leather upholstered study armchair (Household contents / Theft): REPLACEMENT  Estimated cost: €1900
+- Ceramic decorative display cabinet (Household contents / Theft): REPLACEMENT  Estimated cost: €2000
+- Brass-finished standing floor lamp (Household contents / Theft): REPLACEMENT  Estimated cost: €700
+Incident details
+- Property occupied: False
+- no signs of forced entry: True
+- Mitigation: Compiled a list of the missing belongings
+Claimant narrative
+Claimant Information
+Name: SYN-Given-19 SYN-Family-19 | Policy: PZ-PHI-000000020 | Claim: 260001219
+Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country | Phone: SYN-Phone+884 22 000022 | IBAN: VLT00 0000 0000 0000 0000 23
+Loss Event
+Date: 2026-08-21 | Reported: 2026-09-04 | Risk: Theft
+Cause: Valuables stolen during a property viewing by someone posing as a prospective buyer. Access was gained through unlocked doors with no forced entry on a clear summer afternoon.
+Damaged Items
+Solid oak dining table (dining area), wool hallway runner (hallway), leather study armchair (study), ceramic display cabinet (living room), and brass floor lamp (sitting area) were stolen.
+Declarations
+- Damaged contents are owned by my household.
+- Insured location is used for private residential purposes.
+- No material increases in risk, change of use, or long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection and have preserved documentation.
+- No keys were stolen.

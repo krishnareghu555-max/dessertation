@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-12 SYN-Family-90
+- Policy ID: PZ-PBI-000000091
+- Claim ID: 260001390
+- Date of loss: 2026-09-01
+- Date reported: 2026-09-04
+- Risk: Landslide, rockfall
+- Cause of loss: Landslide displaced fence segments and damaged boundary infrastructure
+- Loss summary: Damage to House
+- Damage description: Landslide displaced fence segments and damaged boundary infrastructure
+- Contact address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+- Contact phone: SYN-Phone+884 93 000093
+- Contact IBAN: VLT00 0000 0000 0000 0000 94
+Damaged items
+- Rear Reinforced Concrete Foundation Wall (House / Landslide, rockfall): REPAIR  Estimated cost: €7000
+- Load-Bearing Exterior Brickwork (House / Landslide, rockfall): REPAIR  Estimated cost: €5000
+- Internal Structural Support Beams (House / Landslide, rockfall): REPAIR  Estimated cost: €8000
+- Perimeter French Drain System (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €7500
+- Interior Plaster Finishes (Load Bearing Walls) (House / Landslide, rockfall): REPAIR  Estimated cost: €6000
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage
+Claimant narrative
+My name is SYN-Given-12 SYN-Family-90, and I am formally submitting this claim under policy number PZ-PBI-000000091 regarding the significant structural loss event that occurred at my insured residence on September 1, 2026. The property is located at 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country. On the evening of Tuesday, September 1, persistent heavy autumn rainfall combined with cool temperatures saturated the hillside terrain immediately abutting the rear of my home. This saturation triggered a natural landslide that displaced multiple fence segments and severely damaged the boundary infrastructure along the rear perimeter. The sudden soil displacement exerted immense hydrostatic and lateral pressure against the structural envelope of the house, leading to immediate and extensive damage to the building’s foundation and load-bearing components.
+As the earth mass slid, the rear reinforced concrete foundation wall was heavily undermined and cracked. The sliding soil scoured away the base of the wall, leaving the upper vertical sections unsupported and fractured longitudinally. This ground movement subsequently caused the load-bearing exterior brickwork on the rear garden-facing wall to shift outward, creating clear horizontal separation between the masonry units. Internally, the differential settlement of the ground beneath the compromised foundation zone has caused the timber structural support beams to warp and bow inward. Furthermore, the weight of the sliding soil completely crushed and collapsed the perimeter French drain system near the rear corner, and the resulting structural stress has propagated inward, creating vertical fissures in the interior plaster finishes on the rear load-bearing walls.
+The house was fully occupied at the time of the incident. I took immediate mitigating action to secure the property and prevent further deterioration. I promptly arranged for a professional structural engineer to conduct a comprehensive assessment of the damage. The engineer confirmed that the damage was caused solely by natural geological instability and the resulting landslide, with no evidence of prior neglect or maintenance failure. I have preserved all damaged areas in their current state and have compiled detailed photographic documentation to support this claim.
+Declarations:
+- The House is owned by me as the policyholder.
+- The insured location is used primarily for its intended residential purpose as specified in the policy.
+- There have been no material increases in risk, no change of property use, and no long-term unoccupancy.
+- Immediate mitigating action was taken to prevent further damage.
+- I allow inspection of the property and have preserved damaged items while providing photo documentation before any permanent repairs.

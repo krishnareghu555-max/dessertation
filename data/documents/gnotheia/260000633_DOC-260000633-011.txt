@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000633
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Kitchen ceiling plasterboard panel assembly (Flat): Replacement item value  --> €1,305.00
+  * Ceramic wall tiling covering rear wall (Flat): Replacement item value  --> €5,880.00
+  * Double-glazed kitchen window unit (Flat): Replacement item value  --> €1,020.00
+  * Built-in solid wood cabinetry run (Flat): Repair: materials €1,128.12, labor €2,860.80, disposal €511.08  --> €4,500.00
+  * Porcelain floor tiling (Flat): Repair: materials €2,856.28, labor €3,416.77, disposal €1,226.95  --> €7,500.00
+
+Assessed total: €20,205.00
+VAT 20%: €4,041.00
+Total assessed: €24,246.00

@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0802-LTN-05
+ISSUANCE DATE: 2026-08-02
+MONITORING STATION: SYN-05-ATM-01 (Primary Convective Weather Observatory)
+SUBJECT: Meteorological and Hydrological Assessment of Severe Convective Event
+LOCATION: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+EVENT PERIOD: 2026-08-02, 14:30 to 17:15 Local Standard Time
+1. EVENT CLASSIFICATION AND SUMMARY
+The National Hydrometeorological Institute confirms the occurrence of a severe summer thunderstorm system characterized by intense convective activity, heavy precipitation, and high-frequency cloud-to-ground lightning discharges. The event was classified under the SYN-STORM-SCALE as Level 4: Extreme Electrical and Convective Hazard. Atmospheric conditions during the specified period exhibited parameters consistent with a mature supercell structure, resulting in significant localized environmental stress.
+2. METEOROLOGICAL OBSERVATIONS AND MEASUREMENTS
+Data collected from Station SYN-05-ATM-01 and supplementary lightning detection arrays indicate the following critical measurements during the event window:
+- Atmospheric Pressure: Rapid barometric depression recorded, dropping from 1012 hPa at 14:00 to a minimum of 996 hPa at 15:45.
+- Wind Velocity: Sustained winds averaged 58 km/h, with peak gusts reaching 94 km/h at 15:12, oriented from the southwest quadrant.
+- Precipitation Accumulation: Total rainfall measured at 48.6 mm within a two-hour interval, with peak intensity exceeding 22 mm per hour between 15:00 and 15:30.
+- Lightning Activity: The integrated lightning detection network recorded 142 cloud-to-ground (CG) flashes within a 5-kilometer radius of the subject location. A direct atmospheric discharge strike was triangulated at a distance of 0.8 kilometers from the reference coordinates.
+- Electrical Potential Gradient: Pre-strike atmospheric electric field measurements exceeded 28 kV/m, indicating a highly charged environment conducive to significant transient overvoltage phenomena in localized structures.
+- Temperature: Ambient air temperature decreased from 28.4°C pre-event to 21.7°C post-event, consistent with downdraft cooling associated with severe convection.
+3. HYDROLOGICAL AND ENVIRONMENTAL IMPACT ASSESSMENT
+The combination of rapid pressure changes, high wind shear, and intense electrical activity created extreme environmental conditions. The recorded lightning density and proximity of the direct strike confirm a high probability of induced electromagnetic transients affecting the immediate vicinity. Hydrological monitoring indicates no fluvial flooding or surface water accumulation exceeding standard urban drainage thresholds at the specified coordinates; the primary environmental hazard was strictly atmospheric and electrical in nature.
+4. OFFICIAL CONCLUSION
+Based on the compiled telemetry, radar imagery, and ground station data, the National Hydrometeorological Institute officially verifies that a severe thunderstorm with extreme lightning activity occurred at the specified location and time. The meteorological parameters recorded are fully consistent with the environmental conditions required to generate significant electrical overvoltage effects within localized structures. This report serves as the definitive technical record of the atmospheric event for the referenced date and coordinates.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Researcher-04
+Senior Meteorologist, Convective Weather Division
+National Hydrometeorological Institute (NHMI)
+Official Seal Applied

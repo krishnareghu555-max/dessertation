@@ -1,0 +1,17 @@
+Invoice No. F260002908
+Supplier: SYN-Contractor-83186
+Address: 269 SYN-Street-83186, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 083185
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Dark grey fabric sectional sofa (Household contents): Material €2,429.74, Labor €772.28, Disposal €471.94  ... €3,673.96
+  - Solid oak wooden coffee table (Household contents): Replacement item value  ... €2,913.86
+  - White cotton duvet cover set (Household contents): Replacement item value  ... €733.03
+  - Ceramic decorative floor vase (Household contents): Replacement item value  ... €5,937.53
+  - Main entrance door lock cylinder assembly (Household contents): Material €1,175.60, Labor €250.80, Disposal €80.36  ... €1,506.76
+
+Subtotal: €14,765.14
+VAT 20%: €2,953.03
+Total: €17,718.17

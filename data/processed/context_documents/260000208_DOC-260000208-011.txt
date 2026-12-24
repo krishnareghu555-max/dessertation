@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000208
+Assessor: SYN-Inspector-87993
+Address: 81 SYN-Street-87993, SYN-City-03, KRP-47 01, SYN-Country
+Property Address: 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 92 087992
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Double-glazed aluminum basement window unit (House): Replacement item value  --> €1,860.00
+  * Reinforced concrete foundation retaining wall (House): Repair: materials €2,321.95, labor €5,208.77, disposal €1,269.28  --> €8,800.00
+  * Cast concrete basement floor slab (House): Repair: materials €3,168.66, labor €5,524.41, disposal €1,986.93  --> €10,680.00
+  * Steel I-beam support column (House): Repair: materials €2,078.92, labor €3,999.68, disposal €1,421.40  --> €7,500.00
+  * Brick veneer facade section (House): Repair: materials €3,474.88, labor €4,457.65, disposal €1,167.47  --> €9,100.00
+
+Assessed total: €37,940.00
+VAT 20%: €7,588.00
+Total assessed: €45,528.00

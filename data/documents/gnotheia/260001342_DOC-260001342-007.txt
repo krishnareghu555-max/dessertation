@@ -1,0 +1,16 @@
+Invoice No. F260001342
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Solid teak wood folding bistro table (Household contents): Material €2,030.52, Labor €404.62, Disposal €148.41  ... €2,583.55
+  - Grey synthetic wicker garden chair (Household contents): Replacement item value  ... €785.26
+  - Heavy-duty navy blue canvas patio umbrella (Household contents): Material €1,272.22, Labor €192.85, Disposal €310.80  ... €1,775.87
+  - Large terracotta decorative planter (Household contents): Replacement item value  ... €299.94
+
+Subtotal: €5,444.62
+VAT 20%: €1,088.92
+Total: €6,533.54

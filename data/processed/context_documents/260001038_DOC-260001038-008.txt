@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001038
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-07-30
+
+Damage assessment:
+  * Reinforced concrete foundation slab segment (House): Repair: materials €1,860.78, labor €3,707.32, disposal €1,931.90  --> €7,500.00
+  * Load-bearing masonry partition wall (House): Repair: materials €2,154.95, labor €4,745.14, disposal €2,599.91  --> €9,500.00
+  * Timber roof truss assembly section (House): Repair: materials €2,163.41, labor €3,183.49, disposal €1,829.35  --> €7,176.25
+  * External rendered facade panel (House): Repair: materials €395.38, labor €843.60, disposal €161.02  --> €1,400.00
+  * Basement interior drywall lining (House): Repair: materials €2,664.47, labor €3,766.05, disposal €1,069.48  --> €7,500.00
+
+Assessed total: €33,076.25
+VAT 20%: €6,615.25
+Total assessed: €39,691.50

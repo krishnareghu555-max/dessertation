@@ -1,0 +1,18 @@
+Invoice No. F260001448
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Household contents (Household contents): Material €1,326.33, Labor €278.99, Disposal €197.29  ... €1,802.61
+  - Panasonic NN-ST681W Countertop Microwave Oven (Electronic devices): Replacement item value  ... €1,935.07
+  - Samsung QN55Q60B 55-inch 4K UHD Smart TV (Electronic devices): Replacement item value  ... €1,771.44
+  - Sony PlayStation 5 Digital Edition CFI-1200B (Electronic devices): Replacement item value  ... €693.45
+  - Apple MacBook Air M1 A2337 13-inch Laptop (Electronic devices): Replacement item value  ... €2,301.10
+  - TP-Link Archer AX50 Wi-Fi 6 Wireless Router (Electronic devices): Replacement item value  ... €566.83
+
+Subtotal: €9,070.50
+VAT 20%: €1,814.10
+Total: €10,884.60

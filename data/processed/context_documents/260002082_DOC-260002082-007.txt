@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-25
+Station ID: SYN-WS-05-KRP-01
+Event Classification: ATM-ELE-20260725-05
+Geographical Reference: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+SYNOPSIS:
+This report documents the atmospheric conditions recorded by the NHMI regional monitoring network on July 25, 2026, in the vicinity of the referenced coordinates. The assessment focuses exclusively on synoptic parameters, convective instability metrics, and atmospheric electrical activity observed during the evening hours.
+METEOROLOGICAL OBSERVATIONS:
+Between 16:00 and 20:00 local time, the regional synoptic environment transitioned from a stable high-pressure ridge to a zone of localized convective development. Surface observations indicated a peak ambient temperature of 34.2°C, followed by a rapid thermodynamic shift as moisture advection increased. Relative humidity rose from 42% to 78%, while barometric pressure declined from 1012 hPa to 1008 hPa. Wind patterns shifted from light southerly flows (12 km/h) to gusty northwesterly currents reaching 45 km/h during convective onset.
+ATMOSPHERIC ELECTRICAL ACTIVITY:
+The NHMI Lightning Detection Network (LDN) and atmospheric electric field sensors registered significant electrical discharge activity. Between 18:30 and 19:45, a total of 14 cloud-to-ground and intra-cloud discharges were recorded within a 15-kilometer radius of the reference location. Ground-level atmospheric electric field intensity peaked at 8.4 kV/m at 18:52, indicating strong charge separation within the lower troposphere. Radar reflectivity data confirmed the presence of moderate convective cells with vertical development extending to approximately 5,500 meters above mean sea level.
+THERMODYNAMIC PARAMETERS:
+Convective Available Potential Energy (CAPE) reached 1,850 J/kg, with a Lifted Index (LI) of -4.2 and a K-Index of 32.5. These values exceed the established threshold for moderate electrical storm development. The rapid drop in atmospheric pressure, combined with high-frequency electromagnetic pulses from the recorded lightning discharges, creates a physical environment scientifically consistent with transient electromagnetic interference affecting surface-level electrical transmission networks.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, the event is classified as "Moderate Localized Electrical Storm Activity" (Level 3 on the NHMI Convective Scale). The atmospheric conditions documented herein are consistent with the generation of high-voltage transients and electromagnetic disturbances in the immediate vicinity of the referenced coordinate.
+AUTHORIZATION:
+Dr. E. V. Kovač
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)

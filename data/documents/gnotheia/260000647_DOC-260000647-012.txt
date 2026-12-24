@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000647
+Assessor: SYN-Inspector-69476
+Address: 545 SYN-Street-69476, SYN-City-06, KRP-28 01, SYN-Country
+Property Address: 50 SYN-Street-50, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 75 069475
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Load-bearing masonry wall (House): Repair: materials €4,029.69, labor €5,031.75, disposal €438.56  --> €9,500.00
+  * Gypsum plasterboard partition wall (House): Replacement item value  --> €9,500.00
+  * Double-glazed aluminum casement window (House): Replacement item value  --> €1,900.00
+  * Porcelain ceramic tiled floor (House): Repair: materials €3,392.25, labor €7,175.69, disposal €932.06  --> €11,500.00
+  * Solid timber door frame (House): Replacement item value  --> €1,400.00
+
+Assessed total: €33,800.00
+VAT 20%: €6,760.00
+Total assessed: €40,560.00

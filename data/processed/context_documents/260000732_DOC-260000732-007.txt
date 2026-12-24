@@ -1,0 +1,18 @@
+Invoice No. F260000732
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Grey fabric armchair (Household contents): Material €1,219.75, Labor €417.68, Disposal €331.66  ... €1,969.09
+  - Wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid wood sideboard (Household contents): Material €1,436.76, Labor €234.06, Disposal €93.06  ... €1,763.88
+  - Collection of hardcover books (Household contents): Material €91.19, Labor €37.44, Disposal €19.05  ... €147.68
+  - Cotton throw blankets (Household contents): Material €231.54, Labor €98.86, Disposal €19.60  ... €350.00
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €574.21, Labor €659.63, Disposal €322.62  ... €1,556.46
+
+Subtotal: €6,137.11
+VAT 20%: €1,227.42
+Total: €7,364.53

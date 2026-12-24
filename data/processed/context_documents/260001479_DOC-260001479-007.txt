@@ -1,0 +1,18 @@
+Invoice No. F260001479
+Supplier: SYN-Contractor-28282
+Address: 310 SYN-Street-28282, SYN-City-02, KRP-70 01, SYN-Country
+Phone: SYN-Phone+884 81 028281
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €263.52, Labor €68.35, Disposal €18.13  ... €350.00
+  - Solid oak wooden sideboard cabinet (Household contents): Material €1,017.39, Labor €415.36, Disposal €289.51  ... €1,722.26
+  - Heavy cotton blackout curtains (Household contents): Material €237.25, Labor €94.94, Disposal €17.81  ... €350.00
+  - Wool blend throw blanket (Household contents): Material €237.55, Labor €65.45, Disposal €47.00  ... €350.00
+  - Fabric-upholstered lounge chair (Household contents): Material €388.99, Labor €86.70, Disposal €31.37  ... €507.06
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €434.20, Labor €573.47, Disposal €247.59  ... €1,255.26
+
+Subtotal: €4,534.58
+VAT 20%: €906.92
+Total: €5,441.50

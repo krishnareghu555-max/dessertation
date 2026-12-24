@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001161
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €965.47, labor €308.59, disposal €55.28  --> €1,329.34
+  * Samsung QN65Q80B 65-Inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €2,930.73
+  * Apple MacBook Pro 14-Inch Laptop (M2 Max) (Electronic devices): Repair: materials €1,681.01, labor €105.68, disposal €172.97  --> €1,959.66
+  * TP-Link Deco XE75 Mesh WiFi System (Electronic devices): Repair: materials €487.31, labor €126.32, disposal €44.25  --> €657.88
+
+Assessed total: €6,877.61
+VAT 20%: €1,375.52
+Total assessed: €8,253.13

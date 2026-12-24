@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000612
+Assessor: SYN-Inspector-73383
+Address: 456 SYN-Street-73383, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 15 SYN-Street-15, SYN-City-05, KRP-01 01, SYN-Country
+Phone: SYN-Phone+884 82 073382
+Calculation Date: 2026-09-30
+
+Damage assessment:
+  * Plasterboard Ceiling Panels (Flat): Repair: materials €370.08, labor €858.21, disposal €171.71  --> €1,400.00
+  * Painted Drywall Surface Coating (Flat): Repair: materials €1,648.96, labor €2,622.67, disposal €528.37  --> €4,800.00
+  * Solid Core Internal Access Door (Flat): Replacement item value  --> €680.00
+  * Fixed Glazing Window Frame Unit (Flat): Repair: materials €273.08, labor €566.26, disposal €204.66  --> €1,044.00
+  * Integrated Kitchen Storage Cabinetry (Flat): Repair: materials €3,909.42, labor €7,985.70, disposal €1,754.88  --> €13,650.00
+
+Assessed total: €21,574.00
+VAT 20%: €4,314.80
+Total assessed: €25,888.80

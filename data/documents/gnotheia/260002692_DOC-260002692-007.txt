@@ -1,0 +1,18 @@
+Invoice No. F260002692
+Supplier: SYN-Contractor-39969
+Address: 9 SYN-Street-39969, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 68 039968
+Issue Date: 2026-09-22
+Due Date: 2026-10-06
+
+Items:
+  - Rear load-bearing masonry wall (House): Material €2,384.01, Labor €6,497.09, Disposal €1,118.90  ... €10,000.00
+  - Ground floor reinforced concrete slab (House): Material €3,468.55, Labor €6,382.43, Disposal €2,149.02  ... €12,000.00
+  - Timber-framed casement windows (House): Replacement item value  ... €2,000.00
+  - Internal plasterboard partition walls (House): Material €2,820.17, Labor €5,282.08, Disposal €1,897.75  ... €10,000.00
+  - Roof gutter drainage system (House): Material €3,237.96, Labor €5,254.12, Disposal €2,135.79  ... €10,627.87
+  - Masonry chimney stack (House): Material €3,146.11, Labor €3,806.31, Disposal €1,047.58  ... €8,000.00
+
+Subtotal: €52,627.87
+VAT 20%: €10,525.57
+Total: €63,153.44

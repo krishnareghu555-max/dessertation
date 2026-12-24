@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001663
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-09-22
+
+Damage assessment:
+  * Timber window frame and sash assembly (House): Repair: materials €472.19, labor €859.29, disposal €468.52  --> €1,800.00
+  * Gypsum drywall partition paneling (House): Repair: materials €2,364.17, labor €3,256.60, disposal €1,259.23  --> €6,880.00
+  * Plywood subfloor sheeting (House): Repair: materials €1,262.81, labor €3,443.53, disposal €1,014.69  --> €5,721.03
+  * Hardwood skirting board molding (House): Repair: materials €42.17, labor €136.96, disposal €70.87  --> €250.00
+  * Exterior brick facade mortar joints (House): Repair: materials €2,304.16, labor €3,377.04, disposal €1,676.37  --> €7,357.57
+
+Assessed total: €22,008.60
+VAT 20%: €4,401.72
+Total assessed: €26,410.32

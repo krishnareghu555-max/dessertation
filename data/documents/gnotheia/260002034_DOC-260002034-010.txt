@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002034
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-09-10
+
+Damage assessment:
+  * Solid oak parquet flooring (House): Repair: materials €2,301.12, labor €4,477.98, disposal €720.90  --> €7,500.00
+  * Gypsum plasterboard ceiling panel (House): Replacement item value  --> €1,440.00
+  * Internal partition wall plaster finish (House): Repair: materials €2,531.54, labor €5,039.11, disposal €1,929.35  --> €9,500.00
+  * Varnished wooden skirting boards (House): Repair: materials €89.18, labor €117.68, disposal €43.14  --> €250.00
+
+Assessed total: €18,690.00
+VAT 20%: €3,738.00
+Total assessed: €22,428.00

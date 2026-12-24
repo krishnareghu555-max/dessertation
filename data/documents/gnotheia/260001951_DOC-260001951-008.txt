@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001951
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Load-bearing wooden attic floor joists (Southern section) (House): Repair: materials €3,382.50, labor €7,077.81, disposal €1,039.69  --> €11,500.00
+  * Roof sheathing plywood panels (North ridge area) (House): Repair: materials €524.34, labor €737.95, disposal €192.71  --> €1,455.00
+  * Galvanized steel electrical conduit run (Main attic distribution line) (House): Replacement item value  --> €7,500.00
+  * Mineral wool thermal insulation batts (Full attic span) (House): Replacement item value  --> €3,400.00
+  * Aluminum mesh eave ventilation grilles (West gable ends) (House): Repair: materials €770.86, labor €1,278.55, disposal €350.59  --> €2,400.00
+
+Assessed total: €26,255.00
+VAT 20%: €5,251.00
+Total assessed: €31,506.00

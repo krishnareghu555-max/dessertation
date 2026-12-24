@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-39
+- Policy ID: PZ-PBI-000000040
+- Claim ID: 260000939
+- Date of loss: 2026-08-31
+- Date reported: 2026-09-03
+- Risk: Fire
+- Cause of loss: Kitchen fire from unattended cooking spread to built-in cabinets and wall surfaces
+- Loss summary: Damage to Flat
+- Damage description: Kitchen fire from unattended cooking spread to built-in cabinets and wall surfaces
+- Contact address: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+- Contact phone: SYN-Phone+884 42 000042
+- Contact IBAN: VLT00 0000 0000 0000 0000 43
+Damaged items
+- Particleboard kitchen base cabinet carcass beneath gas hob (Flat / Fire): REPLACEMENT  Estimated cost: €12500
+- Wall-mounted ceramic tile splashback panel behind cooktop (Flat / Fire): REPAIR  Estimated cost: €1500
+- Plasterboard interior wall partition adjacent to oven unit (Flat / Fire): REPAIR  Estimated cost: €5500
+- Fixed laminate flooring planks surrounding stove perimeter (Flat / Fire): REPAIR  Estimated cost: €3200
+- Solid wood internal kitchen entrance door frame (Flat / Fire): REPAIR  Estimated cost: €650
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+My name is SYN-Given-13 SYN-Family-39, policyholder PZ-PBI-000000040. On the afternoon of August 31, 2026, a fire ignited in the kitchen of my Flat at 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country, due to unattended cooking. Under extreme summer heat, the flames spread rapidly, causing significant structural damage to the Flat. I immediately extinguished the fire, secured the property, and arranged for professional assessment.
+Declarations:
+- The Flat is owned by me and used primarily for residential purposes.
+- There have been no material increases in risk or changes to property use.
+- Immediate mitigating actions were taken to prevent further damage.
+- I allow inspection and have preserved the Flat for assessment.

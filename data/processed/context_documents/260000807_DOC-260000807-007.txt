@@ -1,0 +1,17 @@
+Invoice No. F260000807
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Ground floor external wall cavity insulation panels (House): Replacement item value  ... €1,500.00
+  - Cast iron soil stack pipe section (ground floor run) (House): Replacement item value  ... €12,000.00
+  - Interior ground floor plasterboard wall lining (House): Material €3,813.05, Labor €6,106.65, Disposal €2,080.30  ... €12,000.00
+  - Wooden subfloor boarding (affected perimeter zone) (House): Material €2,087.45, Labor €4,216.08, Disposal €1,696.47  ... €8,000.00
+  - Sanitary waste connection fitting (soil branch junction) (House): Replacement item value  ... €800.00
+
+Subtotal: €34,300.00
+VAT 20%: €6,860.00
+Total: €41,160.00

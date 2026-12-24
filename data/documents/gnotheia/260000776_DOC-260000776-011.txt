@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000776
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Ground-floor aluminum window frame (House): Replacement item value  --> €1,780.00
+  * Tempered safety glass pane (House): Replacement item value  --> €7,500.00
+  * Multi-point window locking mechanism (House): Replacement item value  --> €1,820.00
+  * Exterior oak window sill (House): Replacement item value  --> €1,900.00
+  * Interior gypsum plasterboard wall section (House): Replacement item value  --> €3,536.58
+
+Assessed total: €16,536.58
+VAT 20%: €3,307.32
+Total assessed: €19,843.90

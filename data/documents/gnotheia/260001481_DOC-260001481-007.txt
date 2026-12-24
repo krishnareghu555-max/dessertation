@@ -1,0 +1,17 @@
+Invoice No. F260001481
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Large solid-oak dining table (Household contents): Replacement item value  ... €2,948.61
+  - Blue three-seater fabric sofa (Household contents): Replacement item value  ... €3,995.06
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Tall double-door wooden wardrobe (Household contents): Replacement item value  ... €2,268.19
+  - Leather-upholstered armchair (Household contents): Replacement item value  ... €1,853.89
+
+Subtotal: €11,415.75
+VAT 20%: €2,283.15
+Total: €13,698.90

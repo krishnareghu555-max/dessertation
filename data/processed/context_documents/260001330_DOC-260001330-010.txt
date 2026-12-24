@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001330
+Assessor: SYN-Inspector-74428
+Address: 502 SYN-Street-74428, SYN-City-08, KRP-92 01, SYN-Country
+Property Address: 33 SYN-Street-33, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 27 074427
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Basement submersible sump pump (House): Replacement item value  --> €7,600.00
+  * Interior wall waterproofing membrane (House): Repair: materials €3,193.03, labor €6,159.42, disposal €547.55  --> €9,900.00
+  * Floor slab expansion joint sealant (House): Repair: materials €2,878.97, labor €5,029.17, disposal €1,928.63  --> €9,836.77
+  * Perimeter drainage outlet pipe (House): Repair: materials €32.27, labor €48.99, disposal €28.74  --> €110.00
+  * Lower wall gypsum board paneling (House): Replacement item value  --> €9,500.00
+
+Assessed total: €36,946.77
+VAT 20%: €7,389.35
+Total assessed: €44,336.12

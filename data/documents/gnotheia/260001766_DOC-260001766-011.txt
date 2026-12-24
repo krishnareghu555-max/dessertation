@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001766
+Assessor: SYN-Inspector-77283
+Address: 360 SYN-Street-77283, SYN-City-03, KRP-77 01, SYN-Country
+Property Address: 69 SYN-Street-69, SYN-City-09, KRP-79 01, SYN-Country
+Phone: SYN-Phone+884 82 077282
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Solid wood open shelving unit (Household contents): Repair: materials €455.82, labor €134.05, disposal €119.25  --> €709.12
+  * Cotton woven storage baskets (Household contents): Repair: materials €94.87, labor €40.09, disposal €15.04  --> €150.00
+  * Natural rubber floor mat (Household contents): Repair: materials €156.99, labor €24.26, disposal €46.25  --> €227.50
+  * Cardboard archive storage box (Household contents): Replacement item value  --> €140.00
+  * Wicker laundry hamper (Household contents): Repair: materials €108.78, labor €14.36, disposal €26.86  --> €150.00
+  * Waterleakage expenses (Waterleakage expenses): Service: materials €404.84, labor €572.71, disposal €308.90  --> €1,286.45
+
+Assessed total: €2,663.07
+VAT 20%: €532.61
+Total assessed: €3,195.68

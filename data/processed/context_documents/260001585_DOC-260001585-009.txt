@@ -1,0 +1,27 @@
+National Hydrometeorological Institute (NHMI)
+Operational Meteorology and Hydrology Division
+Official Meteorological Event Assessment
+Reference: NHMI-2026-0704-ATM-SYN08
+Date of Issue: 2026-07-04
+Subject: Meteorological Conditions and Hydrological Analysis regarding the event occurring at 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country.
+1. Event Classification:
+On 2026-07-04, the local jurisdiction of SYN-City-08 was subjected to a high-intensity convective weather system classified as a Severe Summer Thunderstorm. The atmospheric configuration was characterized by rapid vertical instability, localized convective cells, and significant precipitation output. The event duration peaked between 13:30 and 15:45 Local Time.
+2. Meteorological Measurements:
+Data retrieved from the nearest operational monitoring station (ID: SYN-MET-08-A), located within a 2km radius of the subject coordinates, indicates the following parameters during the peak event window:
+- Cumulative Precipitation: 54.2 mm (recorded within a 110-minute window).
+- Peak Intensity: 31 mm per hour.
+- Wind Gusts: Maximum recorded gust of 86 km/h.
+- Atmospheric Pressure: Rapid drop of 5 hPa preceding the precipitation onset.
+- Temperature: Ambient air temperature remained between 24°C and 26°C.
+3. Hydrological Analysis:
+The hydrological assessment confirms that the primary mechanism of water ingress was driven by direct atmospheric precipitation. The intensity of the rainfall exceeded the standard runoff capacity of the immediate surface environment, leading to localized surface saturation.
+Crucially, soil moisture sensors and piezometric readings from the local monitoring network indicate that the water table remained stable and significantly below the foundation level of the subject structure. There is no hydrological evidence suggesting the presence of rising damp, groundwater saturation, or lateral seepage from adjacent bodies of water. The moisture accumulation observed is consistent with surface saturation and direct impingement of rainwater against vertical structural surfaces.
+4. Severity Classification:
+Based on the National Meteorological Hazard Scale, this event is classified as:
+- Severity Level: HIGH (Category 3).
+- Risk Type: Atmospheric Precipitation / Convective Storm.
+5. Conclusion:
+The meteorological and hydrological data recorded on 2026-07-04 at the specified location confirm a localized event of severe atmospheric precipitation. The conditions observed—specifically high-intensity rainfall without concurrent groundwater rise—are technically consistent with the definition of atmospheric precipitation events. This report verifies the environmental conditions present at the time of the incident.
+Signed,
+Dr. A. Synov, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

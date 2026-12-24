@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001060
+Assessor: SYN-Inspector-32011
+Address: 43 SYN-Street-32011, SYN-City-01, KRP-73 01, SYN-Country
+Property Address: 63 SYN-Street-63, SYN-City-03, KRP-37 01, SYN-Country
+Phone: SYN-Phone+884 10 032010
+Calculation Date: 2026-07-27
+
+Damage assessment:
+  * Rear Load-Bearing Brick Wall (House): Repair: materials €2,256.47, labor €4,962.27, disposal €2,281.26  --> €9,500.00
+  * Double-Glazed Aluminum Casement Window (House): Replacement item value  --> €1,900.00
+  * External Cement Render Finish (House): Repair: materials €2,098.03, labor €4,194.86, disposal €1,207.11  --> €7,500.00
+
+Assessed total: €18,900.00
+VAT 20%: €3,780.00
+Total assessed: €22,680.00

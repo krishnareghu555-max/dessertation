@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0830-07-LT
+DATE OF ISSUE: 2026-08-30
+REPORTING AUTHORITY: NHMI Regional Atmospheric Monitoring Division
+SUBJECT: Severe Convective Thunderstorm and Electrical Discharge Activity
+LOCATION OF IMPACT: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+EVENT SUMMARY:
+On 2026-08-30, during the late afternoon period (14:00–18:00 local time), the SYN-City-07 region was impacted by a high-intensity convective weather system. The system is classified as a severe summer thunderstorm characterized by rapid vertical development, intense precipitation, and a high frequency of electrical discharges. Automated meteorological stations within a 5-kilometer radius of the specified coordinates recorded parameters exceeding national severe-weather thresholds.
+METEOROLOGICAL MEASUREMENT DATA:
+Data collected from primary monitoring station SYN-MET-07-A and corroborated by secondary station SYN-MET-07-B during the event window:
+- Precipitation Intensity: Peak rate of 48.2 mm/hour (15-minute interval). Cumulative 6-hour total: 92.5 mm.
+- Wind Velocity: Sustained winds averaging 42 km/h. Maximum recorded gust: 104 km/h (Beaufort Scale 10).
+- Atmospheric Pressure: Rapid barometric fall of 4.8 hPa within a 45-minute period preceding the core passage.
+- Temperature & Humidity: Ambient temperature 27°C; Dew point 23°C. High convective available potential energy (CAPE) estimated at >2,800 J/kg.
+- Electrical Activity: Significant lightning density recorded. Cloud-to-ground (CG) strike density reached 152 strikes/km²/hour. Multiple discharge channels were tracked within 1.5 kilometers of the reported location coordinates.
+SEVERITY CLASSIFICATION:
+Based on the NHMI Convective Storm Severity Index (CSSI), this event is classified as Category 3 (Severe). The combination of extreme lightning density, high-velocity gust fronts, and rapid pressure fluctuations indicates a high-energy atmospheric disturbance.
+METEOROLOGICAL IMPACT ASSESSMENT:
+The recorded atmospheric conditions are consistent with the generation of high-voltage electromagnetic transients. The proximity of cloud-to-ground discharge channels to the specified location created a strong electrostatic field gradient and induced voltage potentials in the local low-voltage distribution network. These parameters confirm an external atmospheric forcing event capable of causing overvoltage surges in fixed building installations and electrical infrastructure.
+The observed data explicitly excludes secondary hydrological inundation or groundwater rise as contributing factors. The primary mechanism for infrastructure stress during this event is attributed to atmospheric electrical induction and associated power-grid transients.
+This report certifies the occurrence of the described meteorological event and provides the technical basis for assessing weather-related infrastructure impact.
+AUTHORIZED SIGNATURE:
+Dr. A. Voss
+Senior Atmospheric Physicist
+National Hydrometeorological Institute (NHMI)

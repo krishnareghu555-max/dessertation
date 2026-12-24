@@ -1,0 +1,15 @@
+Invoice No. F260001485
+Supplier: SYN-Contractor-10650
+Address: 660 SYN-Street-10650, SYN-City-10, KRP-46 01, SYN-Country
+Phone: SYN-Phone+884 49 010649
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - uPVC double-glazed window frame assembly (Flat): Material €377.70, Labor €580.19, Disposal €242.11  ... €1,200.00
+  - Interior gypsum plasterboard wall lining (Flat): Material €1,427.82, Labor €3,341.82, Disposal €1,230.36  ... €6,000.00
+  - Solid timber door frame casing (Flat): Material €187.45, Labor €516.01, Disposal €96.54  ... €800.00
+
+Subtotal: €8,000.00
+VAT 20%: €1,600.00
+Total: €9,600.00

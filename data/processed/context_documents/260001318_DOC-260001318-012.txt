@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001318
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,344.28, labor €621.30, disposal €15.12  --> €1,980.70
+  * Samsung QN55Q80B 55-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €1,536.21
+  * Sony PlayStation 5 Slim Digital Edition (Electronic devices): Repair: materials €509.81, labor €54.49, disposal €80.67  --> €644.97
+  * Apple iMac 24-inch M3 (Midnight) (Electronic devices): Replacement item value  --> €1,632.77
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €615.85
+  * Denon AVR-X3800H AV Surround Receiver (Electronic devices): Replacement item value  --> €1,635.26
+
+Assessed total: €8,045.76
+VAT 20%: €1,609.15
+Total assessed: €9,654.91

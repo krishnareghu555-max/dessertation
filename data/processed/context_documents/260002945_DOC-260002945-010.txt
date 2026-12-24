@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT DATE: 2026-08-16
+EVENT DATE: 2026-08-16
+LOCATION: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+MONITORING STATION ID: SYN-MET-08-48
+EVENT CLASSIFICATION: SEVERE CONVECTIVE THUNDERSTORM WITH HIGH-FREQUENCY LIGHTNING
+SYNOPTIC OVERVIEW:
+On 2026-08-16, the region surrounding SYN-City-08 experienced a rapidly intensifying severe convective system during the late afternoon period. The event was characterized by extreme atmospheric instability, high precipitable water content, and frequent electrical discharges. NHMI ground-based radar and lightning detection networks recorded a concentrated surge of meteorological activity centered within a 2-kilometer radius of the monitored coordinate. The synoptic pattern indicates a classic severe summer thunderstorm cell with strong updrafts and significant charge separation.
+METEOROLOGICAL MEASUREMENTS:
+Data aggregated from primary station SYN-MET-08-48 and regional lightning mapping arrays confirm the following peak parameters during the event window (14:30–17:45 local time):
+- Maximum Wind Gust: 98 km/h (recorded at 15:42)
+- Peak Hourly Precipitation: 42.5 mm/h (cumulative total: 58.2 mm)
+- Lightning Strike Density: 142 cloud-to-ground (CG) flashes per km² per hour
+- Barometric Pressure Drop: 8.4 hPa within 45 minutes preceding peak intensity
+- Ambient Temperature: 28.4°C pre-storm, dropping to 22.1°C post-frontal passage
+- Relative Humidity: 94% at maximum convective development
+ELECTRICAL AND HYDROLOGICAL IMPACT ASSESSMENT:
+The recorded lightning strike density exceeds the national threshold for severe electrical infrastructure stress by a factor of 4.2. High-amplitude electromagnetic transients associated with direct and near-field cloud-to-ground discharges were detected on the regional power distribution network. These transient surges are consistent with rapid voltage spikes capable of inducing overvoltage conditions in low-voltage municipal grids and connected electrical loads. Concurrently, rapid surface runoff was observed due to soil saturation limits being exceeded, though primary hydrological flooding remained restricted to localized drainage channels.
+CONCLUSION:
+This report certifies the occurrence of a severe meteorological event consistent with the described electrical and environmental impacts. All data presented herein are sourced from calibrated NHMI instrumentation and verified lightning detection networks.
+AUTHORIZED SIGNATURE:
+Dr. L. Novak, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Reference: NHMI-EVT-2026-08-16-48

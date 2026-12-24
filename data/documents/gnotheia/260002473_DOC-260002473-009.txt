@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL SEVERE WEATHER EVENT REPORT
+REPORT REFERENCE: NHMI-2026-06-26-CONV-HAIL-0089
+ISSUANCE DATE: 2026-06-26
+STATION IDENTIFIER: SYN-WS-06-KRP28
+OBSERVATION ZONE: KRP-28 SECTOR 01
+LOCATION OF RECORD:
+76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Large Hail / High-Impact Atmospheric Precipitation
+METEOROLOGICAL OBSERVATIONS:
+On 2026-06-26, between 14:10 and 15:45 Local Standard Time, the SYN-WS-06-KRP28 monitoring station recorded a rapidly intensifying convective weather system consistent with a severe summer thunderstorm. Synoptic analysis confirms the development of a strong supercellular structure with high vertical wind shear.
+Recorded meteorological parameters for the event window are as follows:
+- Peak Gust Wind Speed: 104 km/h (Northwest quadrant)
+- One-Hour Precipitation Accumulation: 48.2 mm
+- Hailstone Diameter: Maximum recorded size of 3.8 cm (confirmed via ground sensors and radar reflectivity)
+- Barometric Pressure: Rapid drop of 5.1 hPa within 40 minutes preceding storm onset
+- Lightning Strike Density: 142 strikes per square kilometer within a 5 km radius of the observation zone
+- Temperature Differential: 9.2°C drop from pre-storm ambient conditions
+SEVERITY CLASSIFICATION:
+Category 3 Severe Convective Hazard (NHMI Operational Scale)
+Risk Profile: High-velocity hail impact, convective wind loading, rapid atmospheric water accumulation.
+HYDROLOGICAL & ATMOSPHERIC ANALYSIS:
+Hydrological monitoring networks across the KRP-28 sector indicate that all water ingress vectors during this event were of direct atmospheric origin. Groundwater table levels remained stable at baseline seasonal averages, with no recorded subsurface saturation, aquifer pressure rise, or fluvial flooding anomalies. The observed water infiltration mechanism is strictly attributable to convective precipitation and hail-induced structural compromise of the building envelope. There is zero correlation between the reported water ingress and subsurface hydrological activity or groundwater inundation risks.
+OFFICIAL METEOROLOGICAL DETERMINATION:
+The recorded synoptic conditions confirm that the structural impact mechanism was driven exclusively by high-kinetic-energy hailstone impact and severe convective precipitation. The meteorological data verifies that the environmental parameters align with the defined severe weather hazard profile for large hail and thunderstorm events. The atmospheric conditions are consistent with the physical puncture and water infiltration mechanisms observed in the reported incident.
+AUTHORIZED BY:
+Dr. M. V. Kresťan
+Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+Regional Directorate KRP-28

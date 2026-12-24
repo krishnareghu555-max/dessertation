@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001705
+Assessor: SYN-Inspector-9266
+Address: 275 SYN-Street-9266, SYN-City-06, KRP-58 01, SYN-Country
+Property Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 65 009265
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Clay roofing tiles surrounding antenna base (House): Replacement item value  --> €7,500.00
+  * Galvanized steel antenna mounting bracket (House): Replacement item value  --> €7,500.00
+  * Embedded copper electrical wiring run in hallway (House): Repair: materials €266.55, labor €390.36, disposal €93.09  --> €750.00
+  * Interior gypsum plasterboard section in hallway (House): Repair: materials €1,920.01, labor €3,752.29, disposal €1,367.70  --> €7,040.00
+  * PVC electrical conduit pi in ceiling void (House): Repair: materials €2,849.74, labor €4,905.08, disposal €1,745.18  --> €9,500.00
+  * Solid oak doorframe in master bedroom (House): Repair: materials €2,034.36, labor €4,165.89, disposal €540.72  --> €6,740.97
+
+Assessed total: €39,030.97
+VAT 20%: €7,806.19
+Total assessed: €46,837.16

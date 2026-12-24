@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001578
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,217.27, labor €434.03, disposal €43.19  --> €1,694.49
+  * Sony Bravia XR-55A95K 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,846.33
+  * Apple MacBook Pro M3 14-inch Laptop (Electronic devices): Repair: materials €2,006.93, labor €252.30, disposal €213.69  --> €2,472.92
+  * Microsoft Xbox Series X (Electronic devices): Replacement item value  --> €596.67
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * TP-Link Archer AX73 Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €615.85
+
+Assessed total: €8,981.12
+VAT 20%: €1,796.22
+Total assessed: €10,777.34

@@ -1,0 +1,17 @@
+Invoice No. F260002396
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-07-23
+Due Date: 2026-08-06
+
+Items:
+  - Plasterboard ceiling lining (Flat): Material €1,412.00, Labor €3,981.74, Disposal €606.26  ... €6,000.00
+  - Slate roof tiles (Flat): Replacement item value  ... €5,000.00
+  - Interior wall paintwork (Flat): Material €1,925.24, Labor €3,483.64, Disposal €591.12  ... €6,000.00
+  - Timber door frames (Flat): Material €177.09, Labor €429.72, Disposal €193.19  ... €800.00
+  - Built-in electrical trunking (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €22,800.00
+VAT 20%: €4,560.00
+Total: €27,360.00

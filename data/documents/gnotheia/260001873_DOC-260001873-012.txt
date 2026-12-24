@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001873
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Utility Room Gypsum Plasterboard Walls (House): Replacement item value  --> €9,500.00
+  * Internal Load-Bearing Steel Beam (House): Repair: materials €2,220.65, labor €3,966.71, disposal €1,312.64  --> €7,500.00
+  * Hardwood Parquet Flooring (House): Replacement item value  --> €7,760.00
+  * Double-Glazed Utility Window Unit (House): Replacement item value  --> €1,900.00
+  * Copper Central Heating Pipework (House): Replacement item value  --> €7,840.00
+
+Assessed total: €34,500.00
+VAT 20%: €6,900.00
+Total assessed: €41,400.00

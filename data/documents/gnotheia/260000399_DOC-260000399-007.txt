@@ -1,0 +1,16 @@
+Invoice No. F260000399
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Upholstered fabric sofa (Household contents): Material €2,142.16, Labor €656.22, Disposal €415.45  ... €3,213.83
+  - Wool-blend area rug (Household contents): Material €237.97, Labor €46.80, Disposal €65.23  ... €350.00
+  - Solid wood shelving unit (Household contents): Material €374.55, Labor €153.72, Disposal €69.78  ... €598.05
+  - Cotton bedding ensemble (Household contents): Material €243.88, Labor €106.74, Disposal €18.05  ... €368.67
+
+Subtotal: €4,530.55
+VAT 20%: €906.11
+Total: €5,436.66

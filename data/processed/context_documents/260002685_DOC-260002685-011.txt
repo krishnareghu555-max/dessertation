@@ -1,0 +1,10 @@
+Inspector: SYN-Inspector-75692
+Inspection Date: 2026-09-07
+Location: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Property occupied. Cause: Lightning-induced overvoltage surge. Garage door motor unrepairable after overvoltage damage post-warranty.
+Basement utility closet: Primary distribution board destroyed. Enclosure melted, busbars fused.
+Attached garage: Integrated motor control unit fried. PCB blackened, drive disabled.
+Ground floor interior walls: Fixed wiring short-circuited. Insulation blistered.
+Rear corridor: Secondary sub-panel heavily damaged. Switch seized.
+Exterior perimeter: Lighting feed line lightly damaged.
+Damage consistent with external grid malfunction.

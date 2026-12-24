@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0710-LGT-SYN02
+Date of Issuance: 2026-07-10
+SUBJECT: Meteorological Conditions and Lightning Activity Assessment
+LOCATION: 72 SYN-Street-72, SYN-City-02, KRP-00 01, SYN-Country
+DATE OF EVENT: 2026-07-10
+1. EXECUTIVE SUMMARY
+This technical report documents the atmospheric conditions, convective activity, and lightning parameters recorded on 2026-07-10 in the vicinity of the specified coordinates. Data was aggregated from the NHMI automated surface observing network, regional lightning detection arrays, and upper-air sounding profiles. The findings establish the presence of a severe convective storm system characterized by high-energy electrical discharges and rapid thermodynamic shifts.
+2. STATION DATA AND THERMODYNAMIC PROFILE
+Primary Monitoring Station: NHMI-SYN-02-72 (Grid Reference: 48.12N, 17.56E)
+Observation Period: 14:00 – 18:00 Local Time
+Prior to storm onset, the local thermodynamic profile indicated significant atmospheric instability. Convective Available Potential Energy (CAPE) values reached 2,450 J/kg, supporting rapid vertical development of cumulonimbus clouds. Surface temperature peaked at 35.2°C with a dew point of 19.8°C, creating a steep lapse rate conducive to severe thunderstorm formation.
+Between 16:10 and 16:55, the station recorded the following parameters:
+- Atmospheric Pressure: Rapid decline from 1011 hPa to 996 hPa, indicating strong updraft dynamics.
+- Wind Speed: Sustained winds of 48 km/h, with peak gusts of 102 km/h recorded at 16:23.
+- Precipitation: Intense rainfall accumulation of 45 mm over 40 minutes, with maximum intensity exceeding 18 mm/hour.
+- Visibility: Reduced to less than 500 meters due to heavy precipitation and convective turbulence.
+3. LIGHTNING DETECTION ANALYSIS
+The NHMI Lightning Location Network (LLN) registered a total of 156 cloud-to-ground (CG) and intra-cloud (IC) discharges within a 3-kilometer radius of the reporting address during the active phase of the storm. Peak strike density occurred at 16:24, coinciding with the maximum pressure drop and wind gusts. The detection array confirmed a high-amplitude direct cloud-to-ground strike impacting coordinates corresponding to the reported property location. The electrical discharge parameters indicate a return stroke current exceeding 30 kA, consistent with the thermal energy required to initiate combustion in organic materials and affect the integrity of interior contents.
+4. SEVERITY CLASSIFICATION
+Based on the integrated analysis of wind gusts, rainfall intensity, and lightning frequency, this event is classified as a SEVERE SUMMER THUNDERSTORM (Category IV on the National Convective Scale). The atmospheric conditions met all technical criteria for a high-risk convective event with significant electrical activity.
+5. METEOROLOGICAL CORRELATION STATEMENT
+The recorded data confirms a direct lightning strike occurred at the specified location during the reported timeframe. The meteorological parameters, including the high-energy electrical discharge and subsequent thermal effects, are consistent with the environmental conditions necessary to affect the integrity of household contents through ignition and heat exposure. This report provides the verified atmospheric basis for the reported event; further assessment of property-specific damage falls outside the scope of this meteorological evaluation.
+AUTHORIZED SIGNATURE:
+Dr. V. Kovařík
+Senior Meteorologist
+National Hydrometeorological Institute

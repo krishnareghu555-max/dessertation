@@ -1,0 +1,28 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0831-LTN-09
+Date of Issuance: 2026-08-31
+1. EVENT IDENTIFICATION
+Reference Location: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+Monitoring Sector: SYN-City-09 Metropolitan Grid / KRP-69
+Event Period: 2026-08-31, 15:30 UTC to 17:15 UTC
+Primary Phenomenon: Severe Localized Convective Thunderstorm
+2. METEOROLOGICAL OBSERVATIONS (STATION ID: SYN-STN-09-ALPHA)
+Data acquired from the primary automated synoptic station positioned 1.2 km north-northwest of the reference coordinates. All instrumentation calibrated per World Meteorological Organization (WMO) standards.
+- Atmospheric Pressure: Rapid barometric decline observed, dropping from 1012.4 hPa to a minimum of 998.1 hPa at 16:08 UTC. Pressure gradient indicates strong convective updrafts and localized low-pressure cell formation.
+- Precipitation: Cumulative rainfall totaled 68.4 mm over the two-hour event window. Peak intensity reached 42.1 mm/hour between 15:55 UTC and 16:55 UTC. Drop-size distribution analysis confirms high kinetic energy transfer consistent with heavy convective downpours.
+- Wind Dynamics: Sustained winds averaged 38 km/h. Maximum instantaneous gust recorded at 104 km/h at 16:14 UTC, oriented from the southwest quadrant. Gust factor exceeded 2.7, confirming highly turbulent boundary layer conditions.
+- Electrical Activity: Lightning Detection Network (LDN) logged 187 cloud-to-ground (CG) discharges within a 5-kilometer radius of the reference location. Peak stroke density reached 22 strikes per square kilometer per minute at 16:10 UTC. Return stroke current magnitudes estimated between 15 kA and 45 kA based on magnetic field variance.
+- Thermodynamics: Pre-event temperature recorded at 29.2°C with relative humidity at 64%. Post-storm cooling resulted in a minimum of 21.8°C. Convective Available Potential Energy (CAPE) indices exceeded 2,400 J/kg prior to initiation, indicating a highly unstable atmospheric profile conducive to intense electrical discharge.
+3. HYDROLOGICAL ASSESSMENT
+Surface runoff modeling indicates rapid saturation of urban impervious surfaces due to precipitation intensity exceeding local drainage capacity thresholds. Minor temporary surface ponding was noted in low-lying municipal sectors. Groundwater monitoring wells (SYN-GW-09-A, SYN-GW-09-B) recorded stable piezometric levels within normal seasonal parameters; no anomalous subsurface pressure rise or aquifer interaction was detected during the event period.
+4. SEVERITY CLASSIFICATION & TECHNICAL SUMMARY
+In accordance with the National Hydrometeorological Institute Convective Storm Scale (NHMI-CSS), this event is classified as LEVEL 3 (SEVERE). Classification criteria met:
+- Cloud-to-ground lightning density > 15 strikes/km²/min
+- Peak wind gusts > 90 km/h
+- One-hour precipitation accumulation > 40 mm
+The meteorological record confirms a high-energy convective system characterized by intense electrical discharge activity, rapid pressure fluctuations, and heavy precipitation. These atmospheric parameters are consistent with the generation of significant transient electromagnetic fields capable of inducing voltage surges in localized electrical distribution infrastructure.
+Authorized Signature:
+Dr. M. Varga, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

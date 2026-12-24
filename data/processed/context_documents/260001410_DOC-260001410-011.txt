@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001410
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-08-03
+
+Damage assessment:
+  * navy blue woven cotton area rug (Household contents): Replacement item value  --> €399.00
+  * burgundy velvet recliner chair (Household contents): Replacement item value  --> €1,865.19
+  * solid oak rectangular coffee table (Household contents): Repair: materials €1,272.16, labor €545.29, disposal €153.14  --> €1,970.59
+  * cream colored linen drapery panel set (Household contents): Repair: materials €1,219.50, labor €318.11, disposal €131.01  --> €1,668.62
+  * dark stained hardwood storage cabinet (Household contents): Repair: materials €313.97, labor €145.25, disposal €0.00  --> €459.22
+
+Assessed total: €6,362.62
+VAT 20%: €1,272.52
+Total assessed: €7,635.14

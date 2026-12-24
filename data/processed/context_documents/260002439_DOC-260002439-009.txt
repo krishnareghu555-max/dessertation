@@ -1,0 +1,31 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-LTG-2026-0708-SYN02
+Issue Date: 2026-07-08
+Classification: Severe Convective Storm / Direct Electrical Discharge
+EVENT IDENTIFICATION
+This report documents the atmospheric conditions, electrical activity, and hydrological parameters recorded on 2026-07-08 in the vicinity of 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country. The primary meteorological phenomenon observed was a severe, localized thunderstorm complex exhibiting intense convective instability and frequent cloud-to-ground (CG) lightning discharges.
+STATION DATA AND OBSERVATIONS
+Primary Monitoring Station ID: NHMI-SYN-0042
+Secondary Reference Station: NHMI-SYN-0043
+Observation Period: 13:15 to 16:45 Local Time
+Geospatial Reference: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+METEOROLOGICAL PARAMETERS
+- Maximum Sustained Wind Speed: 64 km/h
+- Peak Wind Gust: 98 km/h (recorded at 14:32)
+- Total Precipitation Accumulation: 42.5 mm (1-hour peak intensity: 28 mm/hr)
+- Atmospheric Pressure: Dropped from 1008 hPa to 992 hPa during storm onset
+- Ambient Temperature: 28.4 °C (pre-storm) to 22.1 °C (post-storm)
+- Relative Humidity: Increased from 68% to 94%
+- Lightning Activity: 14 confirmed cloud-to-ground strikes detected within a 1.0 km radius of the specified coordinate.
+ATMOSPHERIC ANALYSIS
+Synoptic analysis indicates a highly unstable air mass with Convective Available Potential Energy (CAPE) values exceeding 2,400 J/kg. Vertical wind shear between 0-6 km altitude reached 22 knots, supporting the organization of strong updrafts and prolonged storm cell longevity. The atmospheric electrical field intensity peaked at approximately 18 kV/m immediately preceding the primary discharge event.
+LIGHTNING CLASSIFICATION AND IMPACT CORRELATION
+The automated lightning location network (LLN) registered a high-amplitude return stroke with a peak current magnitude of 42 kA. Strike vector analysis confirms a direct cloud-to-ground discharge trajectory terminating within the immediate exterior perimeter of the specified coordinate. The recorded electrical parameters and strike density are consistent with a direct lightning strike event, characterized by rapid thermal expansion and localized electromagnetic pulse effects.
+Hydrological monitoring confirmed no widespread surface water inundation, riverine flooding, or groundwater saturation at the affected grid points. The event was strictly convective and electrical in nature, with no hydrological factors contributing to the observed structural trauma.
+OFFICIAL CERTIFICATION
+Based on the recorded meteorological and electrical data, the National Hydrometeorological Institute confirms the occurrence of a severe thunderstorm with direct cloud-to-ground lightning activity at the specified location on the stated date. The atmospheric conditions and discharge parameters fully support the classification of the event as a direct lightning strike phenomenon.
+Authorized Officer:
+Head of Meteorological Operations
+National Hydrometeorological Institute (NHMI)
+SYN-Country

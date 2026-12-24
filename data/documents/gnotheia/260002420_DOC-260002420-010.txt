@@ -1,0 +1,34 @@
+Site Inspection Report
+Inspector Name: SYN-Inspector-20297
+Inspection Date: 2026-08-05
+Location: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+General Property Observation
+A physical site inspection was conducted at the residential property located at 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country. The property is currently occupied and functions as a private residence. The interior environment shows signs of habitation, with personal effects and furniture arranged in standard living configurations. The inspection was performed to assess physical damage reported following a severe weather event.
+Atmospheric and Environmental Context
+The loss event occurred during a severe summer thunderstorm characterized by intense lightning strikes and heavy rain. Physical evidence within the property, specifically regarding the electrical systems and connected appliances, aligns with a high-energy electrical event originating externally. There is no evidence of structural compromise to the building envelope, nor any signs of water intrusion that would suggest direct rainfall damage to the interior contents.
+Cause of Loss Assessment
+Based on the simultaneous failure of multiple electronic devices and household appliances across various rooms, the physical evidence points to a specific electrical mechanism. Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously. This conclusion is supported by the nature of the damage observed, which includes fused circuit boards, charred connectors, and melted solder joints consistent with overvoltage events.
+Detailed Damage Assessment
+1. Samsung QN90C 65-inch Neo QLED Smart TV
+Location: Living room
+Condition: Destroyed
+Assessment: The television was found in the living room. Upon inspection, the main control board and HDMI ports are completely fused due to the voltage spike. The screen shows permanent burn lines across the lower bezel. The unit is non-operational and exhibits thermal damage consistent with a power surge.
+2. Apple MacBook Pro 16-inch (Model A2485)
+Location: Home office
+Condition: Destroyed
+Assessment: This device was located in the home office. The logic board and USB-C charging port are short-circuited and charred. The internal components show significant thermal degradation. The device is a total loss with no possibility of repair.
+3. Sony PlayStation 5 Console (CFI-1000)
+Location: Living room
+Condition: Destroyed
+Assessment: Situated in the living room, the console was inspected. The power supply unit and motherboard are visibly fried with melted solder joints. The controller ports are non-functional. The damage is consistent with the overvoltage event affecting the living room circuit.
+4. Styler Garment Care Cabinet (EG-S400)
+Location: Master bedroom closet
+Condition: Heavily damaged
+Assessment: The unit was located in the master bedroom closet. The digital touch panel and internal heating element are destroyed due to the power surge. The unit is irreparable. Personal effects stored within the cabinet appeared undamaged, though the appliance itself sustained critical electrical failure.
+5. Multi-functional Robotic Vacuum Cleaner
+Location: Hallway
+Condition: Destroyed
+Assessment: Found in the hallway charging dock, the device was inspected. The internal battery management system and navigation sensors are short-circuited. There is no evidence of animal interference or plant-related blockage contributing to the failure. The damage is strictly electrical in nature.
+Conclusion
+The inspection confirms that the damaged items listed above sustained physical harm consistent with a high-voltage electrical surge. The damage patterns across the living room, home office, master bedroom, and hallway are uniform, supporting the assessment that lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously. No other causes of loss, such as mechanical failure or environmental contamination, were observed.
+End of Report

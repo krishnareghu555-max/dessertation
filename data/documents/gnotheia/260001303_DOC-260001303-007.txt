@@ -1,0 +1,17 @@
+Invoice No. F260001303
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Main Vertical Soil Stack Pipe (Cast Iron) (House): Replacement item value  ... €400.00
+  - Ceramic Tiled Flooring (Ground Floor Hallway) (House): Material €3,313.57, Labor €7,207.35, Disposal €1,479.08  ... €12,000.00
+  - Gypsum Plaster Partition Wall (Kitchen Boundary) (House): Material €2,544.98, Labor €5,393.69, Disposal €2,061.33  ... €10,000.00
+  - PVC Wastewater Branch Pipe (Under-Sink) (House): Replacement item value  ... €400.00
+  - Wooden Subfloor Joists (Master Bathroom) (House): Material €2,243.42, Labor €3,897.84, Disposal €1,858.74  ... €8,000.00
+
+Subtotal: €30,800.00
+VAT 20%: €6,160.00
+Total: €36,960.00

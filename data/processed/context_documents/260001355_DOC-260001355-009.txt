@@ -1,0 +1,54 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0803-SYN08-WDR
+Date of Issuance: 2026-08-03
+Time of Issue: 18:30 Local Time
+SUBJECT: Atmospheric and Hydrological Parameter Assessment
+LOCATION: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+EVENT PERIOD: 2026-08-03, 14:00 – 18:00 Local Time
+1. EXECUTIVE SUMMARY
+This document provides a technical record of meteorological and hydrological conditions recorded by the National Hydrometeorological Institute (NHMI) in the vicinity of the subject location on 2026-08-03. The data presented herein reflects natural atmospheric phenomena only. This report does not assess structural integrity, liability, or policy applicability. The primary objective is to establish the physical presence and intensity of precipitation and wind vectors relevant to potential surface water ingress.
+2. MONITORING STATION DATA
+Primary Reference Station: SYN-WS-08-A (SYN-City-08 Central Synoptic Node)
+Station Coordinates: 48.5°N, 18.2°E (Synthetic Grid Reference)
+Distance from Subject Location: 1.4 km
+Secondary Reference: SYN-WS-08-B (Northern Sector Radar Node)
+During the late afternoon window (14:00–18:00), a severe convective thunderstorm cell developed and tracked across the region. The following parameters were recorded at the peak intensity window (15:30–16:00):
+2.1 Precipitation Metrics
+- Total Accumulated Depth: 44.2 mm
+- Peak Hourly Intensity: 31.5 mm/hour (recorded at 15:42)
+- Precipitation Type: Heavy convective rainfall
+- Duration of Intense Phase: 48 minutes
+2.2 Wind Parameters
+- Sustained Wind Speed: 38 km/h
+- Maximum Gust Velocity: 94 km/h (recorded at 15:45)
+- Prevailing Direction: West-Southwest (WSW), shifting to West (W)
+- Gust Duration: Short-duration microburst characteristics observed (3–5 second peaks)
+2.3 Barometric and Thermal Conditions
+- Pressure Trend: Rapid fall from 1014 hPa to 996 hPa (indicative of strong convective updraft/downdraft cycles)
+- Temperature: 25°C falling to 18°C
+- Relative Humidity: 98% – 100% (Saturation)
+3. HYDROLOGICAL ASSESSMENT
+To differentiate the source of moisture, the NHMI conducted a simultaneous hydrological evaluation of surface and subsurface water levels in the immediate vicinity.
+3.1 Groundwater Status
+Monitoring wells at nodes SYN-GW-08-A and SYN-GW-08-B recorded a stable water table throughout the event.
+- Static Water Level: 3.5 meters below ground surface
+- Fluctuation: ±0.02 meters (within normal tidal/barometric range)
+- Conclusion: No rise in groundwater was detected. There was no evidence of hydrostatic pressure buildup or subsurface saturation.
+3.2 Surface Runoff and Inundation
+- Surface Drainage Capacity: Exceeded locally due to precipitation intensity (31.5 mm/hour).
+- Flood Status: No riverine or flash flood warnings were issued. Water accumulation was limited to localized surface pooling on impermeable surfaces.
+- Source Determination: All moisture present at ground level originated exclusively from atmospheric precipitation (rainfall). There was no contribution from groundwater emergence, spring flow, or external waterlogging.
+4. SEVERITY CLASSIFICATION
+Based on the NHMI Convective Storm Severity Index (CSSI), the event is classified as:
+- Classification: Level 3 (Severe Thunderstorm)
+- Criteria Met: Wind gusts exceeding 80 km/h; Precipitation intensity exceeding 25 mm/hour; Active lightning and downdraft dynamics.
+5. TECHNICAL INTERPRETATION OF ATMOSPHERIC EXPOSURE
+The recorded meteorological parameters indicate conditions highly conducive to wind-driven rain penetration. The combination of peak gust velocities (94 km/h) and high-intensity rainfall (31.5 mm/hour) creates significant kinetic energy capable of forcing water through small architectural apertures, compromised seals, or ventilation openings facing the prevailing wind vector (WSW/W).
+The hydrological data confirms that any moisture ingress into the subject structure would be attributable solely to atmospheric precipitation driven by wind. There is no hydrological evidence to support damage mechanisms related to rising groundwater, hydrostatic pressure, or external inundation. The moisture source is definitively atmospheric in origin.
+6. CONCLUSION
+On 2026-08-03, severe summer thunderstorms characterized by strong gusty winds and heavy convective rainfall affected the coordinates of 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country. The physical conditions confirm the presence of intense wind-driven rain capable of penetrating building envelopes. Groundwater levels remained stable, excluding subsurface moisture as a factor.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Hydrometeorologist-08
+Senior Technical Analyst
+National Hydrometeorological Institute (NHMI), SYN-Country

@@ -1,0 +1,39 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+REGIONAL DIVISION SYN-09
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-SYN09-2026-0826
+DATE OF ISSUE: 2026-08-26
+REPORTING PERIOD: 2026-08-26, 13:00 – 18:30 Local Time
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND LIGHTNING ACTIVITY ASSESSMENT
+LOCATION OF INTEREST:
+89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+PRIMARY MONITORING STATION:
+Station ID: SYN-09-L (Regional Synoptic Observatory)
+Coordinates: 48°15'N, 18°30'E (Approximate regional reference)
+Elevation: 215 m AMSL
+SYNOPSIS:
+On 26 August 2026, the meteorological network of SYN-Country recorded the rapid development of a severe multicell thunderstorm complex affecting the SYN-City-09 administrative district. During the late afternoon hours, specifically between 14:45 and 16:30 local time, atmospheric instability parameters exceeded critical thresholds, resulting in intense convective activity, high-velocity wind gusts, and frequent cloud-to-ground electrical discharges in the immediate vicinity of the reported coordinates.
+METEOROLOGICAL MEASUREMENTS:
+Continuous data logging from Station SYN-09-L and adjacent lightning detection arrays (LDN-NET-09) confirms the following peak parameters during the event window:
+- Maximum Sustained Wind Speed: 18.7 m/s (NW)
+- Peak Gust Velocity: 34.2 m/s (NW) at 15:12 local time
+- Hourly Precipitation Intensity: 24.8 mm/h (peak rate recorded at 15:05)
+- Accumulated Rainfall (Event Duration): 38.4 mm
+- Minimum Sea-Level Pressure: 992.1 hPa
+- Temperature: 24.3°C (surface), with a steep lapse rate indicating strong updrafts
+LIGHTNING AND ELECTRICAL ACTIVITY:
+The National Lightning Detection Network (NLDN) registered a total of 184 cloud-to-ground (CG) strikes within a 5-kilometer radius of the subject location. Peak strike density occurred at 15:15 local time, with 12 strikes per minute recorded in the immediate sector. Several high-amplitude return strokes were detected within 300 meters of the referenced address, indicating a direct or near-miss strike scenario. The electromagnetic field intensity associated with these discharges was sufficient to induce significant transient voltage surges in local low-voltage electrical infrastructure.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, this event is officially classified under the following NHMI hazard categories:
+- Thunderstorm Severity: Level 3 (Severe)
+- Wind Hazard: Strong Gusts / Potential Structural Loading
+- Lightning Hazard: Critical (High Probability of Direct Impact)
+- Electrical Infrastructure Risk: Elevated (Due to Proximity of High-Current CG Strikes)
+CONCLUSION:
+The atmospheric conditions observed on 26 August 2026 at the specified coordinates are consistent with a severe convective thunderstorm event characterized by intense lightning activity and high-velocity wind gusts. The meteorological data confirms the presence of a high-energy electrical discharge environment capable of generating substantial overvoltage transients in fixed electrical systems.
+AUTHORIZED SIGNATURE:
+Dr. L. V. Krasny
+Chief Meteorologist, Regional Division SYN-09
+National Hydrometeorological Institute (NHMI)
+Contact: SYN-Phone+884 190 5500
+Office Reference: NHMI/SYN-09/2026

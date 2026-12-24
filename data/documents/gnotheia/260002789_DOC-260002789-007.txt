@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-11 SYN-Family-89
+- Policy ID: PZ-PHI-000000090
+- Claim ID: 260002789
+- Date of loss: 2026-08-27
+- Date reported: 2026-08-27
+- Risk: Burglary
+- Cause of loss: Damage to doors during a forced entry to the building
+- Loss summary: Damage to Household contents, Lock cylinder replacement expenses
+- Damage description: Damage to doors during a forced entry to the building
+- Contact address: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+- Contact phone: SYN-Phone+884 92 000092
+- Contact IBAN: VLT00 0000 0000 0000 0000 93
+Damaged items
+- Wooden Hallway Bench (Household contents / Burglary): REPLACEMENT  Estimated cost: €1800
+- Cotton Throw Blanket (Household contents / Burglary): REPLACEMENT  Estimated cost: €400
+- Decorative Glass Bowl (Household contents / Burglary): REPLACEMENT  Estimated cost: €60
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: front door
+- Mitigation: Secured the entry point used by the intruder; Compiled a list of the missing belongings; Reported the burglary to the police
+Claimant narrative
+On August 27, 2026, intruders forced entry through the front door of my residence at 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country during a clear, warm morning. This forced entry destroyed the front door lock cylinder and damaged household contents in the hallway, specifically breaking a wooden storage bench, tearing a cotton throw blanket, and shattering a decorative glass bowl. I immediately secured the entry point, reported the burglary to the police, and compiled a list of the damage. I declare that the damaged contents are owned by me, the location is used for private residential purposes, and there have been no material increases in risk or change of use. I confirm immediate mitigating action was taken and I allow inspection while preserving the damaged items.

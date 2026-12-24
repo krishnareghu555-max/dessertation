@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000206
+Assessor: SYN-Inspector-88867
+Address: 955 SYN-Street-88867, SYN-City-07, KRP-65 01, SYN-Country
+Property Address: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+Phone: SYN-Phone+884 66 088866
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Timber-framed load-bearing exterior wall section (House): Repair: materials €2,868.70, labor €4,446.20, disposal €2,185.10  --> €9,500.00
+  * Painted plasterboard interior partition wall (House): Repair: materials €2,928.71, labor €5,025.73, disposal €1,145.56  --> €9,100.00
+  * Double-glazed uPVC entrance door assembly (House): Replacement item value  --> €1,400.00
+  * Ceramic-tiled internal floor screed (House): Repair: materials €2,420.75, labor €7,363.79, disposal €1,715.46  --> €11,500.00
+  * Solid oak staircase stringers and treads (House): Repair: materials €2,199.06, labor €3,992.47, disposal €1,088.47  --> €7,280.00
+
+Assessed total: €38,780.00
+VAT 20%: €7,756.00
+Total assessed: €46,536.00

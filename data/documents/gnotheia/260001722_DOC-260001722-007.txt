@@ -1,0 +1,17 @@
+Invoice No. F260001722
+Supplier: SYN-Contractor-57362
+Address: 419 SYN-Street-57362, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 057361
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - Hand-Knotted Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Dining Chair Set (Household contents): Replacement item value  ... €747.19
+  - Ceramic Decorative Vase Collection (Household contents): Replacement item value  ... €8,900.15
+  - Cotton Linen Bedspread (Household contents): Replacement item value  ... €586.08
+  - Brass Wall Sconce Fixture (Household contents): Replacement item value  ... €1,833.26
+
+Subtotal: €12,416.68
+VAT 20%: €2,483.34
+Total: €14,900.02

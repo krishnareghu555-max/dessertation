@@ -1,0 +1,17 @@
+Invoice No. F260000578
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-07-16
+Due Date: 2026-07-30
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €246.19, Labor €64.67, Disposal €39.14  ... €350.00
+  - Solid oak coffee table (Household contents): Material €928.60, Labor €331.53, Disposal €101.15  ... €1,361.28
+  - Heavy linen window drapes (Household contents): Material €379.21, Labor €73.64, Disposal €27.52  ... €480.37
+  - Collection of hardcover reference books (Household contents): Replacement item value  ... €142.12
+  - Fabric-upholstered reading armchair (Household contents): Material €1,190.42, Labor €439.78, Disposal €187.78  ... €1,817.98
+
+Subtotal: €4,151.75
+VAT 20%: €830.35
+Total: €4,982.10

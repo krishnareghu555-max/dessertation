@@ -1,0 +1,17 @@
+Invoice No. F260002090
+Supplier: SYN-Contractor-5093
+Address: 98 SYN-Street-5093, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 92 005092
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Dark brown leather 3-seater sofa (Household contents): Replacement item value  ... €3,683.08
+  - Heavy cotton blackout curtain set (Household contents): Replacement item value  ... €350.00
+  - LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  ... €1,725.24
+  - Dell XPS 15 9530 Laptop (Electronic devices): Material €1,803.85, Labor €212.41, Disposal €330.89  ... €2,347.15
+  - Post-fire debris clearance and disposal service (Debris removal expenses): Service: Material €63.64, Labor €87.11, Disposal €49.25  ... €200.00
+
+Subtotal: €8,305.47
+VAT 20%: €1,661.09
+Total: €9,966.56

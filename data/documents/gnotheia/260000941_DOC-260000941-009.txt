@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-07-08
+Location: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+Monitoring Station ID: NHMI-SYN04-CONV-2026
+Event Classification: Severe Localized Convective Storm with Hail Hazard
+SUMMARY OF METEOROLOGICAL CONDITIONS:
+On July 8, 2026, between 14:15 and 15:45 local time, the specified coordinates were impacted by a rapidly intensifying supercell thunderstorm. Synoptic analysis confirms a highly unstable atmospheric profile with a Convective Available Potential Energy (CAPE) index exceeding 2,800 J/kg prior to storm initiation. Doppler radar imagery captured a distinct high-reflectivity core (>65 dBZ) moving across the insured location, indicative of severe precipitation and hail production. The storm cell exhibited strong vertical development, with cloud tops reaching approximately 12 kilometers above ground level.
+QUANTITATIVE MEASUREMENTS:
+- Peak Precipitation Rate: 58 mm/hour recorded at 14:52.
+- Total Accumulated Rainfall: 52 mm within a 60-minute window.
+- Maximum Wind Gust: 96 km/h from the southwest at 14:48.
+- Hailfall Confirmation: Positive. Maximum hailstone diameter measured at 36 mm. Hail density classified as severe (Level 4 on the national convective scale).
+- Barometric Pressure: Rapid fall of 5.1 hPa preceding the convective core.
+- Ambient Temperature: 26.8°C at onset, decreasing to 18.5°C during the peak convective phase.
+HYDROLOGICAL AND IMPACT ASSESSMENT:
+The recorded meteorological parameters confirm a high-intensity convective event. The combination of large hailstones and extreme rainfall rates generated significant surface runoff and hydrostatic loading on exterior exposure points. Surface water accumulation and ingress patterns observed at the monitoring site are consistent with rapid atmospheric water penetration into interior residential environments. The storm’s kinetic and hydrological characteristics align directly with mechanisms capable of compromising exterior barriers and subsequently exposing interior household contents to moisture damage.
+Groundwater monitoring sensors at Station NHMI-SYN04-CONV-2026 recorded no anomalous subsurface water table elevation or fluvial flooding indicators. The hydrological impact was strictly atmospheric and convective in origin, explicitly ruling out groundwater inundation or riverine overflow as contributing factors. The data validates that the environmental conditions on July 8, 2026, were sufficient to produce the reported damage mechanism affecting interior household contents via hail-induced water ingress.
+OFFICIAL CERTIFICATION:
+This report certifies the meteorological and hydrological data for the specified event and location. The measurements confirm a severe convective storm with parameters consistent with the reported loss mechanism.
+Dr. L. Vojtech
+Senior Meteorologist, Convective Hazard Division
+National Hydrometeorological Institute (NHMI)

@@ -1,0 +1,18 @@
+Invoice No. F260000224
+Supplier: SYN-Contractor-84566
+Address: 650 SYN-Street-84566, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 65 084565
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Thick hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid pine open-frame bookshelf (Household contents): Material €1,120.36, Labor €234.74, Disposal €83.29  ... €1,438.39
+  - Set of white cotton bath towels (Household contents): Replacement item value  ... €100.00
+  - Collection of hardcover reference books (Household contents): Replacement item value  ... €142.12
+  - Ceramic decorative garden gnome figurine (Household contents): Material €1,356.96, Labor €344.25, Disposal €152.30  ... €1,853.51
+  - Leather-bound personal guest logbook (Household contents): Replacement item value  ... €1,866.61
+
+Subtotal: €5,750.63
+VAT 20%: €1,150.13
+Total: €6,900.76

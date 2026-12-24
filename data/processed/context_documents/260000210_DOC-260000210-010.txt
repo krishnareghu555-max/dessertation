@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000210
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Three-seater beige linen blend sofa (Household contents): Replacement item value  --> €4,361.55
+  * Hand-knotted wool area rug (Household contents): Replacement item value  --> €300.00
+  * Solid oak dining chair set (Household contents): Repair: materials €508.22, labor €178.08, disposal €75.83  --> €762.13
+  * Cotton blackout window treatments (Household contents): Repair: materials €1,335.22, labor €490.20, disposal €208.13  --> €2,033.55
+  * Personal hardcover book collection (Household contents): Repair: materials €93.60, labor €34.40, disposal €17.46  --> €145.46
+
+Assessed total: €7,602.69
+VAT 20%: €1,520.54
+Total assessed: €9,123.23

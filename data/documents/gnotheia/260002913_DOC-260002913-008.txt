@@ -1,0 +1,28 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-13 SYN-Family-13
+- Policy ID: PZ-PBI-000000014
+- Claim ID: 260002913
+- Date of loss: 2026-08-28
+- Date reported: 2026-08-29
+- Risk: Direct lightning strike
+- Cause of loss: Direct lightning strike caused structural damage to the roof and chimney
+- Loss summary: Damage to House
+- Damage description: Direct lightning strike caused structural damage to the roof and chimney
+- Contact address: 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country
+- Contact phone: SYN-Phone+884 16 000016
+- Contact IBAN: VLT00 0000 0000 0000 0000 17
+Damaged items
+- Fired-Clay Pantile Roofing Units (House / Direct lightning strike): REPLACEMENT  Estimated cost: €8000
+- External Brick Chimney Stack (House / Direct lightning strike): REPAIR  Estimated cost: €6500
+- Lead Valley Flashing (House / Direct lightning strike): REPLACEMENT  Estimated cost: €5500
+- Hardwood Fascia Board (House / Direct lightning strike): REPAIR  Estimated cost: €7000
+- Internal Plaster Ceiling Surface (House / Direct lightning strike): REPAIR  Estimated cost: €10000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+Incident Description:
+On Friday, August 28, 2026, a direct lightning strike hit my residence at 16 SYN-Street-16, SYN-City-06, KRP-08 01, SYN-Country. The bolt struck the roof ridge, shattering the fired-clay pantile roofing on the south slope and fracturing the external brick chimney stack. The impact also tore the lead valley flashing, splintered the hardwood fascia boards on the gable end, and cracked the internal plaster ceiling on the second floor. I immediately disconnected electrical equipment and secured the property to mitigate further damage.
+Declarations:
+I confirm the building is owned by me and used as my primary residence. There have been no material increases in risk or changes to property use. Immediate mitigating actions were taken to prevent further damage. I allow inspection and have preserved the damaged items for assessment.

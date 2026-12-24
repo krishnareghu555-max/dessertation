@@ -1,0 +1,37 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-17 SYN-Family-17
+- Policy ID: PZ-PBI-000000018
+- Claim ID: 260002317
+- Date of loss: 2026-07-14
+- Date reported: 2026-07-21
+- Risk: Direct lightning strike
+- Cause of loss: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Loss summary: Damage to House
+- Damage description: Lightning strike ignited a fire in the roof structure that spread to the upper floor
+- Contact address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+- Contact phone: SYN-Phone+884 20 000020
+- Contact IBAN: VLT00 0000 0000 0000 0000 21
+Damaged items
+- Terracotta Roof Tiling (Ridge and Slope) (House / Direct lightning strike): REPLACEMENT  Estimated cost: €13500
+- Softwood Structural Roof Rafters (House / Direct lightning strike): REPAIR  Estimated cost: €16500
+- Plasterboard Ceiling Lining (House / Direct lightning strike): REPAIR  Estimated cost: €9500
+- Oak Internal Door Frame (House / Direct lightning strike): REPAIR  Estimated cost: €1300
+- Fixed Copper Electrical Wiring (House / Direct lightning strike): REPLACEMENT  Estimated cost: €650
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant: SYN-Given-17 SYN-Family-17
+Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Contact: SYN-Phone+884 20 000020 | IBAN: VLT00 0000 0000 0000 0000 21
+Policy: PZ-PBI-000000018 | Claim: 260002317
+Dates: Loss 2026-07-14 | Reported 2026-07-21
+Incident: I confirm a direct lightning strike ignited a fire in the roof structure that spread to the upper floor during a summer thunderstorm.
+Damage: Shattered terracotta roofing, charred softwood rafters, smoke-damaged plasterboard ceilings, warped oak door frames, and melted copper wiring.
+Declarations:
+- I own the building and premises.
+- The location is used primarily for residential purposes.
+- No material increase in risk, change of use, or long-term unoccupancy occurred.
+- I took immediate mitigating action to prevent further damage.
+- I allow inspection and have preserved damaged items.

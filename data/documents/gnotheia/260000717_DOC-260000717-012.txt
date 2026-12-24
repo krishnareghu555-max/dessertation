@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000717
+Assessor: SYN-Inspector-30819
+Address: 849 SYN-Street-30819, SYN-City-09, KRP-29 01, SYN-Country
+Property Address: 20 SYN-Street-20, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 18 030818
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * Three-Seater Beige Linen Sofa (Household contents): Repair: materials €601.65, labor €217.95, disposal €201.85  --> €1,021.45
+  * Solid Oak Dining Table (Household contents): Repair: materials €386.13, labor €125.91, disposal €61.92  --> €573.96
+  * LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Replacement item value  --> €1,880.51
+  * Apple MacBook Air M2 Laptop (Electronic devices): Repair: materials €1,708.89, labor €442.04, disposal €98.29  --> €2,249.22
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €623.26, labor €102.20, disposal €26.43  --> €751.89
+  * Professional Post-Loss Deep Cleaning Service (Cleaning and drying property expenses): Service: materials €119.00, labor €334.84, disposal €120.75  --> €574.59
+
+Assessed total: €7,051.62
+VAT 20%: €1,410.32
+Total assessed: €8,461.94

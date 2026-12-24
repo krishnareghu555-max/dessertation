@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000132
+Assessor: SYN-Inspector-86706
+Address: 792 SYN-Street-86706, SYN-City-06, KRP-38 01, SYN-Country
+Property Address: 35 SYN-Street-35, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 05 086705
+Calculation Date: 2026-09-03
+
+Damage assessment:
+  * Large rectangular dining table with clear glass top (Household contents): Repair: materials €62.02, labor €14.80, disposal €13.18  --> €90.00
+  * Solid oak coffee table with glass side panel (Household contents): Repair: materials €57.66, labor €25.77, disposal €6.57  --> €90.00
+  * Wall-mounted wooden shelving unit with glass doors (Household contents): Repair: materials €70.12, labor €15.17, disposal €13.71  --> €99.00
+  * Compact kitchen worktable with glass countertop insert (Household contents): Repair: materials €253.94, labor €61.15, disposal €17.41  --> €332.50
+
+Assessed total: €611.50
+VAT 20%: €122.30
+Total assessed: €733.80

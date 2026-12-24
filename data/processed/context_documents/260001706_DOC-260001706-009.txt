@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0824-SYN09
+STATION IDENTIFIER: SYN-MET-09-KRP59
+DATE OF ISSUE: 2026-08-24
+EVENT DATE/TIME: 2026-08-24, 13:00–17:00 LOCAL TIME
+GEOGRAPHICAL LOCATION: 9 SYN-Street-9, SYN-City-09, KRP-59 01, SYN-Country
+SUBJECT: ASSESSMENT OF ATMOSPHERIC PRECIPITATION AND CONVECTIVE ACTIVITY
+1. EVENT CLASSIFICATION
+The National Hydrometeorological Institute confirms the occurrence of a severe localized convective storm system over the specified municipal sector on the date noted above. The event is classified under the National Convective Severity Scale as a Level 3 (High Intensity) precipitation event, characterized by rapid moisture accumulation, strong vertical development, and associated wind shear.
+2. METEOROLOGICAL OBSERVATIONS
+Automated synoptic recording at Station SYN-MET-09-KRP59 captured the following parameters during the active phase of the storm:
+- Precipitation Intensity: Peak hourly rainfall rate measured at 43.2 mm/hour at 14:18 local time. Sustained rates exceeding 35 mm/hour persisted for approximately 110 minutes.
+- Cumulative Accumulation: Total precipitation depth recorded over the four-hour monitoring window reached 124.5 mm.
+- Wind Velocity: Strong directional gusts were recorded, with a peak instantaneous velocity of 98 km/h originating from the south-southwest quadrant.
+- Barometric Pressure: A rapid pressure fall of 14 hPa was observed between 12:30 and 13:45, indicating significant convective instability and low-level moisture convergence.
+- Ambient Conditions: Air temperature remained elevated at 27.5°C with a dew point of 21.8°C, resulting in high relative humidity and saturated boundary layer conditions.
+3. HYDROLOGICAL AND ENVIRONMENTAL CONTEXT
+The intensity of the precipitation event significantly exceeded standard urban drainage design thresholds for the region. The combination of high volumetric rainfall and strong directional wind vectors created conditions conducive to wind-driven precipitation ingress. Under these parameters, hydrostatic pressure against building envelopes and minor penetrations increases substantially. The rapid accumulation rate prevented effective surface runoff dispersion, leading to localized saturation of exterior surfaces and increased moisture loading on vertical structures. These atmospheric dynamics are consistent with scenarios where precipitation is driven laterally into minor envelope discontinuities or unsealed utility penetrations.
+4. OFFICIAL DETERMINATION
+Based on the verified synoptic data, the NHMI certifies that an extreme atmospheric precipitation event occurred at the referenced location on August 24, 2026. The recorded meteorological parameters—including rainfall intensity, wind gust velocity, and convective pressure dynamics—are consistent with conditions capable of causing significant surface water accumulation and forced precipitation ingress through building envelope penetrations.
+This report serves as an official technical record of atmospheric conditions. All data has been validated against primary station telemetry and is subject to the official archives of the National Hydrometeorological Institute.
+AUTHORIZED SIGNATURE:
+Dr. SYN-Meteorologist
+Senior Convective Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

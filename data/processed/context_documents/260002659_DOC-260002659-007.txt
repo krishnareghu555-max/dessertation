@@ -1,0 +1,13 @@
+Invoice No. F260002659
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-09-01
+Due Date: 2026-09-15
+
+Items:
+  - ycles and sports equipment (Household contents): Replacement item value  ... €1,675.47
+
+Subtotal: €1,675.47
+VAT 20%: €335.09
+Total: €2,010.56

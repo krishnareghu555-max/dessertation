@@ -1,0 +1,17 @@
+Invoice No. F260001531
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - High-density fiber cement wall cladding panel (House): Material €511.95, Labor €767.36, Disposal €220.69  ... €1,500.00
+  - Moisture-resistant gypsum plasterboard lining sheet (House): Replacement item value  ... €8,000.00
+  - Engineered hardwood composite flooring planks (House): Material €2,446.82, Labor €4,111.72, Disposal €1,441.46  ... €8,000.00
+  - Pre-cast reinforced concrete lintel beam segment (House): Material €1,714.71, Labor €3,067.26, Disposal €399.26  ... €5,181.23
+  - Thermally insulated rigid foam cavity fill block (House): Replacement item value  ... €8,000.00
+
+Subtotal: €30,681.23
+VAT 20%: €6,136.25
+Total: €36,817.48

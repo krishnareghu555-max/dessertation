@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0827-0094
+Date of Issue: 2026-08-27
+Reporting Authority: NHMI Central Operations Division
+Subject: Severe Convective Thunderstorm and Large Hail Event
+1. EVENT OVERVIEW AND LOCATION
+This report documents the meteorological conditions associated with a severe convective weather system that impacted the coordinates corresponding to 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country. The event occurred on 2026-08-27, with peak intensity recorded between 15:45 and 16:20 local standard time. The synoptic environment was characterized by a strong mid-level trough interacting with warm, moist boundary layer air, generating highly unstable conditions favorable for organized severe convection.
+2. ATMOSPHERIC CONDITIONS AND STORM STRUCTURE
+Prior to event initiation, surface observations indicated temperatures of 29.4°C with a dew point of 21.1°C, yielding a convective available potential energy (CAPE) value of approximately 2,950 J/kg. Vertical wind shear between the surface and 6 km altitude exceeded 25 m/s, supporting the development of a long-lived supercell structure. The primary storm cell, tracked by the SYN-RADAR-03 Doppler network, exhibited a pronounced hook echo and bounded weak echo region (BWER), indicative of strong updrafts and sustained hail growth processes within the mixed-phase layer.
+3. INSTRUMENTAL MEASUREMENTS
+Data was aggregated from the nearest certified monitoring stations within the SYN-City-09 grid:
+- Primary Station ID: SYN-CITY09-PRECIP-04 (Distance: 1.2 km)
+- Secondary Station ID: SYN-CITY09-WIND-02 (Distance: 0.9 km)
+Recorded parameters during the event window:
+- Total Precipitation: 52.6 mm accumulated over 60 minutes.
+- Peak Rainfall Intensity: 21.3 mm/min at 16:02.
+- Surface Wind Speed: Sustained mean of 34 km/h; maximum instantaneous gust recorded at 91 km/h from 230° (Southwest).
+- Hailstone Diameter: Maximum recorded diameter of 4.3 cm (mass estimated at 19.2 g). Hail duration at ground level: 24 minutes.
+- Lightning Activity: 158 cloud-to-ground discharges detected within a 5 km radius of the reporting coordinates.
+- Barometric Pressure: Rapid fall of 4.8 hPa over a 45-minute period preceding the peak hail phase.
+4. SEVERITY CLASSIFICATION AND IMPACT ASSESSMENT
+Based on NHMI standardized scales, the event is classified as follows:
+- Thunderstorm Severity Index (TSI): 8.7/10 (Severe)
+- Hail Intensity Class: H-4 (Large Hail, >3.0 cm diameter)
+- Wind Gust Classification: G-2 (Strong Gusts, 75–95 km/h)
+Terminal velocity calculations for hailstones of 4.0–4.3 cm diameter indicate impact velocities between 68 and 76 m/s. These kinetic parameters are consistent with causing localized impact deformation, surface spalling, and structural stress on exposed residential Flat structures and their ground-level building envelope components. Radar reflectivity data (Zmax 64 dBZ) confirms the hail core directly overlaid the reporting location during the peak intensity phase. The observed meteorological parameters are consistent with the generation of physical asset damage requiring repair.
+5. CONCLUSION
+Official NHMI records confirm that a severe late-summer convective thunderstorm, producing large hail and strong winds, directly impacted the specified location on the date and time reported. The meteorological data is consistent with physical damage mechanisms attributed to direct hailfall on exposed structural elements.
+Authorized Signature:
+Dr. L. Kováčik
+Senior Meteorologist, NHMI Operations Division
+National Hydrometeorological Institute, SYN-Country

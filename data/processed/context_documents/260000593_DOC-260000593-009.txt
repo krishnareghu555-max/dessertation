@@ -1,0 +1,34 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-15 SYN-Family-93
+- Policy ID: PZ-PHI-000000094
+- Claim ID: 260000593
+- Date of loss: 2026-07-26
+- Date reported: 2026-08-02
+- Risk: Overvoltage
+- Cause of loss: Faulty internal wiring leading to localized overvoltage damaged electronics and appliances
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Faulty internal wiring leading to localized overvoltage damaged electronics and appliances
+- Contact address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+- Contact phone: SYN-Phone+884 96 000096
+- Contact IBAN: VLT00 0000 0000 0000 0000 97
+Damaged items
+- Samsung QN90B 65-inch Neo QLED TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2900
+- Apple MacBook Pro 16-inch (M2 Max) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2000
+- Netgear Nighthawk RAXE500 Wi-Fi 6E Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+- Sony PlayStation 5 Console (Electronic devices / Overvoltage): REPAIR  Estimated cost: €850
+- Dark Grey Upholstered Fabric Armchair (Household contents / Overvoltage): REPAIR  Estimated cost: €1500
+- Wool Blend Area Rug (Household contents / Overvoltage): REPAIR  Estimated cost: €300
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Name: SYN-Given-15 SYN-Family-93
+Policy ID: PZ-PHI-000000094
+Claim ID: 260000593
+Date of Loss: 2026-07-26
+Contact Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Contact Phone: SYN-Phone+884 96 000096
+Contact IBAN: VLT00 0000 0000 0000 0000 97
+Description of Damage: On Sunday afternoon, July 26, 2026, a severe summer thunderstorm caused lightning that, combined with faulty internal wiring, created a localized overvoltage surge. This surge destroyed my Samsung TV and PlayStation 5 in the living room, my MacBook in the home office, and the router in the hallway. It also scorched my armchair and rug near the outlet. I immediately disconnected power and arranged an assessment.
+Declarations: I confirm I own the damaged household contents, the property is used for private residential purposes, there have been no material increases in risk, immediate mitigating action was taken, and I allow inspection of the preserved items.

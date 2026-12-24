@@ -1,0 +1,18 @@
+Invoice No. F260002609
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Solid Pine Storage Bench (Household contents): Replacement item value  ... €1,892.81
+  - Heavy Canvas Tent (Household contents): Material €1,269.41, Labor €259.68, Disposal €315.29  ... €1,844.38
+  - Woven Rattan Picnic Basket (Household contents): Material €159.88, Labor €24.87, Disposal €15.25  ... €200.00
+  - Wool Throw Blankets (Household contents): Material €206.04, Labor €89.33, Disposal €54.63  ... €350.00
+  - Foldable l Garden Chairs (Household contents): Material €472.88, Labor €180.13, Disposal €116.96  ... €769.97
+  - Painted Wooden Toy Chest (Household contents): Material €1,181.02, Labor €357.67, Disposal €269.16  ... €1,807.85
+
+Subtotal: €6,865.01
+VAT 20%: €1,373.00
+Total: €8,238.01

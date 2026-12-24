@@ -1,0 +1,17 @@
+Invoice No. F260001359
+Supplier: SYN-Contractor-89621
+Address: 710 SYN-Street-89621, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 089620
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - External load-bearing brickwork wall (Flat): Material €2,323.07, Labor €2,915.41, Disposal €761.52  ... €6,000.00
+  - Plasterboard internal partition walls (Flat): Material €2,283.83, Labor €3,253.86, Disposal €462.31  ... €6,000.00
+  - Cast iron soil stack and vent pipe (Flat): Material €119.94, Labor €149.16, Disposal €30.90  ... €300.00
+  - Solid wood floor joists and subflooring (Flat): Material €2,024.96, Labor €4,980.24, Disposal €994.80  ... €8,000.00
+  - Steel lintel over ground-floor window (Flat): Material €357.30, Labor €639.71, Disposal €202.99  ... €1,200.00
+
+Subtotal: €21,500.00
+VAT 20%: €4,300.00
+Total: €25,800.00

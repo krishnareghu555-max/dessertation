@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000486
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Red clay roof tile set (approximately 18 units) (House): Replacement item value  --> €19,500.00
+  * Bituminous underlayment felt strip (2 meters length) (House): Repair: materials €2,151.92, labor €3,793.43, disposal €1,174.65  --> €7,120.00
+  * White painted plasterboard ceiling panel (1.2m x 0.6m) (House): Repair: materials €283.69, labor €788.45, disposal €327.86  --> €1,400.00
+  * Treated pine ceiling joist section (1.5 meters) (House): Repair: materials €2,899.41, labor €4,458.20, disposal €2,142.39  --> €9,500.00
+  * Gypsum-based interior wall plaster finish (0.8 square meters) (House): Repair: materials €2,251.89, labor €5,119.77, disposal €2,128.34  --> €9,500.00
+
+Assessed total: €47,020.00
+VAT 20%: €9,404.00
+Total assessed: €56,424.00

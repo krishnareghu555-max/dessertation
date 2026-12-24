@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-2026-0808-SYN10-ATM
+ISSUANCE DATE: 2026-08-08
+REPORTING AUTHORITY: National Hydrometeorological Institute, Regional Division SYN-City-10
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical record of meteorological and hydrological conditions observed on 2026-08-08 in the immediate vicinity of the subject property located at 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country. The National Hydrometeorological Institute (NHMI) has analyzed synoptic data, automated station telemetry, and radar reflectivity to classify the severity of the atmospheric event. The findings confirm the occurrence of a severe, short-duration convective thunderstorm characterized by extreme precipitation intensity and high-velocity wind gusts. These atmospheric conditions generated significant kinetic energy flux and hydrostatic pressure differentials against vertical structural surfaces, establishing the primary environmental forcing mechanism for water ingress through exterior building envelope components.
+2. ATMOSPHERIC SETUP AND INSTABILITY INDICES
+Prior to the onset of the event, the regional atmosphere exhibited high conditional instability. Surface-based Convective Available Potential Energy (CAPE) values reached 2,450 J/kg by 13:00 local time, indicating a highly unstable air mass capable of supporting vigorous vertical development. The lifting condensation level (LCL) was depressed to approximately 650 meters, facilitating low-level moisture convergence. A strong cold front, advancing from the northwest at 45 km/h, provided the necessary dynamic lift to trigger deep convection. The lapse rate in the lower troposphere exceeded 9.5°C per kilometer, confirming a steep thermal gradient conducive to rapid updraft intensification and severe localized storm formation.
+3. PRECIPITATION METRICS AND INTENSITY ANALYSIS
+Data collected from the primary synoptic monitoring station (ID: SYN-10-MAIN) and validated by adjacent microclimate node (ID: SYN-10-MICRO-04) indicate the following precipitation parameters during the event window of 14:30 to 17:15:
+- Total Accumulation: 88.4 mm recorded over a 180-minute period.
+- Peak Intensity: 47.2 mm/hour, sustained for a continuous 25-minute interval between 15:45 and 16:10.
+- Rainfall Type: Heavy convective downpour with intermittent high-intensity bursts exceeding 60 mm/hour for durations of less than 5 minutes.
+- Spatial Distribution: Radar reflectivity (Z > 55 dBZ) confirmed a highly localized precipitation core directly overlying the subject coordinates. The areal coverage of the high-intensity cell remained stationary relative to the ground for approximately 40 minutes, maximizing cumulative exposure.
+The recorded precipitation rates significantly exceed the standard design threshold for surface water runoff management and vertical facade shedding capacity under normal meteorological conditions.
+4. WIND FIELD CHARACTERISTICS AND WIND-DRIVEN RAIN POTENTIAL
+Concurrent with the peak precipitation phase, the wind field exhibited severe gusting activity. Telemetry from the anemometer array at Station SYN-10-MAIN recorded:
+- Sustained Wind Speed: 26 knots (13.4 m/s) from a South-Southwesterly direction (200° azimuth).
+- Peak Gust Velocity: 64 knots (32.9 m/s), recorded at 15:52 local time.
+- Gust Factor: 2.48, indicating highly turbulent flow conditions.
+The alignment of the peak wind gusts with the primary precipitation vector created a critical wind-driven rain (WDR) scenario. The calculated WDR kinetic energy index reached 210 kJ/m² during the peak hour. This high-energy flux exerts substantial dynamic pressure against vertical building surfaces, significantly increasing the likelihood of water penetration through exterior envelope discontinuities, such as masonry joints, pointing, and facade interfaces. The meteorological data confirms that the atmospheric forcing was sufficient to overcome standard surface tension and gravity-based drainage mechanisms on exposed vertical planes.
+5. HYDROLOGICAL IMPACT ASSESSMENT
+The rapid onset of extreme rainfall intensity resulted in immediate surface saturation. Soil infiltration capacity was exceeded within 35 minutes of event onset, leading to a high runoff coefficient (>0.85) across the immediate site. While no fluvial flooding or groundwater table rise was recorded at the monitoring wells (Station ID: SYN-10-GW-01), the atmospheric conditions created a high-hazard environment for external moisture ingress. The hydrological data indicates that water accumulation was primarily driven by direct atmospheric deposition and wind-driven kinetic transport against the building envelope, rather than subsurface hydrostatic pressure or inundation from external water bodies.
+6. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the integrated analysis of precipitation intensity, wind velocity, and convective energy, this event is classified under the NHMI Severe Weather Scale (NSWS) as Level 4: High Hazard.
+The National Hydrometeorological Institute certifies that the atmospheric conditions recorded on 2026-08-08 constituted a severe convective weather event. The combination of extreme rainfall intensity and high-velocity wind gusts generated the necessary environmental parameters for significant moisture ingress through exterior building envelope components. The data confirms that the primary mechanism of water transfer was direct atmospheric precipitation driven by wind pressure against the structure.
+Authorized by:
+Dr. L. Novák
+Chief Meteorologist, Regional Division SYN-City-10
+National Hydrometeorological Institute (NHMI)
+Official Seal: NHMI-SYN-2026

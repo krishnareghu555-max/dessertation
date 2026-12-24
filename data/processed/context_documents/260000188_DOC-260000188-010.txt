@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000188
+Assessor: SYN-Inspector-41412
+Address: 453 SYN-Street-41412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 91 SYN-Street-91, SYN-City-01, KRP-33 01, SYN-Country
+Phone: SYN-Phone+884 11 041411
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * mid-century modern fabric armchair (Household contents): Replacement item value  --> €1,946.26
+  * hand-woven wool area rug (Household contents): Replacement item value  --> €388.50
+  * solid oak storage chest (Household contents): Repair: materials €1,214.15, labor €194.39, disposal €450.80  --> €1,859.34
+  * cotton duvet and sheet set (Household contents): Replacement item value  --> €150.00
+  * ceramic decorative vase (Household contents): Repair: materials €1,221.00, labor €249.39, disposal €161.72  --> €1,632.11
+
+Assessed total: €5,976.21
+VAT 20%: €1,195.24
+Total assessed: €7,171.45

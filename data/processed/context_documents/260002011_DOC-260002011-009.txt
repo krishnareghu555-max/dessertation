@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002011
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Solid oak rectangular dining table (Household contents): Repair: materials €2,250.89, labor €392.93, disposal €458.49  --> €3,102.31
+  * Hand-woven wool area rug (Household contents): Repair: materials €238.82, labor €58.73, disposal €90.95  --> €388.50
+  * Set of heavy cotton kitchen linens (Household contents): Replacement item value  --> €750.00
+  * Leather-bound personal journal collection (Household contents): Repair: materials €103.33, labor €28.28, disposal €10.30  --> €141.91
+  * Samsung QN55QN85B 55-inch Neo QLED Smart TV (Electronic devices): Replacement item value  --> €1,526.96
+  * LG Gram 16-inch Z990 laptop computer (Electronic devices): Replacement item value  --> €2,289.25
+
+Assessed total: €8,198.93
+VAT 20%: €1,639.79
+Total assessed: €9,838.72

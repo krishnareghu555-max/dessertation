@@ -1,0 +1,17 @@
+Invoice No. F260000472
+Supplier: SYN-Contractor-6125
+Address: 131 SYN-Street-6125, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 006124
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Ceramic floor tiling assembly (House): Material €4,012.85, Labor €5,824.56, Disposal €2,162.59  ... €12,000.00
+  - Gypsum board partition wall panel (House): Replacement item value  ... €1,500.00
+  - Plasterboard ceiling sheet (House): Material €3,536.18, Labor €5,619.74, Disposal €844.08  ... €10,000.00
+  - Wooden skirting board run (House): Material €97.03, Labor €153.08, Disposal €49.89  ... €300.00
+  - PVC soil drainage pipe joint (House): Replacement item value  ... €400.00
+
+Subtotal: €24,200.00
+VAT 20%: €4,840.00
+Total: €29,040.00

@@ -1,0 +1,34 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0124-SYN02-WX-ACCUMULATION
+REPORT DATE: 2026-01-24
+SUBJECT: SEVERE SNOW ACCUMULATION AND LOAD EVENT ASSESSMENT
+LOCATION: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+MONITORING STATION: NHMI-AUTO-SYN02-KRP50 (Grid Ref: 48.2N 17.5E)
+EXECUTIVE SUMMARY:
+On 2026-01-24, the NHMI regional monitoring network recorded a severe winter weather event characterized by intense solid precipitation and sustained sub-zero temperatures. Synoptic conditions facilitated rapid snowpack accumulation and elevated structural load potential at the specified coordinates. The meteorological data confirms a Weight of Snow and Ice hazard event consistent with mechanical stress impacting the household contents environment.
+METEOROLOGICAL OBSERVATIONS (LATE EVENING ACCUMULATION PHASE):
+Observation Window: 18:00–23:59 CET
+Air Temperature: -5.4°C to -8.1°C (Consistently below freezing threshold)
+Precipitation Type: Solid (Snow)
+24-Hour Precipitation Total: 54.2 mm water equivalent
+Late Evening Accumulation Rate: 9.2 mm/hr average
+Wind Speed: 6–10 km/h (Light North-Northwest)
+Wind Gusts: 16 km/h
+Relative Humidity: 96–99%
+Freezing Level: Surface level (0 m elevation equivalent)
+SNOWPACK AND LOAD ANALYSIS:
+Estimated Snow Depth at Site: 190–215 cm
+Snow Density: 290–330 kg/m³
+Calculated Snow Load Potential: 2,550–2,850 kg/m²
+Hydrological Status: Zero groundwater rise; zero surface inundation detected.
+EVENT CLASSIFICATION:
+Category IV – Extreme Snow Accumulation / High Weight Load Risk
+TECHNICAL ASSESSMENT:
+A stationary low-pressure system interacting with a dense polar air mass produced uninterrupted vertical snowfall. The absence of significant wind shear and consistently freezing temperatures prevented melt-refreeze cycles, promoting rapid, high-density accumulation. The calculated snow load potential significantly exceeds regional thresholds for light structural surfaces. Hydrological sensors confirm the event is strictly atmospheric precipitation-driven with no contribution from subsurface water or runoff. The recorded meteorological parameters are consistent with the mechanical failure pathway impacting the household contents environment via snow and ice weight.
+CONCLUSION:
+The NHMI confirms that on 2026-01-24, severe meteorological conditions at the specified location generated extreme snow accumulation and load potential. The data validates a Weight of Snow and Ice event as the primary environmental driver. No inundation or groundwater activity was observed.
+AUTHORIZED SIGNATURE:
+Dr. SYN-METEOROLOGIST-02
+Chief Meteorologist, NHMI Regional Office SYN-City-02
+National Hydrometeorological Institute, SYN-Country

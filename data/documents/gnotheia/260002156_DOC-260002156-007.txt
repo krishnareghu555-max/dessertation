@@ -1,0 +1,17 @@
+Invoice No. F260002156
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Red clay plain roof tiles (House): Replacement item value  ... €20,000.00
+  - Bitumen roofing underlayment (House): Material €2,401.75, Labor €4,548.08, Disposal €1,050.17  ... €8,000.00
+  - Softwood fascia boards (House): Material €2,966.51, Labor €4,276.92, Disposal €756.57  ... €8,000.00
+  - Galvanized steel guttering system (House): Material €651.89, Labor €1,320.67, Disposal €286.04  ... €2,258.60
+  - Lead chimney flashings (House): Material €2,455.75, Labor €4,354.37, Disposal €1,189.88  ... €8,000.00
+
+Subtotal: €46,258.60
+VAT 20%: €9,251.72
+Total: €55,510.32

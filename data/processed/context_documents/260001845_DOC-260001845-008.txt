@@ -1,0 +1,17 @@
+Invoice No. F260001845
+Supplier: SYN-Contractor-83239
+Address: 322 SYN-Street-83239, SYN-City-09, KRP-69 01, SYN-Country
+Phone: SYN-Phone+884 38 083238
+Issue Date: 2026-08-07
+Due Date: 2026-08-21
+
+Items:
+  - Clay pantile roofing sections (House): Material €2,563.84, Labor €4,610.63, Disposal €825.53  ... €8,000.00
+  - Painted timber fascia boarding (House): Replacement item value  ... €8,000.00
+  - uPVC double-glazed rear window unit (House): Replacement item value  ... €2,000.00
+  - Aluminum sectional guttering run (House): Material €1,606.65, Labor €4,862.34, Disposal €1,531.01  ... €8,000.00
+  - Insulated composite front door panel (House): Material €365.80, Labor €1,031.45, Disposal €102.75  ... €1,500.00
+
+Subtotal: €27,500.00
+VAT 20%: €5,500.00
+Total: €33,000.00

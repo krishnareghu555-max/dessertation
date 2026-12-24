@@ -1,0 +1,38 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-5
+- Policy ID: PZ-PBI-000000006
+- Claim ID: 260000505
+- Date of loss: 2026-07-27
+- Date reported: 2026-07-29
+- Risk: Earthquake
+- Cause of loss: Cracks from earthquake allowed rain to enter damaging contents
+- Loss summary: Damage to House
+- Damage description: Cracks from earthquake allowed rain to enter damaging contents
+- Contact address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+- Contact phone: SYN-Phone+884 08 000008
+- Contact IBAN: VLT00 0000 0000 0000 0000 09
+Damaged items
+- Gypsum plasterboard partition wall (House / Earthquake): REPAIR  Estimated cost: €5500
+- Engineered timber flooring boards (House / Earthquake): REPAIR  Estimated cost: €7000
+- Solid oak interior door frame (House / Earthquake): REPAIR  Estimated cost: €1100
+- Plaster ceiling cornice molding (House / Earthquake): REPLACEMENT  Estimated cost: €6000
+- Load-bearing masonry wall section (House / Earthquake): REPAIR  Estimated cost: €7000
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Moved undamaged belongings away from the affected area
+Claimant narrative
+Claimant: SYN-Given-5 SYN-Family-5
+Policy: PZ-PBI-000000006 | Claim: 260000505
+Address: 8 SYN-Street-8, SYN-City-08, KRP-52 01, SYN-Country
+Contact: SYN-Phone+884 08 000008 | IBAN: VLT00 0000 0000 0000 0000 09
+Loss Date: 2026-07-27
+Cause: Earthquake
+Damage: Cracked rear load-bearing masonry wall. Damaged hallway gypsum partition, corridor timber flooring, bedroom oak door frame, dining room plaster cornice.
+Mitigation: Secured property; moved undamaged items.
+Declarations:
+- BUILDING/BUSINESS PREMISES OWNED by me.
+- Used for intended RESIDENTIAL purpose.
+- NO increased risk, use change, or unoccupancy.
+- IMMEDIATE MITIGATING ACTION taken.
+- ALLOW INSPECTION; items preserved.

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002354
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Rear load-bearing brick wall (Flat): Repair: materials €1,194.30, labor €3,146.51, disposal €1,159.19  --> €5,500.00
+  * Timber-framed double-glazed patio window (Flat): Replacement item value  --> €1,100.00
+  * Ceramic tiled floor (Flat): Repair: materials €2,020.16, labor €4,343.72, disposal €516.12  --> €6,880.00
+  * Interior plasterboard partition wall (Flat): Repair: materials €1,314.15, labor €1,642.31, disposal €657.95  --> €3,614.41
+  * External PVCu storm drain downpipe (Flat): Replacement item value  --> €4,300.00
+
+Assessed total: €21,394.41
+VAT 20%: €4,278.88
+Total assessed: €25,673.29

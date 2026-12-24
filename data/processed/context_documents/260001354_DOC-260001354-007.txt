@@ -1,0 +1,17 @@
+Invoice No. F260001354
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Three-seat fabric sofa (Household contents): Material €1,820.36, Labor €705.53, Disposal €117.71  ... €2,643.60
+  - Solid wood dining table (Household contents): Replacement item value  ... €2,917.95
+  - Woven wool hallway runner (Household contents): Material €735.58, Labor €245.73, Disposal €52.51  ... €1,033.82
+  - Upholstered wooden bookcase (Household contents): Replacement item value  ... €1,370.21
+  - Cotton throw blanket set (Household contents): Material €254.36, Labor €41.98, Disposal €53.66  ... €350.00
+
+Subtotal: €8,315.58
+VAT 20%: €1,663.12
+Total: €9,978.70

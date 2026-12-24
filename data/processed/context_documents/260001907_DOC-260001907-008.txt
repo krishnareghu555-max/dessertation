@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001907
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-09-21
+
+Damage assessment:
+  * Dark grey fabric lounge chair (Household contents): Replacement item value  --> €669.47
+  * Wool blend area rug (Household contents): Replacement item value  --> €311.50
+  * Solid oak coffee table (Household contents): Repair: materials €1,724.52, labor €313.65, disposal €418.07  --> €2,456.24
+  * Heavy cotton blackout curtains (Household contents): Repair: materials €217.47, labor €50.21, disposal €29.82  --> €297.50
+  * Ceramic dinner plate set (Household contents): Repair: materials €106.20, labor €22.74, disposal €11.06  --> €140.00
+
+Assessed total: €3,874.71
+VAT 20%: €774.94
+Total assessed: €4,649.65

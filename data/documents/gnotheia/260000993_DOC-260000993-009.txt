@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0704-SYN06
+REPORT DATE: 2026-07-04
+REPORTING STATION: SYN-WX-06 (Primary Convective Monitoring Node)
+GEOGRAPHIC COORDINATES: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Intense Electrical Activity and Downburst Winds
+METEOROLOGICAL SUMMARY:
+On the evening of 2026-07-04, between 18:45 and 20:30 local time, a highly unstable atmospheric mass developed over the reporting region. Synoptic analysis confirms the presence of a strong surface low-pressure system interacting with elevated moisture levels, resulting in rapid vertical development of cumulonimbus clouds. Thermodynamic profiling indicates a Convective Available Potential Energy (CAPE) value exceeding 2,800 J/kg, supporting the rapid growth of the storm cell. The convective system exhibited severe characteristics, including heavy precipitation, strong localized wind gusts, and intense lightning activity.
+OBSERVED MEASUREMENTS:
+- Atmospheric Pressure: Minimum recorded pressure of 996.4 hPa at 19:12, indicating a rapid pressure fall of 4.2 hPa within 30 minutes.
+- Precipitation: Total accumulated rainfall of 48.6 mm over a two-hour period. Peak intensity reached 22.4 mm/hour between 19:00 and 19:15.
+- Wind Speed: Sustained winds of 45 km/h with peak gusts reaching 98.5 km/h from the southwest, consistent with a microburst/downburst outflow associated with the storm core.
+- Electrical Activity: Lightning detection networks recorded a flash density of 14.2 flashes per square kilometer per hour within a 500-meter radius of the reporting coordinates. A single high-amplitude cloud-to-ground electrical discharge was logged at 19:08:32, located approximately 85 meters from the reported site.
+EVENT IMPACT ASSESSMENT:
+The meteorological conditions recorded are consistent with a severe localized thunderstorm event. The detected high-amplitude electrical discharge, combined with the rapid barometric pressure drop and strong convective outflow winds, generated significant atmospheric concussive forces. The rapid pressure oscillation correlates with acoustic shockwave propagation typical of high-energy electrical discharges in close proximity to ground level. These physical parameters are sufficient to produce structural stress, glass fracture, and material displacement in the immediate vicinity of the discharge point. The observed weather pattern aligns with typical severe summer convective storms characterized by intense electrical and kinetic energy release.
+CERTIFICATION:
+This report certifies the occurrence of severe meteorological conditions on the stated date and location. The data reflects official measurements from the NHMI monitoring network and is provided for technical verification of weather-related events.
+[END OF REPORT]

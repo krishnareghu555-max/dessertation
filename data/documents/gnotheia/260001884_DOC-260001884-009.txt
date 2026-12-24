@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0830-LD-SYN07
+Date Issued: 2026-08-30
+SUBJECT: Severe Convective Storm Event with High-Energy Direct Lightning Discharge
+1. EVENT OVERVIEW
+This report documents the meteorological conditions and atmospheric phenomena recorded by the National Hydrometeorological Institute monitoring network on the evening of 2026-08-30. The observation pertains to a severe thunderstorm complex that developed over the SYN-City-07 administrative district, with primary impact parameters centered on the geographic coordinates corresponding to 87 SYN-Street-87, SYN-City-07, KRP-05 01, SYN-Country.
+2. MONITORING STATION & INSTRUMENTATION
+Primary data was collected via Station ID: SYN-WS-07 (Surface Met Station) and the Lightning Detection Array (LDA) Sector 07. Calibration checks were performed prior to the event window, confirming full operational status of anemometers, rain gauges, barographs, and electromagnetic sensors.
+3. METEOROLOGICAL MEASUREMENTS
+Between 18:30 and 20:30 local time, the station recorded a rapid deterioration in atmospheric stability. Key measured parameters include:
+- Wind Velocity: Sustained winds averaged 22 meters per second, with a maximum peak gust of 38 meters per second recorded at 19:16. These values exceed the threshold for severe convective wind events.
+- Precipitation: Intensity peaked at 45 millimeters per hour at 19:20. Total accumulated rainfall over the two-hour event window was 42 millimeters.
+- Atmospheric Pressure: A sharp barometric drop was observed, falling from 1014 hPa to 996 hPa within a 50-minute period, indicating a deep low-pressure core associated with the storm cell.
+- Temperature & Humidity: Ambient temperature decreased by 8 degrees Celsius coincident with precipitation onset. Relative humidity reached 100% saturation during the peak convective phase.
+4. LIGHTNING ACTIVITY & ELECTRICAL DISCHARGE ANALYSIS
+The LDA network detected a high-density cluster of cloud-to-ground (CG) discharges within a 1.5-kilometer radius of the specified location. A total of 16 CG strikes were logged between 19:10 and 19:28.
+Critical Observation: At 19:14:45, the array geolocated a direct lightning strike event with a peak current amplitude of 52 kiloamperes. The strike termination point was mapped to an elevated coordinate directly above the ground-level reference point of the specified address. This high-current discharge generated a significant localized electromagnetic pulse (EMP) and transient voltage surge potential along conductive pathways radiating from the strike epicenter. The meteorological data confirms a direct energy transfer event consistent with severe electrical storm activity.
+5. SEVERITY CLASSIFICATION
+Based on the integrated analysis of wind velocity, precipitation intensity, and lightning current density, this event is classified under NHMI Standard Code: SEV-TS-04 (Extreme Severe Thunderstorm with Direct High-Current Strike). The atmospheric conditions recorded confirm the presence of extreme convective forcing and electrical instability sufficient to cause high-energy environmental impacts at the specified location.
+AUTHORIZED BY:
+Dr. M. Novák, Chief Meteorologist
+National Hydrometeorological Institute, SYN-Country

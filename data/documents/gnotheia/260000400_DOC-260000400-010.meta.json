@@ -1,0 +1,10 @@
+{
+  "document_id": "DOC-260000400-010",
+  "claim_id": "260000400",
+  "polycontext_id": "2225",
+  "policy_id": "PZ-PHI-000000101",
+  "product": "PHI",
+  "doc_type": "context_document",
+  "document_type": "site_inspection",
+  "source_dataset": "GNOTHEIA_V2"
+}

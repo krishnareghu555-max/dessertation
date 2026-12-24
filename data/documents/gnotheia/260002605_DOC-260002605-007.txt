@@ -1,0 +1,17 @@
+Invoice No. F260002605
+Supplier: SYN-Contractor-63986
+Address: 50 SYN-Street-63986, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 063985
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Ceramic tiled laundry room floor (House): Replacement item value  ... €12,000.00
+  - PVC main drainage stack branch (House): Material €2,254.20, Labor €4,221.20, Disposal €1,524.60  ... €8,000.00
+  - Plaster-rendered interior wall surface (House): Material €3,481.34, Labor €4,970.17, Disposal €1,548.49  ... €10,000.00
+  - Solid wood skirting boards (House): Replacement item value  ... €300.00
+  - Mineral wool sub-floor insulation layer (House): Replacement item value  ... €12,000.00
+
+Subtotal: €42,300.00
+VAT 20%: €8,460.00
+Total: €50,760.00

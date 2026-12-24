@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002577
+Assessor: SYN-Inspector-58114
+Address: 172 SYN-Street-58114, SYN-City-04, KRP-94 01, SYN-Country
+Property Address: 80 SYN-Street-80, SYN-City-10, KRP-56 01, SYN-Country
+Phone: SYN-Phone+884 13 058113
+Calculation Date: 2026-09-11
+
+Damage assessment:
+  * Main Electrical Distribution Board (Flat): Replacement item value  --> €1,485.00
+  * Double-Gang Ceramic Wall Socket (Flat): Repair: materials €20.33, labor €38.59, disposal €11.08  --> €70.00
+  * Fixed Internal Copper Wiring Loop (Flat): Replacement item value  --> €750.00
+  * Living Room Ceiling Junction Box (Flat): Repair: materials €1,387.58, labor €3,146.02, disposal €1,346.40  --> €5,880.00
+
+Assessed total: €8,185.00
+VAT 20%: €1,637.00
+Total assessed: €9,822.00

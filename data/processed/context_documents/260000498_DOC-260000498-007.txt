@@ -1,0 +1,17 @@
+Invoice No. F260000498
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Woven Wool Area Rug (Household contents): Material €252.19, Labor €73.24, Disposal €24.57  ... €350.00
+  - Heavy Cotton Window Curtains (Household contents): Replacement item value  ... €350.00
+  - Leather Upolstered Armchair (Household contents): Material €1,244.44, Labor €206.84, Disposal €89.39  ... €1,540.67
+  - Silk Decorative Throw Blanket (Household contents): Replacement item value  ... €350.00
+  - Wooden Storage Bookcase (Household contents): Material €285.12, Labor €101.77, Disposal €76.34  ... €463.23
+
+Subtotal: €3,053.90
+VAT 20%: €610.78
+Total: €3,664.68

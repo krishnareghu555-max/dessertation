@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000640
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * Engineered plywood subfloor panels (Outbuilding): Repair: materials €458.19, labor €842.25, disposal €99.56  --> €1,400.00
+  * Hardwood exterior door assembly (Outbuilding): Replacement item value  --> €550.00
+  * Moisture-resistant gypsum board wall lining (Outbuilding): Repair: materials €1,143.23, labor €1,844.69, disposal €452.08  --> €3,440.00
+  * Steel roof truss supports (Outbuilding): Repair: materials €545.29, labor €1,302.40, disposal €281.39  --> €2,129.08
+  * Vinyl composite flooring sheets (Outbuilding): Replacement item value  --> €3,600.00
+
+Assessed total: €11,119.08
+VAT 20%: €2,223.82
+Total assessed: €13,342.90

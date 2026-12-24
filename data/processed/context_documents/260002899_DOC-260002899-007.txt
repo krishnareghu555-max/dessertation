@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-21 SYN-Family-99
+- Claim ID: 260002899
+- Date of loss: 2026-07-10
+- Date reported: 2026-07-13
+- Risk: Direct lightning strike
+- Cause of loss: Lightning struck the chimney causing a fire that spread to adjacent rooms
+- Loss summary: Damage to House
+- Damage description: Lightning struck the chimney causing a fire that spread to adjacent rooms
+- Contact address: 102 SYN-Street-102, SYN-City-02, KRP-10 01, SYN-Country
+- Contact phone: SYN-Phone+884 02 000102
+- Contact IBAN: VLT00 0000 0000 0000 0001 03
+Damaged items
+- Red brick chimney stack masonry (House / Direct lightning strike): REPAIR  Estimated cost: €6000
+- Interior lime plaster lining of chimney breast (House / Direct lightning strike): REPLACEMENT  Estimated cost: €8500
+- Structural timber beam above fireplace opening (House / Direct lightning strike): REPAIR  Estimated cost: €5500
+- Natural slate roof tiling around chimney flashing (House / Direct lightning strike): REPAIR  Estimated cost: €14000
+- Solid oak floorboards adjacent to hearth (House / Direct lightning strike): REPAIR  Estimated cost: €2400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage; Secured the property against further damage
+Claimant narrative
+I am SYN-Given-21 SYN-Family-99. On July 10, 2026, during a severe summer thunderstorm, a direct lightning strike hit the chimney of my property at 102 SYN-Street-102, causing a fire that spread to adjacent rooms. The red brick chimney stack masonry is burned and heavily damaged. Inside the living room, the interior lime plaster lining of the chimney breast is charred and destroyed, and the structural timber beam above the fireplace is burned and weakened. On the roof, natural slate tiles around the chimney flashing are shattered, and the solid oak floorboards adjacent to the hearth are scorched. I immediately disconnected power and secured the property to prevent further damage.

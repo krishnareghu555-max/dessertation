@@ -1,0 +1,17 @@
+Invoice No. F260000688
+Supplier: SYN-Contractor-28553
+Address: 581 SYN-Street-28553, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 52 028552
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Antique hand-carved mahogany dining table (Household contents): Replacement item value  ... €2,879.70
+  - Persian-style wool area rug (Household contents): Replacement item value  ... €350.00
+  - Sterling silver candelabra set (Household contents): Replacement item value  ... €9,824.57
+  - Leather-upholstered wingback armchair (Household contents): Replacement item value  ... €1,926.85
+  - Crystal glass vase collection (Household contents): Replacement item value  ... €100.00
+
+Subtotal: €15,081.12
+VAT 20%: €3,016.22
+Total: €18,097.34

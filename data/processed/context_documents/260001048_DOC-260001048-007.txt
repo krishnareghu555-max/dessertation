@@ -1,0 +1,33 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0823-FL-5301
+Date of Issue: 2026-08-23
+SUBJECT: Severe Convective Storm and Localized Flash Flooding Event
+LOCATION: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+EXECUTIVE SUMMARY:
+On August 23, 2026, between 14:00 and 18:00 local time, the NHMI regional monitoring network detected a high-intensity mesoscale convective system (MCS) traversing the KRP-53 administrative zone. The event was characterized by rapid atmospheric destabilization, extreme precipitation rates, and subsequent urban flash flooding. This report details the verified meteorological parameters and the resulting hydrological response associated with the event at the specified coordinates.
+METEOROLOGICAL DATA:
+Primary Monitoring Station: SYN-MET-5301-04
+Secondary Micro-Catchment Monitor: SYN-RAIN-53-LOC-09
+Recorded Parameters (14:00–18:00):
+- Accumulated Precipitation: 87.4 mm
+- Peak Intensity Rate: 42.3 mm/hr (recorded at 15:42)
+- Surface Wind Speeds: Sustained 18 m/s with gusts reaching 28 m/s (100 km/h) from the southwest
+- Atmospheric Pressure Drop: 6.2 hPa over a 90-minute interval indicating strong convective uplift
+- Lightning Activity: 342 cloud-to-ground discharges within a 5-km radius of the affected sector
+HYDROLOGICAL RESPONSE:
+The recorded precipitation intensity significantly exceeded the local soil infiltration capacity and municipal drainage design thresholds. Rapid surface runoff was observed across low-lying zones, leading to immediate hydraulic overload.
+- River/Flood Gauge (SYN-HYD-53-R01): Water levels rose 1.8 meters above normal base flow within 90 minutes of peak rainfall.
+- Urban Drainage Status: Combined sewer infrastructure experienced critical hydraulic backpressure. Manhole seal limits were exceeded, resulting in the upward discharge of mixed wastewater into street-level drainage networks and adjacent subsurface structures.
+- Groundwater Response: Localized saturation of the upper soil horizon (0–2 meters depth) reached 100% field capacity by 16:30, eliminating percolation capacity and forcing lateral flow toward structural foundations.
+SEVERITY CLASSIFICATION:
+Based on the NHMI Severe Weather Index (NSWI):
+- Convective Severity: Level 4 (Extreme)
+- Flash Flood Risk: Level 5 (Catastrophic/Immediate Threat)
+- Hydrological Hazard Classification: Category III – Structural Inundation Event
+TECHNICAL ASSESSMENT:
+The meteorological and hydrological data confirm that the observed inundation at the referenced coordinates was a direct result of extreme convective precipitation and subsequent hydrological failure of local drainage systems. The rapid accumulation of surface water generated sufficient hydrostatic pressure to force contaminated runoff into subsurface building envelopes via foundation permeation points. These conditions align with the defined parameters for a severe flash flood event originating from atmospheric instability and convective storm activity.
+AUTHORIZED SIGNATURE:
+Dr. J. Novák, Chief Hydrologist
+National Hydrometeorological Institute
+Distribution: Internal Archives, Authorized Assessment Units

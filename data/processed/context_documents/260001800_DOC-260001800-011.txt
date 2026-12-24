@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001800
+Assessor: SYN-Inspector-44232
+Address: 276 SYN-Street-44232, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 31 044231
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,514.96, labor €313.53, disposal €152.21  --> €1,980.70
+  * Philips 3200 Series Fully Automatic Espresso Machine (Electronic devices): Replacement item value  --> €835.24
+  * LG OLED55C1 55-inch OLED Smart Television (Electronic devices): Repair: materials €1,522.80, labor €268.72, disposal €88.99  --> €1,880.51
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * Sony WH-1000XM5 Wireless Noise Cancelling Headphones (Electronic devices): Repair: materials €203.41, labor €12.93, disposal €33.66  --> €250.00
+  * Bosch Serie 6 Washing Machine WAN28281 (Electronic devices): Repair: materials €947.03, labor €79.46, disposal €63.98  --> €1,090.47
+
+Assessed total: €7,791.78
+VAT 20%: €1,558.36
+Total assessed: €9,350.14

@@ -1,0 +1,17 @@
+Invoice No. F260000686
+Supplier: SYN-Contractor-35529
+Address: 564 SYN-Street-35529, SYN-City-09, KRP-99 01, SYN-Country
+Phone: SYN-Phone+884 28 035528
+Issue Date: 2026-08-19
+Due Date: 2026-09-02
+
+Items:
+  - Upholstered wingback armchair (Household contents): Material €1,384.59, Labor €261.38, Disposal €330.03  ... €1,976.00
+  - Solid wood dining sideboard (Household contents): Material €1,031.96, Labor €285.37, Disposal €321.85  ... €1,639.18
+  - Wool hallway runner carpet (Household contents): Replacement item value  ... €2,717.25
+  - Cotton linen duvet cover set (Household contents): Material €194.45, Labor €57.87, Disposal €41.77  ... €294.09
+  - Faux leather storage ottoman (Household contents): Material €355.42, Labor €75.72, Disposal €68.86  ... €500.00
+
+Subtotal: €7,126.52
+VAT 20%: €1,425.30
+Total: €8,551.82

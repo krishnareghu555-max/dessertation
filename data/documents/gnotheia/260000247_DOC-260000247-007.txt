@@ -1,0 +1,17 @@
+Invoice No. F260000247
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Internal plasterboard wall lining behind the kitchen window reveal (House): Replacement item value  ... €2,000.00
+  - Painted masonry finish on the load-bearing wall beneath the window (House): Material €416.67, Labor €1,276.17, Disposal €307.16  ... €2,000.00
+  - Fixed internal timber window sill (House): Material €600.21, Labor €1,035.32, Disposal €364.47  ... €2,000.00
+  - Exposed timber stud framework within the affected wall section (House): Material €2,016.32, Labor €4,697.74, Disposal €688.38  ... €7,402.44
+  - External rendering patch on the south-west elevation surrounding the window frame (House): Material €633.04, Labor €941.68, Disposal €425.28  ... €2,000.00
+
+Subtotal: €15,402.44
+VAT 20%: €3,080.49
+Total: €18,482.93

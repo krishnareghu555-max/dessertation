@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002033
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-07-17
+
+Damage assessment:
+  * Solid oak dining table with six matching chairs (Household contents): Replacement item value  --> €2,530.74
+  * Grey linen-upholstered armchair (Household contents): Repair: materials €1,172.17, labor €250.38, disposal €130.03  --> €1,552.58
+  * White cotton bed linens and pillowcases (Household contents): Repair: materials €363.44, labor €32.65, disposal €124.29  --> €520.38
+  * Sony Bravia KD-55X80K 55-inch LED Smart TV (Electronic devices): Replacement item value  --> €418.34
+  * Apple MacBook Pro 16-inch (M2 Max) (Electronic devices): Replacement item value  --> €2,707.26
+  * Samsung Galaxy Tab S9 FE Tablet (Electronic devices): Replacement item value  --> €1,204.96
+
+Assessed total: €8,934.26
+VAT 20%: €1,786.85
+Total assessed: €10,721.11

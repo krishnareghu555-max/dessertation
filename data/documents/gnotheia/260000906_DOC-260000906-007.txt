@@ -1,0 +1,16 @@
+Invoice No. F260000906
+Supplier: SYN-Contractor-9458
+Address: 467 SYN-Street-9458, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 009457
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - High-back upholstered lounge chair (Household contents): Material €527.76, Labor €169.89, Disposal €97.36  ... €795.01
+  - Solid wood dining table with matching chairs (Household contents): Material €1,667.44, Labor €439.28, Disposal €118.91  ... €2,225.63
+  - Thread-count cotton bedding ensemble (Household contents): Replacement item value  ... €1,965.86
+  - Woven wool area rug (Household contents): Material €212.35, Labor €84.18, Disposal €53.47  ... €350.00
+
+Subtotal: €5,336.50
+VAT 20%: €1,067.30
+Total: €6,403.80

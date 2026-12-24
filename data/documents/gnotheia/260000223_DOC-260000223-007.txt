@@ -1,0 +1,18 @@
+Invoice No. F260000223
+Supplier: SYN-Contractor-19071
+Address: 90 SYN-Street-19071, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 019070
+Issue Date: 2026-08-14
+Due Date: 2026-08-28
+
+Items:
+  - Grey wool area rug (Household contents): Material €275.96, Labor €41.28, Disposal €32.76  ... €350.00
+  - Solid oak dining table (Household contents): Material €1,330.13, Labor €414.90, Disposal €112.73  ... €1,857.76
+  - Cotton bed linen set (Household contents): Replacement item value  ... €761.96
+  - Wooden bookshelf with literature (Household contents): Material €963.90, Labor €267.61, Disposal €150.38  ... €1,381.89
+  - Velvet upholstered armchair (Household contents): Replacement item value  ... €1,874.82
+  - Woven storage baskets (Household contents): Replacement item value  ... €200.00
+
+Subtotal: €6,426.43
+VAT 20%: €1,285.29
+Total: €7,711.72

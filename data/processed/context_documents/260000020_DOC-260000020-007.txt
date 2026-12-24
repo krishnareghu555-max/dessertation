@@ -1,0 +1,16 @@
+Invoice No. F260000020
+Supplier: SYN-Contractor-81457
+Address: 538 SYN-Street-81457, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 56 081456
+Issue Date: 2026-09-10
+Due Date: 2026-09-24
+
+Items:
+  - Three-Seater Beige Fabric Sofa (Household contents): Material €2,560.38, Labor €964.94, Disposal €432.12  ... €3,957.44
+  - Large Geometric Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Coffee Table (Household contents): Material €1,379.02, Labor €179.81, Disposal €218.48  ... €1,777.31
+  - Heavy Cotton Window Curtains (Household contents): Material €263.27, Labor €57.83, Disposal €28.90  ... €350.00
+
+Subtotal: €6,434.75
+VAT 20%: €1,286.95
+Total: €7,721.70

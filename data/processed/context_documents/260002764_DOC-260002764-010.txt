@@ -1,0 +1,17 @@
+SITE INSPECTION REPORT
+Inspector Name: SYN-Inspector-62026
+Inspection Date: 2026-09-07
+Property Location: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+The undersigned inspector conducted a physical site assessment of the residential property located at 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country. The property was confirmed occupied at the time of inspection and at the time of the reported loss event. The assessment focuses on physical damage resulting from a severe autumn thunderstorm recorded on 2026-09-01.
+The established cause of loss is that a Lightning surge through the electrical grid destroyed the solar panel inverter and connected home electronics. This overvoltage event propagated through the municipal grid into the residence electrical system, resulting in immediate failure of connected devices.
+Damage Assessment by Location:
+Living Room:
+The Samsung QN90B 65-inch Neo QLED Smart TV is surge-damaged and destroyed. The internal power supply module and main logic board are non-functional.
+The Sony PlayStation 5 Digital Edition Gaming Console is burned and destroyed. The custom power supply unit is melted and the APU has failed.
+The Bose Smart Soundbar 900 Home Theater System exhibits electrical failure and is destroyed. Internal amplifier circuitry and DSP modules are permanently damaged.
+Home Office:
+The Apple MacBook Pro 14-inch M3 Pro Laptop Computer is short-circuited and heavily damaged. The charging port and internal battery management system are compromised.
+The Logitech MX Keys Advanced Wireless Illuminated Keyboard is overvoltage damaged and moderately damaged. Internal microcontroller and wireless transmitter components have failed.
+Hallway Network Closet:
+The Yamaha RX-V6A 7.2ch AV Receiver is fried and destroyed. The entire control board and switching matrix were obliterated by the surge.
+The physical evidence is consistent with a high-voltage grid surge. The damage severity across the affected circuits is significant. No other structural damage was observed beyond the electrical overvoltage impact on the listed electronic devices.

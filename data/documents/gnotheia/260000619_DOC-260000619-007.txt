@@ -1,0 +1,17 @@
+Invoice No. F260000619
+Supplier: SYN-Contractor-87847
+Address: 934 SYN-Street-87847, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 46 087846
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - External Tempered Glass Balcony Door (House): Replacement item value  ... €1,500.00
+  - Stainless Steel Multi-Point Locking Cylinder (House): Replacement item value  ... €8,000.00
+  - Solid Oak Parquet Flooring Section (House): Replacement item value  ... €8,000.00
+  - Painted Drywall Internal Partition (House): Replacement item value  ... €7,751.03
+  - Wooden Interior Door Frame (House): Replacement item value  ... €1,500.00
+
+Subtotal: €26,751.03
+VAT 20%: €5,350.21
+Total: €32,101.24

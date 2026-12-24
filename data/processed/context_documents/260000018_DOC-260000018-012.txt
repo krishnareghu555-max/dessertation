@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000018
+Assessor: SYN-Inspector-96629
+Address: 725 SYN-Street-96629, SYN-City-09, KRP-99 01, SYN-Country
+Property Address: 21 SYN-Street-21, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 28 096628
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Solid oak front entry door (House): Repair: materials €350.63, labor €807.98, disposal €241.39  --> €1,400.00
+  * South-facing rendered masonry wall (House): Repair: materials €2,284.18, labor €6,196.33, disposal €1,019.49  --> €9,500.00
+  * Ground floor uPVC double-glazed window assembly (House): Replacement item value  --> €1,900.00
+  * Aluminum roof fascia board (House): Repair: materials €1,305.18, labor €3,499.31, disposal €1,857.40  --> €6,661.89
+  * Cast iron external downpipe (House): Repair: materials €2,072.73, labor €4,357.86, disposal €1,069.41  --> €7,500.00
+
+Assessed total: €26,961.89
+VAT 20%: €5,392.38
+Total assessed: €32,354.27

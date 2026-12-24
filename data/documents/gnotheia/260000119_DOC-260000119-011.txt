@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000119
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-09-14
+
+Damage assessment:
+  * LG OLED55C1 55-inch 4K Smart TV (Electronic devices): Replacement item value  --> €1,568.97
+  * Sony PlayStation 5 Console (CFI-1200B) (Electronic devices): Replacement item value  --> €727.69
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,216.57, labor €354.17, disposal €184.12  --> €1,754.86
+  * Solid oak dining chairs (set of 4) (Household contents): Repair: materials €598.88, labor €178.24, disposal €69.37  --> €846.49
+  * Woven wool area rug (Household contents): Repair: materials €257.29, labor €82.95, disposal €41.26  --> €381.50
+
+Assessed total: €5,279.51
+VAT 20%: €1,055.90
+Total assessed: €6,335.41

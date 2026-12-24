@@ -1,0 +1,41 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0815-SYN07-LT
+DATE OF ISSUE: 2026-08-15
+TIME OF REPORTING: 14:30 LOCAL TIME
+SUBJECT: VERIFICATION OF SEVERE CONVECTIVE STORM AND LIGHTNING ACTIVITY
+LOCATION: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+REPORTING STATION: SYN-07-MAIN (COORDINATES: 48.55N, 18.12E)
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe meteorological event on the date of August 15, 2026, within the jurisdiction of SYN-City-07. This report serves as the official technical record regarding atmospheric conditions, specifically focusing on convective instability, wind velocity, precipitation intensity, and electrical discharge data relevant to the specified location. The data presented herein is derived from the regional automated observation network and Doppler radar telemetry.
+2. SYNOPTIC OVERVIEW AND ATMOSPHERIC INSTABILITY
+On the afternoon and evening of August 15, 2026, the region was under the influence of a rapidly intensifying low-pressure system. Telemetry from Station SYN-07-MAIN recorded a significant barometric pressure drop beginning at 16:00 local time. By the onset of the peak event window at 19:00, surface pressure had fallen to 992.4 hPa.
+Thermodynamic analysis indicates high levels of atmospheric instability conducive to severe thunderstorm development. Surface temperature readings at the time of the event were recorded at 27.8°C, with a dew point of 22.1°C, resulting in a lifted index of -8.5. The Convective Available Potential Energy (CAPE) exceeded 2,800 Joules per kilogram, a threshold indicative of strong updrafts capable of supporting severe hail and intense lightning activity.
+3. MESOSCALE WEATHER PARAMETERS
+During the event window between 18:30 and 20:30 local time, the following meteorological parameters were logged at the reference station:
+A. Wind Velocity and Direction
+Sustained wind speeds increased progressively, peaking at 72 km/h from the southwest (225 degrees). Gusts were recorded reaching a maximum of 94 km/h. These wind speeds are classified as severe according to the regional Beaufort scale modification, capable of causing structural stress and environmental displacement.
+B. Precipitation Intensity
+Radar reflectivity data and tipping-bucket rain gauges confirmed a period of torrential rainfall. The total accumulated precipitation at the reporting station reached 48 millimeters within a 60-minute interval. The intensity peaked at approximately 25 mm per hour during the core of the convective cell passage.
+4. ELECTRICAL ACTIVITY AND LIGHTNING ANALYSIS
+The primary focus of this assessment is the electrical activity associated with the convective cell. The NHMI Lightning Detection Array (LDA) monitored a high density of intra-cloud (IC) and cloud-to-ground (CG) discharges throughout the sector.
+A. Strike Density
+Between 19:00 and 20:00 local time, the LDA registered 142 cloud-to-ground strikes within a 5-kilometer radius of the subject property. The spatial distribution of these discharges indicates a concentrated core of electrical activity directly overlying the residential zone of SYN-City-07.
+B. Direct Discharge Event
+Crucially, the telemetry data confirms a specific cloud-to-ground lightning discharge event geolocated within a 50-meter radius of the coordinates corresponding to 57 SYN-Street-57. The strike occurred at approximately 19:42 local time.
+C. Environmental Interaction
+The recorded strike was characterized by high current intensity and prolonged return stroke duration. The discharge event transferred significant thermal and electromagnetic energy to the immediate ground-level environment. The nature of the strike suggests a direct interaction with the immediate surroundings of the property, where high-voltage potential and thermal transfer would have impacted objects and materials situated in the immediate vicinity of the discharge point.
+5. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the aggregated data, the event is classified as follows:
+- Storm Severity: Level 3 (Severe Thunderstorm)
+- Lightning Hazard: High (Direct Strike Confirmed)
+- Wind Hazard: Moderate-Severe (Gusts > 90 km/h)
+- Precipitation Hazard: High (Flash Flood Potential)
+CONCLUSION:
+The National Hydrometeorological Institute confirms that on the evening of August 15, 2026, a severe thunderstorm with heavy rainfall and frequent lightning activity impacted the location of 57 SYN-Street-57, SYN-City-07. The meteorological data verifies the occurrence of a direct lightning strike at the specified coordinates. The atmospheric conditions were sufficient to cause immediate thermal and electrical effects on the immediate environment and contents situated within the strike zone.
+This report constitutes an official verification of the meteorological event for technical purposes.
+AUTHORIZED SIGNATURE:
+Dr. K. V. Novak
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Station ID: SYN-07-MAIN

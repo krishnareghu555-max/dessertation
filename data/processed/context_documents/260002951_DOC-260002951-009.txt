@@ -1,0 +1,31 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-51
+- Policy ID: PZ-PBI-000000052
+- Claim ID: 260002951
+- Date of loss: 2026-07-07
+- Date reported: 2026-07-08
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to House
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+- Contact phone: SYN-Phone+884 54 000054
+- Contact IBAN: VLT00 0000 0000 0000 0000 55
+Damaged items
+- Main Fused Distribution Board Assembly (House / Overvoltage): REPLACEMENT  Estimated cost: €1700
+- Dual-Gang Ceramic-Backed Wall Socket Outlet (House / Overvoltage): REPLACEMENT  Estimated cost: €100
+- Fixed Internal Copper Cabling Run (Kitchen Branch Circuit) (House / Overvoltage): REPAIR  Estimated cost: €18000
+- Underfloor Heating Manifold Control Unit (House / Overvoltage): REPLACEMENT  Estimated cost: €750
+- External IP-Rated Weatherproof Socket Enclosure (House / Overvoltage): REPAIR  Estimated cost: €60
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On the evening of July 7, 2026, a severe summer thunderstorm occurred near our property at 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country. Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously, resulting in direct damage to the House. We immediately disconnected the affected equipment from power and arranged a professional assessment to mitigate further loss. The property remains occupied for residential use.
+Declarations:
+- The House is owned by me.
+- Used for its intended residential purpose.
+- No material increase in risk or long-term unoccupancy.
+- Immediate mitigating action was taken.
+- Inspection is allowed; damaged items preserved.

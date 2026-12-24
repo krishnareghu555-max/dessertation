@@ -1,0 +1,17 @@
+Invoice No. F260001371
+Supplier: SYN-Contractor-45230
+Address: 275 SYN-Street-45230, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 29 045229
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Manganese-dust coated clay roof tiles (House): Replacement item value  ... €20,000.00
+  - Bituminous roofing underlayment (House): Material €2,579.31, Labor €4,711.47, Disposal €709.22  ... €8,000.00
+  - Moisture-resistant plasterboard ceiling lining (House): Replacement item value  ... €10,000.00
+  - Interior emulsion painted wall surfaces (House): Material €2,370.19, Labor €6,873.89, Disposal €755.92  ... €10,000.00
+  - Engineered wood flooring planks (House): Material €2,746.46, Labor €4,339.22, Disposal €914.32  ... €8,000.00
+
+Subtotal: €56,000.00
+VAT 20%: €11,200.00
+Total: €67,200.00

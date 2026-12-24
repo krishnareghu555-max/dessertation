@@ -1,0 +1,17 @@
+Invoice No. F260002428
+Supplier: SYN-Contractor-87633
+Address: 720 SYN-Street-87633, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 087632
+Issue Date: 2026-09-23
+Due Date: 2026-10-07
+
+Items:
+  - Solid oak dining table (Household contents): Material €1,961.83, Labor €864.45, Disposal €156.49  ... €2,982.77
+  - Hand-woven wool area rug (Household contents): Material €256.34, Labor €74.92, Disposal €18.74  ... €350.00
+  - Cotton sateen bedding set (Household contents): Replacement item value  ... €731.55
+  - Upholstered wingback reading chair (Household contents): Material €483.27, Labor €210.08, Disposal €36.92  ... €730.27
+  - Glazed ceramic storage cabinet (Household contents): Material €916.52, Labor €207.27, Disposal €192.80  ... €1,316.59
+
+Subtotal: €6,111.18
+VAT 20%: €1,222.24
+Total: €7,333.42

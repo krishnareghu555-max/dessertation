@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-08-23
+Reference Number: NHMI-2026-0823-SYN08-WIND
+Subject: Severe Convective Thunderstorm and High-Wind Event
+Location: 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country
+EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the occurrence of a severe meteorological event characterized by extreme wind velocities and intense convective precipitation at the specified geographic coordinates on 23 August 2026. This document presents the official observational data, severity classification, and meteorological analysis relevant to the atmospheric conditions present at the site during the event window.
+OBSERVATIONAL DATA AND METHODOLOGY
+Meteorological parameters were acquired via the primary synoptic monitoring station designated as SYN-MET-STN-08, situated within a 2.5-kilometer radius of the reported coordinates. All instrumentation was calibrated and validated in accordance with World Meteorological Organization (WMO) standards. The event was active between 13:15 and 16:30 local time, with peak intensity recorded during the afternoon thermal maximum.
+KEY METEOROLOGICAL MEASUREMENTS
+- Peak Gust Wind Speed: 98.4 km/h (27.3 m/s)
+- Sustained Wind Speed: 64.2 km/h (17.8 m/s)
+- Wind Direction: Shifting from 240° (WSW) to 315° (NW) during downdraft outflow
+- 1-Hour Precipitation Total: 32.5 mm
+- Minimum Barometric Pressure: 991.2 hPa (rapid drop of 18.5 hPa from pre-storm baseline)
+- Atmospheric Instability Index (CAPE): 2,850 J/kg
+SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified under the National Severe Weather Scale as a Category 3 Severe Convective Storm. The wind metrics correspond to Force 10 on the Beaufort Scale, indicating storm-force conditions capable of significant environmental stress and structural loading. The rapid pressure fall and high Convective Available Potential Energy (CAPE) confirm the presence of a mature, violently unstable cumulonimbus cell.
+METEOROLOGICAL ANALYSIS
+The afternoon thermal maximum triggered rapid vertical development of the convective system. Radar and surface observations indicate a strong downdraft outflow boundary, commonly referred to as a microburst or downburst feature, which impacted the local terrain. This mechanism generated localized, high-velocity horizontal wind shear exceeding 90 km/h. The associated precipitation was strictly convective in nature, characterized by high-intensity rainfall rates over a short duration. Hydrological monitoring for this sector confirms that moisture accumulation was attributable solely to direct atmospheric precipitation and wind-driven displacement; no evidence of fluvial flooding, riverine overflow, or groundwater rise was detected.
+CONCLUSION
+The NHMI officially confirms that on 23 August 2026, the location at 58 SYN-Street-58, SYN-City-08, KRP-02 01, SYN-Country, was subjected to a severe thunderstorm event. The recorded wind speeds, precipitation intensity, and atmospheric instability meet the national criteria for a severe convective storm with high-wind impact. These conditions are consistent with the potential for environmental stress on exposed structures and materials.
+Authorized by:
+Dr. L. Novák, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)

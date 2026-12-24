@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-WEA-2026-0730-044
+Date of Issue: 2026-07-30
+Subject: Severe Convective Thunderstorm and Electrical Discharge Analysis
+1. EVENT OVERVIEW
+On 2026-07-30, the National Hydrometeorological Institute (NHMI) recorded the development of a severe convective thunderstorm cell affecting the administrative region of SYN-City-04. The atmospheric profile during the late afternoon hours indicated significant thermodynamic instability. Convective Available Potential Energy (CAPE) values exceeded 2,800 J/kg, supporting rapid vertical air motion and the formation of mature cumulonimbus structures. These conditions are characteristic of severe weather events capable of producing intense precipitation, high-velocity wind gusts, and frequent electrical discharges.
+2. LOCATION AND MONITORING STATION
+Primary Reference Station: STN-SYN-04-CENTRAL
+Station Classification: Class A Synoptic / Lightning Detection Node
+Geographic Reference for Event: 44 SYN-Street-44, SYN-City-04, KRP-04 01, SYN-Country
+3. METEOROLOGICAL MEASUREMENTS
+Between 14:30 and 17:00 local time, the following parameters were logged by the primary station and the regional Lightning Detection Network (LDN):
+- Wind Velocity: Sustained winds of 42 km/h were recorded. Peak gusts reached 98 km/h from the North-West quadrant at 15:45.
+- Precipitation Intensity: Heavy convective rainfall occurred. The maximum hourly accumulation was 58 mm, with a peak intensity of 65 mm/hour recorded between 15:40 and 15:50.
+- Atmospheric Pressure: A rapid barometric fall was observed, dropping from 1006 hPa to a minimum of 994 hPa within a 60-minute period, indicating the passage of a strong convective core.
+- Electrical Activity: The LDN detected a high-density cluster of cloud-to-ground (CG) lightning discharges within a 2-kilometer radius of the referenced location. A total of 42 distinct cloud-to-ground strikes were registered. The return stroke current estimates for these discharges ranged from 25 kA to 45 kA, indicating high-energy direct strike potential.
+4. SEVERITY CLASSIFICATION
+Based on the recorded wind gusts exceeding 90 km/h, precipitation intensity, and the high frequency of cloud-to-ground lightning, this event is classified as a "Severe Convective Storm." The density of electrical discharges in the immediate vicinity is consistent with atmospheric conditions that facilitate direct lightning strike mechanisms on surface structures.
+5. CONCLUSION
+The meteorological data confirms that at the time of the reported incident, the area was under the influence of a severe thunderstorm characterized by heavy rainfall and frequent, high-intensity cloud-to-ground lightning. The recorded atmospheric parameters are consistent with the physical requirements for a direct lightning strike event.
+END OF REPORT

@@ -1,0 +1,37 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-100
+- Policy ID: PZ-PHI-000000101
+- Claim ID: 260001700
+- Date of loss: 2026-08-04
+- Date reported: 2026-08-07
+- Risk: Overvoltage
+- Cause of loss: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Loss summary: Damage to Electronic devices, Household contents
+- Damage description: Lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously
+- Contact address: 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country
+- Contact phone: SYN-Phone+884 03 000103
+- Contact IBAN: VLT00 0000 0000 0000 0001 04
+Damaged items
+- LG OLED65C3 65-inch OLED Television (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2200
+- Apple MacBook Pro 14-inch M3 Max Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Bose SoundLink Flex Bluetooth Speaker (Electronic devices / Overvoltage): REPAIR  Estimated cost: €500
+- Bosch Serie 6 Washing Machine WAN28281 (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Solid Oak Dining Table (Household contents / Overvoltage): REPAIR  Estimated cost: €800
+- High-Density Memory Foam Mattress (Household contents / Overvoltage): REPAIR  Estimated cost: €150
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Claimant Statement and Incident Overview
+I, SYN-Given-22 SYN-Family-100, holder of Policy ID PZ-PHI-000000101, submit this claim regarding the loss event that occurred at my primary residence located at 103 SYN-Street-103, SYN-City-03, KRP-17 01, SYN-Country. For official correspondence regarding this matter, please contact me directly at SYN-Phone+884 03 000103 or utilize my registered banking details, IBAN VLT00 0000 0000 0000 0001 04.
+On the afternoon of Tuesday, August 4, 2026, we experienced a severe summer thunderstorm characterized by intense lightning strikes and heavy rainfall. During this event, lightning in the area caused a power surge on the grid that destroyed multiple household appliances simultaneously. I was present at the property when the surge struck. The extreme voltage spike propagated through our electrical system, causing immediate and catastrophic hardware failure across several connected devices. I immediately took mitigating action by disconnecting the affected equipment from power to prevent further damage and arranged for a licensed electrician to assess the situation. The electrician confirmed that an external grid surge was the direct cause of the internal failures and documented the acute electrical nature of the damage.
+Damaged Property Narrative
+The surge caused widespread destruction throughout the home. In the living room, my LG OLED65C3 65-inch OLED television was completely destroyed; the main processing board and display panel were instantly fried, leaving visible burn marks around the HDMI ports. In the bedroom, my Apple MacBook Pro 14-inch M3 Max laptop sitting on the desk short-circuited and was destroyed, with the logic board suffering total failure and the aluminum chassis melting near the MagSafe port due to extreme current flow. Also in the master bedroom, resting on the nightstand, my Bose SoundLink Flex Bluetooth speaker was heavily damaged and burned, with its internal driver components and wiring incinerated by the surge. Moving to the dining area near the kitchen wall, my solid oak dining table was moderately damaged, exhibiting deep charring and warping where an electrical arc jumped from a faulty outlet onto the wood surface. Finally, in the guest room, my high-density memory foam mattress sustained light heat damage, with the corner edge singed and discolored from heat radiating off a burning socket cover.
+Declarations
+I hereby confirm the following declarations regarding this claim:
+- The damaged household contents are OWNED by the policyholder / permanent household members
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

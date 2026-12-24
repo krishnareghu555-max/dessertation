@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002194
+Assessor: SYN-Inspector-44200
+Address: 244 SYN-Street-44200, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 97 SYN-Street-97, SYN-City-07, KRP-75 01, SYN-Country
+Phone: SYN-Phone+884 99 044199
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Ceramic tiled kitchen splashback wall (Flat): Replacement item value  --> €5,500.00
+  * Gypsum plasterboard ceiling panels (Flat): Repair: materials €294.69, labor €819.15, disposal €286.16  --> €1,400.00
+  * Solid wood built-in hallway wardrobe carcass (Flat): Repair: materials €1,436.89, labor €2,616.20, disposal €446.91  --> €4,500.00
+  * Porcelain floor tiling (Flat): Repair: materials €2,147.58, labor €4,631.34, disposal €721.08  --> €7,500.00
+  * Internal solid oak door frame assembly (Flat): Repair: materials €224.29, labor €486.30, disposal €39.41  --> €750.00
+
+Assessed total: €19,650.00
+VAT 20%: €3,930.00
+Total assessed: €23,580.00

@@ -1,0 +1,17 @@
+Invoice No. F260002032
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-08-27
+Due Date: 2026-09-10
+
+Items:
+  - Three-seater grey fabric sofa (Household contents): Material €2,126.41, Labor €308.92, Disposal €175.08  ... €2,610.41
+  - Wool blend area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak double wardrobe (Household contents): Material €695.84, Labor €237.57, Disposal €47.21  ... €980.62
+  - Cotton blackout curtains (Household contents): Material €232.65, Labor €77.82, Disposal €39.53  ... €350.00
+  - Upholstered linen armchair (Household contents): Material €1,301.39, Labor €311.32, Disposal €299.55  ... €1,912.26
+
+Subtotal: €6,203.29
+VAT 20%: €1,240.66
+Total: €7,443.95

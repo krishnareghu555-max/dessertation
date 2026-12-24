@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001064
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Reinforced concrete foundation wall section near electrical conduit penetration (House): Repair: materials €3,676.21, labor €4,874.90, disposal €1,048.89  --> €9,600.00
+  * Gypsum plaster finish on interior basement perimeter walls (House): Repair: materials €3,705.00, labor €4,701.84, disposal €1,193.16  --> €9,600.00
+  * Concrete floor slab adjacent to sump pit area (House): Repair: materials €3,018.77, labor €4,619.57, disposal €2,082.84  --> €9,721.18
+  * PVC waste pipe sleeves and surrounding bituminous sealant at utility entry (House): Replacement item value  --> €350.00
+  * Timber joist ends supporting first-floor ceiling near wet zone (House): Repair: materials €2,030.21, labor €4,000.76, disposal €679.41  --> €6,710.38
+
+Assessed total: €35,981.56
+VAT 20%: €7,196.31
+Total assessed: €43,177.87

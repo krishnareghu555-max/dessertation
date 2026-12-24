@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002223
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Porcelain-ceramic tiled floor covering in primary bathroom (Flat): Replacement item value  --> €7,500.00
+  * Rigid PVC waste discharge conduit segment (Flat): Replacement item value  --> €4,500.00
+  * Load-bearing masonry wall base section adjacent to WC (Flat): Repair: materials €1,593.95, labor €3,617.74, disposal €248.31  --> €5,460.00
+  * Cementitious waterproof screed layer beneath shower zone (Flat): Repair: materials €277.69, labor €554.53, disposal €211.78  --> €1,044.00
+  * Fixed timber-framed access panel covering vertical drainage shaft (Flat): Replacement item value  --> €1,400.00
+
+Assessed total: €19,904.00
+VAT 20%: €3,980.80
+Total assessed: €23,884.80

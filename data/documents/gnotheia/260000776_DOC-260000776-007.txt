@@ -1,0 +1,17 @@
+Invoice No. F260000776
+Supplier: SYN-Contractor-40273
+Address: 313 SYN-Street-40273, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 72 040272
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Ground-floor aluminum window frame (House): Replacement item value  ... €2,000.00
+  - Tempered safety glass pane (House): Replacement item value  ... €8,000.00
+  - Multi-point window locking mechanism (House): Replacement item value  ... €2,000.00
+  - Exterior oak window sill (House): Replacement item value  ... €2,000.00
+  - Interior gypsum plasterboard wall section (House): Replacement item value  ... €4,112.30
+
+Subtotal: €18,112.30
+VAT 20%: €3,622.46
+Total: €21,734.76

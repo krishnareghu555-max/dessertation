@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-61
+- Policy ID: PZ-PBI-500000062
+- Claim ID: 260001661
+- Date of loss: 2026-08-22
+- Date reported: 2026-08-23
+- Risk: Robbery
+- Cause of loss: Car keys taken by force at the insured property and vehicle stolen
+- Loss summary: Damage to House
+- Damage description: Car keys taken by force at the insured property and vehicle stolen
+- Contact address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+- Contact phone: SYN-Phone+884 64 000064
+- Contact IBAN: VLT00 0000 0000 0000 0000 65
+Damaged items
+- Tempered Safety Glass Panel for Sliding Balcony Door (House / Robbery): REPLACEMENT  Estimated cost: €1800
+- Galvanized Steel Reinforced Door Frame Surround (House / Robbery): REPLACEMENT  Estimated cost: €1600
+- Varnished Softwood Interior Door Jamb and Architrave (House / Robbery): REPLACEMENT  Estimated cost: €1300
+- Engineered Maple Hardwood Flooring Planks (House / Robbery): REPLACEMENT  Estimated cost: €4800
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: balcony door
+- Mitigation: Reported the robbery to the police; Compiled a list of the missing belongings
+Claimant narrative
+I, SYN-Given-9 SYN-Family-61, report a robbery under policy PZ-PBI-500000062. On the clear summer evening of August 22, 2026, at my residence at 64 SYN-Street-64, SYN-City-04, intruders took my car keys by force and stole my vehicle. During the confrontation, they forcibly breached my living room’s sliding balcony door, shattering the tempered safety glass panel, bending the galvanized steel frame, splintering the interior wood jamb, and gouging the engineered maple hardwood flooring. I immediately reported the incident to the police and secured the scene. I confirm I own this residential property, there has been no material increase in risk, and I authorize your inspection of the damaged building components before any repairs begin.

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001182
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Double-glazed uPVC ground-floor front window unit (House): Replacement item value  --> €1,860.00
+  * Exterior cement-rendered wall surface section (House): Repair: materials €3,329.74, labor €5,785.12, disposal €485.14  --> €9,600.00
+  * Powder-coated steel security vent bar (House): Repair: materials €1,922.69, labor €4,421.30, disposal €1,156.01  --> €7,500.00
+  * Solid oak rear service door threshold strip (House): Repair: materials €252.49, labor €731.30, disposal €306.21  --> €1,290.00
+
+Assessed total: €20,250.00
+VAT 20%: €4,050.00
+Total assessed: €24,300.00

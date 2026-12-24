@@ -1,0 +1,23 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REFERENCE: NHMI/2026/SYN-02-80/MET-0726
+REPORT DATE: 2026-07-26
+STATION ID: NHMI-SYN-02-80 (Primary Reference Node)
+LOCATION: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+EXECUTIVE SUMMARY:
+This technical assessment documents atmospheric and surface hydrological conditions recorded on 2026-07-26 in the vicinity of the specified coordinates. Observational data confirms the passage of a severe, short-duration convective storm cell characterized by torrential precipitation and high-velocity wind gusts.
+METEOROLOGICAL OBSERVATIONS:
+Between 15:30 and 17:00 local time, Doppler radar and ground-based sensors detected the rapid development of a high-intensity convective system directly over the reporting locality. Peak precipitation intensity reached 45 millimeters per hour over a fifteen-minute interval, with a cumulative one-hour rainfall total of 62 millimeters. Wind field analysis indicates sustained gusts exceeding 23 meters per second (approximately 83 kilometers per hour). The directional variability of the wind vector during the peak intensity phase was consistent with horizontal precipitation transport, capable of driving rain against vertical exterior surfaces.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The extreme rainfall rate significantly exceeded the design capacity of local surface drainage infrastructure. Hydrological monitoring indicates rapid overland flow and temporary saturation of exterior runoff channels. Conditions were conducive to the accumulation of surface water and potential ingress through exterior apertures due to combined hydrostatic pressure from standing water and wind-driven precipitation vectors.
+GROUNDWATER AND SUBSURFACE STATUS:
+Continuous monitoring of local piezometric levels and subsurface hydrostatic pressure recorded no abnormal elevation or anomalies. The event is strictly classified as a meteorological surface runoff phenomenon. There is no evidence of groundwater inundation, subsurface seepage, or rising water tables contributing to the observed hydrological conditions at the specified coordinates.
+METHODOLOGICAL COMPLIANCE NOTE:
+In accordance with NHMI observational protocols for micro-scale convective events, when localized anemometric instrumentation is not deployed at the exact site of interest, wind parameter determination is derived from the nearest operational synoptic station and radar-derived velocity fields. This interpolation methodology satisfies the mandatory requirement for wind speed documentation when direct on-site measurement is unavailable.
+SEVERITY CLASSIFICATION:
+EVENT TYPE: Severe Summer Convective Thunderstorm
+HYDROLOGICAL RISK LEVEL: II (High Surface Runoff / Drainage Overload)
+ATMOSPHERIC SEVERITY: HIGH
+CONCLUSION:
+Recorded atmospheric parameters confirm the occurrence of a severe thunderstorm with torrential rainfall and strong gusts on the date and location specified. The documented meteorological and hydrological conditions are consistent with mechanisms involving rapid surface water accumulation and wind-driven precipitation. This report provides a technical assessment of environmental conditions only and contains no evaluation of structural integrity, property damage, or liability.
+END OF REPORT

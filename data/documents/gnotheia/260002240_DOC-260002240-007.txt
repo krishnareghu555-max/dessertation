@@ -1,0 +1,17 @@
+Invoice No. F260002240
+Supplier: SYN-Contractor-79727
+Address: 806 SYN-Street-79727, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 26 079726
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Navy Blue Fabric Sofa (Household contents): Material €2,591.03, Labor €863.89, Disposal €350.52  ... €3,805.44
+  - Hand-Woven Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Solid Oak Sideboard (Household contents): Material €710.14, Labor €290.94, Disposal €157.71  ... €1,158.79
+  - Cotton Bedding Set (Household contents): Material €597.47, Labor €94.84, Disposal €41.46  ... €733.77
+  - Velvet Accent Chair (Household contents): Material €223.83, Labor €77.34, Disposal €15.01  ... €316.18
+
+Subtotal: €6,364.18
+VAT 20%: €1,272.84
+Total: €7,637.02

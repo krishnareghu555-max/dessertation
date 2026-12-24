@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT ASSESSMENT
+Report Reference: NHMI-2026-0904-SYN02-A
+Date of Issuance: 2026-09-04
+SUBJECT LOCATION:
+12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Thunderstorm with Gale-Force Winds and Intense Precipitation.
+METHODOLOGY AND DATA SOURCING:
+This assessment utilizes calibrated data from NHMI Automated Synoptic Station ID: SYN-WS-0802, situated 3.4 km from the subject coordinates. In accordance with NHMI Technical Directive 4.2 regarding spatial interpolation, where direct on-site instrumentation is absent, meteorological parameters are derived from the nearest operational synoptic node within a 5 km radius. This methodology ensures statistical validity for event verification and aligns with national standards for weather-related incident documentation.
+METEOROLOGICAL MEASUREMENTS:
+Monitoring period: 13:45 to 17:15 Local Time, 2026-09-04.
+- Wind Velocity: Peak instantaneous gust recorded at 112 km/h (approx. 31 m/s), corresponding to Beaufort Scale Force 9 (Strong Gale). Sustained mean wind speed during the peak interval (15:00–16:30) averaged 68 km/h. Wind direction was predominantly southwesterly with rapid veering to the west.
+- Precipitation: Total accumulated rainfall of 44.8 mm over a 120-minute window. Maximum rainfall intensity peaked at 21 mm/hour between 15:20 and 16:05.
+- Atmospheric Pressure: Surface pressure dropped sharply by 9.2 hPa preceding the storm core passage, indicating strong convective updrafts and baroclinic instability.
+- Temperature & Humidity: Ground-level temperature stabilized at 17.5°C; relative humidity reached 94% during peak precipitation.
+HYDROLOGICAL IMPACT ASSESSMENT:
+The recorded precipitation intensity significantly exceeded the standard urban drainage design threshold of 15 mm/hour for this region. This excess resulted in rapid surface runoff accumulation and localized ponding. The combination of high-velocity wind shear and saturated atmospheric conditions generated substantial dynamic loading on the surrounding environment. These measured parameters are scientifically consistent with the mechanical failure of large vegetative structures and the subsequent displacement of atmospheric water into interior spaces via compromised external barriers.
+RISK EXCLUSION AND CLASSIFICATION NOTES:
+This report strictly evaluates atmospheric convection and surface hydrology. Analysis of regional piezometric data and soil moisture sensors confirms no abnormal rise in the water table or subsurface saturation. Therefore, inundation risks associated with groundwater rise or fluvial flooding are explicitly excluded. The event is classified solely as a convective storm phenomenon.
+OFFICIAL DETERMINATION:
+The National Hydrometeorological Institute confirms that the subject location was subjected to a severe thunderstorm event characterized by gale-force winds and intense rainfall on 2026-09-04. The recorded meteorological and hydrological parameters provide definitive scientific evidence that the atmospheric conditions were the primary causal driver of the reported weather-related incident.
+Authorized Signature:
+Dr. L. Novák, Senior Meteorologist
+NHMI Regional Division SYN-02

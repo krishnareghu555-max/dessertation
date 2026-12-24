@@ -1,0 +1,17 @@
+Invoice No. F260000925
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Heavy-duty wooden workbench (Household contents): Replacement item value  ... €795.95
+  - Woven outdoor area rug (Household contents): Material €225.88, Labor €104.41, Disposal €19.71  ... €350.00
+  - Set of l gardening hand tools (Household contents): Material €157.41, Labor €31.66, Disposal €10.93  ... €200.00
+  - Canvas storage bags for seasonal decor (Household contents): Replacement item value  ... €1,995.83
+  - Plastic storage bins containing linens (Household contents): Material €108.05, Labor €27.33, Disposal €14.62  ... €150.00
+
+Subtotal: €3,491.78
+VAT 20%: €698.36
+Total: €4,190.14

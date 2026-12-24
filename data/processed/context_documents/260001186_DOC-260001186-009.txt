@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001186
+Assessor: SYN-Inspector-85168
+Address: 253 SYN-Street-85168, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 89 SYN-Street-89, SYN-City-09, KRP-19 01, SYN-Country
+Phone: SYN-Phone+884 67 085167
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Aluminum-clad casement window frame (Exterior Face) (Flat): Repair: materials €302.83, labor €593.23, disposal €203.94  --> €1,100.00
+  * External silicone perimeter sealant beads (Flat): Repair: materials €1,075.36, labor €2,353.86, disposal €1,070.78  --> €4,500.00
+  * Rendered concrete facade panel (Balcony Wall) (Flat): Repair: materials €434.05, labor €703.32, disposal €262.63  --> €1,400.00
+  * Composite exterior entrance door bottom threshold seal (Flat): Replacement item value  --> €784.00
+
+Assessed total: €7,784.00
+VAT 20%: €1,556.80
+Total assessed: €9,340.80

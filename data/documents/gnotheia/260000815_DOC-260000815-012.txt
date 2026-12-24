@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000815
+Assessor: SYN-Inspector-21081
+Address: 102 SYN-Street-21081, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 18 SYN-Street-18, SYN-City-08, KRP-22 01, SYN-Country
+Phone: SYN-Phone+884 80 021080
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Main l Consumer Unit Enclosure (House): Replacement item value  --> €1,400.00
+  * Fixed Copper Cable Run (Kitchen Circuit) (House): Repair: materials €7,747.96, labor €10,644.92, disposal €1,107.12  --> €19,500.00
+  * Residual Current Device (RCD) Breaker Module (House): Replacement item value  --> €7,500.00
+  * Surface-Mounted Double Socket Assembly (House): Replacement item value  --> €90.00
+  * Built-In Floor Heating Control Thermostat (House): Replacement item value  --> €11,500.00
+
+Assessed total: €39,990.00
+VAT 20%: €7,998.00
+Total assessed: €47,988.00

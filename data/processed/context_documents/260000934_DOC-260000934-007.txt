@@ -1,0 +1,17 @@
+Invoice No. F260000934
+Supplier: SYN-Contractor-87262
+Address: 349 SYN-Street-87262, SYN-City-02, KRP-30 01, SYN-Country
+Phone: SYN-Phone+884 61 087261
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Brick Masonry Section of Kitchen Rear Facade (House): Material €7,268.23, Labor €9,706.84, Disposal €3,024.93  ... €20,000.00
+  - Ceramic Tile Flooring System (House): Replacement item value  ... €8,000.00
+  - Aluminum Alloy Framed Sliding Door Unit (House): Replacement item value  ... €1,500.00
+  - Drywall Partition Wall Segment (House): Material €3,098.24, Labor €5,028.86, Disposal €1,872.90  ... €10,000.00
+  - Suspension Ceiling Framework (House): Replacement item value  ... €10,000.00
+
+Subtotal: €49,500.00
+VAT 20%: €9,900.00
+Total: €59,400.00

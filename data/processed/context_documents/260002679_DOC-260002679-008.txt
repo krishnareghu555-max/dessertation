@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0111-SYN02-WX
+Issue Date: 2026-01-11
+Reporting Authority: National Hydrometeorological Institute (NHMI), SYN-Country
+1. LOCATION AND MONITORING PARAMETERS
+Observation Site: 82 SYN-Street-82, SYN-City-02, KRP-70 01, SYN-Country
+Primary Reference Station: NHMI-MON-02-KRP (Grid Sector 70-Northwest)
+Observation Window: 2026-01-11, 05:30 to 10:45 Local Time
+2. METEOROLOGICAL CONDITIONS AND MEASUREMENTS
+During the specified observation window, the regional monitoring network recorded a severe winter storm event characterized by intense precipitation and sustained sub-zero temperatures.
+- Air Temperature: Minimum recorded temperature of -6.0°C at 07:15 local time. Sustained mean temperature of -4.2°C throughout the event duration.
+- Precipitation Accumulation: Total snowfall depth measured at 44.0 cm within a 5-hour period. Equivalent liquid precipitation calculated at 29.5 mm.
+- Wind Conditions: Sustained average wind speed of 42 km/h with peak gusts reaching 75 km/h from the northwest quadrant. Wind-driven snow significantly reduced horizontal visibility to less than 40 meters during peak intensity.
+- Snowpack Characteristics: In-situ sampling indicated dense, wet snowpack with an average volumetric mass density of 335 kg/m³. Calculated static snow load on horizontal surfaces exceeded 1.45 kPa, surpassing the regional threshold for secondary structural strain.
+3. HYDROLOGICAL ASSESSMENT AND IMPACT PATHWAY
+Field hydrological assessment confirmed that the primary mechanism of water ingress was driven by gravitational failure of the external guttering system. The excessive localized snow load (approx. 1.5 kPa) induced mechanical detachment of the gutter support brackets at the roofline eaves.
+Subsequent rapid meltwater accumulation, accelerated by wind-driven thermal exchange, resulted in uncontrolled overflow. The hydrological pathway is consistent with surface runoff and roof drainage failure; water ingress was observed flowing vertically along the exterior wall cladding and penetrating the interior envelope through compromised roofline seals.
+Critical Note: No subsurface water table rise, soil saturation, or groundwater intrusion was detected at the site coordinates. The event is classified strictly as a surface-level hydrological failure precipitated by atmospheric snow load.
+4. SEVERITY CLASSIFICATION
+Event Classification: SEVERE WINTER STORM / HIGH SNOW LOAD HAZARD
+Severity Index: Level 3 (NHMI Winter Storm Scale)
+The meteorological and hydrological data confirm that extreme snow accumulation and associated structural loading were the direct environmental precursors to the observed water ingress pattern. Conditions align with the defined parameters for a severe blizzard event with high snow-load potential.
+Authorized Signature:
+Dr. A. K. Novák
+Senior Hydro-Meteorological Analyst
+National Hydrometeorological Institute (NHMI)

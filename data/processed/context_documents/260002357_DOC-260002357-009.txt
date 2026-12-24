@@ -1,0 +1,35 @@
+OFFICIAL METEOROLOGICAL EVENT REPORT
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+ATMOSPHERIC MONITORING DIVISION
+REPORT REFERENCE: NHMI-EVT-2026-0730-SYN10
+REPORT DATE: 2026-07-30
+EVENT DATE: 2026-07-30
+PRIMARY STATION ID: SYN-10-AUTO-01
+OBSERVATION LOCATION: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document constitutes the official technical assessment of the meteorological and hydrological parameters recorded at the specified coordinates on 30 July 2026. The report details the atmospheric conditions associated with a severe convective storm system impacting the SYN-City-10 region. Data presented herein is derived from calibrated automated surface observing stations, Doppler radar networks, and localized hydrometric sensors. The purpose of this report is to establish the objective environmental conditions present at the time of the reported event, focusing exclusively on atmospheric phenomena and their physical potential for impact on exposed assets.
+2. SYNOPTIC METEOROLOGY AND STORM EVOLUTION
+On 30 July 2026, a highly unstable air mass characterized by elevated convective available potential energy (CAPE) values exceeding 2,500 J/kg moved across the region. Thermodynamic instability, combined with strong vertical wind shear, facilitated the rapid development of supercell thunderstorms. The primary convective cell impacting the observation site originated in the southwestern quadrant and intensified significantly during the late afternoon hours. Radar imagery confirms a high-reflectivity core (>65 dBZ) moving directly over the coordinates of 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country between 15:10 and 15:45 local time.
+3. LOCALIZED SURFACE OBSERVATIONS
+Automated station SYN-10-AUTO-01, situated within the immediate vicinity of the observation location, recorded the following peak parameters during the event window (14:30–16:30):
+- WIND VELOCITY: Peak gusts reached 98 km/h, with sustained wind speeds averaging 52 km/h. Gust direction was predominantly southwesterly, shifting to westerly during the dissipation phase. The rapid fluctuation in wind speed indicates strong microburst activity associated with the downdraft.
+- PRECIPITATION INTENSITY: Maximum rainfall intensity peaked at 48 mm/hour. The total accumulated precipitation over the 90-minute event window reached 54.2 mm. The rainfall was characterized by short-duration, high-intensity bursts typical of severe convective activity.
+- HAIL PARAMETERS: The event included a significant hail phase. Maximum hailstone diameter recorded at the station was 3.8 cm. Hail fall duration lasted approximately 14 minutes. The kinetic energy associated with hailstones of this diameter is consistent with the capacity to cause impact deformation and puncture to vulnerable external surfaces and materials.
+- ATMOSPHERIC PRESSURE: A rapid pressure drop of 14 hPa was recorded, falling from 1012 hPa to 998 hPa within a 40-minute period, confirming the proximity of the storm's mesocyclone.
+- AMBIENT TEMPERATURE: Temperature decreased from 29°C pre-event to 21°C post-event due to evaporative cooling and rain-cooled downdrafts.
+4. HYDROLOGICAL PARAMETERS AND RUNOFF POTENTIAL
+The intensity of the precipitation event significantly exceeded the standard soil infiltration capacity for the urban grid. Hydrometric data indicates a rapid rise in localized surface runoff potential. The combination of high-velocity rainfall and strong directional winds created conditions conducive to wind-driven rain, increasing the likelihood of water penetration through minor vulnerabilities in external barriers. Localized ponding was observed in low-lying areas surrounding the coordinate zone, confirming high volumetric water displacement during the event.
+5. SEVERITY CLASSIFICATION AND THRESHOLD ANALYSIS
+Based on the recorded parameters, the NHMI classifies this event according to the National Convective Storm Scale (NCSS):
+- OVERALL SEVERITY: LEVEL 3 (SEVERE)
+- HAIL SEVERITY INDEX (HSI): 4.5 (Significant Impact Potential)
+- WIND GUST SEVERITY: MODERATE-SEVERE
+- PRECIPITATION INTENSITY: HIGH
+The recorded values exceed the national thresholds for "severe weather event" as defined in Meteorological Code Section 4.1. The presence of hailstones exceeding 3.5 cm in diameter, combined with peak wind gusts approaching 100 km/h, confirms a high-energy convective environment capable of causing material impact and water intrusion to assets located within the affected zone.
+6. DATA INTEGRITY AND RADAR CORRELATION
+All surface observations have been cross-validated with multi-parameter Doppler radar data (SYN-RAD-02). Radar returns confirm a distinct hail core and intense precipitation shaft directly aligned with the station coordinates. Sensor diagnostics for station SYN-10-AUTO-01 indicate zero error flags and full operational status throughout the event. The data integrity is verified as complete and reliable for technical assessment purposes.
+7. OFFICIAL TECHNICAL CONCLUSION
+The National Hydrometeorological Institute confirms that on 30 July 2026, during the late afternoon, the specified location was subjected to a severe convective thunderstorm characterized by heavy precipitation, strong gusty winds, and large hail. The documented meteorological parameters are consistent with physical mechanisms capable of causing impact damage and water penetration to exposed or semi-exposed materials and contents. This report serves as the authoritative technical record of atmospheric conditions for this event.
+DIRECTOR OF ATMOSPHERIC MONITORING
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+SYN-COUNTRY

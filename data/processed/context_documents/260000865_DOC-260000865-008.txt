@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000865
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Reinforced concrete basement foundation wall (House): Repair: materials €2,259.43, labor €5,835.75, disposal €1,404.82  --> €9,500.00
+  * Cast iron main sewer discharge pipe (House): Replacement item value  --> €350.00
+  * Poured concrete basement floor slab (House): Repair: materials €2,435.90, labor €6,178.37, disposal €2,885.73  --> €11,500.00
+  * Mortar-bonded stone retaining wall (House): Replacement item value  --> €9,500.00
+  * Rigid PVC utility conduit (House): Replacement item value  --> €7,500.00
+
+Assessed total: €38,350.00
+VAT 20%: €7,670.00
+Total assessed: €46,020.00

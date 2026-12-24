@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000851
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-10-02
+
+Damage assessment:
+  * Rear Elevation Load-Bearing Brick Masonry Wall (House): Repair: materials €2,797.86, labor €4,967.41, disposal €834.73  --> €8,600.00
+  * Ground Floor Aluminum Frame Sliding Glass Door (House): Replacement item value  --> €1,320.00
+  * Upper Level Fixed Double-Glazed Casement Window (House): Repair: materials €514.34, labor €1,037.56, disposal €328.10  --> €1,880.00
+  * Interior Drywall Partition Wall (South Corridor) (House): Repair: materials €746.86, labor €1,365.95, disposal €503.46  --> €2,616.27
+
+Assessed total: €14,416.27
+VAT 20%: €2,883.25
+Total assessed: €17,299.52

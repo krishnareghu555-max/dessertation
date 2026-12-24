@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000724
+Assessor: SYN-Inspector-17740
+Address: 757 SYN-Street-17740, SYN-City-10, KRP-76 01, SYN-Country
+Property Address: 27 SYN-Street-27, SYN-City-07, KRP-85 01, SYN-Country
+Phone: SYN-Phone+884 39 017739
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Red clay pantile roofing assembly (Ridge Section) (House): Replacement item value  --> €7,040.00
+  * Painted softwood fascia board run (House): Repair: materials €2,354.14, labor €4,141.96, disposal €1,003.90  --> €7,500.00
+  * White uPVC double-glazed casement window unit (House): Replacement item value  --> €1,920.00
+  * Moisture-resistant plasterboard ceiling panel system (House): Repair: materials €525.90, labor €668.10, disposal €206.00  --> €1,400.00
+  * Solid oak external entrance door frame (House): Repair: materials €526.57, labor €727.96, disposal €20.47  --> €1,275.00
+
+Assessed total: €19,135.00
+VAT 20%: €3,827.00
+Total assessed: €22,962.00

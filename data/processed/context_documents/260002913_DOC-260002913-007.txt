@@ -1,0 +1,17 @@
+Invoice No. F260002913
+Supplier: SYN-Contractor-59310
+Address: 369 SYN-Street-59310, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 09 059309
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Fired-Clay Pantile Roofing Units (House): Replacement item value  ... €8,000.00
+  - External Brick Chimney Stack (House): Material €2,500.29, Labor €4,945.63, Disposal €554.08  ... €8,000.00
+  - Lead Valley Flashing (House): Replacement item value  ... €8,000.00
+  - Hardwood Fascia Board (House): Material €2,071.24, Labor €5,404.68, Disposal €524.08  ... €8,000.00
+  - Internal Plaster Ceiling Surface (House): Material €2,735.09, Labor €6,681.12, Disposal €583.79  ... €10,000.00
+
+Subtotal: €42,000.00
+VAT 20%: €8,400.00
+Total: €50,400.00

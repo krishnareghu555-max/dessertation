@@ -1,0 +1,17 @@
+Invoice No. F260000009
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Solid mahogany extending dining table (Household contents): Replacement item value  ... €2,956.20
+  - Hand-knotted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Egyptian cotton duvet and sheet set (Household contents): Replacement item value  ... €200.00
+  - Ceramic decorative vase collection (Household contents): Replacement item value  ... €10,842.15
+  - Upholstered velvet accent chair (Household contents): Replacement item value  ... €730.58
+
+Subtotal: €15,078.93
+VAT 20%: €3,015.79
+Total: €18,094.72

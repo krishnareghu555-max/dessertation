@@ -1,0 +1,19 @@
+Invoice No. F260001543
+Supplier: SYN-Contractor-57088
+Address: 145 SYN-Street-57088, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 87 057087
+Issue Date: 2026-07-27
+Due Date: 2026-08-10
+
+Items:
+  - Serie 6 Compact Washer-Dryer (Household contents): Material €927.59, Labor €262.19, Disposal €63.14  ... €1,252.92
+  - Sony Bravia KD-65X90K 65-inch LED Smart Television (Electronic devices): Replacement item value  ... €749.00
+  - Apple MacBook Pro 14-inch Laptop (M3 Pro Chip) (Electronic devices): Replacement item value  ... €2,458.60
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Material €1,108.34, Labor €286.22, Disposal €144.79  ... €1,539.35
+  - LG OLED55C3 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,706.48
+  - Canon EOS R6 Mark II Mirrorless Camera Body (Electronic devices): Material €957.39, Labor €252.91, Disposal €140.26  ... €1,350.56
+  - Professional Post-Fire Smoke Decontamination Service (Cleaning and drying property expenses): Service: Material €242.13, Labor €803.53, Disposal €240.96  ... €1,286.62
+
+Subtotal: €10,343.53
+VAT 20%: €2,068.71
+Total: €12,412.24

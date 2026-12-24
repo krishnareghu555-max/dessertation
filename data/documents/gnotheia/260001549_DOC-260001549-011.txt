@@ -1,0 +1,17 @@
+Invoice No. F260001549
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Slashed interior furnishings and textiles (Household contents): Material €1,502.94, Labor €370.04, Disposal €103.00  ... €1,975.98
+  - Smashed personal effects and decorative articles (Household contents): Replacement item value  ... €1,857.87
+  - Torn stored linens and soft goods (Household contents): Material €1,271.65, Labor €209.92, Disposal €342.36  ... €1,823.93
+  - Post-incident property sanitation services (Cleaning and drying property expenses): Service: Material €256.47, Labor €696.91, Disposal €196.42  ... €1,149.80
+  - textile restoration treatments (Cleaning and drying property expenses): Service: Material €288.05, Labor €771.20, Disposal €423.58  ... €1,482.83
+
+Subtotal: €8,290.41
+VAT 20%: €1,658.08
+Total: €9,948.49

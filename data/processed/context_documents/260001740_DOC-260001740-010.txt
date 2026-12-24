@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001740
+Assessor: SYN-Inspector-15489
+Address: 504 SYN-Street-15489, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 43 SYN-Street-43, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 88 015488
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * White cotton terry cloth bath towel (Household contents): Replacement item value  --> €90.00
+  * Grey woven seagrass bath mat (Household contents): Repair: materials €63.68, labor €14.69, disposal €6.29  --> €84.66
+  * Natural rattan storage basket (Household contents): Repair: materials €109.59, labor €29.23, disposal €11.18  --> €150.00
+  * Set of three beige linen hand towels (Household contents): Repair: materials €68.33, labor €15.51, disposal €10.16  --> €94.00
+
+Assessed total: €418.66
+VAT 20%: €83.73
+Total assessed: €502.39

@@ -1,0 +1,45 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-2
+- Policy ID: PZ-PBI-000000003
+- Claim ID: 260002002
+- Date of loss: 2026-08-23
+- Date reported: 2026-08-24
+- Risk: Landslide, rockfall
+- Cause of loss: Landslide caused ground recession near the property
+- Loss summary: Damage to House
+- Damage description: Landslide caused ground recession near the property
+- Contact address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+- Contact phone: SYN-Phone+884 05 000005
+- Contact IBAN: VLT00 0000 0000 0000 0000 06
+Damaged items
+- Reinforced concrete foundation strip (western elevation) (House / Landslide, rockfall): REPAIR  Estimated cost: €5500
+- Load-bearing masonry exterior wall (rear elevation) (House / Landslide, rockfall): REPAIR  Estimated cost: €8500
+- Ground floor reinforced concrete slab (House / Landslide, rockfall): REPAIR  Estimated cost: €7500
+- Timber-framed rear entrance door assembly (House / Landslide, rockfall): REPAIR  Estimated cost: €1300
+- Brick chimney stack base (House / Landslide, rockfall): REPAIR  Estimated cost: €8000
+- Internal plaster partition wall (ground floor) (House / Landslide, rockfall): REPAIR  Estimated cost: €2200
+Incident details
+- Property occupied: True
+- Mitigation: Moved undamaged belongings away from the affected area
+Claimant narrative
+My name is SYN-Given-2 SYN-Family-2, and I am submitting this claim regarding significant structural damage to my residence located at 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country. On Sunday, August 23, 2026, during the late afternoon, our region experienced a heavy convective thunderstorm with prolonged saturation-level rainfall consistent with the summer season. The intense precipitation fully saturated the hillside directly behind my property, which triggered a sudden landslide. This event caused severe ground recession near the property, directly undermining the stability of my home.
+As the earth shifted laterally, the reinforced concrete foundation strip along the western elevation became structurally undermined and heavily damaged, with the underlying support partially eroded and exposed. The lateral earth pressure caused the load-bearing masonry exterior wall on the rear elevation to crack and displace heavily, developing significant diagonal shear fractures. Inside the home, the ground floor reinforced concrete slab fractured due to the differential settlement, creating wide longitudinal fissures that disrupted structural continuity. The shifting walls also distorted the timber-framed rear entrance door assembly, twisting the frame until it is bound shut. Additionally, the brick chimney stack base was displaced and cracked where localized soil slippage occurred, and the internal plaster partition wall on the ground floor developed extensive cracking from the resulting structural stress.
+I immediately took action to mitigate further loss by moving all undamaged belongings away from the affected areas. An emergency civil engineering team confirmed the slope failure, and I have preserved the damaged items and provided photographic documentation. I am ready to allow a full inspection of the property to assess the damage caused by this landslide event.
+CLAIMANT DETAILS
+Full Name: SYN-Given-2 SYN-Family-2
+Policy ID: PZ-PBI-000000003
+Claim ID: 260002002
+Date of Loss: 2026-08-23
+Date Reported: 2026-08-24
+Risk Category: Landslide, rockfall
+Cause of Loss: Landslide caused ground recession near the property
+Contact Address: 5 SYN-Street-5, SYN-City-05, KRP-31 01, SYN-Country
+Contact Phone: SYN-Phone+884 05 000005
+Contact IBAN: VLT00 0000 0000 0000 0000 06
+DECLARATIONS
+- The RESIDENTIAL HOUSE AND BUILDING are OWNED by the policyholder.
+- The insured location is used primarily for its intended RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

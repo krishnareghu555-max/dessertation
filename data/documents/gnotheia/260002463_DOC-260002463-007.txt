@@ -1,0 +1,19 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0730-SYN06
+Monitoring Station ID: SYN-C06-A1
+Date of Issue: 2026-07-30
+Subject: Severe Convective Weather Event and Associated Atmospheric Parameters
+Reporting Zone: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+The National Hydrometeorological Institute (NHMI) hereby issues this technical assessment regarding the severe convective meteorological event recorded on 2026-07-30 across the defined administrative sector. This report documents atmospheric conditions, precipitation metrics, lightning activity, and wind parameters as measured by the primary regional monitoring network. All data presented herein are derived from calibrated ground stations and radar integration systems operating under standard national protocols.
+Preliminary atmospheric analysis indicates a highly unstable thermodynamic profile preceding the event. Convective Available Potential Energy (CAPE) values exceeded 2,400 J/kg between 11:00 and 13:00 local time, accompanied by strong low-level moisture convergence and vertical wind shear exceeding 25 knots. These conditions facilitated the rapid vertical development of mature cumulonimbus cells with pronounced updraft velocities estimated at 22 m/s.
+Ground-based observations from Station SYN-C06-A1, located 2.8 kilometers from the reporting coordinates, recorded the following parameters during the peak convective phase (14:15–15:45):
+- Precipitation: Total accumulation of 52.3 mm. Peak intensity reached 28.4 mm/hour at 14:58, classified as heavy rainfall with localized flash flood potential.
+- Wind Field: Sustained speeds of 36 km/h with maximum gusts of 79 km/h recorded at 14:42, consistent with downburst characteristics associated with mature thunderstorms.
+- Lightning Activity: The regional lightning detection array registered 168 distinct cloud-to-ground (CG) and intra-cloud (IC) discharges within a 5-kilometer radius between 13:00 and 16:00. Peak strike density reached 42 events per square kilometer per hour at 14:50. The closest detected strike to the reporting coordinates occurred at a horizontal distance of 1.2 km with an estimated peak current magnitude of 48 kA.
+- Barometric Pressure: A rapid surface pressure fall of 8 hPa was recorded over a 45-minute interval, dropping from 1011 hPa to 1003 hPa.
+Based on the integrated measurement dataset, the NHMI classifies this event as a Severe Thunderstorm – Category III (Lightning and Wind Hazard). The recorded parameters confirm the presence of intense localized electrification and strong convective currents. Such atmospheric conditions are meteorologically consistent with the generation of high-magnitude electromagnetic transients and conductive path surges affecting grounded infrastructure. This report serves as the official technical record of the environmental conditions prevailing on the specified date and location.
+Authorized Signature:
+Dr. L. Varga, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-City-01 Administrative Center

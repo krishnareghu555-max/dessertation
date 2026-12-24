@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001334
+Assessor: SYN-Inspector-33192
+Address: 225 SYN-Street-33192, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 91 033191
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €676.36, labor €208.26, disposal €0.00  --> €884.62
+  * Samsung QN90A Series Neo QLED TV (Model: QA55QN90AAUXXH) (Electronic devices): Replacement item value  --> €2,761.75
+  * Sony PlayStation 5 Slim Digital Edition (Model: CFI-2000) (Electronic devices): Replacement item value  --> €692.45
+  * Apple MacBook Pro 16-inch M2 Max (Model: MRX33B/A) (Electronic devices): Repair: materials €1,516.72, labor €290.55, disposal €66.63  --> €1,873.90
+  * LG OLED55C2 55-inch OLED TV (Model: OLED55C2RLA) (Electronic devices): Replacement item value  --> €1,871.43
+  * Bose Smart Soundbar 900 (Model: 775831-0100) (Electronic devices): Repair: materials €505.22, labor €144.57, disposal €0.82  --> €650.61
+
+Assessed total: €8,734.76
+VAT 20%: €1,746.95
+Total assessed: €10,481.71

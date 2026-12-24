@@ -1,0 +1,18 @@
+Damage Calculation No. KS260000365
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-08-24
+
+Damage assessment:
+  * Gypsum plasterboard interior wall panels (House): Replacement item value  --> €1,290.00
+  * Solid oak engineered flooring boards (House): Repair: materials €2,400.34, labor €4,128.72, disposal €970.94  --> €7,500.00
+  * Fibrous cement ceiling cladding (House): Replacement item value  --> €9,500.00
+  * Softwood painted door casings (House): Repair: materials €479.01, labor €777.88, disposal €63.11  --> €1,320.00
+  * Copper-clad electrical conduit pipe (House): Replacement item value  --> €344.00
+  * Sealed tempered glass window units (House): Repair: materials €652.29, labor €984.58, disposal €303.13  --> €1,940.00
+
+Assessed total: €21,894.00
+VAT 20%: €4,378.80
+Total assessed: €26,272.80

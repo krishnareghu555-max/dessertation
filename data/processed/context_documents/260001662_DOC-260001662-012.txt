@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001662
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-09-01
+
+Damage assessment:
+  * Three-seater grey fabric sofa (Household contents): Repair: materials €2,547.73, labor €624.23, disposal €328.41  --> €3,500.37
+  * Large woven wool area rug (Household contents): Repair: materials €272.50, labor €68.04, disposal €33.96  --> €374.50
+  * Solid oak wooden dining table (Household contents): Repair: materials €2,263.03, labor €428.53, disposal €348.03  --> €3,039.59
+  * Heavy cotton blackout curtains (Household contents): Repair: materials €159.69, labor €46.57, disposal €27.77  --> €234.03
+
+Assessed total: €7,148.49
+VAT 20%: €1,429.70
+Total assessed: €8,578.19

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000819
+Assessor: SYN-Inspector-1874
+Address: 875 SYN-Street-1874, SYN-City-04, KRP-14 01, SYN-Country
+Property Address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+Phone: SYN-Phone+884 73 001873
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Ground floor solid masonry foundation walls (House): Repair: materials €2,901.53, labor €6,422.59, disposal €983.43  --> €10,307.55
+  * Internal plasterboard partition walls (House): Repair: materials €2,264.44, labor €5,089.54, disposal €1,846.02  --> €9,200.00
+  * Engineered hardwood flooring (House): Replacement item value  --> €7,500.00
+  * Timber internal door frames (House): Repair: materials €377.33, labor €737.92, disposal €284.75  --> €1,400.00
+  * Ceiling plaster finishes (House): Repair: materials €3,270.60, labor €3,854.64, disposal €2,174.76  --> €9,300.00
+
+Assessed total: €37,707.55
+VAT 20%: €7,541.51
+Total assessed: €45,249.06

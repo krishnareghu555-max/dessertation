@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002465
+Assessor: SYN-Inspector-39998
+Address: 38 SYN-Street-39998, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 68 SYN-Street-68, SYN-City-08, KRP-72 01, SYN-Country
+Phone: SYN-Phone+884 97 039997
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * Double-glazed rear kitchen window unit (House): Replacement item value  --> €1,900.00
+  * Terracotta clay roof tiling (House): Repair: materials €2,909.96, labor €5,099.71, disposal €1,697.04  --> €9,706.71
+  * uPVC rainwater guttering system (House): Repair: materials €2,393.41, labor €3,268.55, disposal €1,124.96  --> €6,786.92
+  * Composite front entrance door (House): Repair: materials €439.36, labor €677.30, disposal €323.34  --> €1,440.00
+
+Assessed total: €19,833.63
+VAT 20%: €3,966.73
+Total assessed: €23,800.36

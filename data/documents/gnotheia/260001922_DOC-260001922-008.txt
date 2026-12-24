@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-22
+- Claim ID: 260001922
+- Date of loss: 2026-07-09
+- Date reported: 2026-07-11
+- Risk: Overvoltage
+- Cause of loss: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Loss summary: Damage to Electronic devices
+- Damage description: Lightning overvoltage destroyed the air conditioning control board in a multi-split system
+- Contact address: 25 SYN-Street-25, SYN-City-05, KRP-71 01, SYN-Country
+- Contact phone: SYN-Phone+884 25 000025
+- Contact IBAN: VLT00 0000 0000 0000 0000 26
+Damaged items
+- HP Spectre x360 14-inch Laptop (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €2300
+- Samsung QLED 65-inch QN90A Television (Electronic devices / Overvoltage): REPAIR  Estimated cost: €1900
+- Apple MacBook Pro 16-inch Laptop (Model A2485) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1800
+- ASUS ROG Strix GT-AX11000 Wireless Router (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €600
+- Sony PlayStation 5 Console (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €500
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+On July 9, 2026, during a severe summer thunderstorm, lightning overvoltage destroyed the air conditioning control board in a multi-split system at my residence. This surge backfed through the electrical system, damaging several electronic devices. My HP Spectre x360 laptop in the ceiling void was burnt, and the Samsung QLED TV in the living room short-circuited. Additionally, my MacBook Pro in the home office, the ASUS router in the utility cupboard, and the PlayStation 5 in the den were all destroyed by the surge. I immediately disconnected the equipment and arranged for a professional assessment.
+Declarations:
+- Damaged items are owned by household members.
+- Residence is for private use.
+- No material increase in risk or unoccupancy.
+- Immediate mitigation was taken.
+- Inspection allowed; items preserved.

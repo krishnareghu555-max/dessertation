@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002185
+Assessor: SYN-Inspector-75692
+Address: 767 SYN-Street-75692, SYN-City-02, KRP-40 01, SYN-Country
+Property Address: 88 SYN-Street-88, SYN-City-08, KRP-12 01, SYN-Country
+Phone: SYN-Phone+884 91 075691
+Calculation Date: 2026-09-15
+
+Damage assessment:
+  * East-facing Living Room Plastered Wall Surface (House): Repair: materials €2,964.66, labor €5,668.64, disposal €866.70  --> €9,500.00
+  * Over Suspended Gypsum Board Ceiling Panels (House): Replacement item value  --> €1,365.00
+  * Engineered Hardwood Flooring Strips - Southeast Quadrant (House): Repair: materials €1,699.27, labor €4,869.95, disposal €930.78  --> €7,500.00
+  * uPVC Double-Glazed Window Frame - West Elevation (House): Repair: materials €578.87, labor €987.37, disposal €333.76  --> €1,900.00
+  * Internal Solid Timber Door Architrave - Hallway Connection (House): Repair: materials €376.35, labor €949.42, disposal €74.23  --> €1,400.00
+
+Assessed total: €21,665.00
+VAT 20%: €4,333.00
+Total assessed: €25,998.00

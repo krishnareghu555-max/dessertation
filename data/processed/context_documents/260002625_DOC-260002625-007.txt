@@ -1,0 +1,17 @@
+Invoice No. F260002625
+Supplier: SYN-Contractor-92248
+Address: 340 SYN-Street-92248, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 47 092247
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Tempered glass pane of basement egress window (House): Replacement item value  ... €2,000.00
+  - Steel security grille mounted on exterior basement window (House): Replacement item value  ... €2,000.00
+  - sliding bolt lock assembly on basement window (House): Replacement item value  ... €2,000.00
+  - Plaster finish on interior basement wall adjacent to window (House): Replacement item value  ... €2,000.00
+  - Wooden window sill casing (House): Replacement item value  ... €2,000.00
+
+Subtotal: €10,000.00
+VAT 20%: €2,000.00
+Total: €12,000.00

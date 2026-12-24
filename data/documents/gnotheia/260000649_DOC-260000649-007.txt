@@ -1,0 +1,17 @@
+Invoice No. F260000649
+Supplier: SYN-Contractor-90774
+Address: 864 SYN-Street-90774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 090773
+Issue Date: 2026-08-24
+Due Date: 2026-09-07
+
+Items:
+  - Vertical Tongue-and-Groove Timber Cladding Panel (South Upper Wall) (House): Material €502.90, Labor €732.36, Disposal €264.74  ... €1,500.00
+  - Painted Softwood Fascia Board Segment (South Roof Edge) (House): Material €6,210.19, Labor €9,396.37, Disposal €2,202.79  ... €17,809.35
+  - Perforated Timber Soffit Vent Strip (South Eaves) (House): Material €748.60, Labor €1,089.07, Disposal €342.08  ... €2,179.75
+  - Structural Plywood Sheathing Layer (Behind South Cladding) (House): Material €2,775.98, Labor €3,877.75, Disposal €1,346.27  ... €8,000.00
+  - External Pine Window Frame Casing (Master Bedroom South Side) (House): Material €643.60, Labor €1,180.79, Disposal €175.61  ... €2,000.00
+
+Subtotal: €31,489.10
+VAT 20%: €6,297.82
+Total: €37,786.92

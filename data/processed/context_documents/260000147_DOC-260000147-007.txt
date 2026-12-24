@@ -1,0 +1,17 @@
+Invoice No. F260000147
+Supplier: SYN-Contractor-21411
+Address: 432 SYN-Street-21411, SYN-City-01, KRP-73 01, SYN-Country
+Phone: SYN-Phone+884 10 021410
+Issue Date: 2026-08-17
+Due Date: 2026-08-31
+
+Items:
+  - Plastered partition wall surface in hallway (Flat): Material €1,531.56, Labor €3,795.66, Disposal €672.78  ... €6,000.00
+  - Mineral fiber suspended ceiling panels in living room (Flat): Replacement item value  ... €1,500.00
+  - Engineered oak parquet flooring in master bedroom (Flat): Material €1,639.92, Labor €2,633.79, Disposal €726.29  ... €5,000.00
+  - Painted drywall surface in kitchen (Flat): Material €4,474.46, Labor €8,604.18, Disposal €1,921.36  ... €15,000.00
+  - Timber skirting board assembly in corridor (Flat): Material €48.60, Labor €130.83, Disposal €20.57  ... €200.00
+
+Subtotal: €27,700.00
+VAT 20%: €5,540.00
+Total: €33,240.00

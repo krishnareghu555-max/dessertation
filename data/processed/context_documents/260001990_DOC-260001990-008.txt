@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001990
+Assessor: SYN-Inspector-83132
+Address: 215 SYN-Street-83132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 93 SYN-Street-93, SYN-City-03, KRP-47 01, SYN-Country
+Phone: SYN-Phone+884 31 083131
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Reinforced Concrete Garage Floor Slab (Outbuilding): Repair: materials €1,275.30, labor €2,444.72, disposal €779.98  --> €4,500.00
+  * Red Brick Exterior Foundation Wall (North Face) (Outbuilding): Repair: materials €1,147.73, labor €2,007.92, disposal €684.35  --> €3,840.00
+  * Interior Plasterboard Partition Wall (Outbuilding): Repair: materials €966.77, labor €2,492.92, disposal €500.31  --> €3,960.00
+  * Softwood Garage Door Frame Assembly (Outbuilding): Repair: materials €198.44, labor €339.01, disposal €12.55  --> €550.00
+  * Steel Roof Fascia Boarding (Outbuilding): Repair: materials €557.18, labor €895.26, disposal €215.18  --> €1,667.62
+  * Painted Timber Ceiling Joist Beam (Outbuilding): Repair: materials €352.00, labor €801.90, disposal €314.74  --> €1,468.64
+
+Assessed total: €15,986.26
+VAT 20%: €3,197.25
+Total assessed: €19,183.51

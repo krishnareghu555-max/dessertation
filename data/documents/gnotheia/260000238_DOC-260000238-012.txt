@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000238
+Assessor: SYN-Inspector-16325
+Address: 341 SYN-Street-16325, SYN-City-05, KRP-71 01, SYN-Country
+Property Address: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 24 016324
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Spruce roof truss assembly (House): Replacement item value  --> €19,500.00
+  * Gypsum plasterboard ceiling lining (House): Repair: materials €2,328.95, labor €6,152.20, disposal €1,018.85  --> €9,500.00
+  * Fixed copper plumbing pipe run (House): Repair: materials €149.75, labor €379.69, disposal €120.56  --> €650.00
+  * Internal partition wall panel (House): Repair: materials €463.77, labor €770.29, disposal €250.94  --> €1,485.00
+
+Assessed total: €31,135.00
+VAT 20%: €6,227.00
+Total assessed: €37,362.00

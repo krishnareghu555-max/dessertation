@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002233
+Assessor: SYN-Inspector-70398
+Address: 468 SYN-Street-70398, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 36 SYN-Street-36, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 97 070397
+Calculation Date: 2026-08-17
+
+Damage assessment:
+  * Samsung QN55Q60C 55-inch QLED Smart TV (Electronic devices): Replacement item value  --> €1,518.33
+  * Sony PlayStation 5 Digital Edition Gaming Console (Electronic devices): Replacement item value  --> €739.99
+  * Apple MacBook Pro 16-inch Laptop (M3 Max) (Electronic devices): Repair: materials €1,878.50, labor €523.63, disposal €21.76  --> €2,423.89
+  * TP-Link Archer AX73 AC3200 Wi-Fi Router (Electronic devices): Replacement item value  --> €627.88
+  * Bose Lifestyle 600 SoundSystem Base Station (Electronic devices): Replacement item value  --> €1,879.25
+
+Assessed total: €7,189.34
+VAT 20%: €1,437.87
+Total assessed: €8,627.21

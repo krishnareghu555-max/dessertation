@@ -1,0 +1,17 @@
+Invoice No. F260002197
+Supplier: SYN-Contractor-12436
+Address: 448 SYN-Street-12436, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 012435
+Issue Date: 2026-09-29
+Due Date: 2026-10-13
+
+Items:
+  - Grey upholstered three-seat sofa (Household contents): Material €2,261.57, Labor €941.03, Disposal €508.22  ... €3,710.82
+  - Solid oak dining table (Household contents): Material €741.49, Labor €290.10, Disposal €175.22  ... €1,206.81
+  - White cotton bedding set (Household contents): Replacement item value  ... €735.92
+  - Wool blend hallway runner (Household contents): Material €1,164.80, Labor €419.67, Disposal €273.40  ... €1,857.87
+  - Hardcover reference book collection (Household contents): Material €101.06, Labor €22.51, Disposal €25.67  ... €149.24
+
+Subtotal: €7,660.66
+VAT 20%: €1,532.13
+Total: €9,192.79

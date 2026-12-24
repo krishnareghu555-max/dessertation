@@ -1,0 +1,16 @@
+Invoice No. F260001618
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - Rear patio door outer tempered safety glass panel (House): Replacement item value  ... €1,500.00
+  - South-facing lower fixed kitchen window pane (House): Material €569.96, Labor €1,139.27, Disposal €290.77  ... €2,000.00
+  - uPVC door frame perimeter compression seal (House): Material €438.96, Labor €798.43, Disposal €262.61  ... €1,500.00
+  - Interior laminated safety interlayer sheet (House): Replacement item value  ... €8,000.00
+
+Subtotal: €13,000.00
+VAT 20%: €2,600.00
+Total: €15,600.00

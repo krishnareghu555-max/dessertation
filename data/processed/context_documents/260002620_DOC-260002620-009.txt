@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-08-23-LTN-0042
+Monitoring Station ID: SYN-STN-03-KRP57-PRIMARY
+Report Date: 2026-08-23
+Reporting Period: 18:00–21:00 Local Time (UTC+2)
+Geolocation: 23 SYN-Street-23, SYN-City-03, KRP-57 01, SYN-Country
+1. EVENT SUMMARY
+On the evening of August 23, 2026, the National Hydrometeorological Institute’s regional monitoring network recorded a severe convective storm event centered within the KRP-57 administrative zone. The event was characterized by rapid atmospheric destabilization, extreme electrical discharge density, and high-intensity precipitation. This report confirms the presence of hazardous meteorological conditions consistent with the parameters of a severe thunderstorm at the specified coordinates and time.
+2. METEOROLOGICAL MEASUREMENTS
+Data collected from the primary automated weather station (SYN-STN-03-KRP57-PRIMARY) and corroborated by regional radar arrays indicate the following peak values during the event window:
+- Atmospheric Pressure: Minimum recorded pressure of 992.4 hPa, indicating a deep convective low-pressure cell.
+- Wind Speed: Sustained winds of 48 km/h with maximum gusts reaching 96 km/h (Storm Force equivalent). Gust direction: Southwest (225°).
+- Precipitation: Peak intensity of 42.5 mm/hour recorded between 19:15 and 19:45. Total accumulation for the event period: 38.2 mm.
+- Lightning Activity: The institute’s lightning detection network recorded 1,240 cloud-to-ground (CG) strikes within a 5-kilometer radius of the reporting coordinates. Peak current amplitude reached 145 kiloamperes (kA). Strike density exceeded the national severe-storm threshold by a factor of 3.8.
+- Temperature: Ambient temperature dropped from 29.8°C to 21.4°C following the cold front passage.
+- Electrical Field Intensity: Pre-strike vertical electric field intensity peaked at 8.5 kV/m, indicative of highly charged cumulonimbus structures.
+3. SEVERITY CLASSIFICATION
+Based on the recorded parameters, the event is classified as follows:
+- Storm Severity: Severe Convective Storm (Level 4 on the National Storm Scale)
+- Lightning Hazard: Extreme (Category 5)
+- Wind Hazard: Storm Force (Beaufort Scale 10 equivalent for gusts)
+4. TECHNICAL ASSESSMENT
+The recorded peak lightning current density and the proximity of multiple high-amplitude cloud-to-ground discharges (<500 meters from the reporting coordinates) are meteorologically consistent with events capable of inducing transient electromagnetic interference. Such conditions can generate rapid voltage transients in localized low-voltage distribution networks and connected electrical systems. The intensity and duration of the electrical discharge activity confirm the presence of a hazardous storm environment at the time of the reported incident.
+This report contains verified meteorological and hydrological data only.
+Dr. Elena V. Novák
+Chief Meteorologist, Regional Storm Analysis Division
+National Hydrometeorological Institute (NHMI)
+SYN-Country

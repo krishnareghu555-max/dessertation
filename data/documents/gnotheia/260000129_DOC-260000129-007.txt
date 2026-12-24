@@ -1,0 +1,16 @@
+Invoice No. F260000129
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Double-glazed safety glass pane (House): Replacement item value  ... €8,000.00
+  - Hardwood window frame assembly (House): Replacement item value  ... €2,000.00
+  - Steel security grille (House): Replacement item value  ... €8,000.00
+  - Interior gypsum plasterboard wall section (House): Replacement item value  ... €3,004.51
+
+Subtotal: €21,004.51
+VAT 20%: €4,200.90
+Total: €25,205.41

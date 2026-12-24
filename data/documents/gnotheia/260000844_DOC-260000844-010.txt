@@ -1,0 +1,15 @@
+Damage Calculation No. KS260000844
+Assessor: SYN-Inspector-9907
+Address: 916 SYN-Street-9907, SYN-City-07, KRP-45 01, SYN-Country
+Property Address: 47 SYN-Street-47, SYN-City-07, KRP-25 01, SYN-Country
+Phone: SYN-Phone+884 06 009906
+Calculation Date: 2026-07-28
+
+Damage assessment:
+  * Aluminum front door frame (House): Repair: materials €369.80, labor €786.05, disposal €244.15  --> €1,400.00
+  * External timber fascia boards (House): Repair: materials €2,319.39, labor €4,105.36, disposal €1,175.25  --> €7,600.00
+  * PVCu rainwater guttering (House): Repair: materials €2,766.47, labor €3,637.46, disposal €556.07  --> €6,960.00
+
+Assessed total: €15,960.00
+VAT 20%: €3,192.00
+Total assessed: €19,152.00

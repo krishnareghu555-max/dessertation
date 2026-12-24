@@ -1,0 +1,18 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Reference: NHMI-2026-07-05-LP05-KRP
+Station ID: SYN-MET-05-KRP-PRIMARY
+Date of Issue: 2026-07-05
+SUBJECT: Atmospheric Electrical Discharge and Severe Convective Activity Assessment
+LOCATION: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+ON 2026-07-05, between 14:00 and 17:00 local time, the National Hydrometeorological Institute (NHMI) monitoring network recorded severe convective meteorological conditions affecting the KRP-51 01 administrative zone. Synoptic analysis indicates a stationary frontal boundary interacting with unstable maritime air masses, resulting in elevated convective available potential energy (CAPE) values exceeding 2,400 J/kg across the region.
+PRIMARY STATION SYN-MET-05-KRP-PRIMARY logged the following parameters during the event window:
+- Precipitation: Cumulative rainfall of 58 mm, with peak intensity of 44 mm/hour recorded between 15:10 and 15:40.
+- Wind: Sustained speeds of 65 km/h with peak gusts reaching 102 km/h from 210 degrees true.
+- Atmospheric Electrical Activity: A high-density lightning cluster was detected. The automated lightning location system (LLS) registered a primary cloud-to-ground discharge at 15:22:14 local time. The strike exhibited a peak current of 125 kA, negative polarity, and a return stroke duration of 140 microseconds. The impact epicenter was calculated within a 35-meter radius of the reported coordinates.
+- Barometric Pressure: A rapid pressure drop of 4.2 hPa was recorded over a 15-minute interval, consistent with the thermodynamic profile of a mature cumulonimbus cell and associated shockwave propagation.
+RADAR AND SENSOR VALIDATION:
+Doppler weather radar reflectivity data confirms a strong precipitation core (Z > 60 dBZ) directly overhead at the time of the primary discharge. Field mill sensors at the primary station detected a rapid electric field reversal exceeding 15 kV/m, indicative of a direct charge transfer to the ground surface. Hydrological monitoring stations in the immediate vicinity show no anomalous groundwater rise, surface ponding, or subsurface saturation exceeding standard urban drainage thresholds. Telemetry from local power grid substations indicates no external voltage surges or short-circuit anomalies originating from utility infrastructure during the event window.
+SEVERITY CLASSIFICATION:
+Based on the recorded peak current, strike proximity, and associated thermodynamic parameters, the event is classified as a SEVERE THUNDERSTORM with DIRECT ATMOSPHERIC ELECTRICAL DISCHARGE. The physical data supports a loss mechanism consistent with direct lightning impact and subsequent shockwave propagation. Further interpretation regarding regulatory classification criteria lies outside the technical scope of this meteorological assessment.
+END OF REPORT

@@ -1,0 +1,17 @@
+Invoice No. F260001663
+Supplier: SYN-Contractor-50258
+Address: 308 SYN-Street-50258, SYN-City-08, KRP-02 01, SYN-Country
+Phone: SYN-Phone+884 57 050257
+Issue Date: 2026-09-25
+Due Date: 2026-10-09
+
+Items:
+  - Timber window frame and sash assembly (House): Material €595.85, Labor €1,005.21, Disposal €398.94  ... €2,000.00
+  - Gypsum drywall partition paneling (House): Material €2,597.00, Labor €3,664.76, Disposal €1,738.24  ... €8,000.00
+  - Plywood subfloor sheeting (House): Material €1,461.28, Labor €4,000.48, Disposal €1,190.60  ... €6,652.36
+  - Hardwood skirting board molding (House): Material €62.59, Labor €170.87, Disposal €66.54  ... €300.00
+  - Exterior brick facade mortar joints (House): Material €2,464.48, Labor €3,585.54, Disposal €1,694.79  ... €7,744.81
+
+Subtotal: €24,697.17
+VAT 20%: €4,939.43
+Total: €29,636.60

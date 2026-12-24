@@ -1,0 +1,10 @@
+{
+  "document_id": "DOC-260000365-008",
+  "claim_id": "260000365",
+  "polycontext_id": "1129",
+  "policy_id": "PZ-PBI-000000066",
+  "product": "PBI",
+  "doc_type": "context_document",
+  "document_type": "fire_brigade_report",
+  "source_dataset": "GNOTHEIA_V2"
+}

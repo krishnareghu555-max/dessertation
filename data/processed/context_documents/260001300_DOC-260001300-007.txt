@@ -1,0 +1,17 @@
+Invoice No. F260001300
+Supplier: SYN-Contractor-3724
+Address: 727 SYN-Street-3724, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 003723
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Replacement item value  ... €2,926.71
+  - Heavy woven wool floor rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered navy velvet armchair (Household contents): Replacement item value  ... €1,944.13
+  - Set of heavy cotton blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Tall wooden freestanding wardrobe (Household contents): Replacement item value  ... €2,409.56
+
+Subtotal: €7,980.40
+VAT 20%: €1,596.08
+Total: €9,576.48

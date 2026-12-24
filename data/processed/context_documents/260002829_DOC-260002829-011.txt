@@ -1,0 +1,38 @@
+SITE INSPECTION REPORT
+INSPECTOR: SYN-Inspector-37047
+DATE OF INSPECTION: 2026-07-20
+LOCATION: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+GENERAL PROPERTY OBSERVATIONS
+This report documents the physical condition of the residential property located at 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country, following the reported loss event on 2026-07-13. The property is a lived-in residential dwelling and was confirmed to be occupied at the time of the incident. The inspection was conducted to assess the extent of damage to electronic devices and household contents.
+At the time of the loss, the area experienced a severe summer thunderstorm characterized by heavy rainfall and frequent cloud-to-ground lightning strikes. Visual inspection of the property’s exterior and electrical infrastructure reveals no evidence of direct structural impact, fire, or water intrusion. However, there are indications of a significant electrical anomaly affecting multiple circuits.
+CAUSE OF LOSS ASSESSMENT
+Based on the physical evidence observed across multiple connected devices, the damage is consistent with a high-voltage electrical transient. The pattern of simultaneous failure across various rooms suggests a surge event. While the evidence points toward probable overvoltage from a nearby lightning strike damaging electrical equipment, the exact causal mechanism linking the external atmospheric discharge to the internal wiring faults is not definitively confirmed.
+DAMAGE ASSESSMENT BY ITEM
+The following specific items were inspected. Each item exhibits physical characteristics consistent with electrical overloading or component failure.
+1. Samsung Galaxy S24 Ultra Smartphone
+Location: Bedroom (Charging Station)
+Condition: Destroyed
+Description: The personal mobile device was found in the bedroom charging station. The unit is completely non-responsive to power input. Physical inspection reveals visible scorch marks concentrated around the USB-C port. Internal examination confirms the motherboard is fried. The device is beyond repair and is classified as destroyed.
+2. LG OLED55C1 55-inch OLED Television
+Location: Living Room (Entertainment Center)
+Condition: Destroyed
+Description: The primary television situated in the living room entertainment center displays a permanently blacked-out screen. A distinct burnt odor is emanating from the rear ventilation slots. Inspection of the internal components reveals that the power supply unit and T-Con board have short-circuited due to excessive voltage input. The unit is assessed as destroyed.
+3. Sony PlayStation 5 Gaming Console
+Location: Den
+Condition: Heavily Damaged
+Description: The gaming system located in the den failed to power on following the surge event. Diagnostic testing was performed, revealing melted traces on the main logic board. Additionally, the HDMI output module is destroyed, which is consistent with exposure to a high-voltage transient. The console is assessed as heavily damaged.
+4. Apple MacBook Air M2 Notebook Computer
+Location: Study (Desk Outlet)
+Condition: Destroyed
+Description: This laptop was plugged into the desk outlet in the study at the time of the incident. The battery is visibly swollen, indicating severe internal cell damage. The logic board is irreparably damaged. The device is assessed as destroyed.
+5. TP-Link Archer AX73 Wi-Fi 6 Router
+Location: Hallway (Closet)
+Condition: Moderately Damaged
+Description: The network router positioned in the hallway closet shows signs of thermal stress. The indicator lights are fused solid red. The plastic casing is warped near the power adapter inlet. Complete failure of the internal switching circuitry has been confirmed. The unit is assessed as moderately damaged.
+6. Front-load Washing Machine
+Location: Utility Room
+Condition: Heavily Damaged
+Description: This major household electrical appliance installed in the utility room has suffered electrical failure. The electronic control panel is completely blank and unresponsive. The motor driver board is shorted out. There is no mechanical damage to the drum or tub; the failure is isolated to the electrical components attributable to the surge event. The unit is assessed as heavily damaged.
+CONCLUSION
+The inspection confirms that six specific items within the residence have sustained damage ranging from moderate to total destruction. The physical condition of these items is consistent with damage caused by electrical overvoltage. The property remains structurally sound, and the damage is restricted to the electronic components of the listed devices.
+END OF REPORT

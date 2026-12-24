@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0730-SYN02
+Issue Date: 2026-07-30
+1. EVENT IDENTIFICATION
+Date of Observation: 2026-07-30
+Time Window: 14:30 – 17:15 Local Standard Time
+Geographic Reference: 42 SYN-Street-42, SYN-City-02, KRP-90 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN02-042 (Urban Microclimate Array)
+2. CLASSIFICATION
+Event Type: Severe Localized Convective Thunderstorm (SLCT)
+Severity Index: Level 4 (High Intensity / Hazardous Conditions)
+Phenomena Recorded: Heavy Horizontal Precipitation, Gust Front, Rapid Pressure Fall
+3. METEOROLOGICAL MEASUREMENTS
+The following data were recorded by automated and calibrated manual instruments at the primary reference station during the convective event:
+- Precipitation Accumulation: 44.8 mm total within a 95-minute window.
+- Peak Precipitation Rate: 41.2 mm/hour recorded at 15:42.
+- Wind Speed (Sustained): 48 km/h.
+- Wind Gusts: Maximum recorded gust of 82 km/h originating from 235° (Southwest quadrant).
+- Atmospheric Pressure: Rapid barometric drop of 8.4 hPa observed between 14:45 and 15:15, stabilizing at 996.2 hPa.
+- Relative Humidity: Elevated to 96% during peak precipitation phase.
+- Visibility: Reduced to less than 150 meters during the core passage of the convective cell.
+- Temperature: Ambient air temperature recorded at 27.4°C prior to onset; localized cooling of 4.2°C observed post-event.
+4. ATMOSPHERIC DYNAMICS ANALYSIS
+Synoptic conditions indicated a highly unstable airmass characterized by elevated Convective Available Potential Energy (CAPE) exceeding 2,100 J/kg. Strong vertical wind shear facilitated the organization of a mature supercell structure. The recorded wind vectors indicate a dominant low-level jet stream driving precipitation horizontally rather than vertically. This horizontal rain component, combined with the documented gust velocities, creates conditions consistent with significant kinetic impact against vertical building facades and elevated surface runoff potential.
+The localized nature of the event was confirmed via radar reflectivity maps, showing a concentrated core diameter of approximately 3.2 km centered directly over the reported geographic coordinates. No prolonged saturation or flooding from groundwater sources was detected; the hydrological signature is strictly consistent with intense, short-duration atmospheric precipitation.
+5. OFFICIAL CERTIFICATION
+The National Hydrometeorological Institute certifies that the recorded atmospheric parameters on 2026-07-30 at the specified location meet the criteria for a severe convective weather event with hazardous wind-driven precipitation characteristics. These conditions are consistent with the potential for weather-induced structural exposure.
+Authorized Signature:
+Dr. L. Kováčik
+Chief Meteorologist, Regional Division SYN-02
+National Hydrometeorological Institute (NHMI)

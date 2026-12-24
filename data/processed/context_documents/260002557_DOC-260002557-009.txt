@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT ASSESSMENT REPORT
+REPORT REFERENCE: NHMI-SYN-2026-0818-04-KRP
+DATE OF ISSUE: 2026-08-18
+ISSUING AUTHORITY: KRP Regional Meteorological Division
+SUBJECT: Atmospheric Conditions and Convective Activity Analysis
+LOCATION: 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country
+EVENT PERIOD: 18 August 2026, 14:30 to 17:45 Local Standard Time
+1. EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) has compiled observational data from automated surface stations and Doppler radar networks to characterize the severe convective weather event affecting the KRP-16 administrative sector on 18 August 2026. This report documents the meteorological parameters relevant to the specified coordinates and timeframe. The analysis confirms the presence of a high-intensity, localized thunderstorm complex exhibiting severe wind and precipitation characteristics consistent with the reported event window.
+2. OBSERVATIONAL DATA
+Primary telemetry was recorded via Automated Synoptic Station ID: SYN-WS-10-KRP (Elevation: 245 meters ASL), located approximately 3.2 kilometers from the referenced coordinates. Secondary validation was performed using mobile mesonetwork sensors deployed in the SYN-City-10 urban grid.
+Key Meteorological Measurements (Peak Values):
+- Sustained Wind Speed: 54 km/h (Direction: 280 degrees West-Northwest)
+- Maximum Recorded Gust: 76 km/h
+- Precipitation Intensity: 22.4 mm per hour
+- Cumulative 4-Hour Precipitation Total: 38.7 mm
+- Barometric Pressure: 998.2 hPa (Rapid fall rate: -3.8 hPa per hour preceding event onset)
+- Ambient Temperature: 23.8 degrees Celsius (Pre-onset) to 17.2 degrees Celsius (Post-storm)
+- Relative Humidity: 94%
+- Lightning Strike Density: 14.2 strikes per square kilometer within a 5km radius
+3. METEOROLOGICAL CLASSIFICATION AND ANALYSIS
+The synoptic environment was characterized by a high-pressure ridge to the northwest interacting with a moist, unstable air mass advecting from the southeast. This configuration generated significant convective available potential energy (CAPE), measured at 1,850 Joules per kilogram, alongside strong vertical wind shear exceeding 25 knots between 0 and 6 kilometers altitude.
+Radar reflectivity data indicates a well-organized supercellular structure with a bounded weak echo region passing directly over the KRP-16 sector. The wind field analysis confirms a localized downburst mechanism, producing straight-line winds exceeding 70 km/h. Precipitation retrieval algorithms indicate high liquid water content, resulting in heavy, wind-driven rainfall with significant kinetic energy transfer.
+According to the National Storm Severity Classification Index, this event is categorized as Class III: Severe Thunderstorm with Damaging Wind and Heavy Rainfall. The combination of high-velocity gusts and intense precipitation rates creates atmospheric conditions consistent with the mechanical forcing required to drive rain through compromised exterior building envelopes and window perimeter seals.
+4. CONCLUSION
+The NHMI confirms that on 18 August 2026, between 14:30 and 17:45, the location at 60 SYN-Street-60, SYN-City-10, KRP-16 01, SYN-Country was subjected to a severe convective storm. Measured parameters, including peak gusts of 76 km/h and precipitation intensities exceeding 20 mm per hour, represent a statistically significant meteorological anomaly for the region. These documented atmospheric conditions are technically consistent with the physical mechanisms associated with wind-driven rain ingress events.
+END OF REPORT
+AUTHORIZED SIGNATURE: Chief Meteorologist, KRP Regional Division
+OFFICIAL NHMI DIGITAL SEAL APPLIED

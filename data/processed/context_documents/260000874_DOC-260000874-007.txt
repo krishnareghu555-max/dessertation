@@ -1,0 +1,17 @@
+Invoice No. F260000874
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Timber-framed party wall partition (House): Material €2,294.91, Labor €5,741.64, Disposal €1,963.45  ... €10,000.00
+  - External rendered masonry facade (House): Material €2,524.24, Labor €5,400.44, Disposal €1,254.49  ... €9,179.17
+  - UPVC casement window assembly (House): Replacement item value  ... €2,000.00
+  - Plasterboard ceiling lining (House): Material €2,624.71, Labor €6,774.45, Disposal €600.84  ... €10,000.00
+  - Roof truss framework (Outbuilding): Replacement item value  ... €8,000.00
+
+Subtotal: €39,179.17
+VAT 20%: €7,835.83
+Total: €47,015.00

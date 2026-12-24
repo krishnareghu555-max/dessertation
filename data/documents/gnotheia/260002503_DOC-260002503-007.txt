@@ -1,0 +1,17 @@
+Invoice No. F260002503
+Supplier: SYN-Contractor-39814
+Address: 853 SYN-Street-39814, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 039813
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Moisture-resistant plasterboard lining on internal kitchen partition wall (House): Material €2,458.40, Labor €6,253.84, Disposal €1,287.76  ... €10,000.00
+  - Ceramic tile flooring and cementitious adhesive bed in hallway (House): Replacement item value  ... €8,000.00
+  - Built-in laminated particle board kitchen base cabinet unit (House): Replacement item value  ... €20,000.00
+  - Painted MDF skirting boards along living room perimeter (House): Material €78.63, Labor €160.36, Disposal €61.01  ... €300.00
+  - Timber floor joists and boarding beneath ground floor finish (House): Material €3,552.06, Labor €6,615.78, Disposal €1,832.16  ... €12,000.00
+
+Subtotal: €50,300.00
+VAT 20%: €10,060.00
+Total: €60,360.00

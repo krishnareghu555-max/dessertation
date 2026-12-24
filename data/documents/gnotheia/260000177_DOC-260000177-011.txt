@@ -1,0 +1,18 @@
+Invoice No. F260000177
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - Large grey wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining table (Household contents): Material €1,517.64, Labor €296.53, Disposal €236.37  ... €2,050.54
+  - Heavy blue velvet curtains (Household contents): Material €255.60, Labor €78.09, Disposal €16.31  ... €350.00
+  - Brown leather recliner chair (Household contents): Material €570.21, Labor €223.37, Disposal €44.15  ... €837.73
+  - Light wood bedside cabinet (Household contents): Replacement item value  ... €1,959.31
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €203.95, Labor €570.18, Disposal €196.83  ... €970.96
+
+Subtotal: €6,518.54
+VAT 20%: €1,303.71
+Total: €7,822.25

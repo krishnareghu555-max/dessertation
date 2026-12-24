@@ -1,0 +1,44 @@
+SYN-COUNTRY NATIONAL FIRE & RESCUE SERVICE
+SYN-CITY-09 DISTRICT COMMAND
+OFFICIAL INCIDENT RESPONSE REPORT
+REPORT REFERENCE: FBR-2026-0731-049
+DATE OF ISSUE: 2026-08-02
+INCIDENT PARTICULARS
+Date of Incident: 2026-07-31
+Time of Dispatch: 17:42
+Time of Arrival on Scene: 17:58
+Location: 49 SYN-Street-49, SYN-City-09, KRP-39 01, SYN-Country
+Incident Classification: Residential Gas Explosion / Structural Hazard
+Weather Conditions: Clear skies, ambient temperature 31°C, low humidity
+Occupancy Status: Residential dwelling, confirmed occupied at time of incident
+RESOURCES DEPLOYED
+- Engine Company 4 (EC-4)
+- Ladder Truck 2 (LT-2)
+- Hazardous Materials Response Unit 1 (HM-1)
+- Incident Command Vehicle
+- Total Personnel Assigned: 12 firefighters and officers
+OPERATIONAL NARRATIVE
+Dispatch & Mobilization
+At 17:42, the SYN-City-09 Communications Center received multiple emergency calls reporting a sudden explosion and structural displacement at the subject property. Units were immediately mobilized for a high-priority response involving potential gas hazards and structural instability. En route, preliminary information indicated a rapid detonation within the interior living spaces of the ground floor.
+Scene Size-Up & Initial Assessment
+Upon arrival at 17:58, the Incident Commander established command at a safe distance downwind of the structure. Initial exterior reconnaissance revealed significant overpressure damage concentrated on the ground level. The uPVC casement window assembly in the primary kitchen area was completely blown outward, with glass debris scattered across the perimeter. The timber-framed front entry door jamb and threshold exhibited visible cracking and distortion consistent with shockwave propagation. No active flame was observed; however, a strong odor of natural gas was detected near the compromised openings. All residents had evacuated safely to the street and were accounted for by first responders.
+Interior Operations & Hazard Mitigation
+Entry was conducted via the front entrance with two firefighters in full structural turnout gear and self-contained breathing apparatus (SCBA). Thermal Imaging Camera (TIC) sweeps of the interior corridors and living areas returned negative for active thermal anomalies or fire spread. The kitchen was identified as the epicenter of the event. Investigation revealed a gas hob left in an active, unignited position, indicating a prolonged period of unburned fuel accumulation prior to detonation. The resulting confined-space deflagration generated substantial overpressure, compromising the internal plasterboard partition wall between the kitchen and living room. The suspended acoustic ceiling grid in the corridor was displaced and crushed, and the ceramic tile flooring in the food preparation zone was shattered and delaminated.
+Hazardous Materials Unit HM-1 deployed multi-gas detection monitors, confirming elevated combustible gas concentrations in the lower levels. Emergency ventilation procedures were initiated using positive pressure ventilation (PPV) fans to clear residual gas and prevent secondary ignition. All gas supply valves to the dwelling were manually shut off at the main external meter. Fire suppression hose lines were advanced into the kitchen and living areas as a precautionary measure against potential flashover or reignition, though no water application was required.
+Structural Stabilization & Security
+Following atmospheric clearance, the Incident Commander conducted a joint structural assessment with on-scene engineering support. Localized compromise of non-load-bearing partitions was noted, but no immediate risk of total structural collapse was identified. Temporary shoring props were installed in the corridor to stabilize displaced ceiling grids and compromised wall sections. The property was formally secured with fire department warning tape, and temporary boarding was applied to the blown-out exterior windows to prevent unauthorized re-entry and environmental exposure.
+EQUIPMENT UTILIZED
+- Self-Contained Breathing Apparatus (SCBA) x 6 sets
+- Thermal Imaging Cameras (TIC) x 2
+- Multi-Gas Detection Monitors x 3
+- Positive Pressure Ventilation (PPV) Fans x 2
+- Hydraulic Rescue Tools (Jaws of Life) x 1 set (standby)
+- Structural Shoring Props & Bracing Kits x 1 set
+- Emergency Lighting & Scene Perimeter Tape
+CONCLUSION & HANDOVER
+The fire brigade response successfully mitigated immediate life safety threats, isolated the fuel source, and stabilized the structural and atmospheric hazards at 49 SYN-Street-49. No firefighter injuries, exposures, or equipment losses were reported. The scene was formally transferred to civilian authorities and property management for further forensic investigation and repair coordination. This documentation confirms mandatory fire brigade intervention and stabilization protocols were executed in accordance with national emergency response standards.
+AUTHORIZED BY:
+Capt. J. Novák
+Incident Commander
+SYN-City-09 Fire District
+Contact: SYN-Phone+884 09 112 4455

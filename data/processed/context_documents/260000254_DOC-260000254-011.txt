@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000254
+Assessor: SYN-Inspector-31412
+Address: 443 SYN-Street-31412, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 57 SYN-Street-57, SYN-City-07, KRP-95 01, SYN-Country
+Phone: SYN-Phone+884 11 031411
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Floor-length heavy linen curtains (Household contents): Replacement item value  --> €311.50
+  * High-back upholstered wooden armchair (Household contents): Repair: materials €1,558.57, labor €238.65, disposal €381.14  --> €2,178.36
+  * Thick woven wool area rug (Household contents): Repair: materials €241.77, labor €51.44, disposal €18.29  --> €311.50
+  * Set of four solid wood dining chairs (Household contents): Repair: materials €195.65, labor €35.70, disposal €80.97  --> €312.32
+  * Cotton quilted bedspread (Household contents): Repair: materials €374.56, labor €110.60, disposal €22.83  --> €507.99
+
+Assessed total: €3,621.68
+VAT 20%: €724.34
+Total assessed: €4,346.02

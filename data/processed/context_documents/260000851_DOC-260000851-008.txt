@@ -1,0 +1,30 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-25 SYN-Family-51
+- Policy ID: PZ-PBI-000000052
+- Claim ID: 260000851
+- Date of loss: 2026-09-01
+- Date reported: 2026-09-03
+- Risk: Landslide, rockfall
+- Cause of loss: Rockfall shattered exterior wall and windows on the property
+- Loss summary: Damage to House
+- Damage description: Rockfall shattered exterior wall and windows on the property
+- Contact address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+- Contact phone: SYN-Phone+884 54 000054
+- Contact IBAN: VLT00 0000 0000 0000 0000 55
+Damaged items
+- Rear Elevation Load-Bearing Brick Masonry Wall (House / Landslide, rockfall): REPAIR  Estimated cost: €8000
+- Ground Floor Aluminum Frame Sliding Glass Door (House / Landslide, rockfall): REPLACEMENT  Estimated cost: €1000
+- Upper Level Fixed Double-Glazed Casement Window (House / Landslide, rockfall): REPAIR  Estimated cost: €1300
+- Interior Drywall Partition Wall (South Corridor) (House / Landslide, rockfall): REPAIR  Estimated cost: €2800
+Incident details
+- Property occupied: True
+- Mitigation: Secured the area against further rockfall; Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+On September 1, 2026, a rockfall during an autumn storm struck my home at 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country. The impact shattered the rear brick wall and sliding door, cracked the upper window, and damaged interior drywall. I secured the site and moved belongings.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression)
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs

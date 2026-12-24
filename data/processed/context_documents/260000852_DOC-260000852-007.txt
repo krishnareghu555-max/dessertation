@@ -1,0 +1,17 @@
+Invoice No. F260000852
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Built-in stainless steel induction hob with black glass surface (Household contents): Replacement item value  ... €334.45
+  - Clear tempered glass storage jar with lid (Household contents): Replacement item value  ... €100.00
+  - Solid oak wooden spice rack (Household contents): Material €159.47, Labor €52.91, Disposal €37.62  ... €250.00
+  - White woven cotton tea towels (Household contents): Material €75.12, Labor €15.83, Disposal €9.05  ... €100.00
+  - Ceramic vegetable peeler (Household contents): Replacement item value  ... €1,841.99
+
+Subtotal: €2,626.44
+VAT 20%: €525.29
+Total: €3,151.73

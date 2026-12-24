@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001529
+Assessor: SYN-Inspector-37047
+Address: 84 SYN-Street-37047, SYN-City-07, KRP-25 01, SYN-Country
+Property Address: 32 SYN-Street-32, SYN-City-02, KRP-20 01, SYN-Country
+Phone: SYN-Phone+884 46 037046
+Calculation Date: 2026-08-14
+
+Damage assessment:
+  * Solid oak dining chair (Household contents): Repair: materials €526.42, labor €104.25, disposal €48.92  --> €679.59
+  * Hand-woven wool area rug (Household contents): Replacement item value  --> €388.50
+  * Siemens iQ700 Integrated Cooker Hood Control Module (Electronic devices): Replacement item value  --> €2,178.64
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  --> €1,754.86
+  * LG OLED55C1 55-inch Smart Television (Electronic devices): Repair: materials €1,595.30, labor €96.79, disposal €245.98  --> €1,938.07
+
+Assessed total: €6,939.66
+VAT 20%: €1,387.93
+Total assessed: €8,327.59

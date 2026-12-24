@@ -1,0 +1,17 @@
+Invoice No. F260001948
+Supplier: SYN-Contractor-96843
+Address: 939 SYN-Street-96843, SYN-City-03, KRP-97 01, SYN-Country
+Phone: SYN-Phone+884 42 096842
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Large solid pine workbench (Household contents): Material €492.53, Labor €107.88, Disposal €125.79  ... €726.20
+  - Set of four woven wicker patio chairs (Household contents): Replacement item value  ... €766.15
+  - Hand-woven wool area rug (Household contents): Material €217.32, Labor €100.28, Disposal €32.40  ... €350.00
+  - Sturdy l utility shelving unit (Household contents): Material €515.87, Labor €143.56, Disposal €79.57  ... €739.00
+  - Stack of premium cotton bed linens (Household contents): Replacement item value  ... €555.86
+
+Subtotal: €3,137.21
+VAT 20%: €627.44
+Total: €3,764.65

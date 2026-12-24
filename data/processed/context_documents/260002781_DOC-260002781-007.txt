@@ -1,0 +1,13 @@
+Invoice No. F260002781
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-08-12
+Due Date: 2026-08-26
+
+Items:
+  - Handbag and wallet (Household contents): Replacement item value  ... €397.96
+
+Subtotal: €397.96
+VAT 20%: €79.59
+Total: €477.55

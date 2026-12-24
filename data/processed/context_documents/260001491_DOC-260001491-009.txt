@@ -1,0 +1,35 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DIVISION OF SYNOPTIC METEOROLOGY AND ATMOSPHERIC PHYSICS
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-MET-2026-0715-SYN04
+DATE OF ISSUE: 15 July 2026
+DATE OF EVENT: 15 July 2026
+SUBJECT LOCATION: 94 SYN-Street-94, SYN-City-04, KRP-54 01, SYN-Country
+PRIMARY MONITORING STATION: NHMI-SYN-04-22
+RADAR STATION: NHMI-DOPPLER-S01
+1. EXECUTIVE SUMMARY
+On 15 July 2026, between 13:30 and 16:45 local time, the NHMI monitoring network recorded a severe convective weather system passing directly over the subject coordinates. This report provides a technical assessment of atmospheric parameters, lightning activity, and precipitation intensity associated with the event. The collected data confirms the presence of a high-intensity thunderstorm complex consistent with severe convective storm classifications.
+2. ATMOSPHERIC CONDITIONS AND SURFACE MEASUREMENTS
+Prior to the event, the lower atmosphere exhibited high convective instability, with Convective Available Potential Energy (CAPE) values exceeding 3,400 J/kg. Vertical wind shear between 0-6 km altitude was measured at 25 m/s, favoring the organization of long-lived supercell structures.
+Primary surface data was collected at automated weather station NHMI-SYN-04-22, located 1.4 kilometers from the subject location. At peak intensity (15:18 LT), the station recorded the following parameters:
+- Maximum Wind Gust: 108 km/h (Direction: 270°)
+- Sustained Wind Speed: 72 km/h
+- Barometric Pressure: Rapid fall from 1012 hPa to 994 hPa within 40 minutes
+- Hourly Precipitation: 54.8 mm (Peak intensity: 31 mm/min at 15:12)
+- Temperature: Dropped from 28°C to 19°C within 25 minutes
+S-band Doppler radar data indicated reflectivity cores exceeding 65 dBZ directly over the subject location, confirming intense updrafts and heavy hydrometeor concentration.
+3. LIGHTNING AND ELECTRICAL ACTIVITY
+The National Lightning Detection Network (NLND) registered a dense cluster of electrical discharges centered on the subject coordinates. Between 14:00 and 16:00, a total of 164 cloud-to-ground (CG) strikes were logged within a 5-kilometer radius.
+Critical electrical parameters relevant to the subject location include:
+- Closest Recorded Strike: 215 meters from coordinate center (15:22 LT)
+- Peak Current Amplitude: 52 kA (Positive polarity)
+- Strike Density Index: Level 4 (High Hazard)
+- Electromagnetic Pulse Intensity: Exceeded threshold values for induced voltage surges in low-voltage distribution networks
+4. SEVERITY CLASSIFICATION AND CONCLUSION
+Based on the recorded wind speeds, precipitation rates, and lightning density, this event is classified under the NHMI Severe Weather Scale as a "Severe Thunderstorm with Lightning and Wind Hazard" (Category 4).
+The meteorological data confirms that the atmospheric conditions on 15 July 2026 were characterized by extreme electrical activity and rapid pressure fluctuations. These parameters are scientifically consistent with the generation of significant electromagnetic transients and induced overvoltage surges within the immediate vicinity of the subject location. This report serves as the official technical verification of the weather event.
+AUTHORIZED SIGNATURE:
+Dr. M. Kováč
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

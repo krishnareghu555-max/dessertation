@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-10
+- Policy ID: PZ-PBI-000000011
+- Claim ID: 260000510
+- Date of loss: 2026-07-14
+- Date reported: 2026-07-15
+- Risk: Flood
+- Cause of loss: Floodwater caused a retaining wall to collapse
+- Loss summary: Damage to House
+- Damage description: Floodwater caused a retaining wall to collapse
+- Contact address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+- Contact phone: SYN-Phone+884 13 000013
+- Contact IBAN: VLT00 0000 0000 0000 0000 14
+Damaged items
+- Reinforced Concrete Basement Exterior Wall (House / Flood): REPAIR  Estimated cost: €7000
+- Solid Oak Engineered Hardwood Flooring (House / Flood): REPLACEMENT  Estimated cost: €4700
+- Interior Plasterboard Partition Wall (House / Flood): REPAIR  Estimated cost: €6500
+- Timber Subfloor Joists (House / Flood): REPAIR  Estimated cost: €5500
+- External Cement Render Finish (House / Flood): REPAIR  Estimated cost: €4800
+Incident details
+- Property occupied: True
+- Mitigation: Started removing the standing water; Started drying out the affected area
+Claimant narrative
+On the evening of July 14, 2026, I experienced severe flood damage at my residence at 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. A violent summer thunderstorm produced intense rainfall that saturated the soil behind the property, creating extreme hydrostatic pressure that caused the rear retaining wall to collapse. The resulting surge of floodwater and displaced earth struck the building, heavily cracking the reinforced concrete basement exterior wall and spalling the external cement render on the rear facade. Water infiltrated the ground floor, destroying the solid oak engineered hardwood flooring in the corridor and leaving the interior plasterboard partition wall between the kitchen and living area heavily stained and swollen. The moisture also wet-rotted the timber subfloor joists under the stairs. I immediately began removing standing water and drying the affected areas to limit further damage.

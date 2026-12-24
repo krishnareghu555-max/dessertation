@@ -1,0 +1,44 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+DEPARTMENT OF SYNOPTIC METEOROLOGY AND HYDROLOGY
+OFFICIAL TECHNICAL ASSESSMENT
+REPORT REFERENCE: NHMI-2026-0726-SYN02-WIND
+DATE OF ISSUE: 2026-07-26
+TIME OF ISSUE: 18:30 LOCAL TIME
+SUBJECT: METEOROLOGICAL AND HYDROLOGICAL CONDITIONS ASSESSMENT
+LOCATION: 92 SYN-Street-92, SYN-City-02, KRP-40 01, SYN-Country
+EVENT DATE: 2026-07-26
+1. SYNOPSIS OF ATMOSPHERIC CONDITIONS
+On 2026-07-26, the region encompassing SYN-City-02 and the surrounding KRP-40 district was subjected to a severe localized convective weather system. The synoptic setup was characterized by a rapid destabilization of the lower troposphere, driven by the advection of warm, moist air masses interacting with a localized cold front. This configuration generated significant vertical instability, resulting in the development of a mesoscale convective complex (MCC) that produced intense precipitation and high-velocity wind fields.
+The National Hydrometeorological Institute (NHMI) monitoring network recorded a sharp drop in barometric pressure and a subsequent spike in atmospheric turbulence. These conditions are consistent with a severe summer thunderstorm event, classified under the NHMI Severe Weather Warning Protocol as Level 3: Significant Hazard. The primary meteorological hazard identified during this event was extreme wind gusts associated with the downdraft outflow of the thunderstorm cells.
+2. ANEMOMETRIC AND METEOROLOGICAL MEASUREMENTS
+Data presented herein is derived from the automated surface observing station located nearest to the subject property coordinates.
+STATION IDENTIFIER: STN-SYN-02-40
+STATION ELEVATION: 245 meters above sea level
+DISTANCE TO EVENT SITE: < 2.5 kilometers
+RECORDED PARAMETERS (EVENT WINDOW: 15:00 – 18:00):
+- MAXIMUM INSTANTANEOUS WIND GUST: 94 km/h (Direction: 240° West-Southwest)
+- SUSTAINED WIND SPEED (10-minute average): 58 km/h
+- WIND SHEAR INTENSITY: High (Vertical wind gradient > 15 m/s per 100m)
+- PRECIPITATION ACCUMULATION: 42 mm recorded within a 60-minute period
+- PRECIPITATION INTENSITY PEAK: 24 mm/hour
+- ATMOSPHERIC PRESSURE: Minimum of 998 hPa recorded at 16:15
+- AMBIENT TEMPERATURE: 24°C
+- RELATIVE HUMIDITY: 92%
+The recorded wind gusts of 94 km/h significantly exceed the standard threshold for "Gale Force" winds (Beaufort Scale 8) and approach the lower limit of "Strong Gale" conditions (Beaufort Scale 9). These velocities generate substantial aerodynamic drag forces on exposed structures and vegetation.
+3. HYDROLOGICAL AND SOIL MECHANICS ASSESSMENT
+Concurrent with the high-velocity winds, the region experienced intense rainfall. Hydrological sensors at Station STN-SYN-02-40 indicated that soil moisture levels in the upper root zone (0–100 cm depth) had reached critical saturation prior to the onset of the peak wind event.
+The rapid infiltration of precipitation reduced the shear strength of the soil matrix. This reduction in soil stability, combined with the high hydraulic conductivity of the saturated ground, compromised the anchoring capacity of large deciduous vegetation in the vicinity of the subject property. The hydrological data confirms that the soil conditions were conducive to root slippage and mechanical failure when subjected to external aerodynamic loads.
+4. IMPACT MECHANISM AND HAZARD CLASSIFICATION
+Based on the integrated analysis of anemometric and hydrological data, the National Hydrometeorological Institute determines the following:
+The meteorological event on 2026-07-26 constitutes a natural hazard of meteorological origin. The combination of saturated soil conditions and wind gusts exceeding 90 km/h created a high-probability scenario for the structural failure of mature vegetation.
+The recorded wind speeds were sufficient to generate the kinetic energy required to uproot large trees and propel them across the property perimeter. The trajectory of the falling vegetation, driven by the directional wind flow (240°), intersected the residential footprint at 92 SYN-Street-92. The physical mechanism of the event involved the transfer of kinetic energy from the wind-driven vegetation directly onto the residential structure and the interior zones where household contents were situated.
+The NHMI classifies this event as a "Severe Convective Wind Event with Associated Vegetation Failure." The data confirms that the environmental forces acting upon the property were exceptional and outside the range of normal seasonal variability for the date of occurrence.
+5. CONCLUSION
+The National Hydrometeorological Institute certifies that on 2026-07-26, the location at 92 SYN-Street-92, SYN-City-02, was subjected to severe meteorological conditions characterized by wind gusts of 94 km/h and heavy precipitation. These conditions directly caused the mechanical failure of vegetation, resulting in impact upon the residential perimeter and the household contents located within the affected area.
+This report serves as an official technical record of the weather conditions and is intended to support the verification of the meteorological cause of the reported incident.
+AUTHORIZED SIGNATURE:
+Dr. L. Kováč
+Senior Meteorologist
+National Hydrometeorological Institute (NHMI)
+Department of Synoptic Meteorology and Hydrology
+OFFICIAL SEAL APPLIED

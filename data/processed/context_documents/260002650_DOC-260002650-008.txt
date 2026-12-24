@@ -1,0 +1,25 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0805-LG-SYN03
+Date of Issue: 2026-08-05
+SUBJECT: SEVERE CONVECTIVE THUNDERSTORM AND LIGHTNING ACTIVITY ASSESSMENT
+GEOGRAPHIC REFERENCE: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+1. EVENT CLASSIFICATION AND SEVERITY
+Based on continuous atmospheric monitoring data collected on August 5, 2026, the National Hydrometeorological Institute (NHMI) formally classifies the meteorological event affecting the specified coordinates as a SEVERE CONVECTIVE THUNDERSTORM. The event is categorized as Level 4 on the National Severe Weather Scale (NSWS), indicating extreme atmospheric instability with high-frequency electrical discharge activity that significantly exceeds standard regional infrastructure tolerance thresholds.
+2. METEOROLOGICAL MEASUREMENTS AND OBSERVATIONS
+Data recorded by the primary regional monitoring station (Station ID: SYN-MET-03-A), located within a 5-kilometer radius of the reference location, confirms the following parameters during the active event window (14:30–17:15 Local Time):
+- Peak Wind Gusts: 98 km/h (sustained winds of 65 km/h)
+- Hourly Precipitation Intensity: 52 mm/hour at peak convective core
+- Barometric Pressure Drop: -8 hPa within a 45-minute interval
+- Lightning Activity Density: 345 cloud-to-ground (CG) strikes per 100 km² within the immediate vicinity.
+- Peak Discharge Current: Estimated >160 kiloamperes (kA)
+- Atmospheric Electric Field: Reached critical breakdown thresholds (>500 kV/m) prior to ground contact events.
+3. TECHNICAL ANALYSIS OF ATMOSPHERIC IMPACT
+The event was characterized by the rapid development of deep convective clouds with high Convective Available Potential Energy (CAPE > 3,500 J/kg) and strong vertical wind shear. These conditions facilitated intense electrical charge separation, resulting in a high density of direct lightning strikes.
+Meteorological analysis confirms that multiple high-current lightning discharges intersected with the local utility grid infrastructure. This interaction generated severe electromagnetic transients (surges) that propagated through the primary mains supply network. The magnitude of these atmospheric-induced voltage spikes is consistent with the physical mechanism required to cause immediate thermal and electrical failure in sensitive, grid-connected distribution components.
+4. OFFICIAL STATEMENT
+The NHMI certifies that the atmospheric conditions on 2026-08-05 constituted a HIGH-RISK INFRASTRUCTURE EVENT. The recorded data provides definitive meteorological evidence of a severe external lightning-induced overvoltage event capable of causing the reported damage pattern to fixed electrical systems. This report serves as the official technical verification of the weather parameters associated with this incident.
+Dr. L. V. SYNTHIA
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

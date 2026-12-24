@@ -1,0 +1,33 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-26 SYN-Family-26
+- Policy ID: PZ-PHI-000000027
+- Claim ID: 260000826
+- Date of loss: 2026-07-08
+- Date reported: 2026-07-09
+- Risk: Burglary
+- Cause of loss: Garage door forced to gain entry to the building through connecting door
+- Loss summary: Damage to Household contents
+- Damage description: Garage door forced to gain entry to the building through connecting door
+- Contact address: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+- Contact phone: SYN-Phone+884 29 000029
+- Contact IBAN: VLT00 0000 0000 0000 0000 30
+Damaged items
+- Solid wood dining table (Household contents / Burglary): REPLACEMENT  Estimated cost: €1700
+- Wool-blend area rug (Household contents / Burglary): REPLACEMENT  Estimated cost: €250
+- Fabric upholstered armchair (Household contents / Burglary): REPLACEMENT  Estimated cost: €1100
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: ground-floor window
+- Mitigation: Secured the entry point used by the intruder; Compiled a list of the missing belongings; Reported the burglary to the police
+Claimant narrative
+Date of Loss: 2026-07-08.
+Policy & Claim: PZ-PHI-000000027 / 260000826.
+Location: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country.
+Cause: Garage door forced to gain entry to the building through connecting door.
+Entry: Forced ground-floor window on a hot summer afternoon.
+Items Stolen: Solid wood dining table (dining room), wool-blend area rug (living room), fabric upholstered armchair (master bedroom).
+Actions Taken: I secured the entry, compiled a missing items list, and reported to police on 2026-07-09.
+Declarations: I confirm ownership of all items for private residential use. There were no material risk increases, usage changes, or long-term unoccupancy. Immediate mitigation was performed. I allow inspection and have preserved evidence.
+Contact: SYN-Phone+884 29 000029 | IBAN: VLT00 0000 0000 0000 0000 30.

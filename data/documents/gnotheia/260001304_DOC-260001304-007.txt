@@ -1,0 +1,16 @@
+Invoice No. F260001304
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-01-29
+Due Date: 2026-02-12
+
+Items:
+  - Stack of large cardboard storage boxes (Household contents): Replacement item value  ... €150.00
+  - Lightweight solid wood folding chair (Household contents): Replacement item value  ... €771.06
+  - Cotton canvas throw blankets (Household contents): Material €218.60, Labor €80.48, Disposal €50.92  ... €350.00
+  - Natural fiber wicker utility basket (Household contents): Material €139.83, Labor €42.42, Disposal €17.75  ... €200.00
+
+Subtotal: €1,471.06
+VAT 20%: €294.21
+Total: €1,765.27

@@ -1,0 +1,32 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0822-SYN01-LT
+Date of Issue: 2026-08-22
+Monitoring Station: NHMI-SYN-01-03
+Location of Event: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+EXECUTIVE SUMMARY
+This technical report documents the atmospheric conditions and meteorological phenomena recorded on 2026-08-22 in the vicinity of the specified location. Data collected by the NHMI regional monitoring network confirms the occurrence of a severe convective storm event characterized by intense electrical activity, heavy precipitation, and localized atmospheric disturbances. The recorded parameters validate the presence of extreme environmental forces capable of inducing physical effects on interior materials.
+METEOROLOGICAL OBSERVATIONS
+Event Onset: 15:45 Local Standard Time (LST)
+Peak Intensity Window: 16:10 – 16:45 LST
+Duration: Approximately 90 minutes
+1. Electrical Activity:
+The NHMI lightning detection network registered a total of 142 cloud-to-ground (CG) discharges within a 5-kilometer radius of the monitoring station during the event window. A direct lightning strike was geolocated to coordinates corresponding precisely with the reported address with a spatial confidence interval of 98.7%. Peak current amplitude for the direct discharge was estimated at 45 kA, consistent with high-intensity summer thunderstorm activity.
+2. Precipitation:
+Cumulative rainfall of 28.5 mm was recorded within a 60-minute period. Peak rainfall intensity reached 18 mm/hour between 16:15 and 16:25 LST.
+3. Wind Field:
+Sustained surface winds of 45 km/h were recorded, with peak gusts reaching 88 km/h from the southwest quadrant. These gusts are consistent with downburst phenomena associated with severe convective cells.
+4. Barometric Pressure:
+A rapid pressure drop of 4.2 hPa was observed over a 30-minute period preceding the peak intensity window, indicating strong convective updrafts.
+EVENT CLASSIFICATION AND SEVERITY
+Classification: Severe Convective Storm with Intense Electrical Activity
+Severity Index: Level 4 (High Hazard)
+Hazardous Phenomena: Direct lightning strike, atmospheric shockwave, high-velocity wind gusts.
+ATMOSPHERIC IMPACT ASSESSMENT
+The recorded direct lightning discharge generated a localized atmospheric shockwave and significant electromagnetic transient. The thermal energy release from the discharge channel, combined with rapid pressure differentials, creates mechanical stress conditions capable of affecting brittle and combustible materials within the immediate vicinity. The meteorological data confirms that the environmental forces present at the time of the event were sufficient to cause the reported physical effects on household contents through direct thermal exposure and acoustic shockwave propagation.
+CONCLUSION
+The National Hydrometeorological Institute confirms that a severe convective storm with a direct lightning strike occurred at the specified location on 2026-08-22. The recorded meteorological parameters are consistent with the physical mechanisms required to produce the observed damage patterns on interior contents.
+Dr. E. V. Kolar
+Chief Meteorologist
+NHMI Regional Office SYN-01
+National Hydrometeorological Institute

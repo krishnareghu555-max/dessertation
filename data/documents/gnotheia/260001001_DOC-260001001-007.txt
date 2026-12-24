@@ -1,0 +1,15 @@
+Invoice No. F260001001
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-08-18
+Due Date: 2026-09-01
+
+Items:
+  - Solid oak side table (Household contents): Material €2,024.87, Labor €345.61, Disposal €476.49  ... €2,846.97
+  - Decorative ceramic vase (Household contents): Replacement item value  ... €8,494.72
+  - Woven wool area rug (Household contents): Material €253.74, Labor €53.02, Disposal €43.24  ... €350.00
+
+Subtotal: €11,691.69
+VAT 20%: €2,338.34
+Total: €14,030.03

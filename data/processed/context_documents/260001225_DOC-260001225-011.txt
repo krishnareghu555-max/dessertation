@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001225
+Assessor: SYN-Inspector-42236
+Address: 278 SYN-Street-42236, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 35 042235
+Calculation Date: 2026-03-12
+
+Damage assessment:
+  * Galvanized Steel Rain Gutter Section (House): Replacement item value  --> €7,500.00
+  * Aluminum Composite Fascia Board Panels (House): Repair: materials €282.97, labor €825.89, disposal €291.14  --> €1,400.00
+  * PVC Soffit Ventilation Panels (House): Repair: materials €442.12, labor €661.62, disposal €231.26  --> €1,335.00
+  * Concrete Roof Tiling Units (House): Replacement item value  --> €19,500.00
+  * Rendered External Wall Surface Area (House): Repair: materials €1,836.70, labor €4,807.93, disposal €2,255.37  --> €8,900.00
+  * Softwood Roof Support Battens (House): Repair: materials €3,778.82, labor €6,872.32, disposal €1,950.95  --> €12,602.09
+
+Assessed total: €51,237.09
+VAT 20%: €10,247.42
+Total assessed: €61,484.51

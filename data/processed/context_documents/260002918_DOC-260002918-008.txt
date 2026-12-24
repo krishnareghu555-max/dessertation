@@ -1,0 +1,17 @@
+Invoice No. F260002918
+Supplier: SYN-Contractor-62321
+Address: 383 SYN-Street-62321, SYN-City-01, KRP-43 01, SYN-Country
+Phone: SYN-Phone+884 20 062320
+Issue Date: 2026-09-03
+Due Date: 2026-09-17
+
+Items:
+  - Fixed kitchen ceiling plasterboard panel and l suspension grid (Flat): Replacement item value  ... €1,500.00
+  - Internal chimney breast brickwork and mortar lining (Flat): Material €1,560.45, Labor €2,986.42, Disposal €453.13  ... €5,000.00
+  - Built-in solid wood upper kitchen cabinet carcass (Flat): Material €3,537.01, Labor €9,297.71, Disposal €2,165.28  ... €15,000.00
+  - Adjacent wall gypsum board finish and adhesive layer (Flat): Material €1,356.49, Labor €3,350.74, Disposal €1,292.77  ... €6,000.00
+  - Fixed PVC electrical conduit and junction box enclosure (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €32,500.00
+VAT 20%: €6,500.00
+Total: €39,000.00

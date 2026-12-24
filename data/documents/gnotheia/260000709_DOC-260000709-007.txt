@@ -1,0 +1,16 @@
+Invoice No. F260000709
+Supplier: SYN-Contractor-70254
+Address: 324 SYN-Street-70254, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 53 070253
+Issue Date: 2026-09-24
+Due Date: 2026-10-08
+
+Items:
+  - Dark grey fabric 3-seater sofa (Household contents): Material €2,367.18, Labor €979.30, Disposal €525.08  ... €3,871.56
+  - Wooden tripod floor lamp with natural linen shade (Household contents): Material €421.84, Labor €78.69, Disposal €44.44  ... €544.97
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Replacement item value  ... €1,539.35
+
+Subtotal: €7,659.14
+VAT 20%: €1,531.83
+Total: €9,190.97

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002680
+Assessor: SYN-Inspector-11490
+Address: 501 SYN-Street-11490, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 83 SYN-Street-83, SYN-City-03, KRP-77 01, SYN-Country
+Phone: SYN-Phone+884 89 011489
+Calculation Date: 2026-08-19
+
+Damage assessment:
+  * North-Facing Gypsum Board Wall Partition (Flat): Replacement item value  --> €5,760.00
+  * Fixed Low-Voltage Electrical Cable Run (Flat): Replacement item value  --> €4,500.00
+  * Plastered Ceiling Surface Layer (Flat): Repair: materials €1,803.81, labor €3,423.64, disposal €272.55  --> €5,500.00
+  * Internal Wooden Window Frame Assembly (Flat): Repair: materials €441.29, labor €565.28, disposal €93.43  --> €1,100.00
+  * Interior Wall Emulsion Paint Finish (Flat): Repair: materials €516.07, labor €1,082.04, disposal €357.84  --> €1,955.95
+
+Assessed total: €18,815.95
+VAT 20%: €3,763.19
+Total assessed: €22,579.14

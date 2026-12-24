@@ -1,0 +1,17 @@
+Invoice No. F260000346
+Supplier: SYN-Contractor-55771
+Address: 826 SYN-Street-55771, SYN-City-01, KRP-93 01, SYN-Country
+Phone: SYN-Phone+884 70 055770
+Issue Date: 2026-09-21
+Due Date: 2026-10-05
+
+Items:
+  - Solid Oak Dining Table (Household contents): Material €2,187.15, Labor €534.64, Disposal €167.62  ... €2,889.41
+  - Hand-Woven Jute Area Rug (Household contents): Replacement item value  ... €350.00
+  - Natural Linen Kitchen Curtains (Household contents): Material €225.71, Labor €71.68, Disposal €52.61  ... €350.00
+  - Bamboo Countertop Spice Rack (Household contents): Material €154.79, Labor €55.83, Disposal €39.38  ... €250.00
+  - Merino Wool Throw Blanket (Household contents): Material €266.17, Labor €65.30, Disposal €18.53  ... €350.00
+
+Subtotal: €4,189.41
+VAT 20%: €837.88
+Total: €5,027.29

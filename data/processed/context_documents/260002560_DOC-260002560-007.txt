@@ -1,0 +1,17 @@
+Invoice No. F260002560
+Supplier: SYN-Contractor-2786
+Address: 788 SYN-Street-2786, SYN-City-06, KRP-98 01, SYN-Country
+Phone: SYN-Phone+884 85 002785
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Three-seater charcoal grey linen sofa (Household contents): Material €2,483.30, Labor €937.13, Disposal €426.43  ... €3,846.86
+  - Large woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Set of four solid oak dining chairs with beige upholstery (Household contents): Material €543.13, Labor €107.83, Disposal €132.04  ... €783.00
+  - Pair of heavy thermal blackout curtains (Household contents): Replacement item value  ... €350.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €379.85, Labor €639.57, Disposal €303.65  ... €1,323.07
+
+Subtotal: €6,652.93
+VAT 20%: €1,330.59
+Total: €7,983.52

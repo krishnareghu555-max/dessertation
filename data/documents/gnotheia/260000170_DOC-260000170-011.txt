@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000170
+Assessor: SYN-Inspector-92896
+Address: 988 SYN-Street-92896, SYN-City-06, KRP-68 01, SYN-Country
+Property Address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 95 092895
+Calculation Date: 2026-09-18
+
+Damage assessment:
+  * Natural Slate Roof Tiling (Rear Slope) (House): Repair: materials €4,792.36, labor €6,794.09, disposal €3,555.74  --> €15,142.19
+  * White PVC-u Rainwater Guttering (Rear Elevation) (House): Replacement item value  --> €7,920.00
+  * Fixed Red Brick External Wall Facing (Kitchen Extension) (House): Repair: materials €1,891.45, labor €2,978.15, disposal €257.59  --> €5,127.19
+  * Fixed Internal Electrical Wiring (Lighting Circuits) (House): Repair: materials €188.71, labor €445.84, disposal €85.45  --> €720.00
+  * Double-Glazed uPVC Casement Window (Dining Area) (House): Replacement item value  --> €1,900.00
+
+Assessed total: €30,809.38
+VAT 20%: €6,161.88
+Total assessed: €36,971.26

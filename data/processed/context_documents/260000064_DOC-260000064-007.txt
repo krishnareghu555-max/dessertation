@@ -1,0 +1,17 @@
+Invoice No. F260000064
+Supplier: SYN-Contractor-9794
+Address: 803 SYN-Street-9794, SYN-City-04, KRP-54 01, SYN-Country
+Phone: SYN-Phone+884 93 009793
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Hardwood casement window frame (front elevation) (Flat): Replacement item value  ... €1,200.00
+  - Double-glazed insulated window unit (Flat): Replacement item value  ... €1,200.00
+  - Granite composite window sill (exterior) (Flat): Replacement item value  ... €1,200.00
+  - Interior wall plaster finish (window reveal) (Flat): Replacement item value  ... €1,200.00
+  - Steel multi-point locking mechanism (Flat): Replacement item value  ... €5,000.00
+
+Subtotal: €9,800.00
+VAT 20%: €1,960.00
+Total: €11,760.00

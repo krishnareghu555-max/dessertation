@@ -1,0 +1,18 @@
+Invoice No. F260002142
+Supplier: SYN-Contractor-45033
+Address: 78 SYN-Street-45033, SYN-City-03, KRP-27 01, SYN-Country
+Phone: SYN-Phone+884 32 045032
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining sideboard (Household contents): Replacement item value  ... €1,695.77
+  - Set of stainless steel cutlery (12 place settings) (Household contents): Replacement item value  ... €548.73
+  - Heavy velvet drapes (floor-length pair) (Household contents): Replacement item value  ... €464.91
+  - Glass-topped rectangular coffee table (Household contents): Replacement item value  ... €100.00
+  - Ceramic decorative floor vase (Household contents): Replacement item value  ... €6,151.38
+
+Subtotal: €9,310.79
+VAT 20%: €1,862.16
+Total: €11,172.95

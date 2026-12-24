@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002052
+Assessor: SYN-Inspector-74689
+Address: 763 SYN-Street-74689, SYN-City-09, KRP-19 01, SYN-Country
+Property Address: 55 SYN-Street-55, SYN-City-05, KRP-81 01, SYN-Country
+Phone: SYN-Phone+884 88 074688
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * High-back leather armchair (Household contents): Replacement item value  --> €1,713.93
+  * Solid oak bookcase (Household contents): Repair: materials €984.64, labor €425.13, disposal €30.79  --> €1,440.56
+  * Cotton duvet cover set (Household contents): Repair: materials €601.74, labor €120.29, disposal €143.19  --> €865.22
+  * Wool hallway runner rug (Household contents): Repair: materials €254.45, labor €71.68, disposal €27.37  --> €353.50
+  * Ceramic serving platter set (Household contents): Repair: materials €324.48, labor €48.27, disposal €38.31  --> €411.06
+
+Assessed total: €4,784.27
+VAT 20%: €956.85
+Total assessed: €5,741.12

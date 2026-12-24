@@ -1,0 +1,22 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-08-06-SYN01-71
+STATION ID: SYN-MET-01 / HYDRO-NODE-9301
+REPORT DATE: 2026-08-06
+LOCATION OF RECORD: 71 SYN-Street-71, SYN-City-01, KRP-93 01, SYN-Country
+EVENT CLASSIFICATION:
+Severe Convective Storm with Pluvial Flash Flooding and Municipal Drainage Overload
+METEOROLOGICAL OBSERVATIONS:
+On 2026-08-06, between 14:30 and 18:00 local time, the NHMI monitoring network recorded the rapid development of an intense, localized mesoscale convective system over the SYN-City-01 metropolitan zone. Precipitation intensity escalated sharply, with peak rainfall rates exceeding 80 millimeters per hour. Specifically, a sustained maximum of 84.2 mm/hour was logged at 15:18. Cumulative precipitation for the three-hour storm window reached 218.5 mm. Doppler radar reflectivity data confirmed core intensities exceeding 55 dBZ, indicative of heavy precipitation cores and strong updrafts.
+Atmospheric conditions were characterized by pronounced low-pressure instability and strong vertical wind shear. Surface anemometers recorded gusts up to 108 km/h from a northwesterly quadrant, consistent with microburst and downburst activity associated with severe thunderstorm cells. Pre-event soil moisture indices indicated moderate saturation levels, which significantly reduced natural permeability and accelerated surface runoff generation.
+HYDROLOGICAL AND ENVIRONMENTAL IMPACT ASSESSMENT:
+The extreme precipitation intensity rapidly overwhelmed both natural infiltration capacity and engineered urban drainage infrastructure. Hydrological response time was measured at approximately 12 minutes from peak rainfall onset to maximum surface water accumulation. This rapid accumulation generated immediate flash flooding across low-lying sectors.
+Hydrological sensors detected critical hydraulic pressure reversals within the municipal sanitary and stormwater networks. This system overload resulted in the discharge of combined sewage effluent into street-level floodwaters. At the specified coordinates, environmental analysis confirms the ingress of contaminated pluvial water. Hydrostatic pressure differentials forced water through foundation perimeter joints and sanitary line interfaces.
+The event is classified strictly as an acute convective flooding incident. There is no meteorological or hydrological evidence indicating groundwater seepage, drought-induced desiccation, slow moisture migration, or desiccation-related structural stress. The physical mechanisms are entirely consistent with high-intensity rainfall generating rapid surface water accumulation and subsequent structural infiltration.
+SEVERITY CLASSIFICATION:
+Category 3 – High Intensity Flash Flood (Pluvial/Urban)
+Environmental Hazard Level: Elevated (Biohazard Contamination Present)
+CERTIFIED BY:
+National Hydrometeorological Institute (NHMI)
+Department of Atmospheric Sciences and Hydrology
+END OF REPORT

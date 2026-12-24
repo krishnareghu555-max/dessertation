@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001467
+Assessor: SYN-Inspector-8318
+Address: 326 SYN-Street-8318, SYN-City-08, KRP-22 01, SYN-Country
+Property Address: 70 SYN-Street-70, SYN-City-10, KRP-86 01, SYN-Country
+Phone: SYN-Phone+884 17 008317
+Calculation Date: 2026-09-24
+
+Damage assessment:
+  * Three-seater linen-upholstered sofa (Household contents): Repair: materials €2,654.67, labor €509.62, disposal €424.73  --> €3,589.02
+  * Hand-woven wool area rug (Household contents): Repair: materials €246.66, labor €56.95, disposal €84.89  --> €388.50
+  * Solid oak freestanding bookcase (Household contents): Repair: materials €1,036.24, labor €417.48, disposal €44.18  --> €1,497.90
+  * Set of pure cotton bed linens (Household contents): Repair: materials €508.54, labor €120.96, disposal €19.16  --> €648.66
+  * Ceramic decorative urn (Household contents): Replacement item value  --> €9,706.59
+
+Assessed total: €15,830.67
+VAT 20%: €3,166.13
+Total assessed: €18,996.80

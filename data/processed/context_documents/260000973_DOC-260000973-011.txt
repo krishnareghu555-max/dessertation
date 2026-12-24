@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000973
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-09-17
+
+Damage assessment:
+  * Reinforced concrete perimeter retaining wall (north elevation) (House): Repair: materials €3,575.15, labor €4,431.49, disposal €1,493.36  --> €9,500.00
+  * Basal waterproof membrane and protection screed (House): Replacement item value  --> €7,920.00
+  * Cast iron rainwater discharge conduit (west façade) (House): Replacement item value  --> €7,760.00
+  * Structural steel lintel beam over vehicular access aperture (House): Repair: materials €2,193.21, labor €4,347.22, disposal €959.57  --> €7,500.00
+  * Terracotta ridge tiling segment (carport roof plane) (House): Replacement item value  --> €11,664.76
+
+Assessed total: €44,344.76
+VAT 20%: €8,868.95
+Total assessed: €53,213.71

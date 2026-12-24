@@ -1,0 +1,17 @@
+Invoice No. F260002699
+Supplier: SYN-Contractor-62337
+Address: 399 SYN-Street-62337, SYN-City-07, KRP-55 01, SYN-Country
+Phone: SYN-Phone+884 36 062336
+Issue Date: 2026-09-30
+Due Date: 2026-10-14
+
+Items:
+  - Samsung QN55Q80CAGXZA 55-inch Neo QLED 4K Smart TV (Electronic devices): Material €1,390.17, Labor €206.64, Disposal €80.27  ... €1,677.08
+  - Dell XPS 8960 Desktop Tower (Electronic devices): Replacement item value  ... €1,885.07
+  - Sony PlayStation 5 Digital Edition (CFI-1215B) (Electronic devices): Replacement item value  ... €642.52
+  - Apple iPhone 15 Pro (Electronic devices): Replacement item value  ... €1,557.44
+  - HP LaserJet Pro MFP M404n (Electronic devices): Material €1,507.79, Labor €282.73, Disposal €107.05  ... €1,897.57
+
+Subtotal: €7,659.68
+VAT 20%: €1,531.94
+Total: €9,191.62

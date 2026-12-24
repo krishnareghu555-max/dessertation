@@ -1,0 +1,15 @@
+Invoice No. F260000681
+Supplier: SYN-Contractor-85577
+Address: 662 SYN-Street-85577, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 085576
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Water-saturated movable household contents adjacent to boiler unit (Household contents): Material €1,525.45, Labor €276.47, Disposal €121.86  ... €1,923.78
+  - Mold-affected movable household contents in secondary impact zone (Household contents): Material €1,231.98, Labor €317.82, Disposal €122.15  ... €1,671.95
+  - cleaning and drying services for impacted areas (Cleaning and drying property expenses): Service: Material €304.19, Labor €820.40, Disposal €351.13  ... €1,475.72
+
+Subtotal: €5,071.45
+VAT 20%: €1,014.29
+Total: €6,085.74

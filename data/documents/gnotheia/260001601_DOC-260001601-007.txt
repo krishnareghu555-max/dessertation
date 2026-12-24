@@ -1,0 +1,16 @@
+Invoice No. F260001601
+Supplier: SYN-Contractor-42535
+Address: 577 SYN-Street-42535, SYN-City-05, KRP-41 01, SYN-Country
+Phone: SYN-Phone+884 34 042534
+Issue Date: 2026-08-13
+Due Date: 2026-08-27
+
+Items:
+  - Large hand-woven wool area rug (Household contents): Material €241.74, Labor €61.01, Disposal €47.25  ... €350.00
+  - Solid oak free-standing sideboard (Household contents): Material €1,084.90, Labor €284.45, Disposal €79.41  ... €1,448.76
+  - Box of personal paper documents and journals (Household contents): Replacement item value  ... €150.00
+  - Set of heavy cotton towels (Household contents): Material €69.15, Labor €17.73, Disposal €13.12  ... €100.00
+
+Subtotal: €2,048.76
+VAT 20%: €409.75
+Total: €2,458.51

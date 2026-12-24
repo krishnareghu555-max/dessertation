@@ -1,0 +1,17 @@
+Invoice No. F260001278
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-09-08
+Due Date: 2026-09-22
+
+Items:
+  - Cassette ceiling panels in first-floor corridor (House): Replacement item value  ... €1,500.00
+  - Timber fire-rated exit door assembly in stairwell (House): Material €473.14, Labor €723.59, Disposal €303.27  ... €1,500.00
+  - Plasterboard wall lining on ground-floor landing (House): Material €3,882.63, Labor €7,373.83, Disposal €743.54  ... €12,000.00
+  - Oak-effect vinyl flooring in basement storage room (House): Material €2,256.40, Labor €3,934.26, Disposal €1,809.34  ... €8,000.00
+  - Timber skirting board run along second-floor hallway (House): Material €3,367.27, Labor €7,814.18, Disposal €818.55  ... €12,000.00
+
+Subtotal: €35,000.00
+VAT 20%: €7,000.00
+Total: €42,000.00

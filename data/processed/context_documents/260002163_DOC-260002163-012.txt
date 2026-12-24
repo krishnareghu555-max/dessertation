@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002163
+Assessor: SYN-Inspector-47272
+Address: 319 SYN-Street-47272, SYN-City-02, KRP-00 01, SYN-Country
+Property Address: 66 SYN-Street-66, SYN-City-06, KRP-58 01, SYN-Country
+Phone: SYN-Phone+884 71 047271
+Calculation Date: 2026-09-07
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €752.86, labor €265.31, disposal €130.87  --> €1,149.04
+  * Samsung QE65Q80B 65-inch QLED Smart Television (Electronic devices): Replacement item value  --> €3,028.04
+  * Apple MacBook Pro 16-inch Laptop (M3 Chip) (Electronic devices): Repair: materials €2,130.37, labor €280.56, disposal €155.83  --> €2,566.76
+  * Sony PlayStation 5 Disc Edition Gaming Console (Electronic devices): Replacement item value  --> €582.99
+  * Google Nest Audio Smart Speaker (Electronic devices): Repair: materials €298.43, labor €51.07, disposal €8.57  --> €358.07
+  * Dell XPS 15 9530 Laptop (Electronic devices): Replacement item value  --> €2,234.81
+
+Assessed total: €9,919.71
+VAT 20%: €1,983.94
+Total assessed: €11,903.65

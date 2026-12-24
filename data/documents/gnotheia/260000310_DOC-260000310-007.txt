@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-10
+- Policy ID: PZ-PBI-000000011
+- Claim ID: 260000310
+- Date of loss: 2026-08-25
+- Date reported: 2026-08-26
+- Risk: Earthquake
+- Cause of loss: Structural shaking causing items to fall and break
+- Loss summary: Damage to House
+- Damage description: Structural shaking causing items to fall and break
+- Contact address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+- Contact phone: SYN-Phone+884 13 000013
+- Contact IBAN: VLT00 0000 0000 0000 0000 14
+Damaged items
+- Load-bearing exterior brick facade wall (House / Earthquake): REPAIR  Estimated cost: €10000
+- Reinforced concrete basement foundation slab (House / Earthquake): REPAIR  Estimated cost: €8500
+- Interior gypsum board partition wall (House / Earthquake): REPLACEMENT  Estimated cost: €12000
+- Wooden floor joist assembly (House / Earthquake): REPAIR  Estimated cost: €4500
+- Built-in ceramic tiled bathroom backsplash (House / Earthquake): REPAIR  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Mitigation: Arranged professional assessment of the damage; Moved undamaged belongings away from the affected area
+Claimant narrative
+I, SYN-Given-10 SYN-Family-10, submit this claim under policy PZ-PBI-000000011 for damage occurring on August 25, 2026. An earthquake triggered structural shaking causing items to fall and break at my residence, 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country. The load-bearing exterior brick facade wall fractured, the reinforced concrete basement foundation slab cracked, and the interior gypsum board partition wall was displaced and destroyed. Additionally, the wooden floor joist assembly warped, and the built-in ceramic tiled bathroom backsplash shattered. I immediately arranged a professional structural assessment and moved undamaged belongings away from the affected areas to mitigate further loss.

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260001711
+Assessor: SYN-Inspector-93712
+Address: 805 SYN-Street-93712, SYN-City-02, KRP-80 01, SYN-Country
+Property Address: 14 SYN-Street-14, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 11 093711
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * Utility Room Load-Bearing Brick Wall (House): Repair: materials €1,919.68, labor €5,574.58, disposal €1,805.74  --> €9,300.00
+  * Reinforced Concrete Floor Slab (House): Replacement item value  --> €10,800.00
+  * Internal Drywall Partition System (House): Replacement item value  --> €7,500.00
+  * Exterior Timber Window Assembly (House): Repair: materials €435.39, labor €1,105.70, disposal €358.91  --> €1,900.00
+
+Assessed total: €29,500.00
+VAT 20%: €5,900.00
+Total assessed: €35,400.00

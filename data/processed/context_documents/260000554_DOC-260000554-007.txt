@@ -1,0 +1,17 @@
+Invoice No. F260000554
+Supplier: SYN-Contractor-51356
+Address: 407 SYN-Street-51356, SYN-City-06, KRP-88 01, SYN-Country
+Phone: SYN-Phone+884 55 051355
+Issue Date: 2026-09-18
+Due Date: 2026-10-02
+
+Items:
+  - Double-glazed uPVC ground-floor window unit (House): Replacement item value  ... €2,000.00
+  - Reinforced steel security grille (House): Replacement item value  ... €8,000.00
+  - Solid-oak main entrance door frame (House): Replacement item value  ... €1,500.00
+  - External brickwork section (House): Replacement item value  ... €3,839.00
+  - Fiberglass storm door panel (House): Replacement item value  ... €1,500.00
+
+Subtotal: €16,839.00
+VAT 20%: €3,367.80
+Total: €20,206.80

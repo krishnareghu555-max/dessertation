@@ -1,0 +1,19 @@
+Damage Calculation No. KS260002127
+Assessor: SYN-Inspector-87936
+Address: 24 SYN-Street-87936, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 30 SYN-Street-30, SYN-City-10, KRP-06 01, SYN-Country
+Phone: SYN-Phone+884 35 087935
+Calculation Date: 2026-08-31
+
+Damage assessment:
+  * LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  --> €1,464.80
+  * Apple MacBook Pro 14-inch M2 Laptop (Electronic devices): Replacement item value  --> €2,666.11
+  * Samsung Galaxy S24 Ultra Smartphone (Electronic devices): Repair: materials €1,338.71, labor €401.84, disposal €14.31  --> €1,754.86
+  * Sony WH-1000XM5 Noise-Cancelling Headphones (Electronic devices): Repair: materials €213.06, labor €12.92, disposal €24.02  --> €250.00
+  * Xiaomi Mi Electric Scooter 4 Pro (Electronic devices): Repair: materials €1,959.03, labor €538.84, disposal €76.46  --> €2,574.33
+  * Canon EOS R6 Mark II Mirrorless Digital Camera (Electronic devices): Repair: materials €1,311.86, labor €225.32, disposal €136.40  --> €1,673.58
+  * Dell XPS 15 9530 Laptop replacement (Electronic devices): Repair: materials €427.44, labor €36.64, disposal €45.92  --> €510.00
+
+Assessed total: €10,893.68
+VAT 20%: €2,178.74
+Total assessed: €13,072.42

@@ -1,0 +1,19 @@
+Invoice No. F260002836
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-07-20
+Due Date: 2026-08-03
+
+Items:
+  - 3-seater beige linen sofa (Household contents): Material €2,284.55, Labor €607.72, Disposal €479.09  ... €3,371.36
+  - Large hand-woven wool area rug (Household contents): Material €268.19, Labor €49.74, Disposal €32.07  ... €350.00
+  - Solid oak rectangular dining table (Household contents): Material €1,279.06, Labor €474.09, Disposal €222.57  ... €1,975.72
+  - King-size cotton sateen duvet set (Household contents): Material €386.31, Labor €67.61, Disposal €28.78  ... €482.70
+  - Five-shelf wooden bookcase (Household contents): Material €899.44, Labor €350.11, Disposal €61.16  ... €1,310.71
+  - Ceramic dinner service set (Household contents): Material €431.52, Labor €110.30, Disposal €29.01  ... €570.83
+  - Set of three knitted wool throw blankets (Household contents): Replacement item value  ... €350.00
+
+Subtotal: €8,411.32
+VAT 20%: €1,682.26
+Total: €10,093.58

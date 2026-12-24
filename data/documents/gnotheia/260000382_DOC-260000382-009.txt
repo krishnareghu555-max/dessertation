@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0829-05
+Date of Issuance: 2026-08-29
+SUBJECT: Meteorological Conditions and Severe Weather Event Analysis
+LOCATION: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+EVENT PERIOD: 2026-08-29, 21:00–22:00 Local Time
+The National Hydrometeorological Institute confirms the occurrence of a severe convective weather system affecting the region of SYN-City-05 on the evening of August 29, 2026. Atmospheric monitoring indicates highly unstable thermodynamic conditions characterized by elevated convective available potential energy (CAPE) values exceeding 2,500 J/kg and a low-level jet stream contributing to significant vertical wind shear. These parameters established a high-risk environment for the development of intense multicell thunderstorms with embedded severe microburst and lightning activity.
+Data collected from the nearest official monitoring station, designated STN-SYN05-NORTH, recorded the following peak meteorological parameters during the event window (21:15–21:45):
+- Wind Speed: Sustained speeds of 45 km/h with maximum gusts reaching 72 km/h from the southwest sector.
+- Precipitation Intensity: Heavy convective rainfall with a peak rate of 18 mm per hour between 21:20 and 21:35.
+- Atmospheric Pressure: Rapid barometric pressure drop of 4.2 hPa within a 15-minute interval preceding the peak intensity.
+- Lightning Activity: The national lightning detection network registered a high density of cloud-to-ground (CG) discharges within a 5-kilometer radius of the reported location. A total of 47 CG strikes were logged in the immediate vicinity during the 30-minute peak period, with return stroke currents estimated between 15 kA and 35 kA.
+The lightning detection array, operating at a sensitivity threshold of 5 kA, confirmed multiple high-intensity return strokes directed toward elevated terrain features and structural protrusions within the grid cell corresponding to the reported coordinates. The spatial distribution of strikes indicates a concentrated cluster of discharge activity consistent with a mature severe thunderstorm cell.
+Based on the recorded parameters, the event is officially classified under the National Severe Weather Scale as a Category 2 Severe Thunderstorm with High Lightning Hazard Potential. The combination of high-current cloud-to-ground discharges, rapid pressure fluctuations, and localized wind gusts exceeding 70 km/h constitutes a confirmed severe meteorological event. The atmospheric conditions present during this timeframe were fully capable of generating direct lightning impacts and associated secondary weather hazards affecting exposed structures and infrastructure. This report serves as the official technical verification of the prevailing meteorological conditions at the time of the incident.
+AUTHORIZED BY:
+Dr. M. Kováčik
+Senior Meteorologist, Regional Operations Division
+National Hydrometeorological Institute
+Official Seal: NHMI-SYN-CERT-2026

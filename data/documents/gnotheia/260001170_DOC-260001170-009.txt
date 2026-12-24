@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001170
+Assessor: SYN-Inspector-92896
+Address: 988 SYN-Street-92896, SYN-City-06, KRP-68 01, SYN-Country
+Property Address: 73 SYN-Street-73, SYN-City-03, KRP-07 01, SYN-Country
+Phone: SYN-Phone+884 95 092895
+Calculation Date: 2026-07-22
+
+Damage assessment:
+  * Engineered Oak Flooring Panels (Flat): Repair: materials €508.85, labor €705.95, disposal €195.20  --> €1,410.00
+  * Solid Core Timber Entry Door Assembly (Flat): Replacement item value  --> €750.00
+  * Plasterboard Wall Cladding System (Flat): Repair: materials €1,539.70, labor €2,843.63, disposal €1,116.67  --> €5,500.00
+  * Timber Subfloor Joist Framework (Flat): Repair: materials €1,704.78, labor €2,710.66, disposal €434.56  --> €4,850.00
+  * External Render Coating Layer (Flat): Repair: materials €1,145.68, labor €1,932.15, disposal €562.17  --> €3,640.00
+
+Assessed total: €16,150.00
+VAT 20%: €3,230.00
+Total assessed: €19,380.00

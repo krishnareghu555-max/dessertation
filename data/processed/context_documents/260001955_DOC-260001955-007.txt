@@ -1,0 +1,18 @@
+Invoice No. F260001955
+Supplier: SYN-Contractor-24984
+Address: 9 SYN-Street-24984, SYN-City-04, KRP-84 01, SYN-Country
+Phone: SYN-Phone+884 83 024983
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Hand-tufted wool area rug (Household contents): Replacement item value  ... €350.00
+  - Solid oak dining chair set (Household contents): Replacement item value  ... €747.19
+  - Brass candlestick holder pair (Household contents): Replacement item value  ... €286.66
+  - Cotton quilted bedspread (Household contents): Replacement item value  ... €570.77
+  - Leather-upholstered reading chair (Household contents): Replacement item value  ... €727.46
+  - Ceramic decorative vase set (Household contents): Replacement item value  ... €10,699.22
+
+Subtotal: €13,381.30
+VAT 20%: €2,676.26
+Total: €16,057.56

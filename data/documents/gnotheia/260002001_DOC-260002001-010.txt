@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002001
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-08-20
+
+Damage assessment:
+  * Glazed ceramic floor tiling (House): Repair: materials €3,564.16, labor €5,731.53, disposal €1,264.31  --> €10,560.00
+  * Moisture-resistant gypsum board wall paneling (House): Replacement item value  --> €8,500.00
+  * Rigid PVC soil drainage pipeline (House): Replacement item value  --> €7,520.00
+  * Solid timber interior access door (House): Repair: materials €362.92, labor €756.54, disposal €280.54  --> €1,400.00
+  * Vitreous enamel sanitary basin fixture (House): Repair: materials €223.26, labor €405.86, disposal €120.88  --> €750.00
+
+Assessed total: €28,730.00
+VAT 20%: €5,746.00
+Total assessed: €34,476.00

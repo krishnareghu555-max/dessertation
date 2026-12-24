@@ -1,0 +1,38 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0722-SYN09-MET
+Date of Issue: 2026-07-22
+Issuing Authority: Department of Convective Storm Analysis, NHMI
+SUBJECT: Technical Assessment of Severe Convective Storm and Localized Hydrological Response at 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This document provides a comprehensive technical analysis of the atmospheric and hydrological conditions recorded on 2026-07-22 in the vicinity of the specified location. Data was compiled from automated surface monitoring stations, Doppler radar reflectivity profiles, and localized hydrological gauge networks operated by the National Hydrometeorological Institute. The purpose of this report is to establish the meteorological parameters, physical runoff mechanisms, and severity classification associated with the event. All data presented herein is restricted to objective environmental measurements.
+2. STATION AND LOCATION DATA
+Primary Monitoring Station: NHMI-SYN-09-RAD
+Station Grid Reference: Sector 4-Alpha, SYN-National Weather Network
+Coordinates: 48.1234° N, 17.5678° E (Synthetic Reference Grid)
+Elevation: 215 meters above mean sea level
+Reporting Zone: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Event Observation Window: 14:15 to 18:45 Local Standard Time
+3. METEOROLOGICAL OBSERVATIONS
+Atmospheric profiling indicates the rapid development of a severe, highly localized convective system characteristic of midsummer thermal instability. The event was preceded by a sharp barometric decline, with station pressure dropping from 1012 hPa to 996 hPa within a 90-minute interval. This rapid pressure gradient is indicative of intense low-pressure cell formation and strong inflow dynamics.
+Precipitation metrics recorded extreme intensities. The peak hourly rainfall accumulation reached 49.2 millimeters between 15:30 and 16:30. Cumulative precipitation over the four-hour event window totaled 118.5 millimeters. Doppler radar reflectivity data confirmed a concentrated core of high-intensity precipitation directly over the reporting coordinates, with localized variations suggesting embedded microburst activity and rear-flank downdraft structures.
+Wind parameters exhibited significant gustiness and directional shear. Sustained surface wind speeds averaged 17.8 m/s, with maximum instantaneous gusts recorded at 33.4 m/s. Wind direction shifted rapidly from south-southwest to north-northwest, consistent with the passage of a mature supercell structure. Ambient temperature decreased sharply from 29.8°C to 21.5°C during the peak precipitation phase, accompanied by a relative humidity spike to 99%, indicating near-saturation of the lower atmospheric boundary layer.
+Convective Available Potential Energy (CAPE) values peaked at 2450 J/kg prior to storm initiation, confirming a highly unstable atmospheric profile conducive to violent updrafts and rapid precipitation generation.
+4. HYDROLOGICAL RESPONSE AND SURFACE CONDITIONS
+The hydrological impact assessment focuses on surface runoff generation, soil saturation levels, and localized water accumulation. Prior to the event, antecedent soil moisture indices indicated moderate dryness. However, the intensity and duration of the precipitation event rapidly exceeded the infiltration capacity of the local soil profile.
+Automated soil moisture sensors at depth intervals of 10 cm and 30 cm recorded saturation levels exceeding 97% of field capacity within 50 minutes of peak rainfall onset. This rapid saturation eliminated subsurface drainage pathways, forcing the majority of the precipitation volume into immediate surface runoff. Localized hydrological modeling indicates that surface flow velocities in the immediate vicinity of the property boundaries exceeded 1.4 m/s.
+The combination of high-volume surface runoff and fully saturated ground conditions generated significant lateral hydrostatic pressure against vertical retaining structures and foundation perimeters. The physical mechanism observed aligns with rapid saturation-induced soil displacement and surface water accumulation, resulting in elevated local water tables and direct hydraulic loading on lower-level structural zones. The event produced a localized hydrological response consistent with intense convective rainfall overwhelming natural and constructed drainage capacities.
+5. EVENT CLASSIFICATION AND SEVERITY
+Based on the National Meteorological Severity Index (NMSI), this event is classified as Level 4 (Extreme Localized Convective Event). The classification criteria met include:
+- Hourly precipitation accumulation exceeding 40 mm
+- Peak wind gusts exceeding 30 m/s
+- Rapid barometric pressure drop exceeding 12 hPa within 2 hours
+- Soil saturation index exceeding 95%, leading to immediate high-velocity surface runoff
+- CAPE values exceeding 2000 J/kg indicating severe convective potential
+6. CONCLUSION
+The meteorological and hydrological data confirm that on 2026-07-22, the location at 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country experienced a severe, short-duration convective storm. The atmospheric conditions produced extreme rainfall intensities, strong gusty winds, and rapid ground saturation. These parameters generated high-velocity surface runoff and substantial hydrostatic pressure against property perimeters, creating the physical environmental conditions for the observed structural and hydrological impacts.
+This report contains solely technical meteorological and hydrological data as measured and analyzed by the National Hydrometeorological Institute.
+Authorized Signature:
+Dr. A. V. Koval
+Senior Meteorologist, Convective Storm Division
+National Hydrometeorological Institute (NHMI)

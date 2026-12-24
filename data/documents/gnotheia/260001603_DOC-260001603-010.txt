@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001603
+Assessor: SYN-Inspector-16553
+Address: 569 SYN-Street-16553, SYN-City-03, KRP-67 01, SYN-Country
+Property Address: 6 SYN-Street-6, SYN-City-06, KRP-38 01, SYN-Country
+Phone: SYN-Phone+884 52 016552
+Calculation Date: 2026-08-25
+
+Damage assessment:
+  * Southern crawl space floor joists (spruce timber) (House): Repair: materials €2,851.65, labor €7,384.30, disposal €1,264.05  --> €11,500.00
+  * Central subfloor plywood panels (18mm grade) (House): Repair: materials €328.09, labor €861.69, disposal €220.22  --> €1,410.00
+  * Eastern foundation wall interior facing (House): Repair: materials €3,004.45, labor €5,173.39, disposal €1,322.16  --> €9,500.00
+  * Northern floor joists (secondary support beams) (House): Repair: materials €1,155.33, labor €1,440.73, disposal €826.56  --> €3,422.62
+  * Western floor decking boards (tongue-and-groove) (House): Repair: materials €3,558.07, labor €5,887.29, disposal €2,054.64  --> €11,500.00
+
+Assessed total: €37,332.62
+VAT 20%: €7,466.52
+Total assessed: €44,799.14

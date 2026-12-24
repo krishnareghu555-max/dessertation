@@ -1,0 +1,13 @@
+Invoice No. F260001904
+Supplier: SYN-Contractor-19638
+Address: 657 SYN-Street-19638, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 019637
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - stored seasonal items; Food stores (Household contents): Material €1,185.80, Labor €467.71, Disposal €277.14  ... €1,930.65
+
+Subtotal: €1,930.65
+VAT 20%: €386.13
+Total: €2,316.78

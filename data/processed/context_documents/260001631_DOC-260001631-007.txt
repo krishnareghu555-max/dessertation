@@ -1,0 +1,15 @@
+Invoice No. F260001631
+Supplier: SYN-Contractor-55187
+Address: 242 SYN-Street-55187, SYN-City-07, KRP-05 01, SYN-Country
+Phone: SYN-Phone+884 86 055186
+Issue Date: 2026-09-04
+Due Date: 2026-09-18
+
+Items:
+  - Household contents in Master Bedroom (Household contents): Material €1,524.64, Labor €311.78, Disposal €121.50  ... €1,957.92
+  - Household contents in Hallway Area (Household contents): Material €290.92, Labor €66.12, Disposal €19.95  ... €376.99
+  - Household contents in Dining Space (Household contents): Material €1,168.42, Labor €475.62, Disposal €194.78  ... €1,838.82
+
+Subtotal: €4,173.73
+VAT 20%: €834.75
+Total: €5,008.48

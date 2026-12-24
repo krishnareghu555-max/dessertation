@@ -1,0 +1,27 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+REFERENCE: NHMI-2026-0712-SYN-08
+REPORT DATE: 2026-07-12
+SUBJECT: SEVERE CONVECTIVE WEATHER EVENT ASSESSMENT
+LOCATION: 98 SYN-Street-98, SYN-City-08, KRP-82 01, SYN-Country
+EXECUTIVE SUMMARY
+The National Hydrometeorological Institute (NHMI) hereby certifies the atmospheric conditions prevailing at the specified coordinates during the afternoon of 2026-07-12. This technical assessment utilizes data from the regional observation network to verify the presence of severe meteorological phenomena capable of causing structural impact and arboreal dislodgement.
+METEOROLOGICAL OBSERVATIONS
+Data was retrieved from the nearest automated weather station [ID: STN-SYN-08-KRP], situated within a 1.5km radius of the subject address. The station recorded the following parameters during the active phase of the convective system (13:00–16:00 Local Standard Time):
+1. WIND DYNAMICS:
+A localized low-pressure trough interacted with a warm front, generating a severe thunderstorm cell.
+- Mean Wind Speed: 64 km/h (South-South-West direction).
+- Peak Gust Velocity: 96 km/h recorded at 14:22.
+- Beaufort Classification: Force 9 (Strong Gale) transitioning briefly to Force 10 (Storm).
+- Structural Impact Potential: Wind loading at these velocities exceeds the standard safety margin for exposed arboreal branches, creating a high probability of structural failure in mature vegetation.
+2. PRECIPITATION AND INSTABILITY:
+- Hourly Rainfall Rate: 22 mm/hour.
+- Cumulative Precipitation: 55 mm over the 3-hour event window.
+- Convective Available Potential Energy (CAPE): 2,800 J/kg, indicating extreme atmospheric instability conducive to violent downdrafts and turbulence.
+HYDROLOGICAL CONTEXT
+Soil moisture sensors in the KRP-82 sector indicated saturation levels exceeding 85% capacity prior to the event. This antecedent wetness significantly reduced the shear strength of the soil matrix, thereby diminishing the anchorage resistance of large deciduous trees. The combination of saturated soil and gale-force wind gusts creates a critical risk profile for windthrow and branch dislodgement.
+SEVERITY CLASSIFICATION
+The event is officially classified as a "Severe Convective Storm" (Category C) under the National Weather Hazard Protocol. The recorded peak gusts of 96 km/h constitute a verified meteorological hazard event.
+CONCLUSION
+The National Hydrometeorological Institute confirms that the weather conditions on 2026-07-12 at the specified location were characterized by extreme convective instability and gale-force winds. The instrumental data confirms the presence of sufficient kinetic energy to dislodge heavy organic material from mature vegetation. This report serves as the authoritative technical record of the meteorological parameters for the stated date and location.
+END OF REPORT

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000507
+Assessor: SYN-Inspector-85723
+Address: 808 SYN-Street-85723, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 10 SYN-Street-10, SYN-City-10, KRP-66 01, SYN-Country
+Phone: SYN-Phone+884 22 085722
+Calculation Date: 2026-09-08
+
+Damage assessment:
+  * Heavy cotton velvet drapes (Household contents): Repair: materials €291.29, labor €60.01, disposal €69.41  --> €420.71
+  * Solid oak dining table (Household contents): Repair: materials €672.72, labor €183.66, disposal €108.17  --> €964.55
+  * Hand-woven wool area rug (Household contents): Replacement item value  --> €388.50
+  * Antique wooden hope chest (Household contents): Repair: materials €3,153.50, labor €965.58, disposal €277.36  --> €4,396.44
+  * Ceramic floor vase (Household contents): Replacement item value  --> €10,337.17
+
+Assessed total: €16,507.37
+VAT 20%: €3,301.47
+Total assessed: €19,808.84

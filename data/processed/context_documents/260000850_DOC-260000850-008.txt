@@ -1,0 +1,20 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report ID: NHMI-MET-2026-0729-SYN03
+Date of Issue: 2026-07-29
+SUBJECT: Localized Severe Thunderstorm and Direct Cloud-to-Ground Discharge Event
+REPORTED COORDINATES: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+SYNOPSIS:
+On 29 July 2026, during the afternoon hours, the region encompassing SYN-City-03 experienced a period of elevated convective activity driven by significant atmospheric instability. Synoptic analysis indicates a strong mid-level ridge interacting with a localized low-pressure trough, creating favorable thermodynamic conditions for severe thunderstorm development. Surface observations recorded high convective available potential energy (CAPE) values exceeding 2,500 J/kg, indicative of intense vertical motion and rapid cloud development typical of late summer instability patterns.
+LOCALIZED MEASUREMENT DATA:
+Automated monitoring station NHMI-SYN-03-77, located within a 500-meter radius of the reported coordinates, recorded the following parameters during the peak of the event between 13:45 and 14:30 local time:
+- Maximum Wind Gust: 88 km/h (Direction: 240°)
+- Precipitation Intensity: 42 mm/hour (Cumulative: 38 mm)
+- Lightning Activity: High-frequency cloud-to-ground (CG) discharge pattern detected.
+- Atmospheric Pressure: Rapid drop of 4.2 hPa within 15 minutes, consistent with microburst activity.
+LIGHTNING DISCHARGE ANALYSIS:
+The NHMI lightning detection network (LDN) confirmed a direct cloud-to-ground (CG) strike at the precise geolocation corresponding to the reported address. The strike was characterized as a high-current, single-stroke discharge with a peak current amplitude of 45 kA. The event was classified as a primary direct strike, distinct from secondary induced surges, distant cloud-to-cloud discharges, or dry thunderstorm phenomena. No evidence of indirect lightning effects, power grid failures, or hydrological inundation was detected in the immediate vicinity. The meteorological data confirms the presence of a direct atmospheric electrical discharge impacting the immediate residential environment associated with the reported household contents.
+SEVERITY CLASSIFICATION:
+Based on the recorded parameters, this event is classified under NHMI Standard Category IV: Severe Localized Thunderstorm with Direct Lightning Impact. The combination of high CAPE, intense precipitation, and confirmed direct CG discharge aligns with the observed environmental conditions.
+CONCLUSION:
+The National Hydrometeorological Institute confirms that on 29 July 2026, a severe thunderstorm characterized by direct cloud-to-ground lightning discharges occurred at the reported location. The meteorological data verifies a direct lightning strike event, ruling out indirect atmospheric electrical phenomena, groundwater inundation, or non-meteorological electrical faults as the primary cause of the localized impact.

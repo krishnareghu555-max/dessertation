@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002773
+Assessor: SYN-Inspector-65702
+Address: 767 SYN-Street-65702, SYN-City-02, KRP-10 01, SYN-Country
+Property Address: 76 SYN-Street-76, SYN-City-06, KRP-28 01, SYN-Country
+Phone: SYN-Phone+884 01 065701
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * Oak floorboards (House): Repair: materials €2,314.07, labor €4,583.09, disposal €602.84  --> €7,500.00
+  * Plaster wall finish (House): Repair: materials €2,366.54, labor €5,468.31, disposal €865.15  --> €8,700.00
+  * Softwood subfloor joists (House): Replacement item value  --> €7,280.00
+  * Pine skirting board (House): Replacement item value  --> €250.00
+  * Ceramic wall tiling (House): Repair: materials €1,101.74, labor €2,160.31, disposal €936.39  --> €4,198.44
+
+Assessed total: €27,928.44
+VAT 20%: €5,585.69
+Total assessed: €33,514.13

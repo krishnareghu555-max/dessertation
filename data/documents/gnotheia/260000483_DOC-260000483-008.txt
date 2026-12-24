@@ -1,0 +1,25 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-5 SYN-Family-83
+- Policy ID: PZ-PBI-000000084
+- Claim ID: 260000483
+- Date of loss: 2026-07-13
+- Date reported: 2026-07-14
+- Risk: Earthquake
+- Cause of loss: Cracks in walls from earthquake shaking
+- Loss summary: Damage to House
+- Damage description: Cracks in walls from earthquake shaking
+- Contact address: 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country
+- Contact phone: SYN-Phone+884 86 000086
+- Contact IBAN: VLT00 0000 0000 0000 0000 87
+Damaged items
+- Load-bearing masonry wall (House / Earthquake): REPAIR  Estimated cost: €7500
+- Reinforced concrete foundation slab (House / Earthquake): REPAIR  Estimated cost: €7500
+- Structural steel I-beam (House / Earthquake): REPLACEMENT  Estimated cost: €5000
+- Timber roof rafter assembly (House / Earthquake): REPLACEMENT  Estimated cost: €11500
+- Plaster interior partition wall (House / Earthquake): REPAIR  Estimated cost: €8000
+Incident details
+- Property occupied: True
+- Mitigation: Made the area safe and secured the property; Arranged professional assessment of the damage
+Claimant narrative
+I, SYN-Given-5 SYN-Family-83, submit claim 260000483 under policy PZ-PBI-000000084 for damage to my house at 86 SYN-Street-86, SYN-City-06, KRP-98 01, SYN-Country. On the afternoon of Monday, July 13, 2026, a strong earthquake struck under a clear summer sky, causing severe cracks in walls from earthquake shaking throughout the building. The load-bearing masonry wall in my living room is heavily fractured, the basement foundation slab has deep fissures, the hallway steel I-beam is compromised, attic timber rafters snapped, and the kitchen plaster partition is cracked. I immediately secured the property and arranged a professional assessment. I declare that I own this residential building, confirm there has been no material increase in risk or change of use, took immediate mitigating action, and allow full inspection of the damaged areas.

@@ -1,0 +1,13 @@
+Invoice No. F260002952
+Supplier: SYN-Contractor-50744
+Address: 794 SYN-Street-50744, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 050743
+Issue Date: 2026-10-05
+Due Date: 2026-10-19
+
+Items:
+  - damaged Household contents (Household contents): Material €1,474.88, Labor €388.22, Disposal €101.17  ... €1,964.27
+
+Subtotal: €1,964.27
+VAT 20%: €392.85
+Total: €2,357.12

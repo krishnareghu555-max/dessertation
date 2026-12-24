@@ -1,0 +1,36 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-10 SYN-Family-36
+- Policy ID: PZ-PHI-000000037
+- Claim ID: 260000736
+- Date of loss: 2026-08-31
+- Date reported: 2026-08-31
+- Risk: Overvoltage
+- Cause of loss: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Loss summary: Damage to Household contents, Electronic devices
+- Damage description: Nearby lightning strike caused overvoltage that destroyed circuit breakers and RCD, which the policyholder self-repaired
+- Contact address: 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country
+- Contact phone: SYN-Phone+884 39 000039
+- Contact IBAN: VLT00 0000 0000 0000 0000 40
+Damaged items
+- Household contents (Household contents / Overvoltage): REPAIR  Estimated cost:
+- LG OLED55C2PUA 55-inch 4K OLED Smart TV (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €1600
+- Sony PlayStation 5 Slim Disc Edition (Electronic devices / Overvoltage): REPAIR  Estimated cost: €600
+- Apple MacBook Pro 14-inch (M3 Max) (Electronic devices / Overvoltage): REPAIR  Estimated cost: €2500
+- Google Nest Wi-Fi Pro System (Router + Points) (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €450
+- Samsung Galaxy S24 Ultra Smartphone (Electronic devices / Overvoltage): REPLACEMENT  Estimated cost: €400
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power; Arranged professional assessment of the damage
+Claimant narrative
+Incident Narrative
+I, SYN-Given-10 SYN-Family-36, am submitting this claim regarding policy number PZ-PHI-000000037 for a loss event that occurred on August 31, 2026. On that Monday afternoon, around 16:00 hours, while my family was present at our residence located at 39 SYN-Street-39, SYN-City-09, KRP-69 01, SYN-Country, a severe summer thunderstorm struck the region. A nearby lightning strike caused a sudden and intense overvoltage that traveled through the local utility grid and entered our home’s electrical system. This power surge resulted in immediate and extensive damage to my electronic devices and household contents across multiple rooms.
+The impact was most severe in the living room. My LG OLED 55-inch Smart TV suffered a complete short circuit; the main display panel is entirely black, and there are visible scorch marks surrounding the HDMI input ports. Situated directly adjacent to the television on the media stand, my Sony PlayStation 5 Slim Disc Edition was also destroyed. The console failed to boot upon inspection, and the AC power inlet shows distinct burn marks consistent with a high-voltage surge frying the internal motherboard components.
+The overvoltage affected devices in other areas as well. In my home office, my Apple MacBook Pro 14-inch was connected to power on the desk. It suffered heavy damage, exhibiting signs of severe thermal stress with a swollen battery and a burnt USB-C charging port. In the hallway distribution area, my Google Nest Wi-Fi Pro System was destroyed; the router and access points are dead, with warped and discolored plastic casings near the Ethernet jacks indicating heat generation from the surge current. Finally, in the master bedroom, my Samsung Galaxy S24 Ultra Smartphone, which was charging on the nightstand, sustained moderate surge damage. The screen displays a static vertical line, and the device no longer holds a charge due to a destroyed power management IC.
+I immediately took mitigating action by disconnecting all affected equipment from the power source to prevent further damage. I arranged for a professional assessment, and a certified electrician confirmed that the surge originated externally via the utility meter, ruling out any internal wiring faults or gradual deterioration. I have preserved the damaged items and provided photo documentation for your review.
+Declarations
+- The damaged household contents are OWNED by the policyholder / permanent household members.
+- The insured location is used primarily for PRIVATE RESIDENTIAL purposes.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage.
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

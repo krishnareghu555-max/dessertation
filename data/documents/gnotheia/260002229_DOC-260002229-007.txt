@@ -1,0 +1,16 @@
+Invoice No. F260002229
+Supplier: SYN-Contractor-54841
+Address: 895 SYN-Street-54841, SYN-City-01, KRP-83 01, SYN-Country
+Phone: SYN-Phone+884 40 054840
+Issue Date: 2026-10-02
+Due Date: 2026-10-16
+
+Items:
+  - General upholstered furnishings and soft textiles (Household contents): Material €1,187.83, Labor €321.50, Disposal €354.50  ... €1,863.83
+  - Stored linen and clothing collections (Household contents): Material €1,241.10, Labor €450.40, Disposal €262.25  ... €1,953.75
+  - Personal paper records and stored documents (Household contents): Replacement item value  ... €1,970.62
+  - Wooden furniture frames and cabinetry (Household contents): Material €1,370.76, Labor €248.09, Disposal €312.67  ... €1,931.52
+
+Subtotal: €7,719.72
+VAT 20%: €1,543.94
+Total: €9,263.66

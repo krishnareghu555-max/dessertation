@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001282
+Assessor: SYN-Inspector-27403
+Address: 430 SYN-Street-27403, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 85 SYN-Street-85, SYN-City-05, KRP-91 01, SYN-Country
+Phone: SYN-Phone+884 02 027402
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Rear load-bearing brick wall section (Flat): Repair: materials €2,240.98, labor €2,845.41, disposal €413.61  --> €5,500.00
+  * Reinforced concrete window frame and sill (Flat): Replacement item value  --> €1,100.00
+  * Interior gypsum plaster finish on rear partition wall (Flat): Repair: materials €1,754.47, labor €2,519.13, disposal €1,226.40  --> €5,500.00
+  * Ceramic tile flooring section (Flat): Repair: materials €1,225.27, labor €2,605.07, disposal €969.66  --> €4,800.00
+  * Solid wood door frame assembly (Flat): Repair: materials €166.42, labor €362.71, disposal €166.87  --> €696.00
+
+Assessed total: €17,596.00
+VAT 20%: €3,519.20
+Total assessed: €21,115.20

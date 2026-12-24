@@ -1,0 +1,15 @@
+Damage Calculation No. KS260001876
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-08-11
+
+Damage assessment:
+  * Soft furnishings and textiles (Household contents): Replacement item value  --> €2,047.25
+  * Decorative home accessories (Household contents): Repair: materials €1,185.70, labor €410.22, disposal €276.31  --> €1,872.23
+  * Kitchenware and crockery (Household contents): Replacement item value  --> €2,031.21
+
+Assessed total: €5,950.69
+VAT 20%: €1,190.14
+Total assessed: €7,140.83

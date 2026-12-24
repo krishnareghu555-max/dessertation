@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001678
+Assessor: SYN-Inspector-43969
+Address: 13 SYN-Street-43969, SYN-City-09, KRP-79 01, SYN-Country
+Property Address: 81 SYN-Street-81, SYN-City-01, KRP-63 01, SYN-Country
+Phone: SYN-Phone+884 68 043968
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * ASUS RT-AX88U Pro Wi-Fi 6 Router (Electronic devices): Replacement item value  --> €524.86
+  * Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Replacement item value  --> €1,874.69
+  * Samsung QN90B 65-inch Neo QLED Television (Electronic devices): Repair: materials €2,539.26, labor €152.34, disposal €278.40  --> €2,970.00
+  * Miele Complete C3 Cat&Dog Vacuum (Electronic devices): Replacement item value  --> €708.30
+  * iQ700 HM874G00C Microwave Oven (Household contents): Repair: materials €1,418.09, labor €300.62, disposal €114.27  --> €1,832.98
+
+Assessed total: €7,910.83
+VAT 20%: €1,582.17
+Total assessed: €9,493.00

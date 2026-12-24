@@ -1,0 +1,16 @@
+Damage Calculation No. KS260000109
+Assessor: SYN-Inspector-3132
+Address: 135 SYN-Street-3132, SYN-City-02, KRP-20 01, SYN-Country
+Property Address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+Phone: SYN-Phone+884 31 003131
+Calculation Date: 2026-07-29
+
+Damage assessment:
+  * Primary underground cast iron sewage discharge line (basement level) (House): Replacement item value  --> €7,500.00
+  * Reinforced concrete ground floor slab (south-east quadrant) (House): Repair: materials €3,186.45, labor €5,160.80, disposal €3,052.75  --> €11,400.00
+  * Fixed ceramic subway wall tiling (main kitchen) (House): Repair: materials €2,164.80, labor €6,508.55, disposal €1,226.65  --> €9,900.00
+  * Built-in waterproof resilient flooring (master bathroom) (House): Repair: materials €1,942.45, labor €4,221.90, disposal €635.65  --> €6,800.00
+
+Assessed total: €35,600.00
+VAT 20%: €7,120.00
+Total assessed: €42,720.00

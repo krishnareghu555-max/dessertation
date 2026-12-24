@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001962
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-08-27
+
+Damage assessment:
+  * Cast Iron Skillet (Household contents): Replacement item value  --> €1,743.97
+  * Stainless Steel Mixing Bowl Set (Household contents): Repair: materials €68.56, labor €15.50, disposal €5.94  --> €90.00
+  * Ceramic Spice Rack (Household contents): Replacement item value  --> €212.50
+  * Hardwood Cutting Board Stack (Household contents): Repair: materials €73.67, labor €14.23, disposal €17.70  --> €105.60
+  * Glass Food Preservation Jars (Household contents): Repair: materials €71.73, labor €10.49, disposal €7.78  --> €90.00
+
+Assessed total: €2,242.07
+VAT 20%: €448.41
+Total assessed: €2,690.48

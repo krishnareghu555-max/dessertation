@@ -1,0 +1,16 @@
+Invoice No. F260000698
+Supplier: SYN-Contractor-27240
+Address: 267 SYN-Street-27240, SYN-City-10, KRP-76 01, SYN-Country
+Phone: SYN-Phone+884 39 027239
+Issue Date: 2026-09-15
+Due Date: 2026-09-29
+
+Items:
+  - Walnut hardwood floorboards (Household contents): Material €1,277.45, Labor €431.84, Disposal €195.03  ... €1,904.32
+  - Wool area rug (Household contents): Material €206.50, Labor €93.56, Disposal €49.94  ... €350.00
+  - Fabric-upholstered recliner chair (Household contents): Material €222.56, Labor €37.42, Disposal €68.27  ... €328.25
+  - Solid oak dining table (Household contents): Material €273.40, Labor €53.13, Disposal €17.09  ... €343.62
+
+Subtotal: €2,926.19
+VAT 20%: €585.24
+Total: €3,511.43

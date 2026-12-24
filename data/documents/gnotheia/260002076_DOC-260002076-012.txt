@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002076
+Assessor: SYN-Inspector-54413
+Address: 467 SYN-Street-54413, SYN-City-03, KRP-87 01, SYN-Country
+Property Address: 79 SYN-Street-79, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 12 054412
+Calculation Date: 2026-07-24
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €723.17, labor €81.65, disposal €207.89  --> €1,012.71
+  * Samsung QN55Q80B 55-inch QLED Smart TV (Electronic devices): Replacement item value  --> €1,649.31
+  * Apple MacBook Pro 14-inch M3 (Electronic devices): Repair: materials €1,648.09, labor €106.79, disposal €326.65  --> €2,081.53
+  * Sony PlayStation 5 Digital Edition (Electronic devices): Replacement item value  --> €758.18
+  * Yamaha RX-V6A 7.2ch AV Receiver (Electronic devices): Replacement item value  --> €1,874.69
+  * LG OLED65C3 65-inch OLED TV (Electronic devices): Repair: materials €2,188.23, labor €670.50, disposal €16.68  --> €2,875.41
+
+Assessed total: €10,251.83
+VAT 20%: €2,050.37
+Total assessed: €12,302.20

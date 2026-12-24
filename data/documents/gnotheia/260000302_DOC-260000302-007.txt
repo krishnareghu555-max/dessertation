@@ -1,0 +1,17 @@
+Invoice No. F260000302
+Supplier: SYN-Contractor-66679
+Address: 745 SYN-Street-66679, SYN-City-09, KRP-49 01, SYN-Country
+Phone: SYN-Phone+884 78 066678
+Issue Date: 2026-08-26
+Due Date: 2026-09-09
+
+Items:
+  - Solid oak double-door wardrobe (Household contents): Material €1,626.08, Labor €414.10, Disposal €279.18  ... €2,319.36
+  - Woven cotton area rug (Household contents): Replacement item value  ... €350.00
+  - Upholstered velvet armchair (Household contents): Material €1,510.04, Labor €212.12, Disposal €99.41  ... €1,821.57
+  - Plywood children’s toy chest (Household contents): Material €1,473.77, Labor €341.40, Disposal €182.05  ... €1,997.22
+  - Decorative ceramic vase set (Household contents): Replacement item value  ... €7,783.82
+
+Subtotal: €14,271.97
+VAT 20%: €2,854.39
+Total: €17,126.36

@@ -1,0 +1,42 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-LDN-2026-0711-001
+Date of Issue: 2026-07-11
+Reporting Authority: National Lightning Detection Network & Regional Synoptic Division
+Classification: OFFICIAL TECHNICAL ASSESSMENT
+1. LOCATION AND EVENT PARAMETERS
+Subject Coordinates: 41 SYN-Street-41, SYN-City-01, KRP-83 01, SYN-Country
+Event Classification: Severe Convective Storm with Direct Atmospheric Discharge
+Primary Observation Window: 2026-07-11, 14:30 – 18:00 Local Standard Time
+Reporting Station: SYN-MET-001 (Distance: 2.4 km NW of subject coordinates)
+2. SYNOPTIC AND THERMODYNAMIC ANALYSIS
+Atmospheric monitoring data indicates the development of a highly unstable air mass over the KRP-83 sector during the afternoon observation period. Key thermodynamic parameters recorded prior to event onset include:
+- Surface Temperature: 32.4°C
+- Dew Point: 19.8°C
+- Convective Available Potential Energy (CAPE): 3,150 J/kg (indicating extreme buoyancy and instability)
+- Lifting Condensation Level (LCL): 950 meters
+- Vertical Wind Shear (0–6 km): 38 knots
+Radar reflectivity scans confirm a mature supercell structure with a pronounced hook echo and high-velocity cores moving toward the subject coordinates. The thermodynamic profile supported rapid vertical development and intense electrification of cloud layers.
+3. LIGHTNING DETECTION NETWORK (LDN) DATA
+The National Lightning Detection Network registered a high-intensity cloud-to-ground discharge event at 16:42:11 local time. Geolocation algorithms place the strike epicenter within a 15-meter radius of the subject coordinates.
+- Peak Current Magnitude: 145 kiloamperes (kA)
+- Charge Transfer: 42 Coulombs
+- Stroke Type: Direct Leader Attachment (Single-Stroke)
+- Return Stroke Propagation: Confirmed via magnetic field sensors
+Waveform analysis confirms a direct physical discharge from the cloud base to an elevated conductive structure at the subject location. The energy signature is consistent with a direct strike mechanism. No significant induced voltage surges from distant strikes or side-flashing events were recorded as the primary energy source. The data explicitly refutes indirect strike mechanisms, overvoltage from distant discharges, or short-circuit origins.
+4. HYDROLOGICAL MONITORING
+Concurrent hydrological sensors recorded intense convective rainfall.
+- Hourly Precipitation Total: 51.3 mm
+- Maximum Wind Gust: 102 km/h (Direction 245°)
+- Surface Runoff: Localized, consistent with intense rainfall rate.
+Groundwater monitoring wells within the SYN-City-01 sector show stable water tables. No anomalous rise in groundwater levels, subsurface flooding, or inundation was detected during the event window.
+5. OFFICIAL METEOROLOGICAL DETERMINATION
+Based on the integrated analysis of lightning detection data, thermodynamic profiles, and hydrological monitoring, the NHMI confirms the following:
+- A severe thunderstorm impacted the subject coordinates on 2026-07-11.
+- A direct high-current lightning strike occurred at the subject location during the late afternoon.
+- The atmospheric conditions support a direct discharge mechanism impacting elevated structures.
+- No meteorological evidence supports indirect strikes, short circuits, or groundwater-related inundation.
+This report serves as the official technical record of the atmospheric event.
+End of Report.
+National Hydrometeorological Institute (NHMI)
+Technical Division Contact: SYN-Phone+884 100 0000

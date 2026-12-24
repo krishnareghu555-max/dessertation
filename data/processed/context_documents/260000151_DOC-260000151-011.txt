@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000151
+Assessor: SYN-Inspector-51695
+Address: 746 SYN-Street-51695, SYN-City-05, KRP-61 01, SYN-Country
+Property Address: 54 SYN-Street-54, SYN-City-04, KRP-74 01, SYN-Country
+Phone: SYN-Phone+884 94 051694
+Calculation Date: 2026-08-12
+
+Damage assessment:
+  * Tempered glass shower enclosure panel (Flat): Replacement item value  --> €1,400.00
+  * Fixed glass side panel adjacent to shower door (Flat): Repair: materials €403.62, labor €802.27, disposal €144.11  --> €1,350.00
+  * Stainless steel built-in shower tray (Flat): Repair: materials €358.63, labor €606.43, disposal €134.94  --> €1,100.00
+  * Ceramic wall tiling behind shower zone (Flat): Repair: materials €1,597.13, labor €2,662.20, disposal €1,092.67  --> €5,352.00
+  * Interior glazed corridor partition door (Flat): Repair: materials €274.37, labor €469.14, disposal €16.49  --> €760.00
+
+Assessed total: €9,962.00
+VAT 20%: €1,992.40
+Total assessed: €11,954.40

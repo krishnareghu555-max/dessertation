@@ -1,0 +1,18 @@
+Invoice No. F260001961
+Supplier: SYN-Contractor-94344
+Address: 438 SYN-Street-94344, SYN-City-04, KRP-04 01, SYN-Country
+Phone: SYN-Phone+884 43 094343
+Issue Date: 2026-09-07
+Due Date: 2026-09-21
+
+Items:
+  - Porcelain stoneware balcony floor tiling (60x60cm format) (Flat): Replacement item value  ... €8,000.00
+  - Aluminum thermally-broken sliding patio door assembly (Flat): Material €228.71, Labor €507.86, Disposal €63.43  ... €800.00
+  - Tempered safety glass balustrade panel (10mm thickness) (Flat): Replacement item value  ... €1,500.00
+  - Exterior polymer-modified cement render coating (Flat): Material €1,148.15, Labor €2,336.96, Disposal €514.89  ... €4,000.00
+  - Built-in pressure-treated timber utility cabinet carcass (Flat): Material €1,129.71, Labor €2,776.68, Disposal €556.75  ... €4,463.14
+  - Cast iron balcony surface drainage grate (Flat): Material €1,080.12, Labor €2,934.48, Disposal €985.40  ... €5,000.00
+
+Subtotal: €23,763.14
+VAT 20%: €4,752.63
+Total: €28,515.77

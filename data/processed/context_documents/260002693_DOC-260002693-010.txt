@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002693
+Assessor: SYN-Inspector-86298
+Address: 384 SYN-Street-86298, SYN-City-08, KRP-82 01, SYN-Country
+Property Address: 96 SYN-Street-96, SYN-City-06, KRP-68 01, SYN-Country
+Phone: SYN-Phone+884 97 086297
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Double-layer gypsum board partition wall separating corridor from utility closet (Flat): Repair: materials €1,596.71, labor €3,009.86, disposal €793.43  --> €5,400.00
+  * Solid oak hardwood flooring planks in the main living area (Flat): Replacement item value  --> €4,900.00
+  * Mineral wool thermal insulation batts installed within the external cavity wall (Flat): Repair: materials €1,838.19, labor €3,006.95, disposal €654.86  --> €5,500.00
+  * Painted render finish on the load-bearing masonry wall (Flat): Repair: materials €788.99, labor €1,153.97, disposal €247.22  --> €2,190.18
+  * Timber-framed internal door casing surrounding the pantry entrance (Flat): Repair: materials €284.10, labor €367.40, disposal €98.50  --> €750.00
+
+Assessed total: €18,740.18
+VAT 20%: €3,748.04
+Total assessed: €22,488.22

@@ -1,0 +1,16 @@
+Invoice No. F260002874
+Supplier: SYN-Contractor-26820
+Address: 846 SYN-Street-26820, SYN-City-10, KRP-36 01, SYN-Country
+Phone: SYN-Phone+884 19 026819
+Issue Date: 2026-08-05
+Due Date: 2026-08-19
+
+Items:
+  - Hallway Gypsum Board Partition Section (Flat): Replacement item value  ... €5,000.00
+  - Interior Wooden Stud Framing Segment (Flat): Replacement item value  ... €5,000.00
+  - Solid Oak Flooring Strip Run (Flat): Replacement item value  ... €5,000.00
+  - Plaster Skirting Board Length (Flat): Replacement item value  ... €3,518.39
+
+Subtotal: €18,518.39
+VAT 20%: €3,703.68
+Total: €22,222.07

@@ -1,0 +1,17 @@
+Invoice No. F260001321
+Supplier: SYN-Contractor-69524
+Address: 593 SYN-Street-69524, SYN-City-04, KRP-64 01, SYN-Country
+Phone: SYN-Phone+884 23 069523
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - Samsung QN90B Neo QLED 65-inch Smart TV (Electronic devices): Replacement item value  ... €3,346.84
+  - Apple iMac 27-inch Retina 5K Display (Mid-2024) (Electronic devices): Material €1,353.63, Labor €225.96, Disposal €89.63  ... €1,669.22
+  - Sony PlayStation 5 Standard Edition Console (Electronic devices): Replacement item value  ... €651.86
+  - Philips Hue Bridge + Smart Lights (Electronic devices): Material €1,487.70, Labor €325.61, Disposal €89.03  ... €1,902.34
+  - Dell XPS 15 9530 Laptop and heat (Electronic devices): Material €895.79, Labor €184.32, Disposal €105.90  ... €1,186.01
+
+Subtotal: €8,756.27
+VAT 20%: €1,751.25
+Total: €10,507.52

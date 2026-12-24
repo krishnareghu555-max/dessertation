@@ -1,0 +1,19 @@
+Invoice No. F260001536
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Wool area rug (Household contents): Material €225.42, Labor €70.52, Disposal €54.06  ... €350.00
+  - Solid wood sideboard (Household contents): Material €1,139.19, Labor €376.46, Disposal €248.23  ... €1,763.88
+  - Curtain fabric panels (Household contents): Replacement item value  ... €350.00
+  - Stackable plastic storage bins (Household contents): Material €111.27, Labor €31.63, Disposal €7.10  ... €150.00
+  - Hallway runner carpet (Household contents): Material €481.00, Labor €77.85, Disposal €36.44  ... €595.29
+  - Waterleakage expenses (Waterleakage expenses): Service: Material €690.24, Labor €1,196.86, Disposal €112.90  ... €2,000.00
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €284.25, Labor €1,034.86, Disposal €180.89  ... €1,500.00
+
+Subtotal: €6,709.17
+VAT 20%: €1,341.83
+Total: €8,051.00

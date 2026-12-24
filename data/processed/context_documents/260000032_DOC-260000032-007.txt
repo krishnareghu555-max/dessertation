@@ -1,0 +1,16 @@
+Invoice No. F260000032
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Beige waffle-weave cotton bath mat (Household contents): Replacement item value  ... €76.00
+  - Brushed nickel double-bar towel rack (Household contents): Material €79.12, Labor €15.44, Disposal €5.44  ... €100.00
+  - Set of three white terry-cloth hand towels (Household contents): Material €68.97, Labor €23.43, Disposal €7.60  ... €100.00
+  - Natural finish wooden bathroom vanity stool (Household contents): Material €270.47, Labor €112.41, Disposal €65.26  ... €448.14
+
+Subtotal: €724.14
+VAT 20%: €144.83
+Total: €868.97

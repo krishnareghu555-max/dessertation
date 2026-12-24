@@ -1,0 +1,37 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-2026-0816-ATM-011-SYN
+Date of Issuance: 2026-08-16
+Subject: Atmospheric Conditions and Precipitation Runoff Analysis – 11 SYN-Street-11, SYN-City-01, KRP-73 01, SYN-Country
+1. EXECUTIVE SUMMARY
+This technical document presents the official meteorological assessment regarding the severe convective weather event recorded on 2026-08-16 in the immediate vicinity of the specified residential property. The analysis synthesizes data from the primary regional monitoring network to characterize precipitation intensity, wind dynamics, and subsequent hydrological runoff patterns. The findings establish the atmospheric parameters responsible for localized water ingress affecting movable household contents within the residence.
+2. MONITORING STATION AND OBSERVATIONAL PARAMETERS
+Primary Data Source: Monitoring Station SYN-WS-01 (Certified Regional Observatory)
+Geospatial Proximity: 2.4 kilometers from the reporting address
+Observation Window: 12:00 to 18:00 local standard time
+Atmospheric State: Highly unstable boundary layer with elevated convective available potential energy (CAPE)
+3. METEOROLOGICAL DATA RECORDING
+Precipitation Metrics:
+A concentrated multicell thunderstorm complex developed over the region during the late afternoon hours. Between 14:30 and 17:15, the station recorded a cumulative precipitation total of 48.5 millimeters. Peak rainfall intensity was measured at 18.2 millimeters per hour at 15:45, a rate that exceeds the 90th percentile threshold for seasonal convective events in this climatic zone. The precipitation profile was characterized by short-duration, high-magnitude bursts typical of severe summer thunderstorms.
+Wind Dynamics:
+Concurrent with the precipitation peak, sustained wind gusts reached 24 meters per second (86.4 kilometers per hour) from a southwesterly quadrant. Transient spike velocities of 29 meters per second were logged during the core downdraft phase. These wind speeds generated significant wind-driven rain loads against vertical building surfaces, exacerbating surface water accumulation on elevated exterior structures.
+Barometric and Thermal Conditions:
+Atmospheric pressure exhibited a rapid fall of 4.2 hectopascals within a 90-minute interval, confirming strong convective instability. Surface air temperature stabilized at 15°C with a dew point of 13°C, creating near-saturated conditions conducive to heavy condensation and reduced evaporation rates on exterior surfaces.
+Severity Classification: Severe Summer Thunderstorm with Localized Flash Rainfall (Category III Convective Event).
+4. HYDROLOGICAL IMPACT AND RUNOFF MECHANISM
+The recorded precipitation intensity and wind-driven rain dynamics created a cumulative hydraulic load on the exterior building envelope that exceeded standard drainage design parameters. Hydrological modeling for this event type indicates that rainfall rates surpassing 15 millimeters per hour routinely induce temporary hydraulic overload in secondary residential drainage channels, particularly on elevated balcony structures.
+At the reported location, the convergence of high-intensity vertical rainfall and sustained lateral wind pressure forced excess atmospheric water onto the upper balcony drainage system. The system’s transient capacity was exceeded, resulting in surface ponding and subsequent lateral overflow. This overflow tracked along the exterior facade, exploiting minor sealant discontinuities and penetrating the building envelope through the upper wall sections. The water then migrated vertically downward into the interior living spaces.
+This hydrological pathway confirms that the ingress originated strictly from external atmospheric precipitation. The mechanism is consistent with convective storm runoff patterns where elevated drainage infrastructure experiences temporary failure under extreme weather loading, directing surface water into adjacent lower-level zones containing household contents.
+5. CAUSALITY ASSESSMENT
+The National Hydrometeorological Institute establishes a direct meteorological-causal chain for the reported event:
+1. Severe convective precipitation and wind-driven rain (Atmospheric Input)
+2. Hydraulic overload of upper balcony drainage infrastructure (Surface Runoff Mechanism)
+3. Facade infiltration and interior saturation (Water Ingress Pathway)
+4. Impact on movable household contents (Resulting Hydrological Effect)
+Regional hydrological networks recorded no anomalous rise in the groundwater table, no riverine flooding, and no subsurface saturation anomalies during this period. The event is classified as a localized atmospheric precipitation and runoff incident.
+6. CONCLUSION
+The meteorological and hydrological data confirm that on 2026-08-16, the location was subjected to a severe localized thunderstorm with precipitation intensities sufficient to overwhelm standard balcony drainage infrastructure. The resulting water ingress affecting the interior household contents is technically attributable to atmospheric precipitation and convective storm runoff. This report serves as the official meteorological validation of the event parameters.
+Authorized Signature:
+Dr. K. Vltan, Senior Meteorological Analyst
+National Hydrometeorological Institute (NHMI)
+[Official Digital Seal Applied]

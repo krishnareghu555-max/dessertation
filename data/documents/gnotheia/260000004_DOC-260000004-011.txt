@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000004
+Assessor: SYN-Inspector-21700
+Address: 721 SYN-Street-21700, SYN-City-10, KRP-96 01, SYN-Country
+Property Address: 7 SYN-Street-7, SYN-City-07, KRP-45 01, SYN-Country
+Phone: SYN-Phone+884 99 021699
+Calculation Date: 2026-03-10
+
+Damage assessment:
+  * Timber load-bearing wall studs (northern elevation) (House): Repair: materials €2,733.20, labor €5,164.29, disposal €1,402.51  --> €9,300.00
+  * Gypsum plasterboard ceiling panels (adjacent utility room) (House): Replacement item value  --> €1,400.00
+  * Clay roof tiles (north eave section) (House): Replacement item value  --> €17,000.00
+  * Fiberglass-reinforced door frame (side access) (House): Repair: materials €489.11, labor €593.50, disposal €357.39  --> €1,440.00
+  * Galvanized steel fascia board (perimeter trim) (House): Repair: materials €2,106.34, labor €3,812.05, disposal €1,921.61  --> €7,840.00
+
+Assessed total: €36,980.00
+VAT 20%: €7,396.00
+Total assessed: €44,376.00

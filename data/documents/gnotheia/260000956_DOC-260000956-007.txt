@@ -1,0 +1,18 @@
+Invoice No. F260000956
+Supplier: SYN-Contractor-81495
+Address: 576 SYN-Street-81495, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 94 081494
+Issue Date: 2026-08-31
+Due Date: 2026-09-14
+
+Items:
+  - Solid Oak Dining Chair Set (4 pieces) (Household contents): Replacement item value  ... €749.92
+  - Blue Geometric Wool Area Rug (Household contents): Replacement item value  ... €350.00
+  - Hand-Painted Ceramic Vase Trio (Household contents): Replacement item value  ... €13,900.71
+  - King-Size Cotton Percale Bedding Set (Household contents): Replacement item value  ... €759.45
+  - Vintage Mahogany Writing Desk (Household contents): Replacement item value  ... €500.61
+  - Lock cylinder replacement expenses (Lock cylinder replacement expenses): Service: Material €128.26, Labor €108.95, Disposal €62.79  ... €300.00
+
+Subtotal: €16,560.69
+VAT 20%: €3,312.14
+Total: €19,872.83

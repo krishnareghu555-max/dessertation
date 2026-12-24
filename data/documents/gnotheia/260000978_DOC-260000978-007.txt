@@ -1,0 +1,17 @@
+Invoice No. F260000978
+Supplier: SYN-Contractor-78459
+Address: 537 SYN-Street-78459, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 078458
+Issue Date: 2026-09-14
+Due Date: 2026-09-28
+
+Items:
+  - Oak-finish wooden rolling toolbox (Household contents): Replacement item value  ... €350.00
+  - Heavy-duty canvas storage tarpaulin roll (Household contents): Replacement item value  ... €377.73
+  - Cast iron garden seating set (Household contents): Replacement item value  ... €1,831.08
+  - Hand-woven wool area rug (Household contents): Replacement item value  ... €350.00
+  - Ceramic decorative vase collection (Household contents): Replacement item value  ... €6,331.47
+
+Subtotal: €9,240.28
+VAT 20%: €1,848.06
+Total: €11,088.34

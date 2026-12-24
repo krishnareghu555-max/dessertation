@@ -1,0 +1,19 @@
+Invoice No. F260002615
+Supplier: SYN-Contractor-66152
+Address: 218 SYN-Street-66152, SYN-City-02, KRP-60 01, SYN-Country
+Phone: SYN-Phone+884 51 066151
+Issue Date: 2026-07-31
+Due Date: 2026-08-14
+
+Items:
+  - Household contents (Household contents): Material €1,340.73, Labor €475.52, Disposal €144.84  ... €1,961.09
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Apple MacBook Air M3 Laptop (Electronic devices): Material €1,117.99, Labor €341.76, Disposal €71.65  ... €1,531.40
+  - Sony PlayStation 5 Console (Electronic devices): Replacement item value  ... €681.21
+  - Samsung Galaxy Tab S9 Tablet (Electronic devices): Replacement item value  ... €1,090.24
+  - Microsoft Xbox Series X and heat-stained (Electronic devices): Material €519.18, Labor €82.58, Disposal €61.06  ... €662.82
+  - Cleaning and drying property expenses (Cleaning and drying property expenses): Service: Material €362.13, Labor €808.74, Disposal €154.34  ... €1,325.21
+
+Subtotal: €8,955.23
+VAT 20%: €1,791.05
+Total: €10,746.28

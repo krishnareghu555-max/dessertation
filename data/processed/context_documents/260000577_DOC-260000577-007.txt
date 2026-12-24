@@ -1,0 +1,17 @@
+Invoice No. F260000577
+Supplier: SYN-Contractor-4334
+Address: 338 SYN-Street-4334, SYN-City-04, KRP-34 01, SYN-Country
+Phone: SYN-Phone+884 33 004333
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Ceramic tiling and grout in utility room floor (House): Material €4,898.09, Labor €5,892.61, Disposal €1,209.30  ... €12,000.00
+  - Plaster finish on masonry walls (House): Material €3,048.97, Labor €5,171.60, Disposal €1,779.43  ... €10,000.00
+  - Main PVC waste stack pipe (House): Material €116.97, Labor €191.93, Disposal €91.10  ... €400.00
+  - Hardwood flooring in adjacent hallway (House): Material €2,720.11, Labor €4,650.62, Disposal €629.27  ... €8,000.00
+  - Painted drywall partition wall (House): Material €1,754.40, Labor €3,951.22, Disposal €457.22  ... €6,162.84
+
+Subtotal: €36,562.84
+VAT 20%: €7,312.57
+Total: €43,875.41

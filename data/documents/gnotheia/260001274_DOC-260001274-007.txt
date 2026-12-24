@@ -1,0 +1,29 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-22 SYN-Family-74
+- Policy ID: PZ-PBI-000000075
+- Claim ID: 260001274
+- Date of loss: 2026-07-29
+- Date reported: 2026-08-05
+- Risk: Robbery
+- Cause of loss: Robbery where the policyholder was forced to open a home safe
+- Loss summary: Damage to House
+- Damage description: Robbery where the policyholder was forced to open a home safe
+- Contact address: 77 SYN-Street-77, SYN-City-07, KRP-35 01, SYN-Country
+- Contact phone: SYN-Phone+884 77 000077
+- Contact IBAN: VLT00 0000 0000 0000 0000 78
+Damaged items
+- Multipoint balcony door locking mechanism and handles (House / Robbery): REPLACEMENT  Estimated cost: €950
+- Hardwood balcony door frame and threshold jamb (House / Robbery): REPLACEMENT  Estimated cost: €1200
+- Plastered interior partition wall surface behind safe (House / Robbery): REPLACEMENT  Estimated cost: €8500
+- Fixed engineered hardwood flooring beneath safe recess (House / Robbery): REPLACEMENT  Estimated cost: €6000
+- Steel balcony glass balustrade mounting bracket (House / Robbery): REPLACEMENT  Estimated cost: €5500
+Incident details
+- Property occupied: True
+- Forced entry: True
+- Entry point: balcony door
+- Mitigation: Reported the robbery to the police
+Claimant narrative
+Incident: On July 29, 2026, armed robbers forced entry through my balcony door at 77 SYN-Street-77 under policy PZ-PBI-000000075. They threatened me to open the safe.
+Damage: The break-in destroyed the balcony door locks and frame, damaged the wall and floor behind the safe, and distorted the balcony railing bracket.
+Declarations: I, SYN-Given-22 SYN-Family-74, confirm ownership of this residential building, no risk changes occurred, I reported the crime immediately, and I allow inspection.

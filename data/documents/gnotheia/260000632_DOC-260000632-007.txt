@@ -1,0 +1,16 @@
+Invoice No. F260000632
+Supplier: SYN-Contractor-27959
+Address: 986 SYN-Street-27959, SYN-City-09, KRP-09 01, SYN-Country
+Phone: SYN-Phone+884 58 027958
+Issue Date: 2026-08-03
+Due Date: 2026-08-17
+
+Items:
+  - Solid pine utility chest (Household contents): Material €1,372.38, Labor €303.35, Disposal €234.75  ... €1,910.48
+  - Wool-blend winter blanket (Household contents): Replacement item value  ... €350.00
+  - Leather work boots pair (Household contents): Replacement item value  ... €381.60
+  - Cardboard archive folder (Household contents): Replacement item value  ... €1,920.40
+
+Subtotal: €4,562.48
+VAT 20%: €912.50
+Total: €5,474.98

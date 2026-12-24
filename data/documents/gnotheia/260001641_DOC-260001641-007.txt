@@ -1,0 +1,17 @@
+Invoice No. F260001641
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-09-11
+Due Date: 2026-09-25
+
+Items:
+  - Carved Walnut Dining Sideboard (Household contents): Replacement item value  ... €1,669.28
+  - Heavy Wool Tapestry Wall Hanging (Household contents): Replacement item value  ... €12,380.26
+  - Set of Twelve Ceramic Stoneware Dinner Plates (Household contents): Replacement item value  ... €191.11
+  - Pair of Polished Brass Candlesticks (Household contents): Replacement item value  ... €299.80
+  - Embroidered Silk Throw Pillow Set (Household contents): Replacement item value  ... €200.00
+
+Subtotal: €14,740.45
+VAT 20%: €2,948.09
+Total: €17,688.54

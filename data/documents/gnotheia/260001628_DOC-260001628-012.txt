@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001628
+Assessor: SYN-Inspector-60036
+Address: 96 SYN-Street-60036, SYN-City-06, KRP-48 01, SYN-Country
+Property Address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+Phone: SYN-Phone+884 35 060035
+Calculation Date: 2026-08-13
+
+Damage assessment:
+  * Household contents - Living area upholstered seating (Household contents): Repair: materials €1,602.68, labor €318.45, disposal €206.98  --> €2,128.11
+  * Household contents - Bedroom woven floor coverings (Household contents): Replacement item value  --> €2,037.16
+  * Household contents - Master bedroom textile linens (Household contents): Repair: materials €1,164.46, labor €347.20, disposal €243.06  --> €1,754.72
+  * Household contents - Study area wooden storage units (Household contents): Repair: materials €1,350.83, labor €322.33, disposal €429.80  --> €2,102.96
+  * Household contents - Wardrobe clothing and personal effects (Household contents): Repair: materials €291.20, labor €94.24, disposal €35.06  --> €420.50
+
+Assessed total: €8,443.45
+VAT 20%: €1,688.69
+Total assessed: €10,132.14

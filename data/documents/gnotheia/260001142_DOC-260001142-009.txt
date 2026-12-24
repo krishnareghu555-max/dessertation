@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001142
+Assessor: SYN-Inspector-30703
+Address: 733 SYN-Street-30703, SYN-City-03, KRP-17 01, SYN-Country
+Property Address: 45 SYN-Street-45, SYN-City-05, KRP-11 01, SYN-Country
+Phone: SYN-Phone+884 02 030702
+Calculation Date: 2026-07-20
+
+Damage assessment:
+  * Interlocking clay roof tiles on southern slope (House): Repair: materials €5,281.20, labor €9,065.71, disposal €5,153.09  --> €19,500.00
+  * Softwood fascia board running along eaves (House): Replacement item value  --> €7,500.00
+  * uPVC double-glazed rear facing window (House): Replacement item value  --> €1,900.00
+  * Rendered masonry on upper gable wall (House): Repair: materials €3,761.39, labor €5,111.60, disposal €627.01  --> €9,500.00
+  * Galvanized steel rainwater downpipe (House): Repair: materials €1,996.94, labor €4,170.61, disposal €1,332.45  --> €7,500.00
+
+Assessed total: €45,900.00
+VAT 20%: €9,180.00
+Total assessed: €55,080.00

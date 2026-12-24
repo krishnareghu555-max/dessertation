@@ -1,0 +1,17 @@
+Damage Calculation No. KS260000162
+Assessor: SYN-Inspector-25273
+Address: 298 SYN-Street-25273, SYN-City-03, KRP-07 01, SYN-Country
+Property Address: 65 SYN-Street-65, SYN-City-05, KRP-51 01, SYN-Country
+Phone: SYN-Phone+884 72 025272
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Main Distribution Board (Consumer Unit) (House): Replacement item value  --> €1,410.00
+  * Elevator Control Cabinet Feed Cables (House): Repair: materials €2,147.13, labor €4,867.70, disposal €585.17  --> €7,600.00
+  * Primary Service Entrance Conduit Junction Box (House): Replacement item value  --> €7,040.00
+  * Main Earth Grounding Bar Assembly (House): Repair: materials €1,955.53, labor €4,301.30, disposal €1,503.17  --> €7,760.00
+  * Fixed Steel Window Frame Earthing Strips (House): Repair: materials €393.87, labor €849.37, disposal €476.76  --> €1,720.00
+
+Assessed total: €25,530.00
+VAT 20%: €5,106.00
+Total assessed: €30,636.00

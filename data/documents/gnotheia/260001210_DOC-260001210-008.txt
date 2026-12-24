@@ -1,0 +1,19 @@
+Invoice No. F260001210
+Supplier: SYN-Contractor-1774
+Address: 775 SYN-Street-1774, SYN-City-04, KRP-14 01, SYN-Country
+Phone: SYN-Phone+884 73 001773
+Issue Date: 2026-09-09
+Due Date: 2026-09-23
+
+Items:
+  - Household contents (Household contents): Material €1,185.79, Labor €406.74, Disposal €201.85  ... €1,794.38
+  - LG OLED55C1 55-inch OLED Television (Electronic devices): Replacement item value  ... €1,703.26
+  - Sony PlayStation 5 Disc Edition Console (Electronic devices): Material €468.65, Labor €127.96, Disposal €83.09  ... €679.70
+  - TP-Link Archer AX73 Dual-Band Wi-Fi Router (Electronic devices): Replacement item value  ... €579.02
+  - Apple MacBook Pro 14-inch M3 Laptop (Electronic devices): Replacement item value  ... €2,425.07
+  - DeLonghi Magnifica Evo ECAM290.85.BB Fully Automatic Coffee Machine (Electronic devices): Replacement item value  ... €758.27
+  - Samsung Galaxy S24 Ultra 5G Smartphone (Electronic devices): Material €1,125.06, Labor €272.14, Disposal €66.00  ... €1,463.20
+
+Subtotal: €9,402.90
+VAT 20%: €1,880.58
+Total: €11,283.48

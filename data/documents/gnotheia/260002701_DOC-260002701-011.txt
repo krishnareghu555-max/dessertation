@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002701
+Assessor: SYN-Inspector-72181
+Address: 253 SYN-Street-72181, SYN-City-01, KRP-63 01, SYN-Country
+Property Address: 4 SYN-Street-4, SYN-City-04, KRP-24 01, SYN-Country
+Phone: SYN-Phone+884 80 072180
+Calculation Date: 2026-09-09
+
+Damage assessment:
+  * Re-rendered Brickwork Exterior Wall Section (House): Repair: materials €3,098.81, labor €5,068.33, disposal €1,332.86  --> €9,500.00
+  * Timber Fascia Board Assembly (House): Replacement item value  --> €7,500.00
+  * Interlocking Clay Roof Tile Units (House): Replacement item value  --> €19,600.00
+  * UPVC Casement Window Frame Unit (House): Repair: materials €369.91, labor €918.78, disposal €451.31  --> €1,740.00
+  * Galvanized Steel Rainwater Downpipe (House): Replacement item value  --> €7,500.00
+  * Gypsum Plasterboard Internal Partition (House): Repair: materials €1,160.85, labor €2,297.76, disposal €253.61  --> €3,712.22
+
+Assessed total: €49,552.22
+VAT 20%: €9,910.44
+Total assessed: €59,462.66

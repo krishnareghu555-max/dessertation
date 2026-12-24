@@ -1,0 +1,17 @@
+Invoice No. F260001683
+Supplier: SYN-Contractor-78803
+Address: 881 SYN-Street-78803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 078802
+Issue Date: 2026-07-30
+Due Date: 2026-08-13
+
+Items:
+  - Three-seater beige fabric sofa (Household contents): Material €3,160.30, Labor €544.26, Disposal €252.88  ... €3,957.44
+  - Solid oak rectangular dining table (Household contents): Material €1,735.16, Labor €483.07, Disposal €114.26  ... €2,332.49
+  - Hand-woven jute area rug (Household contents): Replacement item value  ... €350.00
+  - Cotton blackout window drapes (Household contents): Material €270.34, Labor €102.50, Disposal €42.01  ... €414.85
+  - Ceramic decorative storage chest (Household contents): Material €1,177.71, Labor €329.53, Disposal €295.25  ... €1,802.49
+
+Subtotal: €8,857.27
+VAT 20%: €1,771.45
+Total: €10,628.72

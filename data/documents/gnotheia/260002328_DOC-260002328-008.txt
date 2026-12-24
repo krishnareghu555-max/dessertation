@@ -1,0 +1,24 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-2 SYN-Family-28
+- Claim ID: 260002328
+- Date of loss: 2026-07-21
+- Date reported: 2026-07-23
+- Risk: Fire
+- Cause of loss: Heavy rain caused water ingress through the chimney vent, which short-circuited the extractor hood motor
+- Loss summary: Damage to House
+- Damage description: Heavy rain caused water ingress through the chimney vent, which short-circuited the extractor hood motor
+- Contact address: 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country
+- Contact phone: SYN-Phone+884 31 000031
+- Contact IBAN: VLT00 0000 0000 0000 0000 32
+Damaged items
+- Kitchen ceiling plasterboard panel (House / Fire): REPAIR  Estimated cost: €900
+- Internal load-bearing brickwork chimney breast (House / Fire): REPAIR  Estimated cost: €4500
+- Fixed copper electrical cabling run (House / Fire): REPLACEMENT  Estimated cost: €6000
+- Solid timber door frame assembly (House / Fire): REPAIR  Estimated cost: €825
+- Internal drywall partition wall (House / Fire): REPAIR  Estimated cost: €6500
+Incident details
+- Property occupied: True
+- Mitigation: Extinguished the fire and made the area safe; Secured the property against further damage
+Claimant narrative
+On the evening of July 21, 2026, heavy rain caused water ingress through the chimney vent at 31 SYN-Street-31, SYN-City-01, KRP-13 01, SYN-Country, which short-circuited the extractor hood motor and ignited a fire. The blaze heavily damaged the kitchen ceiling plasterboard and the internal brickwork chimney breast. The fixed copper electrical cabling was destroyed, and the solid timber door frame and drywall partition wall suffered significant burn and smoke damage. I extinguished the fire and secured the property. I declare that I am the sole owner of this residential building, there has been no material increase in risk, and I allow full inspection of the damaged areas.

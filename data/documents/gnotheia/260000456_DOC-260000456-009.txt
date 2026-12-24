@@ -1,0 +1,36 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0711-SYN09
+Primary Monitoring Station: SYN-WS-09-A1
+Date of Issuance: 2026-07-11
+GEOGRAPHIC SCOPE:
+Observation Point: 59 SYN-Street-59, SYN-City-09, KRP-09 01, SYN-Country
+METEOROLOGICAL DATA SUMMARY:
+The National Hydrometeorological Institute confirms the occurrence of a severe localized convective weather system affecting the designated coordinates on July 11, 2026, between 14:30 and 17:15 local time. Automated synoptic sensors and calibrated radar reflectivity models recorded the following parameters:
+- Precipitation Intensity: Peak rate of 54.2 mm/hour recorded at 15:45.
+- Cumulative Accumulation: 124.8 mm over the observation window.
+- Wind Conditions: Southwest quadrant gusts reaching 47 km/h.
+- Atmospheric Pressure: Rapid depression from 1011 hPa to 996 hPa.
+- Temperature/Humidity: Ambient 23°C; Relative Humidity >94%.
+SEVERITY CLASSIFICATION:
+Classification: HIGH
+Event Type: Intense Localized Convective Thunderstorm (ILCT)
+Statistical Note: Rainfall volume exceeded the 95th percentile seasonal threshold for the SYN-City-09 microclimate zone.
+HYDROLOGICAL ANALYSIS AND CAUSALITY:
+The recorded atmospheric data indicates a high-volume precipitation event characterized by sustained downpours. The hydrological modeling confirms that the extreme rainfall generated significant surface runoff and hydrostatic pressure gradients against the exterior perimeter of the residence. This atmospheric forcing facilitated the penetration of liquid water into the interior environment.
+Subsurface monitoring stations (SYN-GW-09-01) recorded stable groundwater levels with no anomalous rise. Consequently, the moisture source is definitively identified as atmospheric origin. There is no hydrological evidence of fluvial inundation, aquifer saturation, or rising groundwater contributing to the event.
+IMPACT ON DESIGNATED SUBJECTS:
+The volumetric rainfall and duration correlate directly with the reported saturation of the following household contents located within the affected interior zones:
+- Upholstered three-seat fabric sofa
+- Woven wool hallway runner rug
+- Solid oak wooden bookcase
+- Cotton linen drapery set
+- Personal leather-bound journal collection
+- Upholstered reading armchair
+The physical condition of these items (water-soaked, stained, warped) is consistent with exposure to liquid water derived from the recorded convective storm event. The hydrological profile supports classification under atmospheric precipitation parameters, contingent upon the direct correlation between the recorded convective intensity and the observed moisture ingress vectors.
+CONCLUSION:
+The National Hydrometeorological Institute certifies that the atmospheric conditions on July 11, 2026, constituted a severe localized thunderstorm. The data confirms that the moisture affecting the specified household contents originated from atmospheric precipitation. No subsurface or flood-related hydrological anomalies were detected.
+Authorized Signature:
+Dr. A. V. Krištofík
+Senior Hydrologist, Convective Systems Division
+National Hydrometeorological Institute (NHMI)

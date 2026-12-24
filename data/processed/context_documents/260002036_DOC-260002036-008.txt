@@ -1,0 +1,18 @@
+Invoice No. F260002036
+Supplier: SYN-Contractor-22438
+Address: 460 SYN-Street-22438, SYN-City-08, KRP-62 01, SYN-Country
+Phone: SYN-Phone+884 37 022437
+Issue Date: 2026-10-01
+Due Date: 2026-10-15
+
+Items:
+  - First-floor southern aluminum guttering run (House): Replacement item value  ... €12,000.00
+  - Softwood fascia boarding behind gutter line (House): Material €2,866.59, Labor €4,607.34, Disposal €526.07  ... €8,000.00
+  - Rendered masonry facade panel adjacent to gutter (House): Material €508.97, Labor €879.03, Disposal €112.00  ... €1,500.00
+  - Master bedroom exterior uPVC window frame assembly (House): Material €656.19, Labor €1,223.88, Disposal €119.93  ... €2,000.00
+  - Cast iron rainwater downpipe connection bracket (House): Replacement item value  ... €8,000.00
+  - External timber cladding section beneath gutter line (House): Material €2,148.09, Labor €5,289.46, Disposal €562.45  ... €8,000.00
+
+Subtotal: €39,500.00
+VAT 20%: €7,900.00
+Total: €47,400.00

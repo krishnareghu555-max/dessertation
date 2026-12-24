@@ -1,0 +1,26 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-19 SYN-Family-19
+- Policy ID: PZ-PBI-000000020
+- Claim ID: 260000219
+- Date of loss: 2026-07-17
+- Date reported: 2026-07-18
+- Risk: Overvoltage
+- Cause of loss: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Loss summary: Damage to House
+- Damage description: Lightning-induced overvoltage destroyed the heat pump EEV regulator and fan motor
+- Contact address: 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country
+- Contact phone: SYN-Phone+884 22 000022
+- Contact IBAN: VLT00 0000 0000 0000 0000 23
+Damaged items
+- Main Distribution Board Polycarbonate Enclosure (House / Overvoltage): REPLACEMENT  Estimated cost: €1100
+- Fixed Copper Cable Sheathing Segment (House / Overvoltage): REPAIR  Estimated cost: €5500
+- Wall-Mounted Ceramic Power Outlet Faceplate (House / Overvoltage): REPLACEMENT  Estimated cost: €70
+- Ceiling-Rose l Junction Box Cover (House / Overvoltage): REPAIR  Estimated cost: €8500
+- Fixed Heating Control Unit Plastic Casing (House / Overvoltage): REPLACEMENT  Estimated cost: €5000
+Incident details
+- Property occupied: True
+- Mitigation: Disconnected the affected equipment from power
+Claimant narrative
+Incident Description: On July 17, 2026, a severe summer thunderstorm caused lightning-induced overvoltage that destroyed the heat pump EEV regulator and fan motor at my property, 22 SYN-Street-22, SYN-City-02, KRP-50 01, SYN-Country. The surge also destroyed the Main Distribution Board Polycarbonate Enclosure in the Utility Cloakroom, damaged the Fixed Copper Cable Sheathing Segment in the Mechanical Room, short-circuited the Wall-Mounted Ceramic Power Outlet Faceplate in the Kitchen, fried the Ceiling-Rose l Junction Box Cover in the Living Room, and destroyed the Fixed Heating Control Unit Plastic Casing in the Hallway. I immediately disconnected the affected equipment from power.
+Declarations: I confirm I own this residential property, there is no material increase in risk or change of use, immediate mitigating action was taken, and I allow inspection of the damaged items.

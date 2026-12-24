@@ -1,0 +1,16 @@
+Invoice No. F260001975
+Supplier: SYN-Contractor-25225
+Address: 250 SYN-Street-25225, SYN-City-05, KRP-71 01, SYN-Country
+Phone: SYN-Phone+884 24 025224
+Issue Date: 2026-08-20
+Due Date: 2026-09-03
+
+Items:
+  - Solid brass exterior door hinge set (main entrance) (House): Replacement item value  ... €1,500.00
+  - Copper electrical grounding wire run (utility basement) (House): Replacement item value  ... €8,000.00
+  - Aluminum-framed rear patio window upper sash (House): Replacement item value  ... €2,000.00
+  - Galvanized steel rainwater downpipe section (east façade) (House): Replacement item value  ... €8,000.00
+
+Subtotal: €19,500.00
+VAT 20%: €3,900.00
+Total: €23,400.00

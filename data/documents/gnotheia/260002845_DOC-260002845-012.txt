@@ -1,0 +1,18 @@
+Damage Calculation No. KS260002845
+Assessor: SYN-Inspector-45035
+Address: 80 SYN-Street-45035, SYN-City-05, KRP-41 01, SYN-Country
+Property Address: 48 SYN-Street-48, SYN-City-08, KRP-32 01, SYN-Country
+Phone: SYN-Phone+884 34 045034
+Calculation Date: 2026-08-10
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,388.61, labor €453.85, disposal €138.24  --> €1,980.70
+  * LG OLED55C1 55-inch OLED Smart TV (Electronic devices): Replacement item value  --> €1,831.20
+  * Samsung Galaxy S24 Ultra 256GB Smartphone (Electronic devices): Replacement item value  --> €1,743.56
+  * Apple MacBook Pro 14-inch M3 Notebook Computer (Electronic devices): Replacement item value  --> €2,435.67
+  * TP-Link Deco XE75 Mesh WiFi System and thermally deformed (Electronic devices): Replacement item value  --> €478.76
+  * JBL Charge 5 Portable Bluetooth Speaker (Electronic devices): Repair: materials €398.74, labor €79.52, disposal €47.01  --> €525.27
+
+Assessed total: €8,995.16
+VAT 20%: €1,799.03
+Total assessed: €10,794.19

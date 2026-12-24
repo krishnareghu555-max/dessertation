@@ -1,0 +1,17 @@
+Invoice No. F260000633
+Supplier: SYN-Contractor-77077
+Address: 154 SYN-Street-77077, SYN-City-07, KRP-35 01, SYN-Country
+Phone: SYN-Phone+884 76 077076
+Issue Date: 2026-08-28
+Due Date: 2026-09-11
+
+Items:
+  - Kitchen ceiling plasterboard panel assembly (Flat): Replacement item value  ... €1,500.00
+  - Ceramic wall tiling covering rear wall (Flat): Replacement item value  ... €6,000.00
+  - Double-glazed kitchen window unit (Flat): Replacement item value  ... €1,200.00
+  - Built-in solid wood cabinetry run (Flat): Material €1,156.50, Labor €3,131.53, Disposal €711.97  ... €5,000.00
+  - Porcelain floor tiling (Flat): Material €3,009.76, Labor €3,612.08, Disposal €1,378.16  ... €8,000.00
+
+Subtotal: €21,700.00
+VAT 20%: €4,340.00
+Total: €26,040.00

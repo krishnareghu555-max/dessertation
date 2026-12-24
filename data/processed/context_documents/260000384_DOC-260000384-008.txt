@@ -1,0 +1,16 @@
+Invoice No. F260000384
+Supplier: SYN-Contractor-5236
+Address: 241 SYN-Street-5236, SYN-City-06, KRP-48 01, SYN-Country
+Phone: SYN-Phone+884 35 005235
+Issue Date: 2026-08-04
+Due Date: 2026-08-18
+
+Items:
+  - Main Electrical Distribution Board (Flat): Material €489.00, Labor €870.70, Disposal €140.30  ... €1,500.00
+  - Hardwired Kitchen Island Power Circuits (Flat): Material €5,045.17, Labor €7,634.07, Disposal €2,320.76  ... €15,000.00
+  - Built-in Appliance Connection Terminals (Flat): Material €1,713.39, Labor €2,767.17, Disposal €519.44  ... €5,000.00
+  - Hallway Ceiling Light Fixture Junction Box (Flat): Material €1,951.38, Labor €3,485.91, Disposal €562.71  ... €6,000.00
+
+Subtotal: €27,500.00
+VAT 20%: €5,500.00
+Total: €33,000.00

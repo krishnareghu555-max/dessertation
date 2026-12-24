@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002787
+Assessor: SYN-Inspector-2742
+Address: 744 SYN-Street-2742, SYN-City-02, KRP-90 01, SYN-Country
+Property Address: 90 SYN-Street-90, SYN-City-10, KRP-26 01, SYN-Country
+Phone: SYN-Phone+884 41 002741
+Calculation Date: 2026-10-05
+
+Damage assessment:
+  * North-slope brick chimney stack upper section (House): Replacement item value  --> €6,880.00
+  * Natural slate roof tiling (north slope) (House): Replacement item value  --> €19,500.00
+  * Lime-plastered ceiling surface (master bedroom) (House): Repair: materials €2,556.21, labor €5,319.98, disposal €1,523.81  --> €9,400.00
+  * Cast-iron rainwater gutter (eastern fascia) (House): Repair: materials €2,225.79, labor €4,032.20, disposal €1,242.01  --> €7,500.00
+  * Timber roof bargeboard (northeast gable) (House): Repair: materials €3,896.63, labor €7,278.55, disposal €1,171.17  --> €12,346.35
+
+Assessed total: €55,626.35
+VAT 20%: €11,125.27
+Total assessed: €66,751.62

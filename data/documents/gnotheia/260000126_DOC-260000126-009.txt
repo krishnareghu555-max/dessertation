@@ -1,0 +1,14 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL WEATHER EVENT REPORT
+Report Reference: NHMI-SYN-09-2026-0731
+Monitoring Station ID: SYN-MET-09-KRP
+Date of Observation: 2026-07-31
+Location: 29 SYN-Street-29, SYN-City-09, KRP-99 01, SYN-Country
+Event Classification: Severe Localized Summer Thunderstorm (Atmospheric Precipitation)
+Recorded Meteorological Parameters (14:00–18:00):
+- Cumulative Precipitation: 42.5 mm
+- Peak Rainfall Intensity: 18.2 mm/hour (16:15)
+- Wind Conditions: Gusts to 78 km/h (SW quadrant)
+- Barometric Pressure: 998 hPa (rapidly falling)
+- Air Temperature: 24°C (Dew Point: 19°C)
+Technical Assessment: Instrumental data confirms intense convective activity and heavy atmospheric precipitation over the specified coordinates during late afternoon hours. Conditions align with severe localized thunderstorm thresholds. No subsurface water table rise or surface inundation indicators were detected at the station. This report verifies atmospheric conditions only.

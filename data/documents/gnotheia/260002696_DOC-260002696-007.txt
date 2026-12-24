@@ -1,0 +1,18 @@
+Invoice No. F260002696
+Supplier: SYN-Contractor-97114
+Address: 211 SYN-Street-97114, SYN-City-04, KRP-94 01, SYN-Country
+Phone: SYN-Phone+884 13 097113
+Issue Date: 2026-08-21
+Due Date: 2026-09-04
+
+Items:
+  - Upholstered wingback armchair (Household contents): Material €1,268.41, Labor €342.80, Disposal €364.79  ... €1,976.00
+  - Solid oak bookshelf unit (Household contents): Replacement item value  ... €1,472.11
+  - Cotton quilted bedspread (Household contents): Material €385.76, Labor €99.65, Disposal €85.36  ... €570.77
+  - Leather travel trunk (Household contents): Material €384.80, Labor €143.76, Disposal €28.75  ... €557.31
+  - Ceramic floor vase (Household contents): Replacement item value  ... €6,002.32
+  - Debris removal expenses (Debris removal expenses): Service: Material €99.36, Labor €131.71, Disposal €51.91  ... €282.98
+
+Subtotal: €10,861.49
+VAT 20%: €2,172.30
+Total: €13,033.79

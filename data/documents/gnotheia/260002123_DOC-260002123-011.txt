@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002123
+Assessor: SYN-Inspector-44015
+Address: 59 SYN-Street-44015, SYN-City-05, KRP-01 01, SYN-Country
+Property Address: 26 SYN-Street-26, SYN-City-06, KRP-78 01, SYN-Country
+Phone: SYN-Phone+884 14 044014
+Calculation Date: 2026-08-05
+
+Damage assessment:
+  * Reinforced concrete garage floor slab (House): Replacement item value  --> €11,500.00
+  * Cast iron floor drain assembly (House): Repair: materials €3,287.56, labor €6,401.11, disposal €1,471.33  --> €11,160.00
+  * Rendered brickwork load-bearing wall section (House): Repair: materials €3,392.45, labor €5,799.82, disposal €649.79  --> €9,842.06
+  * Bituminous damp-proof membrane layer (House): Replacement item value  --> €7,500.00
+  * Timber subfloor joist framework (House): Repair: materials €2,132.32, labor €4,741.36, disposal €886.32  --> €7,760.00
+
+Assessed total: €47,762.06
+VAT 20%: €9,552.41
+Total assessed: €57,314.47

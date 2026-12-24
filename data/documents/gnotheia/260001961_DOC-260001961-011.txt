@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001961
+Assessor: SYN-Inspector-60943
+Address: 4 SYN-Street-60943, SYN-City-03, KRP-97 01, SYN-Country
+Property Address: 64 SYN-Street-64, SYN-City-04, KRP-44 01, SYN-Country
+Phone: SYN-Phone+884 42 060942
+Calculation Date: 2026-09-02
+
+Damage assessment:
+  * Porcelain stoneware balcony floor tiling (60x60cm format) (Flat): Replacement item value  --> €7,500.00
+  * Aluminum thermally-broken sliding patio door assembly (Flat): Repair: materials €224.76, labor €481.41, disposal €43.83  --> €750.00
+  * Tempered safety glass balustrade panel (10mm thickness) (Flat): Replacement item value  --> €1,395.00
+  * Exterior polymer-modified cement render coating (Flat): Repair: materials €922.86, labor €2,005.49, disposal €591.65  --> €3,520.00
+  * Built-in pressure-treated timber utility cabinet carcass (Flat): Repair: materials €1,071.07, labor €2,879.32, disposal €780.54  --> €4,730.93
+  * Cast iron balcony surface drainage grate (Flat): Repair: materials €1,026.27, labor €2,740.53, disposal €883.20  --> €4,650.00
+
+Assessed total: €22,545.93
+VAT 20%: €4,509.19
+Total assessed: €27,055.12

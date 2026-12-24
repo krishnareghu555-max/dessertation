@@ -1,0 +1,16 @@
+Invoice No. F260002941
+Supplier: SYN-Contractor-32803
+Address: 835 SYN-Street-32803, SYN-City-03, KRP-17 01, SYN-Country
+Phone: SYN-Phone+884 02 032802
+Issue Date: 2026-09-16
+Due Date: 2026-09-30
+
+Items:
+  - South-facing reinforced concrete foundation wall (House): Material €2,652.22, Labor €4,918.59, Disposal €2,429.19  ... €10,000.00
+  - Basement concrete floor slab (House): Material €3,405.77, Labor €5,428.71, Disposal €1,727.97  ... €10,562.45
+  - Perimeter sub-surface drainage pipe (House): Replacement item value  ... €400.00
+  - Internal load-bearing brick partition wall (House): Material €2,906.00, Labor €5,442.53, Disposal €1,651.47  ... €10,000.00
+
+Subtotal: €30,962.45
+VAT 20%: €6,192.49
+Total: €37,154.94

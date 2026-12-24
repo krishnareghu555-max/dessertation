@@ -1,0 +1,16 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+STATION ID: SYN-MET-02-KRP
+REPORT DATE: 2026-07-10
+LOCATION: 52 SYN-Street-52, SYN-City-02, KRP-60 01, SYN-Country
+EVENT CLASSIFICATION: SEVERE SUMMER THUNDERSTORM WITH DIRECT ATMOSPHERIC DISCHARGE
+MEASUREMENT DATA (14:00–16:00 LOCAL TIME):
+- Peak Wind Gust: 98 km/h (NW quadrant)
+- Hourly Precipitation: 52.4 mm
+- Atmospheric Pressure Drop: 18 hPa (rapid barometric depression)
+- Lightning Activity: 142 cloud-to-ground flashes detected within 3 km radius; strike density exceeds critical hazard threshold.
+- Electrical Field Strength: >15 kV/m recorded at ground level.
+SEVERITY ASSESSMENT:
+CLASSIFICATION: EXTREME WEATHER EVENT (LEVEL 4)
+CONFIRMED HAZARD: DIRECT LIGHTNING STRIKE IMPACT
+METEOROLOGICAL VERIFICATION: Instrumental data confirms a localized convective cell producing sufficient electrical potential and kinetic energy to cause direct structural impact consistent with recorded atmospheric conditions.

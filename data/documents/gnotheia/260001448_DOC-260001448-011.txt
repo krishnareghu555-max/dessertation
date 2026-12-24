@@ -1,0 +1,18 @@
+Damage Calculation No. KS260001448
+Assessor: SYN-Inspector-52848
+Address: 900 SYN-Street-52848, SYN-City-08, KRP-32 01, SYN-Country
+Property Address: 51 SYN-Street-51, SYN-City-01, KRP-53 01, SYN-Country
+Phone: SYN-Phone+884 47 052847
+Calculation Date: 2026-08-18
+
+Damage assessment:
+  * Household contents (Household contents): Repair: materials €1,317.28, labor €210.40, disposal €292.96  --> €1,820.64
+  * Panasonic NN-ST681W Countertop Microwave Oven (Electronic devices): Replacement item value  --> €1,664.16
+  * Samsung QN55Q60B 55-inch 4K UHD Smart TV (Electronic devices): Replacement item value  --> €1,576.58
+  * Sony PlayStation 5 Digital Edition CFI-1200B (Electronic devices): Replacement item value  --> €748.93
+  * Apple MacBook Air M1 A2337 13-inch Laptop (Electronic devices): Replacement item value  --> €2,047.98
+  * TP-Link Archer AX50 Wi-Fi 6 Wireless Router (Electronic devices): Replacement item value  --> €493.14
+
+Assessed total: €8,351.43
+VAT 20%: €1,670.29
+Total assessed: €10,021.72

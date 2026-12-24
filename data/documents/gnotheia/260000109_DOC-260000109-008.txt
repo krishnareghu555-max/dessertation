@@ -1,0 +1,32 @@
+Online Claim Submission
+Claim details
+- Full name: SYN-Given-9 SYN-Family-9
+- Policy ID: PZ-PBI-000000010
+- Claim ID: 260000109
+- Date of loss: 2026-07-03
+- Date reported: 2026-07-04
+- Risk: Backflow waste
+- Cause of loss: Sewage backflow combined with surface water accumulation caused extensive contamination
+- Loss summary: Damage to House
+- Damage description: Sewage backflow combined with surface water accumulation caused extensive contamination
+- Contact address: 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country
+- Contact phone: SYN-Phone+884 12 000012
+- Contact IBAN: VLT00 0000 0000 0000 0000 13
+Damaged items
+- Primary underground cast iron sewage discharge line (basement level) (House / Backflow waste): REPLACEMENT  Estimated cost: €5000
+- Reinforced concrete ground floor slab (south-east quadrant) (House / Backflow waste): REPAIR  Estimated cost: €8500
+- Fixed ceramic subway wall tiling (main kitchen) (House / Backflow waste): REPAIR  Estimated cost: €9500
+- Built-in waterproof resilient flooring (master bathroom) (House / Backflow waste): REPAIR  Estimated cost: €8500
+Incident details
+- Property occupied: True
+- Mitigation: Stopped using the affected drains
+Claimant narrative
+I am SYN-Given-9 SYN-Family-9, the policyholder for Policy ID PZ-PBI-000000010, submitting this narrative for Claim ID 260000109 regarding damage to my residence at 12 SYN-Street-12, SYN-City-02, KRP-80 01, SYN-Country. The loss occurred on Friday, July 3, 2026, during the late afternoon when an intense summer thunderstorm produced rapid surface water accumulation that overwhelmed the municipal drainage network. This event directly resulted in the cause of loss: sewage backflow combined with surface water accumulation caused extensive contamination throughout the property.
+The pressurized return flow severely compromised the primary underground cast iron sewage discharge line located in the basement utility corridor, causing it to rupture and become completely destroyed. As the contaminated mixture surged upward, it heavily damaged the reinforced concrete ground floor slab in the ground floor living area, particularly in the south-east quadrant, which absorbed significant volumes of wastewater. The floodwaters extended into the kitchen, where the fixed ceramic subway wall tiling became irreversibly sewage-stained and delaminated due to hydrostatic pressure. Furthermore, the built-in waterproof resilient flooring in the master bathroom became fully sewage-saturated beneath the expansion seams, resulting in severe warping and persistent odor retention.
+Upon discovery, I immediately stopped using the affected drains as a mitigating measure. A municipal drainage engineer subsequently confirmed that an upstream blockage forced the reverse flow, verifying the external hydraulic surcharge. I reported this incident on July 4, 2026. For correspondence, my contact phone is SYN-Phone+884 12 000012 and my IBAN is VLT00 0000 0000 0000 0000 13.
+Declarations:
+- The BUILDING and BUSINESS PREMISES are OWNED by the policyholder / business owner.
+- The insured location is used primarily for its intended BUSINESS or RESIDENTIAL purpose as specified in the policy.
+- There have been NO material increases in risk, NO change of property use, NO long-term unoccupancy.
+- IMMEDIATE MITIGATING ACTION was taken to prevent further damage (e.g., emergency repairs, water shut-off, fire suppression).
+- The policyholder ALLOWS INSPECTION and has preserved damaged items / provided photo documentation before permanent repairs.

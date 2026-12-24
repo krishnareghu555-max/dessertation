@@ -1,0 +1,16 @@
+Invoice No. F260001507
+Supplier: SYN-Contractor-49428
+Address: 477 SYN-Street-49428, SYN-City-08, KRP-92 01, SYN-Country
+Phone: SYN-Phone+884 27 049427
+Issue Date: 2026-07-29
+Due Date: 2026-08-12
+
+Items:
+  - Navy blue velvet two-seater sofa (Household contents): Material €2,261.66, Labor €439.32, Disposal €178.05  ... €2,879.03
+  - Light oak wood coffee table (Household contents): Material €1,398.24, Labor €579.10, Disposal €185.29  ... €2,162.63
+  - Beige wool area rug (Household contents): Material €251.76, Labor €49.03, Disposal €49.21  ... €350.00
+  - Ceramic decorative vase (Household contents): Replacement item value  ... €13,977.90
+
+Subtotal: €19,369.56
+VAT 20%: €3,873.91
+Total: €23,243.47

@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002416
+Assessor: SYN-Inspector-62468
+Address: 530 SYN-Street-62468, SYN-City-08, KRP-72 01, SYN-Country
+Property Address: 19 SYN-Street-19, SYN-City-09, KRP-29 01, SYN-Country
+Phone: SYN-Phone+884 67 062467
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Reinforced concrete foundation apron strip (House): Repair: materials €2,468.10, labor €4,306.92, disposal €984.98  --> €7,760.00
+  * Granite entrance stairway assembly (House): Replacement item value  --> €7,360.00
+  * Exterior masonry veneer lower course bricks (House): Repair: materials €2,084.79, labor €4,244.18, disposal €1,271.03  --> €7,600.00
+  * Basement perimeter waterproofing membrane (House): Replacement item value  --> €7,520.00
+  * Structural grade-beam concrete cap (House): Repair: materials €1,654.30, labor €3,420.54, disposal €2,045.16  --> €7,120.00
+
+Assessed total: €37,360.00
+VAT 20%: €7,472.00
+Total assessed: €44,832.00

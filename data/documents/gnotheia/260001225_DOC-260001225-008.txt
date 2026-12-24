@@ -1,0 +1,29 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Date: 2026-02-08
+Reference Number: NHMI/SYN/2026/0208-08
+Event Date: 2026-02-08 (Early Morning Hours)
+Subject Property Location: 28 SYN-Street-28, SYN-City-08, KRP-92 01, SYN-Country
+Primary Monitoring Station: NHMI-SYN-08-28 (Urban/Residential Microclimate Network)
+SUMMARY OF METEOROLOGICAL CONDITIONS:
+On the morning of February 8, 2026, the subject geographic coordinate experienced a severe, acute winter weather event characterized by dense, high-intensity snowfall. Continuous telemetry from monitoring station NHMI-SYN-08-28 recorded ambient air temperatures oscillating within a critical range of -3.0°C to +1.0°C throughout the event window. This specific thermal profile prevented the formation of a stable, low-density snow crust, instead facilitating the rapid accumulation of a heavy, wet snowpack with elevated liquid water content.
+PRECIPITATION AND ACCUMULATION DATA:
+- Total Precipitation (Liquid Equivalent): 52.0 mm recorded between 04:00 and 10:00 local time.
+- Snowfall Depth: 35 cm measured on unobstructed horizontal architectural planes.
+- Snow Density: 410 kg/m³, indicating a cohesive, high-mass wet snowpack.
+- Wind Parameters: Sustained velocities of 9–14 km/h with directional stability, promoting uniform deposition on roof slopes, eaves, and horizontal architectural elements rather than lateral drift.
+- Relative Humidity: 98–100% at surface level.
+HYDROLOGICAL AND STRUCTURAL LOAD ASSESSMENT:
+The critical meteorological factor was the temperature fluctuation combined with high precipitation rates. As temperatures approached the freezing threshold (+1.0°C), internal phase changes within the snowpack increased its effective density and gravitational load. This generated a critical vertical load vector exceeding 1.4 kN/m² on primary roof planes and secondary horizontal elements, including fascia boards and soffit structures.
+Simultaneously, the partial melting process generated substantial free water volume within the snowpack matrix. This hydrological shift exerted significant hydrostatic pressure against the building envelope, particularly at structural junctions and ventilation interfaces. The combination of acute gravitational stress from the wet snowpack and hydraulic pressure from rapid meltwater generation created a dual-stress environment. This meteorological scenario directly correlates with the mechanical deformation and structural fractures observed on the property’s exterior components.
+SEVERITY CLASSIFICATION:
+Event Designation: SEVERE WINTER WEATHER LOAD EVENT (SWL-3)
+Severity Index: HIGH
+Duration: Acute (6 hours)
+The data confirms a non-recurring, high-intensity natural hazard event. The rapid onset and high-density characteristics of the precipitation ruled out gradual degradation factors, identifying the cause as a singular, acute meteorological forcing function. The event parameters exceeded standard seasonal accumulation baselines for the SYN-City-08 microclimate, imposing exceptional physical stress on architectural components.
+CONCLUSION:
+The National Hydrometeorological Institute certifies that the weather conditions on February 8, 2026, constituted a severe snow load and hydrological stress event. The documented parameters of temperature fluctuation, high-density precipitation, and rapid meltwater generation directly produced the structural loading and infiltration risks associated with this incident. The resulting material stress necessitates comprehensive technical remediation.
+Authorized By:
+Dr. M. Kováč, Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+SYN-Country

@@ -1,0 +1,26 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+REGIONAL OPERATIONS DIVISION – SYN-CITY-06 SECTOR
+OFFICIAL METEOROLOGICAL AND HYDROLOGICAL EVENT REPORT
+REPORT REFERENCE: NHMI-2026-0807-SYN06-CONV
+DATE OF ISSUANCE: 2026-08-07
+STATION IDENTIFIER: SYN-STN-06-18 (Primary Mesonet Node)
+OBSERVATION COORDINATES: 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country
+1. EXECUTIVE METEOROLOGICAL SUMMARY
+The National Hydrometeorological Institute (NHMI) confirms the occurrence of a severe convective meteorological event within the designated observation sector on the date of 2026-08-07. Atmospheric monitoring systems, including Doppler radar arrays, surface mesonets, and automated weather stations, recorded parameters indicative of a high-intensity summer thunderstorm complex with embedded downburst characteristics. The event exhibited rapid intensification between 15:30 and 17:15 local time, generating hazardous environmental conditions consistent with severe convective activity classifications.
+2. ATMOSPHERIC INSTABILITY AND PRECIPITATION DATA
+Prior to the onset of the primary convective cell, atmospheric instability indices reached critical thresholds. The Convective Available Potential Energy (CAPE) value peaked at 3,200 J/kg, indicating a highly unstable air mass capable of supporting vigorous vertical development. Total precipitation accumulation at the primary station (SYN-STN-06-18) totaled 78.4 millimeters over a four-hour window.
+Rainfall intensity was non-uniform, characterized by a distinct peak period. Between 16:15 and 16:45, the one-minute maximum rainfall intensity reached 92 millimeters per hour. This hyper-localized deluge resulted in immediate surface saturation. Hydrological sensors indicated that soil infiltration capacity was exceeded within twelve minutes of the peak intensity onset, leading to rapid generation of overland flow. The precipitation was predominantly stratiform-embedded convective, contributing to prolonged surface wetness and reduced friction coefficients on adjacent thoroughfares.
+3. WIND FIELD CHARACTERISTICS AND GUST ANALYSIS
+Anemometric data from the calibrated cup anemometer at station SYN-STN-06-18 recorded significant wind anomalies associated with the storm’s downdraft outflow. Sustained wind speeds averaged 58 kilometers per hour from a north-northwesterly direction (315°). More critically, peak gust velocities were recorded at 118 kilometers per hour at 16:32 local time.
+This gust event persisted for a duration of 48 seconds and was accompanied by a rapid pressure jump of +4 hPa, consistent with microburst or downburst dynamics. Such wind velocities exceed standard design load thresholds for mature deciduous vegetation and can significantly compromise vehicular traction and directional stability on wet pavement. The wind field exhibited high turbulence intensity, with rapid directional shifts of up to 60 degrees recorded within three-minute intervals.
+4. HYDROLOGICAL CONDITIONS AND SURFACE RUNOFF
+Hydrological monitoring indicates that the primary mechanism of water accumulation was rapid surface runoff driven by intense precipitation rates exceeding local drainage capacity. Roadway and adjacent property surfaces reached 100% saturation. Localized ponding depths were estimated between 15 and 25 centimeters in low-lying areas adjacent to the observation coordinates.
+Subsurface monitoring wells confirmed that groundwater tables remained stable at baseline seasonal levels throughout the event duration. The observed water accumulation and potential inundation effects were strictly attributable to surface hydrology and precipitation runoff, with no contribution from subsurface groundwater rise or aquifer discharge.
+5. SEVERITY CLASSIFICATION AND OFFICIAL DETERMINATION
+Based on the integrated analysis of precipitation intensity, peak wind gusts, and atmospheric instability indices, the NHMI classifies this event under Severity Category IV (Severe Convective Storm). The meteorological parameters recorded at 46 SYN-Street-46, SYN-City-06, KRP-18 01, SYN-Country, on 2026-08-07, represent a high-impact natural hazard event. These conditions are scientifically consistent with the generation of secondary physical impacts, including structural loading on vegetation, compromised traction on paved surfaces, and high-velocity projectile displacement.
+This report serves as the official technical verification of the meteorological and hydrological conditions present at the specified location and timestamp. Further assessment of physical damages or financial implications falls outside the jurisdiction of the National Hydrometeorological Institute.
+AUTHORIZED SIGNATURE:
+Dr. M. Kovalcik
+Senior Chief Meteorologist
+National Hydrometeorological Institute (NHMI)
+Regional Directorate – SYN-City-06

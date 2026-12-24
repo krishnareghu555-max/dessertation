@@ -1,0 +1,16 @@
+Invoice No. F260002316
+Supplier: SYN-Contractor-54408
+Address: 462 SYN-Street-54408, SYN-City-08, KRP-52 01, SYN-Country
+Phone: SYN-Phone+884 07 054407
+Issue Date: 2026-08-25
+Due Date: 2026-09-08
+
+Items:
+  - Solid oak rectangular dining table (Household contents): Material €1,704.90, Labor €754.52, Disposal €467.29  ... €2,926.71
+  - Wool-blend woven area rug (Household contents): Material €241.63, Labor €66.03, Disposal €42.34  ... €350.00
+  - Upholstered fabric armchair (Household contents): Material €1,544.43, Labor €351.60, Disposal €99.75  ... €1,995.78
+  - Pine shelving unit (Household contents): Material €557.02, Labor €107.39, Disposal €106.57  ... €770.98
+
+Subtotal: €6,043.47
+VAT 20%: €1,208.69
+Total: €7,252.16

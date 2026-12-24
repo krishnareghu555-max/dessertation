@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002850
+Assessor: SYN-Inspector-223
+Address: 223 SYN-Street-223, SYN-City-03, KRP-57 01, SYN-Country
+Property Address: 53 SYN-Street-53, SYN-City-03, KRP-67 01, SYN-Country
+Phone: SYN-Phone+884 22 000222
+Calculation Date: 2026-10-01
+
+Damage assessment:
+  * External rendered brick wall section (south elevation) (House): Repair: materials €2,143.06, labor €5,066.69, disposal €2,290.25  --> €9,500.00
+  * Timber-framed double-glazed window unit (ground floor) (House): Replacement item value  --> €1,740.00
+  * Fascia board and gutter run (adjacent to impact zone) (House): Repair: materials €2,527.99, labor €3,667.86, disposal €764.15  --> €6,960.00
+  * Interior plasterboard partition backing (House): Repair: materials €535.56, labor €1,784.79, disposal €474.20  --> €2,794.55
+  * Hardwood skirting board base (living area) (House): Repair: materials €98.37, labor €139.42, disposal €12.21  --> €250.00
+
+Assessed total: €21,244.55
+VAT 20%: €4,248.91
+Total assessed: €25,493.46

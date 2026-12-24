@@ -1,0 +1,30 @@
+NATIONAL HYDROMETEOROLOGICAL INSTITUTE (NHMI)
+OFFICIAL METEOROLOGICAL EVENT REPORT
+Report Reference: NHMI-MET-2026-0829-SYN07
+Date of Issuance: 2026-08-29
+Issuing Authority: Central Bureau of Severe Weather Analysis
+SUBJECT: Meteorological Verification of Severe Convective Event
+LOCATION: 37 SYN-Street-37, SYN-City-07, KRP-55 01, SYN-Country
+MONITORING STATION: NHMI-SYN-007 (Primary Regional Sensor Array)
+REPORTING PERIOD: 2026-08-29, 18:00-22:00 Local Standard Time
+EXECUTIVE SUMMARY:
+Automated meteorological and lightning detection networks confirm the occurrence of a severe convective thunderstorm system affecting the subject location on the date of record. The event is classified under NHMI Severity Index Level 4 (Severe Hazard), characterized by high-intensity precipitation, strong convective wind gusts, and frequent cloud-to-ground electrical discharges.
+METEOROLOGICAL DATA AND MEASUREMENTS:
+- ATMOSPHERIC PRESSURE: Rapid barometric fall recorded, dropping from 1012 hPa to a minimum of 994 hPa at 19:35, indicating strong convective updrafts and storm intensification.
+- PRECIPITATION: Cumulative rainfall of 68 mm recorded at the primary monitoring station. Peak intensity reached 47 mm per hour between 19:40 and 20:05, exceeding standard urban drainage thresholds and generating significant localized surface runoff.
+- WIND SPEED: Sustained winds of 45 km/h with convective gusts peaking at 92 km/h at 19:50. Gust direction shifted from south-westerly to north-easterly, consistent with mature thunderstorm outflow.
+- TEMPERATURE AND HUMIDITY: Surface temperature 27.5 degrees Celsius; relative humidity exceeded 92 percent during peak convective phase. Steep environmental lapse rates supported unstable atmospheric conditions conducive to severe storm development.
+LIGHTNING DISCHARGE ANALYSIS:
+The National Lightning Detection Network (NLDN) registered a total of 14 cloud-to-ground (CG) strikes within a 500-meter radius of the subject coordinates. Of critical note, a high-amplitude direct lightning strike was detected at 19:42 Local Time, spatially coincident with the subject property structural footprint.
+- STRIKE TYPE: Direct Cloud-to-Ground (CG+)
+- PEAK CURRENT AMPLITUDE: 48 kA
+- RETURN STROKE DURATION: 1.3 ms
+- ENERGY CLASSIFICATION: High-Energy Discharge (Class A)
+HYDROLOGICAL IMPACT ASSESSMENT:
+The intensity of the convective rainfall generated rapid surface saturation. Hydrological sensors indicate a temporary localized surface inundation condition, driven by convective runoff rather than groundwater table elevation. The combination of extreme precipitation and atmospheric pressure fluctuations contributed to significant localized environmental stress.
+OFFICIAL CLASSIFICATION:
+The meteorological record confirms a direct high-energy lightning discharge impacting the subject location, occurring concurrently with severe convective rainfall and wind. These conditions align with the NHMI definition of a Severe Convective Thunderstorm Event with Direct Electrical Impact.
+AUTHORIZED SIGNATORY:
+Dr. J. V. Kovacik
+Chief Meteorologist, Severe Weather Division
+National Hydrometeorological Institute (NHMI)

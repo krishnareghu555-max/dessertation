@@ -1,0 +1,17 @@
+Damage Calculation No. KS260001298
+Assessor: SYN-Inspector-62362
+Address: 424 SYN-Street-62362, SYN-City-02, KRP-30 01, SYN-Country
+Property Address: 101 SYN-Street-101, SYN-City-01, KRP-03 01, SYN-Country
+Phone: SYN-Phone+884 61 062361
+Calculation Date: 2026-09-04
+
+Damage assessment:
+  * Rear slate roof tiling (House): Replacement item value  --> €18,000.00
+  * Structural timber rafters (House): Repair: materials €2,707.27, labor €4,084.11, disposal €708.62  --> €7,500.00
+  * External brick masonry wall (House): Repair: materials €3,076.78, labor €5,697.85, disposal €1,025.37  --> €9,800.00
+  * Internal plasterboard ceiling (House): Repair: materials €3,161.23, labor €5,009.92, disposal €1,328.85  --> €9,500.00
+  * guttering assembly (House): Replacement item value  --> €7,500.00
+
+Assessed total: €52,300.00
+VAT 20%: €10,460.00
+Total assessed: €62,760.00

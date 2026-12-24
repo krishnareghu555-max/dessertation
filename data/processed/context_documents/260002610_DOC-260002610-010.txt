@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002610
+Assessor: SYN-Inspector-27459
+Address: 486 SYN-Street-27459, SYN-City-09, KRP-09 01, SYN-Country
+Property Address: 13 SYN-Street-13, SYN-City-03, KRP-87 01, SYN-Country
+Phone: SYN-Phone+884 58 027458
+Calculation Date: 2026-08-07
+
+Damage assessment:
+  * Rendered concrete basement perimeter wall (House): Repair: materials €2,980.46, labor €4,696.29, disposal €1,823.25  --> €9,500.00
+  * Structural timber ground floor joists (House): Repair: materials €2,832.39, labor €6,464.29, disposal €2,072.37  --> €11,369.05
+  * Plaster finish on ground-floor hallway walls (House): Repair: materials €2,294.60, labor €6,625.88, disposal €2,579.52  --> €11,500.00
+  * Rubberized underlay beneath vinyl flooring (House): Replacement item value  --> €7,500.00
+  * Steel support beam near rear entrance (House): Repair: materials €2,464.11, labor €4,854.09, disposal €181.80  --> €7,500.00
+
+Assessed total: €47,369.05
+VAT 20%: €9,473.81
+Total assessed: €56,842.86

@@ -1,0 +1,16 @@
+Damage Calculation No. KS260002292
+Assessor: SYN-Inspector-25690
+Address: 715 SYN-Street-25690, SYN-City-10, KRP-26 01, SYN-Country
+Property Address: 95 SYN-Street-95, SYN-City-05, KRP-61 01, SYN-Country
+Phone: SYN-Phone+884 89 025689
+Calculation Date: 2026-08-26
+
+Damage assessment:
+  * Solid oak potting bench (Household contents): Replacement item value  --> €1,949.69
+  * Woven wicker storage basket (Household contents): Replacement item value  --> €150.00
+  * Canvas tool roll (Household contents): Repair: materials €796.40, labor €282.64, disposal €257.15  --> €1,336.19
+  * Wooden folding chair (Household contents): Repair: materials €487.08, labor €218.24, disposal €82.51  --> €787.83
+
+Assessed total: €4,223.71
+VAT 20%: €844.74
+Total assessed: €5,068.45

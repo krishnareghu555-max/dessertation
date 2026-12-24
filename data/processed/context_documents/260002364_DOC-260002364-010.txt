@@ -1,0 +1,17 @@
+Damage Calculation No. KS260002364
+Assessor: SYN-Inspector-62026
+Address: 88 SYN-Street-62026, SYN-City-06, KRP-78 01, SYN-Country
+Property Address: 67 SYN-Street-67, SYN-City-07, KRP-65 01, SYN-Country
+Phone: SYN-Phone+884 25 062025
+Calculation Date: 2026-08-21
+
+Damage assessment:
+  * High-density laminate floor covering (Flat): Repair: materials €2,425.73, labor €3,978.71, disposal €1,095.56  --> €7,500.00
+  * Interior plasterboard partition wall (Flat): Repair: materials €1,570.38, labor €3,313.75, disposal €1,055.87  --> €5,940.00
+  * Fixed timber skirting board assembly (Flat): Repair: materials €42.46, labor €87.59, disposal €19.95  --> €150.00
+  * Built-in particleboard vanity unit carcass (Flat): Repair: materials €1,147.85, labor €2,459.24, disposal €892.91  --> €4,500.00
+  * Suspended ceiling plaster finish (Flat): Repair: materials €942.46, labor €1,791.57, disposal €245.26  --> €2,979.29
+
+Assessed total: €21,069.29
+VAT 20%: €4,213.86
+Total assessed: €25,283.15
